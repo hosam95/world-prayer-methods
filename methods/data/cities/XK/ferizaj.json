@@ -1,0 +1,110 @@
+{
+ "city_id": "XK/ferizaj",
+ "city": "Ferizaj",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "XK.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "XK/ferizaj",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+    "source_type": "primary",
+    "publisher": "Bashkësia Islame e Kosovës (Dituria Islame, Takvimi 2026)",
+    "quote": "Imsaku dhe kohët e namazit janë llogaritur dhe caktuar në bazë të gradës 42,5o të gjerësisë dhe asaj 21o të gjatë- sisë gjeografike të Kosovës.",
+    "quote_language": "sq",
+    "quote_gloss_en": "Imsak and the prayer times are calculated and set on the basis of 42.5 degrees latitude and 21 degrees longitude of Kosovo.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+    "source_type": "primary",
+    "publisher": "Bashkësia Islame e Kosovës (Dituria Islame, Takvimi 2026)",
+    "quote": "Sharri: T +2 min.; Ferizaj: T -1 min.; Gjilani: T -1 min.;",
+    "quote_language": "sq",
+    "quote_gloss_en": "Sharr: Takvim +2 min; Ferizaj: Takvim -1 min; Gjilan: Takvim -1 min.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "BIK takvim applies; Ferizaj listed at Takvim -1 min.",
+   "doubts": [],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:46Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Community of Kosovo",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": -6,
+    "dhuhr": 0,
+    "asr": 0,
+    "maghrib": 6,
+    "isha": 0
+   },
+   "notes": "Official Takvim 2026 (approved by the Presidency of BIK, called an official document) is computed for 42.5° N, 21° E with temkin 1.5° = 6 min; sunrise is shown 6 min earlier and sunset 6 min later than astronomical calendars (highest Kosovo mountains as horizon). Only sunrise/maghrib temkin is stated explicitly; whether temkin also applies to Fajr/Dhuhr/Asr/Isha is not stated, so those offsets are left 0 (unknown, not confirmed zero). Imsak column = start of fasting; Sabah prayer said to begin 20 min after Imsak (preferably 30). Bayram prayer 45 min after sunrise. Place differences: Sharri T+2, Ferizaj/Gjilan/Prishtina/Podujeva/Vushtrri T-1, Presheva T-2 min. Irtifa observation done at Deçan."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+    "domain": "dituriaislame.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+    "domain": "dituriaislame.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

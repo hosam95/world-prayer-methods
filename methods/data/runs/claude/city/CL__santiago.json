@@ -1,0 +1,55 @@
+{
+  "city_id": "CL/santiago",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "city_timetable"
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://centroislamicodechile.cl/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile",
+      "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+      "quote_language": "es",
+      "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with time-change updates.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-1.pdf",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+      "quote": "NOVIEMBRE 2026 - 1448 SANTIAGO",
+      "quote_language": "es",
+      "quote_gloss_en": "November 2026 (1448 AH) timetable for Santiago",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [
+    {
+      "category": "data_error",
+      "country": "CL",
+      "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-1.pdf",
+      "quote": "lunes 09 de noviembre 5:10 6:42 13:33 17:15 20:23 21:50",
+      "quote_language": "es",
+      "why": "In every November 2026 city PDF checked (Santiago, Concepción, Coyhaique, Punta Arenas) the rows for 9 and 24 November repeat the previous day exactly, so those two days should be excluded from any timetable comparison."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Santiago is the seat of the Centro Islámico de Chile (Mezquita As-Salam), which publishes its own monthly Santiago timetable; no other regional or community authority found.",
+    "doubts": [
+      "The Centre's monthly PDFs give clock times only and state no method: Fajr/Isha angles, Asr school, Maghrib delay and any offsets are unknown from text.",
+      "Derived (my calculation, not evidence): 30 Nov 2026 Fajr 4:52 and Isha 22:17 put the Sun about 17 and 18 deg below the horizon."
+    ],
+    "contested": false
+  }
+}

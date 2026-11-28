@@ -1,0 +1,40 @@
+{
+ "group_id": "DK.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "DK/kbenhavn-copenhagen"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "DK/kbenhavn-copenhagen",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No unified Danish timetable or published summer rule found; DIT (a1) and the Grand Mosque (a2) are separate community publishers.",
+     "doubts": [
+      "No primary page with angles or a high-latitude rule found for any Copenhagen mosque.",
+      "Aggregators claim MWL 18/17 with middle-of-night or 48 deg nearest-latitude in summer; unverified and inconsistent."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

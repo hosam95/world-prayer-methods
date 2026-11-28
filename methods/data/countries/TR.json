@@ -1,0 +1,767 @@
+{
+ "iso2": "TR",
+ "country": "Türkiye",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 112,
+    "split_at_utc": "2026-10-12T17:57:56Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "TR",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Presidency of Religious Affairs (T.C. Diyanet İşleri Başkanlığı)",
+      "name_original": "T.C. Diyanet İşleri Başkanlığı",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "quote": "Ankara için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "The prayer times for Ankara are calculated daily by the Presidency of Religious Affairs according to astronomical calculations and fiqhi (jurisprudential) principles.",
+      "supports": {},
+      "retrieved_at": "2026-07-08"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://awqatsalah.diyanet.gov.tr/index.html",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Din İşleri Yüksek Kurulu)",
+      "quote": "Bu servis; Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulunca, İslam'ın kuralları çerçevesinde sınırları tayin edilen, Namaz Vakitlerinin Vakit Hesaplama Uzmanı ve Astronomlar tarafından ilim ve bilimin ışığında hesaplanan zamanları Dünya Müslümanlarının hizmetine sunmak amacıyla hazırlanmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "This service was prepared to offer to Muslims worldwide the times of the prayer hours, whose limits are defined within the framework of Islamic rules and calculated in the light of science by time-calculation experts and astronomers of the High Board of Religious Affairs of the Presidency of Religious Affairs.",
+      "supports": {},
+      "retrieved_at": "2026-07-08"
+     }
+    ],
+    "city_exceptions": [],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Diyanet İşleri Başkanlığı is the state religious authority of Türkiye and its own diyanet.gov.tr pages state it calculates and publishes the prayer times; the official timetable site covers all provinces and districts.",
+     "doubts": [
+      "The fetched timetable page was rendered for Ankara by default; nationwide coverage is implied by the 'Bölge Seçimi' (region selection) menu and third-party pages claiming all 81 provinces, but no explicit national-scope quote was captured.",
+      "AlAdhan's default of Diyanet (Fajr 18, Isha 17) matches, but parameters are out of scope for this record."
+     ],
+     "contested": false
+    }
+   }
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 592,
+     "split_at_utc": "2026-10-12T19:01:32Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": {
+       "fajr": 0,
+       "sunrise": -7,
+       "dhuhr": 5,
+       "asr": 4,
+       "maghrib": 7,
+       "isha": 0
+      },
+      "notes": "Diyanet's official temkin page (per 1982 Din İşleri Yüksek Kurulu decision, applied since 1983): 7 min temkin on sunrise (shown 7 min earlier) and sunset (Maghrib shown 7 min after sunset), 4 min for Asr, Dhuhr starts 5 min after zenith; no temkin for imsak/Isha. Official city pages corroborate: e.g. Diyadin 'Astronomik Güneş Doğuş 06:12' vs 'Güneş 06:05', 'Astronomik Güneş Batış 17:32' vs 'Akşam 17:39'. Fajr 18° / Isha 17° values are not stated on any page found on diyanet.gov.tr itself; they are stated by third parties describing the Diyanet method. Fazilet Takvimi (rival, non-official calendar) claims Diyanet lowered imsak from -19° to -18° in 1983 and objects to that. No Ramadan-specific change found."
+     },
+     "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+       "source_type": "primary",
+       "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+       "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+       "quote_language": "tr",
+       "quote_gloss_en": "Accordingly, a 7-minute precaution (temkin) is applied to sunrise/sunset: the last time for the morning prayer is set 7 minutes before sunrise, and the start of the Maghrib time is set 7 minutes after sunset.",
+       "supports": {
+        "offsets_min": {
+         "sunrise": -7,
+         "maghrib": 7
+        }
+       },
+       "retrieved_at": "2026-03-24"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+       "source_type": "primary",
+       "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+       "quote": "ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır.",
+       "quote_language": "tr",
+       "quote_gloss_en": "A 4-minute precaution is deemed sufficient for Asr; for Dhuhr, due to both precaution and the makruh time, the Dhuhr time is started 5 minutes after the sun is exactly at its zenith.",
+       "supports": {
+        "offsets_min": {
+         "asr": 4,
+         "dhuhr": 5
+        }
+       },
+       "retrieved_at": "2026-03-24"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+       "source_type": "primary",
+       "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+       "quote": "İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+       "quote_language": "tr",
+       "quote_gloss_en": "For the imsak and Isha times, no precaution (temkin) is applied at all.",
+       "supports": {
+        "offsets_min": {
+         "fajr": 0,
+         "isha": 0
+        }
+       },
+       "retrieved_at": "2026-03-24"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9186/diyadin-namaz-vakitleri",
+       "source_type": "primary",
+       "publisher": "T.C. Diyanet İşleri Başkanlığı - Namaz Vakitleri",
+       "quote": "Diyadin için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır.",
+       "quote_language": "tr",
+       "quote_gloss_en": "Prayer times for Diyadin are calculated daily and updated by the Presidency of Religious Affairs according to astronomical calculations and jurisprudential principles.",
+       "supports": {},
+       "retrieved_at": "2026-03-24"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.vakitci.com/",
+       "source_type": "secondary",
+       "publisher": "Vakitci.com (describes the Diyanet method)",
+       "quote": "T.C Diyanet İşleri Başkanlığı'na göre sabah namazı vaktinin girmesi için güneşin ufuğun 18 derece altında (-18&deg;) olması gerekir.",
+       "quote_language": "tr",
+       "quote_gloss_en": "According to the T.C. Presidency of Religious Affairs, the sun must be 18 degrees below the horizon (-18°) for the Fajr time to begin.",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-03-24"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.vakitci.com/",
+       "source_type": "secondary",
+       "publisher": "Vakitci.com (describes the Diyanet method)",
+       "quote": "T.C Diyanet İşleri Başkanlığı'na göre yatsı namazı vaktinin girmesi için güneşin ufuğun 17 derece altında (-17&deg;) olması gerekir.",
+       "quote_language": "tr",
+       "quote_gloss_en": "According to the T.C. Presidency of Religious Affairs, the sun must be 17 degrees below the horizon (-17°) for the Isha time to begin.",
+       "supports": {
+        "isha_angle": 17
+       },
+       "retrieved_at": "2026-03-24"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.vakitci.com/",
+       "source_type": "secondary",
+       "publisher": "Vakitci.com (describes the Diyanet method)",
+       "quote": "ülkemizde cismin gölge boyunun (fey-i zeval hariç) kendi boyuna ulaştığı zaman ikindi vakti başlamış kabul edilir.",
+       "quote_language": "tr",
+       "quote_gloss_en": "In our country, the Asr time is accepted to begin when an object's shadow (excluding the noon shadow) reaches its own length.",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-03-24"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://fazilettakvimi.com/sikca-sorulan-sorular/muhteva-ile-ilgili-sorular/",
+       "source_type": "secondary",
+       "publisher": "Fazilet Takvimi (rival non-official calendar, critical of Diyanet)",
+       "quote": "İmsak derecesi -19 dereceden -18 dereceye indirilmiş, imsak ve yatsı vakitlerinde temkin tamamen kaldırılmış, diğer vakitlerde (öğle, ikindi) temkin azaltılarak vakitler şöyle olmuştur:",
+       "quote_language": "tr",
+       "quote_gloss_en": "The imsak degree was lowered from -19 to -18, temkin was removed entirely for imsak and Isha, and temkin was reduced for the other times (Dhuhr, Asr); the times became as follows:",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-03-24"
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Offsets (sunrise -7, maghrib +7, dhuhr +5, asr +4, fajr/isha 0) are stated on Diyanet's own temkin page and corroborated by the official timetable pages showing 'astronomical' sunrise/sunset vs displayed times. The 18°/17° angles and standard Asr are consistent across multiple secondary sources describing the Diyanet method, but no primary Diyanet page stating the angles was found.",
+      "doubts": [
+       "No primary Diyanet source found that explicitly states the 18°/17° angles; values rest on third-party descriptions.",
+       "No high-latitude rule found (Turkey's max latitude ~41.3° makes this unlikely to be needed).",
+       "No Ramadan-specific change found.",
+       "Fazilet Takvimi disputes Diyanet's method, advocating -19° for imsak and retained temkin."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.diyanet.gov.tr/tr-TR/Kurumsal/Detay/2921/basin-aciklamasi",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı (official press release)",
+      "quote": "Başkanlık takvimlerinde yatsı vakti için güneşin 17º ufkun altına inişinin, imsak vakti için ise güneşin ufka 18º yaklaşması ölçüsünün esas kabul edildiği dikkate alındığında insan gözüne endeksli aletsel rasatlarla yapılan gözlem sonuçlarının Başkanlık takviminde verilen imsak vakti ile örtüştüğü",
+      "quote_language": "tr",
+      "quote_gloss_en": "Since in the Presidency's calendars the standard adopted is that the sun descends 17° below the horizon for the Isha time and approaches 18° below the horizon for the Imsak (Fajr) time, instrumental observation results have been seen to coincide with the Imsak time given in the Presidency's calendar",
+      "supports": {
+       "fajr_angle": 18,
+       "isha_angle": 17
+      },
+      "retrieved_at": "2026-06-01"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı (Vakit Hesaplama unit)",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Since only a difference depending on the settlement's position arises for Dhuhr and Asr times, a 4-minute temkin is deemed sufficient for Asr, while for Dhuhr the prayer time is started 5 minutes after the sun is exactly at zenith, both for temkin and because of the mekruh time.",
+      "supports": {
+       "offsets_min": {
+        "dhuhr": 5,
+        "asr": 4
+       }
+      },
+      "retrieved_at": "2026-06-01"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vaktime.com/blog/namaz-vakitleri-nasil-hesaplanir-astronomik-yontemler-hesaplama-metotlari-ve-tum-detaylar",
+      "source_type": "secondary",
+      "publisher": "VaktiMe.com (third-party blog)",
+      "quote": "Bu yöntemde imsak (sabah namazı) için güneşin ufuk altı açısı −18 derece, yatsı için −17 derece olarak kabul edilir. İkindi vakti Hanefi mezhebine göre hesaplanır; yani cismin gölgesi kendi boyunun iki katına ulaştığında ikindi vakti girer.",
+      "quote_language": "tr",
+      "quote_gloss_en": "In this method, the sun's angle below the horizon is taken as −18 degrees for Imsak (Fajr prayer) and −17 degrees for Isha. The Asr time is calculated according to the Hanafi school; i.e., the Asr time begins when an object's shadow reaches twice its height.",
+      "supports": {
+       "fajr_angle": 18,
+       "isha_angle": 17,
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-06-01"
+     }
+    ]
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "TR/ankara",
+     "place_name": "Ankara",
+     "rows": [
+      {
+       "date": "2027-01-01",
+       "fajr": "06:33",
+       "sunrise": "08:03",
+       "dhuhr": "12:57",
+       "asr": "15:20",
+       "maghrib": "17:40",
+       "isha": "19:05"
+      },
+      {
+       "date": "2027-01-11",
+       "fajr": "06:34",
+       "sunrise": "08:03",
+       "dhuhr": "13:01",
+       "asr": "15:28",
+       "maghrib": "17:50",
+       "isha": "19:13"
+      },
+      {
+       "date": "2027-01-21",
+       "fajr": "06:31",
+       "sunrise": "07:59",
+       "dhuhr": "13:05",
+       "asr": "15:38",
+       "maghrib": "18:01",
+       "isha": "19:23"
+      },
+      {
+       "date": "2027-01-31",
+       "fajr": "06:25",
+       "sunrise": "07:51",
+       "dhuhr": "13:07",
+       "asr": "15:48",
+       "maghrib": "18:12",
+       "isha": "19:33"
+      },
+      {
+       "date": "2027-02-10",
+       "fajr": "06:17",
+       "sunrise": "07:41",
+       "dhuhr": "13:08",
+       "asr": "15:58",
+       "maghrib": "18:24",
+       "isha": "19:44"
+      },
+      {
+       "date": "2027-02-20",
+       "fajr": "06:05",
+       "sunrise": "07:29",
+       "dhuhr": "13:07",
+       "asr": "16:07",
+       "maghrib": "18:36",
+       "isha": "19:54"
+      },
+      {
+       "date": "2027-03-02",
+       "fajr": "05:52",
+       "sunrise": "07:14",
+       "dhuhr": "13:06",
+       "asr": "16:14",
+       "maghrib": "18:47",
+       "isha": "20:05"
+      }
+     ],
+     "column_notes": "Columns: fajr=İmsak (Diyanet's only dawn column; marks start of Fajr), sunrise=Güneş, dhuhr=Öğle, asr=İkindi, maghrib=Akşam, isha=Yatsı.",
+     "notes": "Yearly table 'Ankara İçin Yıllık Namaz Vakti'; excerpt covers Jan to early Mar 2027."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "TR",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Presidency of Religious Affairs (T.C. Diyanet İşleri Başkanlığı)",
+    "name_original": "T.C. Diyanet İşleri Başkanlığı",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -7,
+      "dhuhr": 5,
+      "asr": 4,
+      "maghrib": 7,
+      "isha": 0
+     },
+     "notes": "Diyanet's official temkin page (per 1982 Din İşleri Yüksek Kurulu decision, applied since 1983): 7 min temkin on sunrise (shown 7 min earlier) and sunset (Maghrib shown 7 min after sunset), 4 min for Asr, Dhuhr starts 5 min after zenith; no temkin for imsak/Isha. Official city pages corroborate: e.g. Diyadin 'Astronomik Güneş Doğuş 06:12' vs 'Güneş 06:05', 'Astronomik Güneş Batış 17:32' vs 'Akşam 17:39'. Fajr 18° / Isha 17° values are not stated on any page found on diyanet.gov.tr itself; they are stated by third parties describing the Diyanet method. Fazilet Takvimi (rival, non-official calendar) claims Diyanet lowered imsak from -19° to -18° in 1983 and objects to that. No Ramadan-specific change found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı",
+    "quote": "Ankara için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "The prayer times for Ankara are calculated daily by the Presidency of Religious Affairs according to astronomical calculations and fiqhi (jurisprudential) principles.",
+    "supports": {},
+    "retrieved_at": "2026-07-08"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://awqatsalah.diyanet.gov.tr/index.html",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı (Din İşleri Yüksek Kurulu)",
+    "quote": "Bu servis; Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulunca, İslam'ın kuralları çerçevesinde sınırları tayin edilen, Namaz Vakitlerinin Vakit Hesaplama Uzmanı ve Astronomlar tarafından ilim ve bilimin ışığında hesaplanan zamanları Dünya Müslümanlarının hizmetine sunmak amacıyla hazırlanmıştır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "This service was prepared to offer to Muslims worldwide the times of the prayer hours, whose limits are defined within the framework of Islamic rules and calculated in the light of science by time-calculation experts and astronomers of the High Board of Religious Affairs of the Presidency of Religious Affairs.",
+    "supports": {},
+    "retrieved_at": "2026-07-08"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+    "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+    "quote_language": "tr",
+    "quote_gloss_en": "Accordingly, a 7-minute precaution (temkin) is applied to sunrise/sunset: the last time for the morning prayer is set 7 minutes before sunrise, and the start of the Maghrib time is set 7 minutes after sunset.",
+    "supports": {
+     "offsets_min": {
+      "sunrise": -7,
+      "maghrib": 7
+     }
+    },
+    "retrieved_at": "2026-03-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+    "quote": "ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "A 4-minute precaution is deemed sufficient for Asr; for Dhuhr, due to both precaution and the makruh time, the Dhuhr time is started 5 minutes after the sun is exactly at its zenith.",
+    "supports": {
+     "offsets_min": {
+      "asr": 4,
+      "dhuhr": 5
+     }
+    },
+    "retrieved_at": "2026-03-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+    "quote": "İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+    "quote_language": "tr",
+    "quote_gloss_en": "For the imsak and Isha times, no precaution (temkin) is applied at all.",
+    "supports": {
+     "offsets_min": {
+      "fajr": 0,
+      "isha": 0
+     }
+    },
+    "retrieved_at": "2026-03-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9186/diyadin-namaz-vakitleri",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı - Namaz Vakitleri",
+    "quote": "Diyadin için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "Prayer times for Diyadin are calculated daily and updated by the Presidency of Religious Affairs according to astronomical calculations and jurisprudential principles.",
+    "supports": {},
+    "retrieved_at": "2026-03-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.vakitci.com/",
+    "source_type": "secondary",
+    "publisher": "Vakitci.com (describes the Diyanet method)",
+    "quote": "T.C Diyanet İşleri Başkanlığı'na göre sabah namazı vaktinin girmesi için güneşin ufuğun 18 derece altında (-18&deg;) olması gerekir.",
+    "quote_language": "tr",
+    "quote_gloss_en": "According to the T.C. Presidency of Religious Affairs, the sun must be 18 degrees below the horizon (-18°) for the Fajr time to begin.",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-03-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.vakitci.com/",
+    "source_type": "secondary",
+    "publisher": "Vakitci.com (describes the Diyanet method)",
+    "quote": "T.C Diyanet İşleri Başkanlığı'na göre yatsı namazı vaktinin girmesi için güneşin ufuğun 17 derece altında (-17&deg;) olması gerekir.",
+    "quote_language": "tr",
+    "quote_gloss_en": "According to the T.C. Presidency of Religious Affairs, the sun must be 17 degrees below the horizon (-17°) for the Isha time to begin.",
+    "supports": {
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-03-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.vakitci.com/",
+    "source_type": "secondary",
+    "publisher": "Vakitci.com (describes the Diyanet method)",
+    "quote": "ülkemizde cismin gölge boyunun (fey-i zeval hariç) kendi boyuna ulaştığı zaman ikindi vakti başlamış kabul edilir.",
+    "quote_language": "tr",
+    "quote_gloss_en": "In our country, the Asr time is accepted to begin when an object's shadow (excluding the noon shadow) reaches its own length.",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-03-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://fazilettakvimi.com/sikca-sorulan-sorular/muhteva-ile-ilgili-sorular/",
+    "source_type": "secondary",
+    "publisher": "Fazilet Takvimi (rival non-official calendar, critical of Diyanet)",
+    "quote": "İmsak derecesi -19 dereceden -18 dereceye indirilmiş, imsak ve yatsı vakitlerinde temkin tamamen kaldırılmış, diğer vakitlerde (öğle, ikindi) temkin azaltılarak vakitler şöyle olmuştur:",
+    "quote_language": "tr",
+    "quote_gloss_en": "The imsak degree was lowered from -19 to -18, temkin was removed entirely for imsak and Isha, and temkin was reduced for the other times (Dhuhr, Asr); the times became as follows:",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-03-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.diyanet.gov.tr/tr-TR/Kurumsal/Detay/2921/basin-aciklamasi",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı (official press release)",
+    "quote": "Başkanlık takvimlerinde yatsı vakti için güneşin 17º ufkun altına inişinin, imsak vakti için ise güneşin ufka 18º yaklaşması ölçüsünün esas kabul edildiği dikkate alındığında insan gözüne endeksli aletsel rasatlarla yapılan gözlem sonuçlarının Başkanlık takviminde verilen imsak vakti ile örtüştüğü",
+    "quote_language": "tr",
+    "quote_gloss_en": "Since in the Presidency's calendars the standard adopted is that the sun descends 17° below the horizon for the Isha time and approaches 18° below the horizon for the Imsak (Fajr) time, instrumental observation results have been seen to coincide with the Imsak time given in the Presidency's calendar",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-06-01",
+    "from_earlier_run": true
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı (Vakit Hesaplama unit)",
+    "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "Since only a difference depending on the settlement's position arises for Dhuhr and Asr times, a 4-minute temkin is deemed sufficient for Asr, while for Dhuhr the prayer time is started 5 minutes after the sun is exactly at zenith, both for temkin and because of the mekruh time.",
+    "supports": {
+     "offsets_min": {
+      "dhuhr": 5,
+      "asr": 4
+     }
+    },
+    "retrieved_at": "2026-06-01",
+    "from_earlier_run": true
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://vaktime.com/blog/namaz-vakitleri-nasil-hesaplanir-astronomik-yontemler-hesaplama-metotlari-ve-tum-detaylar",
+    "source_type": "secondary",
+    "publisher": "VaktiMe.com (third-party blog)",
+    "quote": "Bu yöntemde imsak (sabah namazı) için güneşin ufuk altı açısı −18 derece, yatsı için −17 derece olarak kabul edilir. İkindi vakti Hanefi mezhebine göre hesaplanır; yani cismin gölgesi kendi boyunun iki katına ulaştığında ikindi vakti girer.",
+    "quote_language": "tr",
+    "quote_gloss_en": "In this method, the sun's angle below the horizon is taken as −18 degrees for Imsak (Fajr prayer) and −17 degrees for Isha. The Asr time is calculated according to the Hanafi school; i.e., the Asr time begins when an object's shadow reaches twice its height.",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-06-01",
+    "from_earlier_run": true
+   }
+  ],
+  "city_exceptions": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: Diyanet İşleri Başkanlığı is the state religious authority of Türkiye and its own diyanet.gov.tr pages state it calculates and publishes the prayer times; the official timetable site covers all provinces and districts. | a1: Offsets (sunrise -7, maghrib +7, dhuhr +5, asr +4, fajr/isha 0) are stated on Diyanet's own temkin page and corroborated by the official timetable pages showing 'astronomical' sunrise/sunset vs displayed times. The 18°/17° angles and standard Asr are consistent across multiple secondary sources describing the Diyanet method, but no primary Diyanet page stating the angles was found.",
+   "doubts": [
+    "The fetched timetable page was rendered for Ankara by default; nationwide coverage is implied by the 'Bölge Seçimi' (region selection) menu and third-party pages claiming all 81 provinces, but no explicit national-scope quote was captured.",
+    "AlAdhan's default of Diyanet (Fajr 18, Isha 17) matches, but parameters are out of scope for this record.",
+    "No primary Diyanet source found that explicitly states the 18°/17° angles; values rest on third-party descriptions.",
+    "No high-latitude rule found (Turkey's max latitude ~41.3° makes this unlikely to be needed).",
+    "No Ramadan-specific change found.",
+    "Fazilet Takvimi disputes Diyanet's method, advocating -19° for imsak and retained temkin."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: No primary Diyanet source found that explicitly states the 18°/17° angles; values rest on third-party descriptions.",
+    "a1: No high-latitude rule found (Turkey's max latitude ~41.3° makes this unlikely to be needed).",
+    "a1: No Ramadan-specific change found.",
+    "a1: Fazilet Takvimi disputes Diyanet's method, advocating -19° for imsak and retained temkin."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "country_tier": "T1",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T1",
+    "reasons": [
+     "official timetable reproduced"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 11,
+   "rejected": 2
+  },
+  "claims": [
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqatsalah.diyanet.gov.tr/index.html",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9186/diyadin-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.vakitci.com/",
+    "domain": "vakitci.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.vakitci.com/",
+    "domain": "vakitci.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.vakitci.com/",
+    "domain": "vakitci.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://fazilettakvimi.com/sikca-sorulan-sorular/muhteva-ile-ilgili-sorular/",
+    "domain": "fazilettakvimi.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.diyanet.gov.tr/tr-TR/Kurumsal/Detay/2921/basin-aciklamasi",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vaktime.com/blog/namaz-vakitleri-nasil-hesaplanir-astronomik-yontemler-hesaplama-metotlari-ve-tum-detaylar",
+    "domain": "vaktime.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_strong",
+  "certainty": "high",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: No primary Diyanet source found that explicitly states the 18°/17° angles; values rest on third-party descriptions.; a1: No high-latitude rule found (Turkey's max latitude ~41.3° makes this unlikely to be needed).; a1: No Ramadan-specific change found.; a1: Fazilet Takvimi disputes Diyanet's method, advocating -19° for imsak and retained temkin.)"
+  ]
+ }
+}

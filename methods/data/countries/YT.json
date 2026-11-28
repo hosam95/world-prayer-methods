@@ -1,0 +1,419 @@
+{
+ "iso2": "YT",
+ "country": "Mayotte",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 466,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "YT",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "French Council of the Muslim Faith (Conseil français du culte musulman, CFCM)",
+      "name_original": "Conseil français du culte musulman (CFCM)",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [
+       "YT/mamoudzou",
+       "YT/dzaoudzi",
+       "YT/sada"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Union of Mosques of France (Union des Mosquées de France)",
+      "name_original": "Union des Mosquées de France",
+      "type": "community_org",
+      "scope": "national",
+      "regions": [],
+      "cities": [
+       "YT/mamoudzou",
+       "YT/dzaoudzi",
+       "YT/sada"
+      ],
+      "community": null,
+      "official_timetable_url": "https://umfrance.fr/horaire-des-prieres/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://cfcm-officiel.fr/une-nouvelle-derogation-accordee-pour-la-priere-du-matin-a-compter-du-22-mai-2021/",
+      "source_type": "primary",
+      "publisher": "CFCM",
+      "quote": "Le Conseil français du culte musulman est une association française régie par la loi de 1901 qui a vocation à représenter le culte musulman en France auprès des instances étatiques pour les questions relatives à la pratique religieuse.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The French Council of the Muslim Faith is a French association governed by the 1901 law whose purpose is to represent the Muslim cult in France before state bodies for questions relating to religious practice.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://cfcm-officiel.fr/une-nouvelle-derogation-accordee-pour-la-priere-du-matin-a-compter-du-22-mai-2021/",
+      "source_type": "primary",
+      "publisher": "CFCM",
+      "quote": "Le CFCM informe les mosquées de France que cette dérogation a été accordée à nouveau dans les mêmes conditions à compter du samedi 22 mai 2021 et jusqu'à nouvel ordre.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The CFCM informs the mosques of France that this exemption was granted again under the same conditions from Saturday 22 May 2021 until further notice.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://umfrance.fr/horaire-des-prieres/",
+      "source_type": "primary",
+      "publisher": "Union des Mosquées de France",
+      "quote": "Retrouvez ici les horaires de prière quotidiens et, pendant le mois béni, les horaires de jeûne du ramadan, calculés à partir des angles astronomiques 18° et 15°. Chaque page de ce service affiche les horaires précis d'une commune de France métropolitaine ou d'outre-mer, mis à jour automatiquement",
+      "quote_language": "fr",
+      "quote_gloss_en": "Find here the daily prayer times and, during the blessed month, the Ramadan fasting times, calculated from the astronomical angles 18° and 15°. Each page of this service displays the precise times for a commune of metropolitan France or of the overseas territories, updated automatically.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "YT",
+      "source_url": "https://heure-priere.fr/horaire-priere-mayotte-97600-fr",
+      "quote": "Ces horaires sont calculés selon la méthode Mosquée de Paris (angles 15 ° / 13 °) et sont actualisés quotidiennement.\"Coordonnées utilisées : 45.07217, -12.75678",
+      "quote_language": "fr",
+      "why": "A popular French prayer-times site uses the Mosque of Paris method (15°/13°) for Mayotte — unlike AlAdhan's Umm Al-Qura default — and lists a wrong latitude (45.07 instead of about -12.77), a data error worth flagging."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Mayotte is a French overseas department; the CFCM is the recognised national body representing the Muslim cult in France (primary source quotes), but I found no evidence of a single official Mayotte-specific timetable — times are published by several community organisations and websites, with differing methods.",
+     "doubts": [
+      "Could not verify whether a departmental council (CDCM Mayotte) exists and publishes a local timetable",
+      "Could not confirm which body, if any, issues an 'official' prayer timetable specific to Mayotte",
+      "The umfrance.fr page is JavaScript-rendered; the quote was taken from the search snippet of that exact URL and may not appear in a plain-text download",
+      "Local mosque associations (e.g. Grande Mosquée de Mamoudzou) may be the de facto publishers of local times, but no primary page was found"
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No CFCM publication of a prayer-time method or timetable (for France or Mayotte) was found; the CFCM is visible for Ramadan/Eid date announcements and a 2021 curfew recommendation on Fajr, not for calculation parameters. Third-party Mayotte pages default to MWL, which is not CFCM evidence."
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No CFCM source states any prayer-time parameter or publishes a timetable for Mayotte.",
+      "doubts": [
+       "CFCM does not appear to publish prayer-time calculations at all; it may not be the right authority for Mayotte.",
+       "Mayotte has its own local Islamic institutions (e.g. the cadial office / Grand Cadi), which may issue the timetable actually used; not checked.",
+       "Fajr, Isha, Asr school and offsets unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The UMF 'Horaire des prières' page does not compute times itself: it embeds an iframe of https://www.al-kanz.org/horaire-de-priere/ (a private French site; search snippets say it offers 18° and 15° angles and refuses 12°). al-kanz.org returns HTTP 403 to plain fetches, so its method text could not be quoted. Nothing Mayotte-specific on the UMF page."
+     },
+     "official_timetable_url": "https://umfrance.fr/horaire-des-prieres/",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://umfrance.fr/horaire-des-prieres/",
+       "source_type": "primary",
+       "publisher": "Union des Mosquées de France (UMF)",
+       "quote": "L'heure de priere aujourd'hui en France",
+       "quote_language": "fr",
+       "quote_gloss_en": "Today's prayer time in France (page heading; the times are an embedded al-kanz.org widget).",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "UMF only embeds a third-party (al-kanz.org) prayer-time widget and states no parameters of its own.",
+      "doubts": [
+       "UMF's times come from al-kanz.org, whose angle choice (18° or 15°) could not be verified because the site blocks plain HTTP fetches.",
+       "No evidence that UMF's widget is used in Mayotte; local Mayotte institutions may set the times.",
+       "Fajr, Isha, Asr school and offsets unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "YT",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "French Council of the Muslim Faith (Conseil français du culte musulman, CFCM)",
+    "name_original": "Conseil français du culte musulman (CFCM)",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [
+     "YT/mamoudzou",
+     "YT/dzaoudzi",
+     "YT/sada"
+    ],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No CFCM publication of a prayer-time method or timetable (for France or Mayotte) was found; the CFCM is visible for Ramadan/Eid date announcements and a 2021 curfew recommendation on Fajr, not for calculation parameters. Third-party Mayotte pages default to MWL, which is not CFCM evidence."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Union of Mosques of France (Union des Mosquées de France)",
+    "name_original": "Union des Mosquées de France",
+    "type": "community_org",
+    "scope": "national",
+    "regions": [],
+    "cities": [
+     "YT/mamoudzou",
+     "YT/dzaoudzi",
+     "YT/sada"
+    ],
+    "community": null,
+    "official_timetable_url": "https://umfrance.fr/horaire-des-prieres/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The UMF 'Horaire des prières' page does not compute times itself: it embeds an iframe of https://www.al-kanz.org/horaire-de-priere/ (a private French site; search snippets say it offers 18° and 15° angles and refuses 12°). al-kanz.org returns HTTP 403 to plain fetches, so its method text could not be quoted. Nothing Mayotte-specific on the UMF page."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://cfcm-officiel.fr/une-nouvelle-derogation-accordee-pour-la-priere-du-matin-a-compter-du-22-mai-2021/",
+    "source_type": "primary",
+    "publisher": "CFCM",
+    "quote": "Le Conseil français du culte musulman est une association française régie par la loi de 1901 qui a vocation à représenter le culte musulman en France auprès des instances étatiques pour les questions relatives à la pratique religieuse.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The French Council of the Muslim Faith is a French association governed by the 1901 law whose purpose is to represent the Muslim cult in France before state bodies for questions relating to religious practice.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://cfcm-officiel.fr/une-nouvelle-derogation-accordee-pour-la-priere-du-matin-a-compter-du-22-mai-2021/",
+    "source_type": "primary",
+    "publisher": "CFCM",
+    "quote": "Le CFCM informe les mosquées de France que cette dérogation a été accordée à nouveau dans les mêmes conditions à compter du samedi 22 mai 2021 et jusqu'à nouvel ordre.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The CFCM informs the mosques of France that this exemption was granted again under the same conditions from Saturday 22 May 2021 until further notice.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://umfrance.fr/horaire-des-prieres/",
+    "source_type": "primary",
+    "publisher": "Union des Mosquées de France",
+    "quote": "Retrouvez ici les horaires de prière quotidiens et, pendant le mois béni, les horaires de jeûne du ramadan, calculés à partir des angles astronomiques 18° et 15°. Chaque page de ce service affiche les horaires précis d'une commune de France métropolitaine ou d'outre-mer, mis à jour automatiquement",
+    "quote_language": "fr",
+    "quote_gloss_en": "Find here the daily prayer times and, during the blessed month, the Ramadan fasting times, calculated from the astronomical angles 18° and 15°. Each page of this service displays the precise times for a commune of metropolitan France or of the overseas territories, updated automatically.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://umfrance.fr/horaire-des-prieres/",
+    "source_type": "primary",
+    "publisher": "Union des Mosquées de France (UMF)",
+    "quote": "L'heure de priere aujourd'hui en France",
+    "quote_language": "fr",
+    "quote_gloss_en": "Today's prayer time in France (page heading; the times are an embedded al-kanz.org widget).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "YT",
+    "source_url": "https://heure-priere.fr/horaire-priere-mayotte-97600-fr",
+    "quote": "Ces horaires sont calculés selon la méthode Mosquée de Paris (angles 15 ° / 13 °) et sont actualisés quotidiennement.\"Coordonnées utilisées : 45.07217, -12.75678",
+    "quote_language": "fr",
+    "why": "A popular French prayer-times site uses the Mosque of Paris method (15°/13°) for Mayotte — unlike AlAdhan's Umm Al-Qura default — and lists a wrong latitude (45.07 instead of about -12.77), a data error worth flagging."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Mayotte is a French overseas department; the CFCM is the recognised national body representing the Muslim cult in France (primary source quotes), but I found no evidence of a single official Mayotte-specific timetable — times are published by several community organisations and websites, with differing methods. | a1: No CFCM source states any prayer-time parameter or publishes a timetable for Mayotte. | a2: UMF only embeds a third-party (al-kanz.org) prayer-time widget and states no parameters of its own.",
+   "doubts": [
+    "Could not verify whether a departmental council (CDCM Mayotte) exists and publishes a local timetable",
+    "Could not confirm which body, if any, issues an 'official' prayer timetable specific to Mayotte",
+    "The umfrance.fr page is JavaScript-rendered; the quote was taken from the search snippet of that exact URL and may not appear in a plain-text download",
+    "Local mosque associations (e.g. Grande Mosquée de Mamoudzou) may be the de facto publishers of local times, but no primary page was found",
+    "CFCM does not appear to publish prayer-time calculations at all; it may not be the right authority for Mayotte.",
+    "Mayotte has its own local Islamic institutions (e.g. the cadial office / Grand Cadi), which may issue the timetable actually used; not checked.",
+    "Fajr, Isha, Asr school and offsets unknown.",
+    "UMF's times come from al-kanz.org, whose angle choice (18° or 15°) could not be verified because the site blocks plain HTTP fetches.",
+    "No evidence that UMF's widget is used in Mayotte; local Mayotte institutions may set the times.",
+    "Fajr, Isha, Asr school and offsets unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Could not verify whether a departmental council (CDCM Mayotte) exists and publishes a local timetable",
+    "authorities: Could not confirm which body, if any, issues an 'official' prayer timetable specific to Mayotte",
+    "authorities: The umfrance.fr page is JavaScript-rendered; the quote was taken from the search snippet of that exact URL and may not appear in a plain-text download",
+    "authorities: Local mosque associations (e.g. Grande Mosquée de Mamoudzou) may be the de facto publishers of local times, but no primary page was found"
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:25Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1, a2)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://cfcm-officiel.fr/une-nouvelle-derogation-accordee-pour-la-priere-du-matin-a-compter-du-22-mai-2021/",
+    "domain": "cfcm-officiel.fr",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cfcm-officiel.fr/une-nouvelle-derogation-accordee-pour-la-priere-du-matin-a-compter-du-22-mai-2021/",
+    "domain": "cfcm-officiel.fr",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://umfrance.fr/horaire-des-prieres/",
+    "domain": "umfrance.fr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://umfrance.fr/horaire-des-prieres/",
+    "domain": "umfrance.fr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Could not verify whether a departmental council (CDCM Mayotte) exists and publishes a local timetable; authorities: Could not confirm which body, if any, issues an 'official' prayer timetable specific to Mayotte; authorities: The umfrance.fr page is JavaScript-rendered; the quote was taken from the search snippet of that exact URL and may not appear in a plain-text download; authoriti)"
+  ]
+ }
+}

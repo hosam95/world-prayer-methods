@@ -1,0 +1,149 @@
+{
+ "city_id": "CI/abidjan",
+ "city": "Abidjan",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "CI.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CI/abidjan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+    "source_type": "secondary",
+    "publisher": "Abidjan.net (Nord-Sud, 2010)",
+    "quote": "Ces informations figurent sur un calendrier distribué depuis le début du ramadan par le Conseil supérieur des imams(Cosim). Il comporte toutes les heures de l’entame et de l’arrêt du jeûne sur une durée de 30 jours, soit du 11 août au 09 septembre.",
+    "quote_language": "fr",
+    "quote_gloss_en": "This information is on a calendar distributed since the start of Ramadan by the Higher Council of Imams (COSIM). It gives all the start and end times of the fast over 30 days, from 11 August to 9 September.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+    "source_type": "secondary",
+    "publisher": "Abidjan.net (Nord-Sud, 2010)",
+    "quote": "Ce jeudi 19 août, les musulmans d’Abidjan ont débuté le jeûne exactement à 04 h 57 mn. Ils ont célébré la prière de l’aube (soubh) à 05h12, et vont rompre le jeûne à 18h27.",
+    "quote_language": "fr",
+    "quote_gloss_en": "This Thursday 19 August, Abidjan's Muslims began the fast at 04:57, prayed the dawn prayer (subh) at 05:12, and will break the fast at 18:27.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+    "source_type": "secondary",
+    "publisher": "Abidjan.net (Nord-Sud, 2010)",
+    "quote": "Les heures et minutes contenues dans le programme proviennent du site « prayer.al-islam.com » appartenant au ministère saoudien des affaires islamiques.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The hours and minutes in the programme come from the site prayer.al-islam.com belonging to the Saudi Ministry of Islamic Affairs.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+    "source_type": "secondary",
+    "publisher": "Abidjan.net (Nord-Sud, 2010)",
+    "quote": "Il se poursuit même en dehors de ce mois et permet au Cosim d’informer les différentes mosquées sur les variations des heures de prières.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The work continues outside that month too and lets COSIM inform the mosques of changes in prayer times.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Abidjan is the reference city of COSIM's national calendar.",
+   "doubts": [
+    "Source is a 2010 press article; no current COSIM timetable or parameter statement was found online.",
+    "COSIM bases times on the Saudi ministry site prayer.al-islam.com (method not stated) plus per-town shifts from Abidjan; Fajr/Isha angles are unknown.",
+    "COSIM acts jointly with CODISS on Ramadan dates (2026 press); whether CODISS publishes separate prayer times was not checked."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "Higher Council of Imams of Côte d'Ivoire (COSIM)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "2010 report: COSIM's times are taken from the Saudi Ministry of Islamic Affairs site prayer.al-islam.com and adjusted per town by a navy specialist; interior towns get fixed minute offsets from Abidjan (e.g. +2, +6, +8, up to +18 min). Derived check (my calculation, not evidence): on 2010-08-19 in Abidjan the 04:57 fast start is about 18.8 deg below the horizon, the 05:12 dawn prayer about 15.2 deg, and 18:27 matches sunset."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+    "domain": "abidjan.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+    "domain": "abidjan.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+    "domain": "abidjan.net",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+    "domain": "abidjan.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

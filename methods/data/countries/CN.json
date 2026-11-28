@@ -1,0 +1,238 @@
+{
+ "iso2": "CN",
+ "country": "China",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "CN",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "China Islamic Association",
+      "name_original": "中国伊斯兰教协会",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Muslims of all ethnic groups in China (Hui, Uyghur and others)",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+      "source_type": "primary",
+      "publisher": "China Islamic Association",
+      "quote": "中国伊斯兰教协会，英文名称为“China Islamic Association”，简称为中国伊协，它是中国各民族穆斯林的爱国宗教团体和伊斯兰教教务组织。",
+      "quote_language": "zh",
+      "quote_gloss_en": "The China Islamic Association is the patriotic religious organisation and Islamic religious-affairs body of Muslims of all ethnic groups in China.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The China Islamic Association is the national Muslim body, but no prayer timetable or calculation method published by it, or by any regional Hui/Uyghur association or mosque, was found.",
+     "doubts": [
+      "No page of chinaislam.net.cn (incl. its Islamic calendar page /web/calendar/list.shtml) shows prayer times or a method.",
+      "Regional bodies (e.g. Xinjiang, Ningxia, Gansu Islamic associations) and large mosques may publish their own timetables; none found, so regional variation is unknown, not ruled out.",
+      "Xinjiang cities (Urumqi, Kashgar, Yingxia) officially use Beijing time while many Uyghurs use local Urumqi time; which clock local timetables use is unknown.",
+      "Highest major-city latitude 47.3 (Qiqihar, Hegang): any high-latitude rule is unknown."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://ihadis.com/en/countries/china",
+       "source_type": "secondary",
+       "publisher": "iHadis (prayer-time website)",
+       "quote": "The Islamic Prayer Times for China are calculated based on Beijing , using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in the region.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No parameters published by the China Islamic Association were found; only a secondary template sentence asserting the Karachi method.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school, high-latitude rule and offsets of the CIA are unknown.",
+       "The iHadis Karachi sentence is template text repeated identically for every country page (China, Japan, Philippines, Myanmar, Viet Nam); it is not evidence of local practice.",
+       "Hui Muslims are mostly Hanafi, which suggests (does not prove) Hanafi Asr in local timetables."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "CN",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "China Islamic Association",
+    "name_original": "中国伊斯兰教协会",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Muslims of all ethnic groups in China (Hui, Uyghur and others)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+    "source_type": "primary",
+    "publisher": "China Islamic Association",
+    "quote": "中国伊斯兰教协会，英文名称为“China Islamic Association”，简称为中国伊协，它是中国各民族穆斯林的爱国宗教团体和伊斯兰教教务组织。",
+    "quote_language": "zh",
+    "quote_gloss_en": "The China Islamic Association is the patriotic religious organisation and Islamic religious-affairs body of Muslims of all ethnic groups in China.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://ihadis.com/en/countries/china",
+    "source_type": "secondary",
+    "publisher": "iHadis (prayer-time website)",
+    "quote": "The Islamic Prayer Times for China are calculated based on Beijing , using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in the region.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The China Islamic Association is the national Muslim body, but no prayer timetable or calculation method published by it, or by any regional Hui/Uyghur association or mosque, was found. | a1: No parameters published by the China Islamic Association were found; only a secondary template sentence asserting the Karachi method.",
+   "doubts": [
+    "No page of chinaislam.net.cn (incl. its Islamic calendar page /web/calendar/list.shtml) shows prayer times or a method.",
+    "Regional bodies (e.g. Xinjiang, Ningxia, Gansu Islamic associations) and large mosques may publish their own timetables; none found, so regional variation is unknown, not ruled out.",
+    "Xinjiang cities (Urumqi, Kashgar, Yingxia) officially use Beijing time while many Uyghurs use local Urumqi time; which clock local timetables use is unknown.",
+    "Highest major-city latitude 47.3 (Qiqihar, Hegang): any high-latitude rule is unknown.",
+    "Fajr/Isha angles, Asr school, high-latitude rule and offsets of the CIA are unknown.",
+    "The iHadis Karachi sentence is template text repeated identically for every country page (China, Japan, Philippines, Myanmar, Viet Nam); it is not evidence of local practice.",
+    "Hui Muslims are mostly Hanafi, which suggests (does not prove) Hanafi Asr in local timetables."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No page of chinaislam.net.cn (incl. its Islamic calendar page /web/calendar/list.shtml) shows prayer times or a method.",
+    "authorities: Regional bodies (e.g. Xinjiang, Ningxia, Gansu Islamic associations) and large mosques may publish their own timetables; none found, so regional variation is unknown, not ruled out.",
+    "authorities: Xinjiang cities (Urumqi, Kashgar, Yingxia) officially use Beijing time while many Uyghurs use local Urumqi time; which clock local timetables use is unknown.",
+    "authorities: Highest major-city latitude 47.3 (Qiqihar, Hegang): any high-latitude rule is unknown."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:14Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+    "domain": "chinaislam.net.cn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://ihadis.com/en/countries/china",
+    "domain": "ihadis.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No page of chinaislam.net.cn (incl. its Islamic calendar page /web/calendar/list.shtml) shows prayer times or a method.; authorities: Regional bodies (e.g. Xinjiang, Ningxia, Gansu Islamic associations) and large mosques may publish their own timetables; none found, so regional variation is unknown, not ruled out.; authorities: Xinjiang cities (Urumqi, Kashgar, Yingxia) officially use)"
+  ]
+ }
+}

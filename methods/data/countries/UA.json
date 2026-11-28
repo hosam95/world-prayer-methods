@@ -1,0 +1,344 @@
+{
+ "iso2": "UA",
+ "country": "Ukraine",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "UA",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Spiritual Administration of Muslims of Ukraine (DUMU, Mufti Akhmed Tamim)",
+      "name_original": "Духовне управління мусульман України",
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv"
+     },
+     {
+      "id": "a2",
+      "name": "Spiritual Administration of Muslims of Ukraine 'Umma'",
+      "name_original": "Духовне управління мусульман України «УММА»",
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "Календар Намазів 2026р/1447-1448г для міст України",
+      "quote_language": "uk",
+      "quote_gloss_en": "Prayer calendar 2026 / 1447-1448 AH for the cities of Ukraine.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
+      "quote_language": "uk",
+      "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://umma.in.ua/ua/calendar",
+      "source_type": "primary",
+      "publisher": "DUMU Umma",
+      "quote": "Духовне управління мусульман України «УММА»",
+      "quote_language": "uk",
+      "quote_gloss_en": "Spiritual Administration of Muslims of Ukraine 'UMMA' (separate muftiate; its calendar page is a Hijri calendar, no prayer times seen).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [
+     {
+      "city_id": "UA/donetsk",
+      "reason": "Not in DUMU's branch city list (occupied territory); no Ukrainian timetable found."
+     }
+    ],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No state authority; several muftiates exist. DUMU (islam.ua) publishes city prayer calendars; no prayer timetable was found for DUMU Umma.",
+     "doubts": [
+      "Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.",
+      "DUMU calendars are PDFs; method unknown."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "DUMU publishes per-city PDF calendars but no method text was found on the page.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school unknown; the PDF calendars may state them but the checker cannot read PDFs."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No prayer timetable or parameters found for DUMU Umma.",
+      "doubts": [
+       "All parameters unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "UA",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Spiritual Administration of Muslims of Ukraine (DUMU, Mufti Akhmed Tamim)",
+    "name_original": "Духовне управління мусульман України",
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Spiritual Administration of Muslims of Ukraine 'Umma'",
+    "name_original": "Духовне управління мусульман України «УММА»",
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "Календар Намазів 2026р/1447-1448г для міст України",
+    "quote_language": "uk",
+    "quote_gloss_en": "Prayer calendar 2026 / 1447-1448 AH for the cities of Ukraine.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
+    "quote_language": "uk",
+    "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://umma.in.ua/ua/calendar",
+    "source_type": "primary",
+    "publisher": "DUMU Umma",
+    "quote": "Духовне управління мусульман України «УММА»",
+    "quote_language": "uk",
+    "quote_gloss_en": "Spiritual Administration of Muslims of Ukraine 'UMMA' (separate muftiate; its calendar page is a Hijri calendar, no prayer times seen).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [
+   {
+    "city_id": "UA/donetsk",
+    "reason": "Not in DUMU's branch city list (occupied territory); no Ukrainian timetable found."
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No state authority; several muftiates exist. DUMU (islam.ua) publishes city prayer calendars; no prayer timetable was found for DUMU Umma. | a1: DUMU publishes per-city PDF calendars but no method text was found on the page. | a2: No prayer timetable or parameters found for DUMU Umma.",
+   "doubts": [
+    "Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.",
+    "DUMU calendars are PDFs; method unknown.",
+    "Fajr/Isha angles, Asr school unknown; the PDF calendars may state them but the checker cannot read PDFs.",
+    "All parameters unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.",
+    "authorities: DUMU calendars are PDFs; method unknown."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://umma.in.ua/ua/calendar",
+    "domain": "in.ua",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.; authorities: DUMU calendars are PDFs; method unknown.)"
+  ]
+ }
+}

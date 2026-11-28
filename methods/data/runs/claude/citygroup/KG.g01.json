@@ -1,0 +1,268 @@
+{
+ "cities": [
+  {
+   "city_id": "KG/bishkek",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/1/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":1,\"title\":\"Бишкек\",\"region\":{\"id\":3,\"title\":\"Чоң шаарлар\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "DUMK (a1) publishes its own daily times for Bishkek; no regional authority, other time zone or community split found.",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "KG/kara-balta",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/25/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":25,\"title\":\"Кара-Балта\",\"region\":{\"id\":1,\"title\":\"Чуйская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "DUMK (a1) publishes its own daily times for Kara-Balta (Chui region).",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "KG/ak-bulun",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/120/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":120,\"title\":\"Ак-Булуң\",\"region\":{\"id\":6,\"title\":\"Иссык-Кульская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "DUMK (a1) lists 'Ак-Булуң' in Issyk-Kul region, very probably this place; national method applies.",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable.",
+     "Match of 'Ак-Булуң' (Issyk-Kul region) to Ak-Bulun at 42.79, 78.24 is by name and region only."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "KG/kok-moynok-eki",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/6/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":6,\"title\":\"Балыкчи\",\"region\":{\"id\":6,\"title\":\"Иссык-Кульская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK API entry for Balykchy (Issyk-Kul region), the nearest town with its own DUMK timetable; Kök-Moynok has no entry of its own.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No own DUMK entry; nearest DUMK place is Balykchy; national method applies.",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable.",
+     "Kök-Moynok has no DUMK entry (checked API ids 1-230); the nearest listed place appears to be Balykchy (id 6)."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "KG/bazar-korgon",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/41/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":41,\"title\":\"Бaзaр-Кoргoн\",\"region\":{\"id\":8,\"title\":\"Жалал-Абадская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "DUMK (a1) publishes its own daily times for Bazar-Korgon (Jalal-Abad region).",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "KG/jalal-abad",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/43/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":43,\"title\":\"Сузак\",\"region\":{\"id\":8,\"title\":\"Жалал-Абадская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK API entry for Suzak, a town adjoining Jalal-Abad city in Jalal-Abad region; no separate entry for Jalal-Abad city was found.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/41/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":41,\"title\":\"Бaзaр-Кoргoн\",\"region\":{\"id\":8,\"title\":\"Жалал-Абадская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK API entry for Bazar-Korgon (Jalal-Abad region).",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The region is covered by DUMK timetables, but Jalal-Abad city itself has no API entry found; national method applies.",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable.",
+     "Jalal-Abad city has no DUMK API entry among ids 1-230 (id 3, possibly the city, returns 404); Suzak (id 43) is adjacent."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "KG/suzak",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/43/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":43,\"title\":\"Сузак\",\"region\":{\"id\":8,\"title\":\"Жалал-Абадская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "DUMK (a1) publishes its own daily times for Suzak (Jalal-Abad region).",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "KG/ozgon",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/45/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":45,\"title\":\"Узген\",\"region\":{\"id\":9,\"title\":\"Ошская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "DUMK (a1) publishes its own daily times for Özgön (Узген, Osh region).",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

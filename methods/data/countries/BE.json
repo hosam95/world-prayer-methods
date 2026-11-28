@@ -1,0 +1,605 @@
+{
+ "iso2": "BE",
+ "country": "Belgium",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "BE",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Executive of the Muslims of Belgium (EMB)",
+      "name_original": "Exécutif des Musulmans de Belgique / Executief van de Moslims van België",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Belgian Diyanet Foundation - Diyanet timetable",
+      "name_original": "Belçika Diyanet Vakfı",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Turkish, Hanafi)",
+      "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app website)",
+      "quote": "The Executive of Muslims of Belgium (EMB, or Executief van de Moslims van Belgie in Dutch) is the official representative body for Muslims in Belgium, recognized by the federal government.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app website)",
+      "quote": "The EMB publishes a national prayer timetable each year and works with mosques across the country to standardize the MWL calculation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.bladi.net/couvre-feu-ramadan-belgique,81233.html",
+      "source_type": "secondary",
+      "publisher": "Bladi.net",
+      "quote": "Exécutif des Musulmans de Belgique (EMB), via un communiqué, exhorte tous les responsables de mosquées et citoyens de confession musulmane à prendre les mesures ci-après dès ce dimanche.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The EMB, by communiqué, urges all mosque leaders and Muslim citizens to take the following measures (2021 curfew guidance on combining Maghrib and Isha).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.diyanet.be/",
+      "source_type": "primary",
+      "publisher": "Belçika Diyanet Vakfı",
+      "quote": "2026 Ramazan İmsakiyeleri",
+      "quote_language": "tr",
+      "quote_gloss_en": "2026 Ramadan timetables (Belgian Diyanet Foundation homepage).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "quote": "Prayer times for Bruksel are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The EMB is the state-recognised Muslim representative body, but its own site (embnet.be) blocks plain HTTP (Cloudflare 403) and its timetable role is only claimed by an app site; Turkish mosques follow the Diyanet timetable.",
+     "doubts": [
+      "EMB's own timetable or methodology could not be retrieved (embnet.be returns 403).",
+      "Moroccan mosque practice (largest community) not established."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Only an app website (FivePrayer) attributes MWL 18/17 to the EMB and the Grand Mosque of Brussels; its sample summer table (Fajr 3:34 at 18 deg in late June) is astronomically impossible for Brussels, so the source is weak."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+       "source_type": "secondary",
+       "publisher": "FivePrayer (app website)",
+       "quote": "The Grand Mosque of Brussels and the Executive of Muslims of Belgium (EMB) use the Muslim World League (MWL) method with Fajr at 18 degrees and Isha at 17 degrees.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+       },
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only a secondary app website states 18/17 for the EMB; no EMB document was retrievable.",
+      "doubts": [
+       "At Brussels (50.9 N) the sun does not reach 17-18 deg below the horizon around the June solstice; the EMB high-latitude rule is unknown.",
+       "Asr school and offsets unknown.",
+       "Source contains an astronomically impossible sample time, lowering trust."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Diyanet common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak (Fajr) uses the same measure.",
+      "offsets_min": null,
+      "notes": "On 27 Oct 2026 the Diyanet Brussels page showed Fajr 05:35, Sun 07:18, Maghrib 17:35, Isha 19:06 with 'Astronomik Sunrise 07:25 / Sunset 17:28' (sunrise -7, maghrib +7; observation, not evidence)."
+     },
+     "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+       "source_type": "secondary",
+       "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+       "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+       "quote_language": "tr",
+       "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+       "supports": {
+        "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+       "source_type": "secondary",
+       "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+       "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+       "quote_language": "tr",
+       "quote_gloss_en": "Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of civil-society organisations active in Europe.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only the Europe high-latitude cap is evidenced (secondary news quoting the Diyanet official); Diyanet's Fajr/Isha angles and temkin were not found in a citable Diyanet source.",
+      "doubts": [
+       "Fajr/Isha angles not stated by a citable source; the timetable itself matches about 18/16 (see notes), like the IGGÖ congress method (AT).",
+       "Temkin offsets not stated in a citable source; the timetable shows sunrise and maghrib 7 min from its own 'astronomical' values.",
+       "How 'one third of the shar'i night' is measured is not stated.",
+       "Asr school not found."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "BE/bruxelles-brussels",
+     "place_name": "Bruksel",
+     "rows": [
+      {
+       "date": "2027-01-01",
+       "fajr": "06:44",
+       "sunrise": "08:38",
+       "dhuhr": "12:51",
+       "asr": "14:34",
+       "maghrib": "16:54",
+       "isha": "18:35"
+      },
+      {
+       "date": "2027-01-11",
+       "fajr": "06:42",
+       "sunrise": "08:35",
+       "dhuhr": "12:55",
+       "asr": "14:44",
+       "maghrib": "17:06",
+       "isha": "18:45"
+      },
+      {
+       "date": "2027-01-21",
+       "fajr": "06:37",
+       "sunrise": "08:27",
+       "dhuhr": "12:59",
+       "asr": "14:57",
+       "maghrib": "17:21",
+       "isha": "18:58"
+      },
+      {
+       "date": "2027-01-31",
+       "fajr": "06:27",
+       "sunrise": "08:14",
+       "dhuhr": "13:01",
+       "asr": "15:11",
+       "maghrib": "17:38",
+       "isha": "19:12"
+      },
+      {
+       "date": "2027-02-05",
+       "fajr": "06:21",
+       "sunrise": "08:06",
+       "dhuhr": "13:01",
+       "asr": "15:18",
+       "maghrib": "17:47",
+       "isha": "19:20"
+      },
+      {
+       "date": "2027-02-10",
+       "fajr": "06:13",
+       "sunrise": "07:58",
+       "dhuhr": "13:02",
+       "asr": "15:25",
+       "maghrib": "17:55",
+       "isha": "19:27"
+      },
+      {
+       "date": "2027-02-20",
+       "fajr": "05:56",
+       "sunrise": "07:39",
+       "dhuhr": "13:01",
+       "asr": "15:39",
+       "maghrib": "18:13",
+       "isha": "19:44"
+      }
+     ],
+     "column_notes": "fajr=Fajr (Diyanet İmsak column, the only dawn column), sunrise=Sun, dhuhr=Dhuhr, asr=Asr, maghrib=Maghrib, isha=Isha.",
+     "notes": "Diyanet 'Yearly Prayer Times for Bruksel' (Brussels)."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "BE",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Executive of the Muslims of Belgium (EMB)",
+    "name_original": "Exécutif des Musulmans de Belgique / Executief van de Moslims van België",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Only an app website (FivePrayer) attributes MWL 18/17 to the EMB and the Grand Mosque of Brussels; its sample summer table (Fajr 3:34 at 18 deg in late June) is astronomically impossible for Brussels, so the source is weak."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Belgian Diyanet Foundation - Diyanet timetable",
+    "name_original": "Belçika Diyanet Vakfı",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Turkish, Hanafi)",
+    "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Diyanet common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak (Fajr) uses the same measure.",
+     "offsets_min": null,
+     "notes": "On 27 Oct 2026 the Diyanet Brussels page showed Fajr 05:35, Sun 07:18, Maghrib 17:35, Isha 19:06 with 'Astronomik Sunrise 07:25 / Sunset 17:28' (sunrise -7, maghrib +7; observation, not evidence)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app website)",
+    "quote": "The Executive of Muslims of Belgium (EMB, or Executief van de Moslims van Belgie in Dutch) is the official representative body for Muslims in Belgium, recognized by the federal government.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app website)",
+    "quote": "The EMB publishes a national prayer timetable each year and works with mosques across the country to standardize the MWL calculation.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.bladi.net/couvre-feu-ramadan-belgique,81233.html",
+    "source_type": "secondary",
+    "publisher": "Bladi.net",
+    "quote": "Exécutif des Musulmans de Belgique (EMB), via un communiqué, exhorte tous les responsables de mosquées et citoyens de confession musulmane à prendre les mesures ci-après dès ce dimanche.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The EMB, by communiqué, urges all mosque leaders and Muslim citizens to take the following measures (2021 curfew guidance on combining Maghrib and Isha).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.diyanet.be/",
+    "source_type": "primary",
+    "publisher": "Belçika Diyanet Vakfı",
+    "quote": "2026 Ramazan İmsakiyeleri",
+    "quote_language": "tr",
+    "quote_gloss_en": "2026 Ramadan timetables (Belgian Diyanet Foundation homepage).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı",
+    "quote": "Prayer times for Bruksel are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app website)",
+    "quote": "The Grand Mosque of Brussels and the Executive of Muslims of Belgium (EMB) use the Muslim World League (MWL) method with Fajr at 18 degrees and Isha at 17 degrees.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+    "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+    "supports": {
+     "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+    "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+    "quote_language": "tr",
+    "quote_gloss_en": "Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of civil-society organisations active in Europe.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The EMB is the state-recognised Muslim representative body, but its own site (embnet.be) blocks plain HTTP (Cloudflare 403) and its timetable role is only claimed by an app site; Turkish mosques follow the Diyanet timetable. | a1: Only a secondary app website states 18/17 for the EMB; no EMB document was retrievable. | a2: Only the Europe high-latitude cap is evidenced (secondary news quoting the Diyanet official); Diyanet's Fajr/Isha angles and temkin were not found in a citable Diyanet source.",
+   "doubts": [
+    "EMB's own timetable or methodology could not be retrieved (embnet.be returns 403).",
+    "Moroccan mosque practice (largest community) not established.",
+    "At Brussels (50.9 N) the sun does not reach 17-18 deg below the horizon around the June solstice; the EMB high-latitude rule is unknown.",
+    "Asr school and offsets unknown.",
+    "Source contains an astronomically impossible sample time, lowering trust.",
+    "Fajr/Isha angles not stated by a citable source; the timetable itself matches about 18/16 (see notes), like the IGGÖ congress method (AT).",
+    "Temkin offsets not stated in a citable source; the timetable shows sunrise and maghrib 7 min from its own 'astronomical' values.",
+    "How 'one third of the shar'i night' is measured is not stated.",
+    "Asr school not found."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: EMB's own timetable or methodology could not be retrieved (embnet.be returns 403).",
+    "authorities: Moroccan mosque practice (largest community) not established."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:13Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 8
+  },
+  "claims": [
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.bladi.net/couvre-feu-ramadan-belgique,81233.html",
+    "domain": "bladi.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.diyanet.be/",
+    "domain": "diyanet.be",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: EMB's own timetable or methodology could not be retrieved (embnet.be returns 403).; authorities: Moroccan mosque practice (largest community) not established.)"
+  ]
+ }
+}

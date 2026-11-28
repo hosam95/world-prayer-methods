@@ -1,0 +1,295 @@
+{
+ "iso2": "LK",
+ "country": "Sri Lanka",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "LK",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "All Ceylon Jamiyyathul Ulama (ACJU)",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.acju.lk/prayer-times/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://acju.lk/",
+      "source_type": "primary",
+      "publisher": "All Ceylon Jamiyyathul Ulama",
+      "quote": "All Ceylon Jamiyyathul Ulama (ACJU) has been in existence since 1924 and was incorporated by Parliament Act No. 51 of 2000 of the Democratic Socialist Republic of Sri Lanka.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+      "source_type": "primary",
+      "publisher": "All Ceylon Jamiyyathul Ulama",
+      "quote": "This prayer time schedule has been prepared based on the calculations used by the late Al-`Alim M.I. Abdus Samad Makdoomi (Rahmatullahi Alayhi), the former president of the All Ceylon Jamiyyathul Ulama and the founder of the Hassaniyya Arabic College.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "ACJU, a body incorporated by Act of Parliament, publishes monthly prayer-time PDFs for 13 district zones of Sri Lanka on its own site; no competing national timetable publisher was seen.",
+     "doubts": [
+      "ACJU is an ulama council, not a state ministry; whether the Department of Muslim Religious and Cultural Affairs publishes its own timetable was not checked.",
+      "Timetables are per district zone (e.g. Colombo/Gampaha/Kalutara, Kandy/Matale/Nuwara Eliya, Galle/Matara, Jaffna), so each city should map to its ACJU zone."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "ACJU publishes zone tables (13 district zones), not angles. The tables state they follow the calculations of the late M.I. Abdus Samad Makdoomi. Each table adds a height correction for apartments (Fajr/Sunrise -1 or -2 min, Maghrib/Isha +1 or +2 min by storey) and asks that Sahr end 2 minutes before Fajr. Unsourced back-calculation (Colombo, 13 Oct 2026 table: Fajr 4:40, Isha 7:07, Asr 3:17) gives roughly Fajr ~19.9 deg, Isha ~18.2 deg, standard (shadow 1x) Asr; this is NOT evidence."
+     },
+     "official_timetable_url": "https://www.acju.lk/prayer-times/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+       "source_type": "primary",
+       "publisher": "All Ceylon Jamiyyathul Ulama",
+       "quote": "This prayer time schedule has been prepared based on the calculations used by the late Al-`Alim M.I. Abdus Samad Makdoomi (Rahmatullahi Alayhi), the former president of the All Ceylon Jamiyyathul Ulama and the founder of the Hassaniyya Arabic College.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+       "source_type": "primary",
+       "publisher": "All Ceylon Jamiyyathul Ulama",
+       "quote": "Note: Kindly requested to set the end of Sahr two minutes before Fajr time.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The official ACJU tables are found, but no ACJU page states the Fajr/Isha angles or Asr school; only the name of the scholar whose calculations are used.",
+      "doubts": [
+       "Fajr and Isha angles not published; a rough back-calculation suggests about 20/18 deg but is not evidence.",
+       "Whether the tables include any precaution minutes is unknown.",
+       "Asr school not stated (tables look like standard/Shafi'i)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "LK",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "All Ceylon Jamiyyathul Ulama (ACJU)",
+    "name_original": null,
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.acju.lk/prayer-times/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "ACJU publishes zone tables (13 district zones), not angles. The tables state they follow the calculations of the late M.I. Abdus Samad Makdoomi. Each table adds a height correction for apartments (Fajr/Sunrise -1 or -2 min, Maghrib/Isha +1 or +2 min by storey) and asks that Sahr end 2 minutes before Fajr. Unsourced back-calculation (Colombo, 13 Oct 2026 table: Fajr 4:40, Isha 7:07, Asr 3:17) gives roughly Fajr ~19.9 deg, Isha ~18.2 deg, standard (shadow 1x) Asr; this is NOT evidence."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://acju.lk/",
+    "source_type": "primary",
+    "publisher": "All Ceylon Jamiyyathul Ulama",
+    "quote": "All Ceylon Jamiyyathul Ulama (ACJU) has been in existence since 1924 and was incorporated by Parliament Act No. 51 of 2000 of the Democratic Socialist Republic of Sri Lanka.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+    "source_type": "primary",
+    "publisher": "All Ceylon Jamiyyathul Ulama",
+    "quote": "This prayer time schedule has been prepared based on the calculations used by the late Al-`Alim M.I. Abdus Samad Makdoomi (Rahmatullahi Alayhi), the former president of the All Ceylon Jamiyyathul Ulama and the founder of the Hassaniyya Arabic College.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+    "source_type": "primary",
+    "publisher": "All Ceylon Jamiyyathul Ulama",
+    "quote": "This prayer time schedule has been prepared based on the calculations used by the late Al-`Alim M.I. Abdus Samad Makdoomi (Rahmatullahi Alayhi), the former president of the All Ceylon Jamiyyathul Ulama and the founder of the Hassaniyya Arabic College.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+    "source_type": "primary",
+    "publisher": "All Ceylon Jamiyyathul Ulama",
+    "quote": "Note: Kindly requested to set the end of Sahr two minutes before Fajr time.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: ACJU, a body incorporated by Act of Parliament, publishes monthly prayer-time PDFs for 13 district zones of Sri Lanka on its own site; no competing national timetable publisher was seen. | a1: The official ACJU tables are found, but no ACJU page states the Fajr/Isha angles or Asr school; only the name of the scholar whose calculations are used.",
+   "doubts": [
+    "ACJU is an ulama council, not a state ministry; whether the Department of Muslim Religious and Cultural Affairs publishes its own timetable was not checked.",
+    "Timetables are per district zone (e.g. Colombo/Gampaha/Kalutara, Kandy/Matale/Nuwara Eliya, Galle/Matara, Jaffna), so each city should map to its ACJU zone.",
+    "Fajr and Isha angles not published; a rough back-calculation suggests about 20/18 deg but is not evidence.",
+    "Whether the tables include any precaution minutes is unknown.",
+    "Asr school not stated (tables look like standard/Shafi'i)."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 2,
+   "rejected": 2
+  },
+  "claims": [
+   {
+    "source_url": "https://acju.lk/",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

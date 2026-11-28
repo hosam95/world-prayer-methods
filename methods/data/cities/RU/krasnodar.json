@@ -1,0 +1,86 @@
+{
+ "city_id": "RU/krasnodar",
+ "city": "Krasnodar",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "group": "RU.g05",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/krasnodar",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://dumrf.ru/",
+    "source_type": "primary",
+    "publisher": "DUM RF (dumrf.ru home page)",
+    "quote": "Время намазов на сегодня",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+   "doubts": [
+    "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "city_id": "BE/bruxelles-brussels",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": {
+  "id": "c1", "name": "La Grande Mosquée de Bruxelles (Mawaqit timetable)", "name_original": "La Grande Mosquée de Bruxelles",
+  "type": "official_timetable_publisher", "scope": "city_list", "regions": [], "cities": ["BE/bruxelles-brussels"], "community": null,
+  "parameters": {"fajr_angle": null, "isha_angle": null, "isha_interval_min": null, "maghrib_angle": null,
+                 "maghrib_interval_min": null, "asr_school": null, "high_latitude_rule": null,
+                 "offsets_min": null, "notes": "No method is stated. Own back-calculation from the 2026 calendar embedded in the mosque's Mawaqit page (NOT evidence): Fajr is always exactly 90 min before the listed sunrise (sun only 10-15 deg below the horizon, never 18); Isha is at about 18 deg from mid-August to April, and in summer (when 18 deg is not reached) it is a later fixed-looking time: 23:26 from 1 to 15 May, 00:07 on 21 June (sun about 12.7 deg). Dhuhr is a fixed 12:50 in winter and about 13:39-13:49 in summer."},
+  "official_timetable_url": "https://mawaqit.net/en/m/gmb"
+ },
+ "differs_from_country": true,
+ "edge_cases": ["high_latitude", "city_timetable", "other"],
+ "claims": [
+  {"authority_id": "c1", "about": "usage", "source_url": "https://mawaqit.net/en/m/gmb", "source_type": "secondary",
+   "publisher": "Mawaqit (page managed for La Grande Mosquée de Bruxelles)",
+   "quote": "Mawaqit offers you the exact prayer times of : La Grande Mosquée de Bruxelles", "quote_language": "en",
+   "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-11-23"},
+  {"authority_id": "c1", "about": "timetable", "source_url": "https://mawaqit.net/en/m/gmb", "source_type": "secondary",
+   "publisher": "Mawaqit (page managed for La Grande Mosquée de Bruxelles)",
+   "quote": "\"21\":[\"03:57\",\"05:27\",\"13:44\",\"18:06\",\"22:02\",\"00:07\"]", "quote_language": "en",
+   "quote_gloss_en": "June 21 row of the embedded calendar (Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha): Fajr 90 min before sunrise, Isha after midnight although 18 deg is never reached.",
+   "supports": {}, "retrieved_at": "2026-11-23"},
+  {"authority_id": "a1", "about": "usage", "source_url": "https://www.bladi.net/horaires-priere/belgique/bruxelles.html", "source_type": "secondary",
+   "publisher": "Bladi.net",
+   "quote": "Méthode par défaut : Belgique — MWL 18° / 17° . Fajr est fixé à 18° sous l’horizon et Isha à 17°, Asr standard (ombre simple).",
+   "quote_language": "fr", "quote_gloss_en": "Default method: Belgium - MWL 18/17. Fajr is set at 18 deg below the horizon and Isha at 17 deg, standard Asr (single shadow).",
+   "supports": {}, "retrieved_at": "2026-11-23"}
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No regional authority differs from the national picture, but Brussels has competing timetables (EMB/MWL-style 18/17 on secondary sites, Diyanet a2, and the Grand Mosque's own Mawaqit calendar), and none states its rule for summer when 18 deg is never reached (sun minimum about 15.7 deg on 21 June).",
+  "doubts": [
+   "No EMB (a1) primary page with angles or a high-latitude rule was found; the 18/17 attribution remains secondary (Bladi only calls it the Belgian default).",
+   "The Grand Mosque's Mawaqit calendar contradicts 18 deg Fajr: Fajr is a fixed 90 min before sunrise all year (own back-calculation, not evidence); its summer Isha rule is unstated.",
+   "Mawaqit data is entered by the mosque and may change; the quote of the June row relies on the page source (embedded JSON), not visible text."
+  ],
+  "contested": true
+ }
+}

@@ -1,0 +1,432 @@
+{
+ "iso2": "IN",
+ "country": "India",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "IN",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Darul Uloom Deoband (Darul Iftaa)",
+      "name_original": "دارالعلوم دیوبند",
+      "type": "fatwa_body",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni Hanafi (Deobandi)",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Dawat-e-Islami",
+      "name_original": "دعوت اسلامی",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni Hanafi (Barelvi)",
+      "official_timetable_url": "https://www.dawateislami.net/prayer-times/world/india"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://islamqa.org/hanafi/shariahboard/121008/ruling-on-15-and-18-degree-fajr-and-isha-timings/",
+      "source_type": "secondary",
+      "publisher": "ShariahBoard.org via IslamQA.org",
+      "quote": "The fatwa of the Darul Iftaa of the great religious teaching institution of Asia, Darul Uloom Deoband is also in accordance to the same, and the caution is also in following 18 Degrees.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Prayer Times in India Prayer Times In India Cities In India",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "India has no state religious authority for prayer times; timetables come from many madhhab- and region-specific bodies. Only Dawat-e-Islami's India city timetable and a secondary report of Darul Uloom Deoband's 18-degree fatwa were found in plain HTML; no body was picked.",
+     "doubts": [
+      "Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.",
+      "Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shia marja offices) but no plain-HTML evidence was found within budget.",
+      "Kerala and coastal communities are largely Shafi'i, so Asr/Isha conventions differ by region and community.",
+      "Dawat-e-Islami is headquartered in Pakistan; its India page is a city list computed by its own method."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Secondary report (ShariahBoard.org) that Darul Uloom Deoband's Darul Iftaa follows 18 degrees as the precautionary view for Fajr/Isha; the quote does not say which prayer explicitly, so no angle is set. Asr for a Hanafi body is presumably hanafi but no source states it."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamqa.org/hanafi/shariahboard/121008/ruling-on-15-and-18-degree-fajr-and-isha-timings/",
+       "source_type": "secondary",
+       "publisher": "ShariahBoard.org via IslamQA.org",
+       "quote": "The fatwa of the Darul Iftaa of the great religious teaching institution of Asia, Darul Uloom Deoband is also in accordance to the same, and the caution is also in following 18 Degrees.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only a secondary fatwa mentions Deoband's 18-degree position; no Deoband timetable or method page was reachable.",
+      "doubts": [
+       "Whether 18 degrees applies to both Fajr and Isha in a Deoband timetable is not stated.",
+       "Asr school, offsets not sourced.",
+       "darulifta-deoband.com returned 403 to plain HTTP."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Dawat-e-Islami's India page lists, per city, Asr(Shafi), Asr(Hanafi), Isha(Shafi) and Isha(Hanafi) columns, i.e. both schools. Unsourced back-calculation for Agra on 13 Oct 2026 (Fajr 04:58, Maghrib 17:52, Isha Shafi 18:42, Isha Hanafi 19:09) gives about Fajr 18 deg, Isha(Hanafi) 18 deg, Isha(Shafi) 12 deg, Maghrib about 1 min after sunset; NOT evidence."
+     },
+     "official_timetable_url": "https://www.dawateislami.net/prayer-times/world/india",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+       "source_type": "primary",
+       "publisher": "Dawat-e-Islami",
+       "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The primary timetable shows both Shafi'i and Hanafi Asr/Isha columns but no stated angles.",
+      "doubts": [
+       "Fajr/Isha angles not stated on the page.",
+       "Maghrib precaution minutes, if any, unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": null,
+     "place_name": "India city list (Agra, Ahmedabad, ...; New Delhi not in excerpt)",
+     "rows": [],
+     "column_notes": "Printed columns: Fajr, Sunrise, Dahwa-e-Kubra, Zuhr, Asr(Shafi), Asr(Hanafi), Maghrib, Isha(Shafi), Isha(Hanafi).",
+     "notes": "No usable rows: the excerpt shows one day's times for many Indian cities but prints no date, and New Delhi is not among the cities shown. Times are 12-hour with seconds."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "IN",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Darul Uloom Deoband (Darul Iftaa)",
+    "name_original": "دارالعلوم دیوبند",
+    "type": "fatwa_body",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni Hanafi (Deobandi)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Secondary report (ShariahBoard.org) that Darul Uloom Deoband's Darul Iftaa follows 18 degrees as the precautionary view for Fajr/Isha; the quote does not say which prayer explicitly, so no angle is set. Asr for a Hanafi body is presumably hanafi but no source states it."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Dawat-e-Islami",
+    "name_original": "دعوت اسلامی",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni Hanafi (Barelvi)",
+    "official_timetable_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Dawat-e-Islami's India page lists, per city, Asr(Shafi), Asr(Hanafi), Isha(Shafi) and Isha(Hanafi) columns, i.e. both schools. Unsourced back-calculation for Agra on 13 Oct 2026 (Fajr 04:58, Maghrib 17:52, Isha Shafi 18:42, Isha Hanafi 19:09) gives about Fajr 18 deg, Isha(Hanafi) 18 deg, Isha(Shafi) 12 deg, Maghrib about 1 min after sunset; NOT evidence."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://islamqa.org/hanafi/shariahboard/121008/ruling-on-15-and-18-degree-fajr-and-isha-timings/",
+    "source_type": "secondary",
+    "publisher": "ShariahBoard.org via IslamQA.org",
+    "quote": "The fatwa of the Darul Iftaa of the great religious teaching institution of Asia, Darul Uloom Deoband is also in accordance to the same, and the caution is also in following 18 Degrees.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Prayer Times in India Prayer Times In India Cities In India",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamqa.org/hanafi/shariahboard/121008/ruling-on-15-and-18-degree-fajr-and-isha-timings/",
+    "source_type": "secondary",
+    "publisher": "ShariahBoard.org via IslamQA.org",
+    "quote": "The fatwa of the Darul Iftaa of the great religious teaching institution of Asia, Darul Uloom Deoband is also in accordance to the same, and the caution is also in following 18 Degrees.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: India has no state religious authority for prayer times; timetables come from many madhhab- and region-specific bodies. Only Dawat-e-Islami's India city timetable and a secondary report of Darul Uloom Deoband's 18-degree fatwa were found in plain HTML; no body was picked. | a1: Only a secondary fatwa mentions Deoband's 18-degree position; no Deoband timetable or method page was reachable. | a2: The primary timetable shows both Shafi'i and Hanafi Asr/Isha columns but no stated angles.",
+   "doubts": [
+    "Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.",
+    "Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shia marja offices) but no plain-HTML evidence was found within budget.",
+    "Kerala and coastal communities are largely Shafi'i, so Asr/Isha conventions differ by region and community.",
+    "Dawat-e-Islami is headquartered in Pakistan; its India page is a city list computed by its own method.",
+    "Whether 18 degrees applies to both Fajr and Isha in a Deoband timetable is not stated.",
+    "Asr school, offsets not sourced.",
+    "darulifta-deoband.com returned 403 to plain HTTP.",
+    "Fajr/Isha angles not stated on the page.",
+    "Maghrib precaution minutes, if any, unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.",
+    "authorities: Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shia marja offices) but no plain-HTML evidence was found within budget.",
+    "authorities: Kerala and coastal communities are largely Shafi'i, so Asr/Isha conventions differ by region and community.",
+    "authorities: Dawat-e-Islami is headquartered in Pakistan; its India page is a city list computed by its own method."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 5
+  },
+  "claims": [
+   {
+    "source_url": "https://islamqa.org/hanafi/shariahboard/121008/ruling-on-15-and-18-degree-fajr-and-isha-timings/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/shariahboard/121008/ruling-on-15-and-18-degree-fajr-and-isha-timings/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.; authorities: Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shi)"
+  ]
+ }
+}

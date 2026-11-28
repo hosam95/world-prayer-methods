@@ -1,0 +1,66 @@
+{
+ "city_id": "PS/modi-in-illit",
+ "city": "Modi'in Illit",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:47Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PS/modi-in-illit",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "disputed_territory",
+   "timezone_differs",
+   "other"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Modi'in Illit is an Israeli settlement in the West Bank; no Muslim authority publishing times for this locality was found. Nearby Palestinian villages would fall under a1, but no source ties a1 to this city.",
+   "doubts": [
+    "Not searched further: no Muslim religious body is expected to publish for this specific locality.",
+    "Local clocks follow Israel time (Asia/Jerusalem) while the record uses Asia/Hebron; DST change dates can differ by days.",
+    "The status of the territory is not decided here."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: other",
+   "Qwen: contested (authorities: The ministry's e-services page points to an Android app (khotaba.apk) for prayer times; no web timetable URL per city could be verified on pal-wakf.ps or khotaba.palwakf.ps.; authorities: No official website or timetable page of the Gaza (post-2007) Ministry of Awqaf was found; its role rests on secondary press reporting of its circulars.; authorities: AlAdhan's default of the Jordani)"
+  ]
+ }
+}

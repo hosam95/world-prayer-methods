@@ -1,0 +1,179 @@
+{
+ "city_id": "QA/ras-laffan",
+ "city": "Ras Laffan",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "QA/ras-laffan",
+  "applies": "regional",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+    "source_type": "primary",
+    "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+    "quote": "فقد انتهينا إلــى اعتماد مواقيت الصلاة لمدينة الدوحة مرجعًا",
+    "quote_language": "ar",
+    "quote_gloss_en": "We have adopted the prayer times of Doha as the reference.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+    "source_type": "primary",
+    "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+    "quote": "يشمل هــذا الًاعتماد مــدن الساحل الشـرقي ابــتــداءً من مدينة الخور شمالًاً وحتى مدينة الوكرة جنوبًا؛ حيث تتطابق مواقيت هذه المدن بشكل كامل مع مواقيت مدينة الدوحة",
+    "quote_language": "ar",
+    "quote_gloss_en": "This adoption covers the east-coast cities from Al Khor in the north to Al Wakrah in the south, whose times match Doha's completely.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "http://www.qatarch.com/cal",
+    "source_type": "primary",
+    "publisher": "Qatar Calendar House (qatarch.com prayer-times page)",
+    "quote": "الدوحة الشمال مسيعيد دخان أبوسمرة حالول",
+    "quote_language": "ar",
+    "quote_gloss_en": "Doha, Al Shamal, Mesaieed, Dukhan, Abu Samra, Halul (the Qatari locations offered by the official prayer-time page).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Ras Laffan (25.90 N, 51.55 E) is about 25 km north of Al Khor, outside the stated Doha-reference range; the official page offers 'Al Shamal' as the northern location, which may be the intended reference, but no text assigns Ras Laffan to it.",
+   "doubts": [
+    "No official text names Ras Laffan or says which listed location (Doha or Al Shamal) it should use.",
+    "Unquoted observation (not evidence): the qatarch.com/cal page embeds per-location times in a script; on the cached day (2026-10-13 fetch) Doha (id 3) 04:14/05:31/11:21/14:41/17:11/18:41, Al Shamal (id 6) 04:16/05:32/11:22/14:41/17:11/18:41, Dukhan (id 14) 04:18/05:33/11:23/14:44/17:13/18:43, Abu Samra (id 15) 04:17/05:33/11:23/14:43/17:13/18:43, Mesaieed (id 13) 04:15/05:30/11:20/14:41/17:10/18:40, i.e. Al Shamal is Doha +2/+1/+1/0/0/0 and Dukhan +4/+2/+2/+3/+2/+2 minutes.",
+    "The monthly calendar PDF prints six '+N' minute values per day (e.g. 1 Rabi II 1448 / 12 Sep 2026: 5+ 2+ 4+ 2+ 2+ 1+), but their labels are vector graphics, so the text does not show which place or prayer each value belongs to.",
+    "Ras Laffan is an industrial city with few residents; any difference from Doha is 0-2 min on the sampled day."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+   "source_type": "primary",
+   "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+   "quote": "فقد انتهينا إلــى اعتماد مواقيت الصلاة لمدينة الدوحة مرجعًا",
+   "quote_language": "ar",
+   "quote_gloss_en": "We have concluded to adopt the prayer times of Doha city as the reference.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+   "source_type": "primary",
+   "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+   "quote": "يشمل هــذا الًاعتماد مــدن الساحل الشـرقي ابــتــداءً من مدينة الخور شمالًاً وحتى مدينة الوكرة جنوبًا؛ حيث تتطابق مواقيت هذه المدن بشكل كامل مع مواقيت مدينة الدوحة",
+   "quote_language": "ar",
+   "quote_gloss_en": "This adoption covers the east-coast cities from Al Khor in the north to Al Wakrah in the south, whose times fully match Doha's times.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a2",
+  "authority_name": "Qatar Calendar Institute (Dar al-Taqwim al-Qatari), under Sheikh Abdullah Al-Ansari Complex",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": 90,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Isha 90 min after Maghrib agreed by both secondary tables; Fajr disputed (AlAdhan 18 vs ITL 19.5). Qatar Calendar House PDF (Sep 12 2026, Doha): Fajr 4:00, Sunrise 5:19, Dhuhr 11:31, Asr 2:59, Maghrib 5:44, Isha 7:14 (Isha exactly 90 min after Maghrib). Calendar note: Doha times are the reference for east-coast cities Al Khor to Al Wakrah; per-city +N minute differences are printed for other places."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://www.qatarch.com/cal",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (a1: Fajr angle unresolved between 18 and 19.5; no primary statement.; a1: Asr school, offsets and Ramadan Isha rule not found.; a1: Ministry's own site/app (islam.gov.qa) not checked successfully.; a2: Fajr angle unresolved; could be back-derived from the printed tables.; a2: Asr school, sunrise/Dhuhr offsets and Ramadan Isha rule not stated.)"
+  ]
+ }
+}

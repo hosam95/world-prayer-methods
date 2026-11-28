@@ -1,0 +1,114 @@
+{
+ "city_id": "TV/funafuti",
+ "city": "Funafuti",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TV/funafuti",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Ahmadiyya Muslim Community Tuvalu",
+   "name_original": null,
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "TV/funafuti"
+   ],
+   "community": "Ahmadiyya",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No published timetable or calculation method found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Tuvalu",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Since 2009, Muhammad Idris, an Indonesian missionary to the Ahmadiyya Community, is now the current and first non-Ghanaian missionary to Tuvalu.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-27"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Funafuti's only mosque is run by the Ahmadiyya Muslim Community; no timetable or method it publishes for Funafuti was found.",
+   "doubts": [
+    "No Ahmadiyya Tuvalu timetable located; the Ahmadiyya community elsewhere publishes its own times, method for Tuvalu unknown."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "c1",
+  "authority_name": "Ahmadiyya Muslim Community Tuvalu",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published timetable or calculation method found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Tuvalu",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ]
+ }
+}

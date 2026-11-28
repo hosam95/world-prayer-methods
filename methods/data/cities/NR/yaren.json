@@ -1,0 +1,83 @@
+{
+ "city_id": "NR/yaren",
+ "city": "Yaren",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "NR/yaren",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": null,
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Nauru",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Both Sunni and Shia communities are present on the island, although, despite there being no restrictions on constructing places of worship, there is no mosque in Nauru.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Islamic body or mosque in Nauru publishes prayer times; Wikipedia states there is no mosque in Nauru.",
+   "doubts": [
+    "About 100 Muslims (Sunni and Shia) reportedly live in Nauru, with no organised timetable publisher found.",
+    "Only aggregator calculator pages exist; none primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Nauru",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": null,
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "a city claim was rejected (quote not in source)"
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "city_id": "IN/meerut",
+ "city": "Meerut",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IN/meerut",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": null,
+    "about": "timetable",
+    "source_url": "https://www.patrika.com/meerut-news/month-of-ramadan-co-incidence-happened-after-20-years-3-2799176",
+    "source_type": "secondary",
+    "publisher": "Patrika (Meerut news)",
+    "quote": "रमजान में सहरी और इफ्तार के टाइम टेबल छपकर आ चुके हैं।",
+    "quote_language": "hi",
+    "quote_gloss_en": "The sehri and iftar timetables for Ramadan have been printed and are out.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": null,
+    "about": "timetable",
+    "source_url": "https://www.patrika.com/meerut-news/month-of-ramadan-co-incidence-happened-after-20-years-3-2799176",
+    "source_type": "secondary",
+    "publisher": "Patrika (Meerut news)",
+    "quote": "पहले रोजे की सहरी सुबह 3.55 बजे खत्म होगी और शाम को इफ्तारी 7.07 बजे होगा।",
+    "quote_language": "hi",
+    "quote_gloss_en": "Sehri of the first roza (17 May 2018) ends at 3:55 am and iftar is at 7:07 pm.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Meerut authority's method was found; a 2018 Patrika report says Meerut's printed Ramadan timetables gave first-roza sehri end 03:55 and iftar 19:07 (17 May 2018) without naming the issuer.",
+   "doubts": [
+    "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+    "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
+    "Unsourced back-calculation for Meerut 17 May 2018: Fajr 18 deg about 03:57, sunset about 19:05; the printed 03:55/19:07 fits 18 deg with about 2 min precaution each side. NOT evidence.",
+    "The Patrika report does not say who printed the timetables; the Meerut shahar qazi office was not found publishing one.",
+    "Dawat-e-Islami has no Meerut city page."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+   "source_type": "primary",
+   "publisher": "Dawat-e-Islami",
+   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:35Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.patrika.com/meerut-news/month-of-ramadan-co-incidence-happened-after-20-years-3-2799176",
+    "domain": "patrika.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": null,
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.patrika.com/meerut-news/month-of-ramadan-co-incidence-happened-after-20-years-3-2799176",
+    "domain": "patrika.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": null,
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split",
+   "Qwen: contested (authorities: Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.; authorities: Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shi)"
+  ]
+ }
+}

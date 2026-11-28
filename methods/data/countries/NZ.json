@@ -1,0 +1,262 @@
+{
+ "iso2": "NZ",
+ "country": "New Zealand",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "NZ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Federation of Islamic Associations of New Zealand (FIANZ)",
+      "name_original": null,
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (national Muslim federation)",
+      "official_timetable_url": "https://fianz.com/prayer-times/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://fianz.com/prayer-times/",
+      "source_type": "primary",
+      "publisher": "Federation of Islamic Associations of New Zealand",
+      "quote": "Auckland, New Zealand Blenheim, New Zealand Christchurch, New Zealand Dunedin, New Zealand",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.fiveprayer.app/prayer-times/auckland",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app)",
+      "quote": "FIANZ publishes the official annual prayer timetable used by most New Zealand mosques, based on the Muslim World League (MWL) method.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "New Zealand has no state Islamic authority; FIANZ's own site serves monthly timetables for about 20 NZ cities (incl. Auckland, Christchurch, Dunedin, Hamilton, Wellington), and a secondary app says most mosques use it.",
+     "doubts": [
+      "The FIANZ timetable is loaded by JavaScript; the static page shows only the city list.",
+      "Individual mosques or other groups may publish their own times; none were checked."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No FIANZ method statement found. A secondary app says FIANZ uses MWL. FIANZ's site has two widgets: a city table (plugin 'city-prayer-times', data via admin-ajax) and a geolocation widget whose script calls the AlAdhan API with method=3 (MWL). Unsourced back-calculation of the city table (Auckland 13 Oct 2026: Fajr 05:11, Isha 21:05) gives about Fajr 18 deg and Isha 18 deg (not MWL's 17), standard Asr, Maghrib at sunset; Dunedin 21 Dec 2026 (Fajr 03:30, Isha 23:30) gives only about 16/15 deg, so some high-latitude adjustment seems applied in summer. NOT evidence."
+     },
+     "official_timetable_url": "https://fianz.com/prayer-times/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.fiveprayer.app/prayer-times/auckland",
+       "source_type": "secondary",
+       "publisher": "FivePrayer (app)",
+       "quote": "FIANZ publishes the official annual prayer timetable used by most New Zealand mosques, based on the Muslim World League (MWL) method.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only a secondary app names the method (MWL) without FIANZ confirmation, and FIANZ's own tables appear to use Isha about 18 deg rather than MWL 17.",
+      "doubts": [
+       "Fajr/Isha angles not stated by FIANZ.",
+       "The high-latitude rule for southern cities like Dunedin in December is unknown though the tables show one is applied.",
+       "Asr school and offsets not stated."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "NZ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Federation of Islamic Associations of New Zealand (FIANZ)",
+    "name_original": null,
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (national Muslim federation)",
+    "official_timetable_url": "https://fianz.com/prayer-times/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No FIANZ method statement found. A secondary app says FIANZ uses MWL. FIANZ's site has two widgets: a city table (plugin 'city-prayer-times', data via admin-ajax) and a geolocation widget whose script calls the AlAdhan API with method=3 (MWL). Unsourced back-calculation of the city table (Auckland 13 Oct 2026: Fajr 05:11, Isha 21:05) gives about Fajr 18 deg and Isha 18 deg (not MWL's 17), standard Asr, Maghrib at sunset; Dunedin 21 Dec 2026 (Fajr 03:30, Isha 23:30) gives only about 16/15 deg, so some high-latitude adjustment seems applied in summer. NOT evidence."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://fianz.com/prayer-times/",
+    "source_type": "primary",
+    "publisher": "Federation of Islamic Associations of New Zealand",
+    "quote": "Auckland, New Zealand Blenheim, New Zealand Christchurch, New Zealand Dunedin, New Zealand",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.fiveprayer.app/prayer-times/auckland",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app)",
+    "quote": "FIANZ publishes the official annual prayer timetable used by most New Zealand mosques, based on the Muslim World League (MWL) method.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/auckland",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app)",
+    "quote": "FIANZ publishes the official annual prayer timetable used by most New Zealand mosques, based on the Muslim World League (MWL) method.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: New Zealand has no state Islamic authority; FIANZ's own site serves monthly timetables for about 20 NZ cities (incl. Auckland, Christchurch, Dunedin, Hamilton, Wellington), and a secondary app says most mosques use it. | a1: Only a secondary app names the method (MWL) without FIANZ confirmation, and FIANZ's own tables appear to use Isha about 18 deg rather than MWL 17.",
+   "doubts": [
+    "The FIANZ timetable is loaded by JavaScript; the static page shows only the city list.",
+    "Individual mosques or other groups may publish their own times; none were checked.",
+    "Fajr/Isha angles not stated by FIANZ.",
+    "The high-latitude rule for southern cities like Dunedin in December is unknown though the tables show one is applied.",
+    "Asr school and offsets not stated."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: The FIANZ timetable is loaded by JavaScript; the static page shows only the city list.",
+    "authorities: Individual mosques or other groups may publish their own times; none were checked."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://fianz.com/prayer-times/",
+    "domain": "fianz.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/auckland",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/auckland",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The FIANZ timetable is loaded by JavaScript; the static page shows only the city list.; authorities: Individual mosques or other groups may publish their own times; none were checked.)"
+  ]
+ }
+}

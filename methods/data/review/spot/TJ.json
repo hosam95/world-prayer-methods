@@ -1,0 +1,51 @@
+{
+ "iso2": "TJ",
+ "reviewed_by": "claude-subagent",
+ "batch": "s11",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Islamic Center of Tajikistan (Shuroi Ulamo), national, official site shuroiulamo.tj with a verified timetable. Plausible; a state religious-affairs committee was not checked."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 8,
+   "note": "Primary claims (footer, city offsets, Dushanbe row) pass and carry no parameters. The 18/17 and Hanafi parameters rest only on time-namaz.com (secondary). The footer quote is filed as a 'timetable' claim but only shows site ownership."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T3 is right: no primary Fajr/Isha claim, one secondary domain."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 10,
+   "note": "All 10 apply a1 nationally with Dushanbe-calendar offsets. Khujand is given 7 min (ru) vs 3 min (tj) in two language versions of the same page; 7 cities carry a city_timetable flag for the footnote offsets."
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "data_error",
+   "record": "TJ/a1",
+   "description": "Stored isha_angle 17 (secondary only) is contradicted by the official table: timetables/TJ.a1.json fails (Isha differs 15-18 min, Maghrib +8..11, Dhuhr fixed 12:40 so +25..31). The fit shows Isha = Maghrib + 90 min exactly (worst 0) and Fajr 18 deg (worst 1). The record's parameters do not reproduce the official table."
+  },
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "TJ/khujand",
+   "description": "Russian footnote says Khujand +7 min, Tajik version 3 min (Istaravshan 5 vs 1, Kulob 5 vs 4); the sign convention ('ahead') is interpreted by Qwen."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://shuroiulamo.tj/ru",
+   "description": "Footer copyright quote is filed under 'timetable' but only identifies the site as official."
+  }
+ ],
+ "owner_points": [
+  "Isha for the Tajik Council: the official table shows Maghrib+90 min (fit worst diff 0), while the record says 17 deg (time-namaz.com). Fajr fits 18 deg. File: data/timetables/TJ.a1.json.",
+  "Dhuhr in the official table is a fixed 12:40 every day (+25..+31 min vs astronomical) and Maghrib is about +10 min after sunset: decide how to represent these (offsets or fixed times).",
+  "Russian vs Tajik city-offset footnotes differ (Khujand 7 vs 3 min); decide which is authoritative."
+ ]
+}

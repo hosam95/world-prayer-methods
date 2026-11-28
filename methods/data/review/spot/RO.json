@@ -1,0 +1,37 @@
+{
+ "iso2": "RO",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Muftiyat of the Muslim Cult in Romania (Constanta) is the real national body; its site is gone (HTTP 410), only Wayback copies remain."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "Wikipedia quote on the Muftiyat fits scope. The two 'timetable' claims quote only headings ('Imsakiye Bucuresti', 'Imsakiye Constanta') in a Wayback page of 2015; the check passes but only proves such a heading existed, not a timetable or method. Marked 'primary' on web.archive.org."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: national authority with no stated parameters: correct."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Bucharest fits the country answer; no city-specific evidence."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "http://web.archive.org/web/20170210143446/http://www.muftiyat.ro/ramazan-2015-2/",
+   "description": "Heading-only quotes used as timetable evidence; the timetables themselves are images and cannot be read."
+  }
+ ],
+ "owner_points": [
+  "Does the Muftiyat follow Turkey's Diyanet times (Turkish media call Bucharest times 'provided by Diyanet')? Unverified; ask the Muftiyat if you want it resolved."
+ ]
+}

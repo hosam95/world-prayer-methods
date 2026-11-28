@@ -1,0 +1,714 @@
+{
+ "iso2": "ID",
+ "country": "Indonesia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 345,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "ID",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Religious Affairs of the Republic of Indonesia (Directorate General for Islamic Affairs / Bimas Islam)",
+      "name_original": "Kementerian Agama Republik Indonesia, Direktorat Jenderal Bimbingan Masyarakat Islam (Bimas Islam)",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://bimasislam.kemenag.go.id/jadwalshalat"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://bimasislam.kemenag.go.id/jadwalshalat",
+      "source_type": "primary",
+      "publisher": "Kementerian Agama RI / Ditjen Bimas Islam (official go.id domain)",
+      "quote": "Website Bimas Islam (Direktorat Jenderal Bimbingan Masyarakat Islam Kementerian Agama)",
+      "quote_language": "id",
+      "quote_gloss_en": "Bimas Islam website (Directorate General for the Guidance of Islamic Communities, Ministry of Religious Affairs) — the page's H1 heading is 'JADWAL SHALAT' (Prayer Times), with menu links 'Jadwal Shalat' and 'Jadwal Imsakiyah'.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.kompas.com/tren/read/2025/12/02/210000365/kemenag-jelaskan-dasar-fikih-dan-ilmiah-penetapan-waktu-sholat",
+      "source_type": "secondary",
+      "publisher": "Kompas.com",
+      "quote": "Menanggapi hal tersebut, Kementerian Agama (Kemenag) RI memberikan penjelasan mengenai landasan fikih dan dasar ilmiah yang digunakan dalam menetapkan jadwal sholat nasional.",
+      "quote_language": "id",
+      "quote_gloss_en": "In response, the Ministry of Religious Affairs (Kemenag) of the Republic of Indonesia provided an explanation of the fiqh and scientific basis used in setting the national prayer timetable.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.kompas.com/tren/read/2025/12/02/210000365/kemenag-jelaskan-dasar-fikih-dan-ilmiah-penetapan-waktu-sholat",
+      "source_type": "secondary",
+      "publisher": "Kompas.com (quoting Arsad Hidayat, Direktur Urusan Agama Islam dan Bina Syariah, Kemenag RI)",
+      "quote": "Direktur Urusan Agama Islam dan Bina Syariah, Arsad Hidayat, menegaskan bahwa penetapan waktu Subuh di Indonesia merupakan hasil ijtihad kolektif para ahli falak dan ulama fikih lintas mazhab.",
+      "quote_language": "id",
+      "quote_gloss_en": "Director for Islamic Affairs and Sharia, Arsad Hidayat, affirmed that the determination of the Subuh (Fajr) time in Indonesia is the result of collective ijtihad by falak (Islamic astronomy) experts and fiqh scholars from various madhhabs.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "ID",
+      "source_url": "https://www.kompas.com/tren/read/2025/12/02/210000365/kemenag-jelaskan-dasar-fikih-dan-ilmiah-penetapan-waktu-sholat",
+      "quote": "Ia juga mengakui bahwa perbedaan temuan terkait derajat fajar memang ada di kalangan peneliti, mulai dari minus 18 derajat hingga minus 13 derajat.",
+      "quote_gloss_en": "He also acknowledged that there are indeed differences in findings regarding the dawn angle among researchers, ranging from minus 18 degrees to minus 13 degrees.",
+      "why": "Documents a live controversy over Indonesia's Fajr angle (-19/-20 deg per Kemenag vs -18 to -13 deg observer findings) — directly relevant to the parameter job and to whether AlAdhan's Kemenag 20° Fajr is safe."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official go.id domain hosts Bimas Islam's 'Jadwal Shalat' timetable covering the whole country, and a December 2025 Kompas article confirms Kemenag RI sets the 'jadwal sholat nasional' nationwide. All 41 cities fall under this single national authority; AlAdhan's Singapore/JAKIM picks for some cities are just nearest-neighbor defaults, not evidence of any other Indonesian authority.",
+     "doubts": [
+      "The jadwalshalat page is a JavaScript app; I verified the title and menu but could not inspect per-city data in the fetched HTML.",
+      "No primary document explicitly stating Kemenag's Fajr/Isha angles was fetched in this job (parameters are for a later job), so the exact official angles remain unverified here.",
+      "AlAdhan assigns the Singapore (MUIS) method to 5 Indonesian cities and JAKIM to 1; I found no evidence these authorities publish timetables for Indonesian cities — likely AlAdhan nearest-home-point artifacts."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 561,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 20,
+      "isha_angle": 18,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": {
+       "fajr": 2,
+       "sunrise": -2,
+       "dhuhr": 2,
+       "asr": 2,
+       "maghrib": 2,
+       "isha": 2
+      },
+      "notes": "All times carry a 2-minute ihtiyat (precaution): added (+, shown later) to Subuh, Zuhur, Ashar, Maghrib, Isya; sunrise (Syuruq) is 'dikurangi ihtiyati 2 menit' i.e. shown 2 minutes EARLIER (-2). Imsak is set 10 minutes before Subuh. An elevation correction table (0-250 m: 0 min, +1 min per 250-500 m band up to 2000-2500 m: 6 min) is applied to Maghrib (+) and sunrise (-). Maghrib is defined at sunset (no interval). Fajr -20 deg was reaffirmed by the Bimas Islam Director-General in Dec 2020."
+     },
+     "official_timetable_url": "https://bimasislam.kemenag.go.id/jadwalshalat",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://nu.or.id/nasional/kemenag-kriteria-waktu-subuh-20-derajat-benar-secara-fiqih-dan-sains-fDnQZ",
+       "source_type": "secondary",
+       "publisher": "NU Online (quoting Dirjen Bimas Islam Kemenag RI, Kamaruddin Amin)",
+       "quote": "Kementerian Agama melalui Tim Falakiyah menyepakati bahwa kriteria waktu Subuh pada posisi matahari -20 (minus dua puluh) yang digunakan dalam pembuatan jadwal salat Kementerian Agama sudah benar sesuai fikih dan sains,",
+       "quote_language": "id",
+       "quote_gloss_en": "The Ministry of Religion through its Astronomical Team agreed that the Subuh criterion of the sun at position -20 (minus twenty) degrees used in producing the Ministry's prayer timetable is correct according to fiqh and science.",
+       "supports": {
+        "fajr_angle": 20
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.salat.id/panduan/metode-perhitungan",
+       "source_type": "secondary",
+       "publisher": "salat.id (method guide)",
+       "quote": "Kemenag menetapkan sudut fajar (Subuh) sebesar 20° dan sudut isya 18° di bawah ufuk.",
+       "quote_language": "id",
+       "quote_gloss_en": "Kemenag sets the dawn (Subuh) angle at 20 degrees and the Isha angle at 18 degrees below the horizon.",
+       "supports": {
+        "fajr_angle": 20,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://mimikamuslim.com/artikel/detail/210",
+       "source_type": "secondary",
+       "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+       "quote": "2. Subuh saat Matahari berada pada sudut -20° di bawah",
+       "quote_language": "id",
+       "quote_gloss_en": "Subuh when the Sun is at an angle of -20 degrees below (the eastern horizon)",
+       "supports": {
+        "fajr_angle": 20
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://mimikamuslim.com/artikel/detail/210",
+       "source_type": "secondary",
+       "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+       "quote": "horizon Timur ditambah ihtiyati 2 menit.",
+       "quote_language": "id",
+       "quote_gloss_en": "(for Subuh:) ...eastern horizon, plus 2 minutes of ihtiyat (precaution)",
+       "supports": {
+        "offsets_min": 2
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://mimikamuslim.com/artikel/detail/210",
+       "source_type": "secondary",
+       "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+       "quote": "3. Syuruq / Terbit saat Matahari terbit dikurangi ihtiyati 2",
+       "quote_language": "id",
+       "quote_gloss_en": "Sunrise when the Sun rises, minus 2 minutes of ihtiyat — i.e. displayed 2 minutes EARLIER than astronomical sunrise (offset -2)",
+       "supports": {
+        "offsets_min": 2
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://mimikamuslim.com/artikel/detail/210",
+       "source_type": "secondary",
+       "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+       "quote": "(zawal/istiwa/noon) ditambah ihtiyati 2 menit.",
+       "quote_language": "id",
+       "quote_gloss_en": "(for Zuhur:) (at meridian crossing/noon) plus 2 minutes of ihtiyat",
+       "supports": {
+        "offsets_min": 2
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://mimikamuslim.com/artikel/detail/210",
+       "source_type": "secondary",
+       "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+       "quote": "7. Maghrib saat Matahari terbenam ditambah ihtiyati 2",
+       "quote_language": "id",
+       "quote_gloss_en": "Maghrib at sunset plus 2 minutes of ihtiyat (i.e. shown 2 minutes LATER than sunset)",
+       "supports": {
+        "offsets_min": 2
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://mimikamuslim.com/artikel/detail/210",
+       "source_type": "secondary",
+       "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+       "quote": "8. Isya' saat Matahari berada pada sudut -18° di bawah",
+       "quote_language": "id",
+       "quote_gloss_en": "Isha when the Sun is at an angle of -18 degrees below (the western horizon)",
+       "supports": {
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://mimikamuslim.com/artikel/detail/210",
+       "source_type": "secondary",
+       "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+       "quote": "6. Ashar saat panjang bayangan Matahari = panjang",
+       "quote_language": "id",
+       "quote_gloss_en": "Asr when the Sun's shadow length = length (of the object + its shadow at Zuhur) — the 1x standard (non-Hanafi) shadow rule; item 6 continues 'benda + panjang bayangan benda waktu Zuhur ditambah ihtiyati 2 menit'",
+       "supports": {
+        "offsets_min": 2
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.salat.id/panduan/metode-perhitungan",
+       "source_type": "secondary",
+       "publisher": "salat.id (method guide)",
+       "quote": "Waktu Ashar dihitung dengan mazhab Syafi'i, yaitu ketika panjang bayangan sama dengan tinggi benda ditambah panjang bayangan saat Dzuhur.",
+       "quote_language": "id",
+       "quote_gloss_en": "Asr time is calculated according to the Shafi'i school, i.e. when the shadow length equals the object's height plus the shadow length at Zuhur (1x shadow).",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://mimikamuslim.com/artikel/detail/210",
+       "source_type": "secondary",
+       "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+       "quote": "1. Imsak 10 menit sebelum waktu",
+       "quote_language": "id",
+       "quote_gloss_en": "Imsak (end of sahur) 10 minutes before the Subuh time",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [
+      {
+       "category": "other",
+       "country": "ID",
+       "source_url": "https://nu.or.id/nasional/kemenag-kriteria-waktu-subuh-20-derajat-benar-secara-fiqih-dan-sains-fDnQZ",
+       "quote": "Hal itu ditegaskan Kamaruddin merespons hasil kajian Majelis Tarjih Muhammadiyah yang mengatakan bahwa waktu subuh pada posisi -18 (minus delapan belas) derajat lebih akurat.",
+       "quote_language": "id",
+       "why": "Muhammadiyah, Indonesia's other major authority, advocates -18 deg for Fajr instead of Kemenag's -20 deg (~8 min difference), which matters if a software package offers per-authority methods for Indonesia."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Fajr 20° is stated by the Bimas Islam Director-General himself (via NU Online; the primary kalteng.kemenag.go.id page failed to load), and the full criteria list (Fajr 20°, Isha 18°, 1x shadow Asr, ±2 min ihtiyat, Imsak -10 min) is reprinted verbatim from a Kemenag regional hisab body (BHR Kabupaten Mimika) and corroborated by a second independent method guide. Isha 18° rests only on secondary sources, so overall confidence is medium rather than high.",
+      "doubts": [
+       "No primary kemenag.go.id page stating the Isha 18° angle could be loaded (bimasislam page is a JS app; kalteng.kemenag.go.id news page fetch failed twice).",
+       "The exact ±2 minute ihtiyat values come from a regional BHRD reprint of the criteria, not a nationally published regulation; individual BHRs may apply the elevation correction table differently.",
+       "No high-latitude rule found or needed for Indonesia (max major-city |latitude| 10.2 deg).",
+       "The official bimasislam.jadwalshalat page itself shows no methodology footnote in its HTML."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "ID",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Religious Affairs of the Republic of Indonesia (Directorate General for Islamic Affairs / Bimas Islam)",
+    "name_original": "Kementerian Agama Republik Indonesia, Direktorat Jenderal Bimbingan Masyarakat Islam (Bimas Islam)",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://bimasislam.kemenag.go.id/jadwalshalat",
+    "parameters": {
+     "fajr_angle": 20,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 2,
+      "sunrise": -2,
+      "dhuhr": 2,
+      "asr": 2,
+      "maghrib": 2,
+      "isha": 2
+     },
+     "notes": "All times carry a 2-minute ihtiyat (precaution): added (+, shown later) to Subuh, Zuhur, Ashar, Maghrib, Isya; sunrise (Syuruq) is 'dikurangi ihtiyati 2 menit' i.e. shown 2 minutes EARLIER (-2). Imsak is set 10 minutes before Subuh. An elevation correction table (0-250 m: 0 min, +1 min per 250-500 m band up to 2000-2500 m: 6 min) is applied to Maghrib (+) and sunrise (-). Maghrib is defined at sunset (no interval). Fajr -20 deg was reaffirmed by the Bimas Islam Director-General in Dec 2020."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://bimasislam.kemenag.go.id/jadwalshalat",
+    "source_type": "primary",
+    "publisher": "Kementerian Agama RI / Ditjen Bimas Islam (official go.id domain)",
+    "quote": "Website Bimas Islam (Direktorat Jenderal Bimbingan Masyarakat Islam Kementerian Agama)",
+    "quote_language": "id",
+    "quote_gloss_en": "Bimas Islam website (Directorate General for the Guidance of Islamic Communities, Ministry of Religious Affairs) — the page's H1 heading is 'JADWAL SHALAT' (Prayer Times), with menu links 'Jadwal Shalat' and 'Jadwal Imsakiyah'.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.kompas.com/tren/read/2025/12/02/210000365/kemenag-jelaskan-dasar-fikih-dan-ilmiah-penetapan-waktu-sholat",
+    "source_type": "secondary",
+    "publisher": "Kompas.com",
+    "quote": "Menanggapi hal tersebut, Kementerian Agama (Kemenag) RI memberikan penjelasan mengenai landasan fikih dan dasar ilmiah yang digunakan dalam menetapkan jadwal sholat nasional.",
+    "quote_language": "id",
+    "quote_gloss_en": "In response, the Ministry of Religious Affairs (Kemenag) of the Republic of Indonesia provided an explanation of the fiqh and scientific basis used in setting the national prayer timetable.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.kompas.com/tren/read/2025/12/02/210000365/kemenag-jelaskan-dasar-fikih-dan-ilmiah-penetapan-waktu-sholat",
+    "source_type": "secondary",
+    "publisher": "Kompas.com (quoting Arsad Hidayat, Direktur Urusan Agama Islam dan Bina Syariah, Kemenag RI)",
+    "quote": "Direktur Urusan Agama Islam dan Bina Syariah, Arsad Hidayat, menegaskan bahwa penetapan waktu Subuh di Indonesia merupakan hasil ijtihad kolektif para ahli falak dan ulama fikih lintas mazhab.",
+    "quote_language": "id",
+    "quote_gloss_en": "Director for Islamic Affairs and Sharia, Arsad Hidayat, affirmed that the determination of the Subuh (Fajr) time in Indonesia is the result of collective ijtihad by falak (Islamic astronomy) experts and fiqh scholars from various madhhabs.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://nu.or.id/nasional/kemenag-kriteria-waktu-subuh-20-derajat-benar-secara-fiqih-dan-sains-fDnQZ",
+    "source_type": "secondary",
+    "publisher": "NU Online (quoting Dirjen Bimas Islam Kemenag RI, Kamaruddin Amin)",
+    "quote": "Kementerian Agama melalui Tim Falakiyah menyepakati bahwa kriteria waktu Subuh pada posisi matahari -20 (minus dua puluh) yang digunakan dalam pembuatan jadwal salat Kementerian Agama sudah benar sesuai fikih dan sains,",
+    "quote_language": "id",
+    "quote_gloss_en": "The Ministry of Religion through its Astronomical Team agreed that the Subuh criterion of the sun at position -20 (minus twenty) degrees used in producing the Ministry's prayer timetable is correct according to fiqh and science.",
+    "supports": {
+     "fajr_angle": 20
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.salat.id/panduan/metode-perhitungan",
+    "source_type": "secondary",
+    "publisher": "salat.id (method guide)",
+    "quote": "Kemenag menetapkan sudut fajar (Subuh) sebesar 20° dan sudut isya 18° di bawah ufuk.",
+    "quote_language": "id",
+    "quote_gloss_en": "Kemenag sets the dawn (Subuh) angle at 20 degrees and the Isha angle at 18 degrees below the horizon.",
+    "supports": {
+     "fajr_angle": 20,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "source_type": "secondary",
+    "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+    "quote": "2. Subuh saat Matahari berada pada sudut -20° di bawah",
+    "quote_language": "id",
+    "quote_gloss_en": "Subuh when the Sun is at an angle of -20 degrees below (the eastern horizon)",
+    "supports": {
+     "fajr_angle": 20
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "source_type": "secondary",
+    "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+    "quote": "horizon Timur ditambah ihtiyati 2 menit.",
+    "quote_language": "id",
+    "quote_gloss_en": "(for Subuh:) ...eastern horizon, plus 2 minutes of ihtiyat (precaution)",
+    "supports": {
+     "offsets_min": 2
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "source_type": "secondary",
+    "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+    "quote": "3. Syuruq / Terbit saat Matahari terbit dikurangi ihtiyati 2",
+    "quote_language": "id",
+    "quote_gloss_en": "Sunrise when the Sun rises, minus 2 minutes of ihtiyat — i.e. displayed 2 minutes EARLIER than astronomical sunrise (offset -2)",
+    "supports": {
+     "offsets_min": 2
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "source_type": "secondary",
+    "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+    "quote": "(zawal/istiwa/noon) ditambah ihtiyati 2 menit.",
+    "quote_language": "id",
+    "quote_gloss_en": "(for Zuhur:) (at meridian crossing/noon) plus 2 minutes of ihtiyat",
+    "supports": {
+     "offsets_min": 2
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "source_type": "secondary",
+    "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+    "quote": "7. Maghrib saat Matahari terbenam ditambah ihtiyati 2",
+    "quote_language": "id",
+    "quote_gloss_en": "Maghrib at sunset plus 2 minutes of ihtiyat (i.e. shown 2 minutes LATER than sunset)",
+    "supports": {
+     "offsets_min": 2
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "source_type": "secondary",
+    "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+    "quote": "8. Isya' saat Matahari berada pada sudut -18° di bawah",
+    "quote_language": "id",
+    "quote_gloss_en": "Isha when the Sun is at an angle of -18 degrees below (the western horizon)",
+    "supports": {
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "source_type": "secondary",
+    "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+    "quote": "6. Ashar saat panjang bayangan Matahari = panjang",
+    "quote_language": "id",
+    "quote_gloss_en": "Asr when the Sun's shadow length = length (of the object + its shadow at Zuhur) — the 1x standard (non-Hanafi) shadow rule; item 6 continues 'benda + panjang bayangan benda waktu Zuhur ditambah ihtiyati 2 menit'",
+    "supports": {
+     "offsets_min": 2
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.salat.id/panduan/metode-perhitungan",
+    "source_type": "secondary",
+    "publisher": "salat.id (method guide)",
+    "quote": "Waktu Ashar dihitung dengan mazhab Syafi'i, yaitu ketika panjang bayangan sama dengan tinggi benda ditambah panjang bayangan saat Dzuhur.",
+    "quote_language": "id",
+    "quote_gloss_en": "Asr time is calculated according to the Shafi'i school, i.e. when the shadow length equals the object's height plus the shadow length at Zuhur (1x shadow).",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "source_type": "secondary",
+    "publisher": "Mimika Muslim (reprinting 'Kriteria Jadwal Shalat Kementerian Agama RI', source: BHR Daerah Kabupaten Mimika)",
+    "quote": "1. Imsak 10 menit sebelum waktu",
+    "quote_language": "id",
+    "quote_gloss_en": "Imsak (end of sahur) 10 minutes before the Subuh time",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "ID",
+    "source_url": "https://www.kompas.com/tren/read/2025/12/02/210000365/kemenag-jelaskan-dasar-fikih-dan-ilmiah-penetapan-waktu-sholat",
+    "quote": "Ia juga mengakui bahwa perbedaan temuan terkait derajat fajar memang ada di kalangan peneliti, mulai dari minus 18 derajat hingga minus 13 derajat.",
+    "quote_gloss_en": "He also acknowledged that there are indeed differences in findings regarding the dawn angle among researchers, ranging from minus 18 degrees to minus 13 degrees.",
+    "why": "Documents a live controversy over Indonesia's Fajr angle (-19/-20 deg per Kemenag vs -18 to -13 deg observer findings) — directly relevant to the parameter job and to whether AlAdhan's Kemenag 20° Fajr is safe."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: The official go.id domain hosts Bimas Islam's 'Jadwal Shalat' timetable covering the whole country, and a December 2025 Kompas article confirms Kemenag RI sets the 'jadwal sholat nasional' nationwide. All 41 cities fall under this single national authority; AlAdhan's Singapore/JAKIM picks for some cities are just nearest-neighbor defaults, not evidence of any other Indonesian authority. | a1: Fajr 20° is stated by the Bimas Islam Director-General himself (via NU Online; the primary kalteng.kemenag.go.id page failed to load), and the full criteria list (Fajr 20°, Isha 18°, 1x shadow Asr, ±2 min ihtiyat, Imsak -10 min) is reprinted verbatim from a Kemenag regional hisab body (BHR Kabupaten Mimika) and corroborated by a second independent method guide. Isha 18° rests only on secondary sources, so overall confidence is medium rather than high.",
+   "doubts": [
+    "The jadwalshalat page is a JavaScript app; I verified the title and menu but could not inspect per-city data in the fetched HTML.",
+    "No primary document explicitly stating Kemenag's Fajr/Isha angles was fetched in this job (parameters are for a later job), so the exact official angles remain unverified here.",
+    "AlAdhan assigns the Singapore (MUIS) method to 5 Indonesian cities and JAKIM to 1; I found no evidence these authorities publish timetables for Indonesian cities — likely AlAdhan nearest-home-point artifacts.",
+    "No primary kemenag.go.id page stating the Isha 18° angle could be loaded (bimasislam page is a JS app; kalteng.kemenag.go.id news page fetch failed twice).",
+    "The exact ±2 minute ihtiyat values come from a regional BHRD reprint of the criteria, not a nationally published regulation; individual BHRs may apply the elevation correction table differently.",
+    "No high-latitude rule found or needed for Indonesia (max major-city |latitude| 10.2 deg).",
+    "The official bimasislam.jadwalshalat page itself shows no methodology footnote in its HTML."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: No primary kemenag.go.id page stating the Isha 18° angle could be loaded (bimasislam page is a JS app; kalteng.kemenag.go.id news page fetch failed twice).",
+    "a1: The exact ±2 minute ihtiyat values come from a regional BHRD reprint of the criteria, not a nationally published regulation; individual BHRs may apply the elevation correction table differently.",
+    "a1: No high-latitude rule found or needed for Indonesia (max major-city |latitude| 10.2 deg).",
+    "a1: The official bimasislam.jadwalshalat page itself shows no methodology footnote in its HTML."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 14
+  },
+  "claims": [
+   {
+    "source_url": "https://bimasislam.kemenag.go.id/jadwalshalat",
+    "domain": "kemenag.go.id",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.kompas.com/tren/read/2025/12/02/210000365/kemenag-jelaskan-dasar-fikih-dan-ilmiah-penetapan-waktu-sholat",
+    "domain": "kompas.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.kompas.com/tren/read/2025/12/02/210000365/kemenag-jelaskan-dasar-fikih-dan-ilmiah-penetapan-waktu-sholat",
+    "domain": "kompas.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://nu.or.id/nasional/kemenag-kriteria-waktu-subuh-20-derajat-benar-secara-fiqih-dan-sains-fDnQZ",
+    "domain": "nu.or.id",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.salat.id/panduan/metode-perhitungan",
+    "domain": "salat.id",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "domain": "mimikamuslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "domain": "mimikamuslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "domain": "mimikamuslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "domain": "mimikamuslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "domain": "mimikamuslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "domain": "mimikamuslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "domain": "mimikamuslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.salat.id/panduan/metode-perhitungan",
+    "domain": "salat.id",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mimikamuslim.com/artikel/detail/210",
+    "domain": "mimikamuslim.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: No primary kemenag.go.id page stating the Isha 18° angle could be loaded (bimasislam page is a JS app; kalteng.kemenag.go.id news page fetch failed twice).; a1: The exact ±2 minute ihtiyat values come from a regional BHRD reprint of the criteria, not a nationally published regulation; individual BHRs may apply the elevation correction table differently.; a1: No high-latitude rule found or need)"
+  ]
+ }
+}

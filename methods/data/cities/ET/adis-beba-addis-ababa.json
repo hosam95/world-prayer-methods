@@ -1,0 +1,61 @@
+{
+ "city_id": "ET/adis-beba-addis-ababa",
+ "city": "Ādīs Ᾱbeba (Addis Ababa)",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "ET.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ET/adis-beba-addis-ababa",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Low-latitude cities in one time zone; no regional authority found, so the national council (a1) applies.",
+   "doubts": [
+    "EIASC publishes no parameters (see country research)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": "a1",
+  "authority_name": "Ethiopian Islamic Affairs Supreme Council (EIASC, Majlis)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

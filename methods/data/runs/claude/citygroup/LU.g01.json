@@ -1,0 +1,48 @@
+{
+ "cities": [
+  {
+   "city_id": "LU/luxembourg-ville",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": ["high_latitude"],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://shoura.lu/wp-content/uploads/2026/09/Prayer-Timetable-2026-EN.pdf",
+     "source_type": "primary",
+     "publisher": "Shoura - Assemblée de la Communauté Musulmane du Grand-Duché de Luxembourg",
+     "quote": "21.06. Sunday 06. 03:29 05:28 13:37 17:56 21:46 23:45",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://shoura.lu/wp-content/uploads/2026/09/Prayer-Timetable-2026-EN.pdf",
+     "source_type": "primary",
+     "publisher": "Shoura - Assemblée de la Communauté Musulmane du Grand-Duché de Luxembourg",
+     "quote": "PRAYER TIMETABLE JUNE 1448/2026",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Shoura publishes one national timetable (the country is essentially one city), so it applies to Luxembourg-Ville; no regional authority exists.",
+    "doubts": [
+      "The 2026 timetable PDF states no calculation parameters and no high-latitude rule; its June rows still give Fajr (03:29) and Isha (23:45) on the solstice, when the sun at 49.6 N does not reach 18 deg below the horizon, so some unstated fallback is used.",
+      "The timetable gives one set of times without naming a reference town; whether it is computed for Luxembourg-Ville is assumed, not stated."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

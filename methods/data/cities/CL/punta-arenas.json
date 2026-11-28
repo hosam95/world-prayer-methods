@@ -1,0 +1,161 @@
+{
+ "city_id": "CL/punta-arenas",
+ "city": "Punta Arenas",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CL/punta-arenas",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable",
+   "timezone_differs"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://centroislamicodechile.cl/",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile",
+    "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+    "quote_language": "es",
+    "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with time-change updates.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-18.pdf",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+    "quote": "NOVIEMBRE 2026 - 1448 PUNTA ARENAS - MAGALLANES",
+    "quote_language": "es",
+    "quote_gloss_en": "November 2026 (1448 AH) timetable for Punta Arenas - Magallanes",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-18.pdf",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+    "quote": "domingo 01 de noviembre 3:19 6:07 13:34 17:36 21:01 23:27",
+    "quote_language": "es",
+    "quote_gloss_en": "Sunday 1 November: Fajr 3:19, sunrise 6:07, Dhuhr 13:34, Asr 17:36, Maghrib 21:01, Isha 23:27",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-18.pdf",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+    "quote": "lunes 30 de noviembre 3:05 5:23 13:39 18:01 21:55 23:59",
+    "quote_language": "es",
+    "quote_gloss_en": "Monday 30 November: Fajr 3:05, sunrise 5:23, Dhuhr 13:39, Asr 18:01, Maghrib 21:55, Isha 23:59",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The Centre publishes a monthly Punta Arenas timetable, so the national community authority applies, but its high-latitude rule is not stated anywhere I could find; no local mosque or Magallanes authority publishing times was found.",
+   "doubts": [
+    "The Centre's monthly PDFs give clock times only and state no method: Fajr/Isha angles, Asr school, Maghrib delay and any offsets are unknown from text.",
+    "High-latitude rule unknown: no text on the Centre's site or in the PDFs names one. Derived (my calculation, not evidence): the Sun is about 18/17.5 deg down at Fajr/Isha on 1 Nov but only about 12.5 deg on 30 Nov, while Fajr drifts only 3:19 -> 3:05 and Isha 23:27 -> 23:59 (never past midnight). This looks like an adjustment (e.g. nearest latitude or a cap before midnight) starting in early November; the actual rule and the December/January behaviour need the December PDF or a direct answer from the Centre.",
+    "America/Punta_Arenas keeps UTC-3 all year (Magallanes), unlike Santiago; Dhuhr 13:34-13:39 fits UTC-3 for 70.92 W.",
+    "No Chilean or regional ruling on Fajr/Isha when twilight persists was found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Center of Chile (As-Salam Mosque)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Researcher's rough check (own solar calculation against the published table, NOT evidence): October 2026 PDFs: Santiago Fajr about -17.0°, Isha about -18.2°; Punta Arenas Fajr about -17.5°, Isha about -17.7°; Maghrib about 4-7 min after sunset; Asr shadow factor about 1.07. Per-city PDFs exist for all five listed cities (Santiago, Valparaíso via Viña del Mar, Concepción, Coyhaique, Punta Arenas) and could be used for a timetable check."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 53.2 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://centroislamicodechile.cl/",
+    "domain": "centroislamicodechile.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-18.pdf",
+    "domain": "radioislam.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-18.pdf",
+    "domain": "radioislam.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-18.pdf",
+    "domain": "radioislam.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 53.2 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No state authority; it is a community body.; authorities: The timetable page URL (horarios-octubre) appears to change monthly.; a1: All parameters unknown from text sources.; a1: The high-latitude rule for Punta Arenas (53°S) in December is unknown; the October table still shows a regular Isha.; a1: Timetable PDFs need PDF text extraction (pypdf is not installed for methods.py fetch).)"
+  ]
+ }
+}

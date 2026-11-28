@@ -1,0 +1,36 @@
+{
+ "city_id": "IN/jammu",
+ "applies": "community_split",
+ "authority_id": null,
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "disputed_territory"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+   "source_type": "primary",
+   "publisher": "Dawat-e-Islami",
+   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Jammu is in Indian-administered Jammu and Kashmir (disputed with Pakistan) but uses IST like the rest of India; no J&K Grand Mufti, Waqf Board or Jammu timetable was found, so the Indian community split (a1/a2) applies by default.",
+  "doubts": [
+   "Pakistan-administered AJK publishes official Hanafi and Jafari Sehri/Iftar tables (Kashmir English report), showing a ~10 min sectarian difference; nothing comparable was found for Indian-administered Jammu.",
+   "Jammu has Shia and Ahl-e-Hadith communities whose times may differ; no source found.",
+   "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source."
+  ],
+  "contested": false
+ }
+}

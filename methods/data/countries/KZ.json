@@ -1,0 +1,483 @@
+{
+ "iso2": "KZ",
+ "country": "Kazakhstan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 229,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "KZ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Spiritual Administration of Muslims of Kazakhstan (QMDb)",
+      "name_original": "Қазақстан мұсылмандары Діни басқармасы",
+      "type": "religious_council",
+      "scope": "city_list",
+      "regions": null,
+      "cities": [
+       "KZ/almaty",
+       "KZ/shymkent",
+       "KZ/astana",
+       "KZ/aktobe",
+       "KZ/karaganda",
+       "KZ/aktau",
+       "KZ/semey",
+       "KZ/pavlodar",
+       "KZ/kyzylorda",
+       "KZ/ust-kamenogorsk"
+      ],
+      "community": "Sunni (Hanafi, majority administration)",
+      "official_timetable_url": "https://www.muftyat.kz/kk/namaz_times/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.muftyat.kz/ru/namaz_times/",
+      "source_type": "primary",
+      "publisher": "Spiritual Administration of Muslims of Kazakhstan",
+      "quote": "Таблица намаза - Официальный сайт Духовного управления мусульман Казахстана",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer time table - Official site of the Spiritual Administration of Muslims of Kazakhstan (page title/h1 of the official prayer-table page)",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+      "source_type": "primary",
+      "publisher": "Spiritual Administration of Muslims of Kazakhstan",
+      "quote": "Қазақстан мұсылмандары Діни басқармасының ресми сайты",
+      "quote_language": "kk",
+      "quote_gloss_en": "Official site of the Spiritual Administration of Muslims of Kazakhstan",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+      "source_type": "primary",
+      "publisher": "Spiritual Administration of Muslims of Kazakhstan",
+      "quote": "Астана қаласыАлматы қаласыШымкент қаласыАягөз қаласыСемей қаласы",
+      "quote_language": "kk",
+      "quote_gloss_en": "City list on the official prayer-table page begins with: city of Astana, city of Almaty, city of Shymkent, Ayagoz, city of Semey (the page lists ~100 cities, incl. Aktobe, Karaganda, Aktau, Pavlodar, Kyzylorda, Ust-Kamenogorsk/Oskemen)",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The QMDb (Spiritual Administration of Muslims of Kazakhstan), the state-recognized muftiate, publishes a national prayer-time table on its official site (muftyat.kz), with a city list that includes all 10 major cities; this is confirmed by the primary source page itself.",
+     "doubts": [
+      "A second domain, muftiyat.kz, serves apparently identical content; which domain is the canonical one could not be verified, but muftyat.kz matches the administration's own Telegram handle reference to its official site.",
+      "A search snippet for the kk timetable page says 'Намаз уақыты ҚМДБ методологиясымен есептелген*' ('Prayer times are calculated according to the QMDb methodology'), but that text did not appear in the fetched page content, so it is not cited.",
+      "The exact calculation parameters (angles, minute offsets, high-latitude rule) are out of scope for this record and were not collected.",
+      "Community/other publishers (azan.kz, namaz.day, islamicfinder.org) exist but no evidence was found that any city is officially covered by a different authority."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 884,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "hanafi",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Primary sources confirm QMDb uses its own proprietary method: the official timetable is footnoted 'Намаз уақыты ҚМДБ методологиясымен есептелген*.' (times calculated with QMDb methodology), and a dedicated settings page (namaz.muftyat.kz/kk/namaz/settings/) covers 'намаз уақытын есептеу методы, екінті намазын есептеу, уақыттарды қолмен түзету' (method of calculation, Asr calculation, manual time adjustments) — but the page content is JS-rendered and the actual angle values could not be retrieved. asr_school='hanafi' rests only on a secondary site (qoran.kz) recommending Hanafi Asr for the QMDb method; the community is Hanafi-majority but no QMDb document stating the shadow factor was found. A PDF titled 'Намаз уақыттары қалай есептеледі?' (namaztimes.kz/books/namaz/eng.pdf) likely describes the method but could not be read (PDF). No Ramadan-specific Isha rule or offset minutes found."
+     },
+     "official_timetable_url": "https://www.muftyat.kz/kk/namaz_times/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+       "source_type": "primary",
+       "publisher": "Қазақстан мұсылмандары Діни басқармасы (QMDb, official site)",
+       "quote": "Намаз уақыты ҚМДБ методологиясымен есептелген*.",
+       "quote_language": "kk",
+       "quote_gloss_en": "Prayer times are calculated according to the QMDb methodology* (asterisked footnote on the official yearly/monthly timetable).",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://namaz.muftyat.kz/kk/namaz/settings/",
+       "source_type": "primary",
+       "publisher": "ҚМДБ official namaz site (namaz.muftyat.kz)",
+       "quote": "Намаз уақытының баптаулары 3 бөлімнен тұрады. Бірінші бөлім: нұсқаулық, намаз уақытын есептеу методы, екінті намазын есептеу, уақыттарды қолмен түзету бөліктерінен тұрады.",
+       "quote_language": "kk",
+       "quote_gloss_en": "The prayer-time settings consist of 3 sections. The first section consists of: an instruction, the prayer-time calculation method, the Asr calculation, and manual time adjustment. (Note: this text was obtained from the page's indexed metadata; the page body is JavaScript-rendered and the underlying method values were not exposed in static HTML.)",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://namaz.muftyat.kz/ru/namaz/api/",
+       "source_type": "primary",
+       "publisher": "ҚМДБ official namaz site (namaz.muftyat.kz)",
+       "quote": "API время намазов с сайта muftyat.kz",
+       "quote_language": "ru",
+       "quote_gloss_en": "Prayer-times API of the muftyat.kz site (official machine-readable access to QMDb timetables: api.muftyat.kz/prayer-times/Year/Lat/Lng).",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://qoran.kz/kk/namaz/almaty.html",
+       "source_type": "secondary",
+       "publisher": "qoran.kz (Kazakhstan prayer-times calculator site)",
+       "quote": "Қазақстан үшін «ҚМДБ (Казахстан)» әдісін және ханафи екінтіні таңдаңыз.",
+       "quote_language": "kk",
+       "quote_gloss_en": "For Kazakhstan select the 'QMDb (Kazakhstan)' method and Hanafi Asr. (Secondary source; lists DUMK/QMDb as a distinct selectable calculation method and recommends Hanafi Asr for it.)",
+       "supports": {
+        "asr_school": "hanafi"
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://namaz.day/kz/city/kyzylorda",
+       "source_type": "secondary",
+       "publisher": "namaz.day (third-party prayer-times site)",
+       "quote": "Қазақстан мұсылмандары діни басқармасы,",
+       "quote_language": "kk",
+       "quote_gloss_en": "'Spiritual Administration of Muslims of Kazakhstan' — listed as one of 19 distinct calculation methods selectable on the site. (Confirms the QMDb method is treated as a distinct authority method by third parties; no angle values stated on the page.)",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [
+      {
+       "category": "official_timetable",
+       "country": "KZ",
+       "source_url": "https://namaz.muftyat.kz/ru/namaz/api/",
+       "quote": "https://api.muftyat.kz/prayer-times/Год/Широта/Долгота",
+       "quote_language": "ru",
+       "why": "QMDb exposes an official public REST API for its prayer times (year/lat/lng), directly usable as a ground-truth data source for the software package."
+      },
+      {
+       "category": "other",
+       "country": "KZ",
+       "source_url": "https://namaztimes.kz/information/21",
+       "quote": "Намаз уақыттары қалай есептеледі?",
+       "quote_language": "kk",
+       "why": "A Kazakhstan prayer-times site publishes a PDF (namaztimes.kz/books/namaz/eng.pdf) explaining how prayer times are calculated — a likely candidate source for the QMDb angle values, but it is a PDF and could not be read in this session."
+      },
+      {
+       "category": "edge_case",
+       "country": "KZ",
+       "source_url": "https://namaz.day/kz/city/astana",
+       "quote": "Біздің сайтта мұндай жағдайларда басқа әдістер қолданылады, мысалы, түн ортасы әдісі, бұрыштық әдіс, тұрақты интервалдар және басқалары.",
+       "quote_language": "kk",
+       "why": "Shows how a third-party site substitutes middle-of-night/angle/fixed-interval rules at very low or high latitudes — relevant design context, though it says nothing about QMDb's own high-latitude rule."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Primary sources confirm QMDb applies a distinct proprietary 'QMDb methodology' (footnoted on the official timetable and described on an official settings page), but no retrieved page states the Fajr/Isha angles, offsets, or high-latitude rule; the methodology page content is JS-rendered and the only likely explanatory document is an unreadable PDF.",
+      "doubts": [
+       "Fajr angle unverified — no primary or secondary page retrieved states it",
+       "Isha angle/interval unverified",
+       "Maghrib offset (if any) unverified",
+       "asr_school='hanafi' rests only on a secondary calculator site, not a QMDb document",
+       "High-latitude rule and minute offsets (ihtiyat) unknown",
+       "The asterisk on 'ҚМДБ методологиясымен есептелген*' implies an explanatory footnote that was not retrievable from the static page"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "KZ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Spiritual Administration of Muslims of Kazakhstan (QMDb)",
+    "name_original": "Қазақстан мұсылмандары Діни басқармасы",
+    "type": "religious_council",
+    "scope": "city_list",
+    "regions": null,
+    "cities": [
+     "KZ/almaty",
+     "KZ/shymkent",
+     "KZ/astana",
+     "KZ/aktobe",
+     "KZ/karaganda",
+     "KZ/aktau",
+     "KZ/semey",
+     "KZ/pavlodar",
+     "KZ/kyzylorda",
+     "KZ/ust-kamenogorsk"
+    ],
+    "community": "Sunni (Hanafi, majority administration)",
+    "official_timetable_url": "https://www.muftyat.kz/kk/namaz_times/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Primary sources confirm QMDb uses its own proprietary method: the official timetable is footnoted 'Намаз уақыты ҚМДБ методологиясымен есептелген*.' (times calculated with QMDb methodology), and a dedicated settings page (namaz.muftyat.kz/kk/namaz/settings/) covers 'намаз уақытын есептеу методы, екінті намазын есептеу, уақыттарды қолмен түзету' (method of calculation, Asr calculation, manual time adjustments) — but the page content is JS-rendered and the actual angle values could not be retrieved. asr_school='hanafi' rests only on a secondary site (qoran.kz) recommending Hanafi Asr for the QMDb method; the community is Hanafi-majority but no QMDb document stating the shadow factor was found. A PDF titled 'Намаз уақыттары қалай есептеледі?' (namaztimes.kz/books/namaz/eng.pdf) likely describes the method but could not be read (PDF). No Ramadan-specific Isha rule or offset minutes found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.muftyat.kz/ru/namaz_times/",
+    "source_type": "primary",
+    "publisher": "Spiritual Administration of Muslims of Kazakhstan",
+    "quote": "Таблица намаза - Официальный сайт Духовного управления мусульман Казахстана",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer time table - Official site of the Spiritual Administration of Muslims of Kazakhstan (page title/h1 of the official prayer-table page)",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+    "source_type": "primary",
+    "publisher": "Spiritual Administration of Muslims of Kazakhstan",
+    "quote": "Қазақстан мұсылмандары Діни басқармасының ресми сайты",
+    "quote_language": "kk",
+    "quote_gloss_en": "Official site of the Spiritual Administration of Muslims of Kazakhstan",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+    "source_type": "primary",
+    "publisher": "Spiritual Administration of Muslims of Kazakhstan",
+    "quote": "Астана қаласыАлматы қаласыШымкент қаласыАягөз қаласыСемей қаласы",
+    "quote_language": "kk",
+    "quote_gloss_en": "City list on the official prayer-table page begins with: city of Astana, city of Almaty, city of Shymkent, Ayagoz, city of Semey (the page lists ~100 cities, incl. Aktobe, Karaganda, Aktau, Pavlodar, Kyzylorda, Ust-Kamenogorsk/Oskemen)",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+    "source_type": "primary",
+    "publisher": "Қазақстан мұсылмандары Діни басқармасы (QMDb, official site)",
+    "quote": "Намаз уақыты ҚМДБ методологиясымен есептелген*.",
+    "quote_language": "kk",
+    "quote_gloss_en": "Prayer times are calculated according to the QMDb methodology* (asterisked footnote on the official yearly/monthly timetable).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://namaz.muftyat.kz/kk/namaz/settings/",
+    "source_type": "primary",
+    "publisher": "ҚМДБ official namaz site (namaz.muftyat.kz)",
+    "quote": "Намаз уақытының баптаулары 3 бөлімнен тұрады. Бірінші бөлім: нұсқаулық, намаз уақытын есептеу методы, екінті намазын есептеу, уақыттарды қолмен түзету бөліктерінен тұрады.",
+    "quote_language": "kk",
+    "quote_gloss_en": "The prayer-time settings consist of 3 sections. The first section consists of: an instruction, the prayer-time calculation method, the Asr calculation, and manual time adjustment. (Note: this text was obtained from the page's indexed metadata; the page body is JavaScript-rendered and the underlying method values were not exposed in static HTML.)",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namaz.muftyat.kz/ru/namaz/api/",
+    "source_type": "primary",
+    "publisher": "ҚМДБ official namaz site (namaz.muftyat.kz)",
+    "quote": "API время намазов с сайта muftyat.kz",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer-times API of the muftyat.kz site (official machine-readable access to QMDb timetables: api.muftyat.kz/prayer-times/Year/Lat/Lng).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://qoran.kz/kk/namaz/almaty.html",
+    "source_type": "secondary",
+    "publisher": "qoran.kz (Kazakhstan prayer-times calculator site)",
+    "quote": "Қазақстан үшін «ҚМДБ (Казахстан)» әдісін және ханафи екінтіні таңдаңыз.",
+    "quote_language": "kk",
+    "quote_gloss_en": "For Kazakhstan select the 'QMDb (Kazakhstan)' method and Hanafi Asr. (Secondary source; lists DUMK/QMDb as a distinct selectable calculation method and recommends Hanafi Asr for it.)",
+    "supports": {
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://namaz.day/kz/city/kyzylorda",
+    "source_type": "secondary",
+    "publisher": "namaz.day (third-party prayer-times site)",
+    "quote": "Қазақстан мұсылмандары діни басқармасы,",
+    "quote_language": "kk",
+    "quote_gloss_en": "'Spiritual Administration of Muslims of Kazakhstan' — listed as one of 19 distinct calculation methods selectable on the site. (Confirms the QMDb method is treated as a distinct authority method by third parties; no angle values stated on the page.)",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The QMDb (Spiritual Administration of Muslims of Kazakhstan), the state-recognized muftiate, publishes a national prayer-time table on its official site (muftyat.kz), with a city list that includes all 10 major cities; this is confirmed by the primary source page itself. | a1: Primary sources confirm QMDb applies a distinct proprietary 'QMDb methodology' (footnoted on the official timetable and described on an official settings page), but no retrieved page states the Fajr/Isha angles, offsets, or high-latitude rule; the methodology page content is JS-rendered and the only likely explanatory document is an unreadable PDF.",
+   "doubts": [
+    "A second domain, muftiyat.kz, serves apparently identical content; which domain is the canonical one could not be verified, but muftyat.kz matches the administration's own Telegram handle reference to its official site.",
+    "A search snippet for the kk timetable page says 'Намаз уақыты ҚМДБ методологиясымен есептелген*' ('Prayer times are calculated according to the QMDb methodology'), but that text did not appear in the fetched page content, so it is not cited.",
+    "The exact calculation parameters (angles, minute offsets, high-latitude rule) are out of scope for this record and were not collected.",
+    "Community/other publishers (azan.kz, namaz.day, islamicfinder.org) exist but no evidence was found that any city is officially covered by a different authority.",
+    "Fajr angle unverified — no primary or secondary page retrieved states it",
+    "Isha angle/interval unverified",
+    "Maghrib offset (if any) unverified",
+    "asr_school='hanafi' rests only on a secondary calculator site, not a QMDb document",
+    "High-latitude rule and minute offsets (ihtiyat) unknown",
+    "The asterisk on 'ҚМДБ методологиясымен есептелген*' implies an explanatory footnote that was not retrievable from the static page"
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "city_list",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 8
+  },
+  "claims": [
+   {
+    "source_url": "https://www.muftyat.kz/ru/namaz_times/",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namaz.muftyat.kz/kk/namaz/settings/",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namaz.muftyat.kz/ru/namaz/api/",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qoran.kz/kk/namaz/almaty.html",
+    "domain": "qoran.kz",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namaz.day/kz/city/kyzylorda",
+    "domain": "namaz.day",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

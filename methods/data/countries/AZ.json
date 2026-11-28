@@ -1,0 +1,832 @@
+{
+ "iso2": "AZ",
+ "country": "Azerbaijan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 352,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "AZ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Caucasus Muslims Board (Qafqaz Müsəlmanları İdarəsi, QMİ)",
+      "name_original": "Qafqaz Müsəlmanları İdarəsi",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://qafqazislam.com/index.php?lang=az&sectionid=123"
+     },
+     {
+      "id": "a2",
+      "name": "Islam Evi (House of Islam)",
+      "name_original": "İslam Evi",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://islamevi.az/salat-times"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://operativmm.az/en/namaz-vaxti",
+      "source_type": "secondary",
+      "publisher": "Operativ Məlumat Mərkəzi (operativmm.az)",
+      "quote": "Times are taken from the official prayer calendar of the Caucasian Muslims Board (QMİ).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=123",
+      "source_type": "primary",
+      "publisher": "Qafqaz Müsəlmanları İdarəsi (qafqazislam.com)",
+      "quote": "RAMAZAN AYININ TƏQVİMİ - 2026",
+      "quote_language": "az",
+      "quote_gloss_en": "Calendar of the month of Ramadan - 2026",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://metbuat.az/namaz",
+      "source_type": "secondary",
+      "publisher": "Metbuat.az",
+      "quote": "Mənbə: Qafqaz Müsəlmanları İdarəsinin təqvimi.",
+      "quote_language": "az",
+      "quote_gloss_en": "Source: The timetable of the Caucasus Muslims Board.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://az.wikipedia.org/wiki/Qafqaz_M%C3%BCs%C9%99lmanlar%C4%B1_%C4%B0dar%C9%99si",
+      "source_type": "secondary",
+      "publisher": "Azərbaycan Vikipediyası",
+      "quote": "Qafqaz Müsəlmanları İdarəsi və ya qısaca QMİ — Qafqazda ən ali İslam təsisatı.",
+      "quote_language": "az",
+      "quote_gloss_en": "The Caucasus Muslims Board, or QMİ for short, is the highest Islamic institution in the Caucasus.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://islamevi.az/salat-times",
+      "source_type": "primary",
+      "publisher": "İslam Evi (islamevi.az)",
+      "quote": "Azərbaycan Respublikasının şəhər və rayonları üçün namaz vaxtları(cədvəli, təqvimi) www.islamevi.az-da.",
+      "quote_language": "az",
+      "quote_gloss_en": "Prayer times (table, calendar) for the cities and districts of the Republic of Azerbaijan at www.islamevi.az.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "AZ",
+      "source_url": "https://www.muselmanlar.com/category/fitvalar/namaz-vaxtlari",
+      "quote": "Oktyabr ayı namaz vaxtları (Bakı)",
+      "quote_language": "az",
+      "why": "A second community site (muselmanlar.com, a fatwa/elanlar site) also publishes an official-style Baku prayer calendar, so community publishers besides QMİ exist in Azerbaijan."
+     },
+     {
+      "category": "edge_case",
+      "country": "AZ",
+      "source_url": "https://islamevi.az/salat-times",
+      "quote": "12 05:17 06:48 12:27 15:37 18:05 19:31 00:27",
+      "quote_language": "az",
+      "why": "İslam Evi's Baku Isha (19:31 on Oct 12) differs from QMİ-sourced Baku Isha (19:19 per metbuat.az), showing publishers in Azerbaijan use different time bases."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "QMİ is the state-recognized supreme Islamic institution of Azerbaijan (az.wikipedia), and its own site qafqazislam.com carries the NAMAZ TƏQVİMİ / RAMAZAN AYININ TƏQVİMİ sections; two independent secondary sites state Baku prayer times are taken from QMİ's official calendar.",
+     "doubts": [
+      "The QMİ timetable page itself is JS-rendered; the actual city-by-city calendar could not be read directly, only its existence.",
+      "İslam Evi's sect (Sunni/Shia) and official status could not be confirmed; it is treated as a community publisher.",
+      "muselmanlar.com publishes a Baku calendar under 'Fətvalar' but its institutional identity (possibly the Jafari/Shia community) was not verified.",
+      "The exact quote from islamevi.az/salat-times is the page's meta description line; it may not appear in the rendered body.",
+      "No evidence found of per-city exceptions or of a separate state ministry publishing prayer times."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 863,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "QMİ's own site (qafqazislam.com, sections 123/124) publishes the daily and Ramadan timetables but contains no statement of the calculation method (no angles, offsets or high-latitude rule found). Observations from two secondary sites that explicitly mirror the QMİ calendar (metbuat.az/namaz: 'vaxtlar QMİ rəsmi namaz təqvimi əsasındadır'; namaz.minber.az/baki): published QMİ times are consistently ≈12 min LATER than 18°-based imsak (fajr), ≈12 min LATER than sunset (maghrib), and İşa is exactly 61 min after the published Məğrib on every day checked (e.g. Bakı 13.10.2026: Məğrib 18:17, İşa 19:18; Gəncə: 18:31, 19:32), while Əsr is ≈45 min later than standard 1x-shadow asr (Bakı 16:20 vs 15:35 standard), consistent with a Hanafi 2x-shadow choice. These patterns are unconfirmed by any primary QMİ source. Ramadan special calendar is compiled for Baku/Abşeron time only (primary quote in claims). No Ramadan change to Isha interval observed (61-min gap holds in Oct; Ramadan page not fetchable). No high-latitude rule needed/published (max |latitude| 41.2)."
+     },
+     "official_timetable_url": "https://qafqazislam.com/index.php?lang=az&sectionid=123",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=124",
+       "source_type": "primary",
+       "publisher": "Qafqaz Müsəlmanları İdarəsi (qafqazislam.com)",
+       "quote": "Qeyd: Mübarək Ramazan ayının xüsusi təqvimi Bakı və Abşeron şəri vaxt ölçüsünə uyğun tərtib edilmişdir. Digər bölgələr Mübarək Ramazan ayının təqvimini qafqazislam.com saytında yerləşdirilən ənənəvi namaz vaxtları ilə tənzimləsinlər.",
+       "quote_language": "az",
+       "quote_gloss_en": "Note: the special Ramadan calendar is compiled according to the Baku and Absheron sharia time standard. Other regions should adjust using the regular prayer times published on qafqazislam.com.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://metbuat.az/namaz",
+       "source_type": "secondary",
+       "publisher": "metbuat.az (news portal, prayer-times page for 16 AZ cities)",
+       "quote": "Bu səhifədəki vaxtlar Qafqaz Müsəlmanları İdarəsinin (QMİ) rəsmi namaz təqvimi əsasındadır və hər gün yenilənir.",
+       "quote_language": "az",
+       "quote_gloss_en": "The times on this page are based on the official prayer calendar of the Caucasus Muslims Board (QMI) and are updated daily.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://metbuat.az/namaz",
+       "source_type": "secondary",
+       "publisher": "metbuat.az (news portal, prayer-times page for 16 AZ cities)",
+       "quote": "Məğrib (axşam) namazı günəş batan andan başlayır. Ramazanda iftar vaxtıdır.",
+       "quote_language": "az",
+       "quote_gloss_en": "The Maghrib (evening) prayer begins at the moment the sun sets. In Ramadan it is the iftar time.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://havam.az/namaz-vaxti",
+       "source_type": "secondary",
+       "publisher": "havam.az (weather portal prayer-times page; NOT QMİ — its times differ from the QMİ calendar)",
+       "quote": "Bu səhifədə imsak üçün 18 dərəcə, işa üçün 17 dərəcə bucaq götürülür. Bu dəyərlər Azərbaycanda və Türkiyədə geniş yayılmış üsula uyğundur.",
+       "quote_language": "az",
+       "quote_gloss_en": "On this page an angle of 18 degrees is used for imsak and 17 degrees for isha. These values correspond to the widely used method in Azerbaijan and Turkey.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [
+      {
+       "category": "edge_case",
+       "country": "AZ",
+       "source_url": "https://namazvaxtiaz.com/",
+       "quote": "Şəhəri, tarixi və Şiə, Sünni və ya Diyanet hesabını seçin.",
+       "quote_language": "az",
+       "why": "Indicates prayer times in Azerbaijan are computed with multiple schools (Ja'fari/Shiite, Sunni, Diyanet), so a single national method does not cover all users."
+      },
+      {
+       "category": "other",
+       "country": "AZ",
+       "source_url": "https://havam.az/namaz-vaxti",
+       "quote": "Əsr namazı standart qaydada - kölgənin cismin öz uzunluğuna bərabər olduğu an üçün hesablanır. Hənəfi məzhəbini əsas götürənlər üçün əsr vaxtı kölgə iki misli olduqda daxil olur və cədvəldəki göstəricidən təxminən yarım saat gec olur.",
+       "quote_language": "az",
+       "why": "Documents the standard-vs-Hanafi Asr difference in the Azerbaijani context (about half an hour), matching the gap seen between QMİ-published and standard-asr times."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The primary QMİ site publishes the timetables but no methodology statement; the 18°/17° figure found is stated only by an independent site whose times differ from the QMİ calendar, so no angle, interval or offset can be attributed to QMİ from a verifiable quote.",
+      "doubts": [
+       "Fajr angle unverified; QMİ Sübh runs ~12 min later than 18°-based imsak",
+       "Isha appears to be a fixed ~61 min after published Maghrib rather than a 17° angle, but no source states this",
+       "Asr ~45 min later than standard suggests Hanafi 2x shadow, unconfirmed by QMİ",
+       "Possible systematic offsets (fajr +12, maghrib +12, isha -12) are inferred from time differences, not published",
+       "High-latitude rule: none found (likely irrelevant at lat 41.2)"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 2,
+     "secs": 1531,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "İslam Evi publishes monthly timetables for all Azerbaijani cities/districts at https://islamevi.az/salat-times with a 'Gecə yarısı' (midnight) column. Its own article on Namaz defines Asr's start as the moment every object's shadow equals one times its own length (standard/1x Asr), and states the preferred (ixtiyari) time of Isha lasts until midnight ('gecənin yarısı'), consistent with the midnight column. The Fajr and Isha depression angles, minute offsets, and any high-latitude rule are not published on the pages examined; the PDF guide 'Namazın təlimi' (https://islamevi.az/app/storage/2023/08/media-namaz_telimi-r60u8z.pdf) could not be parsed by the fetch tool and may contain details."
+     },
+     "official_timetable_url": "https://islamevi.az/salat-times",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://islamevi.az/salat-times",
+       "source_type": "primary",
+       "publisher": "İslam Evi (House of Islam, Azerbaijan)",
+       "quote": "Azərbaycan Respublikasının şəhər və rayonları üçün namaz vaxtları(cədvəli, təqvimi) www.islamevi.az-da.",
+       "quote_language": "az",
+       "quote_gloss_en": "Prayer times (timetable, calendar) for the cities and districts of the Republic of Azerbaijan are on www.islamevi.az.",
+       "supports": {},
+       "retrieved_at": "2026-07-18"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://islamevi.az/salat-times",
+       "source_type": "primary",
+       "publisher": "İslam Evi (House of Islam, Azerbaijan)",
+       "quote": "GünSübhGün çıxırZöhrƏsrMəğribİşaGecə yarısı",
+       "quote_language": "az",
+       "quote_gloss_en": "Table header: Day, Fajr (Sübh), Sunrise, Dhuhr, Asr, Maghrib, Isha, Midnight (Gecə yarısı).",
+       "supports": {},
+       "retrieved_at": "2026-07-18"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://islamevi.az/namaz",
+       "source_type": "primary",
+       "publisher": "İslam Evi (House of Islam, Azerbaijan)",
+       "quote": "Zöhr namazının vaxtı günəşin zenit xəttini keçməsindən sonra hər şeyin kölgəsinin özü mislində olduğu vaxta qədərdir. Bundan sonra əsr namazının vaxtı başlayır.",
+       "quote_language": "az",
+       "quote_gloss_en": "The time of Dhuhr lasts, after the sun passes the zenith, until the time when everything's shadow is equal to itself (1x its length). After that the time of Asr begins — i.e. Asr starts when shadow = 1x object length (standard, not Hanafi 2x).",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-07-18"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://islamevi.az/namaz",
+       "source_type": "primary",
+       "publisher": "İslam Evi (House of Islam, Azerbaijan)",
+       "quote": "Sonra işa namazının vaxtı başlayır və ixtiyari vaxtı gecənin yarısına qədər davam edir.",
+       "quote_language": "az",
+       "quote_gloss_en": "Then the time of Isha begins and its preferred (discretionary) time continues until the middle of the night (midnight) — describes the end of Isha's preferred time, not the calculation angle.",
+       "supports": {},
+       "retrieved_at": "2026-07-18"
+      }
+     ],
+     "findings": [
+      {
+       "category": "other",
+       "country": "AZ",
+       "source_url": "https://namazvaxtiaz.com/",
+       "quote": "Azərbaycanın 60-dan çox şəhəri üçün bugünkü və aylıq namaz vaxtlarını yoxlayın. Şəhəri, tarixi və Şiə, Sünni və ya Diyanet hesabını seçin.",
+       "quote_language": "az",
+       "why": "Shows that prayer-time calculations in Azerbaijan vary by sectarian/school method (Shia, Sunni, Diyanet), so a per-authority method record matters; the quote was seen in a search snippet, page not fetched."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Primary sources confirm the official timetable URL and the Asr school (1x shadow), but the authority publishes no Fajr/Isha depression angles, offsets, or high-latitude rule on the pages examined, and the PDF guide could not be machine-read.",
+      "doubts": [
+       "Fajr depression angle not found; could not verify (18° is common in the region but unconfirmed for this authority).",
+       "Isha start (angle vs. fixed interval after Maghrib) not found.",
+       "Minute offsets (ihtiyat) per prayer not found.",
+       "No high-latitude rule published; Azerbaijan (max ~41.2°N) may not need one.",
+       "Content of the PDF 'Namazın təlimi' is unread by the fetch tool and may contain methodology details."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": null,
+     "place_name": "not printed in excerpt (city heading cut off; Oktyabr 2026 table)",
+     "rows": [
+      {
+       "date": "2026-10-01",
+       "fajr": "05:06",
+       "sunrise": "06:37",
+       "dhuhr": "12:30",
+       "asr": "15:50",
+       "maghrib": "18:23",
+       "isha": "19:48"
+      },
+      {
+       "date": "2026-10-06",
+       "fajr": "05:11",
+       "sunrise": "06:42",
+       "dhuhr": "12:29",
+       "asr": "15:44",
+       "maghrib": "18:15",
+       "isha": "19:40"
+      },
+      {
+       "date": "2026-10-11",
+       "fajr": "05:16",
+       "sunrise": "06:47",
+       "dhuhr": "12:27",
+       "asr": "15:38",
+       "maghrib": "18:07",
+       "isha": "19:32"
+      },
+      {
+       "date": "2026-10-16",
+       "fajr": "05:21",
+       "sunrise": "06:52",
+       "dhuhr": "12:26",
+       "asr": "15:32",
+       "maghrib": "17:59",
+       "isha": "19:25"
+      },
+      {
+       "date": "2026-10-21",
+       "fajr": "05:27",
+       "sunrise": "06:58",
+       "dhuhr": "12:25",
+       "asr": "15:26",
+       "maghrib": "17:52",
+       "isha": "19:18"
+      },
+      {
+       "date": "2026-10-26",
+       "fajr": "05:32",
+       "sunrise": "07:03",
+       "dhuhr": "12:24",
+       "asr": "15:21",
+       "maghrib": "17:45",
+       "isha": "19:11"
+      },
+      {
+       "date": "2026-10-31",
+       "fajr": "05:37",
+       "sunrise": "07:09",
+       "dhuhr": "12:24",
+       "asr": "15:16",
+       "maghrib": "17:39",
+       "isha": "19:06"
+      }
+     ],
+     "column_notes": "fajr=Sübh, sunrise=Gün çıxır, dhuhr=Zöhr, asr=Əsr, maghrib=Məğrib, isha=İşa; extra column Gecə yarısı (midnight) ignored.",
+     "notes": "The excerpt starts inside the city selector list, so the selected city is not printed. Zöhr 12:30 on 1 Oct fits Baku-area longitude (Baku is likely the default), but this is not certain, so city_id is null."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "AZ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Caucasus Muslims Board (Qafqaz Müsəlmanları İdarəsi, QMİ)",
+    "name_original": "Qafqaz Müsəlmanları İdarəsi",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://qafqazislam.com/index.php?lang=az&sectionid=123",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "QMİ's own site (qafqazislam.com, sections 123/124) publishes the daily and Ramadan timetables but contains no statement of the calculation method (no angles, offsets or high-latitude rule found). Observations from two secondary sites that explicitly mirror the QMİ calendar (metbuat.az/namaz: 'vaxtlar QMİ rəsmi namaz təqvimi əsasındadır'; namaz.minber.az/baki): published QMİ times are consistently ≈12 min LATER than 18°-based imsak (fajr), ≈12 min LATER than sunset (maghrib), and İşa is exactly 61 min after the published Məğrib on every day checked (e.g. Bakı 13.10.2026: Məğrib 18:17, İşa 19:18; Gəncə: 18:31, 19:32), while Əsr is ≈45 min later than standard 1x-shadow asr (Bakı 16:20 vs 15:35 standard), consistent with a Hanafi 2x-shadow choice. These patterns are unconfirmed by any primary QMİ source. Ramadan special calendar is compiled for Baku/Abşeron time only (primary quote in claims). No Ramadan change to Isha interval observed (61-min gap holds in Oct; Ramadan page not fetchable). No high-latitude rule needed/published (max |latitude| 41.2)."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Islam Evi (House of Islam)",
+    "name_original": "İslam Evi",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://islamevi.az/salat-times",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "İslam Evi publishes monthly timetables for all Azerbaijani cities/districts at https://islamevi.az/salat-times with a 'Gecə yarısı' (midnight) column. Its own article on Namaz defines Asr's start as the moment every object's shadow equals one times its own length (standard/1x Asr), and states the preferred (ixtiyari) time of Isha lasts until midnight ('gecənin yarısı'), consistent with the midnight column. The Fajr and Isha depression angles, minute offsets, and any high-latitude rule are not published on the pages examined; the PDF guide 'Namazın təlimi' (https://islamevi.az/app/storage/2023/08/media-namaz_telimi-r60u8z.pdf) could not be parsed by the fetch tool and may contain details."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://operativmm.az/en/namaz-vaxti",
+    "source_type": "secondary",
+    "publisher": "Operativ Məlumat Mərkəzi (operativmm.az)",
+    "quote": "Times are taken from the official prayer calendar of the Caucasian Muslims Board (QMİ).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=123",
+    "source_type": "primary",
+    "publisher": "Qafqaz Müsəlmanları İdarəsi (qafqazislam.com)",
+    "quote": "RAMAZAN AYININ TƏQVİMİ - 2026",
+    "quote_language": "az",
+    "quote_gloss_en": "Calendar of the month of Ramadan - 2026",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://metbuat.az/namaz",
+    "source_type": "secondary",
+    "publisher": "Metbuat.az",
+    "quote": "Mənbə: Qafqaz Müsəlmanları İdarəsinin təqvimi.",
+    "quote_language": "az",
+    "quote_gloss_en": "Source: The timetable of the Caucasus Muslims Board.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://az.wikipedia.org/wiki/Qafqaz_M%C3%BCs%C9%99lmanlar%C4%B1_%C4%B0dar%C9%99si",
+    "source_type": "secondary",
+    "publisher": "Azərbaycan Vikipediyası",
+    "quote": "Qafqaz Müsəlmanları İdarəsi və ya qısaca QMİ — Qafqazda ən ali İslam təsisatı.",
+    "quote_language": "az",
+    "quote_gloss_en": "The Caucasus Muslims Board, or QMİ for short, is the highest Islamic institution in the Caucasus.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://islamevi.az/salat-times",
+    "source_type": "primary",
+    "publisher": "İslam Evi (islamevi.az)",
+    "quote": "Azərbaycan Respublikasının şəhər və rayonları üçün namaz vaxtları(cədvəli, təqvimi) www.islamevi.az-da.",
+    "quote_language": "az",
+    "quote_gloss_en": "Prayer times (table, calendar) for the cities and districts of the Republic of Azerbaijan at www.islamevi.az.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=124",
+    "source_type": "primary",
+    "publisher": "Qafqaz Müsəlmanları İdarəsi (qafqazislam.com)",
+    "quote": "Qeyd: Mübarək Ramazan ayının xüsusi təqvimi Bakı və Abşeron şəri vaxt ölçüsünə uyğun tərtib edilmişdir. Digər bölgələr Mübarək Ramazan ayının təqvimini qafqazislam.com saytında yerləşdirilən ənənəvi namaz vaxtları ilə tənzimləsinlər.",
+    "quote_language": "az",
+    "quote_gloss_en": "Note: the special Ramadan calendar is compiled according to the Baku and Absheron sharia time standard. Other regions should adjust using the regular prayer times published on qafqazislam.com.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://metbuat.az/namaz",
+    "source_type": "secondary",
+    "publisher": "metbuat.az (news portal, prayer-times page for 16 AZ cities)",
+    "quote": "Bu səhifədəki vaxtlar Qafqaz Müsəlmanları İdarəsinin (QMİ) rəsmi namaz təqvimi əsasındadır və hər gün yenilənir.",
+    "quote_language": "az",
+    "quote_gloss_en": "The times on this page are based on the official prayer calendar of the Caucasus Muslims Board (QMI) and are updated daily.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://metbuat.az/namaz",
+    "source_type": "secondary",
+    "publisher": "metbuat.az (news portal, prayer-times page for 16 AZ cities)",
+    "quote": "Məğrib (axşam) namazı günəş batan andan başlayır. Ramazanda iftar vaxtıdır.",
+    "quote_language": "az",
+    "quote_gloss_en": "The Maghrib (evening) prayer begins at the moment the sun sets. In Ramadan it is the iftar time.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://havam.az/namaz-vaxti",
+    "source_type": "secondary",
+    "publisher": "havam.az (weather portal prayer-times page; NOT QMİ — its times differ from the QMİ calendar)",
+    "quote": "Bu səhifədə imsak üçün 18 dərəcə, işa üçün 17 dərəcə bucaq götürülür. Bu dəyərlər Azərbaycanda və Türkiyədə geniş yayılmış üsula uyğundur.",
+    "quote_language": "az",
+    "quote_gloss_en": "On this page an angle of 18 degrees is used for imsak and 17 degrees for isha. These values correspond to the widely used method in Azerbaijan and Turkey.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://islamevi.az/salat-times",
+    "source_type": "primary",
+    "publisher": "İslam Evi (House of Islam, Azerbaijan)",
+    "quote": "Azərbaycan Respublikasının şəhər və rayonları üçün namaz vaxtları(cədvəli, təqvimi) www.islamevi.az-da.",
+    "quote_language": "az",
+    "quote_gloss_en": "Prayer times (timetable, calendar) for the cities and districts of the Republic of Azerbaijan are on www.islamevi.az.",
+    "supports": {},
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://islamevi.az/salat-times",
+    "source_type": "primary",
+    "publisher": "İslam Evi (House of Islam, Azerbaijan)",
+    "quote": "GünSübhGün çıxırZöhrƏsrMəğribİşaGecə yarısı",
+    "quote_language": "az",
+    "quote_gloss_en": "Table header: Day, Fajr (Sübh), Sunrise, Dhuhr, Asr, Maghrib, Isha, Midnight (Gecə yarısı).",
+    "supports": {},
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://islamevi.az/namaz",
+    "source_type": "primary",
+    "publisher": "İslam Evi (House of Islam, Azerbaijan)",
+    "quote": "Zöhr namazının vaxtı günəşin zenit xəttini keçməsindən sonra hər şeyin kölgəsinin özü mislində olduğu vaxta qədərdir. Bundan sonra əsr namazının vaxtı başlayır.",
+    "quote_language": "az",
+    "quote_gloss_en": "The time of Dhuhr lasts, after the sun passes the zenith, until the time when everything's shadow is equal to itself (1x its length). After that the time of Asr begins — i.e. Asr starts when shadow = 1x object length (standard, not Hanafi 2x).",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://islamevi.az/namaz",
+    "source_type": "primary",
+    "publisher": "İslam Evi (House of Islam, Azerbaijan)",
+    "quote": "Sonra işa namazının vaxtı başlayır və ixtiyari vaxtı gecənin yarısına qədər davam edir.",
+    "quote_language": "az",
+    "quote_gloss_en": "Then the time of Isha begins and its preferred (discretionary) time continues until the middle of the night (midnight) — describes the end of Isha's preferred time, not the calculation angle.",
+    "supports": {},
+    "retrieved_at": "2026-07-18"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "AZ",
+    "source_url": "https://www.muselmanlar.com/category/fitvalar/namaz-vaxtlari",
+    "quote": "Oktyabr ayı namaz vaxtları (Bakı)",
+    "quote_language": "az",
+    "why": "A second community site (muselmanlar.com, a fatwa/elanlar site) also publishes an official-style Baku prayer calendar, so community publishers besides QMİ exist in Azerbaijan."
+   },
+   {
+    "category": "edge_case",
+    "country": "AZ",
+    "source_url": "https://islamevi.az/salat-times",
+    "quote": "12 05:17 06:48 12:27 15:37 18:05 19:31 00:27",
+    "quote_language": "az",
+    "why": "İslam Evi's Baku Isha (19:31 on Oct 12) differs from QMİ-sourced Baku Isha (19:19 per metbuat.az), showing publishers in Azerbaijan use different time bases."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: QMİ is the state-recognized supreme Islamic institution of Azerbaijan (az.wikipedia), and its own site qafqazislam.com carries the NAMAZ TƏQVİMİ / RAMAZAN AYININ TƏQVİMİ sections; two independent secondary sites state Baku prayer times are taken from QMİ's official calendar. | a1: The primary QMİ site publishes the timetables but no methodology statement; the 18°/17° figure found is stated only by an independent site whose times differ from the QMİ calendar, so no angle, interval or offset can be attributed to QMİ from a verifiable quote. | a2: Primary sources confirm the official timetable URL and the Asr school (1x shadow), but the authority publishes no Fajr/Isha depression angles, offsets, or high-latitude rule on the pages examined, and the PDF guide could not be machine-read.",
+   "doubts": [
+    "The QMİ timetable page itself is JS-rendered; the actual city-by-city calendar could not be read directly, only its existence.",
+    "İslam Evi's sect (Sunni/Shia) and official status could not be confirmed; it is treated as a community publisher.",
+    "muselmanlar.com publishes a Baku calendar under 'Fətvalar' but its institutional identity (possibly the Jafari/Shia community) was not verified.",
+    "The exact quote from islamevi.az/salat-times is the page's meta description line; it may not appear in the rendered body.",
+    "No evidence found of per-city exceptions or of a separate state ministry publishing prayer times.",
+    "Fajr angle unverified; QMİ Sübh runs ~12 min later than 18°-based imsak",
+    "Isha appears to be a fixed ~61 min after published Maghrib rather than a 17° angle, but no source states this",
+    "Asr ~45 min later than standard suggests Hanafi 2x shadow, unconfirmed by QMİ",
+    "Possible systematic offsets (fajr +12, maghrib +12, isha -12) are inferred from time differences, not published",
+    "High-latitude rule: none found (likely irrelevant at lat 41.2)",
+    "Fajr depression angle not found; could not verify (18° is common in the region but unconfirmed for this authority).",
+    "Isha start (angle vs. fixed interval after Maghrib) not found.",
+    "Minute offsets (ihtiyat) per prayer not found.",
+    "No high-latitude rule published; Azerbaijan (max ~41.2°N) may not need one.",
+    "Content of the PDF 'Namazın təlimi' is unread by the fetch tool and may contain methodology details."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 12,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://operativmm.az/en/namaz-vaxti",
+    "domain": "operativmm.az",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=123",
+    "domain": "qafqazislam.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://metbuat.az/namaz",
+    "domain": "metbuat.az",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://az.wikipedia.org/wiki/Qafqaz_M%C3%BCs%C9%99lmanlar%C4%B1_%C4%B0dar%C9%99si",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamevi.az/salat-times",
+    "domain": "islamevi.az",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=124",
+    "domain": "qafqazislam.com",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://metbuat.az/namaz",
+    "domain": "metbuat.az",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://metbuat.az/namaz",
+    "domain": "metbuat.az",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://havam.az/namaz-vaxti",
+    "domain": "havam.az",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamevi.az/salat-times",
+    "domain": "islamevi.az",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamevi.az/salat-times",
+    "domain": "islamevi.az",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://islamevi.az/namaz",
+    "domain": "islamevi.az",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamevi.az/namaz",
+    "domain": "islamevi.az",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

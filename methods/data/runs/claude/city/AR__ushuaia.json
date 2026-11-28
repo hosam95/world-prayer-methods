@@ -1,0 +1,31 @@
+{
+ "city_id": "AR/ushuaia",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude"
+ ],
+ "claims": [],
+ "findings": [
+  {
+   "category": "data_error",
+   "country": "AR",
+   "source_url": "https://gtaf.org/prayer-times/argentina/ushuaia/",
+   "quote": "Prayer times for Ushuaia are calculated using the Muslim World League method with the Shafi Juristic for Asr, and may differ from local mosque announcements by a few minutes.",
+   "quote_language": "en",
+   "why": "A calculator site shows MWL times for Ushuaia although MWL 18/17 angles are not reached in December there and it states no high-latitude rule (its page also labels the city America/Punta_Arenas)."
+  }
+ ],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No mosque, Islamic centre or local timetable found for this Patagonian city; the national community body CIRA (a1) is assumed to apply. At this latitude an 18-degree Fajr/Isha is not reached around the December solstice, so a high-latitude rule is needed, and no source states which one CIRA or local Muslims use.",
+  "doubts": [
+   "Own solar calculation (NOT evidence): at the December solstice the sun only sinks to about 11.8 degrees below the horizon here, so Fajr/Isha at ~18 degrees (the CIRA Buenos Aires table back-calculation) do not occur for weeks around December; the high-latitude rule is unknown.",
+   "Searches (Spanish) found no Muslim community, musalla or prayer timetable in this city or province; only calculator sites (gtaf.org, pray.zone, muslimandquran) that use MWL/ISNA defaults.",
+   "CIRA publishes no method or high-latitude page that was found; its parameters (a1) are themselves only a back-calculation."
+  ],
+  "contested": false
+ }
+}

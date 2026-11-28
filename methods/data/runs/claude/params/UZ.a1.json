@@ -1,0 +1,66 @@
+{
+ "authority_id": "a1",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": "hanafi",
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "The Board publishes daily official times on the muslim.uz header (Toshkent shahri) and an online taqvim-informer for Central Asian cities; no published angles found. Unsourced back-calculation (not evidence): muslim.uz Tashkent 2026-10-27 showed Bomdod 05:29, Quyosh 06:48, Peshin 12:12, Asr 15:43, Shom 17:28, Xufton 18:42, i.e. sun about 15.5 deg below horizon at Fajr and about 15.0 deg at Isha, Asr matches 2x shadow, Dhuhr about 5 min after solar noon, Maghrib about 2-3 min after sunset. A hobby app README (github.com/shokrirov1013/Nomoz-Vaqtlarim) also reports muslim.uz differs from its own calculation by Bomdod -3, Shom +4, Xufton +3 min."
+ },
+ "official_timetable_url": "https://www.muslim.uz/",
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.muslim.uz/uz/e/post/16999-namoz-o-qish-mumkin-va-mumkin-bo-lmagan-vaqtlar",
+   "source_type": "primary",
+   "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+   "quote": "3. Asr namozining vaqti – har bir narsaning soyasi quyosh tikkaga kelgan paytdagi soyasidan tashqari o'ziga nisbatan ikki baravar ortganidan boshlab quyosh botgunchadir.",
+   "quote_language": "uz",
+   "quote_gloss_en": "3. The time of Asr: from when the shadow of each thing, apart from its shadow at the sun's zenith, has increased to twice its length, until sunset.",
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.muslim.uz/uz/e/post/16999-namoz-o-qish-mumkin-va-mumkin-bo-lmagan-vaqtlar",
+   "source_type": "primary",
+   "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+   "quote": "5. Hufton namozining vaqti – shafaq batamom yo'qolgandan keyin kiradi.",
+   "quote_language": "uz",
+   "quote_gloss_en": "5. The time of Isha begins after the twilight (shafaq) has completely disappeared.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+   "source_type": "primary",
+   "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+   "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+   "quote_language": "uz",
+   "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Primary Board pages state the Hanafi Asr (2x shadow) and the Board publishes its own daily timetable on muslim.uz, but no published Fajr/Isha angle, offsets or high-latitude rule was found.",
+  "doubts": [
+   "Fajr and Isha angles not published; back-calculation from one day suggests about 15.5 and 15 degrees but is unsourced",
+   "Precaution (ehtiyot) minutes on Dhuhr/Maghrib/Isha appear in the timetable but are not documented",
+   "No high-latitude rule found (max latitude 42.5, probably not needed)"
+  ],
+  "contested": false
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "cities": [
+  {
+   "city_id": "PS/gaza",
+   "applies": "regional",
+   "authority_id": "a2",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "regional_authority",
+    "disputed_territory"
+   ],
+   "claims": [],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Gaza is in the Gaza Strip, whose religious affairs are run by the separate Gaza Ministry of Awqaf (a2) rather than the Ramallah ministry (a1).",
+    "doubts": [
+     "No primary Gaza ministry timetable or method found (site unreachable, no page); parameters unknown.",
+     "Whether the Gaza and Ramallah ministries publish different times for the same day is not verified.",
+     "Time zone Asia/Gaza: DST changes have historically sometimes differed from Asia/Hebron; not checked for current years."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PS/deir-el-balah",
+   "applies": "regional",
+   "authority_id": "a2",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "regional_authority",
+    "disputed_territory"
+   ],
+   "claims": [],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Deir el-Balah is in the Gaza Strip, whose religious affairs are run by the separate Gaza Ministry of Awqaf (a2) rather than the Ramallah ministry (a1).",
+    "doubts": [
+     "No primary Gaza ministry timetable or method found (site unreachable, no page); parameters unknown.",
+     "Whether the Gaza and Ramallah ministries publish different times for the same day is not verified.",
+     "Time zone Asia/Gaza: DST changes have historically sometimes differed from Asia/Hebron; not checked for current years."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PS/khan-yunis",
+   "applies": "regional",
+   "authority_id": "a2",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "regional_authority",
+    "disputed_territory"
+   ],
+   "claims": [],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Khan Yunis is in the Gaza Strip, whose religious affairs are run by the separate Gaza Ministry of Awqaf (a2) rather than the Ramallah ministry (a1).",
+    "doubts": [
+     "No primary Gaza ministry timetable or method found (site unreachable, no page); parameters unknown.",
+     "Whether the Gaza and Ramallah ministries publish different times for the same day is not verified.",
+     "Time zone Asia/Gaza: DST changes have historically sometimes differed from Asia/Hebron; not checked for current years."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PS/jenin",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Jenin is a West Bank city under the Palestinian Ministry of Awqaf (a1); no regional or city authority found.",
+    "doubts": [
+     "The ministry's own method/timetable is unverified (its site shows only one live widget, no city or parameters)."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PS/tulkarm",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Tulkarm is a West Bank city under the Palestinian Ministry of Awqaf (a1); no regional or city authority found.",
+    "doubts": [
+     "The ministry's own method/timetable is unverified (its site shows only one live widget, no city or parameters)."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PS/nablus",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Nablus is a West Bank city under the Palestinian Ministry of Awqaf (a1); no regional or city authority found.",
+    "doubts": [
+     "The ministry's own method/timetable is unverified (its site shows only one live widget, no city or parameters)."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PS/modi-in-illit",
+   "applies": "unknown",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": true,
+   "edge_cases": [
+    "disputed_territory",
+    "timezone_differs",
+    "other"
+   ],
+   "claims": [],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Modi'in Illit is an Israeli Haredi settlement in the West Bank with essentially no Muslim community; no Muslim prayer-time authority applies to it specifically.",
+    "doubts": [
+     "Neither Palestinian ministry is shown to cover the settlement; nearby Palestinian villages would follow a1.",
+     "Settlement clocks follow Israeli time (Asia/Jerusalem), not Asia/Hebron as recorded; DST dates can differ.",
+     "Not verified by a source; the owner may prefer to drop this city or map it to a1."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PS/al-quds-east-jerusalem",
+   "applies": "city_specific",
+   "authority_id": null,
+   "new_authority": {
+    "id": "c1",
+    "name": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (custodian of Jerusalem's Islamic Waqf)",
+    "name_original": "وزارة الأوقاف والشؤون والمقدسات الإسلامية",
+    "type": "ministry",
+    "scope": "region",
+    "regions": [
+     "Jerusalem (Islamic Waqf / Al-Aqsa administration)"
+    ],
+    "cities": [],
+    "community": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Same ministry as Jordan's national authority; its official prayer-time page offers a 'القدس' (Jerusalem) table. Parameters not stated on the page."
+    },
+    "official_timetable_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime"
+   },
+   "differs_from_country": true,
+   "edge_cases": [
+    "disputed_territory",
+    "city_timetable",
+    "timezone_differs",
+    "other"
+   ],
+   "claims": [
+    {
+     "authority_id": "c1",
+     "about": "timetable",
+     "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+     "source_type": "primary",
+     "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+     "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+     "quote_language": "ar",
+     "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Jordan's Awqaf ministry, custodian of Jerusalem's Islamic Waqf, offers an official Jerusalem (القدس) table on its prayer-time page.",
+    "doubts": [
+     "Jerusalem's Islamic Waqf (Al-Aqsa) is administered under Jordan's Awqaf ministry, which offers a separate Jerusalem table; the Ramallah ministry (a1) may also publish Jerusalem times; which one mosques use locally is not verified.",
+     "Under Israeli administration clocks follow Asia/Jerusalem, whose DST dates have sometimes differed from Asia/Hebron used in this record; not checked.",
+     "The record's coordinates (31.92, 35.17) lie about 15 km north of the Old City (Beit Hanina / Ramallah outskirts), not East Jerusalem proper (about 31.78, 35.23); possible data error."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

@@ -1,0 +1,488 @@
+{
+ "group_id": "TR.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\citygroup",
+  "attempts": 1,
+  "secs": 412,
+  "split_at_utc": "2026-10-13T08:34:30Z"
+ },
+ "city_ids": [
+  "TR/samsun",
+  "TR/kocaeli",
+  "TR/bursa",
+  "TR/sincan",
+  "TR/ankara",
+  "TR/eskisehir",
+  "TR/kayseri",
+  "TR/izmir"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "TR/samsun",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Accordingly, 7 minutes of temkin is applied at sunrise and sunset: 7 minutes before sunrise is the end time of Fajr prayer, and 7 minutes after sunset is the start of Maghrib prayer time.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır. İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For Dhuhr and Asr only the locality's position causes a difference, so a 4-minute temkin for Asr is considered sufficient, and Dhuhr starts 5 minutes after the sun is at its zenith; for Imsak and Isha no temkin is applied at all.",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5,
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9819/samsun-namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Samsun için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır. Bugün (2 Cemaziyelevvel 1448) Samsun için imsak vakti 05:12, güneşin doğuş saati 06:37, öğle vakti 12:26, ikindi vakti 15:32, akşam ezanı 18:05 ve yatsı vakti 19:25 olarak belirlenmiştir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prayer times for Samsun are calculated daily by the Presidency of Religious Affairs according to astronomical calculations and fiqh principles; today Imsak 05:12, sunrise 06:37, Dhuhr 12:26, Asr 15:32, Maghrib 18:05, Isha 19:25.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9819/samsun-namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Astronomik Güneş Doğuş 06:44 ... Astronomik Güneş Batış 17:58",
+      "quote_language": "tr",
+      "quote_gloss_en": "Astronomical sunrise 06:44 and astronomical sunset 17:58 (shown alongside displayed Güneş 06:37 and Akşam 18:05, corroborating the 7-minute offsets in both directions).",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Official Diyanet city page for Samsun exists and matches the national temkin offsets exactly (sunrise 06:37 vs astronomical 06:44, Maghrib 18:05 vs astronomical 17:58).",
+     "doubts": [
+      "Fajr 18° / Isha 17° angles are not stated on diyanet.gov.tr pages fetched; they rest on third-party descriptions as in the country research."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/kocaeli",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Accordingly, 7 minutes of temkin is applied at sunrise and sunset: 7 minutes before sunrise is the end time of Fajr prayer, and 7 minutes after sunset is the start of Maghrib prayer time.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır. İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Asr gets a 4-minute temkin; Dhuhr starts 5 minutes after the sun reaches zenith; no temkin at all for Imsak and Isha.",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5,
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Kocaeli is a regular mainland province under the uniform national Diyanet system; no regional authority with different times found.",
+     "doubts": [
+      "Kocaeli-specific Diyanet city page not individually fetched this session; uniformity inferred from the national system and Samsun page verification."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/bursa",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Accordingly, 7 minutes of temkin is applied at sunrise and sunset: 7 minutes before sunrise is the end time of Fajr prayer, and 7 minutes after sunset is the start of Maghrib prayer time.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır. İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Asr gets a 4-minute temkin; Dhuhr starts 5 minutes after the sun reaches zenith; no temkin at all for Imsak and Isha.",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5,
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Bursa is a regular mainland province under the uniform national Diyanet system; no regional authority with different times found.",
+     "doubts": [
+      "Bursa-specific Diyanet city page not individually fetched this session; uniformity inferred from the national system and Samsun page verification."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/sincan",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Accordingly, 7 minutes of temkin is applied at sunrise and sunset: 7 minutes before sunrise is the end time of Fajr prayer, and 7 minutes after sunset is the start of Maghrib prayer time.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır. İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Asr gets a 4-minute temkin; Dhuhr starts 5 minutes after the sun reaches zenith; no temkin at all for Imsak and Isha.",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5,
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Sincan is a district of the Ankara metropolitan area under the uniform national Diyanet system; no separate authority found.",
+     "doubts": [
+      "Sincan-specific Diyanet city page not individually fetched this session; uniformity inferred from the national system."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/ankara",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Accordingly, 7 minutes of temkin is applied at sunrise and sunset: 7 minutes before sunrise is the end time of Fajr prayer, and 7 minutes after sunset is the start of Maghrib prayer time.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır. İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Asr gets a 4-minute temkin; Dhuhr starts 5 minutes after the sun reaches zenith; no temkin at all for Imsak and Isha.",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5,
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Ankara is the capital under the uniform national Diyanet system; no separate regional authority found.",
+     "doubts": [
+      "Ankara-specific Diyanet city page not individually fetched this session; uniformity inferred from the national system."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/eskisehir",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Accordingly, 7 minutes of temkin is applied at sunrise and sunset: 7 minutes before sunrise is the end time of Fajr prayer, and 7 minutes after sunset is the start of Maghrib prayer time.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır. İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Asr gets a 4-minute temkin; Dhuhr starts 5 minutes after the sun reaches zenith; no temkin at all for Imsak and Isha.",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5,
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Eskisehir is a regular mainland province under the uniform national Diyanet system; no regional authority with different times found.",
+     "doubts": [
+      "Eskisehir-specific Diyanet city page not individually fetched this session; uniformity inferred from the national system."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/kayseri",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Accordingly, 7 minutes of temkin is applied at sunrise and sunset: 7 minutes before sunrise is the end time of Fajr prayer, and 7 minutes after sunset is the start of Maghrib prayer time.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır. İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Asr gets a 4-minute temkin; Dhuhr starts 5 minutes after the sun reaches zenith; no temkin at all for Imsak and Isha.",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5,
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Kayseri is a regular mainland province under the uniform national Diyanet system; no regional authority with different times found.",
+     "doubts": [
+      "Kayseri-specific Diyanet city page not individually fetched this session; uniformity inferred from the national system."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/izmir",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Accordingly, 7 minutes of temkin is applied at sunrise and sunset: 7 minutes before sunrise is the end time of Fajr prayer, and 7 minutes after sunset is the start of Maghrib prayer time.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Öğle ve ikindi vakitlerinde yalnızca yerleşim yerinin konumuna bağlı olarak bir fark ortaya çıktığından, ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır. İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Asr gets a 4-minute temkin; Dhuhr starts 5 minutes after the sun reaches zenith; no temkin at all for Imsak and Isha.",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5,
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Izmir is a regular mainland province under the uniform national Diyanet system; no regional authority with different times found.",
+     "doubts": [
+      "Izmir-specific Diyanet city page not individually fetched this session; uniformity inferred from the national system."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

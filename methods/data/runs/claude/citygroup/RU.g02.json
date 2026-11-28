@@ -1,0 +1,313 @@
+{
+ "cities": [
+  {
+   "city_id": "RU/salekhard",
+   "applies": "city_specific",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": true,
+   "edge_cases": [
+    "polar",
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "timetable",
+     "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+     "source_type": "primary",
+     "publisher": "TsDUM of Russia",
+     "quote": "Ростов-на-Дону 2026 Салехард 2026 Самара 2026 Ульяновск 2026 Хабаровск 2026 Чебоксары 2026 Челябинск 2026",
+     "quote_language": "ru",
+     "quote_gloss_en": "TsDUM timetables for 2026: Rostov-on-Don, Salekhard, Samara, Ulyanovsk, Khabarovsk, Cheboksary, Chelyabinsk.",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a3",
+     "about": "timetable",
+     "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+     "source_type": "primary",
+     "publisher": "TsDUM of Russia (Salekhard timetable 2026)",
+     "quote": "21 Вс. 2:11 4:45 12:37 18:00 20:26 22:46",
+     "quote_language": "ru",
+     "quote_gloss_en": "Salekhard, 21 June 2026 (Sunday): Fajr 2:11, sunrise 4:45, Dhuhr 12:37, Asr 18:00, Maghrib 20:26, Isha 22:46, printed although the sun does not set at Salekhard then.",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a3",
+     "about": "timetable",
+     "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+     "source_type": "primary",
+     "publisher": "TsDUM of Russia (Salekhard timetable 2026)",
+     "quote": "4 Чт. 17:54 1:03 12:34 18:53 0:05 6:41",
+     "quote_language": "ru",
+     "quote_gloss_en": "Salekhard, 4 June 2026 (Thursday): Fajr 17:54, sunrise 1:03, Dhuhr 12:34, Asr 18:53, Maghrib 0:05, Isha 6:41 (apparently a calculation glitch at the start of the midnight-sun period).",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "TsDUM (a3) publishes its own 2026 timetable for this city; DUM RF (a1) is also present, so which one local mosques follow is open.",
+    "doubts": [
+     "TsDUM states no parameters. Its timetables imply (my own solar computation, not a quote) Fajr ~18° and Isha ~17° depression in winter and Hanafi Asr; DUM RF (a1), also active nationwide, uses different times in Moscow (Shafi'i Asr, Isha ~15°).",
+     "Midnight sun: from 6 June to 6 July the table prints an almost constant schedule (Fajr ~2:11, sunrise ~4:45, Maghrib ~20:26, Isha ~22:46) not derived from the local sun; which reference place/latitude is borrowed is not stated.",
+     "Glitch rows on 4-5 June and 7-9 July (e.g. Fajr 17:54, Isha 6:41); the page's URL path says 'Surgut' though it is headed Salekhard.",
+     "In late May Isha is printed only ~30 min after Maghrib (sun ~5° below horizon); rule unknown.",
+     "Polar city: no authority rule found for midnight sun / polar night; the only Russian polar timetable found (TsDUM Salekhard) prints a constant, non-local schedule in midsummer (see RU/salekhard)."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "RU/novy-urengoy",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://dumrf.ru/",
+     "source_type": "primary",
+     "publisher": "DUM RF (dumrf.ru home page)",
+     "quote": "Время намазов на сегодня",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+    "doubts": [
+     "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+     "No authority rule found for this city for summer nights when twilight does not end.",
+     "TsDUM's Salekhard page (URL path 'Surgut') is the nearest TsDUM table; no YaNAO/KhMAO muftiate timetable found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "RU/noyabrsk",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://dumrf.ru/",
+     "source_type": "primary",
+     "publisher": "DUM RF (dumrf.ru home page)",
+     "quote": "Время намазов на сегодня",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+    "doubts": [
+     "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+     "No authority rule found for this city for summer nights when twilight does not end.",
+     "TsDUM's Salekhard page (URL path 'Surgut') is the nearest TsDUM table; no YaNAO/KhMAO muftiate timetable found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "RU/nyagan",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://dumrf.ru/",
+     "source_type": "primary",
+     "publisher": "DUM RF (dumrf.ru home page)",
+     "quote": "Время намазов на сегодня",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+    "doubts": [
+     "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+     "No authority rule found for this city for summer nights when twilight does not end.",
+     "TsDUM's Salekhard page (URL path 'Surgut') is the nearest TsDUM table; no YaNAO/KhMAO muftiate timetable found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "RU/sovetskiy",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://dumrf.ru/",
+     "source_type": "primary",
+     "publisher": "DUM RF (dumrf.ru home page)",
+     "quote": "Время намазов на сегодня",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+    "doubts": [
+     "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+     "No authority rule found for this city for summer nights when twilight does not end.",
+     "TsDUM's Salekhard page (URL path 'Surgut') is the nearest TsDUM table; no YaNAO/KhMAO muftiate timetable found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "RU/yugorsk",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://dumrf.ru/",
+     "source_type": "primary",
+     "publisher": "DUM RF (dumrf.ru home page)",
+     "quote": "Время намазов на сегодня",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+    "doubts": [
+     "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+     "No authority rule found for this city for summer nights when twilight does not end.",
+     "TsDUM's Salekhard page (URL path 'Surgut') is the nearest TsDUM table; no YaNAO/KhMAO muftiate timetable found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "RU/nefteyugansk",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://dumrf.ru/",
+     "source_type": "primary",
+     "publisher": "DUM RF (dumrf.ru home page)",
+     "quote": "Время намазов на сегодня",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+    "doubts": [
+     "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+     "No authority rule found for this city for summer nights when twilight does not end.",
+     "TsDUM's Salekhard page (URL path 'Surgut') is the nearest TsDUM table; no YaNAO/KhMAO muftiate timetable found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "RU/megion",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://dumrf.ru/",
+     "source_type": "primary",
+     "publisher": "DUM RF (dumrf.ru home page)",
+     "quote": "Время намазов на сегодня",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+    "doubts": [
+     "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+     "No authority rule found for this city for summer nights when twilight does not end.",
+     "TsDUM's Salekhard page (URL path 'Surgut') is the nearest TsDUM table; no YaNAO/KhMAO muftiate timetable found."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": [
+  {
+   "category": "data_error",
+   "country": "RU",
+   "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+   "quote": "4 Чт. 17:54 1:03 12:34 18:53 0:05 6:41",
+   "quote_language": "ru",
+   "why": "TsDUM's official Salekhard 2026 table has impossible rows at the edges of the midnight-sun period (Fajr 17:54, Isha 6:41)."
+  }
+ ]
+}

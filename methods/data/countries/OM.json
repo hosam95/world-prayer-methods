@@ -1,0 +1,430 @@
+{
+ "iso2": "OM",
+ "country": "Oman",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 257,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "OM",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Endowments and Religious Affairs (Oman)",
+      "name_original": "وزارة الأوقاف والشؤون الدينية",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.mara.gov.om/arabic/calendar.html"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.mara.gov.om/calendar.html",
+      "source_type": "primary",
+      "publisher": "Ministry of Endowments and Religious Affairs (Oman), official site mara.gov.om (English prayer calendar page, page title: Ministry of endowment and religious affairs)",
+      "quote": "Display prayer times for the day Display prayer times for the month View the main prayer times Offer prayer areas for all regions of the Sultanate",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.mara.gov.om/arabic/calendar.html",
+      "source_type": "primary",
+      "publisher": "Ministry of Endowments and Religious Affairs (Oman), official site mara.gov.om (Arabic prayer calendar page, page title: وزارة الأوقاف والشؤون الدينية)",
+      "quote": "عرض أوقات الصلاة ليوم عرض أوقات الصلاة لشهر عرض أوقات الصلاة للمناطق الرئيسية عرض مناطق الصلاة لجميع مناطق السلطنة",
+      "quote_language": "ar",
+      "quote_gloss_en": "Display prayer times for a day, for a month, for the main regions, and prayer areas for all regions of the Sultanate.",
+      "supports": {},
+      "retrieved_at": "2026-07-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.awqafoman.om/Pages.aspx?id=1",
+      "source_type": "primary",
+      "publisher": "Ministry of Endowments and Religious Affairs (Oman), official site awqafoman.om (ministry history page)",
+      "quote": "The Ministry of Endowments and Religious Affairs was established by the Royal Decree No. (97/84) dated 16 December 1997, in which Article (4) of the decree stipulates the establishment of Ministry of Endowments and Religious Affairs.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "OM",
+      "source_url": "https://www.mara.gov.om/arabic/calendar_page2.asp",
+      "quote": "توقيت الصلوات … 1/9/2026 04:32 05:49 12:12 03:40 06:30 07:43 2/9/2026 04:32 05:49 12:12 03:39 06:29 07:41 3/9/2026 04:32",
+      "quote_language": "ar",
+      "why": "Shows the ministry's monthly table of actual daily prayer times (five columns per date), useful as a ground-truth source for the later parameters job."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Oman has a single clear state authority, the Ministry of Endowments and Religious Affairs, whose own site hosts a national prayer calendar covering all regions of the Sultanate; however, the ministry's sites could not be fetched directly, so quotes are taken from search-engine snippets of those pages.",
+     "doubts": [
+      "Direct fetches of mara.gov.om and awqafoman.om failed in this environment, so quotes are verbatim search snippets of the pages rather than verified full-page reads.",
+      "mara.gov.om and awqafoman.om appear to be two sites of the same ministry, but this was inferred from page titles and content, not an explicit statement.",
+      "No evidence found on whether the ministry's timetables differ by region (e.g., Dhofar/Salalah vs the rest); scope assumed national from the 'all regions of the Sultanate' wording."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 401,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": 90,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary (ministry) statement of angles found; the official timetable page is only a table index. Secondary sources agree Isha = 90 min after Maghrib, but disagree on Fajr: omancalc.com claims 'Umm al-Qura' (Fajr 18.5 deg) for Oman, while the closest AlAdhan method ('Gulf Region', which AlAdhan offers without any Oman-specific method) uses Fajr 19.5 deg. ITL hint (Fajr 19.5, Isha 90 min, self-described tentative) was not used as evidence. Asr 'standard' rests only on the weak secondary omancalc claim (Shafi'i shadow factor 1). No high-latitude rule or precaution offsets found; Oman max |lat| ~24.4 deg, so a high-latitude rule is likely irrelevant in practice."
+     },
+     "official_timetable_url": "https://www.mara.gov.om/arabic/calendar.html",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "http://web.archive.org/web/20241211032025/https://www.mara.gov.om/arabic/calendar.html",
+       "source_type": "primary",
+       "publisher": "Ministry of Endowments and Religious Affairs (Oman), archived 2024-12-11",
+       "quote": "عرض أوقات الصلاة ليوم (calendar_page1.asp) / عرض أوقات الصلاة لشهر (calendar_page2.asp) / عرض أوقات الصلاة للمناطق الرئيسية (calendar_page3.asp) / عرض مناطق الصلاة لجميع مناطق السلطنة (calendar_page4.asp)",
+       "quote_language": "ar",
+       "quote_gloss_en": "Show prayer times for a day / for a month / for the main regions / show prayer regions for all regions of the Sultanate",
+       "supports": {},
+       "retrieved_at": "2026-07-01"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://omancalc.com/prayer/",
+       "source_type": "secondary",
+       "publisher": "omancalc.com (unofficial calculator)",
+       "quote": "Method: Umm al-Qura (Fajr -18.5°, Isha = Maghrib + 90 min). Asr uses the Shafi'i shadow factor (1). Timezone: GST (UTC+4). Times are calculated, not from live data - local announcements may differ by a few minutes.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18.5,
+        "isha_interval_min": 90,
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-07-01"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://aladhan.com/calculation-methods",
+       "source_type": "secondary",
+       "publisher": "AlAdhan (Batoul Apps)",
+       "quote": "Let's walk through an example of tuning the timings. We're going to use the GULF REGION method. Here are its parameters: - Method ID: 8 - Fajr Angle: 19.5 degrees - Isha Time: 90 mins after Maghrib",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 19.5,
+        "isha_interval_min": 90
+       },
+       "retrieved_at": "2026-07-01"
+      }
+     ],
+     "findings": [
+      {
+       "category": "data_error",
+       "country": "OM",
+       "source_url": "https://aladhan.com/calculation-methods",
+       "quote": "The AlAdhan App and API both now support the following calculation methods: - Muslim World League - Islamic Society of North America - Egyptian General Authority of Survey - Umm Al-Qura University, Makkah - University of Islamic Sciences, Karachi - Institute of Geophysics, University of Tehran - Shia Ithna-Ashari, Leva Institute, Qum - Gulf Region - Kuwait - Qatar - Majlis Ugama Islam Singapura, Singapore - Union Organization islamic de France - Diyanet İşleri Başkanlığı, Turkey - Spiritual Administration of Muslims of Russia - Moonsighting Committee - Dubai, UAE - Jabatan Kemajuan Islam Malaysia (JAKIM) - Tunisia - Algeria - Kementerian Agama Republik Indonesia - Morocco - Comunidate Islamica de Lisboa (Portugal)",
+       "quote_language": "en",
+       "why": "AlAdhan offers no Oman-specific method, so software defaulting by country for OM would silently pick Gulf Region (Fajr 19.5, Isha 90 min), which conflicts with the 18.5 deg Fajr claimed by another source for Oman."
+      },
+      {
+       "category": "other",
+       "country": "OM",
+       "source_url": "https://omancalc.com/prayer/",
+       "quote": "The Umm al-Qura method (used in Oman and Oman) sets Fajr at 18.5° below the horizon and fixes Isha at 90 minutes after Maghrib.",
+       "quote_language": "en",
+       "why": "Umm al-Qura's own Fajr angle is 18.5 deg but its Isha is 90 min, so 'Umm al-Qura' is a loose label here and cannot be verified against any Omani official publication."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary source from the Omani Ministry was reachable or found that states the calculation parameters; the official archived page only links timetable pages. Isha = 90 min is consistent across secondary sources, but Fajr angle is conflicted (18.5 vs 19.5).",
+      "doubts": [
+       "Official MARA site was unreachable (fetch failures / Wayback rate limits), so a methodology page or PDF calendar could not be checked.",
+       "Fajr angle is contested between secondary sources (18.5 deg vs 19.5 deg) and unconfirmed by any primary source.",
+       "Asr school, Maghrib handling, and any precaution offsets are unverified.",
+       "Whether Oman follows 'Gulf Region' (19.5/90) or a local variant is unresolved."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "OM",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Endowments and Religious Affairs (Oman)",
+    "name_original": "وزارة الأوقاف والشؤون الدينية",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.mara.gov.om/arabic/calendar.html",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary (ministry) statement of angles found; the official timetable page is only a table index. Secondary sources agree Isha = 90 min after Maghrib, but disagree on Fajr: omancalc.com claims 'Umm al-Qura' (Fajr 18.5 deg) for Oman, while the closest AlAdhan method ('Gulf Region', which AlAdhan offers without any Oman-specific method) uses Fajr 19.5 deg. ITL hint (Fajr 19.5, Isha 90 min, self-described tentative) was not used as evidence. Asr 'standard' rests only on the weak secondary omancalc claim (Shafi'i shadow factor 1). No high-latitude rule or precaution offsets found; Oman max |lat| ~24.4 deg, so a high-latitude rule is likely irrelevant in practice."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.mara.gov.om/calendar.html",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Religious Affairs (Oman), official site mara.gov.om (English prayer calendar page, page title: Ministry of endowment and religious affairs)",
+    "quote": "Display prayer times for the day Display prayer times for the month View the main prayer times Offer prayer areas for all regions of the Sultanate",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.mara.gov.om/arabic/calendar.html",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Religious Affairs (Oman), official site mara.gov.om (Arabic prayer calendar page, page title: وزارة الأوقاف والشؤون الدينية)",
+    "quote": "عرض أوقات الصلاة ليوم عرض أوقات الصلاة لشهر عرض أوقات الصلاة للمناطق الرئيسية عرض مناطق الصلاة لجميع مناطق السلطنة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Display prayer times for a day, for a month, for the main regions, and prayer areas for all regions of the Sultanate.",
+    "supports": {},
+    "retrieved_at": "2026-07-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.awqafoman.om/Pages.aspx?id=1",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Religious Affairs (Oman), official site awqafoman.om (ministry history page)",
+    "quote": "The Ministry of Endowments and Religious Affairs was established by the Royal Decree No. (97/84) dated 16 December 1997, in which Article (4) of the decree stipulates the establishment of Ministry of Endowments and Religious Affairs.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "http://web.archive.org/web/20241211032025/https://www.mara.gov.om/arabic/calendar.html",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Religious Affairs (Oman), archived 2024-12-11",
+    "quote": "عرض أوقات الصلاة ليوم (calendar_page1.asp) / عرض أوقات الصلاة لشهر (calendar_page2.asp) / عرض أوقات الصلاة للمناطق الرئيسية (calendar_page3.asp) / عرض مناطق الصلاة لجميع مناطق السلطنة (calendar_page4.asp)",
+    "quote_language": "ar",
+    "quote_gloss_en": "Show prayer times for a day / for a month / for the main regions / show prayer regions for all regions of the Sultanate",
+    "supports": {},
+    "retrieved_at": "2026-07-01"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://omancalc.com/prayer/",
+    "source_type": "secondary",
+    "publisher": "omancalc.com (unofficial calculator)",
+    "quote": "Method: Umm al-Qura (Fajr -18.5°, Isha = Maghrib + 90 min). Asr uses the Shafi'i shadow factor (1). Timezone: GST (UTC+4). Times are calculated, not from live data - local announcements may differ by a few minutes.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18.5,
+     "isha_interval_min": 90,
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-07-01"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://aladhan.com/calculation-methods",
+    "source_type": "secondary",
+    "publisher": "AlAdhan (Batoul Apps)",
+    "quote": "Let's walk through an example of tuning the timings. We're going to use the GULF REGION method. Here are its parameters: - Method ID: 8 - Fajr Angle: 19.5 degrees - Isha Time: 90 mins after Maghrib",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 19.5,
+     "isha_interval_min": 90
+    },
+    "retrieved_at": "2026-07-01"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "OM",
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page2.asp",
+    "quote": "توقيت الصلوات … 1/9/2026 04:32 05:49 12:12 03:40 06:30 07:43 2/9/2026 04:32 05:49 12:12 03:39 06:29 07:41 3/9/2026 04:32",
+    "quote_language": "ar",
+    "why": "Shows the ministry's monthly table of actual daily prayer times (five columns per date), useful as a ground-truth source for the later parameters job."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Oman has a single clear state authority, the Ministry of Endowments and Religious Affairs, whose own site hosts a national prayer calendar covering all regions of the Sultanate; however, the ministry's sites could not be fetched directly, so quotes are taken from search-engine snippets of those pages. | a1: No primary source from the Omani Ministry was reachable or found that states the calculation parameters; the official archived page only links timetable pages. Isha = 90 min is consistent across secondary sources, but Fajr angle is conflicted (18.5 vs 19.5).",
+   "doubts": [
+    "Direct fetches of mara.gov.om and awqafoman.om failed in this environment, so quotes are verbatim search snippets of the pages rather than verified full-page reads.",
+    "mara.gov.om and awqafoman.om appear to be two sites of the same ministry, but this was inferred from page titles and content, not an explicit statement.",
+    "No evidence found on whether the ministry's timetables differ by region (e.g., Dhofar/Salalah vs the rest); scope assumed national from the 'all regions of the Sultanate' wording.",
+    "Official MARA site was unreachable (fetch failures / Wayback rate limits), so a methodology page or PDF calendar could not be checked.",
+    "Fajr angle is contested between secondary sources (18.5 deg vs 19.5 deg) and unconfirmed by any primary source.",
+    "Asr school, Maghrib handling, and any precaution offsets are unverified.",
+    "Whether Oman follows 'Gulf Region' (19.5/90) or a local variant is unresolved."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: Official MARA site was unreachable (fetch failures / Wayback rate limits), so a methodology page or PDF calendar could not be checked.",
+    "a1: Fajr angle is contested between secondary sources (18.5 deg vs 19.5 deg) and unconfirmed by any primary source.",
+    "a1: Asr school, Maghrib handling, and any precaution offsets are unverified.",
+    "a1: Whether Oman follows 'Gulf Region' (19.5/90) or a local variant is unresolved."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['isha_interval_min']",
+     "only one domain states ['isha_interval_min']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "unreadable": 4,
+   "verified": 1,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://www.mara.gov.om/calendar.html",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar.html",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://www.awqafoman.om/Pages.aspx?id=1",
+    "domain": "awqafoman.om",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "RuntimeError: curl exit 60: curl: (60) schannel: SNI or certificate check failed: SEC_E_WRONG_PRINCIPAL (0x80090322) - The target principal name is incorrect.\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to"
+    ]
+   },
+   {
+    "source_url": "http://web.archive.org/web/20241211032025/https://www.mara.gov.om/arabic/calendar.html",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://omancalc.com/prayer/",
+    "domain": "omancalc.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://aladhan.com/calculation-methods",
+    "domain": "aladhan.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Official MARA site was unreachable (fetch failures / Wayback rate limits), so a methodology page or PDF calendar could not be checked.; a1: Fajr angle is contested between secondary sources (18.5 deg vs 19.5 deg) and unconfirmed by any primary source.; a1: Asr school, Maghrib handling, and any precaution offsets are unverified.; a1: Whether Oman follows 'Gulf Region' (19.5/90) or a local varia)"
+  ]
+ }
+}

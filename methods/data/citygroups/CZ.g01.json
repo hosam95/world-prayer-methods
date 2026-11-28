@@ -1,0 +1,103 @@
+{
+ "group_id": "CZ.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "CZ/praha-prague"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "CZ/praha-prague",
+    "applies": "city_specific",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Islamic Foundation in Prague",
+     "name_original": "Islámská nadace v Praze",
+     "type": "official_timetable_publisher",
+     "scope": "city_list",
+     "regions": [],
+     "cities": [
+      "CZ/praha-prague"
+     ],
+     "community": null,
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Publishes a Prague Ramadan timetable (Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha); method not stated."
+     },
+     "official_timetable_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf",
+      "source_type": "primary",
+      "publisher": "Islámská nadace v Praze (islam.cz)",
+      "quote": "Časy modliteb na ramadán – Praha",
+      "quote_language": "cs",
+      "quote_gloss_en": "Prayer times for Ramadan - Prague",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf",
+      "source_type": "primary",
+      "publisher": "Islámská nadace v Praze (islam.cz)",
+      "quote": "19.2.2026 Čt Thu 05:55 07:03 12:21 14:55 17:29 18:37",
+      "quote_language": "cs",
+      "quote_gloss_en": "19 Feb 2026, Thursday: Fajr 05:55, sunrise 07:03, Dhuhr 12:21, Asr 14:55, Maghrib 17:29, Isha 18:37.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "usage",
+      "source_url": "https://islam.cz/2026/02/16/oznameni-o-zacatku-ramadanu-1447-h-2026/",
+      "source_type": "primary",
+      "publisher": "Islámská nadace v Praze (islam.cz)",
+      "quote": "Islámská nadace v Praze dále oznamuje, že modlitby išá a taráwíh se budou v mešitě „Černý most“ konat vždy 30 minut po vyhlášení azánu modlitby išá, a to od první noci ramadánu.",
+      "quote_language": "cs",
+      "quote_gloss_en": "The Islamic Foundation in Prague further announces that Isha and Tarawih prayers will be held in the 'Černý most' mosque always 30 minutes after the Isha adhan, from the first night of Ramadan.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The country authority (ÚMO) publishes no timetable; the Islamic Foundation in Prague (islam.cz) publishes a Prague Ramadan timetable, but no method or high-latitude rule.",
+     "doubts": [
+      "Relation between Islámská nadace v Praze and ÚMO (a1) not established; it may act on ÚMO's behalf, in which case applies would be 'national'.",
+      "Only a Ramadan (Feb-Mar 2026) table found; no year-round timetable and no stated high-latitude rule (Prague 50.1 N: 18-degree twilight does not end around midsummer).",
+      "Own reading of the table (not evidence): Fajr is 68 min before sunrise and Isha 68 min after Maghrib on 19 Feb, i.e. symmetric and small (roughly 12-13 degrees or a fixed interval), unlike MWL 18/17.",
+      "Other Prague mosques (e.g. Prag Merkez Cami, Turkish) likely follow the Diyanet timetable; not checked."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

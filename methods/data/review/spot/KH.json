@@ -1,0 +1,49 @@
+{
+  "iso2": "KH",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "No authority listed at country level; the Highest Council for Islamic Religious Affairs / Mufti is named only in doubts. The city file then creates c1 'Cham Muslim leadership at Chrouy Changvar', a label built from a Wikipedia sentence, not a body shown to publish times."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 2,
+      "note": "Both city claims (Wikipedia, verified) are generic: officials live at Chrouy Changvar; Cham show little interest in the five daily prayers. Neither states anything about a timetable or method, and the second says nothing about c1."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 is right: no parameters at all, city authority c1 has none."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Phnom Penh match is right. City authority c1 is not in the country file (country has none)."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "KH/phnum-penh-phnom-penh",
+      "description": "Quote about Cham showing little interest in the five daily prayers is attached to authority c1 as usage but says nothing about c1 or prayer times."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "KH/phnum-penh-phnom-penh",
+      "description": "c1 (Mufti / Highest Council as Chrouy Changvar leadership) exists only in the city file; the country file lists no authority, so the two disagree on whether a candidate body exists."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "KH",
+      "description": "From my recollection (unverified): Cambodia has a Mufti / Highest Council for Islamic Religious Affairs; Qwen did no Khmer-language search."
+    }
+  ],
+  "owner_points": [
+    "No evidence of any local method; owner decides a fallback, and whether a Khmer-language search should be run first."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "iso2": "TW",
+  "reviewed_by": "claude-subagent",
+  "batch": "s14",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Taipei Grand Mosque is a real publisher; scope correctly city_list (Taipei only), so no national authority. The Chinese Muslim Association is supported only by Wikipedia."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 4,
+      "note": "Claims 2 (Fajr 18 MWL) and 3 (4-min Iftar buffer) are verified and in context on taipeimosque.org.tw/about_ramadan.php?lang=eng. Claim 4 (Chinese page) is rejected; the English text covers the same statement. Both statements sit in a Ramadan note, not a year-round method statement."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "Country T4 (no national authority) and a1 T3 (Fajr only, one domain, Isha not stated) both follow the README; T3 is not too high."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 5,
+      "note": "Hsinchu, Kaohsiung, Taichung carry 'a city claim was rejected' because of the unmatched Chinese quote; the English twin verified, so the flag has no real cause (Tainan lacks it, inconsistent). Taipei city T3 is right. Other cities are applies=unknown although the mosque tells them to adjust its times."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "data_error",
+      "record": "TW/hsinchu",
+      "description": "Spurious 'rejected city claim' flag (Chinese quote not matched) on three cities; same text verified in English."
+    },
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "TW/a1",
+      "description": "Fajr 18 and Maghrib +4 stem from a Ramadan note; year-round use and Isha are not stated, yet offsets_min.maghrib=4 is stored as a parameter."
+    }
+  ],
+  "owner_points": [
+    "Does the +4 min buffer apply year-round or only to Iftar?",
+    "AlAdhan default for Taipei is JAKIM 20/18, unlike the mosque's MWL 18 Fajr; which is used for Isha and for other Taiwanese cities?"
+  ]
+}

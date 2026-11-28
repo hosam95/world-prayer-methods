@@ -1,0 +1,124 @@
+{
+ "group_id": "CH.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "CH/zurich",
+  "CH/berne-bern"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "CH/zurich",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://fids.ch/gebetszeiten/",
+      "source_type": "primary",
+      "publisher": "FIDS",
+      "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+      "quote_language": "de",
+      "quote_gloss_en": "FIDS prayer-times page with per-city timetables (Basel, Bern, ... Zürich).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://fids.ch/gebetszeiten/zuerich/",
+      "source_type": "primary",
+      "publisher": "Föderation islamischer Dachorganisationen Schweiz (FIDS)",
+      "quote": "Gebetszeiten für Zürich",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times for Zürich (FIDS per-city daily timetable)",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "quote": "Prayer times for Zurih are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FIDS, the national Muslim umbrella, publishes its own daily Zürich timetable; Diyanet also publishes one; no cantonal authority with other parameters found.",
+     "doubts": [
+      "Derived (my calculation, not evidence): FIDS Zürich on 21.11.2026 shows Fajr 05:50, Shuruq 07:31, Maghrib 16:52, Isha 18:21; the Sun is then about -18.1, -2.0, -2.0 and -16.1 deg, i.e. Fajr ~18 deg, Isha ~16 deg, Shuruq ~7 min before and Maghrib ~7 min after astronomical sunrise/sunset (Diyanet-like); FIDS states no method.",
+      "Turkish (Diyanet/TISS) mosques use the Diyanet timetable (a2); the two community timetables coexist; which one an app should follow is the owner's choice.",
+      "No VIOZ (Zurich cantonal umbrella) timetable found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CH/berne-bern",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://fids.ch/gebetszeiten/",
+      "source_type": "primary",
+      "publisher": "FIDS",
+      "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+      "quote_language": "de",
+      "quote_gloss_en": "FIDS prayer-times page with per-city timetables (Basel, Bern, ... Zürich).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://fids.ch/gebetszeiten/bern/",
+      "source_type": "primary",
+      "publisher": "Föderation islamischer Dachorganisationen Schweiz (FIDS)",
+      "quote": "Gebetszeiten für Bern",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times for Bern (FIDS per-city daily timetable)",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FIDS publishes its own daily Bern timetable; no cantonal authority with other parameters found.",
+     "doubts": [
+      "Derived (my calculation, not evidence): FIDS Bern on 21.11.2026 shows Fajr 05:54, Shuruq 07:34, Maghrib 16:58, Isha 18:26; the Sun is then about -18.1, -2.0, -2.0 and -16.1 deg, i.e. Fajr ~18 deg, Isha ~16 deg, Shuruq ~7 min before and Maghrib ~7 min after astronomical sunrise/sunset (Diyanet-like); FIDS states no method.",
+      "Turkish (Diyanet/TISS) mosques use the Diyanet timetable (a2); the two community timetables coexist; which one an app should follow is the owner's choice."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

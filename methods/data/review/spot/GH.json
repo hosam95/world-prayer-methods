@@ -1,0 +1,43 @@
+{
+ "iso2": "GH",
+ "reviewed_by": "claude-subagent",
+ "batch": "s15",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Office of the National Chief Imam is a real national Muslim body; scope national is plausible. Qwen notes other bodies (Ahmadiyya, Tijaniyya, Ahlussunnah) were not researched."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 2,
+   "note": "Both claims are the same allAfrica Ramadan-start announcement entered twice. It shows the office announces moon-sighting dates, not that it sets prayer times, so it only weakly supports authority for prayer times."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no Fajr/Isha parameters, no timetable) follows from the rules."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 4,
+   "note": "Accra, Kumasi, Sekondi-Takoradi, Tamale all inherit a1 with no claims (honest low-confidence copy). Tamale doubt about regional imams is noted. No wrong matches."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "GH",
+   "description": "Ramadan-date announcement used as authority_scope for a prayer-time authority; claim duplicated."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "GH",
+   "description": "From my recollection (unverified): Ghana has no state prayer-time publisher; regional imams and sects issue local timetables, as the files already note."
+  }
+ ],
+ "owner_points": [
+  "Ghana has no evidenced method; decide the fallback once a source is found."
+ ]
+}

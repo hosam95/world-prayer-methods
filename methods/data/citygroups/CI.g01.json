@@ -1,0 +1,204 @@
+{
+ "group_id": "CI.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "CI/bouake",
+  "CI/yamoussoukro",
+  "CI/abidjan"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "CI/abidjan",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Abidjan.net (Nord-Sud, 2010)",
+      "quote": "Ces informations figurent sur un calendrier distribué depuis le début du ramadan par le Conseil supérieur des imams(Cosim). Il comporte toutes les heures de l’entame et de l’arrêt du jeûne sur une durée de 30 jours, soit du 11 août au 09 septembre.",
+      "quote_language": "fr",
+      "quote_gloss_en": "This information is on a calendar distributed since the start of Ramadan by the Higher Council of Imams (COSIM). It gives all the start and end times of the fast over 30 days, from 11 August to 9 September.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Abidjan.net (Nord-Sud, 2010)",
+      "quote": "Ce jeudi 19 août, les musulmans d’Abidjan ont débuté le jeûne exactement à 04 h 57 mn. Ils ont célébré la prière de l’aube (soubh) à 05h12, et vont rompre le jeûne à 18h27.",
+      "quote_language": "fr",
+      "quote_gloss_en": "This Thursday 19 August, Abidjan's Muslims began the fast at 04:57, prayed the dawn prayer (subh) at 05:12, and will break the fast at 18:27.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Abidjan.net (Nord-Sud, 2010)",
+      "quote": "Les heures et minutes contenues dans le programme proviennent du site « prayer.al-islam.com » appartenant au ministère saoudien des affaires islamiques.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The hours and minutes in the programme come from the site prayer.al-islam.com belonging to the Saudi Ministry of Islamic Affairs.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Abidjan.net (Nord-Sud, 2010)",
+      "quote": "Il se poursuit même en dehors de ce mois et permet au Cosim d’informer les différentes mosquées sur les variations des heures de prières.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The work continues outside that month too and lets COSIM inform the mosques of changes in prayer times.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Abidjan is the reference city of COSIM's national calendar.",
+     "doubts": [
+      "Source is a 2010 press article; no current COSIM timetable or parameter statement was found online.",
+      "COSIM bases times on the Saudi ministry site prayer.al-islam.com (method not stated) plus per-town shifts from Abidjan; Fajr/Isha angles are unknown.",
+      "COSIM acts jointly with CODISS on Ramadan dates (2026 press); whether CODISS publishes separate prayer times was not checked."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CI/bouake",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Abidjan.net (Nord-Sud, 2010)",
+      "quote": "Ces informations figurent sur un calendrier distribué depuis le début du ramadan par le Conseil supérieur des imams(Cosim). Il comporte toutes les heures de l’entame et de l’arrêt du jeûne sur une durée de 30 jours, soit du 11 août au 09 septembre.",
+      "quote_language": "fr",
+      "quote_gloss_en": "This information is on a calendar distributed since the start of Ramadan by the Higher Council of Imams (COSIM). It gives all the start and end times of the fast over 30 days, from 11 August to 9 September.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Nord-Sud via Abidjan.net (2010)",
+      "quote": "Le programme va jusqu’à préciser les décalages à observer dans les villes de l’intérieur.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The programme even specifies the time shifts to apply in the towns of the interior.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Abidjan.net (Nord-Sud, 2010)",
+      "quote": "Les heures et minutes contenues dans le programme proviennent du site « prayer.al-islam.com » appartenant au ministère saoudien des affaires islamiques.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The hours and minutes in the programme come from the site prayer.al-islam.com belonging to the Saudi Ministry of Islamic Affairs.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Interior towns follow COSIM's Abidjan calendar with a per-town minute shift; Bouaké's shift is not given in the source.",
+     "doubts": [
+      "Source is a 2010 press article; no current COSIM timetable or parameter statement was found online.",
+      "COSIM bases times on the Saudi ministry site prayer.al-islam.com (method not stated) plus per-town shifts from Abidjan; Fajr/Isha angles are unknown.",
+      "COSIM acts jointly with CODISS on Ramadan dates (2026 press); whether CODISS publishes separate prayer times was not checked.",
+      "Bouaké's shift from Abidjan is unknown (the article names other towns only)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CI/yamoussoukro",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Abidjan.net (Nord-Sud, 2010)",
+      "quote": "Ces informations figurent sur un calendrier distribué depuis le début du ramadan par le Conseil supérieur des imams(Cosim). Il comporte toutes les heures de l’entame et de l’arrêt du jeûne sur une durée de 30 jours, soit du 11 août au 09 septembre.",
+      "quote_language": "fr",
+      "quote_gloss_en": "This information is on a calendar distributed since the start of Ramadan by the Higher Council of Imams (COSIM). It gives all the start and end times of the fast over 30 days, from 11 August to 9 September.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Nord-Sud via Abidjan.net (2010)",
+      "quote": "Le programme va jusqu’à préciser les décalages à observer dans les villes de l’intérieur.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The programme even specifies the time shifts to apply in the towns of the interior.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://news.abidjan.net/articles/372869/ramadan-en-cote-divoire-comment-les-heures-de-rupture-du-jeune-sont-fixees",
+      "source_type": "secondary",
+      "publisher": "Abidjan.net (Nord-Sud, 2010)",
+      "quote": "Les heures et minutes contenues dans le programme proviennent du site « prayer.al-islam.com » appartenant au ministère saoudien des affaires islamiques.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The hours and minutes in the programme come from the site prayer.al-islam.com belonging to the Saudi Ministry of Islamic Affairs.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Interior towns follow COSIM's Abidjan calendar with a per-town minute shift; Yamoussoukro's shift is not given in the source.",
+     "doubts": [
+      "Source is a 2010 press article; no current COSIM timetable or parameter statement was found online.",
+      "COSIM bases times on the Saudi ministry site prayer.al-islam.com (method not stated) plus per-town shifts from Abidjan; Fajr/Isha angles are unknown.",
+      "COSIM acts jointly with CODISS on Ramadan dates (2026 press); whether CODISS publishes separate prayer times was not checked.",
+      "Yamoussoukro's shift from Abidjan is unknown (the article names other towns only)."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

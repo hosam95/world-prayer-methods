@@ -1,0 +1,71 @@
+{
+ "city_id": "TJ/proletar",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://shuroiulamo.tj/ru/namaz",
+   "source_type": "primary",
+   "publisher": "Islamic Center of the Republic of Tajikistan (shuroiulamo.tj)",
+   "quote": "Календарь соответствует по времени Душанбе.",
+   "quote_language": "ru",
+   "quote_gloss_en": "The calendar corresponds to Dushanbe time.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://shuroiulamo.tj/tj/namaz",
+   "source_type": "primary",
+   "publisher": "Islamic Center of the Republic of Tajikistan (shuroiulamo.tj)",
+   "quote": "Тақвим мувофиқ ба шаҳри Душанбе гирифта шудааст.",
+   "quote_language": "tg",
+   "quote_gloss_en": "The calendar is drawn up for the city of Dushanbe.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://shuroiulamo.tj/ru/namaz",
+   "source_type": "primary",
+   "publisher": "Islamic Center of the Republic of Tajikistan (shuroiulamo.tj)",
+   "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+   "quote_language": "ru",
+   "quote_gloss_en": "Cities and districts whose time is ahead of Dushanbe: Istaravshan 5 min, Kulob 5, Khujand 7, Rasht 7, Kanibadam 9, Isfara 9, Asht 9, Khorog 12, Murghab 20 minutes.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://shuroiulamo.tj/tj/namaz",
+   "source_type": "primary",
+   "publisher": "Islamic Center of the Republic of Tajikistan (shuroiulamo.tj)",
+   "quote": "Шаҳру ноҳияҳое, ки вақти онҳо пеш аз вақти шаҳри Душанбе аст: Истаравшан - 1 дақиқа, Кӯлоб - 4 дақиқа, Хуҷанд - 3 дақиқа, Рашт - 6 дақиқа, Конибодом - 6 дақиқа, Исфара - 7 дақиқа, Ашт - 6 дақиқа, Хоруғ - 11 дақиқа, Мурғоб - 20 дақиқа, Ҳамадонӣ - 3 дақиқа, Ш. Шоҳин - 5 дақиқа, Муминобод - 5 дақиқа.",
+   "quote_language": "tg",
+   "quote_gloss_en": "Cities and districts whose time is before Dushanbe's: Istaravshan 1 min, Kulob 4, Khujand 3, Rasht 6, Konibodom 6, Isfara 7, Asht 6, Khorog 11, Murghab 20, Hamadoni 3, Sh. Shohin 5, Muminobod 5.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Proletar (Jabbor Rasulov district, near Khujand, 69.48E) is not listed in the footnote; the nearest listed city is Khujand (-7 ru / -3 tj).",
+  "doubts": [
+   "The Russian (/ru/namaz) and Tajik (/tj/namaz) versions of the same official page give different minute shifts for several cities; the owner must choose which footnote is authoritative.",
+   "Sign: 'ahead/before' (вперёд / пеш аз) means the city's times are earlier than Dushanbe's (negative shift); 'lag/after' (отстают / баъд аз) means later (positive). The footnote gives one shift per city, assumed for all prayers.",
+   "Applying the Khujand shift to Proletar is an inference, not stated by the source."
+  ],
+  "contested": true
+ }
+}

@@ -1,0 +1,290 @@
+{
+ "group_id": "MA.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\citygroup",
+  "attempts": 1,
+  "secs": 245,
+  "split_at_utc": "2026-10-13T08:34:30Z"
+ },
+ "city_ids": [
+  "MA/tetouan",
+  "MA/oujda",
+  "MA/kenitra",
+  "MA/fez",
+  "MA/rabat",
+  "MA/meknes",
+  "MA/marrakesh",
+  "MA/agadir"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "MA/tetouan",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No city- or region-specific authority or parameter set found for Tétouan; the national Habous method (a1) applies, though Tétouan's proximity to the Spanish enclave of Ceuta is an unverified edge worth noting.",
+     "doubts": [
+      "No primary Habous document with explicit angles found for any city, same gap as country-level a1 (AlAdhan method 21 vs aw9atsalat 18°/18° conflict unresolved nationally).",
+      "Unverified ITL-table hint of +5 min on Dhuhr/Maghrib from country research applies if anywhere at all; not confirmable per city.",
+      "Tétouan borders Ceuta (Spanish); no evidence found that any Ceuta-side authority's timetable is used in Tétouan itself."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MA/oujda",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Oujda appears on commercial city-timetable sites referencing the national Habous ministry and AlAdhan method Morocco (21); no independent authority found.",
+     "doubts": [
+      "No primary Habous document with explicit angles found for Oujda; the national 19°/17° vs 18°/18° conflict from a1 carries over unverified."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MA/kenitra",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Kenitra is a standard Habous-serviced locality with no found city-specific authority; national method a1 applies.",
+     "doubts": [
+      "No primary Habous angle documentation found for Kenitra; national a1 uncertainties (angle sources, possible +5 min Dhuhr/Maghrib hint) carry over."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MA/fez",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No separate Fez authority with different parameters was found; national Habous method a1 applies, though Fez's scholarly institutions (Al Quaraouyine) do not publish an alternative timetable.",
+     "doubts": [
+      "No primary Habous angle documentation found for Fez; national a1 uncertainties carry over."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MA/rabat",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://habous.gov.ma/fr/horaires-de-pri%C3%A8re.html",
+      "source_type": "primary",
+      "publisher": "Ministère des Habous et des Affaires Islamiques",
+      "quote": "Ministere des Habous et des affaires islamiques - Rabat - Maroc Tel : (212) 5 37 76 68 51 - (212) 5 37 76 68 01",
+      "quote_language": "fr",
+      "quote_gloss_en": "Ministry of Habous and Islamic Affairs - Rabat - Morocco (ministry footer confirming the ministry is headquartered in Rabat and runs the prayer-timetimes service).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Rabat is the seat of the Habous ministry itself; the ministry's official prayer-timetimes service (habous.gov.ma/prieres) is the national source and no divergent city method exists.",
+     "doubts": [
+      "The habous.gov.ma timetables page contains no methodology/angles text (confirmed on fetch), so angles for Rabat rest on the same secondary evidence as a1 (AlAdhan method 21 vs aw9atsalat 18°/18°)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MA/meknes",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No Meknes-specific authority or differing parameters found; national Habous method a1 applies.",
+     "doubts": [
+      "No primary Habous angle documentation found for Meknes; national a1 uncertainties carry over."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MA/marrakesh",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Marrakesh appears on the standard Habous-referencing city-timetable lists with no separate authority; national method a1 applies.",
+     "doubts": [
+      "No primary Habous angle documentation found for Marrakesh; national a1 uncertainties carry over."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MA/agadir",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No Agadir-specific authority or differing parameters found; national Habous method a1 applies.",
+     "doubts": [
+      "No primary Habous angle documentation found for Agadir; national a1 uncertainties carry over."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "MA",
+    "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+    "quote": "Le calcul utilisé sur e-services.ma repose sur la méthode Morocco (21) d’AlAdhan afin de fournir un calendrier pratique.",
+    "quote_language": "fr",
+    "why": "Confirms that the 'Morocco' AlAdhan method 21 is a third-party proxy calculation, and that official local Habous publications should be preferred when they differ by minutes — relevant to validating any AlAdhan-based implementation for all Moroccan cities."
+   }
+  ]
+ },
+ "missing": [],
+ "unexpected": []
+}

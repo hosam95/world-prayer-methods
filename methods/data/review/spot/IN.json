@@ -1,0 +1,76 @@
+{
+ "iso2": "IN",
+ "reviewed_by": "claude-subagent",
+ "batch": "s02",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Only two community bodies listed (Darul Uloom Deoband, Dawat-e-Islami); both are real, scope=community, correctly not treated as national. Samastha Kerala (and Imarat Shariah) appear only as city-level new_authority (9 Samastha + 2 Imarat cities, 1 Srinagar) and are not in the country authority list, so the country record omits the regional bodies its own cities rely on. Dawat-e-Islami is Pakistan-headquartered."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 5,
+   "note": "All 5 country claims verified. Deoband quote (islamqa, ShariahBoard answer of 2019) is a Q&A about Isha at 18 deg; it is a secondary report that Deoband's fatwa agrees, supports={} so no angle is set: not misused, correctly cautious. The three Dawat-e-Islami 'primary' claims are only page title and column headers (Fajr ... Isha(Hanafi)); they prove the page offers both Asr/Isha schools but state no parameter. Samastha city claims: the timetable data is a third-party GitHub digitisation (tagged secondary by the script); Samastha approval is stated by that site and the author's site, not by samastha.info."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no national authority; a1 and a2 have no Fajr/Isha parameters) follows the README rules. T1 not possible: timetables/IN.a2.json fails (place not a major city, no parameters). All 172 cities T4/contested/needs_human, consistent."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 16,
+   "note": "Read every city judgment line; opened Agartala, Thalassery, Colachel, Mangaluru, Srinagar, Ranchi, Kotwali, Bhore, Dhulian, New Delhi, Cape Town, Ahmedabad (+ listed Kerala set). IN/cape-town is a gazetteer error (coordinates 20.46N 85.88E = Cuttack, Odisha); Qwen says so but script flags only 'no authority applies'. 10 cities have a rejected city-page claim (Dawat-e-Islami city pages): correctly discarded. Colachel (Tamil Nadu) and Mangaluru: Qwen says Shafi'i community and that nothing ties them to a2, yet the a2 header claim and a1 Hanafi-Asr earlier_claim are attached. Kotwali is a generic place name placed only by coordinates (Bhagalpur area)."
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "data_error",
+   "record": "IN/cape-town",
+   "description": "A city named Cape Town sits in the India shard at Cuttack coordinates (20.46N, 85.88E). Qwen calls it a probable gazetteer error but the script gives no data-error flag; the record should be corrected or dropped before use."
+  },
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "IN",
+   "description": "Country record lists only a1/a2; regional bodies (Samastha Kerala for 9 cities, Imarat Shariah for Ranchi/Rourkela, Anjuman Auqaf for Srinagar) exist only as city-level authorities, so the country view understates the split."
+  },
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "IN/thalassery",
+   "description": "Samastha timetable tier rests on a third-party GitHub digitisation (its-me-nishmal.github.io/KERALA-AZAN-DATA); approval wording is from that site, not samastha.info. Same applies to the other Kerala cities (kannur, kochi, kollam, kottayam, kozhikode, ponnani, thiruvananthapuram, thrissur)."
+  },
+  {
+   "severity": "low",
+   "kind": "city_mismatch",
+   "record": "IN/colachel",
+   "description": "Colachel and Mangaluru are judged Shafi'i communities by Qwen, but carry a2 header claim and a1 Hanafi-Asr earlier claim as if applicable; mild copy-paste of country claims."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://www.dawateislami.net/prayer-times/world/india",
+   "description": "Quotes are only a page title and column headers with supports={}; they verify but show no method."
+  },
+  {
+   "severity": "low",
+   "kind": "city_mismatch",
+   "record": "IN/kotwali",
+   "description": "Kotwali is a generic police-station name; its match to Bhagalpur rests on coordinates alone (Qwen notes this)."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "IN",
+   "description": "From recollection, unverified: Islamic Fiqh Academy India, All India Muslim Personal Law Board, Jamiat Ulama-i-Hind, Jamia Nizamia (Hyderabad), both Samastha factions and KNM in Kerala may publish timetables."
+  }
+ ],
+ "owner_points": [
+  "Is India handled as a community-by-community split (Deobandi, Barelvi, Kerala Shafi'i, Shia) with no national method? No primary source gives any Fajr/Isha angle (islamqa quote on Deoband 18 deg is secondary, Isha-focused).",
+  "Should Samastha Kerala (data/cities/IN/thalassery.json) be accepted for Kerala cities when its timetable is only a third-party GitHub copy and its angles are unknown (Qwen back-calculation about 19.6-20 / 18.4-18.7 is not evidence)?",
+  "Fix or drop IN/cape-town (Cuttack coordinates).",
+  "Mangaluru and Colachel: Shafi'i Asr/Isha and which body to follow."
+ ]
+}

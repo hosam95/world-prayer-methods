@@ -1,0 +1,111 @@
+{
+ "city_id": "MQ/fort-de-france",
+ "city": "Fort-de-France",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MQ/fort-de-france",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Centre culturel islamique de Martinique (mosquée de la route de Balata)",
+   "name_original": null,
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "MQ/fort-de-france"
+   ],
+   "community": "local Muslim community",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No published timetable or calculation method found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+   "diaspora"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://outremers360.com/bassin-atlantique-appli/la-premiere-mosquee-de-martinique-ouvre-bientot-ses-portes-a-balata",
+    "source_type": "secondary",
+    "publisher": "Outremers360",
+    "quote": "Ibrahim, président de l'association du centre culturel islamique de Martinique, ne cache pas sa fierté",
+    "quote_language": "fr",
+    "quote_gloss_en": "Ibrahim, president of the Islamic Cultural Centre of Martinique association, does not hide his pride",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The first mosque in Martinique (route de Balata, Fort-de-France) is run by the Centre culturel islamique de Martinique; no timetable or method was found (no Mawaqit page located).",
+   "doubts": [
+    "As a French overseas region, French bodies (e.g. Mawaqit/UOIF 12 degrees, Grande Mosquée de Paris 18 degrees) might be followed, but nothing quotable shows this for Martinique.",
+    "Calculator sites (IslamicFinder, pray.zone, gtaf, esalah, etc.) use differing default methods (MWL, Karachi, ISNA); none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "c1",
+  "authority_name": "Centre culturel islamique de Martinique (mosquée de la route de Balata)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published timetable or calculation method found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://outremers360.com/bassin-atlantique-appli/la-premiere-mosquee-de-martinique-ouvre-bientot-ses-portes-a-balata",
+    "domain": "outremers360.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

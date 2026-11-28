@@ -1,0 +1,50 @@
+{
+  "iso2": "MA",
+  "reviewed_by": "claude-subagent",
+  "batch": "s09",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Ministry of Habous and Islamic Affairs is the real national authority; scope national is right."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "Both primary timetable claims (habous.gov.ma/prieres/horaire-des-communes.html) are unreadable (HTTP 404); quotes came from a search index. 19/17 rests on AlAdhan's method list and calendriermaroc (secondary; AlAdhan is copied by others), 18/18 on one blog."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 because verified claims disagree on Fajr/Isha (README rule), although the dissent is one secondary blog. Rule-compliant; otherwise T3."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "Answers fit the country. Rabat's authority_scope claim is only the ministry's phone/address line on a 404 page (unreadable). Casablanca cites a page giving Fajr 19 / Isha 18, a third value the country file does not list."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "MA",
+      "description": "Primary habous.gov.ma timetable URLs return 404; the primary side of the evidence is unverified and the working official URL is unknown."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "MA/rabat",
+      "description": "Quote is the ministry's contact line, not evidence about prayer times."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "MA/casablanca",
+      "description": "heure-de-priere.com shows Isha 18 for Morocco; the supports field records only Fajr 19."
+    }
+  ],
+  "owner_points": [
+    "Morocco Fajr/Isha: 19/17 (AlAdhan, calendriermaroc) vs 18/18 (aw9atsalat) vs Isha 18 (heure-de-priere): needs an official ministry source. Unsourced hint: Dhuhr/Maghrib +5 min (ITL).",
+    "Find the current official habous.gov.ma timetable URL (the ones on file are 404) for a T1 timetable fit."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+ "city_id": "NL/utrecht",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude",
+  "diaspora"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/13975/utrecht-prayer-times",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı",
+   "quote": "Prayer times for Utrecht are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head on the common Europe calendar)",
+   "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night.",
+   "supports": {
+    "high_latitude_rule": "Isha not later than one third of the shar'i night"
+   },
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No city authority for Utrecht; Diyanet (ISN, a1) publishes a Utrecht timetable for the Turkish community, while other communities' methods are unknown, as for the rest of the Netherlands.",
+  "doubts": [
+   "Hürriyet's report of the Diyanet one-third-of-night rule concerns the common Europe calendar presented to DITIB (Germany); its application to the Dutch Diyanet (ISN) timetable is inferred, not stated for the Netherlands.",
+   "Moroccan-Dutch and Surinamese/Pakistani mosques (a large share of the city's mosques) publish no method found in plain HTTP; many use Mawaqit (JS). No Dutch national body sets a method.",
+   "No municipal or regional Islamic authority for this city was found."
+  ],
+  "contested": false
+ }
+}

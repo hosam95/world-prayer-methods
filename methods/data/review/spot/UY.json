@@ -1,0 +1,37 @@
+{
+ "iso2": "UY",
+ "reviewed_by": "claude-subagent",
+ "batch": "s22",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Country lists none; Montevideo city file adds Centro Islamico del Uruguay (Egyptian Center of Islamic Culture) as community authority; real body, no timetable."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Quote from centroislamicouruguay.com.uy is a homepage tagline ('Conozca nuestro centro islamico...'); it only shows the centre exists. Egyptian embassy administration rests on Wikipedia per notes."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no parameters)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Montevideo: consistent; city-specific authority without parameters."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "UY/montevideo",
+   "description": "Country says 'no authority' while the city has one (city-specific); acceptable but the country part is not updated."
+  }
+ ],
+ "owner_points": [
+  "Uruguay: if the centre follows the Egyptian General Authority, that is unsourced; decide fallback."
+ ]
+}

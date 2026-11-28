@@ -1,0 +1,79 @@
+{
+ "group_id": "SI.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "city_ids": [
+  "SI/ljubljana"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "SI/ljubljana",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+      "source_type": "primary",
+      "publisher": "Islamska skupnost v Republiki Sloveniji",
+      "quote": "Islamska skupnost v Republiki uporablja takvim Rijaseta Islamske skupnosti v Bosni in Hercegovini.",
+      "quote_language": "sl",
+      "quote_gloss_en": "The Islamic Community in the Republic uses the takvim of the Rijaset of the Islamic Community in Bosnia and Herzegovina.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+      "source_type": "primary",
+      "publisher": "Islamska skupnost v Republiki Sloveniji",
+      "quote": "Predlagamo dodatek desetih minut, glede na to da Diyanetov izračun ne upošteva temkina (čakalno obdobje zaradi previdnosti), tako je čas za jacijo 1 uro in 30 minut po akšamu. Glede imsaka predlagamo, da se k Diyanetovemu izračunu doda 15 minut temkina, tako je obdobje med imsakom in vzhodom sonca dolgo 105 minut.",
+      "quote_language": "sl",
+      "quote_gloss_en": "We propose adding ten minutes of temkin, so Isha is 1 h 30 min after Maghrib; for Imsak add 15 minutes, so Imsak to sunrise is 105 minutes.",
+      "supports": {
+       "high_latitude_rule": "Isha 1 h 30 min after Maghrib; Imsak 105 min before sunrise"
+      },
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.smskupnost.si/",
+      "source_type": "primary",
+      "publisher": "Slovenska muslimanska skupnost",
+      "quote": "Na povezavi si lahko prenesete vaktije za leto 2026.",
+      "quote_language": "sl",
+      "quote_gloss_en": "At the link you can download the vaktija for 2026.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Ljubljana is the base city of both timetables (ISRS a1 and SMS a2), which differ; no other local authority.",
+     "doubts": [
+      "a1's Isha = Maghrib + 90 / Imsak = sunrise - 105 rule is stated for Ramadan 2016; year-round use unconfirmed.",
+      "a2's 2026 vaktija differs (21 June: Isha 107 min after Maghrib) and states no method."
+     ],
+     "contested": true
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

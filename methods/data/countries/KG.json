@@ -1,0 +1,410 @@
+{
+ "iso2": "KG",
+ "country": "Kyrgyzstan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 323,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "KG",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Spiritual Administration of Muslims of Kyrgyzstan (DUMK, the Muftiyat)",
+      "name_original": "Духовное управление мусульман Кыргызстана (ДУМК)",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [
+       "Batken",
+       "Jalal-Abad",
+       "Issyk-Kul",
+       "Naryn",
+       "Osh",
+       "Talas",
+       "Chui",
+       "Bishkek"
+      ],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://muftiyat.kg/ru/calendar/1/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://muftiyat.kg/ru/muftiyat/info/",
+      "source_type": "primary",
+      "publisher": "muftiyat.kg (official site of DUMK)",
+      "quote": "ДУМК - ДУХОВНОЕ УПРАВЛЕНИЕ МУСУЛЬМАН КЫРГЫЗСТАНА",
+      "quote_language": "ru",
+      "quote_gloss_en": "DUMK - Spiritual Administration of Muslims of Kyrgyzstan (page title of the authority's own 'about' page, which lists its Muftis)",
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://muftiyat.kg/ru/calendar/1/",
+      "source_type": "primary",
+      "publisher": "muftiyat.kg (official site of DUMK)",
+      "quote": "Время намаза Бишкек",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times Bishkek (page title of the official calendar page listing Fajr/Zuhr/Asr/Maghrib/isha for Bishkek)",
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://muftiyat.kg/ru/calendar/api/",
+      "source_type": "primary",
+      "publisher": "muftiyat.kg (official site of DUMK)",
+      "quote": "Prayer times for today by coordinates:",
+      "quote_language": "en",
+      "quote_gloss_en": "Introduction to the official API endpoint returning prayer times for arbitrary coordinates; the page also lists location codes grouped by every oblast (e.g. 'Ошская область', 'Чуйская область'), showing nationwide scope",
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The muftiyat.kg site self-identifies as the official site of the Spiritual Administration of Muslims of Kyrgyzstan and publishes a per-city prayer calendar (Bishkek, Osh, and location codes for all seven oblasts) plus a public API by coordinates, which covers every listed city.",
+     "doubts": [
+      "No quote found stating DUMK's method of calculation or that its times are binding on all communities; method details are a later job.",
+      "Kök-Moynok Eki has no dedicated location code in DUMK's API list (covered only via the coordinates endpoint).",
+      "Community (Sunni) affiliation of DUMK was not explicitly verified from a fetched quote.",
+      "retrieved_at is approximate; the pages themselves are marked © 2026."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 500,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 16,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "hanafi",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "DUMK publishes no methodology page; angles/Asr come from the secondary site time-namaz.com, whose computed table for Bishkek matches the official DUMK API times (muftiyat.kg/ru/api/v1/calendar/1/) exactly for early October 2026, which supports 18/16, Hanafi Asr and maghrib=sunset+7. From the official API data itself: Maghrib is consistently displayed 7 minutes after the astronomical sunset (e.g. 01-10-2026 sunset 18:44, maghrib 18:51; 02-10-2026 18:42/18:49; 05-10-2026 18:37/18:44) - treat as a +7 min precaution on Maghrib if the owner adopts offsets. No Ramadan-specific rule or other offsets found. Highest latitude in scope ~42.9, so no high-latitude rule needed/published."
+     },
+     "official_timetable_url": "https://muftiyat.kg/ru/calendar/1/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://time-namaz.com/metodika",
+       "source_type": "secondary",
+       "publisher": "time-namaz.com (method table row: ДУМ Кыргызстана)",
+       "quote": "ДУМ Кыргызстана\n18°\n16°",
+       "quote_language": "ru",
+       "quote_gloss_en": "Kyrgyzstan DUM (muftiyat): Fajr angle 18°, Isha angle 16° (row of the Fajr/Isha angle table)",
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 16
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://time-namaz.com/kyrgyzstan/cuiskaia-oblast/bishkek",
+       "source_type": "secondary",
+       "publisher": "time-namaz.com (Bishkek page, method/mazhab selector)",
+       "quote": "Метод: ДУМ Кыргызстана · Мазхаб: ханафи",
+       "quote_language": "ru",
+       "quote_gloss_en": "Method: Kyrgyzstan DUM; Madhab: Hanafi (i.e. 2x-shadow Asr). The resulting table (01-10-2026: 05:24/06:58/12:51/16:59/18:51/20:07) matches the official DUMK API times exactly.",
+       "supports": {
+        "asr_school": "hanafi"
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://muftiyat.kg/ru/api/v1/calendar/1/?start=01-10-2026&end=05-10-2026",
+       "source_type": "primary",
+       "publisher": "DUMK (muftiyat.kg) official prayer-times API",
+       "quote": "\"date\":\"01-10-2026\",\"weekday\":\"Четверг\",\"fajr\":\"05:24\",\"sunrise\":\"06:58\",\"dhuhr\":\"12:51\",\"asr\":\"16:59\",\"sunset\":\"18:44\",\"maghrib\":\"18:51\",\"isha\":\"20:07\"",
+       "quote_language": "ru",
+       "quote_gloss_en": "Official DUMK API output for Bishkek: Maghrib is 7 minutes after the separately listed sunset (18:51 vs 18:44); same +7 pattern on all five listed days.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [
+      {
+       "category": "other_country_authority",
+       "country": "UZ",
+       "source_url": "https://time-namaz.com/metodika",
+       "quote": "Управление мусульман Узбекистана\n15°\n15°",
+       "quote_language": "ru",
+       "why": "Same secondary method table lists the Uzbekistan Muslim Affairs Department (15°/15°), useful for the neighboring country record."
+      },
+      {
+       "category": "other_country_authority",
+       "country": "KZ",
+       "source_url": "https://time-namaz.com/metodika",
+       "quote": "ДУМ Казахстана\n15°\n15°",
+       "quote_language": "ru",
+       "why": "Same secondary method table lists the Kazakhstan DUM (15°/15°), useful for the neighboring country record."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "No primary DUMK document states the angles; however the only secondary source (time-namaz.com) claiming Fajr 18°/Isha 16° with Hanafi Asr reproduces the official DUMK API timetable for Bishkek to the minute, which is strong corroboration. The constant +7 minute Maghrib offset is directly visible in the primary API data.",
+      "doubts": [
+       "DUMK has no published methodology page; 18°/16° rests on a single secondary source.",
+       "Isha 16° vs the common MWL 17° could not be confirmed from a primary source.",
+       "Whether the +7 min on Maghrib is a precaution offset or the method's definition of Maghrib is not documented.",
+       "No Ramadan-specific Isha/Maghrib rule was found.",
+       "Other minute offsets (Fajr, sunrise, Dhuhr, Asr, Isha) unverified."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "KG",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Spiritual Administration of Muslims of Kyrgyzstan (DUMK, the Muftiyat)",
+    "name_original": "Духовное управление мусульман Кыргызстана (ДУМК)",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [
+     "Batken",
+     "Jalal-Abad",
+     "Issyk-Kul",
+     "Naryn",
+     "Osh",
+     "Talas",
+     "Chui",
+     "Bishkek"
+    ],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://muftiyat.kg/ru/calendar/1/",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 16,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "DUMK publishes no methodology page; angles/Asr come from the secondary site time-namaz.com, whose computed table for Bishkek matches the official DUMK API times (muftiyat.kg/ru/api/v1/calendar/1/) exactly for early October 2026, which supports 18/16, Hanafi Asr and maghrib=sunset+7. From the official API data itself: Maghrib is consistently displayed 7 minutes after the astronomical sunset (e.g. 01-10-2026 sunset 18:44, maghrib 18:51; 02-10-2026 18:42/18:49; 05-10-2026 18:37/18:44) - treat as a +7 min precaution on Maghrib if the owner adopts offsets. No Ramadan-specific rule or other offsets found. Highest latitude in scope ~42.9, so no high-latitude rule needed/published."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://muftiyat.kg/ru/muftiyat/info/",
+    "source_type": "primary",
+    "publisher": "muftiyat.kg (official site of DUMK)",
+    "quote": "ДУМК - ДУХОВНОЕ УПРАВЛЕНИЕ МУСУЛЬМАН КЫРГЫЗСТАНА",
+    "quote_language": "ru",
+    "quote_gloss_en": "DUMK - Spiritual Administration of Muslims of Kyrgyzstan (page title of the authority's own 'about' page, which lists its Muftis)",
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://muftiyat.kg/ru/calendar/1/",
+    "source_type": "primary",
+    "publisher": "muftiyat.kg (official site of DUMK)",
+    "quote": "Время намаза Бишкек",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times Bishkek (page title of the official calendar page listing Fajr/Zuhr/Asr/Maghrib/isha for Bishkek)",
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://muftiyat.kg/ru/calendar/api/",
+    "source_type": "primary",
+    "publisher": "muftiyat.kg (official site of DUMK)",
+    "quote": "Prayer times for today by coordinates:",
+    "quote_language": "en",
+    "quote_gloss_en": "Introduction to the official API endpoint returning prayer times for arbitrary coordinates; the page also lists location codes grouped by every oblast (e.g. 'Ошская область', 'Чуйская область'), showing nationwide scope",
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://time-namaz.com/metodika",
+    "source_type": "secondary",
+    "publisher": "time-namaz.com (method table row: ДУМ Кыргызстана)",
+    "quote": "ДУМ Кыргызстана\n18°\n16°",
+    "quote_language": "ru",
+    "quote_gloss_en": "Kyrgyzstan DUM (muftiyat): Fajr angle 18°, Isha angle 16° (row of the Fajr/Isha angle table)",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 16
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://time-namaz.com/kyrgyzstan/cuiskaia-oblast/bishkek",
+    "source_type": "secondary",
+    "publisher": "time-namaz.com (Bishkek page, method/mazhab selector)",
+    "quote": "Метод: ДУМ Кыргызстана · Мазхаб: ханафи",
+    "quote_language": "ru",
+    "quote_gloss_en": "Method: Kyrgyzstan DUM; Madhab: Hanafi (i.e. 2x-shadow Asr). The resulting table (01-10-2026: 05:24/06:58/12:51/16:59/18:51/20:07) matches the official DUMK API times exactly.",
+    "supports": {
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://muftiyat.kg/ru/api/v1/calendar/1/?start=01-10-2026&end=05-10-2026",
+    "source_type": "primary",
+    "publisher": "DUMK (muftiyat.kg) official prayer-times API",
+    "quote": "\"date\":\"01-10-2026\",\"weekday\":\"Четверг\",\"fajr\":\"05:24\",\"sunrise\":\"06:58\",\"dhuhr\":\"12:51\",\"asr\":\"16:59\",\"sunset\":\"18:44\",\"maghrib\":\"18:51\",\"isha\":\"20:07\"",
+    "quote_language": "ru",
+    "quote_gloss_en": "Official DUMK API output for Bishkek: Maghrib is 7 minutes after the separately listed sunset (18:51 vs 18:44); same +7 pattern on all five listed days.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: The muftiyat.kg site self-identifies as the official site of the Spiritual Administration of Muslims of Kyrgyzstan and publishes a per-city prayer calendar (Bishkek, Osh, and location codes for all seven oblasts) plus a public API by coordinates, which covers every listed city. | a1: No primary DUMK document states the angles; however the only secondary source (time-namaz.com) claiming Fajr 18°/Isha 16° with Hanafi Asr reproduces the official DUMK API timetable for Bishkek to the minute, which is strong corroboration. The constant +7 minute Maghrib offset is directly visible in the primary API data.",
+   "doubts": [
+    "No quote found stating DUMK's method of calculation or that its times are binding on all communities; method details are a later job.",
+    "Kök-Moynok Eki has no dedicated location code in DUMK's API list (covered only via the coordinates endpoint).",
+    "Community (Sunni) affiliation of DUMK was not explicitly verified from a fetched quote.",
+    "retrieved_at is approximate; the pages themselves are marked © 2026.",
+    "DUMK has no published methodology page; 18°/16° rests on a single secondary source.",
+    "Isha 16° vs the common MWL 17° could not be confirmed from a primary source.",
+    "Whether the +7 min on Maghrib is a precaution offset or the method's definition of Maghrib is not documented.",
+    "No Ramadan-specific Isha/Maghrib rule was found.",
+    "Other minute offsets (Fajr, sunrise, Dhuhr, Asr, Isha) unverified."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://muftiyat.kg/ru/muftiyat/info/",
+    "domain": "muftiyat.kg",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://muftiyat.kg/ru/calendar/1/",
+    "domain": "muftiyat.kg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://muftiyat.kg/ru/calendar/api/",
+    "domain": "muftiyat.kg",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://time-namaz.com/metodika",
+    "domain": "time-namaz.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://time-namaz.com/kyrgyzstan/cuiskaia-oblast/bishkek",
+    "domain": "time-namaz.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://muftiyat.kg/ru/api/v1/calendar/1/?start=01-10-2026&end=05-10-2026",
+    "domain": "muftiyat.kg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

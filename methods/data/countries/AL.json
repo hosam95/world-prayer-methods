@@ -1,0 +1,292 @@
+{
+ "iso2": "AL",
+ "country": "Albania",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 197,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "AL",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Muslim Community of Albania (KMSH)",
+      "name_original": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://namaz.kmsh.al/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namaz.kmsh.al/",
+      "source_type": "primary",
+      "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+      "quote": "Kohët llogariten nga · KMSH",
+      "quote_language": "sq",
+      "quote_gloss_en": "Prayer times are calculated by KMSH",
+      "supports": {},
+      "retrieved_at": "2026-07-09"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Muslim_Community_of_Albania",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "The Muslim Community of Albania (KMSH; Albanian: Komuniteti Mysliman i Shqipërisë) is an independent religious organisation of Muslims in Albania existing since February 24, 1923. The headquarters of the community are located in Tirana and the current Grand Mufti (Albanian: Kryemyftiu) is Bujar Spahiu.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-09"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The KMSH's own prayer-times subdomain (namaz.kmsh.al) states the times are calculated by KMSH, and Wikipedia confirms KMSH is Albania's independent national Muslim religious organisation headed by the Grand Mufti in Tirana.",
+     "doubts": [
+      "KMSH's timetable page also advertises cities of Kosovo and North Macedonia; whether it is the de facto publisher there too was not verified (out of scope for AL).",
+      "The exact calculation parameters (angles, Isha rule) used by KMSH were not examined, as that belongs to a later job.",
+      "Retrieval date is approximate; page content is dynamic (times rendered client-side)."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "KMSH publishes a yearly calendar (PDF) computed for Tirana (41°20' N, 19°49' E) with fixed per-city minute shifts for other towns (e.g. Durrës +2, Korçë -5, Prishtinë -4, Shkup -6); the same shift applies to all prayers. No angles, Asr school or precaution minutes are stated. namaz.kmsh.al is a JavaScript app fed by an API (no method text)."
+     },
+     "official_timetable_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+       "source_type": "primary",
+       "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+       "quote": "Llogaritja në minuta e lëvizjes së orarit të faljes, nga pika e referimit - Tiranë, për disa nga qytetet e Shqipërisë dhe trevat shqiptare.",
+       "quote_language": "sq",
+       "quote_gloss_en": "Calculation in minutes of the shift of the prayer timetable from the reference point Tirana, for some cities of Albania and Albanian-inhabited areas.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://namaz.kmsh.al/",
+       "source_type": "primary",
+       "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+       "quote": "Kohët e namazit për qytetet e Shqipërisë, Kosovës dhe Maqedonisë së Veriut.",
+       "quote_language": "sq",
+       "quote_gloss_en": "Prayer times for the cities of Albania, Kosovo and North Macedonia.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The official KMSH calendar and web timetable exist, but neither states Fajr/Isha angles, Asr school or offsets.",
+      "doubts": [
+       "Fajr and Isha angles not stated in any KMSH source found.",
+       "Asr school and precaution minutes not stated.",
+       "Other towns use a fixed Tirana shift rather than their own computation; a timetable back-calculation is needed."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "AL",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Muslim Community of Albania (KMSH)",
+    "name_original": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://namaz.kmsh.al/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "KMSH publishes a yearly calendar (PDF) computed for Tirana (41°20' N, 19°49' E) with fixed per-city minute shifts for other towns (e.g. Durrës +2, Korçë -5, Prishtinë -4, Shkup -6); the same shift applies to all prayers. No angles, Asr school or precaution minutes are stated. namaz.kmsh.al is a JavaScript app fed by an API (no method text)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namaz.kmsh.al/",
+    "source_type": "primary",
+    "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+    "quote": "Kohët llogariten nga · KMSH",
+    "quote_language": "sq",
+    "quote_gloss_en": "Prayer times are calculated by KMSH",
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Muslim_Community_of_Albania",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Muslim Community of Albania (KMSH; Albanian: Komuniteti Mysliman i Shqipërisë) is an independent religious organisation of Muslims in Albania existing since February 24, 1923. The headquarters of the community are located in Tirana and the current Grand Mufti (Albanian: Kryemyftiu) is Bujar Spahiu.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+    "quote": "Llogaritja në minuta e lëvizjes së orarit të faljes, nga pika e referimit - Tiranë, për disa nga qytetet e Shqipërisë dhe trevat shqiptare.",
+    "quote_language": "sq",
+    "quote_gloss_en": "Calculation in minutes of the shift of the prayer timetable from the reference point Tirana, for some cities of Albania and Albanian-inhabited areas.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namaz.kmsh.al/",
+    "source_type": "primary",
+    "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+    "quote": "Kohët e namazit për qytetet e Shqipërisë, Kosovës dhe Maqedonisë së Veriut.",
+    "quote_language": "sq",
+    "quote_gloss_en": "Prayer times for the cities of Albania, Kosovo and North Macedonia.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The KMSH's own prayer-times subdomain (namaz.kmsh.al) states the times are calculated by KMSH, and Wikipedia confirms KMSH is Albania's independent national Muslim religious organisation headed by the Grand Mufti in Tirana. | a1: The official KMSH calendar and web timetable exist, but neither states Fajr/Isha angles, Asr school or offsets.",
+   "doubts": [
+    "KMSH's timetable page also advertises cities of Kosovo and North Macedonia; whether it is the de facto publisher there too was not verified (out of scope for AL).",
+    "The exact calculation parameters (angles, Isha rule) used by KMSH were not examined, as that belongs to a later job.",
+    "Retrieval date is approximate; page content is dynamic (times rendered client-side).",
+    "Fajr and Isha angles not stated in any KMSH source found.",
+    "Asr school and precaution minutes not stated.",
+    "Other towns use a fixed Tirana shift rather than their own computation; a timetable back-calculation is needed."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://namaz.kmsh.al/",
+    "domain": "kmsh.al",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Muslim_Community_of_Albania",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+    "domain": "kmsh.al",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namaz.kmsh.al/",
+    "domain": "kmsh.al",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

@@ -1,0 +1,114 @@
+{
+ "city_id": "LY/benghazi",
+ "city": "Benghazi",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LY/benghazi",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "disputed_territory"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://shafaq.com/ar/%D9%85%D9%86%D9%88%D8%B9%D9%80%D8%A7%D8%AA/%D8%AE%D9%84%D8%A7%D9%81-%D9%81%D9%8A-%D8%AF%D9%88%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-28-%D9%8A%D9%88%D9%85-%D8%A7-%D9%88%D9%8A%D9%88%D9%85-%D8%B5%D9%8A%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%8A%D8%AF",
+    "source_type": "secondary",
+    "publisher": "Shafaq News",
+    "quote": "واختلفت حكومة شرق ليبيا، والهيئة العامة للأوقاف والشؤون الإسلامية بها حول موعد استطلاع رؤية هلال شهر شوال 1445هـ، بسبب بداية صيام شهر رمضان يوم الثلاثاء 12 من شهر مارس / آذار الماضي.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The government of eastern Libya and its General Authority for Endowments and Islamic Affairs disagreed over the date for sighting the Shawwal 1445 crescent, because Ramadan fasting had begun on Tuesday 12 March.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://apps.apple.com/app/id574303341",
+    "source_type": "secondary",
+    "publisher": "App Store listing of the third-party app Moaden Libya",
+    "quote": "عند فتح التطبيق لأول مرة ستجد أوقات الصلاة مطابقة للمسجد الذي تصلي فيه مع التحديد التلقائي للمدينة, فلست بحاجة لأي إعدادات.",
+    "quote_language": "ar",
+    "quote_gloss_en": "When you open the app for the first time you will find the prayer times matching the mosque you pray in, with automatic city detection, so you need no settings.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Eastern Libya is administered by the House-of-Representatives government, and the General Authority for Endowments (a1) operates under it there; the only reported east-west dispute concerns crescent sighting (Ramadan/Eid dates), not daily prayer times. No separate eastern prayer timetable or method was found, so a1 is presumed to apply.",
+   "doubts": [
+    "No primary source: awqaf.gov.ly blocks plain HTTP (403); no official method or per-city timetable for Libya was found, so whether the eastern and western administrations print different daily times is unverified.",
+    "The crescent-sighting split affects Ramadan/Eid dates (relevant for Ramadan-dependent rules), not the five daily times.",
+    "Country parameters remain unknown (secondary sources say Egyptian 19.5/17.5 or Qatari 18/90 min)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": "a1",
+  "authority_name": "General Authority for Endowments and Islamic Affairs, Libya",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary statement of method found on awqaf.gov.ly. Secondary sources conflict: prayertimes.cc attributes Libya to the Egyptian General Survey Authority method (which is 19.5/17.5, but the numbers are NOT stated on the cited page), while timesprayer.com says the Qatari method (18 degrees / Isha 90 min after Maghrib). Angles therefore left null. Highest major-city latitude is 32.9, so a high-latitude rule is likely irrelevant in practice."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://shafaq.com/ar/%D9%85%D9%86%D9%88%D8%B9%D9%80%D8%A7%D8%AA/%D8%AE%D9%84%D8%A7%D9%81-%D9%81%D9%8A-%D8%AF%D9%88%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-28-%D9%8A%D9%88%D9%85-%D8%A7-%D9%88%D9%8A%D9%88%D9%85-%D8%B5%D9%8A%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%8A%D8%AF",
+    "domain": "shafaq.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://apps.apple.com/app/id574303341",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen: contested (a1: Fajr angle unverified (Egyptian 19.5 vs Qatari 18 attributed by conflicting secondary sites); a1: Isha definition unverified (17.5 degree vs 90 minutes after Maghrib); a1: No official methodology page, calendar PDF, or footnote found on awqaf.gov.ly; a1: No high-latitude rule or minute offsets published anywhere found)"
+  ]
+ }
+}

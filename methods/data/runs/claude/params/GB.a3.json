@@ -1,0 +1,94 @@
+{
+  "authority_id": "a3",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": "Up to 55 deg: compare 18 deg with a latitude/season function, take the later Fajr and the earlier Isha. 55-60 deg: also compute 1/7 of the night; Fajr = later, Isha = earlier of the two.",
+    "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 5,
+      "asr": 0,
+      "maghrib": 3,
+      "isha": 0
+    },
+    "notes": "18 deg is only a bound: actual Fajr/Isha come from moonsighting.com's seasonal function (Shafaq General: Abyad in summer, Ahmer in winter). Asr factor 1 or 2 by madhhab."
+  },
+  "official_timetable_url": "https://moonsighting.com/how-we.html",
+  "claims": [
+    {
+      "authority_id": "a3",
+      "about": "parameters",
+      "source_url": "https://moonsighting.com/how-we.html",
+      "source_type": "primary",
+      "publisher": "Moonsighting.com",
+      "quote": "From equator to 55degrees, the 18degrees depression angle calculations are compared with the values given by the functions of latitude and seasons and most favorable values are used, which means; For Fajr, the later of the two and for Isha the earlier of the two.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a3",
+      "about": "parameters",
+      "source_url": "https://moonsighting.com/how-we.html",
+      "source_type": "primary",
+      "publisher": "Moonsighting.com",
+      "quote": "At higher latitudes where Fajr and Isha times are very close to each other, such as at latitudes between 55degrees and 60degrees, the rule of Sab'u Lail (1/7th of the night), is used because other methods give times that become hardship for those areas.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "high_latitude_rule": "1/7 of the night between 55 and 60 degrees"
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a3",
+      "about": "parameters",
+      "source_url": "https://moonsighting.com/how-we.html",
+      "source_type": "primary",
+      "publisher": "Moonsighting.com",
+      "quote": "Zuhr: When the sun begins to decline after reaching its highest point (Zenith) in the sky. 5 minutes after Zenith.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "offsets_min": {
+          "dhuhr": 5
+        }
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a3",
+      "about": "parameters",
+      "source_url": "https://moonsighting.com/how-we.html",
+      "source_type": "primary",
+      "publisher": "Moonsighting.com",
+      "quote": "For Sunni's, actual sunset is 3 minutes after theoretical sunset; for Shi'aas it is 17 minutes after theoretical sunset.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "offsets_min": {
+          "maghrib": 3
+        }
+      },
+      "retrieved_at": "2026-10-13"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "The organisation's own methodology page states the 18-degree bound, the seasonal function, the 1/7 rule at 55-60 degrees and the Zuhr/Maghrib minutes.",
+    "doubts": [
+      "The seasonal function coefficients are not on this page (they are in Khalid Shaukat's booklet / the Adhan library)."
+    ],
+    "contested": false
+  }
+}

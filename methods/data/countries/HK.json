@@ -1,0 +1,188 @@
+{
+ "iso2": "HK",
+ "country": "China, Hong Kong SAR",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "HK",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Incorporated Trustees of the Islamic Community Fund of Hong Kong",
+      "name_original": "香港回教信託基金總會",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://islamictrusthk.org/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://islamictrusthk.org/",
+      "source_type": "primary",
+      "publisher": "Incorporated Trustees of the Islamic Community Fund of Hong Kong",
+      "quote": "The Government of Hong Kong SAR recognizes the Board of Trustees (BOT) as the main body representing the interests of the Muslim Community in Hong Kong.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Trustees' own site states that the HKSAR Government recognises the Board of Trustees as the main body of the Muslim community, and its home page shows a daily prayer-time strip; no separate timetable or methodology page was found.",
+     "doubts": [
+      "The home page widget (fajr / dhur / asar / magrib / isha) changes daily and mixes start and congregation times (dhur 01:15 is clearly a jamaat time), so it was not quoted.",
+      "The Chinese Muslim Cultural & Fraternal Association (islam.org.hk) links its prayer-times button to an IslamicFinder page rather than its own table; no timetable of the Islamic Union of Hong Kong was found."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No methodology statement found. The home page shows only a daily widget of times."
+     },
+     "official_timetable_url": "https://islamictrusthk.org/",
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No page of the Trustees states angles, Asr school or offsets; the only times are an unlabelled daily widget on the home page.",
+      "doubts": [
+       "Not evidence, only an observation for the owner: on 2026-10-27 the widget showed fajr 05:10, asar 04:13, magrib 05:52, isha 07:05; for Tamar (22.30N 114.17E) my computation gives Fajr 18 deg 05:10, Hanafi Asr 16:13, sunset 17:49, Isha 18 deg 19:05. This looks like Fajr 18 / Isha 18 / Hanafi Asr with Maghrib about 3 min after sunset, but no source states it.",
+       "No Ramadan imsakiyah of the Trustees was retrievable (reported by ddhk.org for 1443/1444 H; that page is now 404)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "HK",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Incorporated Trustees of the Islamic Community Fund of Hong Kong",
+    "name_original": "香港回教信託基金總會",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://islamictrusthk.org/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No methodology statement found. The home page shows only a daily widget of times."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://islamictrusthk.org/",
+    "source_type": "primary",
+    "publisher": "Incorporated Trustees of the Islamic Community Fund of Hong Kong",
+    "quote": "The Government of Hong Kong SAR recognizes the Board of Trustees (BOT) as the main body representing the interests of the Muslim Community in Hong Kong.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Trustees' own site states that the HKSAR Government recognises the Board of Trustees as the main body of the Muslim community, and its home page shows a daily prayer-time strip; no separate timetable or methodology page was found. | a1: No page of the Trustees states angles, Asr school or offsets; the only times are an unlabelled daily widget on the home page.",
+   "doubts": [
+    "The home page widget (fajr / dhur / asar / magrib / isha) changes daily and mixes start and congregation times (dhur 01:15 is clearly a jamaat time), so it was not quoted.",
+    "The Chinese Muslim Cultural & Fraternal Association (islam.org.hk) links its prayer-times button to an IslamicFinder page rather than its own table; no timetable of the Islamic Union of Hong Kong was found.",
+    "Not evidence, only an observation for the owner: on 2026-10-27 the widget showed fajr 05:10, asar 04:13, magrib 05:52, isha 07:05; for Tamar (22.30N 114.17E) my computation gives Fajr 18 deg 05:10, Hanafi Asr 16:13, sunset 17:49, Isha 18 deg 19:05. This looks like Fajr 18 / Isha 18 / Hanafi Asr with Maghrib about 3 min after sunset, but no source states it.",
+    "No Ramadan imsakiyah of the Trustees was retrievable (reported by ddhk.org for 1443/1444 H; that page is now 404)."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://islamictrusthk.org/",
+    "domain": "islamictrusthk.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

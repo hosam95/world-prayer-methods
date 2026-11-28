@@ -1,0 +1,75 @@
+{
+  "city_id": "IN/ranchi",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+    "id": "c1",
+    "name": "Imarat Shariah Bihar, Odisha & Jharkhand",
+    "name_original": "امارت شرعیہ بہار، اڈیشہ و جھارکھنڈ",
+    "type": "religious_council",
+    "scope": "region",
+    "regions": [
+      "Bihar",
+      "Odisha",
+      "Jharkhand"
+    ],
+    "cities": [],
+    "community": "Sunni (mainly Deobandi)",
+    "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Regional Sunni religious body whose stated scope includes Jharkhand. No prayer timetable or calculation method published by it was found; recorded only as a candidate regional reference, not as evidence that it sets times."
+    },
+    "official_timetable_url": null
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+    "regional_authority"
+  ],
+  "claims": [
+    {
+      "authority_id": "c1",
+      "about": "authority_scope",
+      "source_url": "https://imaratshariah.com/",
+      "source_type": "primary",
+      "publisher": "Imarat Shariah, Phulwari Sharif",
+      "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-26"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-26"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Imarat Shariah's stated scope covers Jharkhand, but no timetable or method from it, or from any Ranchi mosque, was found; only aggregators (UrduPoint, OneIndia, ilmkidunya). The India community split (a1/a2) presumably applies.",
+    "doubts": [
+      "Imarat Shariah may publish a printed Nizam-ul-Auqat for its region; none found online.",
+      "UrduPoint lists separate Fiqa-e-Hanafia/Fiqa-e-Jafria sehri/iftar for Ranchi (aggregator, not evidence of a local Shia publisher).",
+      "Neither a1 nor a2 states Fajr/Isha angles in a primary source.",
+      "Dawat-e-Islami pages were not used: they redirect or serve IP-based content to the fetcher."
+    ],
+    "contested": false
+  }
+}

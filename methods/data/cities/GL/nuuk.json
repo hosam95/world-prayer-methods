@@ -1,0 +1,103 @@
+{
+ "city_id": "GL/nuuk",
+ "city": "Nuuk",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GL/nuuk",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [],
+  "findings": [
+   {
+    "category": "edge_case",
+    "country": "GL",
+    "source_url": "https://religioningreenland.com/2024/09/24/islam-in-greenland/",
+    "quote": "Azaqeer had to fast for up to 21 hours out of every day.",
+    "quote_language": "en",
+    "why": "Only practice evidence found for Greenland: a lone Muslim in Nuuk fasting by local sunrise/sunset (no high-latitude substitution), from a secondary blog."
+   },
+   {
+    "category": "high_latitude_ruling",
+    "country": "NO",
+    "source_url": "https://religioningreenland.com/2024/09/24/islam-in-greenland/",
+    "quote": "They can split the day into two 12-hour slots and observe the fast in one of those slots; they can fast according to the sunrise and sunset in the holy cities of Mecca or Medina; or they can time their fast in accordance with sunrise and sunset in the nearest place where this takes place.",
+    "quote_language": "en",
+    "why": "Secondary report of the options taught by the Islamic Centre for Northern Norway in Tromso for days without sunset; relevant to polar rules (fixed 12h, Mecca/Medina times, nearest place)."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Greenland has no mosque and no Muslim body or timetable was found; Friday prayers, if any, are reportedly held in homes. No authority or high-latitude rule for Nuuk could be documented.",
+   "doubts": [
+    "No primary source of any kind; only a secondary blog about a handful of Muslims in Greenland.",
+    "Own solar estimate (NOT evidence): at 64.18 N the sun at the June solstice sinks only about 2.4 degrees below the horizon, so Fajr/Isha at any usual angle do not occur from roughly April to August; sunset/sunrise still occur every day, so Maghrib and Sunrise exist year-round.",
+    "Greenland is in the Danish realm; Danish (DK) community timetables might be followed, not evidenced."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://religioningreenland.com/2024/09/24/islam-in-greenland/",
+   "source_type": "secondary",
+   "publisher": "Religion in Greenland (blog)",
+   "quote": "Greenland has never had a significant Muslim presence.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://religioningreenland.com/2024/09/24/islam-in-greenland/",
+   "source_type": "secondary",
+   "publisher": "Religion in Greenland (blog)",
+   "quote": "Islam is as capable of adapting to different environments as any other mainstream religion, and there is no reason to believe that it could not cope with conditions in Greenland were a mosque to be erected there.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "|lat| 64.2 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 64.2 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ]
+ }
+}

@@ -1,0 +1,69 @@
+{
+ "city_id": "US/detroit",
+ "applies": "community_split",
+ "authority_id": null,
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "sectarian_split"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+   "source_type": "primary",
+   "publisher": "Fiqh Council of North America",
+   "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 15,
+    "isha_angle": 15
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://www.fiveprayer.app/prayer-times/dearborn",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (app marketing page)",
+   "quote": "Dearborn's masjids are not uniform in their calculation method, reflecting the city's diverse Arab Muslim community, which includes Lebanese, Yemeni, Iraqi, and Palestinian communities alongside South Asian and African American Muslims. The ISNA method (15 degrees for Fajr and Isha) is widely used, particularly by larger institutions.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 15,
+    "isha_angle": 15
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+   "quote": "For Sunni's, actual sunset is 3 minutes after theoretical sunset; for Shi'aas it is 17 minutes after theoretical sunset.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "offsets_min": {
+     "maghrib": 3
+    }
+   },
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Metro Detroit (Dearborn) has a large Shia community besides Sunni masjids; methods differ between masjids (ISNA common, Egyptian 19.5/17.5 also reported by a secondary app page) and Shia practice delays Maghrib.",
+  "doubts": [
+   "The USA has no state or federal religious authority; each masjid chooses FCNA/ISNA 15/15 (a1), moonsighting.com (a2) or another method.",
+   "Islamic Center of America (Dearborn, Shia) publishes its own daily times (icofa.com/prayer-times, loaded by script, no method stated). Its static fallback showed Fajr 6:08, Zuhr 12:29, Maghrib 5:32, Isha 6:28; for 2026-11-23 my own computation gives sunset ~17:05 and noon ~12:19, which would mean Maghrib ~27 min after sunset (Shia-style delay), but the date of those values is unknown. Not quotable; needs a Shia (Ja'fari/marja') source.",
+   "No Shia institution's stated parameters (e.g. Ja'fari 16/14/4°) were found for Detroit; FivePrayer's Egyptian-method claim is an unverified app marketing page."
+  ],
+  "contested": true
+ }
+}

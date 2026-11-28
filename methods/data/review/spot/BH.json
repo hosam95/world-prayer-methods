@@ -1,0 +1,50 @@
+{
+  "iso2": "BH",
+  "reviewed_by": "claude-subagent",
+  "batch": "s17",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Supreme Council for Islamic Affairs issues the Bahrain calendar (almajles.gov.bh quotes are unreadable, HTTP 403; the newspaper quote with the Chairman verifies it). Manama sectarian-split flag is reasonable."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 4,
+      "note": "Isha 18 quote (newsofbahrain.com) is verified and used correctly. Two 'usage' claims from ihadis (Karachi) and gtaf (Umm al-Qura) are app defaults, contradict each other and say nothing about the Council: misused."
+    },
+    "tier": {
+      "result": "too_low",
+      "note": "T4 'no Fajr/Isha parameters' although a verified secondary claim gives Isha 18. Fajr is unknown so T3/T4 is borderline; the primary Isha text exists only as an unverifiable (403) finding."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Manama fits; no Ja'fari timetable found."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "BH",
+      "description": "ihadis and gtaf app-default claims attached to the authority as usage."
+    },
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "BH",
+      "description": "Finding quote (Arabic) says 18 deg 'instead of the conventional time ... by adding 90 minutes'; the finding's 'why' reads +90 min as the Council's method, while the newspaper says 90 min was the old convention replaced by an astronomical rule. A person must read it."
+    },
+    {
+      "severity": "low",
+      "kind": "data_error",
+      "record": "BH",
+      "description": "Edge-case finding gives Muharraq reference longitude 68.50 E; Qwen itself notes it is a typo for 50.50."
+    }
+  ],
+  "owner_points": [
+    "Is the Council's Isha rule 18 deg astronomical, or Maghrib + 90 min? Sources: https://newsofbahrain.com/bahrain/74342.html and the calendar page (403).",
+    "Dual reference points (east Muharraq for Fajr/sunrise, Salman City for the rest) with 1-minute shifts."
+  ]
+}

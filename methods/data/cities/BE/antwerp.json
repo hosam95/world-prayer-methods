@@ -1,0 +1,176 @@
+{
+ "city_id": "BE/antwerp",
+ "city": "Antwerp",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude",
+   "diaspora"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.bladi.net/horaires-priere/belgique/anvers/calendrier-2026-10.pdf",
+    "source_type": "secondary",
+    "publisher": "Bladi.net (Antwerp calendar, October 2026)",
+    "quote": "Méthode : Belgique — MWL 18° / 17° (Fajr 18°, Isha 17°)",
+    "quote_language": "fr",
+    "quote_gloss_en": "Method: Belgium - MWL 18/17 (Fajr 18 deg, Isha 17 deg)",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.bladi.net/horaires-priere/belgique/anvers/calendrier-2026-10.pdf",
+    "source_type": "secondary",
+    "publisher": "Bladi.net (Antwerp calendar, October 2026)",
+    "quote": "Un écart de quelques minutes peut exister selon la mosquée ou l’autorité locale.",
+    "quote_language": "fr",
+    "quote_gloss_en": "A difference of a few minutes may exist depending on the mosque or the local authority.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı",
+    "quote": "Prayer times for Bruksel are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+    "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+    "supports": {
+     "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11914/prayer-time-for-antwerpen",
+    "source_type": "primary",
+    "publisher": "Presidency of Religious Affairs (Diyanet)",
+    "quote": "Prayer times for Antwerpen are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Antwerp-specific authority found; Diyanet publishes its own Antwerpen timetable for the Turkish community, and Moroccan-community mosques publish differing Mawaqit timetables, so no single city method exists.",
+   "doubts": [
+    "Observation (not evidence): three Antwerp mosque Mawaqit timetables (ICC Al Umma, Masjid A-Rahmaan, Masjid Imaam Sibawayh) share sunrise about -4 min, Maghrib and Asr about +3 min, Isha near 18 deg, but differ in Fajr (about 18 deg vs sunrise-80 min vs sunrise-90 min) and in summer Isha (21 Jun: 00:07 / 00:31 / 23:50).",
+    "EMB parameters rest on a weak secondary source; EMB high-latitude rule unknown.",
+    "At 51.2 N, 17-18 deg twilight is not reached around the June solstice; the rule each mosque uses is not stated."
+   ],
+   "contested": true
+  },
+  "city_id": "BE/antwerp",
+  "findings": []
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "|lat| 51.2 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.bladi.net/horaires-priere/belgique/anvers/calendrier-2026-10.pdf",
+    "domain": "bladi.net",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.bladi.net/horaires-priere/belgique/anvers/calendrier-2026-10.pdf",
+    "domain": "bladi.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11914/prayer-time-for-antwerpen",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 51.2 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies",
+   "Qwen: contested (Observation (not evidence): three Antwerp mosque Mawaqit timetables (ICC Al Umma, Masjid A-Rahmaan, Masjid Imaam Sibawayh) share sunrise about -4 min, Maghrib and Asr about +3 min, Isha near 18 deg, but differ in Fajr (about 18 deg vs sunrise-80 min vs sunrise-90 min) and in summer Isha (21 Jun: 00:07 / 00:31 / 23:50).; EMB parameters rest on a weak secondary source; EMB high-latitude rule unknown)",
+   "Qwen: contested (authorities: EMB's own timetable or methodology could not be retrieved (embnet.be returns 403).; authorities: Moroccan mosque practice (largest community) not established.)"
+  ]
+ }
+}

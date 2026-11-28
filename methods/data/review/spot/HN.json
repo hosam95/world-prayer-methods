@@ -1,0 +1,37 @@
+{
+ "iso2": "HN",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Centro Islamico de Honduras (San Pedro Sula) and Comunidad Islamica de Honduras (Cortes) are the two known bodies per Wikipedia; neither publishes a timetable."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 5,
+   "note": "One Wikipedia sentence names both bodies and is reused for scope and usage of a1 and a2; the San Pedro Sula Mosque article claim is accurate; supports empty."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no parameters)."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 2,
+   "note": "Both cities inherit a1 as 'national', yet a1 is a San Pedro Sula body and the country doubts say Tegucigalpa's mosque organisation is not identified, so applying a1 to Tegucigalpa is an assumption."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "city_mismatch",
+   "record": "HN/tegucigalpa",
+   "description": "Tegucigalpa assigned to a1 (San Pedro Sula centre) with applies 'national' while the country answer says no Tegucigalpa body was identified."
+  }
+ ],
+ "owner_points": [
+  "No method evidence for Honduras; owner chooses a default."
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "city_id": "RU/apatity",
+ "city": "Apatity",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/apatity",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "polar",
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://dumrf.ru/",
+    "source_type": "primary",
+    "publisher": "DUM RF (dumrf.ru home page)",
+    "quote": "Время намазов на сегодня",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times for today (DUM RF home page; the daily line is for Moscow only).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional muftiate, mosque timetable or rule for Apatity (Murmansk oblast) was found; national DUM RF (a1) assumed by default.",
+   "doubts": [
+    "No authority or local-mosque rule found for summer nights when twilight does not end (DUM RF publishes only a Moscow daily line, no method).",
+    "Apatity (67.58 N) has a few days of polar night around the winter solstice and midnight sun around the summer solstice, so sunrise/sunset themselves fail; no rule for that found.",
+    "Web search returned only aggregators (IslamicFinder, GTAF etc.) for the Russian north."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 67.6 >= 48.5 and the authority states no high-latitude rule",
+   "polar latitude",
+   "Qwen edge case: polar"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 67.6 >= 48.5 and the authority states no high-latitude rule",
+   "polar latitude",
+   "Qwen edge case: polar",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "city_id": "EH/smara",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "disputed_territory"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+   "source_type": "primary",
+   "publisher": "Ministry of Endowments and Islamic Affairs (Morocco), habous.gov.ma",
+   "quote": "\"c\":157,\"n\":\"السمارة\"",
+   "quote_language": "ar",
+   "quote_gloss_en": "Entry code 157 'Smara' in the Ministry's official monthly prayer timetable file for November 2026 (columns Fajr, Chorouq, Dhuhr, Asr, Maghrib, Ishae; first row 1 Nov: 05:33, 06:53, 12:35, 15:41, 18:09, 19:18, GMT).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.habous.gov.ma/",
+   "source_type": "primary",
+   "publisher": "Ministry of Endowments and Islamic Affairs (Morocco), habous.gov.ma",
+   "quote": "حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+   "quote_language": "ar",
+   "quote_gloss_en": "According to the official time of the Kingdom of Morocco (GMT) - time basis of the timetable.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Smara is under Moroccan administration and is listed by name in the Moroccan Habous Ministry's official monthly timetable; no other authority (e.g. a SADR ministry) publishing times for it was found.",
+  "doubts": [
+   "Western Sahara is a disputed territory (Moroccan-administered, claimed by the SADR/Polisario). Only the Moroccan Ministry's timetable was found for this city; which authority applies is the owner's decision, not established here.",
+   "The Habous file gives times in GMT while the record's zone is Africa/El_Aaiun; convert with the zone's actual offset.",
+   "The Ministry publishes times, not a methodology; Fajr 19 / Isha 17 and offsets remain secondary-sourced."
+  ],
+  "contested": false
+ }
+}

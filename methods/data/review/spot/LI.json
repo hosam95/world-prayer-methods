@@ -1,0 +1,43 @@
+{
+  "iso2": "LI",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Two community bodies listed (Islamic Community of Liechtenstein; Liechtenstein Turk Birligi, Diyanet-affiliated). Both are real per Wikipedia and ecoi.net; neither is a national timetable publisher. No national authority is a fair reading."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 2,
+      "note": "The Wikipedia Diyanet-affiliation quote is correct for scope. The ecoi.net quote (community met in Sevelen, Switzerland) is used as usage for a1 but only shows a meeting place, not timetable use."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 is right: no parameters, no national publisher."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 1,
+      "note": "Vaduz answer (community_split) fits the country answer, but its Wikipedia claim was rejected only because of spacing."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "LI/vaduz",
+      "description": "City claim was rejected as quote not found, but the cached Wikipedia text has the sentence with '(Turkish: Yesil Camii)' while the quote has spaces '( Turkish : ... )'. The rejection comes from punctuation spacing, not a false quote; the claim-rejected flag is spurious."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "LI",
+      "description": "ecoi.net quote about meeting in Sevelen is attached to a1 as usage but says nothing about prayer times."
+    }
+  ],
+  "owner_points": [
+    "If a Liechtenstein method is wanted, decide whether to follow Diyanet (a2) or the Swiss umbrella body; no timetable or parameter is on file for either. Vaduz is 47.1 N, below the 48.5 flag threshold."
+  ]
+}

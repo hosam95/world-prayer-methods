@@ -1,0 +1,37 @@
+{
+  "iso2": "CL",
+  "reviewed_by": "claude-subagent",
+  "batch": "s14",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Centro Islamico de Chile (Mezquita As-Salam) is a real community body publishing monthly timetables for 18 cities; correctly typed community, not national. No state authority exists."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 3,
+      "note": "Claims 0 and 3 are the same quote (18 cities published monthly) on centroislamicodechile.cl, valid for 'timetable'. Claim 2 ('Punta Arenas - Magallanes') is only a link label on radioislam.cl showing a PDF button exists: weak but harmless."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: no Fajr/Isha parameters. The PDFs were never text-extracted (pypdf missing per Qwen doubt), so no T1 or fit could run although official timetables exist; the tier may be too low only because of that gap."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 5,
+      "note": "Cities fit. Coyhaique and Punta Arenas timezone_differs has a real cause (Aysen and Magallanes keep UTC-3 all year). Punta Arenas |lat| 53 high-latitude flag correct; Qwen's angle back-calculation is marked not evidence."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "CL",
+      "description": "Official monthly PDFs were not text-extracted, so no timetable comparison/fit exists; the country is T4 for a tooling reason."
+    }
+  ],
+  "owner_points": [
+    "Run PDF extraction for the Centro Islamico PDFs and fit angles; decide the Punta Arenas high-latitude rule (Qwen saw Fajr/Isha behaviour change in November)."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+ "city_id": "LT/vilnius",
+ "city": "Vilnius",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LT/vilnius",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://gtaf.org/prayer-times/lithuania/vilnius/",
+    "source_type": "secondary",
+    "publisher": "Greentech Apps Foundation (GTAF)",
+    "quote": "Prayer times for Vilnius are calculated using the Muslim World League method with the Shafi Juristic for Asr, and may differ from local mosque announcements by a few minutes.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No published timetable, method or high-latitude rule was found from either Lithuanian muftiate (a1, a2) or a Vilnius mosque; only third-party calculators were found, and they use different methods (MWL, Karachi). Vilnius (54.7 N) needs a high-latitude rule in summer, which remains unsourced.",
+   "doubts": [
+    "Muftiate websites tried (muftiatas.lt, islamas.lt, lmsdc.lt) did not respond or are suspended; the muftiates may publish times only on social media.",
+    "The GTAF claim is a calculator default, not evidence of what Vilnius Muslims use; it only shows that no source names a local method.",
+    "High-latitude rule for summer Isha/Fajr (twilight persists around the June solstice at 54.7 N for 18/17 degrees) not found from any Lithuanian authority."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "|lat| 54.7 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://gtaf.org/prayer-times/lithuania/vilnius/",
+    "domain": "gtaf.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 54.7 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies",
+   "Qwen: contested (authorities: No official website or prayer timetable of either muftiate was found (islamas.lt returned nothing usable).; authorities: Only calculators (IslamicFinder, eSalah, muslimandquran, hamariweb) list Vilnius times, with differing methods (MWL, Karachi).; authorities: Authority evidence is secondary (encyclopedia, news); no primary page found.; authorities: AlAdhan's France UOIF 12/12 defaul)"
+  ]
+ }
+}

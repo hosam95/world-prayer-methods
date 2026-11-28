@@ -1,0 +1,149 @@
+{
+ "city_id": "TM/mary",
+ "city": "Mary",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TM/mary",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16411/merv-icin-namaz-vakti",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı (namazvakitleri.diyanet.gov.tr)",
+    "quote": "Merv Namaz Vakitleri",
+    "quote_language": "tr",
+    "quote_gloss_en": "'Merv Namaz Vakitleri' = prayer times for this place (page heading on Diyanet's own Turkmenistan city page)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional or community difference found; Diyanet (a3) publishes its own daily timetable for this city (listed as MERV, id 16411), the only primary city timetable found; no Turkmen authority publishes one.",
+   "doubts": [
+    "City identified as Diyanet's 'MERV' (Mary was called Merv until 1937); ancient Merv lies near Bayramaly, but Diyanet's MERV times are about 2 min later than its BAYRAMALY (16402), consistent with Mary city to the west (inference, not stated). Sample 2026-11-22: 06:08, 07:32, 12:44, 15:22, 17:45, 19:04.",
+    "No Turkmen authority (Muslim Board / Gengesh / Kaziat) publishes a timetable or method online (country record); the gap is country-wide, not city-specific; searches in Turkmen for welayat/Ramadan timetables found only third-party calculators.",
+    "Diyanet (a3) times are published by Türkiye's authority for a Turkish-speaking audience; whether Turkmen mosques follow them is not shown."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "Turkmenistan's Muslim Religious Board, together with that of Uzbekistan, constitutes the Muslim Religious Board of Mavarannahr.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a4",
+   "about": "usage",
+   "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=tk",
+   "source_type": "secondary",
+   "publisher": "Google Play listing of Namaz wagty (celocity)",
+   "quote": "Türkmenistanda tassyklanan Namaz wagtlary. Namaz wagty programmasy Size Türkmenistanyñ islendik ýerinde tassyklanan namaz wagtlary",
+   "quote_language": "tk",
+   "quote_gloss_en": "Approved prayer times in Turkmenistan. The Namaz wagty program offers you approved prayer times anywhere in Turkmenistan",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı (namazvakitleri.diyanet.gov.tr)",
+   "quote": "MERV",
+   "quote_language": "tr",
+   "quote_gloss_en": "City option 'MERV' under TURKMENISTAN in Diyanet's prayer-times selector (Diyanet publishes its own times for this city).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:44Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16411/merv-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=tk",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No official Turkmen authority page publishing prayer times was found; the Kaziat and the Council of Religious Affairs may publish times via channels (Telegram, mosque notices, print) not indexed in search.; authorities: The Mawarannahr Board's exact role and whether it endorses any published timetable could not be verified from a primary source.; authorities: The 'Namaz wagty' app's c)"
+  ]
+ }
+}

@@ -1,0 +1,57 @@
+{
+  "city_id": "US/seattle",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://idrismosque.com/",
+      "source_type": "primary",
+      "publisher": "Idris Mosque, Seattle",
+      "quote": "Adhan and iqamah times are published by the mosque on Masjidal.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+      "source_type": "secondary",
+      "publisher": "International Astronomical Center (ICOP)",
+      "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://moonsighting.com/how-we.html",
+      "source_type": "primary",
+      "publisher": "Moonsighting Committee Worldwide",
+      "quote": "These observations show that no fixed degrees can be used for Fajr & Isha.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Idris Mosque (Seattle's oldest purpose-built mosque) publishes adhan times via Masjidal; its 20 Nov 2026 times (Fajr 5:52, Isha 5:58 PM) solve to 15.0/15.0 deg (my calculation), i.e. FCNA/ISNA (a1).",
+    "doubts": [
+      "The daily times are not quoted (they change); the 15 deg match is my own back-calculation from one day.",
+      "MAPS (Redmond) and other metro mosques not checked; at 47.7 N a 15 deg Isha still ends every night, so no high-latitude rule is needed.",
+      "No state, regional or city authority in the USA; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2). FCNA's own 2017 page blocks scripts (HTTP 403), so only ICOP's 2012 report (17.5/15, superseded) is quotable for a1."
+    ],
+    "contested": false
+  }
+}

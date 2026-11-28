@@ -1,0 +1,57 @@
+{
+ "iso2": "AU",
+ "reviewed_by": "claude-subagent",
+ "batch": "s12",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Darulfatwa and AFIC are real but both community bodies; no national authority exists (correct). That AFIC 'publishes the official Australian timetable' rests only on an app page (FivePrayer), whose own Adelaide page says there is no single official method."
+  },
+  "claims": {
+   "result": "issue",
+   "note": "Checked 5 claims. The FivePrayer AFIC quote is a commercial app asserting 'official' status; the Darulfatwa quote only says times are approximate; the ICV claim in Melbourne is just the organisation name. The Melbourne 'matches 18/17' is an unsourced back-calculation.",
+   "checked": 5
+  },
+  "tier": {
+   "result": "too_high",
+   "note": "Country T4 (no national authority) is right, but Canberra is T3 inheriting AFIC (community scope, one secondary app source) while the country is T4."
+  },
+  "cities": {
+   "result": "issue",
+   "note": "8 cities: Adelaide, Perth, Elizabeth North, Hackham West unknown/T4; Sydney community_split; Brisbane a1; Canberra a2/T3; Melbourne ICV T4 (city timetable, no parameters). Canberra is the inconsistent one.",
+   "checked": 8
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "wrong_tier",
+   "record": "AU/canberra",
+   "description": "Inherits AFIC (a2, scope community, one secondary app source) as T3 while the country is T4 'no national authority'; Canberra should be T4 or the AFIC scope reconsidered."
+  },
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "AU/sydney",
+   "description": "The FivePrayer quote that AFIC 'publishes the official Australian prayer timetable' conflicts with the same site's Adelaide statement that no single official method exists; the Fajr 18/Isha 17 claim has a single commercial source."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "AU/melbourne",
+   "description": "Claim c1 quote is only the organisation name 'Islamic Council of Victoria (ICV)' filed as support for the timetable authority; the ICV timetable fit (18/17) is Qwen's own back-calculation, not evidence."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "AU",
+   "description": "From my recollection (unverified): ANIC (Australian National Imams Council) and the Lebanese Muslim Association (Lakemba) publish timetables; Qwen listed them as doubts, not as authorities."
+  }
+ ],
+ "owner_points": [
+  "Decide whether AFIC counts as an authority at all: its only evidence is a FivePrayer app sentence (fiveprayer.app/prayer-times/sydney).",
+  "ICV Melbourne timetable fits 18/17 per Qwen's own back-calculation (countries/AU.json a1/c1 notes); decide whether to approve it without a method statement.",
+  "Darulfatwa times (Sydney/Brisbane/Melbourne) fit about 18.5/17.6, no method stated; decide between the competing community timetables."
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "group_id": "EE.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "EE/tallinn"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "EE/tallinn",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Single congregation (a1) in Tallinn; no regional authority, but no published timetable or high-latitude rule found.",
+     "doubts": [
+      "islam.pri.ee carries no timetable; the summer rule at 59.4 N is unknown."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

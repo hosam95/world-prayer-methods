@@ -1,0 +1,102 @@
+{
+  "authority_id": "a2",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": 90,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Isha 90 min after Maghrib agreed by both secondary tables; Fajr disputed (AlAdhan 18 vs ITL 19.5). Qatar Calendar House PDF (Sep 12 2026, Doha): Fajr 4:00, Sunrise 5:19, Dhuhr 11:31, Asr 2:59, Maghrib 5:44, Isha 7:14 (Isha exactly 90 min after Maghrib). Calendar note: Doha times are the reference for east-coast cities Al Khor to Al Wakrah; per-city +N minute differences are printed for other places."
+  },
+  "official_timetable_url": "http://www.qatarch.com/cal",
+  "claims": [
+    {
+      "about": "timetable",
+      "source_url": "http://www.qatarch.com/cal",
+      "source_type": "primary",
+      "publisher": "Qatar Calendar House, Sheikh Abdullah Al-Ansari Complex",
+      "quote": "التقويم الرسمي لدولة قطر",
+      "quote_language": "ar",
+      "quote_gloss_en": "The official calendar of the State of Qatar",
+      "supports": {},
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a2"
+    },
+    {
+      "about": "timetable",
+      "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+      "source_type": "primary",
+      "publisher": "Qatar Calendar House (monthly calendar, Rabi II 1448)",
+      "quote": "فقد انتهينا إلــى اعتماد مواقيت الصلاة لمدينة الدوحة مرجعًا",
+      "quote_language": "ar",
+      "quote_gloss_en": "We have concluded to adopt the prayer times of the city of Doha as the reference",
+      "supports": {},
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a2"
+    },
+    {
+      "about": "timetable",
+      "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+      "source_type": "primary",
+      "publisher": "Qatar Calendar House (monthly calendar, Rabi II 1448)",
+      "quote": "يشمل هــذا الًاعتماد مــدن الساحل الشـرقي ابــتــداءً من مدينة الخور شمالًاً وحتى مدينة الوكرة جنوبًا؛ حيث تتطابق مواقيت هذه المدن بشكل كامل مع مواقيت مدينة الدوحة",
+      "quote_language": "ar",
+      "quote_gloss_en": "This adoption covers the east-coast cities from Al Khor in the north to Al Wakrah in the south, whose times fully match Doha's",
+      "supports": {},
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a2"
+    },
+    {
+      "about": "parameters",
+      "source_url": "https://api.aladhan.com/v1/methods",
+      "source_type": "secondary",
+      "publisher": "AlAdhan API",
+      "quote": "\"name\":\"Qatar\",\"params\":{\"Fajr\":18,\"Isha\":\"90 min\"}",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18,
+        "isha_interval_min": 90
+      },
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a2"
+    },
+    {
+      "about": "parameters",
+      "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+      "source_type": "secondary",
+      "publisher": "Arabeyes ITL (self-described 'tentative' attributions)",
+      "quote": "Fajr Angle: 19.5\nIshaa Angle: 0 (not used)\nIshaa Interval: 90 minutes from Maghrib prayer\nUsed in: Bahrain, Oman, Qatar, United Arab Emirates",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 19.5,
+        "isha_interval_min": 90
+      },
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a2"
+    }
+  ],
+  "findings": [
+    {
+      "category": "edge_case",
+      "country": "QA",
+      "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+      "quote": "يشمل هــذا الًاعتماد مــدن الساحل الشـرقي ابــتــداءً من مدينة الخور شمالًاً وحتى مدينة الوكرة جنوبًا؛ حيث تتطابق مواقيت هذه المدن بشكل كامل مع مواقيت مدينة الدوحة",
+      "quote_language": "ar",
+      "why": "Official rule that Al Khor, Doha, Al Wakrah etc. share Doha's times exactly rather than per-coordinate times: a city exception for the package."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The Calendar House publishes the official calendar (its printed Doha times show Isha exactly 90 min after Maghrib) but states no angles; Fajr comes only from secondary tables that disagree (18 vs 19.5).",
+    "doubts": [
+      "Fajr angle unresolved; could be back-derived from the printed tables.",
+      "Asr school, sunrise/Dhuhr offsets and Ramadan Isha rule not stated."
+    ],
+    "contested": true
+  }
+}

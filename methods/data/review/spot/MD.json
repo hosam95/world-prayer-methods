@@ -1,0 +1,43 @@
+{
+  "iso2": "MD",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Islamic League of Moldova is a real association (Wikipedia), typed community; fine. The city file adds c1, a private Russian-language dawah website (islamvmoldove.com), as a primary community_org: a website, not a body."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 3,
+      "note": "Country Wikipedia quote supports a1's existence. City quotes are a disclaimer that times may differ and a statement that the site's editors are Muslims from Moldova. Neither names a method, and they do not show the site is an authority."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 right: no stated parameters."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 1,
+      "note": "Chisinau answer picks a website as authority; inferred parameters (about 18.5 deg Fajr, Isha 90 min after Maghrib) are labelled as inference, in notes only."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "wrong_authority",
+      "record": "MD/chisinau",
+      "description": "c1 is a private dawah website (islamvmoldove.com), tagged source_type primary and community_org; the file itself says it is not shown to be run by the Islamic League or any mosque."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "MD/chisinau",
+      "description": "Fajr 18.5 / Isha +90 min is the agent's back-calculation from one day, not a quote; correctly left out of the parameter fields."
+    }
+  ],
+  "owner_points": [
+    "Is the islamvmoldove.com calendar acceptable as local practice? The League's Mawaqit page could not be opened and is unverified. Owner decision if a method is needed."
+  ]
+}

@@ -1,0 +1,178 @@
+{
+ "city_id": "CH/zurich",
+ "city": "Zurich",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CH/zurich",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://fids.ch/gebetszeiten/zuerich/",
+    "source_type": "primary",
+    "publisher": "Föderation islamischer Dachorganisationen Schweiz (FIDS)",
+    "quote": "Gebetszeiten für Zürich Fajr Shuruq Dhuhr Asr Maghrib Isha",
+    "quote_language": "de",
+    "quote_gloss_en": "Prayer times for Zürich: Fajr, Shuruq (sunrise), Dhuhr, Asr, Maghrib, Isha (FIDS daily table).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı",
+    "quote": "Prayer times for Zurih are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı",
+    "quote": "These times are calculated specifically for Zurih based on the sun's actual position in the sky.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No cantonal or city authority with its own method was found for Zürich. The FIDS Zürich timetable (a1) is the same as Diyanet's (a2) minute for minute on the dates compared, so the two country authorities give the same times here.",
+   "doubts": [
+    "Observation (my comparison, not a quote that will stay on the page): on 23.11.2026 FIDS Zürich shows '23.11.2026 05:53 07:34 12:17 14:27 16:50 18:19' and Diyanet Zurih shows '23.11.2026 14 Cemaziyelahir 1448 05:53 07:34 12:17 14:27 16:50 18:19'; 24-29.11.2026 rows are identical too. FIDS appears to republish Diyanet's calculation (Diyanet method: Fajr ~18, Isha ~17 deg, sunrise -7 / maghrib +7 min temkin; Europe high-latitude cap at 1/3 of the night), but FIDS states no method or source.",
+    "Diyanet's own parameters (angles, temkin minutes) are not quoted on these pages; the 'Astronomik Sunrise/Sunset' line on Diyanet's page (e.g. Bern 07:44/16:49 vs Sun 07:37, Maghrib 16:56) implies -7/+7 min, derived only.",
+    "No VIOZ (Zurich) or Bern cantonal umbrella timetable was checked in this pass (web search unavailable mid-job); Bosnian/Albanian/Arab mosques may use other timetables."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://fids.ch/gebetszeiten/",
+   "source_type": "primary",
+   "publisher": "FIDS",
+   "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+   "quote_language": "de",
+   "quote_gloss_en": "FIDS prayer-times page with per-city timetables (Basel, Bern, ... Zürich).",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://fids.ch/gebetszeiten/zuerich/",
+   "source_type": "primary",
+   "publisher": "Föderation islamischer Dachorganisationen Schweiz (FIDS)",
+   "quote": "Gebetszeiten für Zürich",
+   "quote_language": "de",
+   "quote_gloss_en": "Prayer times for Zürich (FIDS per-city daily timetable)",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "Federation of Islamic Umbrella Organisations of Switzerland (FIDS)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://fids.ch/gebetszeiten/zuerich/",
+    "domain": "fids.ch",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://fids.ch/gebetszeiten/",
+    "domain": "fids.ch",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://fids.ch/gebetszeiten/zuerich/",
+    "domain": "fids.ch",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: FIDS per-city pages (e.g. /gebetszeiten/zuerich/) return a WordPress error, so FIDS's timetable source is unknown.; authorities: Cantonal umbrellas (e.g. VIOZ Zürich) and the Swiss Turkish Diyanet foundation's own pages not researched.)"
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "city_id": "UZ/qarshi",
+ "applies": "regional",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "regional_authority",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://nasafziyo.uz/",
+   "source_type": "primary",
+   "publisher": "Muslim Board of Uzbekistan, Qashqadaryo regional representation (nasafziyo.uz)",
+   "quote": "© Ўзбекистон мусулмонлари идораси Қашқадарё вилоят вакилиги расмий сайти",
+   "quote_language": "uz",
+   "quote_gloss_en": "© Official site of the Qashqadaryo regional representation of the Muslim Board of Uzbekistan",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://nasafziyo.uz/",
+   "source_type": "primary",
+   "publisher": "Muslim Board of Uzbekistan, Qashqadaryo regional representation (nasafziyo.uz)",
+   "quote": "Намоз вақти: Қарши",
+   "quote_language": "uz",
+   "quote_gloss_en": "Prayer time: Qarshi (heading of the daily six-time widget on the regional representation's home page)",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://nasafziyo.uz/index.php?do=static&page=maszhid-namoz-vatlari",
+   "source_type": "primary",
+   "publisher": "Muslim Board of Uzbekistan, Qashqadaryo regional representation (nasafziyo.uz)",
+   "quote": "Масжид намоз вақтлари",
+   "quote_language": "uz",
+   "quote_gloss_en": "Mosque prayer times (separate congregation-time table: Bomdod 07:10, Peshin 13:00, Asr 15:45, Shom 17:25, Xufton 18:55 on 2026-11-22)",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "The Board's own Qashqadaryo representation publishes daily Qarshi times; same authority as the national one (a1), but its values differ by several minutes from the Board's taqvim as relayed by namoz-vaqti.uz.",
+  "doubts": [
+   "2026-11-22 nasafziyo.uz Qarshi: 06:08, 07:27, 12:23, 15:39, 17:19, 18:37; namoz-vaqti.uz Qarshi same day: Quyosh 07:33, Peshin 12:23, Asr 15:31, Shom 17:17, Xufton 18:36 (= Toshkent + 14 min on every prayer).",
+   "Unsourced back-calculation (not evidence): nasafziyo values match Qarshi astronomy (sunrise 07:27, noon 12:23, Hanafi Asr 15:39, sunset 17:19, Fajr/Isha near 15 deg), i.e. per-city calculation, while namoz-vaqti.uz applies a constant Tashkent shift; neither states which is the Board's official Qarshi taqvim.",
+   "The nasafziyo widget also offers other Uzbek cities with no parameters stated; muslim.uz (the Board's own taqvim-informer) was unreachable in this run.",
+   "Mosque congregation times (second table) are fixed jamaat times, not prayer start times."
+  ],
+  "contested": false
+ }
+}

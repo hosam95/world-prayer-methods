@@ -1,0 +1,80 @@
+{
+ "city_id": "KE/nakuru",
+ "city": "Nakuru",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "KE/nakuru",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Nakuru mosque or body publishing a prayer timetable or calculation method was found; SUPKEM/Chief Kadhi publish no parameters.",
+   "doubts": [
+    "Searches returned only calculator/directory pages (app2mob says Nakuru mosque timings are unverified and uses MWL); no mosque timetable.",
+    "Calculator sites (IslamicFinder, ihadis, app2mob, etc.) use different defaults (MWL, Karachi, ISNA); none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.supkem.org/",
+   "source_type": "primary",
+   "publisher": "Supreme Council of Kenya Muslims (SUPKEM)",
+   "quote": "Streamlining registration, certification, and community empowerment through digital excellence.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:37Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.supkem.org/",
+    "domain": "supkem.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (authorities: No timetable or calculation method found from SUPKEM or the Chief Kadhi's office.; authorities: Third-party sites disagree (MWL vs Karachi) on the method used in Kenya; none cites a Kenyan authority.; authorities: Kadhi courts are judicial (personal-status law); press reports show the Chief Kadhi announcing Ramadan dates, but no prayer-time role was found.)"
+  ]
+ }
+}

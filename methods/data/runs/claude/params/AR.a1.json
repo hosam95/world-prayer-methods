@@ -1,0 +1,40 @@
+{
+ "authority_id": "a1",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "Researcher's rough check (own solar calculation against the published table, NOT evidence): Buenos Aires Nov 2020 PDF gives sun about -17.6..-17.7° at Fajr, -18.0..-18.1° at Isha, Maghrib about 3-5 min after sunset, sunrise shown 1-2 min early, Asr shadow factor about 1.0 (standard)."
+ },
+ "official_timetable_url": "http://www.islam.com.ar/mezquita/",
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "http://www.islam.com.ar/mezquita/",
+   "source_type": "primary",
+   "publisher": "Centro Islámico de la República Argentina",
+   "quote": "Descargá los horarios del Salat en Buenos Aires.",
+   "quote_language": "es",
+   "quote_gloss_en": "Download the Salat times in Buenos Aires.",
+   "supports": {},
+   "retrieved_at": "2026-10-13"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "The CIRA publishes timetables without stating its method; no parameter source found.",
+  "doubts": [
+   "All parameters unknown from text sources.",
+   "No high-latitude rule for Patagonia.",
+   "Timetable PDFs need PDF text extraction (pypdf is not installed for methods.py fetch)."
+  ],
+  "contested": true
+ }
+}

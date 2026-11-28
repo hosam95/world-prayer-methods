@@ -1,0 +1,405 @@
+{
+ "iso2": "AO",
+ "country": "Angola",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "AO",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Community of Angola (COIA)",
+      "name_original": "Comunidade Islâmica de Angola (COIA)",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Islamic Community of Angola (CISA)",
+      "name_original": "Comunidade Islâmica de Angola (CISA)",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.ecoi.net/en/document/2051503.html",
+      "source_type": "secondary",
+      "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+      "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.ecoi.net/en/document/2051503.html",
+      "source_type": "secondary",
+      "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+      "quote": "According to COIA, there were 69 unregistered mosques in the country.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://www.ecoi.net/en/document/2051503.html",
+      "source_type": "secondary",
+      "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+      "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Islam is not an officially recognised religion in Angola; two Muslim organisations (COIA, CISA) represent the community, and neither was found to publish a prayer timetable or method.",
+     "doubts": [
+      "No timetable, website or method from COIA or CISA found.",
+      "A 2023 article mentions an Angolan Islamic Council (Consia), page blocked (HTTP 403); relation to COIA/CISA unclear.",
+      "AlAdhan's Umm al-Qura default is not evidence of local practice."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:22Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No published parameters found."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://www.ecoi.net/en/document/2051503.html",
+       "source_type": "secondary",
+       "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+       "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The organisation is documented, but no statement of its prayer-time parameters was found.",
+      "doubts": [
+       "Fajr, Isha, Asr school and offsets all unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:22Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No published parameters found."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://www.ecoi.net/en/document/2051503.html",
+       "source_type": "secondary",
+       "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+       "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The organisation is documented, but no statement of its prayer-time parameters was found.",
+      "doubts": [
+       "Fajr, Isha, Asr school and offsets all unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "AO",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Community of Angola (COIA)",
+    "name_original": "Comunidade Islâmica de Angola (COIA)",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No published parameters found."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Islamic Community of Angola (CISA)",
+    "name_original": "Comunidade Islâmica de Angola (CISA)",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No published parameters found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+    "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+    "quote": "According to COIA, there were 69 unregistered mosques in the country.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+    "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+    "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+    "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Islam is not an officially recognised religion in Angola; two Muslim organisations (COIA, CISA) represent the community, and neither was found to publish a prayer timetable or method. | a1: The organisation is documented, but no statement of its prayer-time parameters was found. | a2: The organisation is documented, but no statement of its prayer-time parameters was found.",
+   "doubts": [
+    "No timetable, website or method from COIA or CISA found.",
+    "A 2023 article mentions an Angolan Islamic Council (Consia), page blocked (HTTP 403); relation to COIA/CISA unclear.",
+    "AlAdhan's Umm al-Qura default is not evidence of local practice.",
+    "Fajr, Isha, Asr school and offsets all unknown.",
+    "Fajr, Isha, Asr school and offsets all unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No timetable, website or method from COIA or CISA found.",
+    "authorities: A 2023 article mentions an Angolan Islamic Council (Consia), page blocked (HTTP 403); relation to COIA/CISA unclear.",
+    "authorities: AlAdhan's Umm al-Qura default is not evidence of local practice."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 5
+  },
+  "claims": [
+   {
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No timetable, website or method from COIA or CISA found.; authorities: A 2023 article mentions an Angolan Islamic Council (Consia), page blocked (HTTP 403); relation to COIA/CISA unclear.; authorities: AlAdhan's Umm al-Qura default is not evidence of local practice.)"
+  ]
+ }
+}

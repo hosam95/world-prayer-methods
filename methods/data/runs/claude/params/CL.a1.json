@@ -1,0 +1,40 @@
+{
+ "authority_id": "a1",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "Researcher's rough check (own solar calculation against the published table, NOT evidence): October 2026 PDFs: Santiago Fajr about -17.0°, Isha about -18.2°; Punta Arenas Fajr about -17.5°, Isha about -17.7°; Maghrib about 4-7 min after sunset; Asr shadow factor about 1.07. Per-city PDFs exist for all five listed cities (Santiago, Valparaíso via Viña del Mar, Concepción, Coyhaique, Punta Arenas) and could be used for a timetable check."
+ },
+ "official_timetable_url": "https://radioislam.cl/horarios-octubre/",
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://centroislamicodechile.cl/",
+   "source_type": "primary",
+   "publisher": "Centro Islámico de Chile",
+   "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+   "quote_language": "es",
+   "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+   "supports": {},
+   "retrieved_at": "2026-10-13"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "The centre's timetables state no method; no parameter source found.",
+  "doubts": [
+   "All parameters unknown from text sources.",
+   "The high-latitude rule for Punta Arenas (53°S) in December is unknown; the October table still shows a regular Isha.",
+   "Timetable PDFs need PDF text extraction (pypdf is not installed for methods.py fetch)."
+  ],
+  "contested": true
+ }
+}

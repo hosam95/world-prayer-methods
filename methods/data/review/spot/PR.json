@@ -1,0 +1,43 @@
+{
+ "iso2": "PR",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "City-specific authority c1, the Rio Piedras mosque / Centro Islamico de Puerto Rico, is real; country level lists none."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Wikipedia 'In 1981, a building was purchased and converted into the Rio Piedras Mosque' is in the page and supports only that the mosque exists; it is tagged 'usage', which overstates it."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4, no authority found: follows from the rules (no national authority means T4); evidence on file is consistent with it."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "San Juan fits."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "PR",
+   "description": "Country file has no authority while the city has c1; the claim tagged 'usage' does not show a timetable use."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "PR",
+   "description": "From my recollection (unverified): as a US territory, ISNA/FCNA may be the reference; not looked for."
+  }
+ ],
+ "owner_points": [
+  "Same US-territories question as MP."
+ ]
+}

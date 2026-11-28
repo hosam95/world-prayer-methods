@@ -1,0 +1,87 @@
+{
+ "city_id": "BZ/belmopan",
+ "city": "Belmopan",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:16Z"
+ },
+ "group": "BZ.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BZ/belmopan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Masjid_al-Falah,_Belize_City",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "It serves as the religious headquarters of the Islamic Mission of Belize (IMB), which oversees its operations.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Only city; the IMB community body applies by default, but it publishes no method.",
+   "doubts": [
+    "No IMB website or timetable found; IMB is based in Belize City, not Belmopan.",
+    "An Ahmadiyya mosque also exists in Belize; not researched. AlAdhan's ISNA default is not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Mission of Belize (IMB)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Masjid_al-Falah,_Belize_City",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No IMB website or timetable found.; authorities: An Ahmadiyya mosque also exists in Belize; its timetable was not researched.; authorities: AlAdhan's ISNA default is not evidence.; a1: Fajr, Isha, Asr school and offsets all unknown.; a1: Only calculator sites list times for this country; their defaults are not evidence.)"
+  ]
+ }
+}

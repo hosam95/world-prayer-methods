@@ -1,0 +1,185 @@
+{
+ "city_id": "AT/wien-vienna",
+ "city": "Wien (Vienna)",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "AT.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AT/wien-vienna",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "source_type": "primary",
+    "publisher": "Islamische Glaubensgemeinschaft in Österreich (IGGÖ)",
+    "quote": "Die IGGÖ folgt dieser Empfehlung und verwendet österreichweit die auf Basis dieser Kongressbeschlüsse berechneten Zeiten.",
+    "quote_language": "de",
+    "quote_gloss_en": "IGGÖ follows this recommendation and uses throughout Austria the times calculated on the basis of these congress resolutions.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "source_type": "primary",
+    "publisher": "Islamische Glaubensgemeinschaft in Österreich (IGGÖ)",
+    "quote": "In Regionen nördlich des 44,5-Breitengrades, zu denen Österreich mit Wien auf dem 48. Breitengrad gehört, treten im Sommer astronomische Bedingungen auf, unter denen das Morgengrauen und das Verschwinden des Abendrots astronomisch nicht oder kaum erkennbar sind.",
+    "quote_language": "de",
+    "quote_gloss_en": "North of latitude 44.5 (including Austria, Vienna at 48) dawn and the end of twilight are in summer not or hardly discernible.",
+    "supports": {
+     "high_latitude_rule": "estimation applies north of 44.5 deg"
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "source_type": "primary",
+    "publisher": "Islamische Glaubensgemeinschaft in Österreich (IGGÖ)",
+    "quote": "Das geschätzte Nachtgebet (Isha) wird berechnet, indem ein Drittel der islamischen Nachtdauer zur Zeit des Abendgebetes (Maghrib) addiert wird - sofern der berechnete astronomische Isha-Zeitpunkt nach diesem Drittel läge.",
+    "quote_language": "de",
+    "quote_gloss_en": "Estimated Isha = Maghrib + one third of the Islamic night, if astronomical Isha would fall after that third.",
+    "supports": {
+     "high_latitude_rule": "Isha = Maghrib + 1/3 of night when astronomical Isha is later"
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "source_type": "primary",
+    "publisher": "Islamische Glaubensgemeinschaft in Österreich (IGGÖ)",
+    "quote": "Astronomisch entspricht dies dem Zeitpunkt, zu dem die Sonne 18 Grad unterhalb des Horizonts steht.",
+    "quote_language": "de",
+    "quote_gloss_en": "Astronomically this (dawn) corresponds to the sun 18 degrees below the horizon.",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "source_type": "primary",
+    "publisher": "Islamische Glaubensgemeinschaft in Österreich (IGGÖ)",
+    "quote": "Astronomisch entspricht dies dem Zeitpunkt, zu dem die Sonne 16 Grad unterhalb des Horizonts steht.",
+    "quote_language": "de",
+    "quote_gloss_en": "Astronomically this (disappearance of red twilight, Isha) corresponds to the sun 16 degrees below the horizon.",
+    "supports": {
+     "isha_angle": 16
+    },
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "IGGÖ uses its unified calendar Austria-wide and names Vienna (48 N) as inside its estimation zone north of 44.5 deg.",
+   "doubts": [
+    "The IGGÖ estimation (Takdir) rule already covers Vienna's summer; no separate Vienna authority found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Religious Community in Austria (IGGÖ)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 16,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": "Takdir (estimation) north of 44.5 deg: Isha = Maghrib + 1/3 of night (sunset to sunrise) when astronomical Isha would fall later; Fajr = sunrise minus a span from the night-third ratio plus a 2-degree correction; 20-minute gradual transition; 21 June reference day; day and night each kept at least 5 hours.",
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": -7,
+    "dhuhr": 5,
+    "asr": 4,
+    "maghrib": 7,
+    "isha": 0
+   },
+   "notes": "Method of the International Congress on Unification of Prayer Times (Istanbul, 26-27 Sept 2021), also used by Diyanet. Sunrise temkin is tabled as '+7 Minuten' but described as Fajr ending 7 min BEFORE astronomical sunrise, hence -7."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle', 'isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "domain": "derislam.at",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "domain": "derislam.at",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "domain": "derislam.at",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "domain": "derislam.at",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.derislam.at/service/einheitliche-gebetszeiten/islamischer-kalender-gebetszeiten/",
+    "domain": "derislam.at",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

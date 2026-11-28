@@ -1,0 +1,43 @@
+{
+ "iso2": "DK",
+ "reviewed_by": "claude-subagent",
+ "batch": "s18",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "DIT (wakf.com footer) and HBKCC are real community bodies; no national joint body. Diyanet/DITIB timetable for Kopenhag exists but is only in findings."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 2,
+   "note": "Country claims are only a page footer and a menu label (publisher identification, no method). The city claim for wakf.com was rejected only because the extracted page text joins city names without spaces; the content is on the page."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no parameters."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Copenhagen applies=community_split is right. The flag 'a city claim was rejected' has no real cause (whitespace in extracted text)."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "data_error",
+   "record": "DK/kbenhavn-copenhagen",
+   "description": "Rejected wakf.com quote is on the page ('Valg en by' line of cached text); extraction removed spaces."
+  },
+  {
+   "severity": "medium",
+   "kind": "possible_missed_authority",
+   "record": "DK/kbenhavn-copenhagen",
+   "description": "Diyanet Kopenhag timetable finding was marked rejected, likely because its 'Today (14 Cemaziyelahir 1448)' date text changes; the page is a primary Turkish-community timetable worth a fit."
+  }
+ ],
+ "owner_points": [
+  "Copenhagen at 55.7 N: no method or summer rule stated. Findings point to Diyanet's Europe-wide 1/3-night cap and an Isha 16 degrees scheme (secondary Arabic quote). Owner decides."
+ ]
+}

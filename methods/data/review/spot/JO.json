@@ -1,0 +1,44 @@
+{
+  "iso2": "JO",
+  "reviewed_by": "claude-subagent",
+  "batch": "s08",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Ministry of Awqaf, Islamic Affairs and Holy Places is the right national authority; official timetable page awqaf.gov.jo/ar/Pages/PrayerTime verified. The Astronomy Center software claim says the ministry adopts the Accurate Times program (secondary)."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "fiveprayer.app and prayertimesglobal.com quotes appear on their pages and state 18/18 (and +5 Maghrib for the latter); both are app sites, not the ministry, and give no source. ITL 20/18 quote rejected. The primary quote is only the page title."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T3 correct (no primary Fajr/Isha claim). T1 failed only because sunrise is 6 min off the stated 0 offset."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "Cities map to the ministry zone selector (Amman/Balqa/Zarqa/Madaba share one table; Jerash+Ajloun; Irbid used for Ramtha and Deir Abi Said, assumed). Shared zone tables across places 15-20 km apart are in doubts but flagged only as city_timetable."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "JO/a1",
+      "description": "Stated offsets are 0 except Maghrib +5, but the T1 fit of the official Amman table gives sunrise -6, Dhuhr +1, Maghrib +7 (worst diff 2): the stated offsets do not reproduce the timetable. Fajr 18 reproduced exactly; Isha fits 17.9 or 75 min after Maghrib."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "JO/der-abi-saeed",
+      "description": "Mapped to the Irbid zone by assumption."
+    }
+  ],
+  "owner_points": [
+    "Fajr 18 fits the official table exactly and Isha 18 to 1 min; confirm the +5 Maghrib and the sunrise -6 offset with the ministry.",
+    "Accept one table per zone for cities in the same zone?"
+  ]
+}

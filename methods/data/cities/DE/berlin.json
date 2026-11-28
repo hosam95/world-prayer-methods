@@ -1,0 +1,315 @@
+{
+ "city_id": "DE/berlin",
+ "city": "Berlin",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "DE/berlin",
+  "applies": "community_split",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı (timetable used by DITIB)",
+    "quote": "Die Gebetszeiten für Berlin werden täglich vom Präsidium für religiöse Angelegenheiten (Diyanet) auf Grundlage astronomischer Berechnungen und islamischer Rechtsgrundsätze aktualisiert.",
+    "quote_language": "de",
+    "quote_gloss_en": "The prayer times for Berlin are updated daily by the Presidency of Religious Affairs (Diyanet) on the basis of astronomical calculations and Islamic legal principles.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı (timetable used by DITIB)",
+    "quote": "21.06.2026 6 Muharrem 1448 03:10 04:36 13:13 17:37 21:40 22:57",
+    "quote_language": "de",
+    "quote_gloss_en": "Diyanet's Berlin row for 21 June 2026 (summer solstice): Imsak 03:10, sunrise 04:36, Dhuhr 13:13, Asr 17:37, Maghrib 21:40, Isha 22:57; Isha and Imsak are given although the sun does not reach 17-18 degrees below the horizon at this latitude in June.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (report of DITIB Cologne meeting, 15 Nov 2022)",
+    "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof.",
+    "quote_language": "tr",
+    "quote_gloss_en": "Prof. [Haçkalı] stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Prof. Abdurrahman Haçkalı)",
+    "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "As the measure of hardship for Isha, the basis is that the prayer time must not fall later than one third of the shar'i night.",
+    "supports": {
+     "high_latitude_rule": "Isha not later than one third of the shar'i night"
+    },
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Prof. Abdurrahman Haçkalı)",
+    "quote": "İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "For determining hardship for Imsak (Fajr), the same measure as for Isha was taken into account.",
+    "supports": {
+     "high_latitude_rule": "Imsak uses the same one-third-of-the-shar'i-night measure as Isha"
+    },
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.igmg.org/gebetskalender/",
+    "source_type": "primary",
+    "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+    "quote": "Die Gebetszeiten eines ganzen Monats für Ihren Ort, aus dem Gebetskalender der IGMG.",
+    "quote_language": "de",
+    "quote_gloss_en": "The prayer times of a whole month for your location, from the IGMG prayer calendar.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "source_type": "primary",
+    "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+    "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+    "quote_language": "de",
+    "quote_gloss_en": "You can display the daily prayer times by city.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Berlin is covered by the per-city calendars of the national community organisations (Diyanet/DITIB with its own Berlin page, IGMG, VIKZ/Fazilet); no Berlin-specific or Land-level authority with its own method was found. The Diyanet/DITIB calendar handles high latitude with the 2023 common-Europe rule (Isha and Imsak capped at one third of the shar'i night), quoted only from a news report.",
+   "doubts": [
+    "The high-latitude rule is quoted from Hürriyet; the primary Diyanet Din İşleri Yüksek Kurulu declaration (kurul.diyanet.gov.tr) refused automated connections, so its exact wording and the definition of 'shar'i night' are unverified.",
+    "Unverified fit by me (Berlin 52.52N 13.405E): the Diyanet Berlin page's 23 Nov 2026 times give Fajr at about 18 deg and Isha at about 16-17 deg below the horizon, with sunrise shown 7 min before and Maghrib 7 min after the astronomical times the page also lists (temkin -7/+7). The 21 June row (Isha 22:57, 77 min after Maghrib) does not obviously match a simple 'one third of sunset-to-sunrise' reading, so the exact cap formula is unknown.",
+    "IGMG's Berlin calendar is rendered by JavaScript (wp-json igmg-gebetszeiten API) and neither IGMG nor VIKZ/Fazilet publishes its angles or high-latitude rule; whether they follow the 2023 common calendar is not evidenced.",
+    "Arab, Bosnian, Shia and Ahmadiyya mosques in Berlin often publish their own times (many via Mawaqit); none states a method on a server-rendered page I could find."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+   "quote": "Heutige Gebetszeiten für Berlin",
+   "quote_language": "de",
+   "quote_gloss_en": "Today's prayer times for Berlin (Diyanet publishes a separate timetable for this city).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+   "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+   "quote_language": "tr",
+   "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+   "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+   "supports": {
+    "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.igmg.org/gebetskalender/",
+   "source_type": "primary",
+   "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+   "quote": "Gebetszeiten und Gebetskalender",
+   "quote_language": "de",
+   "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:29Z",
+  "authority_id": "a1",
+  "authority_name": "DITIB (Turkish-Islamic Union for Religious Affairs) - Diyanet timetable",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": "Diyanet/DITIB common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak uses the same measure.",
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.igmg.org/gebetskalender/",
+    "domain": "igmg.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "domain": "vikz.de",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.igmg.org/gebetskalender/",
+    "domain": "igmg.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (authorities: Zentralrat der Muslime and Arab/Bosnian/Moroccan communities not researched.; authorities: Which body most German Muslims follow is not established.)"
+  ]
+ }
+}

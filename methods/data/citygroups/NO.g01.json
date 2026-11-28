@@ -1,0 +1,360 @@
+{
+ "group_id": "NO.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "city_ids": [
+  "NO/troms",
+  "NO/trondheim",
+  "NO/bergen",
+  "NO/lagunen",
+  "NO/oslo"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "NO/troms",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": true,
+    "edge_cases": [
+     "polar",
+     "high_latitude",
+     "regional_authority"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Dette vil resultere i at det etableres en felles base med bønnetider for alle byer og lokasjoner i Norge.",
+      "quote_language": "no",
+      "quote_gloss_en": "This will result in a common database of prayer times for all cities and locations in Norway.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Moskeene i nord-områdene prøver å samarbeide om å lage bønnetider, basert på nærmeste «normalt sted» og «normal dato».",
+      "quote_language": "no",
+      "quote_gloss_en": "(2000s) The mosques in the northern areas try to cooperate on making prayer times, based on the nearest 'normal place' and 'normal date'.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://ojs.novus.no/index.php/DIN/article/download/1307/1295/1455",
+      "source_type": "secondary",
+      "publisher": "Din - tidsskrift for religion og kultur (I. R. Bratsvedal, 'Islam i Tromsø', 2016)",
+      "quote": "Fatwaen spesifiserer at man ikke skal faste i mer enn 20 timer. når solen er oppe i mer enn 20 timer skal man følge solen i mekka.",
+      "quote_language": "no",
+      "quote_gloss_en": "The fatwa [of Saudi mufti Dr. Abdullah Almosleh, adopted by the Tromsø mosques and northern congregations in a 26 May 2012 agreement] specifies not fasting more than 20 hours; when the sun is up more than 20 hours one follows the sun in Mecca.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://ojs.novus.no/index.php/DIN/article/download/1307/1295/1455",
+      "source_type": "secondary",
+      "publisher": "Din - tidsskrift for religion og kultur (I. R. Bratsvedal, 'Islam i Tromsø', 2016)",
+      "quote": "muslimer i Tromsø har løst dette på ulike måter. noen bruker tidene til mekka, andre bruker tidene til det nærmeste stedet med soloppgang og solnedgang.",
+      "quote_language": "no",
+      "quote_gloss_en": "Muslims in Tromsø have solved this in different ways: some use the times of Mecca, others the times of the nearest place with sunrise and sunset.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "IRN's national base nominally covers Tromsø, but a 2016 study reports a 2012 northern-Norway agreement following a Saudi fatwa (Mecca times when the sun is up >20 h) and mixed local practice.",
+     "doubts": [
+      "IRN's current bønnetid.no rule for Fajr/Isha when twilight persists (based on its committee's local observations; the app shows reference rows 'Dawn 16' and 'Dusk 15') is not published in server-rendered text; data come from a JS app/Supabase API, so parameters remain null.",
+      "Unclear whether the 2012 Tromsø/northern agreement (Mecca times beyond 20 h of daylight) was superseded by IRN's bønnetid.no; polar-night handling not found.",
+      "Source for the 2012 agreement is secondary (academic article), not the mosques' own text."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "NO/trondheim",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Dette vil resultere i at det etableres en felles base med bønnetider for alle byer og lokasjoner i Norge.",
+      "quote_language": "no",
+      "quote_gloss_en": "This will result in a common database of prayer times for all cities and locations in Norway.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Moskeene i nord-områdene prøver å samarbeide om å lage bønnetider, basert på nærmeste «normalt sted» og «normal dato».",
+      "quote_language": "no",
+      "quote_gloss_en": "(2000s) The mosques in the northern areas try to cooperate on making prayer times, based on the nearest 'normal place' and 'normal date'.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/il/app/aziza-prayer-times/id6458982872",
+      "source_type": "secondary",
+      "publisher": "Aziza Bonnetider (App Store listing)",
+      "quote": "In Norway, times follow the guidelines of the Islamic Council of Norway (IRN); anywhere else in the world, they are calculated for your location.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Trondheim (63.4N) is covered by IRN's common base; historically northern mosques used nearest normal place/date.",
+     "doubts": [
+      "IRN's current bønnetid.no rule for Fajr/Isha when twilight persists (based on its committee's local observations; the app shows reference rows 'Dawn 16' and 'Dusk 15') is not published in server-rendered text; data come from a JS app/Supabase API, so parameters remain null.",
+      "Whether Trondheim mosques (e.g. Dar al-Iman) follow IRN's table or a 'nearest normal place' table is unverified."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "NO/bergen",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Dette vil resultere i at det etableres en felles base med bønnetider for alle byer og lokasjoner i Norge.",
+      "quote_language": "no",
+      "quote_gloss_en": "This will result in a common database of prayer times for all cities and locations in Norway.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Slutten av 90 tallet, lages bønnetider basert på innspill fra blant annet Dr. Shaukat og at natten deles på 7 deler.",
+      "quote_language": "no",
+      "quote_gloss_en": "At the end of the 90s, prayer times were made based on input from, among others, Dr. Shaukat, and on dividing the night into 7 parts.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Muslimer i områdene 60+ grader nord (Norge, Sverige, Finland, Sibir, Alaska), har vært nødt til å finne sine lokale tilpasninger og variasjoner.",
+      "quote_language": "no",
+      "quote_gloss_en": "Muslims in areas 60+ degrees north (Norway, Sweden, Finland, Siberia, Alaska) have had to find their own local adaptations and variations.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/il/app/aziza-prayer-times/id6458982872",
+      "source_type": "secondary",
+      "publisher": "Aziza Bonnetider (App Store listing)",
+      "quote": "In Norway, times follow the guidelines of the Islamic Council of Norway (IRN); anywhere else in the world, they are calculated for your location.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Bergen is covered by IRN's common prayer-time base for all Norwegian locations; no separate city authority found.",
+     "doubts": [
+      "IRN's current bønnetid.no rule for Fajr/Isha when twilight persists (based on its committee's local observations; the app shows reference rows 'Dawn 16' and 'Dusk 15') is not published in server-rendered text; data come from a JS app/Supabase API, so parameters remain null.",
+      "Individual mosques (e.g. Mawaqit-listed ones, WIM Oslo) may still publish their own tables; IRN itself says congregations drift from common agreements."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "NO/lagunen",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Dette vil resultere i at det etableres en felles base med bønnetider for alle byer og lokasjoner i Norge.",
+      "quote_language": "no",
+      "quote_gloss_en": "This will result in a common database of prayer times for all cities and locations in Norway.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Slutten av 90 tallet, lages bønnetider basert på innspill fra blant annet Dr. Shaukat og at natten deles på 7 deler.",
+      "quote_language": "no",
+      "quote_gloss_en": "At the end of the 90s, prayer times were made based on input from, among others, Dr. Shaukat, and on dividing the night into 7 parts.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Muslimer i områdene 60+ grader nord (Norge, Sverige, Finland, Sibir, Alaska), har vært nødt til å finne sine lokale tilpasninger og variasjoner.",
+      "quote_language": "no",
+      "quote_gloss_en": "Muslims in areas 60+ degrees north (Norway, Sweden, Finland, Siberia, Alaska) have had to find their own local adaptations and variations.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/il/app/aziza-prayer-times/id6458982872",
+      "source_type": "secondary",
+      "publisher": "Aziza Bonnetider (App Store listing)",
+      "quote": "In Norway, times follow the guidelines of the Islamic Council of Norway (IRN); anywhere else in the world, they are calculated for your location.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Lagunen (Bergen area) is covered by IRN's common prayer-time base for all Norwegian locations; no separate city authority found.",
+     "doubts": [
+      "IRN's current bønnetid.no rule for Fajr/Isha when twilight persists (based on its committee's local observations; the app shows reference rows 'Dawn 16' and 'Dusk 15') is not published in server-rendered text; data come from a JS app/Supabase API, so parameters remain null.",
+      "Individual mosques (e.g. Mawaqit-listed ones, WIM Oslo) may still publish their own tables; IRN itself says congregations drift from common agreements."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "NO/oslo",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Dette vil resultere i at det etableres en felles base med bønnetider for alle byer og lokasjoner i Norge.",
+      "quote_language": "no",
+      "quote_gloss_en": "This will result in a common database of prayer times for all cities and locations in Norway.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Slutten av 90 tallet, lages bønnetider basert på innspill fra blant annet Dr. Shaukat og at natten deles på 7 deler.",
+      "quote_language": "no",
+      "quote_gloss_en": "At the end of the 90s, prayer times were made based on input from, among others, Dr. Shaukat, and on dividing the night into 7 parts.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+      "source_type": "primary",
+      "publisher": "Islamsk Råd Norge",
+      "quote": "Muslimer i områdene 60+ grader nord (Norge, Sverige, Finland, Sibir, Alaska), har vært nødt til å finne sine lokale tilpasninger og variasjoner.",
+      "quote_language": "no",
+      "quote_gloss_en": "Muslims in areas 60+ degrees north (Norway, Sweden, Finland, Siberia, Alaska) have had to find their own local adaptations and variations.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/il/app/aziza-prayer-times/id6458982872",
+      "source_type": "secondary",
+      "publisher": "Aziza Bonnetider (App Store listing)",
+      "quote": "In Norway, times follow the guidelines of the Islamic Council of Norway (IRN); anywhere else in the world, they are calculated for your location.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Oslo is covered by IRN's common prayer-time base for all Norwegian locations; no separate city authority found.",
+     "doubts": [
+      "IRN's current bønnetid.no rule for Fajr/Isha when twilight persists (based on its committee's local observations; the app shows reference rows 'Dawn 16' and 'Dusk 15') is not published in server-rendered text; data come from a JS app/Supabase API, so parameters remain null.",
+      "Individual mosques (e.g. Mawaqit-listed ones, WIM Oslo) may still publish their own tables; IRN itself says congregations drift from common agreements."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

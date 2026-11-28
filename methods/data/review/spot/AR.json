@@ -1,0 +1,50 @@
+{
+  "iso2": "AR",
+  "reviewed_by": "claude-subagent",
+  "batch": "s06",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "CIRA (Centro Islamico de la Republica Argentina) is a real community body, but covers only Buenos Aires; its scope is community, yet city answers say applies=national. The King Fahd Islamic Cultural Center (Buenos Aires) was not researched."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 3,
+      "note": "All three quotes are in the pages but are only titles ('Descargá los horarios del Salat en Buenos Aires', 'Centro Islámico de la República Argentina'). They show a Buenos Aires timetable exists, not any parameter. The cached Nov 2020 PDF does hold times, but the Fajr 17.6-17.7 / Isha 18.0 note in params.notes is the researcher's own calculation (labelled not evidence)."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 (no national authority, no parameters) follows the rules. No timetable job ran, so the cached Nov 2020 table gave no fit or T1."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 14,
+      "note": "The 13 non-Buenos-Aires cities apply CIRA by assumption with no source (Qwen low). High-latitude cities (El Calafate 50.3, Rio Gallegos 51.6, Rio Grande 53.8, Ushuaia 54.8) are flagged, and the Ushuaia answer notes the sun does not reach 18 degrees below the horizon near December. Comodoro Rivadavia and Caleta Olivia (about 46S) are not flagged although winter twilight there is long."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "AR/timetable",
+      "description": "A cached CIRA Buenos Aires PDF table (Nov 2020) was not used for a timetable fit; the fit stage may recover Fajr/Isha angles, though from a 2020 table."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "AR/*",
+      "description": "applies=national although the authority scope is community and covers only Buenos Aires."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "AR/ushuaia",
+      "description": "The finding about gtaf.org (MWL default for Ushuaia) is a calculator site, not evidence."
+    }
+  ],
+  "owner_points": [
+    "Which rule applies in Patagonia (Ushuaia, Rio Grande, Rio Gallegos, El Calafate), where 18 degrees is not reached near the December solstice? No source states one (AR/ushuaia doubts).",
+    "Is a 2020 Buenos Aires table enough to adopt CIRA values, or is a newer source required?"
+  ]
+}

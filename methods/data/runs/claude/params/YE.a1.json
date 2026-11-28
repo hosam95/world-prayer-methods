@@ -1,0 +1,72 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Timetable cities: Aden, Mukalla, Seiyun, Marib, Al-Ghaydah, Al-Hawtah; Aden table prepared by Salem Al-Juaidi; the 'approved Yemeni standard' is not described. Sample 2026-10-27 Aden (12.85N 44.983E): Fajr 4:47, Sunrise 5:52, Dhuhr 11:46, Asr 3:04, Maghrib 5:36, Isha 6:43."
+  },
+  "official_timetable_url": "https://yemenawqaf.org/prayer-times",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://yemenawqaf.org/prayer-times",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
+      "quote": "مواقيت الصلاة المعتمدة",
+      "quote_language": "ar",
+      "quote_gloss_en": "Approved prayer times",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://yemenawqaf.org/prayer-times",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
+      "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م - إعداد: الأستاذ / سالم الجعيدي",
+      "quote_language": "ar",
+      "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 - prepared by Mr. Salem Al-Juaidi",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://yemenawqaf.org/prayer-times",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
+      "quote": "مركز تقنية المعلومات بالوزارة يدشّن خدمة إلكترونية لمواقيت الصلاة وفق المعيار اليمني المعتمد",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Ministry's IT centre launches an electronic prayer-times service according to the approved Yemeni standard",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [
+    {
+      "category": "edge_case",
+      "country": "YE",
+      "source_url": "https://yemenawqaf.org/prayer-times",
+      "quote": "معالي وزير الأوقاف والإرشاد يترأس اجتماعًا لمجلس الوزارة بالعاصمة المؤقتة عدن",
+      "quote_language": "ar",
+      "why": "yemenawqaf.org is the Aden-based ministry (temporary capital Aden) while awqaf.ye defaults to Sanaa; the two sites publish separate timetables, which may differ by city/region of control."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The ministry publishes an official 'approved' timetable and refers to an 'approved Yemeni standard', but no angles, Asr school or offsets are stated anywhere found.",
+    "doubts": [
+      "Fajr/Isha angles, Maghrib rule, Asr school and offsets unknown; could be back-derived from the published tables.",
+      "The 'Yemeni standard' announcement article itself was not located."
+    ],
+    "contested": false
+  }
+}

@@ -1,0 +1,62 @@
+{
+ "city_id": "PL/katowice",
+ "city": "Katowice",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PL/katowice",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional authority or Katowice mosque timetable was found; neither national body (MZR a1, Muslim League a2) publishes a prayer-time method or high-latitude rule that was found, so which applies is unknown.",
+   "doubts": [
+    "Own solar check (NOT evidence): at 50.3 N the sun sinks only about 16.3 deg below the horizon at the June solstice, so 18 deg (and 17 deg) Fajr/Isha are not reached for several weeks around midsummer; no Polish authority's rule for this was found.",
+    "Search (Polish) found only calculator sites (ilmkidunya, halaltrip MWL, pray.zone) and a listing for the Centrum Kultury Islamu, ul. Warszawska 50A, with no own published method; Mawaqit had no fetchable Katowice page.",
+    "Which national body local Muslims follow is unclear (MZR is Tatar-based in Podlasie; the Muslim League runs centres in larger cities); no Katowice-specific statement found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "|lat| 50.3 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 50.3 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies",
+   "Qwen: contested (authorities: MZR daily timetable and method not found (muzulmanie.pl is 'in modernisation').; authorities: Liga timetables are images only (no text to quote); year-round timetable not found.; authorities: Turkish/Diyanet usage in Poland not researched.)"
+  ]
+ }
+}

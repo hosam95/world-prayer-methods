@@ -1,0 +1,202 @@
+{
+ "city_id": "KE/nairobi",
+ "city": "Nairobi",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "KE/nairobi",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Jamia Mosque Committee, Nairobi (Da'wah Office)",
+   "name_original": null,
+   "type": "official_timetable_publisher",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "KE/nairobi"
+   ],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Publishes a nationwide Ramadhan timetable (Suhoor ends / Iftar only) for Nairobi, Mombasa and about 45 other Kenyan towns, prepared with the Kenya Meteorological Department. No parameters stated."
+   },
+   "official_timetable_url": "https://jamiamosque.co.ke/ramadhan-timetable/"
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Jamia Mosque Committee, Nairobi (Da'wah Office)",
+    "quote": "Timings prepared by the Da’wah Office Jamia Mosque Committee-Nairobi  in collaboration with Kenya Meteorological Department.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Jamia Mosque Committee, Nairobi (Da'wah Office)",
+    "quote": "RAMADHAN TIMETABLE 2026/1447",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Jamia Mosque Committee, Nairobi (Da'wah Office)",
+    "quote": "Nairobi Mombasa Kisumu Garissa Mandera Wajir Marsabit",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Jamia Mosque Committee, Nairobi (Da'wah Office)",
+    "quote": "18/19 1/2 5:31 18:51 5:17 18:41",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Jamia Mosque Nairobi's committee publishes a Ramadhan timetable that lists Nairobi (with the Kenya Meteorological Department); it is the only city-level published reference found, but covers only Suhoor/Iftar in Ramadhan and states no method.",
+   "doubts": [
+    "Unsourced back-calculation (NOT evidence): Nairobi 20 Feb 2026 Suhoor ends 5:31 = sun about 18.2 deg below the horizon; Iftar 18:50 = about sunset (computed ~18:51), i.e. Fajr about 18 deg with no visible Maghrib precaution.",
+    "No year-round five-prayer timetable, Isha method, Asr school or offsets from Jamia Mosque, SUPKEM (a1) or the Chief Kadhi (a2) found; whether Jamia's timetable is followed beyond its own congregation is not stated.",
+    "Jamia Mosque Committee is not one of the country authorities a1/a2; recorded as new authority c1 for the owner to judge."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.supkem.org/",
+   "source_type": "primary",
+   "publisher": "Supreme Council of Kenya Muslims (SUPKEM)",
+   "quote": "Streamlining registration, certification, and community empowerment through digital excellence.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:37Z",
+  "authority_id": "c1",
+  "authority_name": "Jamia Mosque Committee, Nairobi (Da'wah Office)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Publishes a nationwide Ramadhan timetable (Suhoor ends / Iftar only) for Nairobi, Mombasa and about 45 other Kenyan towns, prepared with the Kenya Meteorological Department. No parameters stated."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
+    "domain": "jamiamosque.co.ke",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
+    "domain": "jamiamosque.co.ke",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
+    "domain": "jamiamosque.co.ke",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
+    "domain": "jamiamosque.co.ke",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.supkem.org/",
+    "domain": "supkem.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No timetable or calculation method found from SUPKEM or the Chief Kadhi's office.; authorities: Third-party sites disagree (MWL vs Karachi) on the method used in Kenya; none cites a Kenyan authority.; authorities: Kadhi courts are judicial (personal-status law); press reports show the Chief Kadhi announcing Ramadan dates, but no prayer-time role was found.)"
+  ]
+ }
+}

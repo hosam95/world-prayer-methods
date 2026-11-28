@@ -1,0 +1,112 @@
+{
+ "city_id": "DE/berlin",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı (timetable used by DITIB)",
+   "quote": "Die Gebetszeiten für Berlin werden täglich vom Präsidium für religiöse Angelegenheiten (Diyanet) auf Grundlage astronomischer Berechnungen und islamischer Rechtsgrundsätze aktualisiert.",
+   "quote_language": "de",
+   "quote_gloss_en": "The prayer times for Berlin are updated daily by the Presidency of Religious Affairs (Diyanet) on the basis of astronomical calculations and Islamic legal principles.",
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı (timetable used by DITIB)",
+   "quote": "21.06.2026 6 Muharrem 1448 03:10 04:36 13:13 17:37 21:40 22:57",
+   "quote_language": "de",
+   "quote_gloss_en": "Diyanet's Berlin row for 21 June 2026 (summer solstice): Imsak 03:10, sunrise 04:36, Dhuhr 13:13, Asr 17:37, Maghrib 21:40, Isha 22:57; Isha and Imsak are given although the sun does not reach 17-18 degrees below the horizon at this latitude in June.",
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (report of DITIB Cologne meeting, 15 Nov 2022)",
+   "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof.",
+   "quote_language": "tr",
+   "quote_gloss_en": "Prof. [Haçkalı] stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head Prof. Abdurrahman Haçkalı)",
+   "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "As the measure of hardship for Isha, the basis is that the prayer time must not fall later than one third of the shar'i night.",
+   "supports": {
+    "high_latitude_rule": "Isha not later than one third of the shar'i night"
+   },
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head Prof. Abdurrahman Haçkalı)",
+   "quote": "İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "For determining hardship for Imsak (Fajr), the same measure as for Isha was taken into account.",
+   "supports": {
+    "high_latitude_rule": "Imsak uses the same one-third-of-the-shar'i-night measure as Isha"
+   },
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.igmg.org/gebetskalender/",
+   "source_type": "primary",
+   "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+   "quote": "Die Gebetszeiten eines ganzen Monats für Ihren Ort, aus dem Gebetskalender der IGMG.",
+   "quote_language": "de",
+   "quote_gloss_en": "The prayer times of a whole month for your location, from the IGMG prayer calendar.",
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+   "source_type": "primary",
+   "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+   "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+   "quote_language": "de",
+   "quote_gloss_en": "You can display the daily prayer times by city.",
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Berlin is covered by the per-city calendars of the national community organisations (Diyanet/DITIB with its own Berlin page, IGMG, VIKZ/Fazilet); no Berlin-specific or Land-level authority with its own method was found. The Diyanet/DITIB calendar handles high latitude with the 2023 common-Europe rule (Isha and Imsak capped at one third of the shar'i night), quoted only from a news report.",
+  "doubts": [
+   "The high-latitude rule is quoted from Hürriyet; the primary Diyanet Din İşleri Yüksek Kurulu declaration (kurul.diyanet.gov.tr) refused automated connections, so its exact wording and the definition of 'shar'i night' are unverified.",
+   "Unverified fit by me (Berlin 52.52N 13.405E): the Diyanet Berlin page's 23 Nov 2026 times give Fajr at about 18 deg and Isha at about 16-17 deg below the horizon, with sunrise shown 7 min before and Maghrib 7 min after the astronomical times the page also lists (temkin -7/+7). The 21 June row (Isha 22:57, 77 min after Maghrib) does not obviously match a simple 'one third of sunset-to-sunrise' reading, so the exact cap formula is unknown.",
+   "IGMG's Berlin calendar is rendered by JavaScript (wp-json igmg-gebetszeiten API) and neither IGMG nor VIKZ/Fazilet publishes its angles or high-latitude rule; whether they follow the 2023 common calendar is not evidenced.",
+   "Arab, Bosnian, Shia and Ahmadiyya mosques in Berlin often publish their own times (many via Mawaqit); none states a method on a server-rendered page I could find."
+  ],
+  "contested": false
+ }
+}

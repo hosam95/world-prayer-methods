@@ -1,0 +1,163 @@
+{
+ "city_id": "GR/athina-athens",
+ "city": "Athína (Athens)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GR/athina-athens",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Managing Committee of the Islamic Mosque of Athens (Votanikos)",
+   "name_original": "Διοικούσα Επιτροπή Ισλαμικού Τεμένους Αθηνών",
+   "type": "other",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "GR/athina-athens"
+   ],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "State-established managing committee (Ministry of Education regulation) of the only official mosque in Athens; the regulation refers to the mosque's annual prayer schedule, but no timetable or calculation method was found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://www.protothema.gr/greece/article/828974/pos-tha-leitourgei-to-temenos-ston-votaniko/",
+    "source_type": "secondary",
+    "publisher": "Proto Thema (news report of a Ministry of Education decision published in the Government Gazette)",
+    "quote": "Ολοι οι πιστοί μπορούν να προσέρχονται ελεύθερα στο Ισλαμικό Τέμενος Αθηνών, κατά τις ώρες λειτουργίας του και το πρόγραμμα των προσευχών του έτους, προκειμένου να ασκήσουν τα λατρευτικά καθήκοντά τους.",
+    "quote_language": "el",
+    "quote_gloss_en": "All believers may freely attend the Islamic Mosque of Athens during its operating hours and the year's prayer schedule, in order to perform their worship.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://www.protothema.gr/greece/article/828974/pos-tha-leitourgei-to-temenos-ston-votaniko/",
+    "source_type": "secondary",
+    "publisher": "Proto Thema",
+    "quote": "Ωρες λειτουργίας του καθορίζονται οι παρακάτω: α) μισή ώρα πριν από την ώρα τέλεσης από τον ιμάμη της πρώτης προσευχής, β) μισή ώρα μετά την ώρα τέλεσης από τον ιμάμη της τελευταίας προσευχής.",
+    "quote_language": "el",
+    "quote_gloss_en": "Its operating hours are: a) half an hour before the imam performs the first prayer, b) half an hour after the imam performs the last prayer.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Athens is outside the Thrace muftis' region (a1); its only official mosque (Votanikos, opened 2020) is run by a state-appointed managing committee and its imam, and the regulation mentions an annual prayer schedule, but no published timetable or method was found.",
+   "doubts": [
+    "No timetable or calculation method of the Athens mosque or of any Athens Muslim association was found; aggregators show Diyanet-style or MWL times without evidence.",
+    "Many informal prayer halls of different communities exist in Athens; whether they follow the official mosque, Diyanet (Turkey) or home-country methods is not evidenced.",
+    "The regulation is cited via a 2018 news report, not the Government Gazette text itself."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": null,
+   "about": "authority_scope",
+   "source_url": "https://en.wikipedia.org/wiki/Votanikos_Mosque",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "it was decided that the construction would be financed solely by the Greek state which would retain complete control over the mosque and appoint its imam",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://en.wikipedia.org/wiki/Votanikos_Mosque",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "Its first and current imam is Zaki Mohammed.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": "c1",
+  "authority_name": "Managing Committee of the Islamic Mosque of Athens (Votanikos)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "State-established managing committee (Ministry of Education regulation) of the only official mosque in Athens; the regulation refers to the mosque's annual prayer schedule, but no timetable or calculation method was found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.protothema.gr/greece/article/828974/pos-tha-leitourgei-to-temenos-ston-votaniko/",
+    "domain": "protothema.gr",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.protothema.gr/greece/article/828974/pos-tha-leitourgei-to-temenos-ston-votaniko/",
+    "domain": "protothema.gr",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: other",
+   "Qwen: contested (authorities: No official prayer timetable found for Greece; neither listed city (Athens, Thessaloniki) is in the muftis' region.; authorities: News reports describe rival elected muftis alongside the state-appointed ones in Komotini and Xanthi; their timetables, if any, were not found.; authorities: Diyanet (Turkey) lists Greek towns on namazvakitleri.diyanet.gov.tr; whether Greek Muslims or the m)"
+  ]
+ }
+}

@@ -1,0 +1,517 @@
+{
+ "iso2": "BA",
+ "country": "Bosnia and Herzegovina",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 232,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "BA",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Community of Bosnia and Herzegovina (Rijaset of the Islamic Community, Sarajevo)",
+      "name_original": "Islamska zajednica u Bosni i Hercegovini (Rijaset Islamske zajednice u Sarajevu)",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://islamskazajednica.ba/takvim"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://islamskazajednica.ba/takvim/255-o-takvimu",
+      "source_type": "primary",
+      "publisher": "Islamska zajednica u Bosni i Hercegovini (official site, 'O Takvimu' page)",
+      "quote": "Od 1997. godine Takvim izdaje isključivo Rijaset Islamske zajednice u Sarajevu, a urednik je Muharem ef. Omerdić za godišta od 1997. do 1999., a potom Muharem ef. Omerdić i Aziz Kadribegović od 2000. godine. Urednik sadašnjeg izdanja Takvima je dr. Mustafa Prljača.",
+      "quote_language": "bs",
+      "quote_gloss_en": "Since 1997 the Takvim (prayer calendar) has been published exclusively by the Rijaset of the Islamic Community in Sarajevo; the editor of the current edition is dr. Mustafa Prljaca.",
+      "supports": {},
+      "retrieved_at": "2026-02-05"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islamskazajednica.ba/index.php/vaktija-datumi/32037-ramazanska-vaktija-2025",
+      "source_type": "primary",
+      "publisher": "Islamska zajednica u Bosni i Hercegovini (official site, Ramadan vaktija 2025 page)",
+      "quote": "Vaktija važi za Sarajevo. Za vremenske razlike po gradovima u Bosni i Hercegovini za mjesec mjesec mart kliknite ovdje.",
+      "quote_language": "bs",
+      "quote_gloss_en": "The vaktija (prayer-times table) applies to Sarajevo. For time differences by cities in Bosnia and Herzegovina for the month of March, click here.",
+      "supports": {},
+      "retrieved_at": "2026-02-05"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://islamskazajednica.ba/takvim",
+      "source_type": "primary",
+      "publisher": "Islamska zajednica u Bosni i Hercegovini (official site, Takvim section)",
+      "quote": "TAKVIM ISLAMSKE ZAJEDNICE",
+      "quote_language": "bs",
+      "quote_gloss_en": "Calendar (Takvim) of the Islamic Community",
+      "supports": {},
+      "retrieved_at": "2026-02-05"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "edge_case",
+      "country": "BA",
+      "source_url": "https://islamskazajednica.ba/takvim/255-o-takvimu",
+      "quote": "Možda je značajno napomenuti da su i druge institucije povremeno izdavale svoje takvime kao \"Merhamet\", \"El-Hidaje\", pojedini džemati, medžlisi ili zajednice u dijaspori itd.",
+      "quote_language": "bs",
+      "why": "Confirms other bodies occasionally issued rival takvimes, so the Rijaset's exclusive status since 1997 is what software should rely on, but parallel publishers have historically existed."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The authority's own site states in a primary source that the Rijaset of the Islamic Community in Sarajevo has published the Takvim (official prayer calendar) exclusively since 1997, and its vaktija pages provide national timetables with per-city local differences covering all listed cities.",
+     "doubts": [
+      "The Semerkand vaktija site claimed BiH times come from the official Islamic Community takvim, but the page would not be fetched, so that secondary quote could not be verified and is not cited.",
+      "The exact calculation parameters/offsets of the official takvim were out of scope here and were not verified.",
+      "retrieved_at dates are the date of this research session."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 16,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": {
+       "fajr": 0,
+       "sunrise": -6,
+       "dhuhr": 0,
+       "asr": 0,
+       "maghrib": 6,
+       "isha": 0
+      },
+      "notes": "Official Takvim 2025 introduction (text fixed by the Council of Muftis): Fajr/Imsak 18°, Isha 16°, Asr at shadow = 1x (excluding zenith shadow), sunset defined for upper limb with 34' refraction plus 6 min temkin (for relative altitude 920 m), sunrise minus 6 min temkin. Zeval (Dhuhr) said to occur 1-2 min after the sun's culmination; no fixed Dhuhr offset stated. Times are computed for Sarajevo (43°52' N, 18°26' E) with longitude/latitude corrections for other places. Same footnote says imsak and Isha times were harmonised with the Turkish Diyanet calculation (Diyanet is commonly cited as Isha 17°), which may conflict with the stated 16°. Bayram prayer 45 min after sunrise. A Takvim_2026.pdf at the same path was not found."
+     },
+     "official_timetable_url": "https://islamskazajednica.ba/takvim",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+       "source_type": "primary",
+       "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+       "quote": "Tada je položaj Sunca 18˚ ispod istočnog horizonta.",
+       "quote_language": "bs",
+       "quote_gloss_en": "Then [at true dawn, fajr sadiq] the Sun is 18° below the eastern horizon.",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+       "source_type": "primary",
+       "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+       "quote": "Tada je položaj Sunca 16˚ ispod zapadnog horizonta.",
+       "quote_language": "bs",
+       "quote_gloss_en": "Then [at disappearance of the red twilight, Isha] the Sun is 16° below the western horizon.",
+       "supports": {
+        "isha_angle": 16
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+       "source_type": "primary",
+       "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+       "quote": "U trenutku kada sjena predmeta bude iste du- žine tog predmeta, ne računajući njegovu sjenu u zenitu, nastupa vrijeme ikindija-namaza.",
+       "quote_language": "bs",
+       "quote_gloss_en": "When an object's shadow equals the object's length, not counting its shadow at zenith, Asr begins.",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+       "source_type": "primary",
+       "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+       "quote": "U ovom takvimu na vrijeme astro- nomskog zalaska Sunca dodan je temkin od šest minuta (za relativ- nu nadmorsku visinu od 920 m).",
+       "quote_language": "bs",
+       "quote_gloss_en": "In this takvim a temkin of six minutes (for a relative altitude of 920 m) is added to the astronomical sunset time.",
+       "supports": {
+        "offsets_min": {
+         "maghrib": 6
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+       "source_type": "primary",
+       "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+       "quote": "U od- nosu na astronomski proračun izlaska Sunca u takvimu je oduzeto šest minuta (temkina).",
+       "quote_language": "bs",
+       "quote_gloss_en": "Relative to the astronomical sunrise calculation, six minutes (temkin) are subtracted in the takvim.",
+       "supports": {
+        "offsets_min": {
+         "sunrise": -6
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+       "source_type": "primary",
+       "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+       "quote": "te vremena imsaka i jacija namaza sa proračunom Predsjedništva vjerskih poslova Republike Turske (Dijanet).",
+       "quote_language": "bs",
+       "quote_gloss_en": "... and [harmonising] the times of imsak and Isha prayer with the calculation of the Presidency of Religious Affairs of Turkey (Diyanet).",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "high",
+      "reasoning": "The authority's own Takvim states Fajr 18°, Isha 16°, standard Asr and the 6-min sunrise/sunset temkin.",
+      "doubts": [
+       "The same document says imsak and Isha were harmonised with Diyanet, whose Isha is usually 17°; a timetable check should confirm 16° vs 17°.",
+       "Source is the 2025 edition; 2026 edition not found online.",
+       "No high-latitude rule stated (max latitude 45° does not need one)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "BA",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Community of Bosnia and Herzegovina (Rijaset of the Islamic Community, Sarajevo)",
+    "name_original": "Islamska zajednica u Bosni i Hercegovini (Rijaset Islamske zajednice u Sarajevu)",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://islamskazajednica.ba/takvim",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 16,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -6,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 6,
+      "isha": 0
+     },
+     "notes": "Official Takvim 2025 introduction (text fixed by the Council of Muftis): Fajr/Imsak 18°, Isha 16°, Asr at shadow = 1x (excluding zenith shadow), sunset defined for upper limb with 34' refraction plus 6 min temkin (for relative altitude 920 m), sunrise minus 6 min temkin. Zeval (Dhuhr) said to occur 1-2 min after the sun's culmination; no fixed Dhuhr offset stated. Times are computed for Sarajevo (43°52' N, 18°26' E) with longitude/latitude corrections for other places. Same footnote says imsak and Isha times were harmonised with the Turkish Diyanet calculation (Diyanet is commonly cited as Isha 17°), which may conflict with the stated 16°. Bayram prayer 45 min after sunrise. A Takvim_2026.pdf at the same path was not found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://islamskazajednica.ba/takvim/255-o-takvimu",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (official site, 'O Takvimu' page)",
+    "quote": "Od 1997. godine Takvim izdaje isključivo Rijaset Islamske zajednice u Sarajevu, a urednik je Muharem ef. Omerdić za godišta od 1997. do 1999., a potom Muharem ef. Omerdić i Aziz Kadribegović od 2000. godine. Urednik sadašnjeg izdanja Takvima je dr. Mustafa Prljača.",
+    "quote_language": "bs",
+    "quote_gloss_en": "Since 1997 the Takvim (prayer calendar) has been published exclusively by the Rijaset of the Islamic Community in Sarajevo; the editor of the current edition is dr. Mustafa Prljaca.",
+    "supports": {},
+    "retrieved_at": "2026-02-05"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islamskazajednica.ba/index.php/vaktija-datumi/32037-ramazanska-vaktija-2025",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (official site, Ramadan vaktija 2025 page)",
+    "quote": "Vaktija važi za Sarajevo. Za vremenske razlike po gradovima u Bosni i Hercegovini za mjesec mjesec mart kliknite ovdje.",
+    "quote_language": "bs",
+    "quote_gloss_en": "The vaktija (prayer-times table) applies to Sarajevo. For time differences by cities in Bosnia and Herzegovina for the month of March, click here.",
+    "supports": {},
+    "retrieved_at": "2026-02-05"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://islamskazajednica.ba/takvim",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (official site, Takvim section)",
+    "quote": "TAKVIM ISLAMSKE ZAJEDNICE",
+    "quote_language": "bs",
+    "quote_gloss_en": "Calendar (Takvim) of the Islamic Community",
+    "supports": {},
+    "retrieved_at": "2026-02-05"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "Tada je položaj Sunca 18˚ ispod istočnog horizonta.",
+    "quote_language": "bs",
+    "quote_gloss_en": "Then [at true dawn, fajr sadiq] the Sun is 18° below the eastern horizon.",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "Tada je položaj Sunca 16˚ ispod zapadnog horizonta.",
+    "quote_language": "bs",
+    "quote_gloss_en": "Then [at disappearance of the red twilight, Isha] the Sun is 16° below the western horizon.",
+    "supports": {
+     "isha_angle": 16
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "U trenutku kada sjena predmeta bude iste du- žine tog predmeta, ne računajući njegovu sjenu u zenitu, nastupa vrijeme ikindija-namaza.",
+    "quote_language": "bs",
+    "quote_gloss_en": "When an object's shadow equals the object's length, not counting its shadow at zenith, Asr begins.",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "U ovom takvimu na vrijeme astro- nomskog zalaska Sunca dodan je temkin od šest minuta (za relativ- nu nadmorsku visinu od 920 m).",
+    "quote_language": "bs",
+    "quote_gloss_en": "In this takvim a temkin of six minutes (for a relative altitude of 920 m) is added to the astronomical sunset time.",
+    "supports": {
+     "offsets_min": {
+      "maghrib": 6
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "U od- nosu na astronomski proračun izlaska Sunca u takvimu je oduzeto šest minuta (temkina).",
+    "quote_language": "bs",
+    "quote_gloss_en": "Relative to the astronomical sunrise calculation, six minutes (temkin) are subtracted in the takvim.",
+    "supports": {
+     "offsets_min": {
+      "sunrise": -6
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "te vremena imsaka i jacija namaza sa proračunom Predsjedništva vjerskih poslova Republike Turske (Dijanet).",
+    "quote_language": "bs",
+    "quote_gloss_en": "... and [harmonising] the times of imsak and Isha prayer with the calculation of the Presidency of Religious Affairs of Turkey (Diyanet).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "edge_case",
+    "country": "BA",
+    "source_url": "https://islamskazajednica.ba/takvim/255-o-takvimu",
+    "quote": "Možda je značajno napomenuti da su i druge institucije povremeno izdavale svoje takvime kao \"Merhamet\", \"El-Hidaje\", pojedini džemati, medžlisi ili zajednice u dijaspori itd.",
+    "quote_language": "bs",
+    "why": "Confirms other bodies occasionally issued rival takvimes, so the Rijaset's exclusive status since 1997 is what software should rely on, but parallel publishers have historically existed."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "authorities: The authority's own site states in a primary source that the Rijaset of the Islamic Community in Sarajevo has published the Takvim (official prayer calendar) exclusively since 1997, and its vaktija pages provide national timetables with per-city local differences covering all listed cities. | a1: The authority's own Takvim states Fajr 18°, Isha 16°, standard Asr and the 6-min sunrise/sunset temkin.",
+   "doubts": [
+    "The Semerkand vaktija site claimed BiH times come from the official Islamic Community takvim, but the page would not be fetched, so that secondary quote could not be verified and is not cited.",
+    "The exact calculation parameters/offsets of the official takvim were out of scope here and were not verified.",
+    "retrieved_at dates are the date of this research session.",
+    "The same document says imsak and Isha were harmonised with Diyanet, whose Isha is usually 17°; a timetable check should confirm 16° vs 17°.",
+    "Source is the 2025 edition; 2026 edition not found online.",
+    "No high-latitude rule stated (max latitude 45° does not need one)."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 9
+  },
+  "claims": [
+   {
+    "source_url": "https://islamskazajednica.ba/takvim/255-o-takvimu",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/index.php/vaktija-datumi/32037-ramazanska-vaktija-2025",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/takvim",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

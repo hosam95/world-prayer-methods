@@ -1,0 +1,114 @@
+{
+ "city_id": "PT/porto",
+ "city": "Porto",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "PT.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PT/porto",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/porto_2026.pdf",
+    "source_type": "primary",
+    "publisher": "Comunidade Islâmica de Lisboa (CIL)",
+    "quote": "(2) Magrib (Iftar) - calculado com base no horário do ocaso arredondado para Porto e arredores.",
+    "quote_language": "pt",
+    "quote_gloss_en": "(2) Maghrib (Iftar) - calculated from the rounded sunset time for Porto and surroundings.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/porto_2026.pdf",
+    "source_type": "primary",
+    "publisher": "Comunidade Islâmica de Lisboa (CIL)",
+    "quote": "(12º + 3 min) (01:20)",
+    "quote_language": "pt",
+    "quote_gloss_en": "Isha column headers: (12 degrees + 3 min) and (1:20).",
+    "supports": {
+     "isha_angle": 12,
+     "offsets_min": {
+      "isha": 3
+     }
+    },
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "CIL publishes a Porto-specific monthly timetable with the same columns as Lisbon.",
+   "doubts": [
+    "No separate Porto mosque timetable was looked for; Fajr angle and Asr school are not stated in text (country record)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a1",
+  "authority_name": "Lisbon Muslim Community (CIL) and its prayer-timetable service hsalah.info",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": 12,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "isha": 3
+   },
+   "notes": "CIL monthly PDFs (per city, linked from hsalah.info) print two Isha columns headed '(12º + 3 min)' and '(01:20)'; the second appears to be 1h20 after sunset. Maghrib is 'calculated from the rounded sunset time'. Zuhr is printed 5 min after Zawal. Unsourced back-check, orientation only (praycalc, 2026-01-01): Lisbon official 06:20 07:54 12:41z/12:46 15:08 17:29 18:32 18:46 vs computed Fajr18 06:19, sunrise 07:55, noon 12:40, standard Asr 15:08, sunset 17:26, Isha12 18:29 (+3 = 18:32), sunset+80 = 18:46; Braga matches the same pattern (Fajr 18 06:21 = official 06:21, standard Asr 14:56 vs 14:57). So Fajr looks like 18 degrees and Asr standard, but neither is stated in text."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/porto_2026.pdf",
+    "domain": "cdn-website.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/porto_2026.pdf",
+    "domain": "cdn-website.com",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: hsalah.info does not state on the page that it is operated by the CIL; the link is inferred from 'verificados pela CIL' and from the CIL website and PDF referencing it.; authorities: No evidence found of a separate official timetable for Porto (Mesquita Hazrat Bilal appears on the same CIL-verified hsalah.info list).; authorities: Exact retrieved date is approximated from page content)"
+  ]
+ }
+}

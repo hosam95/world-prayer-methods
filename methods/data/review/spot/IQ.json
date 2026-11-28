@@ -1,0 +1,63 @@
+{
+  "iso2": "IQ",
+  "reviewed_by": "claude-subagent",
+  "batch": "s06",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "a1 (Najaf Marja'iyya via A.R.C./nojumi.org) is real but community scope. a2 Dar al-Ifta is listed national, yet its own cited Wikipedia quote says it was abolished in 1976 and religious affairs passed to the Awqaf ministry; h-iftaa.com shows no timetable. Sunni Endowment (c2) and KRG Awqaf (c1) exist only in city files, not in the country authority list. Shia Endowment Office not listed."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "The Fajr-18 and +15 ihtiyat quote (imam-us.org, English) is genuine, but the page calls the +15 an optional precaution while parameters.offsets_min records fajr +15 as a value. The Apple-app quote (Fajr 18 'in this table') comes from a third-party Basra app describing the Najaf table; it is reused for Karbala, Nasiriyah, Mosul etc. The Rudaw Khanaqin quote (two mosques 14 min apart at Maghrib) concerns one town but is reused as sectarian-split usage for other cities. The h-iftaa claims (site title, Shaban moon-sighting) say nothing about prayer times. Arabic imam-us quote and several 'timetable' quotes were rejected (not in page)."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "a1 T3 (secondary only, Fajr only), a2 T4, country T4 follow the README rules. The T4 rests on a2, an authority of weak standing (see authority)."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 16,
+      "note": "Karbala, Basra and Nasiriyah say applies=a1 but also carry new_authority=c2 (Sunni Endowment), so the script judges them city-specific T4 with empty parameters and drops a1's Fajr 18. Al Mushahidah applies a2 although a2 is described as abolished. community_split cities show 'inherits a1 (T3)' but tier T4 (the reason text is misleading). Kirkuk and KRG cities have no parameters."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "wrong_authority",
+      "record": "IQ/a2",
+      "description": "Dar al-Ifta listed as national authority although the cited Wikipedia quote says it was abolished in 1976; no timetable page on its site. It alone sets the country tier to T4 and is applied to Al Mushahidah and Mosul."
+    },
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "IQ/a1 parameters",
+      "description": "offsets_min.fajr=15 is stored as a parameter, but the imam-us.org quote calls it an optional personal ihtiyat; the Apple-app Fajr-18 quote comes from a Basra app, not the Marja'iyya."
+    },
+    {
+      "severity": "medium",
+      "kind": "city_mismatch",
+      "record": "IQ/karbala, IQ/basra, IQ/nasiriyah",
+      "description": "Answer applies a1 yet also names c2 as new_authority; the script treats it as city-specific T4 and loses a1's parameters."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "IQ/*",
+      "description": "Sunni Endowment and KRG Awqaf appear only in city files, not in the country authority list; Rudaw Khanaqin Maghrib quote used outside Khanaqin."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "IQ",
+      "description": "From my recollection (unverified): the Shia Endowment Office also publishes its own timetables; not checked here."
+    }
+  ],
+  "owner_points": [
+    "Which Iraqi body (Najaf Marja'iyya/A.R.C., Sunni Endowment, Shia Endowment, KRG Awqaf) is the reference per city, and is the +15 min Fajr ihtiyat applied or only optional? (imam-us.org/prayer-time-apps)",
+    "Is Dar al-Ifta a valid national authority given the 1976 abolition quoted from ar.wikipedia?",
+    "Isha, Maghrib and Asr for the Najaf table are unsourced (nojumi.org is JS-rendered)."
+  ]
+}

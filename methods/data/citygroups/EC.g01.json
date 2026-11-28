@@ -1,0 +1,55 @@
+{
+ "group_id": "EC.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:16Z"
+ },
+ "city_ids": [
+  "EC/quito",
+  "EC/guayaquil"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "EC/quito",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The Islamic Center of Ecuador (a1) is based in Quito; no published timetable or method was found.",
+     "doubts": [
+      "a1's parameters are unknown; an aggregator listing for Mezquita As-Salam says its times follow the generic city calculation until verified."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "EC/guayaquil",
+    "applies": "community_split",
+    "authority_id": "a2",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The Al Hijra Islamic Center (a2) is based in Guayaquil; no published timetable or method was found.",
+     "doubts": [
+      "a2's parameters are unknown; no primary source found."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

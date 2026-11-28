@@ -1,0 +1,311 @@
+{
+ "iso2": "SK",
+ "country": "Slovakia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "SK",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Foundation in Slovakia",
+      "name_original": "Islamská nadácia na Slovensku",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://www.islamonline.sk/download/10237"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.islamonline.sk/download/10237",
+      "source_type": "primary",
+      "publisher": "Islamská nadácia na Slovensku",
+      "quote": "FASTING AND PRAYER TIMES IN SLOVAKIA",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Slovakia has no state Islamic authority (Islam is not a registered church); the Islamic Foundation in Slovakia publishes Ramadan fasting and prayer timetables for Slovak cities, the only organisational timetable found.",
+     "doubts": [
+      "Only Ramadan timetables (e.g. 1444/2023) were found, no year-round timetable.",
+      "The PDF's role statement is its bilingual title; no other organisation's timetable was seen."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The Ramadan 1444 (2023) PDF lists six times per city (Bratislava, Trnava, Trencin, Nitra, Zilina, B. Bystrica, Presov, Kosice) with no stated method. First Bratislava row: 4:42 5:47 12:03 15:21 18:10 19:15 (first column 65 min before the second, Isha 65 min after Maghrib)."
+     },
+     "official_timetable_url": "https://www.islamonline.sk/download/10237",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.islamonline.sk/download/10237",
+       "source_type": "primary",
+       "publisher": "Islamská nadácia na Slovensku",
+       "quote": "FASTING AND PRAYER TIMES IN SLOVAKIA",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-22"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "A timetable exists but no calculation parameters are stated anywhere found.",
+      "doubts": [
+       "No Fajr/Isha angle, Asr school or high-latitude rule stated.",
+       "Column headings are images; the column meaning (imsak vs Fajr) is inferred from the order only.",
+       "Only Ramadan timetables found."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-23T01:55:16Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "SK/bratislava",
+     "place_name": "Bratislava (RAMADÁN 2023 - 1444 calendar)",
+     "rows": [
+      {
+       "date": "2023-03-29",
+       "fajr": "05:28",
+       "sunrise": "06:34",
+       "dhuhr": "13:01",
+       "asr": "16:26",
+       "maghrib": "19:19",
+       "isha": "20:24"
+      },
+      {
+       "date": "2023-03-30",
+       "fajr": "05:26",
+       "sunrise": "06:32",
+       "dhuhr": "13:01",
+       "asr": "16:27",
+       "maghrib": "19:20",
+       "isha": "20:26"
+      },
+      {
+       "date": "2023-03-31",
+       "fajr": "05:24",
+       "sunrise": "06:30",
+       "dhuhr": "13:01",
+       "asr": "16:28",
+       "maghrib": "19:21",
+       "isha": "20:27"
+      },
+      {
+       "date": "2023-04-01",
+       "fajr": "05:22",
+       "sunrise": "06:28",
+       "dhuhr": "13:00",
+       "asr": "16:28",
+       "maghrib": "19:23",
+       "isha": "20:29"
+      },
+      {
+       "date": "2023-04-02",
+       "fajr": "05:19",
+       "sunrise": "06:26",
+       "dhuhr": "13:00",
+       "asr": "16:29",
+       "maghrib": "19:24",
+       "isha": "20:31"
+      },
+      {
+       "date": "2023-04-04",
+       "fajr": "05:15",
+       "sunrise": "06:22",
+       "dhuhr": "12:59",
+       "asr": "16:30",
+       "maghrib": "19:27",
+       "isha": "20:34"
+      },
+      {
+       "date": "2023-04-06",
+       "fajr": "05:10",
+       "sunrise": "06:18",
+       "dhuhr": "12:59",
+       "asr": "16:32",
+       "maghrib": "19:30",
+       "isha": "20:37"
+      }
+     ],
+     "column_notes": "Header printed reversed as 'IšaMagribAsrZuhrFadžr ŠurúkMesto'; the rows read Fadžr, Šurúk, Zuhr, Asr, Magrib, Iša (ascending). The row with 'Bratislava' appended is used; the 7 following rows are the other cities (Trnava ... Košice).",
+     "notes": "Ramadan 2023 daily calendar, one page per day. Date pairing is inferred from extraction order: each block 'N / Bratislava row / other cities / date' (e.g. Ramadan day 10 block ends with 'Apríl SOBOTA01', day 15 block contains 'Apríl ŠTVRTOK06'), which fits Ramadan 1 = 23 Mar 2023. If the date instead belonged to the following block, every date would be one day earlier. One page misprints '2024 - 1444'."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "SK",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Foundation in Slovakia",
+    "name_original": "Islamská nadácia na Slovensku",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.islamonline.sk/download/10237",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The Ramadan 1444 (2023) PDF lists six times per city (Bratislava, Trnava, Trencin, Nitra, Zilina, B. Bystrica, Presov, Kosice) with no stated method. First Bratislava row: 4:42 5:47 12:03 15:21 18:10 19:15 (first column 65 min before the second, Isha 65 min after Maghrib)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.islamonline.sk/download/10237",
+    "source_type": "primary",
+    "publisher": "Islamská nadácia na Slovensku",
+    "quote": "FASTING AND PRAYER TIMES IN SLOVAKIA",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.islamonline.sk/download/10237",
+    "source_type": "primary",
+    "publisher": "Islamská nadácia na Slovensku",
+    "quote": "FASTING AND PRAYER TIMES IN SLOVAKIA",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Slovakia has no state Islamic authority (Islam is not a registered church); the Islamic Foundation in Slovakia publishes Ramadan fasting and prayer timetables for Slovak cities, the only organisational timetable found. | a1: A timetable exists but no calculation parameters are stated anywhere found.",
+   "doubts": [
+    "Only Ramadan timetables (e.g. 1444/2023) were found, no year-round timetable.",
+    "The PDF's role statement is its bilingual title; no other organisation's timetable was seen.",
+    "No Fajr/Isha angle, Asr school or high-latitude rule stated.",
+    "Column headings are images; the column meaning (imsak vs Fajr) is inferred from the order only.",
+    "Only Ramadan timetables found."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Only Ramadan timetables (e.g. 1444/2023) were found, no year-round timetable.",
+    "authorities: The PDF's role statement is its bilingual title; no other organisation's timetable was seen."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:23Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 2
+  },
+  "claims": [
+   {
+    "source_url": "https://www.islamonline.sk/download/10237",
+    "domain": "islamonline.sk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islamonline.sk/download/10237",
+    "domain": "islamonline.sk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Only Ramadan timetables (e.g. 1444/2023) were found, no year-round timetable.; authorities: The PDF's role statement is its bilingual title; no other organisation's timetable was seen.)"
+  ]
+ }
+}

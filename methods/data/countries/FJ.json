@@ -1,0 +1,196 @@
+{
+ "iso2": "FJ",
+ "country": "Fiji",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "FJ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Fiji Muslim League",
+      "name_original": null,
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.fbcnews.com.fj/news/muslims-to-begin-ramadan-observance-from-tomorrow/",
+      "source_type": "secondary",
+      "publisher": "FBC News",
+      "quote": "The Muslim community in the country will begin their month-long observance of Ramadan tomorrow, following the announcement by the Fiji Muslim League.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Fiji has no state religious authority; the Fiji Muslim League is the main national Muslim body and announces Ramadan, but no League prayer timetable or website was found online.",
+     "doubts": [
+      "The League's role in prayer times (vs. moon sighting) is not shown by any source.",
+      "Other Muslim bodies in Fiji (e.g. Ahmadiyya) were not researched.",
+      "AlAdhan's Kemenag default and the MWL used by calculator sites are not evidence."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No Fiji Muslim League publication stating calculation parameters or a timetable was found; only third-party calculators (MWL 18/17 default) list Suva times.",
+      "doubts": [
+       "Fajr, Isha, Asr school and offsets unknown.",
+       "Calculator sites' MWL default is not evidence of League practice."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "FJ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Fiji Muslim League",
+    "name_original": null,
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.fbcnews.com.fj/news/muslims-to-begin-ramadan-observance-from-tomorrow/",
+    "source_type": "secondary",
+    "publisher": "FBC News",
+    "quote": "The Muslim community in the country will begin their month-long observance of Ramadan tomorrow, following the announcement by the Fiji Muslim League.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Fiji has no state religious authority; the Fiji Muslim League is the main national Muslim body and announces Ramadan, but no League prayer timetable or website was found online. | a1: No Fiji Muslim League publication stating calculation parameters or a timetable was found; only third-party calculators (MWL 18/17 default) list Suva times.",
+   "doubts": [
+    "The League's role in prayer times (vs. moon sighting) is not shown by any source.",
+    "Other Muslim bodies in Fiji (e.g. Ahmadiyya) were not researched.",
+    "AlAdhan's Kemenag default and the MWL used by calculator sites are not evidence.",
+    "Fajr, Isha, Asr school and offsets unknown.",
+    "Calculator sites' MWL default is not evidence of League practice."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: The League's role in prayer times (vs. moon sighting) is not shown by any source.",
+    "authorities: Other Muslim bodies in Fiji (e.g. Ahmadiyya) were not researched.",
+    "authorities: AlAdhan's Kemenag default and the MWL used by calculator sites are not evidence."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://www.fbcnews.com.fj/news/muslims-to-begin-ramadan-observance-from-tomorrow/",
+    "domain": "fbcnews.com.fj",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The League's role in prayer times (vs. moon sighting) is not shown by any source.; authorities: Other Muslim bodies in Fiji (e.g. Ahmadiyya) were not researched.; authorities: AlAdhan's Kemenag default and the MWL used by calculator sites are not evidence.)"
+  ]
+ }
+}

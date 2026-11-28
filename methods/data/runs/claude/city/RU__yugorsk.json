@@ -1,0 +1,24 @@
+{
+ "city_id": "RU/yugorsk",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": ["high_latitude"],
+ "claims": [
+  {"authority_id": "a1", "about": "timetable", "source_url": "https://dumrf.ru/", "source_type": "primary", "publisher": "DUM RF (dumrf.ru home page)",
+   "quote": "Время намазов на сегодня", "quote_language": "ru",
+   "quote_gloss_en": "Prayer times for today (DUM RF home page; shows a daily line for Moscow only, no Yugorsk table).", "supports": {}, "retrieved_at": "2026-11-23"}
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No regional (KhMAO-Yugra) muftiate timetable or high-latitude rule for Yugorsk was found, and Yugorsk is not in TsDUM's (a3) city list; the national DUM RF (a1) is assumed by default.",
+  "doubts": [
+   "No primary source gives Yugorsk prayer times or a rule for summer nights when twilight does not end (61.3 N: twilight persists for months).",
+   "The KhMAO-Yugra regional muftiate was not found online with a timetable; search results were only third-party calculators (urdupoint, pray.zone) that disagree.",
+   "TsDUM's nearest table (Salekhard, URL path 'Surgut') uses an unstated substitute in the polar summer; it is not stated to cover Yugorsk."
+  ],
+  "contested": false
+ }
+}

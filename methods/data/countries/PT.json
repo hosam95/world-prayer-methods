@@ -1,0 +1,398 @@
+{
+ "iso2": "PT",
+ "country": "Portugal",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 333,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "PT",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Lisbon Muslim Community (CIL) and its prayer-timetable service hsalah.info",
+      "name_original": "Comunidade Islâmica de Lisboa (CIL)",
+      "type": "community_org",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.hsalah.info/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.comunidadeislamica.pt/",
+      "source_type": "primary",
+      "publisher": "CIL - Comunidade Islâmica de Lisboa",
+      "quote": "A Comunidade Islâmica de Lisboa (CIL) é uma das principais instituições representativas dos muçulmanos em Portugal, desempenhando um papel fundamental na promoção do diálogo inter-religioso, da integração social e da preservação da identidade cultural islâmica no país.",
+      "quote_language": "pt",
+      "quote_gloss_en": "The Lisbon Muslim Community (CIL) is one of the main representative institutions of Muslims in Portugal, playing a fundamental role in promoting inter-religious dialogue, social integration and the preservation of Islamic cultural identity in the country.",
+      "supports": {},
+      "retrieved_at": "2026-10-01"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.hsalah.info/",
+      "source_type": "primary",
+      "publisher": "CIL - Comunidade Islâmica de Lisboa (via hsalah.info, linked from comunidadeislamica.pt)",
+      "quote": "Horários calculados com base em dados astronómicos e verificados pela CIL - Comunidade Islâmica de Lisboa.",
+      "quote_language": "pt",
+      "quote_gloss_en": "Timetables calculated on the basis of astronomical data and verified by the CIL - Lisbon Muslim Community.",
+      "supports": {},
+      "retrieved_at": "2026-10-01"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.comunidadeislamica.pt/",
+      "source_type": "primary",
+      "publisher": "CIL - Comunidade Islâmica de Lisboa",
+      "quote": "Tenha acesso aos horários das orações, clique no botão a baixo para consultar.",
+      "quote_language": "pt",
+      "quote_gloss_en": "You have access to the prayer times, click the button below to consult them (monthly PDF, with hsalah.info linked for other mosques).",
+      "supports": {},
+      "retrieved_at": "2026-10-01"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "PT",
+      "source_url": "https://www.mosquee-proche.com/mosquee/mesquita-central-de-lisboa-lisboa/2084/",
+      "quote": "Tenha o horário das Orações sempre à mão. Consulte www.hsalah.info ou faça o download da aplicação \"Masjid Timetable\" no seu telemóvel Android ou iPhone / iPad.",
+      "quote_language": "pt",
+      "why": "Secondary confirmation that hsalah.info is the practical source for the Mesquita Central de Lisboa's official monthly prayer times."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No state religious authority exists for Portugal's Muslim minority; the CIL (Comunidade Islâmica de Lisboa) is the main nationally representative community institution, and its own site plus the CIL-verified nationwide timetable site hsalah.info cover both Lisbon and Porto. No competing national timetable publisher was found, but ownership of hsalah.info is only evidenced by CIL cross-references, not by an explicit statement on the site.",
+     "doubts": [
+      "hsalah.info does not state on the page that it is operated by the CIL; the link is inferred from 'verificados pela CIL' and from the CIL website and PDF referencing it.",
+      "No evidence found of a separate official timetable for Porto (Mesquita Hazrat Bilal appears on the same CIL-verified hsalah.info list).",
+      "Exact retrieved date is approximated from page content showing Outubro 2026 / Jumada al-Ula 1448."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": 12,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": {
+       "isha": 3
+      },
+      "notes": "CIL monthly PDFs (per city, linked from hsalah.info) print two Isha columns headed '(12º + 3 min)' and '(01:20)'; the second appears to be 1h20 after sunset. Maghrib is 'calculated from the rounded sunset time'. Zuhr is printed 5 min after Zawal. Unsourced back-check, orientation only (praycalc, 2026-01-01): Lisbon official 06:20 07:54 12:41z/12:46 15:08 17:29 18:32 18:46 vs computed Fajr18 06:19, sunrise 07:55, noon 12:40, standard Asr 15:08, sunset 17:26, Isha12 18:29 (+3 = 18:32), sunset+80 = 18:46; Braga matches the same pattern (Fajr 18 06:21 = official 06:21, standard Asr 14:56 vs 14:57). So Fajr looks like 18 degrees and Asr standard, but neither is stated in text."
+     },
+     "official_timetable_url": "https://www.hsalah.info/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/lisboa_2026.pdf",
+       "source_type": "primary",
+       "publisher": "Comunidade Islâmica de Lisboa (CIL) / Mesquita Central de Lisboa",
+       "quote": "(12º + 3 min) (01:20)",
+       "quote_language": "pt",
+       "quote_gloss_en": "Isha column headers: (12 degrees + 3 min) and (1:20).",
+       "supports": {
+        "isha_angle": 12,
+        "offsets_min": {
+         "isha": 3
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/lisboa_2026.pdf",
+       "source_type": "primary",
+       "publisher": "Comunidade Islâmica de Lisboa (CIL) / Mesquita Central de Lisboa",
+       "quote": "(2) Magrib (Iftar) - calculado com base no horário do ocaso arredondado para Lisboa e arredores.",
+       "quote_language": "pt",
+       "quote_gloss_en": "(2) Maghrib (Iftar) - calculated from the rounded sunset time for Lisbon and surroundings.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/braga_2026.pdf",
+       "source_type": "primary",
+       "publisher": "Comunidade Islâmica de Lisboa (CIL)",
+       "quote": "(2) Magrib (Iftar) - calculado com base no horário do ocaso arredondado para Braga e arredores.",
+       "quote_language": "pt",
+       "quote_gloss_en": "(2) Maghrib (Iftar) - calculated from the rounded sunset time for Braga and surroundings.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "CIL's own per-city PDFs state Isha as 12 degrees + 3 min (with an alternative 1:20 column) and Maghrib from rounded sunset; Fajr angle and Asr school are not stated, only consistent with 18 / standard by back-check.",
+      "doubts": [
+       "Fajr angle not stated in any CIL text (back-check fits 18).",
+       "Asr school not stated (back-check fits standard).",
+       "Which of the two Isha columns is the primary Isha is not stated; the 01:20 column looks like sunset + 80 min.",
+       "Maghrib appears about 3 min after astronomical sunset (rounded sunset), but no minute value is stated."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "PT",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Lisbon Muslim Community (CIL) and its prayer-timetable service hsalah.info",
+    "name_original": "Comunidade Islâmica de Lisboa (CIL)",
+    "type": "community_org",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.hsalah.info/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": 12,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "isha": 3
+     },
+     "notes": "CIL monthly PDFs (per city, linked from hsalah.info) print two Isha columns headed '(12º + 3 min)' and '(01:20)'; the second appears to be 1h20 after sunset. Maghrib is 'calculated from the rounded sunset time'. Zuhr is printed 5 min after Zawal. Unsourced back-check, orientation only (praycalc, 2026-01-01): Lisbon official 06:20 07:54 12:41z/12:46 15:08 17:29 18:32 18:46 vs computed Fajr18 06:19, sunrise 07:55, noon 12:40, standard Asr 15:08, sunset 17:26, Isha12 18:29 (+3 = 18:32), sunset+80 = 18:46; Braga matches the same pattern (Fajr 18 06:21 = official 06:21, standard Asr 14:56 vs 14:57). So Fajr looks like 18 degrees and Asr standard, but neither is stated in text."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.comunidadeislamica.pt/",
+    "source_type": "primary",
+    "publisher": "CIL - Comunidade Islâmica de Lisboa",
+    "quote": "A Comunidade Islâmica de Lisboa (CIL) é uma das principais instituições representativas dos muçulmanos em Portugal, desempenhando um papel fundamental na promoção do diálogo inter-religioso, da integração social e da preservação da identidade cultural islâmica no país.",
+    "quote_language": "pt",
+    "quote_gloss_en": "The Lisbon Muslim Community (CIL) is one of the main representative institutions of Muslims in Portugal, playing a fundamental role in promoting inter-religious dialogue, social integration and the preservation of Islamic cultural identity in the country.",
+    "supports": {},
+    "retrieved_at": "2026-10-01"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.hsalah.info/",
+    "source_type": "primary",
+    "publisher": "CIL - Comunidade Islâmica de Lisboa (via hsalah.info, linked from comunidadeislamica.pt)",
+    "quote": "Horários calculados com base em dados astronómicos e verificados pela CIL - Comunidade Islâmica de Lisboa.",
+    "quote_language": "pt",
+    "quote_gloss_en": "Timetables calculated on the basis of astronomical data and verified by the CIL - Lisbon Muslim Community.",
+    "supports": {},
+    "retrieved_at": "2026-10-01"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.comunidadeislamica.pt/",
+    "source_type": "primary",
+    "publisher": "CIL - Comunidade Islâmica de Lisboa",
+    "quote": "Tenha acesso aos horários das orações, clique no botão a baixo para consultar.",
+    "quote_language": "pt",
+    "quote_gloss_en": "You have access to the prayer times, click the button below to consult them (monthly PDF, with hsalah.info linked for other mosques).",
+    "supports": {},
+    "retrieved_at": "2026-10-01"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/lisboa_2026.pdf",
+    "source_type": "primary",
+    "publisher": "Comunidade Islâmica de Lisboa (CIL) / Mesquita Central de Lisboa",
+    "quote": "(12º + 3 min) (01:20)",
+    "quote_language": "pt",
+    "quote_gloss_en": "Isha column headers: (12 degrees + 3 min) and (1:20).",
+    "supports": {
+     "isha_angle": 12,
+     "offsets_min": {
+      "isha": 3
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/lisboa_2026.pdf",
+    "source_type": "primary",
+    "publisher": "Comunidade Islâmica de Lisboa (CIL) / Mesquita Central de Lisboa",
+    "quote": "(2) Magrib (Iftar) - calculado com base no horário do ocaso arredondado para Lisboa e arredores.",
+    "quote_language": "pt",
+    "quote_gloss_en": "(2) Maghrib (Iftar) - calculated from the rounded sunset time for Lisbon and surroundings.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/braga_2026.pdf",
+    "source_type": "primary",
+    "publisher": "Comunidade Islâmica de Lisboa (CIL)",
+    "quote": "(2) Magrib (Iftar) - calculado com base no horário do ocaso arredondado para Braga e arredores.",
+    "quote_language": "pt",
+    "quote_gloss_en": "(2) Maghrib (Iftar) - calculated from the rounded sunset time for Braga and surroundings.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "PT",
+    "source_url": "https://www.mosquee-proche.com/mosquee/mesquita-central-de-lisboa-lisboa/2084/",
+    "quote": "Tenha o horário das Orações sempre à mão. Consulte www.hsalah.info ou faça o download da aplicação \"Masjid Timetable\" no seu telemóvel Android ou iPhone / iPad.",
+    "quote_language": "pt",
+    "why": "Secondary confirmation that hsalah.info is the practical source for the Mesquita Central de Lisboa's official monthly prayer times."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: No state religious authority exists for Portugal's Muslim minority; the CIL (Comunidade Islâmica de Lisboa) is the main nationally representative community institution, and its own site plus the CIL-verified nationwide timetable site hsalah.info cover both Lisbon and Porto. No competing national timetable publisher was found, but ownership of hsalah.info is only evidenced by CIL cross-references, not by an explicit statement on the site. | a1: CIL's own per-city PDFs state Isha as 12 degrees + 3 min (with an alternative 1:20 column) and Maghrib from rounded sunset; Fajr angle and Asr school are not stated, only consistent with 18 / standard by back-check.",
+   "doubts": [
+    "hsalah.info does not state on the page that it is operated by the CIL; the link is inferred from 'verificados pela CIL' and from the CIL website and PDF referencing it.",
+    "No evidence found of a separate official timetable for Porto (Mesquita Hazrat Bilal appears on the same CIL-verified hsalah.info list).",
+    "Exact retrieved date is approximated from page content showing Outubro 2026 / Jumada al-Ula 1448.",
+    "Fajr angle not stated in any CIL text (back-check fits 18).",
+    "Asr school not stated (back-check fits standard).",
+    "Which of the two Isha columns is the primary Isha is not stated; the 01:20 column looks like sunset + 80 min.",
+    "Maghrib appears about 3 min after astronomical sunset (rounded sunset), but no minute value is stated."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: hsalah.info does not state on the page that it is operated by the CIL; the link is inferred from 'verificados pela CIL' and from the CIL website and PDF referencing it.",
+    "authorities: No evidence found of a separate official timetable for Porto (Mesquita Hazrat Bilal appears on the same CIL-verified hsalah.info list).",
+    "authorities: Exact retrieved date is approximated from page content showing Outubro 2026 / Jumada al-Ula 1448."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "only one domain states ['isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://www.comunidadeislamica.pt/",
+    "domain": "comunidadeislamica.pt",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hsalah.info/",
+    "domain": "hsalah.info",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.comunidadeislamica.pt/",
+    "domain": "comunidadeislamica.pt",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/lisboa_2026.pdf",
+    "domain": "cdn-website.com",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/lisboa_2026.pdf",
+    "domain": "cdn-website.com",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/braga_2026.pdf",
+    "domain": "cdn-website.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: hsalah.info does not state on the page that it is operated by the CIL; the link is inferred from 'verificados pela CIL' and from the CIL website and PDF referencing it.; authorities: No evidence found of a separate official timetable for Porto (Mesquita Hazrat Bilal appears on the same CIL-verified hsalah.info list).; authorities: Exact retrieved date is approximated from page content)"
+  ]
+ }
+}

@@ -1,0 +1,67 @@
+{
+ "city_id": "TD/am-timan",
+ "city": "Am Timan",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:47Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TD/am-timan",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "TD",
+    "source_url": "https://tchadinfos.com/2026/02/17/تشاد-تعلن-رسميا-ثبوت-هلال-رمضان-المبار/",
+    "quote": "أعلن رئيس المجلس الوطني للشؤون الإسلامية بجمهورية تشاد فضيلة الشيخ الدكتور عبدالدائم عبدالله عثمان عبر التلفزيون الوطني ثبوت هلال شهر رمضان المبارك لهذا العام",
+    "quote_language": "ar",
+    "why": "Names Chad's national Islamic body (المجلس الوطني/الأعلى للشؤون الإسلامية, president Sheikh Dr Abdeldaim Abdallah Ousman) as the authority announcing Ramadan; it is the most likely candidate authority for prayer times, but no timetable or method from it was found."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No country authority was found for Chad and no regional or city timetable either; the national Islamic council announces Ramadan but no published prayer-time method or timetable from it was found.",
+   "doubts": [
+    "No official Chadian prayer timetable (national or for this city) located in Arabic or French searches; only aggregators (IslamicFinder, UrduPoint, etc.) with differing methods.",
+    "Nothing city-specific was found for Am Timan (Salamat).",
+    "Council naming differs between sources (Conseil Supérieur / المجلس الأعلى vs المجلس الوطني للشؤون الإسلامية); presidency also differs between 2024 and 2026 reports."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:43Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (authorities: No primary source for any Chad authority publishing prayer times was found; the country's religion ministry (Ministère des Affaires Religieuses) was not located or could not be verified as a timetable publisher.; authorities: A lemuslimpost.com snippet claims the World Muslim League method is 'référence officielle islamique en Tchad', but the sentence could not be verified verbatim on)"
+  ]
+ }
+}

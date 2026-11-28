@@ -1,0 +1,37 @@
+{
+ "iso2": "IL",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "No authorities at country level; reasonable since no single body exists. Jerusalem gets Jordan's Awqaf ministry as a city authority; real, but its authority over the times is an assumption (the Palestinian Ministry of Awqaf is named as a rival)."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "Only Jerusalem has claims. The primary claim is the single word 'al-Quds' from a city drop-down on awqaf.gov.jo/ar/Pages/PrayerTime (it passes the substring check and the page does list Jerusalem, but the word alone shows only that the city is selectable). The two Wikipedia quotes are about the Jerusalem Islamic Waqf managing al-Aqsa and being appointed by Jordan; they do not state that it follows Jordan's timetable."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no country authority; Jerusalem c1 has no parameters; Tel Aviv no authority)."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 2,
+   "note": "Jerusalem is flagged disputed_territory/regional_authority and Tel Aviv 'unknown'. Jerusalem coordinates (31.78N) lie in the disputed area; the answer treats the whole city as under the Jordanian-Waqf timetable, which would not obviously apply to West Jerusalem."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "IL/jerusalem c1",
+   "description": "Jordan's Awqaf ministry is chosen from a one-word selector entry and Wikipedia statements about al-Aqsa; no quote says the Jerusalem table is its own for the city or that West Jerusalem follows it."
+  }
+ ],
+ "owner_points": [
+  "Which body (Jordanian Awqaf/Jerusalem Waqf, Palestinian Awqaf, or none) governs Jerusalem and Tel Aviv-Jaffa? Source: data/cities/IL/jerusalem.json (awqaf.gov.jo selector). Disputed-territory decision."
+ ]
+}

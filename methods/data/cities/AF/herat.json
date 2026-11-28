@@ -1,0 +1,139 @@
+{
+ "city_id": "AF/herat",
+ "city": "Herat",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AF/herat",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Herat-specific authority or timetable found; the national ministry (a1) is assumed to apply to the Sunni majority. Herat has a Shia (Ja'fari) minority for whom app sites list the Qum/Tehran method (Fajr 16, Isha 14), as at country level.",
+   "doubts": [
+    "No primary Herat timetable (provincial Hajj and Awqaf directorate) found online.",
+    "Shia community authority for Herat not identified; only app sites (urdupoint shia pages) list Ja'fari times.",
+    "AlAdhan default for Herat is the Tehran method, which matches the Shia minority, not the national a1 parameters."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "Prayer times are commonly calculated using the University of Islamic Sciences, Karachi method (Fajr/Isha 18°/18°).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 18
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://islamicprayerstimes.com/world/afghanistan/1140026/herat",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "recalculated daily from the city's exact coordinates using the University of Islamic Sciences, Karachi method.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "There is a significant Shia minority of around 10–15%, mostly among the Hazara population, who follow the Twelver tradition.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Guidance, Hajj and Religious Affairs (Islamic Emirate of Afghanistan)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 18,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "hanafi",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No methodology statement is published on mohia.gov.af; the official timetable is a 1-page scanned PDF with no text layer, so no primary quote of the angles could be obtained. Secondary sources (afghanistan.af, PrayTimes) agree on University of Islamic Sciences, Karachi method for Afghanistan: Fajr 18 deg, Isha 18 deg, Maghrib at sunset, Asr shadow 2x (Hanafi, described as مستحب/mustahab). A Shia portal also lists the Tehran method (Fajr 16, Isha 14) for Ja'fari communities in Afghanistan. No fixed minute offsets, ihtiyat or high-latitude rule found (max city latitude 36.7 deg, so high-latitude handling is likely irrelevant in practice)."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle', 'isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/afghanistan/1140026/herat",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ]
+ }
+}

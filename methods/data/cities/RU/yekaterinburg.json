@@ -1,0 +1,193 @@
+{
+ "city_id": "RU/yekaterinburg",
+ "city": "Yekaterinburg",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/yekaterinburg",
+  "applies": "regional",
+  "authority_id": "a3",
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "high_latitude",
+   "regional_authority",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/ekb/Ekb2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia",
+    "quote": "Киров 2026 Екатеринбург 2026 Ижевск 2026",
+    "quote_language": "ru",
+    "quote_gloss_en": "TsDUM 2026 timetable list including Yekaterinburg (this page is the Yekaterinburg table).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/ekb/Ekb2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia",
+    "quote": "21 Вс. 2:09 4:02 13:01 18:53 21:57 23:39",
+    "quote_language": "ru",
+    "quote_gloss_en": "21 June 2026 (Sunday): Fajr 2:09, sunrise 4:02, Zuhr 13:01, Asr 18:53, Maghrib 21:57, Isha 23:39.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/ekb/Ekb2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia",
+    "quote": "1 Чт. 7:07 9:33 13:03 14:42 16:30 18:48",
+    "quote_language": "ru",
+    "quote_gloss_en": "1 January 2026 (Thursday): Fajr 7:07, sunrise 9:33, Zuhr 13:03, Asr 14:42, Maghrib 16:30, Isha 18:48.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://www.eanews.ru/ekaterinburg/20190821095524/sobornaya-mechet-eto-ne-srochno-zayavlenie-lidera-duhovnogo-upravleniya-musulman-sverdlovskoy-oblasti",
+    "source_type": "secondary",
+    "publisher": "Ekaterinburg News (EAN)",
+    "quote": "Руководитель регионального Духовного управления мусульман Свердловской области в составе ЦДУМ России",
+    "quote_language": "ru",
+    "quote_gloss_en": "Head of the regional Spiritual Administration of Muslims of Sverdlovsk Region, part of TsDUM of Russia.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [
+   {
+    "category": "edge_case",
+    "country": "RU",
+    "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+    "quote": "21 Вс. 2:11 4:45 12:37 18:00 20:26 22:46",
+    "quote_language": "ru",
+    "why": "TsDUM's Salekhard 2026 table (66.5 N, polar day in June) shows a 'sunrise' 4:45 and 'Maghrib' 20:26 on 21 June, so it uses some unstated substitute rule for the polar summer, and its June rows jump (1 June sunrise 1:24, Maghrib 23:42)."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Yekaterinburg's regional muftiate (DUM of Sverdlovsk Region) belongs to TsDUM (a3), and TsDUM publishes its own 2026 Yekaterinburg timetable; no DUM RF (a1) table for the city was found.",
+   "doubts": [
+    "TsDUM states no parameters or high-latitude rule. My own solar computation (not a quote): 1 Jan Fajr ~18.3 deg and Isha ~17.3 deg; 21 June Fajr ~8.4 deg and Isha ~8.0 deg below the horizon (twilight never ends; midnight depression ~9.7 deg), Isha 102 min after Maghrib and Fajr 113 min before sunrise, so a summer substitute rule is applied but not named. Asr 18:53 on 21 June looks Hanafi.",
+    "A second body, CRO 'DUM of Sverdlovsk Region' (Ural Mukhtasibat), is active in the city; its affiliation and any timetable it publishes were not found, so which table local mosques follow is not confirmed.",
+    "Affiliation of the regional DUM to TsDUM comes from a 2019 news article (secondary)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia",
+   "quote": "Киров 2026 Екатеринбург 2026 Ижевск 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "TsDUM timetables for 2026: Kirov, Yekaterinburg, Izhevsk.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a3",
+  "authority_name": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a3 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 56.8 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://cdum.ru/time-namaz/ekb/Ekb2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/ekb/Ekb2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/ekb/Ekb2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.eanews.ru/ekaterinburg/20190821095524/sobornaya-mechet-eto-ne-srochno-zayavlenie-lidera-duhovnogo-upravleniya-musulman-sverdlovskoy-oblasti",
+    "domain": "eanews.ru",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 56.8 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

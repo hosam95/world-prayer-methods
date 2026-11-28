@@ -1,0 +1,94 @@
+{
+ "city_id": "RU/syktyvkar",
+ "city": "Syktyvkar",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/syktyvkar",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://dumrf.ru/",
+    "source_type": "primary",
+    "publisher": "DUM RF (dumrf.ru home page)",
+    "quote": "Время намазов на сегодня",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times for today (DUM RF's home page shows one daily line, for Moscow only; no method or high-latitude rule is stated).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional muftiate timetable or high-latitude rule was found for this city; the national DUM RF (a1) is assumed by default.",
+   "doubts": [
+    "DUM RF (a1) publishes no calculation method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+    "No regional muftiate timetable or local mosque rule for this city was found (searches returned only aggregators such as IslamicFinder, urdupoint, gtaf, which disagree with each other).",
+    "High latitude: no authority rule found for summer nights when twilight does not end (DUM RT's regional rule, Isha = sunset + 1 h 30 min and sahur end = sunrise - 2 h, applies to Tatarstan only).",
+    "No Komi Republic muftiate timetable found online."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 61.7 >= 48.5 and the authority states no high-latitude rule"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 61.7 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

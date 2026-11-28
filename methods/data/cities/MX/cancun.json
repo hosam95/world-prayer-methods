@@ -1,0 +1,59 @@
+{
+ "city_id": "MX/cancun",
+ "city": "Cancún",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MX/cancun",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "timezone_differs"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Mexico has no national prayer-time authority, and no published timetable or method from Cancun's local Muslim body was found. The flag is only the time zone: Quintana Roo keeps UTC-5 all year (IANA America/Cancun), unlike central Mexico; this changes clock time, not the calculation method, and is handled by using the IANA zone.",
+   "doubts": [
+    "Search results (a travel guide, not verified) name an Islamic Association of Quintana Roo (IAQR) running Masjid Al-Rahim in Cancun plus mosques in Playa del Carmen and Tulum; no website or timetable of it was found, so its method is unknown.",
+    "A mosque directory page (prayer-times.app2mob.com) lists Masjid Al-Rahim Cancun with 'Calculation method Muslim World League' but says timings stay linked to the city page until verified, so it is a site default, not the mosque's choice.",
+    "AlAdhan's ISNA default for Mexico is not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "city_id": "MA/oujda",
+ "city": "Oujda",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\citygroup",
+  "attempts": 1,
+  "secs": 245,
+  "split_at_utc": "2026-10-13T08:33:56Z"
+ },
+ "group": "MA.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MA/oujda",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+    "source_type": "secondary",
+    "publisher": "e-services.ma",
+    "quote": "Le Ministère des Habous et des Affaires islamiques indique toutefois que les horaires rituels sont établis pour chaque localité du Royaume. En cas d’écart de quelques minutes, la publication officielle locale doit être privilégiée.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The Ministry of Habous and Islamic Affairs nonetheless states that the ritual times are established for each locality of the Kingdom. In case of a difference of a few minutes, the official local publication should be preferred.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Oujda appears on commercial city-timetable sites referencing the national Habous ministry and AlAdhan method Morocco (21); no independent authority found.",
+   "doubts": [
+    "No primary Habous document with explicit angles found for Oujda; the national 19°/17° vs 18°/18° conflict from a1 carries over unverified."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Habous and Islamic Affairs (Morocco)",
+  "parameters": {
+   "fajr_angle": 19,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary ministry document stating the angles was found; the habous.gov.ma timetable pages contain no methodology text. Fajr 19 / Isha 17 per Aladhan/AlAdhan method 21 ('Morocco') and calendriermaroc.com; aw9atsalat.com conflicts (18°/18°). AlAdhan method 21 has no Maghrib offset, but the ITL table hints (unsourced) at +5 min on Dhuhr/Maghrib — unverified. Asr: Morocco is Maliki; secondary source states the 1x (standard) shadow rule. No high-latitude rule or Ramadan-specific rule verified (max latitude ~36°N is far below high-latitude thresholds)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+    "domain": "e-services.ma",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: No primary source from habous.gov.ma or the official gazette documents the calculation angles; a1: Fajr angle disputed among secondary sources: 19° (Aladhan, calendriermaroc) vs 18° (aw9atsalat); Isha 17° vs 18°; a1: Maghrib offset unverified: ITL hints at +5 min after sunset, but no retrieved source states it; a1: No evidence found on high-latitude rule or fixed precaution offsets (ihtiyat/ta)"
+  ]
+ }
+}

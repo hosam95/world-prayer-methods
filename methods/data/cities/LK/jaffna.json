@@ -1,0 +1,127 @@
+{
+ "city_id": "LK/jaffna",
+ "city": "Jaffna",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "group": "LK.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LK/jaffna",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/02.-Jaffna-11.pdf",
+    "source_type": "primary",
+    "publisher": "All Ceylon Jamiyyathul Ulama",
+    "quote": "JAFFNA DISTRICT, NALLUR - SRI LANKA",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/01.-Colombo-11.pdf",
+    "source_type": "primary",
+    "publisher": "All Ceylon Jamiyyathul Ulama",
+    "quote": "This prayer time schedule has been prepared based on the calculations used by the late Al-‘Alim M.I. Abdus Samad Makdoomi (Rahmatullahi Alayhi), the former president of the All Ceylon Jamiyyathul Ulama and the founder of the Hassaniyya Arabic College.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/01.-Colombo-11.pdf",
+    "source_type": "primary",
+    "publisher": "All Ceylon Jamiyyathul Ulama",
+    "quote": "DATE FAJR SUNRISE LUHR ASR-SHAFIE ASR-HANAFI MAGRIB ISHA",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "ACJU's national zone tables cover this city in Zone 02 (Jaffna District, Nallur); same Makdoomi calculation as every zone, only the zone's coordinates differ.",
+   "doubts": [
+    "ACJU tables publish times, not Fajr/Isha angles; parameters must be back-calculated or asked from ACJU.",
+    "Tables print both ASR-SHAFIE and ASR-HANAFI columns; which Asr a given mosque follows depends on its madhhab (owner decision)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": "a1",
+  "authority_name": "All Ceylon Jamiyyathul Ulama (ACJU)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "ACJU publishes zone tables (13 district zones), not angles. The tables state they follow the calculations of the late M.I. Abdus Samad Makdoomi. Each table adds a height correction for apartments (Fajr/Sunrise -1 or -2 min, Maghrib/Isha +1 or +2 min by storey) and asks that Sahr end 2 minutes before Fajr. Unsourced back-calculation (Colombo, 13 Oct 2026 table: Fajr 4:40, Isha 7:07, Asr 3:17) gives roughly Fajr ~19.9 deg, Isha ~18.2 deg, standard (shadow 1x) Asr; this is NOT evidence."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/02.-Jaffna-11.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/01.-Colombo-11.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/01.-Colombo-11.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "iso2": "CY",
+ "reviewed_by": "claude-subagent",
+ "batch": "s18",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "TRNC Directorate of Religious Affairs is a real body but covers the north (recognised by Turkey only); no southern body found. Wikipedia (verified in cached text) says it also serves the 'Republic of Cyprus' and falls under Turkey's Diyanet."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 3,
+   "note": "Timetable claim 'Aylik namaz vakitleri listesi' is on the page and 7 rows verified; Wikipedia scope quote is in the cached text. City Omeriye claims are weak context, glossed as such."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no stated parameters; no T1 since the timetable place was recorded as 'not printed'."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Nicosia disputed-territory flag is real. Qwen city confidence medium vs country low."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "timetables/CY.a1.json",
+   "description": "Comparison says place 'not printed' so no T1 or fit ran, but the page header shows Lefkosa next to the date and the city claim says the header names Lefkosa. A fit for Lefkosa could be run."
+  }
+ ],
+ "owner_points": [
+  "Cyprus: the Directorate's table is a Lefkosa table with no stated method; own back-calculation Fajr ~17.6, Isha ~17.5 (not evidence). Decide whether Diyanet (Turkey) parameters apply, and what the south uses."
+ ]
+}

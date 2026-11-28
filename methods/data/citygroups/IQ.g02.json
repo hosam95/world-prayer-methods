@@ -1,0 +1,433 @@
+{
+ "group_id": "IQ.g02",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "city_ids": [
+  "IQ/baghdad-baghdad",
+  "IQ/karbala",
+  "IQ/al-hillah",
+  "IQ/al-najaf",
+  "IQ/ad-diwaniyah",
+  "IQ/amarah",
+  "IQ/nasiriyah",
+  "IQ/basra"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "IQ/baghdad-baghdad",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c2",
+     "name": "Sunni Endowment Office (Diwan al-Waqf al-Sunni)",
+     "name_original": "ديوان الوقف السني",
+     "type": "ministry",
+     "scope": "community",
+     "regions": [],
+     "cities": [],
+     "community": "Sunni",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Administers Sunni mosques in federal Iraq; secondary apps offer an 'Iraq — Sunni Endowment' calculation method, but no primary timetable or parameters were found."
+     },
+     "official_timetable_url": null
+    },
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "c2",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Sunni_Endowment_Office",
+      "source_type": "secondary",
+      "publisher": "Wikipedia (en)",
+      "quote": "Its function is the administration of mosques and other endowments of Sunnis in Iraq.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Baghdad has large Shia and Sunni communities: Shia mosques follow a1 (Najaf), Sunni mosques fall under the Sunni Endowment Office (or a2); both publish separately.",
+     "doubts": [
+      "Sunni Endowment timetable/parameters not found.",
+      "Shiite Endowment may also publish Baghdad times; not checked."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IQ/karbala",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/us/app/id1497907678",
+      "source_type": "secondary",
+      "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+      "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+      "quote_language": "ar",
+      "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Shia-majority southern city: mosques follow the Najaf Marja'iyya (a1) times computed by its Astronomical Research Center for Najaf and other Iraqi cities; Sunni minority would follow a2 / the Sunni Endowment.",
+     "doubts": [
+      "a1 parameters beyond Fajr 18 (Isha, Maghrib) not verified; nojumi.org is JavaScript-rendered."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IQ/al-hillah",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/us/app/id1497907678",
+      "source_type": "secondary",
+      "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+      "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+      "quote_language": "ar",
+      "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Shia-majority southern city: mosques follow the Najaf Marja'iyya (a1) times computed by its Astronomical Research Center for Najaf and other Iraqi cities; Sunni minority would follow a2 / the Sunni Endowment.",
+     "doubts": [
+      "a1 parameters beyond Fajr 18 (Isha, Maghrib) not verified; nojumi.org is JavaScript-rendered."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IQ/al-najaf",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "The standard utilized by the Office in Najaf al-Ashraf determines the onset of dawn based on the widely accepted astronomical calculation of an 18-degree angle. Because establishing the exact entry of prayer time remains the personal responsibility of each individual believer (mukallaf), those who wish to practice religious precaution (ihtiyat) may choose to delay their Fajr prayer by approximately 15 minutes. This adjustment corresponds to a 16-degree angle, which is the calculation method adopted by certain other Islamic astronomical centers.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18,
+       "offsets_min": {
+        "fajr": 15
+       }
+      },
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/us/app/id1497907678",
+      "source_type": "secondary",
+      "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+      "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+      "quote_language": "ar",
+      "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Shia-majority southern city: mosques follow the Najaf Marja'iyya (a1) times computed by its Astronomical Research Center for Najaf and other Iraqi cities; Sunni minority would follow a2 / the Sunni Endowment.",
+     "doubts": [
+      "a1 parameters beyond Fajr 18 (Isha, Maghrib) not verified; nojumi.org is JavaScript-rendered."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IQ/ad-diwaniyah",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/us/app/id1497907678",
+      "source_type": "secondary",
+      "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+      "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+      "quote_language": "ar",
+      "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Shia-majority southern city: mosques follow the Najaf Marja'iyya (a1) times computed by its Astronomical Research Center for Najaf and other Iraqi cities; Sunni minority would follow a2 / the Sunni Endowment.",
+     "doubts": [
+      "a1 parameters beyond Fajr 18 (Isha, Maghrib) not verified; nojumi.org is JavaScript-rendered."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IQ/amarah",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/us/app/id1497907678",
+      "source_type": "secondary",
+      "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+      "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+      "quote_language": "ar",
+      "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Shia-majority southern city: mosques follow the Najaf Marja'iyya (a1) times computed by its Astronomical Research Center for Najaf and other Iraqi cities; Sunni minority would follow a2 / the Sunni Endowment.",
+     "doubts": [
+      "a1 parameters beyond Fajr 18 (Isha, Maghrib) not verified; nojumi.org is JavaScript-rendered."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IQ/nasiriyah",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/us/app/id1497907678",
+      "source_type": "secondary",
+      "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+      "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+      "quote_language": "ar",
+      "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Shia-majority southern city: mosques follow the Najaf Marja'iyya (a1) times computed by its Astronomical Research Center for Najaf and other Iraqi cities; Sunni minority would follow a2 / the Sunni Endowment.",
+     "doubts": [
+      "a1 parameters beyond Fajr 18 (Isha, Maghrib) not verified; nojumi.org is JavaScript-rendered."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IQ/basra",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/us/app/id1497907678",
+      "source_type": "secondary",
+      "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+      "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+      "quote_language": "ar",
+      "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://apps.apple.com/us/app/id1497907678",
+      "source_type": "secondary",
+      "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+      "quote": "كما أن المتعارف تحقق الفجر عندما تكون الزاوية التي تحققها الشمس مع الأُفق بدرجة (18) درجة وهو ما لوحظ في حسابات هذا الجدول.",
+      "quote_language": "ar",
+      "quote_gloss_en": "It is customary that Fajr occurs when the sun's angle with the horizon is 18 degrees, which is what was used in this table's calculations.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Shia-majority southern city: mosques follow the Najaf Marja'iyya (a1) times computed by its Astronomical Research Center for Najaf and other Iraqi cities; Sunni minority would follow a2 / the Sunni Endowment.",
+     "doubts": [
+      "a1 parameters beyond Fajr 18 (Isha, Maghrib) not verified; nojumi.org is JavaScript-rendered.",
+      "Basra mosques (Hakimiya mosque app) derive Basra times from the ARC Najaf table by subtracting the Basra-Najaf difference."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

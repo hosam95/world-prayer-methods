@@ -1,0 +1,171 @@
+{
+ "city_id": "EH/smara",
+ "city": "Smara",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "EH/smara",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "disputed_territory"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Islamic Affairs (Morocco), habous.gov.ma",
+    "quote": "\"c\":157,\"n\":\"السمارة\"",
+    "quote_language": "ar",
+    "quote_gloss_en": "Entry code 157 'Smara' in the Ministry's official monthly prayer timetable file for November 2026 (columns Fajr, Chorouq, Dhuhr, Asr, Maghrib, Ishae; first row 1 Nov: 05:33, 06:53, 12:35, 15:41, 18:09, 19:18, GMT).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.habous.gov.ma/",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Islamic Affairs (Morocco), habous.gov.ma",
+    "quote": "حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+    "quote_language": "ar",
+    "quote_gloss_en": "According to the official time of the Kingdom of Morocco (GMT) - time basis of the timetable.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Smara is under Moroccan administration and is listed by name in the Moroccan Habous Ministry's official monthly timetable; no other authority (e.g. a SADR ministry) publishing times for it was found.",
+   "doubts": [
+    "Western Sahara is a disputed territory (Moroccan-administered, claimed by the SADR/Polisario). Only the Moroccan Ministry's timetable was found for this city; which authority applies is the owner's decision, not established here.",
+    "The Habous file gives times in GMT while the record's zone is Africa/El_Aaiun; convert with the zone's actual offset.",
+    "The Ministry publishes times, not a methodology; Fajr 19 / Isha 17 and offsets remain secondary-sourced."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+   "source_type": "primary",
+   "publisher": "Ministry of Endowments and Islamic Affairs (Morocco), habous.gov.ma",
+   "quote": "\"nom\": \"السمارة\",",
+   "quote_language": "ar",
+   "quote_gloss_en": "\"name\": \"Smara\" - entry code_ville 157 in the Ministry's official monthly prayer timetable (190 places); 2026-10-01 row: Fajr 05:17, Chorouq 06:36, Dhuhr 12:41, Asr 16:00, Maghrib 18:38, Isha 19:46 (GMT).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+   "source_type": "primary",
+   "publisher": "Ministry of Endowments and Islamic Affairs (Morocco), habous.gov.ma",
+   "quote": "GMT (UTC+0), heure légale du Maroc depuis le 20",
+   "quote_language": "fr",
+   "quote_gloss_en": "GMT (UTC+0), Morocco's legal time since 20/09/2026 (time basis of all times in the official monthly file).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Endowments and Islamic Affairs (Morocco)",
+  "parameters": {
+   "fajr_angle": 19,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": -3,
+    "dhuhr": 5,
+    "asr": 0,
+    "maghrib": 5,
+    "isha": 0
+   },
+   "notes": "Values from secondary sources only (bladi.net says its Morocco default is calibrated on Habous publications). The Ministry portal is in maintenance; its home page shows the official timetable with a monthly JSON file (data/horaires-YYYY-MM.json, 190 places) that includes Laayoune (العيون), Smara, Boujdour, Tarfaya, Dakhla, Lagouira, Aousserd, Bir Gandouz, Bir Anzarane, Tifariti, Boukraa, Guelta Zemmour, Amgala, Akhfennir. The old URL habous.gov.ma/prieres/horaire-des-communes.html now returns 404. No methodology text from the Ministry found."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ]
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "a city claim was rejected (quote not in source)"
+  ]
+ }
+}

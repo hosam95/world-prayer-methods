@@ -1,0 +1,61 @@
+{
+ "city_id": "IL/tel-aviv",
+ "city": "Tel Aviv",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IL/tel-aviv",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Israeli, Jaffa or Arab-community (Islamic Movement, qadi courts, Waqf) prayer-time authority or timetable for Tel Aviv-Yafo was found in Arabic or English searches; only aggregator pages (IslamicFinder MWL, UrduPoint, timesprayer Umm al-Qura) appeared.",
+   "doubts": [
+    "Arab Muslims of Jaffa may follow the Jerusalem Dar al-Ifta/Palestinian Ministry of Awqaf timetable, Jordan's Awqaf, or a local Islamic Movement calendar; no primary source confirming any of these was found.",
+    "Aggregators disagree on the method for the area (MWL vs Umm al-Qura), so AlAdhan's Jordan default is unconfirmed."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:33Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other",
+   "Qwen: contested (authorities: Candidate bodies not documented with a citable page: the Islamic Waqf Department in Jerusalem (under Jordan's Awqaf ministry, for al-Aqsa / East Jerusalem), the Palestinian Ministry of Awqaf (pal-wakf.ps showed no timetable page), the Islamic Council for Ifta in Israel, the Islamic Movement, and Israel's Sharia courts.; authorities: Jerusalem may follow the Jerusalem Waqf / Jordanian )"
+  ]
+ }
+}

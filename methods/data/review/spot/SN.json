@@ -1,0 +1,44 @@
+{
+  "iso2": "SN",
+  "reviewed_by": "claude-subagent",
+  "batch": "s10",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "CERFI (cerfi.sn) is the only national timetable publisher found; the four quotes are verified on its own site. Its link to the Conseil Islamique or the state is unproven; the 'Sunni' label is inferred."
+    },
+    "claims": {
+      "result": "ok",
+      "note": "Quotes are verified but support only '152 cities' and 'source: imams' seminar'; none states a parameter, matching the empty supports.",
+      "checked": 4
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: no Fajr/Isha parameters. The T1 comparison failed with 0 rows verified ('no parameters to compute with'); no fit was produced."
+    },
+    "cities": {
+      "result": "ok",
+      "note": "10 cities, all national/a1 with medium confidence. Touba is the only one with a separate comment (Mouride administration). The 'Suba' vs sunrise discrepancy is recorded but is not a flag.",
+      "checked": 10
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "SN/a1",
+      "description": "Country note: CERFI's 'Suba' column is 06:00 for Dakar against astronomical sunrise 07:01 (13 Oct); unexplained, the column may not be sunrise."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "SN",
+      "description": "Recollection, unverified: the Conseil Islamique du Senegal / Grand Imam may be the religious reference for the times CERFI prints."
+    }
+  ],
+  "owner_points": [
+    "Fit the CERFI timetable (Dakar rows) to see the implied Fajr/Isha angles and clarify the Suba column; no timetable rows were verified.",
+    "Is CERFI accepted as the official authority without a link to a state or religious council?"
+  ]
+}

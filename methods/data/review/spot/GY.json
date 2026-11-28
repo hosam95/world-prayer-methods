@@ -1,0 +1,37 @@
+{
+ "iso2": "GY",
+ "reviewed_by": "claude-subagent",
+ "batch": "s19",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "No authority listed; the reasoning says none publishes a timetable. Consistent with the files."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 0,
+   "note": "No claims recorded; nothing to check."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 'no authority found' follows the README rule (no national authority)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Georgetown: unknown, consistent."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "possible_missed_authority",
+   "record": "GY",
+   "description": "The reasoning names CIOG (Central Islamic Organisation of Guyana) and the Guyana Islamic Trust as the main national bodies (Kaieteur News), yet the authorities list is empty because their sites were unreachable. Possible missed authority from the files and my recollection, unverified."
+  }
+ ],
+ "owner_points": [
+  "Guyana: CIOG and GIT sites were unreachable; a manual check of their timetables is needed before the country stays at T4."
+ ]
+}

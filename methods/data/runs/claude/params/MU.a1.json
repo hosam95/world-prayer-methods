@@ -1,0 +1,51 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Base table is for Port Louis and coastal areas; inland regions add +2/+3/+4 min to Iftar/Maghrib and subtract the same from Sehri. The home page lists, per prayer, start (Debut), Azaan and Jamaat times, plus a separate Sehri limit (Soubh Sadiq)."
+  },
+  "official_timetable_url": "https://namaztimes.jummahmasjid.org/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://jummahmasjid.org/",
+      "source_type": "primary",
+      "publisher": "Jummah Masjid, Port Louis",
+      "quote": "Port Louis et régions côtières / d'altitude similaire : heure de base, aucun ajustement.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Port Louis and coastal regions / regions of similar altitude: base time, no adjustment.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+      "source_type": "primary",
+      "publisher": "Jummah Masjid, Port Louis",
+      "quote": "Based on the official Jummah Masjid timetable.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The mosque publishes times but no statement of angles, Asr school or offsets was found.",
+    "doubts": [
+      "Not evidence, only an observation for the owner: on 2026-10-27 the home page showed Soubh Sadiq 04:12, Fajr start 04:22, sunrise 05:31, Asr start 16:25, Maghrib 18:19, Esha start 19:32; for Port Louis (20.16S 57.50E) I compute Fajr 18 deg 04:14, sunrise 05:31, Hanafi Asr 16:24, sunset 18:17, Isha 18 deg 19:34. This looks like 18/18 with Hanafi Asr and Maghrib about 2 min after sunset, with a Fajr 'start' 10 min after Subh Sadiq, but no source states it.",
+      "The table appears to be a fixed timetable bundled in the web app, not a stated calculation method."
+    ],
+    "contested": false
+  }
+}

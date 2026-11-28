@@ -1,0 +1,56 @@
+{
+ "iso2": "TM",
+ "reviewed_by": "claude-subagent",
+ "batch": "s11",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "a1 (Mavarannahr Board, Tashkent) and a2 (Council of Religious Affairs) are sourced only to Wikipedia; a3 is Turkey's Diyanet used as a 'community' authority; a4 is a Play Store app listed as a national authority. None is a verified publisher of Turkmen timetables."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 8,
+   "note": "Diyanet temkin offsets (-7/+7 sunrise/maghrib, Asr +4, Dhuhr +5) and the 18 deg takvim quote are real but describe Turkey's own method, not Turkmen practice. The app quote says 'approved times' with no approving body; the Diyanet Askabat quote is a general description."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "Country T4 (no Fajr/Isha for national authorities) is consistent."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 10,
+   "note": "Ashgabat, Balkanabat and Andalyp get a city-specific authority c1 (Turkmenportal Ramadan 2023 images, no issuer, only the title quote verified); Dashoguz, Mary, Turkmenabat, Turkmenbashy get none although c1's own notes list those velayats."
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "wrong_authority",
+   "record": "TM/asgabat-ashgabat",
+   "description": "City authority c1 is a news portal's Ramadan 2023 images with no named issuer; the quote verifies only the page title and the parameters are the model's own back-calculation from images. It makes the city 'city-specific authority' without evidence."
+  },
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "TM/dashoguz",
+   "description": "c1 covers Dashoguz velayat in its own notes, but Dashoguz, Mary and Lebap cities were answered 'unknown' while Ashgabat, Balkanabat, Andalyp got c1; answers are inconsistent."
+  },
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "TM/a3",
+   "description": "Diyanet (Turkey) is listed as an authority for Turkmenistan; its Askabat/Tasauz pages are a foreign body's calculation, not evidence of Turkmen practice."
+  },
+  {
+   "severity": "low",
+   "kind": "wrong_authority",
+   "record": "TM/a4",
+   "description": "A Play Store app 'Namaz wagty' is entered as a national authority."
+  }
+ ],
+ "owner_points": [
+  "Turkmenistan has no evidenced local authority: decide between Diyanet's Ashgabat/Tasauz times, Tashkent board practice (muwaqqit 16/15 attribution, unverified) or a fallback method.",
+  "Whether the Kaziat / Council of Religious Affairs publishes timetables (Telegram or print) needs local research."
+ ]
+}

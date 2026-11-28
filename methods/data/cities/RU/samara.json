@@ -1,0 +1,140 @@
+{
+ "city_id": "RU/samara",
+ "city": "Samara",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/samara",
+  "applies": "city_specific",
+  "authority_id": "a3",
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/samara/Samara2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia (Samara timetable 2026)",
+    "quote": "Самара Январь Дата Фаджр Восход Зухр Аср Магриб Иша",
+    "quote_language": "ru",
+    "quote_gloss_en": "Samara, January: date, Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (start of the 2026 table).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/samara/Samara2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia (Samara timetable 2026)",
+    "quote": "21 Вс. 2:01 4:10 12:43 18:25 21:13 23:09",
+    "quote_language": "ru",
+    "quote_gloss_en": "21 June 2026: Fajr 2:01, sunrise 4:10, Dhuhr 12:43, Asr 18:25, Maghrib 21:13, Isha 23:09.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "TsDUM (a3) publishes its own 2026 Samara timetable; no Samara regional muftiate timetable could be reached.",
+   "doubts": [
+    "TsDUM timetable pages print times only; no angles, Asr school, offsets or high-latitude rule are stated.",
+    "21 June: Isha 116 min after Maghrib and Fajr 129 min before sunrise while the sun stays above about -13.4 deg; the summer rule is not stated.",
+    "The Samara regional DUM (Mufti Talip Yarullin) and its affiliation were not confirmed; islamsamara.ru failed the TLS handshake and no other site was found.",
+    "DUM RF (a1) is also present; whether Samara mosques are split between bodies is not documented."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a3",
+   "about": "authority_scope",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+   "quote": "Ростов-на-Дону 2026 Салехард 2026 Самара 2026 Ульяновск 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "Rostov-on-Don 2026, Salekhard 2026, Samara 2026, Ulyanovsk 2026 (TsDUM timetable city list)",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a3",
+  "authority_name": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a3 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 53.2 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://cdum.ru/time-namaz/samara/Samara2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/samara/Samara2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 53.2 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

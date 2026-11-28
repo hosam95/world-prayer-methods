@@ -1,0 +1,341 @@
+{
+ "iso2": "CY",
+ "country": "Cyprus",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "CY",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Directorate of Religious Affairs of the Turkish Republic of Northern Cyprus",
+      "name_original": "KKTC Din İşleri Başkanlığı",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://www.kktcdinisleri.com/namaz-vakitleri"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "KKTC Din İşleri Başkanlığı",
+      "quote": "Aylık namaz vakitleri listesi",
+      "quote_language": "tr",
+      "quote_gloss_en": "Monthly prayer times list (on the Directorate's official site, page titled 'Namaz Vakitleri — KKTC Din İşleri Başkanlığı', location Lefkoşa)",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/TRNC_Directorate_of_Religious_Affairs",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "The Directorate provides services in the five districts of the TRNC: Nicosia, Famagusta, Girne, Güzelyurt, İskele, as well as Lefke and Republic of Cyprus.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The TRNC Directorate publishes a monthly Lefkoşa (Nicosia) timetable on its official site; a secondary source says it also serves the Republic of Cyprus. No timetable-publishing body in the Republic of Cyprus (south) was found.",
+     "doubts": [
+      "Political situation: the TRNC is recognised only by Turkey; the Republic of Cyprus has no state Islamic authority found in this research.",
+      "The claim that the Directorate serves the Republic of Cyprus comes only from Wikipedia.",
+      "Nicosia is divided; the Directorate's Lefkoşa table applies to the city as a single point."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No stated parameters found. Own back-calculation from the Lefkoşa October 2026 table (not evidence): Fajr ~17.6 deg, Isha ~17.5 deg, sunrise ~-5 min, Dhuhr ~+7, standard Asr ~+6, Maghrib ~+10 min."
+     },
+     "official_timetable_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+       "source_type": "primary",
+       "publisher": "KKTC Din İşleri Başkanlığı",
+       "quote": "Aylık namaz vakitleri listesi",
+       "quote_language": "tr",
+       "quote_gloss_en": "Monthly prayer times list",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The Directorate publishes the timetable but no methodology (angles, Asr school, temkin minutes) was found.",
+      "doubts": [
+       "Fajr/Isha angles not stated.",
+       "Asr school and offsets not stated; back-calculation suggests standard Asr and positive offsets but is inference only.",
+       "Whether it uses Turkey's Diyanet calculations (as its parent body) is not evidenced; the back-calculated offsets differ somewhat from Diyanet's usual ones."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": null,
+     "place_name": "not printed (KKTC Din İşleri Başkanlığı monthly list, no city named)",
+     "rows": [
+      {
+       "date": "2026-10-01",
+       "fajr": "05:19",
+       "sunrise": "06:36",
+       "dhuhr": "12:43",
+       "asr": "16:04",
+       "maghrib": "18:41",
+       "isha": "19:53"
+      },
+      {
+       "date": "2026-10-06",
+       "fajr": "05:23",
+       "sunrise": "06:40",
+       "dhuhr": "12:42",
+       "asr": "16:00",
+       "maghrib": "18:34",
+       "isha": "19:46"
+      },
+      {
+       "date": "2026-10-11",
+       "fajr": "05:27",
+       "sunrise": "06:44",
+       "dhuhr": "12:40",
+       "asr": "15:55",
+       "maghrib": "18:27",
+       "isha": "19:39"
+      },
+      {
+       "date": "2026-10-16",
+       "fajr": "05:31",
+       "sunrise": "06:48",
+       "dhuhr": "12:39",
+       "asr": "15:50",
+       "maghrib": "18:20",
+       "isha": "19:33"
+      },
+      {
+       "date": "2026-10-21",
+       "fajr": "05:35",
+       "sunrise": "06:52",
+       "dhuhr": "12:38",
+       "asr": "15:45",
+       "maghrib": "18:14",
+       "isha": "19:27"
+      },
+      {
+       "date": "2026-10-26",
+       "fajr": "04:39",
+       "sunrise": "05:57",
+       "dhuhr": "11:38",
+       "asr": "14:41",
+       "maghrib": "17:08",
+       "isha": "18:21"
+      },
+      {
+       "date": "2026-10-31",
+       "fajr": "04:43",
+       "sunrise": "06:01",
+       "dhuhr": "11:37",
+       "asr": "14:37",
+       "maghrib": "17:03",
+       "isha": "18:17"
+      }
+     ],
+     "column_notes": "fajr=İmsak (the only dawn column, Turkish convention for Fajr start), sunrise=Güneş, dhuhr=Öğle, asr=İkindi, maghrib=Akşam, isha=Yatsı.",
+     "notes": "Table 'Ekim 2026' with full dates. No city is named on the page (one list for Northern Cyprus, presumably Lefkoşa), so city_id is null. Clock change from 25 Oct."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "CY",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Directorate of Religious Affairs of the Turkish Republic of Northern Cyprus",
+    "name_original": "KKTC Din İşleri Başkanlığı",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No stated parameters found. Own back-calculation from the Lefkoşa October 2026 table (not evidence): Fajr ~17.6 deg, Isha ~17.5 deg, sunrise ~-5 min, Dhuhr ~+7, standard Asr ~+6, Maghrib ~+10 min."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "source_type": "primary",
+    "publisher": "KKTC Din İşleri Başkanlığı",
+    "quote": "Aylık namaz vakitleri listesi",
+    "quote_language": "tr",
+    "quote_gloss_en": "Monthly prayer times list (on the Directorate's official site, page titled 'Namaz Vakitleri — KKTC Din İşleri Başkanlığı', location Lefkoşa)",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/TRNC_Directorate_of_Religious_Affairs",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Directorate provides services in the five districts of the TRNC: Nicosia, Famagusta, Girne, Güzelyurt, İskele, as well as Lefke and Republic of Cyprus.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "source_type": "primary",
+    "publisher": "KKTC Din İşleri Başkanlığı",
+    "quote": "Aylık namaz vakitleri listesi",
+    "quote_language": "tr",
+    "quote_gloss_en": "Monthly prayer times list",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The TRNC Directorate publishes a monthly Lefkoşa (Nicosia) timetable on its official site; a secondary source says it also serves the Republic of Cyprus. No timetable-publishing body in the Republic of Cyprus (south) was found. | a1: The Directorate publishes the timetable but no methodology (angles, Asr school, temkin minutes) was found.",
+   "doubts": [
+    "Political situation: the TRNC is recognised only by Turkey; the Republic of Cyprus has no state Islamic authority found in this research.",
+    "The claim that the Directorate serves the Republic of Cyprus comes only from Wikipedia.",
+    "Nicosia is divided; the Directorate's Lefkoşa table applies to the city as a single point.",
+    "Fajr/Isha angles not stated.",
+    "Asr school and offsets not stated; back-calculation suggests standard Asr and positive offsets but is inference only.",
+    "Whether it uses Turkey's Diyanet calculations (as its parent body) is not evidenced; the back-calculated offsets differ somewhat from Diyanet's usual ones."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:14Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "domain": "kktcdinisleri.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/TRNC_Directorate_of_Religious_Affairs",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "domain": "kktcdinisleri.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

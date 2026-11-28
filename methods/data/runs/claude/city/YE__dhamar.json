@@ -1,0 +1,36 @@
+{
+ "city_id": "YE/dhamar",
+ "applies": "national",
+ "authority_id": "a2",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "disputed_territory"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://awqaf.ye/Home/payertimespage",
+   "source_type": "primary",
+   "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+   "quote": "قائمة مواقيت الصلاة يرجى تحديد موقعك للتحقق من مواقيت الصلاة: اختر السنة اختر شهرا اختر المحافظة / المدينة",
+   "quote_language": "ar",
+   "quote_gloss_en": "Prayer times list - please specify your location to check prayer times: select year, select month, select governorate / city",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Dhamar is under the Sanaa administration, whose awqaf.ye portal publishes per-governorate timetables; the Aden ministry (a1) publishes no Dhamar table (its cities: Aden, Mukalla, Seiyun, Marib, Al-Ghaydah, Al-Hawtah).",
+  "doubts": [
+   "awqaf.ye returned 403/503 in this run, so Dhamar's presence in its governorate selector could not be confirmed.",
+   "Control by the Sanaa (Houthi-led) administration is general knowledge, not quoted.",
+   "Dhamar is at about 2,400 m elevation; neither site states whether elevation is used for sunrise/sunset.",
+   "Neither site states its calculation method."
+  ],
+  "contested": false
+ }
+}

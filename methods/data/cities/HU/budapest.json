@@ -1,0 +1,63 @@
+{
+ "city_id": "HU/budapest",
+ "city": "Budapest",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:16Z"
+ },
+ "group": "HU.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "HU/budapest",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Budapest is the seat of the country authority a1 (Hungarian Muslim Church) whose Budapest times are the national reference; no separate regional or city authority found.",
+   "doubts": [
+    "a1 states no method; its live widget and static monthly tables appear to use different calculations (see country research)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": "a1",
+  "authority_name": "Hungarian Muslim Church (Muslims of Hungary)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No methodology stated on iszlam.com. The site shows a live daily Budapest widget (22 Nov 2026: fajr 5:10, sunrise 6:58, dhuhr 11:30, asr 13:42, maghrib 16:01, isha 17:44) and static monthly tables (no year, 12-hour afternoon times) that look like a different, possibly outdated calculation. The Al-Huda mosque (Budapest) of the same church also publishes times on Mawaqit (secondary)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Other bodies exist (e.g. Magyar Iszlam Kozosseg, per secondary search summaries) but no timetable from them was found.; authorities: MME's static monthly tables (e.g. November) and its live daily Budapest widget (22 Nov 2026: maghrib 16:01) appear to come from different calculations; the monthly tables may be outdated.)"
+  ]
+ }
+}

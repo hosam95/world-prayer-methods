@@ -1,0 +1,33 @@
+{
+  "authority_id": "a2",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "The 2026 Ljubljana vaktija PDF lists Zora, sunrise, Dhuhr, Asr, Maghrib, Isha with city corrections (Celje, Jesenice, Koper, Maribor) but states no method. Sample rows: 1 Jan 2026 5:50 7:38 12:07 14:10 16:33 18:15; 21 Jun 2026 2:50 5:16 13:00 17:05 20:41 22:28."
+  },
+  "official_timetable_url": "https://www.smskupnost.si/wp-content/uploads/2026/01/Vaktije_2026.pdf",
+  "claims": [
+    {"authority_id": "a2", "about": "timetable",
+     "source_url": "https://www.smskupnost.si/",
+     "source_type": "primary", "publisher": "Slovenska muslimanska skupnost",
+     "quote": "Na povezavi si lahko prenesete vaktije za leto 2026.",
+     "quote_language": "sl", "quote_gloss_en": "At the link you can download the prayer timetables (vaktije) for 2026.",
+     "supports": {}, "retrieved_at": "2026-11-22"}
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The organisation publishes a full-year Ljubljana timetable but no stated calculation method was found.",
+    "doubts": [
+      "No Fajr/Isha angle, Asr school or high-latitude rule is stated in the PDF or on the site.",
+      "Its times differ from the ISRS rule (21 June 2026: Isha 107 min after Maghrib, Fajr 146 min before sunrise)."
+    ],
+    "contested": false
+  }
+}

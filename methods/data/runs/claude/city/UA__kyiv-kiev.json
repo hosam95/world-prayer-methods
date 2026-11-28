@@ -1,0 +1,61 @@
+{
+ "city_id": "UA/kyiv-kiev",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+   "source_type": "primary",
+   "publisher": "DUMU (islam.ua)",
+   "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
+   "quote_language": "uk",
+   "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+   "source_type": "primary",
+   "publisher": "DUMU (islam.ua), 2026 Kyiv calendar",
+   "quote": "г. Киев, Киевская область",
+   "quote_language": "ru",
+   "quote_gloss_en": "Kyiv city, Kyiv oblast (calendar title).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+   "source_type": "primary",
+   "publisher": "DUMU (islam.ua), 2026 Kyiv calendar",
+   "quote": "Время намаза указано приблизительно.",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer times are given approximately.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "DUMU (a1) publishes its own 2026 calendar for Kyiv and Kyiv oblast; no regional or sectarian authority with different times was found.",
+  "doubts": [
+   "No calculation method, angles or high-latitude rule is stated in the calendar; it only says times are approximate.",
+   "Observation from the 2026 DUMU Kyiv calendar (my arithmetic, not a stated rule): Fajr is exactly 100 min before the printed sunrise on every sampled day of the year (e.g. 1 Jan 6:09/7:49, 15 Jun 2:55/4:35); Isha is Maghrib + 90 min from mid-Sep to May and Maghrib + 100 min from Jun to early Sep (15 Jun Maghrib 21:22, Isha 23:02). This looks like fixed intervals year-round rather than angles plus a high-latitude rule; at 50.45N an 18 deg twilight does not end around mid-June.",
+   "Observation: compared with my own computation for Kyiv (50.45N 30.52E), the printed sunrise is about 9-11 min earlier, Dhuhr about 4-5 min later, Asr about 5 min after Shafi'i Asr, and Maghrib about 9-11 min after sunset (e.g. 15 Jun: computed sunrise 4:46, sunset 21:11; printed 4:35, 21:22). The calendar is titled for Kyiv and Kyiv oblast, so the margins may cover the whole oblast; not stated.",
+   "islam.ua returned HTTP 429/403 during this check; the calendar text was read from a copy saved earlier today by another batch (scratch/b15/kiev.txt). DUMU 'Umma' (a2) publishes no times that were found."
+  ],
+  "contested": false
+ }
+}

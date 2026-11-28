@@ -1,0 +1,121 @@
+{
+ "city_id": "IS/reykjavik",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://felagmuslima.is/manadartimar",
+   "source_type": "primary",
+   "publisher": "Félag Múslíma á Íslandi",
+   "quote": "Isha-tíminn (azans) er miðaður við 90 mínútur eftir Maghrib og iqamah er 10 mínútum eftir azan.",
+   "quote_language": "is",
+   "quote_gloss_en": "The Isha time (adhan) is set at 90 minutes after Maghrib and the iqamah is 10 minutes after the adhan.",
+   "supports": {
+    "isha_interval_min": 90
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://felagmuslima.is/manadartimar",
+   "source_type": "primary",
+   "publisher": "Félag Múslíma á Íslandi",
+   "quote": "Vegna legu Íslands geta útreikningar valdið mjög löngum ljósaskilabilum eða óvenju snemmum Isha-tímum á veturna.",
+   "quote_language": "is",
+   "quote_gloss_en": "Because of Iceland's location, calculations can produce very long twilight gaps or unusually early Isha times in winter.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://felagmuslima.is/manadartimar",
+   "source_type": "primary",
+   "publisher": "Félag Múslíma á Íslandi",
+   "quote": "Þessi regla tryggir samræmi og skýrleika í bænatímum safnaðarins allt árið.",
+   "quote_language": "is",
+   "quote_gloss_en": "This rule ensures consistency and clarity in the congregation's prayer times all year.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://felagmuslima.is/api/monthly-prayer-times?city=Reykjavik&year=2026&month=6",
+   "source_type": "primary",
+   "publisher": "Félag Múslíma á Íslandi",
+   "quote": "\"Fajr\":\"02:15 (GMT)\",\"Sunrise\":\"02:55 (GMT)\",\"Dhuhr\":\"13:30 (GMT)\",\"Asr\":\"18:21 (GMT)\",\"Sunset\":\"00:04 (GMT)\",\"Maghrib\":\"00:04 (GMT)\",\"Isha\":\"00:44 (GMT)\"",
+   "quote_language": "en",
+   "quote_gloss_en": "FMÍ's own monthly-times endpoint, Reykjavik 21 June 2026 (raw times before the page replaces Isha by Maghrib + 90 min).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://islam.is/en/",
+   "source_type": "secondary",
+   "publisher": "islam.is (independent site, not affiliated with any mosque)",
+   "quote": "The three mosques in Reykjavík publish almost the same times; the biggest difference is Isha in summer.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://islam.is/en/",
+   "source_type": "secondary",
+   "publisher": "islam.is (independent site, not affiliated with any mosque)",
+   "quote": "The same times as this site, except Fajr about 5 min earlier in autumn and winter, and summer Isha sooner after Maghrib, close to the Fiqh Academy's estimate.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": null,
+   "about": "parameters",
+   "source_url": "https://islam.is/en/",
+   "source_type": "secondary",
+   "publisher": "islam.is (independent site, not affiliated with any mosque)",
+   "quote": "The mosques in Iceland put dawn at about 14°, and the site follows them; by 18°, the fast would begin about 40 min earlier in Ramadan 2027.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": null,
+   "about": "parameters",
+   "source_url": "https://islam.is/en/",
+   "source_type": "secondary",
+   "publisher": "islam.is (independent site, not affiliated with any mosque)",
+   "quote": "Fajr: the sun 14.2° below the horizon; when the night is short, Fajr is at most 14.2/60 of the night before sunrise.",
+   "quote_language": "en",
+   "quote_gloss_en": "islam.is's own calculation, which it says follows the FMÍ timetable for Fajr.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "FMÍ (a1, primary) sets Isha at Maghrib + 90 min all year (confirmed in its page code); its Fajr comes from a data feed that back-calculates to about 14 deg with an angle-based (14/60 of the night) cap in summer. The Grand Mosque (a2) and ICCI (a3) differ mainly in summer Isha.",
+  "doubts": [
+   "No mosque states its Fajr angle or summer Fajr rule in words; 14.2 deg and the 14.2/60-of-night cap come from the secondary islam.is site and from back-calculating FMÍ's own JSON feed (21 June: Fajr 40 min before sunrise in a 2 h 51 min night), NOT from a stated rule.",
+   "FMÍ says its times follow whichever data source it uses at the time ('samkvæmt þeim gagnagjafa sem FMÍ notar hverju sinni'); the feed has AlAdhan-style fields, so the upstream provider and parameters may change.",
+   "Back-calculated Asr shadow factor about 1.0 (Shafi'i) from the FMÍ feed; not stated by a mosque. Grand Mosque and ICCI method pages not readable without JavaScript."
+  ],
+  "contested": true
+ }
+}

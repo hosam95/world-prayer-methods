@@ -1,0 +1,75 @@
+{
+ "city_id": "ZA/cape-town",
+ "applies": "city_specific",
+ "authority_id": "a2",
+ "new_authority": null,
+ "differs_from_country": true,
+ "edge_cases": [
+  "city_timetable",
+  "regional_authority"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://mjc.org.za/salaah-times/",
+   "source_type": "primary",
+   "publisher": "Muslim Judicial Council (SA)",
+   "quote": "Daily and monthly prayer times for Cape Town.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://mjc.org.za/salaah-times/",
+   "source_type": "primary",
+   "publisher": "Muslim Judicial Council (SA)",
+   "quote": "Please confirm congregational times with your local Masjid.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://www.fiveprayer.app/prayer-times/cape-town",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (app website)",
+   "quote": "The MJC uses the Muslim World League (MWL) calculation method with a Fajr angle of 18 degrees below the horizon and an Isha angle of 17 degrees.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 17
+   },
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://www.fiveprayer.app/prayer-times/cape-town",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (app website)",
+   "quote": "The Muslim Judicial Council (MJC) is the primary Islamic authority for South Africa's Western Cape.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "The MJC publishes its own monthly Cape Town timetable, separate from the Jamiatul Ulama KZN perpetual timetables. My fit of the MJC times matches Fajr 18 deg / Isha 17 deg with Shafi'i Asr and no offsets, which agrees with a secondary source; the MJC page itself states no method.",
+  "doubts": [
+   "Unverified fit by me (Cape Town -33.92, 18.42): MJC 23 Nov 2026 Fajr 03:52 = sun at -17.9 deg, Isha 21:08 = -17.0 deg; 1 Nov Fajr 04:14 = -18.1, Isha 20:40 = -16.9; sunrise/Maghrib at about -0.8 to -0.9 deg (no offset); Dhuhr 12:33 = solar noon; Asr 16:17 matches shadow factor 1 (Shafi'i).",
+   "The Fajr 18 / Isha 17 statement comes only from an app's marketing page, not from the MJC.",
+   "Hanafi communities in Cape Town may follow other timetables (e.g. Hanafi Asr/Isha columns like the Jamiat's); not checked."
+  ],
+  "contested": true
+ }
+}

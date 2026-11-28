@@ -1,0 +1,268 @@
+{
+ "iso2": "KR",
+ "country": "Republic of Korea",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "KR",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Korea Muslim Federation (KMF)",
+      "name_original": "한국이슬람교 (Korea Muslim Federation)",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Muslim community of Korea (Sunni)",
+      "official_timetable_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+      "source_type": "primary",
+      "publisher": "Korea Muslim Federation",
+      "quote": "본 홈페이지의 예배시간표는 세계무슬림연맹(Muslim World League … 의 예배시간계측법(임의보정 없음)에 따라 위도37.6 경도127에 해당하는 서울특별시를 기준으로 발표됩니다.",
+      "quote_language": "ko",
+      "quote_gloss_en": "The prayer timetable on this website is published according to the Muslim World League prayer-time calculation method (without arbitrary corrections), based on Seoul at latitude 37.6, longitude 127.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+      "source_type": "primary",
+      "publisher": "Korea Muslim Federation",
+      "quote": "대한민국의 다른 지역에서의 예배시간은 위도와 경도에 따라 1분에서 수분까지 차이가 날 수 있으며 이에 대한 정확한 정보는 계신 곳에서 가장 가까운 성원에 문의하시기 바랍니다.",
+      "quote_language": "ko",
+      "quote_gloss_en": "Prayer times in other regions of Korea may differ by one to several minutes depending on latitude and longitude; for exact information please ask the nearest mosque.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Korea has no state Islamic authority; the Korea Muslim Federation (Seoul Central Mosque) publishes the national timetable on its own site, computed for Seoul only.",
+     "doubts": [
+      "The timetable is computed for Seoul (37.6N, 127E) only; other cities are told to ask their nearest mosque.",
+      "Other mosques or groups in Korea may publish their own times; none were found within budget."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "KMF states it uses the Muslim World League method 'without arbitrary corrections' (임의보정 없음), computed for Seoul (lat 37.6, lon 127). The page does not state the MWL angles themselves (commonly cited as Fajr 18 / Isha 17, but not in a KMF source). 'No arbitrary correction' suggests zero offsets, but no number is quoted. Asr school not stated."
+     },
+     "official_timetable_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+       "source_type": "primary",
+       "publisher": "Korea Muslim Federation",
+       "quote": "본 홈페이지의 예배시간표는 세계무슬림연맹(Muslim World League … 의 예배시간계측법(임의보정 없음)에 따라 위도37.6 경도127에 해당하는 서울특별시를 기준으로 발표됩니다.",
+       "quote_language": "ko",
+       "quote_gloss_en": "The prayer timetable on this website is published according to the Muslim World League prayer-time calculation method (without arbitrary corrections), based on Seoul at latitude 37.6, longitude 127.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "A primary KMF page names the method (Muslim World League, no corrections) but does not state the angles, Asr school or a high-latitude rule.",
+      "doubts": [
+       "MWL angles not stated on the KMF page.",
+       "Asr school not stated.",
+       "The yearly timetable is published as images, so its footnotes could not be read as text."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "KR",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Korea Muslim Federation (KMF)",
+    "name_original": "한국이슬람교 (Korea Muslim Federation)",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Muslim community of Korea (Sunni)",
+    "official_timetable_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "KMF states it uses the Muslim World League method 'without arbitrary corrections' (임의보정 없음), computed for Seoul (lat 37.6, lon 127). The page does not state the MWL angles themselves (commonly cited as Fajr 18 / Isha 17, but not in a KMF source). 'No arbitrary correction' suggests zero offsets, but no number is quoted. Asr school not stated."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "source_type": "primary",
+    "publisher": "Korea Muslim Federation",
+    "quote": "본 홈페이지의 예배시간표는 세계무슬림연맹(Muslim World League … 의 예배시간계측법(임의보정 없음)에 따라 위도37.6 경도127에 해당하는 서울특별시를 기준으로 발표됩니다.",
+    "quote_language": "ko",
+    "quote_gloss_en": "The prayer timetable on this website is published according to the Muslim World League prayer-time calculation method (without arbitrary corrections), based on Seoul at latitude 37.6, longitude 127.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "source_type": "primary",
+    "publisher": "Korea Muslim Federation",
+    "quote": "대한민국의 다른 지역에서의 예배시간은 위도와 경도에 따라 1분에서 수분까지 차이가 날 수 있으며 이에 대한 정확한 정보는 계신 곳에서 가장 가까운 성원에 문의하시기 바랍니다.",
+    "quote_language": "ko",
+    "quote_gloss_en": "Prayer times in other regions of Korea may differ by one to several minutes depending on latitude and longitude; for exact information please ask the nearest mosque.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "source_type": "primary",
+    "publisher": "Korea Muslim Federation",
+    "quote": "본 홈페이지의 예배시간표는 세계무슬림연맹(Muslim World League … 의 예배시간계측법(임의보정 없음)에 따라 위도37.6 경도127에 해당하는 서울특별시를 기준으로 발표됩니다.",
+    "quote_language": "ko",
+    "quote_gloss_en": "The prayer timetable on this website is published according to the Muslim World League prayer-time calculation method (without arbitrary corrections), based on Seoul at latitude 37.6, longitude 127.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: Korea has no state Islamic authority; the Korea Muslim Federation (Seoul Central Mosque) publishes the national timetable on its own site, computed for Seoul only. | a1: A primary KMF page names the method (Muslim World League, no corrections) but does not state the angles, Asr school or a high-latitude rule.",
+   "doubts": [
+    "The timetable is computed for Seoul (37.6N, 127E) only; other cities are told to ask their nearest mosque.",
+    "Other mosques or groups in Korea may publish their own times; none were found within budget.",
+    "MWL angles not stated on the KMF page.",
+    "Asr school not stated.",
+    "The yearly timetable is published as images, so its footnotes could not be read as text."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: The timetable is computed for Seoul (37.6N, 127E) only; other cities are told to ask their nearest mosque.",
+    "authorities: Other mosques or groups in Korea may publish their own times; none were found within budget."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "unreadable": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "domain": "koreaislam.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "domain": "koreaislam.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "domain": "koreaislam.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The timetable is computed for Seoul (37.6N, 127E) only; other cities are told to ask their nearest mosque.; authorities: Other mosques or groups in Korea may publish their own times; none were found within budget.)"
+  ]
+ }
+}

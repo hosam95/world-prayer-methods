@@ -1,0 +1,105 @@
+{
+ "city_id": "IN/kolhapur",
+ "city": "Kolhapur",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IN/kolhapur",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No city-level evidence was found for Kolhapur (Maharashtra): Dawat-e-Islami (a2) has no city page for it (the URL redirects to its generic page) and searches found only aggregator sites; the national community split between a1 and a2 presumably applies.",
+   "doubts": [
+    "No primary source states a1's or a2's Fajr/Isha angles.",
+    "No mosque, Islamic centre or local body publishing times for Kolhapur was found in a short search.",
+    "Which community (Deobandi a1 / Barelvi a2 / Shia) predominates locally is not established."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:34Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (authorities: Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.; authorities: Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shi)"
+  ]
+ }
+}

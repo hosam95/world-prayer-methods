@@ -1,0 +1,451 @@
+{
+ "iso2": "UZ",
+ "country": "Uzbekistan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 264,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "UZ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Muslim Board of Uzbekistan (Uzbekistan Muslims Board)",
+      "name_original": "Ўзбекистон мусулмонлари идораси",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Committee on Religious Affairs of the Republic of Uzbekistan",
+      "name_original": "Ўзбекистон Республикаси Дин ишлари бўйича қўмитаси",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (reproducing the official response letter of the Committee on Religious Affairs, outgoing letter 03-07/2398 dated 24.03.2026)",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan. Therefore, if clarification or additional information is needed regarding prayer time data published on the https://namoz-vaqti.uz website, it is considered appropriate to contact the Muslim Board of Uzbekistan directly.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (reproducing the official response letter of the Committee on Religious Affairs, outgoing letter 03-07/2398 dated 24.03.2026)",
+      "quote": "The project operates based on the conclusion of the Committee on Religious Affairs of the Republic of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://nasafziyo.uz/index.php?do=static&page=maszhid-namoz-vatlari",
+      "source_type": "primary",
+      "publisher": "Official website of the Qashqadaryo Regional Representation of the Muslim Board of Uzbekistan",
+      "quote": "© Ўзбекистон мусулмонлари идораси Қашқадарё вилоят вакилиги расмий сайти",
+      "quote_language": "uz",
+      "quote_gloss_en": "© Official website of the Qashqadaryo Regional Representation of the Muslim Board of Uzbekistan (site page titled \"Masjid namoz vaqtlari\" publishes Fajr/Dhuhr/Asr/Maghrib/Isha times for its mosque)",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [
+     {
+      "city_id": "UZ/qarshi",
+      "reason": "Qarshi lies in Qashqadaryo region, whose regional representation of the Muslim Board of Uzbekistan maintains its own official site (nasafziyo.uz) publishing mosque prayer times."
+     }
+    ],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "An official state Committee on Religious Affairs response letter (reproduced verbatim on namoz-vaqti.uz) names the Muslim Board of Uzbekistan as the body whose annually approved Hijri calendar underpins prayer times, and the Board's Qashqadaryo regional office publishes times on its own site. However, the letter is reproduced on a third-party page rather than the Board's own domain, and no national official timetable page on muslim.uz was located.",
+     "doubts": [
+      "No national prayer-timetable page was found on muslim.uz itself; the actual nationwide tables appear on third-party sites (namoz-vaqti.uz, namozvaqti.uz, islom.uz).",
+      "The Committee on Religious Affairs' role is supervisory (it referred the inquiry to the Muslim Board), so whether the Committee or the Board is the primary publisher of the official timetable is not fully settled.",
+      "The nasafziyo.uz footer quote was confirmed via search snippet of the exact URL; the page fetch showed the times table but not the footer verbatim.",
+      "islom.uz/taqvim (community site, Ahl-e Sunna wa Jamaa slogan) also publishes prayer times, but its relation to the Board could not be verified."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "hanafi",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The Board publishes daily official times on the muslim.uz header (Toshkent shahri) and an online taqvim-informer for Central Asian cities; no published angles found. Unsourced back-calculation (not evidence): muslim.uz Tashkent 2026-10-27 showed Bomdod 05:29, Quyosh 06:48, Peshin 12:12, Asr 15:43, Shom 17:28, Xufton 18:42, i.e. sun about 15.5 deg below horizon at Fajr and about 15.0 deg at Isha, Asr matches 2x shadow, Dhuhr about 5 min after solar noon, Maghrib about 2-3 min after sunset. A hobby app README (github.com/shokrirov1013/Nomoz-Vaqtlarim) also reports muslim.uz differs from its own calculation by Bomdod -3, Shom +4, Xufton +3 min."
+     },
+     "official_timetable_url": "https://www.muslim.uz/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.muslim.uz/uz/e/post/16999-namoz-o-qish-mumkin-va-mumkin-bo-lmagan-vaqtlar",
+       "source_type": "primary",
+       "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+       "quote": "3. Asr namozining vaqti – har bir narsaning soyasi quyosh tikkaga kelgan paytdagi soyasidan tashqari o'ziga nisbatan ikki baravar ortganidan boshlab quyosh botgunchadir.",
+       "quote_language": "uz",
+       "quote_gloss_en": "3. The time of Asr: from when the shadow of each thing, apart from its shadow at the sun's zenith, has increased to twice its length, until sunset.",
+       "supports": {
+        "asr_school": "hanafi"
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.muslim.uz/uz/e/post/16999-namoz-o-qish-mumkin-va-mumkin-bo-lmagan-vaqtlar",
+       "source_type": "primary",
+       "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+       "quote": "5. Hufton namozining vaqti – shafaq batamom yo'qolgandan keyin kiradi.",
+       "quote_language": "uz",
+       "quote_gloss_en": "5. The time of Isha begins after the twilight (shafaq) has completely disappeared.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+       "source_type": "primary",
+       "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+       "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+       "quote_language": "uz",
+       "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Primary Board pages state the Hanafi Asr (2x shadow) and the Board publishes its own daily timetable on muslim.uz, but no published Fajr/Isha angle, offsets or high-latitude rule was found.",
+      "doubts": [
+       "Fajr and Isha angles not published; back-calculation from one day suggests about 15.5 and 15 degrees but is unsourced",
+       "Precaution (ehtiyot) minutes on Dhuhr/Maghrib/Isha appear in the timetable but are not documented",
+       "No high-latitude rule found (max latitude 42.5, probably not needed)"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The Committee's site (gov.uz/oz/religions) shows no prayer timetable or method; the daily times in Uzbekistan are published by the Muslim Board of Uzbekistan (muslim.uz, authority a1)."
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The state Committee on Religious Affairs does not appear to publish prayer times or a calculation method; the Muslim Board (a1) does.",
+      "doubts": [
+       "No page found in which the Committee states any prayer-time parameter or delegates it explicitly to the Muslim Board"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "UZ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Muslim Board of Uzbekistan (Uzbekistan Muslims Board)",
+    "name_original": "Ўзбекистон мусулмонлари идораси",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.muslim.uz/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The Board publishes daily official times on the muslim.uz header (Toshkent shahri) and an online taqvim-informer for Central Asian cities; no published angles found. Unsourced back-calculation (not evidence): muslim.uz Tashkent 2026-10-27 showed Bomdod 05:29, Quyosh 06:48, Peshin 12:12, Asr 15:43, Shom 17:28, Xufton 18:42, i.e. sun about 15.5 deg below horizon at Fajr and about 15.0 deg at Isha, Asr matches 2x shadow, Dhuhr about 5 min after solar noon, Maghrib about 2-3 min after sunset. A hobby app README (github.com/shokrirov1013/Nomoz-Vaqtlarim) also reports muslim.uz differs from its own calculation by Bomdod -3, Shom +4, Xufton +3 min."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Committee on Religious Affairs of the Republic of Uzbekistan",
+    "name_original": "Ўзбекистон Республикаси Дин ишлари бўйича қўмитаси",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The Committee's site (gov.uz/oz/religions) shows no prayer timetable or method; the daily times in Uzbekistan are published by the Muslim Board of Uzbekistan (muslim.uz, authority a1)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+    "source_type": "secondary",
+    "publisher": "namoz-vaqti.uz (reproducing the official response letter of the Committee on Religious Affairs, outgoing letter 03-07/2398 dated 24.03.2026)",
+    "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan. Therefore, if clarification or additional information is needed regarding prayer time data published on the https://namoz-vaqti.uz website, it is considered appropriate to contact the Muslim Board of Uzbekistan directly.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+    "source_type": "secondary",
+    "publisher": "namoz-vaqti.uz (reproducing the official response letter of the Committee on Religious Affairs, outgoing letter 03-07/2398 dated 24.03.2026)",
+    "quote": "The project operates based on the conclusion of the Committee on Religious Affairs of the Republic of Uzbekistan.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://nasafziyo.uz/index.php?do=static&page=maszhid-namoz-vatlari",
+    "source_type": "primary",
+    "publisher": "Official website of the Qashqadaryo Regional Representation of the Muslim Board of Uzbekistan",
+    "quote": "© Ўзбекистон мусулмонлари идораси Қашқадарё вилоят вакилиги расмий сайти",
+    "quote_language": "uz",
+    "quote_gloss_en": "© Official website of the Qashqadaryo Regional Representation of the Muslim Board of Uzbekistan (site page titled \"Masjid namoz vaqtlari\" publishes Fajr/Dhuhr/Asr/Maghrib/Isha times for its mosque)",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.muslim.uz/uz/e/post/16999-namoz-o-qish-mumkin-va-mumkin-bo-lmagan-vaqtlar",
+    "source_type": "primary",
+    "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+    "quote": "3. Asr namozining vaqti – har bir narsaning soyasi quyosh tikkaga kelgan paytdagi soyasidan tashqari o'ziga nisbatan ikki baravar ortganidan boshlab quyosh botgunchadir.",
+    "quote_language": "uz",
+    "quote_gloss_en": "3. The time of Asr: from when the shadow of each thing, apart from its shadow at the sun's zenith, has increased to twice its length, until sunset.",
+    "supports": {
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.muslim.uz/uz/e/post/16999-namoz-o-qish-mumkin-va-mumkin-bo-lmagan-vaqtlar",
+    "source_type": "primary",
+    "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+    "quote": "5. Hufton namozining vaqti – shafaq batamom yo'qolgandan keyin kiradi.",
+    "quote_language": "uz",
+    "quote_gloss_en": "5. The time of Isha begins after the twilight (shafaq) has completely disappeared.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+    "source_type": "primary",
+    "publisher": "Ўзбекистон мусулмонлари идораси (muslim.uz)",
+    "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+    "quote_language": "uz",
+    "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [
+   {
+    "city_id": "UZ/qarshi",
+    "reason": "Qarshi lies in Qashqadaryo region, whose regional representation of the Muslim Board of Uzbekistan maintains its own official site (nasafziyo.uz) publishing mosque prayer times."
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: An official state Committee on Religious Affairs response letter (reproduced verbatim on namoz-vaqti.uz) names the Muslim Board of Uzbekistan as the body whose annually approved Hijri calendar underpins prayer times, and the Board's Qashqadaryo regional office publishes times on its own site. However, the letter is reproduced on a third-party page rather than the Board's own domain, and no national official timetable page on muslim.uz was located. | a1: Primary Board pages state the Hanafi Asr (2x shadow) and the Board publishes its own daily timetable on muslim.uz, but no published Fajr/Isha angle, offsets or high-latitude rule was found. | a2: The state Committee on Religious Affairs does not appear to publish prayer times or a calculation method; the Muslim Board (a1) does.",
+   "doubts": [
+    "No national prayer-timetable page was found on muslim.uz itself; the actual nationwide tables appear on third-party sites (namoz-vaqti.uz, namozvaqti.uz, islom.uz).",
+    "The Committee on Religious Affairs' role is supervisory (it referred the inquiry to the Muslim Board), so whether the Committee or the Board is the primary publisher of the official timetable is not fully settled.",
+    "The nasafziyo.uz footer quote was confirmed via search snippet of the exact URL; the page fetch showed the times table but not the footer verbatim.",
+    "islom.uz/taqvim (community site, Ahl-e Sunna wa Jamaa slogan) also publishes prayer times, but its relation to the Board could not be verified.",
+    "Fajr and Isha angles not published; back-calculation from one day suggests about 15.5 and 15 degrees but is unsourced",
+    "Precaution (ehtiyot) minutes on Dhuhr/Maghrib/Isha appear in the timetable but are not documented",
+    "No high-latitude rule found (max latitude 42.5, probably not needed)",
+    "No page found in which the Committee states any prayer-time parameter or delegates it explicitly to the Muslim Board"
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:25Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1, a2)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+    "domain": "namoz-vaqti.uz",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+    "domain": "namoz-vaqti.uz",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://nasafziyo.uz/index.php?do=static&page=maszhid-namoz-vatlari",
+    "domain": "nasafziyo.uz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.muslim.uz/uz/e/post/16999-namoz-o-qish-mumkin-va-mumkin-bo-lmagan-vaqtlar",
+    "domain": "muslim.uz",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.muslim.uz/uz/e/post/16999-namoz-o-qish-mumkin-va-mumkin-bo-lmagan-vaqtlar",
+    "domain": "muslim.uz",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+    "domain": "muslim.uz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

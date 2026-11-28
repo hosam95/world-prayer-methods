@@ -1,0 +1,87 @@
+{
+ "city_id": "AO/lubango",
+ "city": "Lubango",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "AO.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AO/lubango",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, 2020 Report on International Religious Freedom: Angola)",
+    "quote": "Requests for official recognition submitted in 2019 by two Muslim organizations, CISA (Islamic Community of Angola) and COIA (also translated as the Islamic Community of Angola), remained pending.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional or city authority found; the unrecognised national community bodies are the only candidates and publish no method.",
+   "doubts": [
+    "Neither COIA (a1) nor CISA (a2) publishes a timetable or parameters that could be found; a1 is chosen only as the first listed community body, a2 is equally plausible.",
+    "No regional Islamic authority found for this province; Islam is not officially recognised in Angola."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Community of Angola (COIA)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.ecoi.net/en/document/2051503.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No timetable, website or method from COIA or CISA found.; authorities: A 2023 article mentions an Angolan Islamic Council (Consia), page blocked (HTTP 403); relation to COIA/CISA unclear.; authorities: AlAdhan's Umm al-Qura default is not evidence of local practice.)"
+  ]
+ }
+}

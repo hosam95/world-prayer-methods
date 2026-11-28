@@ -1,0 +1,288 @@
+{
+ "iso2": "HU",
+ "country": "Hungary",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "HU",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Hungarian Muslim Church (Muslims of Hungary)",
+      "name_original": "Magyarországi Muszlimok Egyháza (MME)",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://iszlam.com/",
+      "source_type": "primary",
+      "publisher": "Magyarországi Muszlimok Egyháza",
+      "quote": "A Magyarországi Muszlimok Egyházának honlapja",
+      "quote_language": "hu",
+      "quote_gloss_en": "The website of the Hungarian Muslim Church (Magyarorszagi Muszlimok Egyhaza).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+      "source_type": "primary",
+      "publisher": "Magyarországi Muszlimok Egyháza",
+      "quote": "Itt találja a magyarországi imaidőket hónapokra bontva, januártól decemberig.",
+      "quote_language": "hu",
+      "quote_gloss_en": "Here you find the prayer times for Hungary broken down by month, from January to December.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Islam is a minority religion in Hungary with no single state prayer-time authority; the Hungarian Muslim Church (MME), which runs mosques in Budapest, Szeged, Pecs and Miskolc, publishes monthly and daily prayer times for Hungary on its own site.",
+     "doubts": [
+      "Other bodies exist (e.g. Magyar Iszlam Kozosseg, per secondary search summaries) but no timetable from them was found.",
+      "MME's static monthly tables (e.g. November) and its live daily Budapest widget (22 Nov 2026: maghrib 16:01) appear to come from different calculations; the monthly tables may be outdated."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No methodology stated on iszlam.com. The site shows a live daily Budapest widget (22 Nov 2026: fajr 5:10, sunrise 6:58, dhuhr 11:30, asr 13:42, maghrib 16:01, isha 17:44) and static monthly tables (no year, 12-hour afternoon times) that look like a different, possibly outdated calculation. The Al-Huda mosque (Budapest) of the same church also publishes times on Mawaqit (secondary)."
+     },
+     "official_timetable_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+       "source_type": "primary",
+       "publisher": "Magyarországi Muszlimok Egyháza",
+       "quote": "Itt találja a magyarországi imaidőket hónapokra bontva, januártól decemberig.",
+       "quote_language": "hu",
+       "quote_gloss_en": "Here you find the prayer times for Hungary broken down by month, from January to December.",
+       "supports": {},
+       "retrieved_at": "2026-11-22"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "MME publishes prayer-time tables but no page states the Fajr/Isha angles, Asr school, offsets or high-latitude rule.",
+      "doubts": [
+       "Fajr, Isha, Asr, offsets and summer high-latitude handling (Budapest 47.5 N) unknown.",
+       "The static monthly tables and the daily widget disagree in style and possibly in method; reverse-engineering either needs care."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-23T01:55:16Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "HU/budapest",
+     "place_name": "Budapest (Napi imaidő)",
+     "rows": [
+      {
+       "date": "2026-11-22",
+       "fajr": "05:10",
+       "sunrise": "06:58",
+       "dhuhr": "11:30",
+       "asr": "13:42",
+       "maghrib": "16:01",
+       "isha": "17:44"
+      }
+     ],
+     "column_notes": "Daily widget: Hajnali fadzsr, Napkelte (sunrise), Déli dhuhr, Délutáni aszr, Esti maghrib, Éjszakai isá.",
+     "notes": "Only the daily widget dated '2026. november 22., vasárnap' has a certain Gregorian date. The monthly tables (January-December, only days 1-5 visible) print no year, so they were skipped; they use 12-hour times for Asr/Maghrib/Isha (e.g. November day 1: 5:03 6:27 11:28 2:01 4:27 5:53)."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "HU",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Hungarian Muslim Church (Muslims of Hungary)",
+    "name_original": "Magyarországi Muszlimok Egyháza (MME)",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No methodology stated on iszlam.com. The site shows a live daily Budapest widget (22 Nov 2026: fajr 5:10, sunrise 6:58, dhuhr 11:30, asr 13:42, maghrib 16:01, isha 17:44) and static monthly tables (no year, 12-hour afternoon times) that look like a different, possibly outdated calculation. The Al-Huda mosque (Budapest) of the same church also publishes times on Mawaqit (secondary)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://iszlam.com/",
+    "source_type": "primary",
+    "publisher": "Magyarországi Muszlimok Egyháza",
+    "quote": "A Magyarországi Muszlimok Egyházának honlapja",
+    "quote_language": "hu",
+    "quote_gloss_en": "The website of the Hungarian Muslim Church (Magyarorszagi Muszlimok Egyhaza).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+    "source_type": "primary",
+    "publisher": "Magyarországi Muszlimok Egyháza",
+    "quote": "Itt találja a magyarországi imaidőket hónapokra bontva, januártól decemberig.",
+    "quote_language": "hu",
+    "quote_gloss_en": "Here you find the prayer times for Hungary broken down by month, from January to December.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+    "source_type": "primary",
+    "publisher": "Magyarországi Muszlimok Egyháza",
+    "quote": "Itt találja a magyarországi imaidőket hónapokra bontva, januártól decemberig.",
+    "quote_language": "hu",
+    "quote_gloss_en": "Here you find the prayer times for Hungary broken down by month, from January to December.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Islam is a minority religion in Hungary with no single state prayer-time authority; the Hungarian Muslim Church (MME), which runs mosques in Budapest, Szeged, Pecs and Miskolc, publishes monthly and daily prayer times for Hungary on its own site. | a1: MME publishes prayer-time tables but no page states the Fajr/Isha angles, Asr school, offsets or high-latitude rule.",
+   "doubts": [
+    "Other bodies exist (e.g. Magyar Iszlam Kozosseg, per secondary search summaries) but no timetable from them was found.",
+    "MME's static monthly tables (e.g. November) and its live daily Budapest widget (22 Nov 2026: maghrib 16:01) appear to come from different calculations; the monthly tables may be outdated.",
+    "Fajr, Isha, Asr, offsets and summer high-latitude handling (Budapest 47.5 N) unknown.",
+    "The static monthly tables and the daily widget disagree in style and possibly in method; reverse-engineering either needs care."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Other bodies exist (e.g. Magyar Iszlam Kozosseg, per secondary search summaries) but no timetable from them was found.",
+    "authorities: MME's static monthly tables (e.g. November) and its live daily Budapest widget (22 Nov 2026: maghrib 16:01) appear to come from different calculations; the monthly tables may be outdated."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://iszlam.com/",
+    "domain": "iszlam.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+    "domain": "iszlam.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+    "domain": "iszlam.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Other bodies exist (e.g. Magyar Iszlam Kozosseg, per secondary search summaries) but no timetable from them was found.; authorities: MME's static monthly tables (e.g. November) and its live daily Budapest widget (22 Nov 2026: maghrib 16:01) appear to come from different calculations; the monthly tables may be outdated.)"
+  ]
+ }
+}

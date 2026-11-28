@@ -1,0 +1,372 @@
+{
+ "iso2": "BF",
+ "country": "Burkina Faso",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 516,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "BF",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Federation of Islamic Associations of Burkina (FAIB)",
+      "name_original": "Fédération des Associations Islamiques du Burkina (FAIB)",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://www.facebook.com/FAIBofficielle/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://islam.zmo.de/s/westafrica/item/572",
+      "source_type": "secondary",
+      "publisher": "IWAC – Islam West Africa Collection (zmo.de)",
+      "quote": "Fédération regroupant plus de 200 associations islamiques burkinabè et principal porte-parole de la communauté musulmane du pays",
+      "quote_language": "fr",
+      "quote_gloss_en": "Federation bringing together more than 200 Burkinabe Islamic associations and the main representative of the country's Muslim community",
+      "supports": {},
+      "retrieved_at": "2026-07-04"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://lefaso.net/spip.php?article144516",
+      "source_type": "secondary",
+      "publisher": "leFaso.net, republishing FAIB communiqué dated 17 February 2026",
+      "quote": "Dans un communiqué en date du 17 février 2026, la Fédération des Associations islamiques du Burkina (FAIB) a annoncé que le jeûne du Ramadan débutera au Burkina Faso le jeudi 19 février 2026.",
+      "quote_language": "fr",
+      "quote_gloss_en": "In a communiqué dated 17 February 2026, the FAIB announced that the fasting of Ramadan will begin in Burkina Faso on Thursday 19 February 2026.",
+      "supports": {},
+      "retrieved_at": "2026-07-04"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://lefaso.net/spip.php?article144516",
+      "source_type": "secondary",
+      "publisher": "leFaso.net, republishing FAIB communiqué dated 17 February 2026",
+      "quote": "Aussi la FAIB met-elle à la disposition des fidèles musulmans via sa page Facebook, un calendrier de début et de rupture du jeûne par région.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The FAIB also makes available to Muslim worshippers, via its Facebook page, a calendar of the start and breaking of the fast by region.",
+      "supports": {},
+      "retrieved_at": "2026-07-04"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "BF",
+      "source_url": "https://faib-calendrier-ramadan.guelya.com/",
+      "quote": "NB : Il existe 15 mn entre l’Imsak (Abstention) et la prière de Soubh (Fadjir)",
+      "quote_language": "fr",
+      "why": "Third-party mirror of the FAIB Ramadan 2026 Imsak/Iftar calendar for Ouagadougou; states a 15-minute offset between Imsak and Fajr, relevant to the later parameters job."
+     },
+     {
+      "category": "edge_case",
+      "country": "BF",
+      "source_url": "https://faib.bf/",
+      "quote": "Welcome to our website. We are dedicated to providing quality content and services.",
+      "quote_language": "en",
+      "why": "FAIB's official domain faib.bf is a defunct casino-spam page, so no primary source can be retrieved from the federation's own website; FAIB publishes via its official Facebook page instead."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FAIB is clearly the single national umbrella body for Burkina Faso's Muslim community and it publishes the official fasting calendar (by region/city) plus moon-sighting decisions, but all evidence is via secondary press republications of its communiqués, and no official daily five-prayer timetable was found.",
+     "doubts": [
+      "FAIB's own domain faib.bf is defunct (casino spam), so no primary source from the federation's own website could be cited.",
+      "Evidence covers the Ramadan imsak/iftar calendar and moon-sighting announcements, not a daily five-prayer official timetable.",
+      "AlAdhan's default 'Morocco' method for Burkina Faso cities could not be checked against any official Burkina source.",
+      "FAIB's calendar is published 'par région' on its Facebook page; the Facebook page content itself was not retrievable, so region/city variants are unverified.",
+      "No state ministry or awqaf publishing prayer times was found; it is unknown whether a state role exists."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 194,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No calculation parameters found for FAIB. The faib.bf domain appears hijacked (homepage now serves casino/spam links; /la-priere/ returns 404). FAIB publishes timetables via its Facebook page (FAIBofficielle), which is login-walled and could not be fetched. A Burkina app page claims Ouagadougou uses the World Islamic League method, but this is an app default, not an FAIB publication. Burkina Faso's max major-city latitude is ~13.6°, so no high-latitude rule would be triggered in practice."
+     },
+     "official_timetable_url": "https://www.facebook.com/FAIBofficielle/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://www.wakatsera.com/tabaski-les-horaires-des-prieres-au-niveau-des-grands-espaces-a-ouagadougou/",
+       "source_type": "secondary",
+       "publisher": "Wakat Séra",
+       "quote": "Nous vous proposons les horaires des prières au niveau des grands espaces à Ouagadougou, selon la Fédération des associations islamiques du Burkina.",
+       "quote_language": "fr",
+       "quote_gloss_en": "We offer the prayer times at the large open-air venues in Ouagadougou, according to the Federation of Islamic Associations of Burkina (FAIB).",
+       "supports": {},
+       "retrieved_at": "2026-07-08"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://timesprayers.com/fr/prayer-times-in-ouagadougou",
+       "source_type": "secondary",
+       "publisher": "TimesPrayers (app)",
+       "quote": "Les heures de prière à Ouagadougou, Burkina Faso sont calculées selon la méthode Ligue Islamique Mondiale, une méthode de calcul standard qui utilise les coordonnées de la ville (longitude et latitude) pour déterminer précisément Fajr, le lever du soleil, Dhuhr, Asr, Maghrib et Isha.",
+       "quote_language": "fr",
+       "quote_gloss_en": "Prayer times in Ouagadougou, Burkina Faso are calculated according to the World Islamic League method, a standard calculation method using the city's coordinates (longitude and latitude) to precisely determine Fajr, sunrise, Dhuhr, Asr, Maghrib and Isha.",
+       "supports": {},
+       "retrieved_at": "2026-07-08"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The FAIB official website (faib.bf) is hijacked and its Facebook page is login-walled, so no primary source stating the calculation parameters could be retrieved; the only evidence found is that FAIB publishes official Ouagadougou timetables, and an app's claim that Ouagadougou uses the World Islamic League method (18°/17°, standard Asr), which is not attributable to FAIB itself.",
+      "doubts": [
+       "Fajr angle not found in any source",
+       "Isha angle/interval not found in any source",
+       "Asr school not found in any source",
+       "No evidence on minute offsets or high-latitude rule",
+       "The World Islamic League method claim comes from an app, not from FAIB",
+       "FAIB timetables on Facebook could not be verified due to login wall"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "BF",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Federation of Islamic Associations of Burkina (FAIB)",
+    "name_original": "Fédération des Associations Islamiques du Burkina (FAIB)",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.facebook.com/FAIBofficielle/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No calculation parameters found for FAIB. The faib.bf domain appears hijacked (homepage now serves casino/spam links; /la-priere/ returns 404). FAIB publishes timetables via its Facebook page (FAIBofficielle), which is login-walled and could not be fetched. A Burkina app page claims Ouagadougou uses the World Islamic League method, but this is an app default, not an FAIB publication. Burkina Faso's max major-city latitude is ~13.6°, so no high-latitude rule would be triggered in practice."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://islam.zmo.de/s/westafrica/item/572",
+    "source_type": "secondary",
+    "publisher": "IWAC – Islam West Africa Collection (zmo.de)",
+    "quote": "Fédération regroupant plus de 200 associations islamiques burkinabè et principal porte-parole de la communauté musulmane du pays",
+    "quote_language": "fr",
+    "quote_gloss_en": "Federation bringing together more than 200 Burkinabe Islamic associations and the main representative of the country's Muslim community",
+    "supports": {},
+    "retrieved_at": "2026-07-04"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://lefaso.net/spip.php?article144516",
+    "source_type": "secondary",
+    "publisher": "leFaso.net, republishing FAIB communiqué dated 17 February 2026",
+    "quote": "Dans un communiqué en date du 17 février 2026, la Fédération des Associations islamiques du Burkina (FAIB) a annoncé que le jeûne du Ramadan débutera au Burkina Faso le jeudi 19 février 2026.",
+    "quote_language": "fr",
+    "quote_gloss_en": "In a communiqué dated 17 February 2026, the FAIB announced that the fasting of Ramadan will begin in Burkina Faso on Thursday 19 February 2026.",
+    "supports": {},
+    "retrieved_at": "2026-07-04"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://lefaso.net/spip.php?article144516",
+    "source_type": "secondary",
+    "publisher": "leFaso.net, republishing FAIB communiqué dated 17 February 2026",
+    "quote": "Aussi la FAIB met-elle à la disposition des fidèles musulmans via sa page Facebook, un calendrier de début et de rupture du jeûne par région.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The FAIB also makes available to Muslim worshippers, via its Facebook page, a calendar of the start and breaking of the fast by region.",
+    "supports": {},
+    "retrieved_at": "2026-07-04"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.wakatsera.com/tabaski-les-horaires-des-prieres-au-niveau-des-grands-espaces-a-ouagadougou/",
+    "source_type": "secondary",
+    "publisher": "Wakat Séra",
+    "quote": "Nous vous proposons les horaires des prières au niveau des grands espaces à Ouagadougou, selon la Fédération des associations islamiques du Burkina.",
+    "quote_language": "fr",
+    "quote_gloss_en": "We offer the prayer times at the large open-air venues in Ouagadougou, according to the Federation of Islamic Associations of Burkina (FAIB).",
+    "supports": {},
+    "retrieved_at": "2026-07-08"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://timesprayers.com/fr/prayer-times-in-ouagadougou",
+    "source_type": "secondary",
+    "publisher": "TimesPrayers (app)",
+    "quote": "Les heures de prière à Ouagadougou, Burkina Faso sont calculées selon la méthode Ligue Islamique Mondiale, une méthode de calcul standard qui utilise les coordonnées de la ville (longitude et latitude) pour déterminer précisément Fajr, le lever du soleil, Dhuhr, Asr, Maghrib et Isha.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Prayer times in Ouagadougou, Burkina Faso are calculated according to the World Islamic League method, a standard calculation method using the city's coordinates (longitude and latitude) to precisely determine Fajr, sunrise, Dhuhr, Asr, Maghrib and Isha.",
+    "supports": {},
+    "retrieved_at": "2026-07-08"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "BF",
+    "source_url": "https://faib-calendrier-ramadan.guelya.com/",
+    "quote": "NB : Il existe 15 mn entre l’Imsak (Abstention) et la prière de Soubh (Fadjir)",
+    "quote_language": "fr",
+    "why": "Third-party mirror of the FAIB Ramadan 2026 Imsak/Iftar calendar for Ouagadougou; states a 15-minute offset between Imsak and Fajr, relevant to the later parameters job."
+   },
+   {
+    "category": "edge_case",
+    "country": "BF",
+    "source_url": "https://faib.bf/",
+    "quote": "Welcome to our website. We are dedicated to providing quality content and services.",
+    "quote_language": "en",
+    "why": "FAIB's official domain faib.bf is a defunct casino-spam page, so no primary source can be retrieved from the federation's own website; FAIB publishes via its official Facebook page instead."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: FAIB is clearly the single national umbrella body for Burkina Faso's Muslim community and it publishes the official fasting calendar (by region/city) plus moon-sighting decisions, but all evidence is via secondary press republications of its communiqués, and no official daily five-prayer timetable was found. | a1: The FAIB official website (faib.bf) is hijacked and its Facebook page is login-walled, so no primary source stating the calculation parameters could be retrieved; the only evidence found is that FAIB publishes official Ouagadougou timetables, and an app's claim that Ouagadougou uses the World Islamic League method (18°/17°, standard Asr), which is not attributable to FAIB itself.",
+   "doubts": [
+    "FAIB's own domain faib.bf is defunct (casino spam), so no primary source from the federation's own website could be cited.",
+    "Evidence covers the Ramadan imsak/iftar calendar and moon-sighting announcements, not a daily five-prayer official timetable.",
+    "AlAdhan's default 'Morocco' method for Burkina Faso cities could not be checked against any official Burkina source.",
+    "FAIB's calendar is published 'par région' on its Facebook page; the Facebook page content itself was not retrievable, so region/city variants are unverified.",
+    "No state ministry or awqaf publishing prayer times was found; it is unknown whether a state role exists.",
+    "Fajr angle not found in any source",
+    "Isha angle/interval not found in any source",
+    "Asr school not found in any source",
+    "No evidence on minute offsets or high-latitude rule",
+    "The World Islamic League method claim comes from an app, not from FAIB",
+    "FAIB timetables on Facebook could not be verified due to login wall"
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:13Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://islam.zmo.de/s/westafrica/item/572",
+    "domain": "zmo.de",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://lefaso.net/spip.php?article144516",
+    "domain": "lefaso.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://lefaso.net/spip.php?article144516",
+    "domain": "lefaso.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.wakatsera.com/tabaski-les-horaires-des-prieres-au-niveau-des-grands-espaces-a-ouagadougou/",
+    "domain": "wakatsera.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://timesprayers.com/fr/prayer-times-in-ouagadougou",
+    "domain": "timesprayers.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

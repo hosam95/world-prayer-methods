@@ -1,0 +1,540 @@
+{
+ "iso2": "TN",
+ "country": "Tunisia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 333,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "TN",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "National Institute of Meteorology (INM)",
+      "name_original": null,
+      "type": "official_timetable_publisher",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.meteo.tn/fr/heures-prieres"
+     },
+     {
+      "id": "a2",
+      "name": "Ministry of Religious Affairs",
+      "name_original": "وزارة الشؤون الدينية",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.meteo.tn/fr/heures-prieres",
+      "source_type": "primary",
+      "publisher": "Institut National de la Météorologie (INM)",
+      "quote": "Les heures de prières | Institut National de la Météorologie",
+      "quote_language": "fr",
+      "quote_gloss_en": "Prayer times | National Institute of Meteorology",
+      "supports": {},
+      "retrieved_at": "2026-10-12"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://salam-muslim.com/horaires-priere/tunis/",
+      "source_type": "secondary",
+      "publisher": "salam-muslim.com",
+      "quote": "Celui de la mosquée, et derrière elle la grille officielle publiée par l'Institut national de la météorologie, gouvernorat par gouvernorat : c'est la référence nationale, celle que suivent les mosquées, et c'est elle qui fait foi sur place.",
+      "quote_language": "fr",
+      "quote_gloss_en": "That of the mosque, and behind it the official grid published by the National Institute of Meteorology, governorate by governorate: it is the national reference, the one the mosques follow, and it is the one that is authoritative on the ground.",
+      "supports": {},
+      "retrieved_at": "2026-10-12"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://salam-muslim.com/horaires-priere/tunis/",
+      "source_type": "secondary",
+      "publisher": "salam-muslim.com",
+      "quote": "Le ministère des Affaires religieuses est l'autorité de tutelle du culte, et le Mufti de la République proclame le début des mois lunaires, ramadan et Aïd.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry of Religious Affairs is the supervisory authority for worship, and the Mufti of the Republic proclaims the beginning of the lunar months, Ramadan and Aid.",
+      "supports": {},
+      "retrieved_at": "2026-10-12"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "edge_case",
+      "country": "TN",
+      "source_url": "https://www.meteo.tn/fr/heures-prieres",
+      "quote": "Les heures de prières | Institut National de la Météorologie",
+      "quote_language": "fr",
+      "why": "Tunisia's official prayer times are published by a secular meteorological agency (INM), a public establishment under the Ministry of Transport rather than by the religious ministry, which affects how the package attributes the data source."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "A primary page (meteo.tn/fr/heures-prieres) confirms the National Institute of Meteorology publishes a national prayer-times grid, and secondary sources say it is the official reference followed by mosques; the Ministry of Religious Affairs is only described by secondary sources as the worship supervisory authority and its own site shows no prayer-times page.",
+     "doubts": [
+      "The INM timetable table itself is JavaScript-rendered, so the grid content was not directly visible in the fetched page text.",
+      "The status of the INM grid as the authoritative/official one rests on a secondary travel-guide source, not on a legal text.",
+      "The relationship between INM and the Ministry of Religious Affairs (who mandates the published angles) is not documented in any fetched primary source.",
+      "prayertimes.cc labels its method 'Ministère des Affaires religieuses', creating ambiguous third-party attribution, though that is a third-party label, not a primary source."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 18,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Angles only from AlAdhan's 'Tunisia' method (secondary); INM publishes daily times without stating its method. Sample INM page 2026-10-27 (Tunis): Maghrib 17:30, Isha 18:55."
+     },
+     "official_timetable_url": "https://www.meteo.tn/fr/heures-prieres",
+     "claims": [
+      {
+       "about": "timetable",
+       "source_url": "https://www.meteo.tn/fr/heures-prieres",
+       "source_type": "primary",
+       "publisher": "Institut National de la Météorologie (INM), Tunisia",
+       "quote": "Les heures de prières | Institut National de la Météorologie",
+       "quote_language": "fr",
+       "quote_gloss_en": "Prayer times | National Institute of Meteorology",
+       "supports": {},
+       "retrieved_at": "2026-10-27",
+       "authority_id": "a1"
+      },
+      {
+       "about": "usage",
+       "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
+       "source_type": "secondary",
+       "publisher": "Kapitalis",
+       "quote": "حسب الحساب الفلكي الذي أعلن عنه المعهد الوطني للرصد الجوي على موقعه الرسمي، مواعيد الافطار و السحور في تونس حسب الولايات خلال شهر رمضان لسنة 2022 م – 1443 هـ ستكون كالآتي",
+       "quote_language": "ar",
+       "quote_gloss_en": "According to the astronomical calculation announced by the National Institute of Meteorology on its official site, iftar and suhoor times in Tunisia by governorate for Ramadan 2022 / 1443 AH will be as follows",
+       "supports": {},
+       "retrieved_at": "2026-10-27",
+       "authority_id": "a1"
+      },
+      {
+       "about": "parameters",
+       "source_url": "https://api.aladhan.com/v1/methods",
+       "source_type": "secondary",
+       "publisher": "AlAdhan API",
+       "quote": "\"name\":\"Tunisia\",\"params\":{\"Fajr\":18,\"Isha\":18}",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-10-27",
+       "authority_id": "a1"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "INM publishes the official daily times but no methodology was found; Fajr 18 / Isha 18 comes only from AlAdhan's method list.",
+      "doubts": [
+       "No primary statement of Fajr/Isha angles, Asr school, offsets or rounding.",
+       "Ministry site affaires-religieuses.tn returned HTTP 503."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 18,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No Ministry publication found; Ramadan timings reported as computed by INM (a1). Angles only from AlAdhan's 'Tunisia' method (secondary), which AlAdhan does not attribute to a named body."
+     },
+     "official_timetable_url": "https://www.meteo.tn/fr/heures-prieres",
+     "claims": [
+      {
+       "about": "usage",
+       "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
+       "source_type": "secondary",
+       "publisher": "Kapitalis",
+       "quote": "حسب الحساب الفلكي الذي أعلن عنه المعهد الوطني للرصد الجوي على موقعه الرسمي، مواعيد الافطار و السحور في تونس حسب الولايات خلال شهر رمضان لسنة 2022 م – 1443 هـ ستكون كالآتي",
+       "quote_language": "ar",
+       "quote_gloss_en": "According to the astronomical calculation announced by the National Institute of Meteorology on its official site, iftar and suhoor times in Tunisia by governorate for Ramadan 2022 / 1443 AH will be as follows",
+       "supports": {},
+       "retrieved_at": "2026-10-27",
+       "authority_id": "a2"
+      },
+      {
+       "about": "parameters",
+       "source_url": "https://api.aladhan.com/v1/methods",
+       "source_type": "secondary",
+       "publisher": "AlAdhan API",
+       "quote": "\"name\":\"Tunisia\",\"params\":{\"Fajr\":18,\"Isha\":18}",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-10-27",
+       "authority_id": "a2"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The Ministry's site was unreachable (503) and no Ministry methodology was found; times appear to be computed by INM, and only AlAdhan gives 18/18.",
+      "doubts": [
+       "Ministry's own method, offsets and Asr school unknown.",
+       "Unclear whether the Ministry and INM use the same parameters."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "TN",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "National Institute of Meteorology (INM)",
+    "name_original": null,
+    "type": "official_timetable_publisher",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.meteo.tn/fr/heures-prieres",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Angles only from AlAdhan's 'Tunisia' method (secondary); INM publishes daily times without stating its method. Sample INM page 2026-10-27 (Tunis): Maghrib 17:30, Isha 18:55."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Ministry of Religious Affairs",
+    "name_original": "وزارة الشؤون الدينية",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.meteo.tn/fr/heures-prieres",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No Ministry publication found; Ramadan timings reported as computed by INM (a1). Angles only from AlAdhan's 'Tunisia' method (secondary), which AlAdhan does not attribute to a named body."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.meteo.tn/fr/heures-prieres",
+    "source_type": "primary",
+    "publisher": "Institut National de la Météorologie (INM)",
+    "quote": "Les heures de prières | Institut National de la Météorologie",
+    "quote_language": "fr",
+    "quote_gloss_en": "Prayer times | National Institute of Meteorology",
+    "supports": {},
+    "retrieved_at": "2026-10-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://salam-muslim.com/horaires-priere/tunis/",
+    "source_type": "secondary",
+    "publisher": "salam-muslim.com",
+    "quote": "Celui de la mosquée, et derrière elle la grille officielle publiée par l'Institut national de la météorologie, gouvernorat par gouvernorat : c'est la référence nationale, celle que suivent les mosquées, et c'est elle qui fait foi sur place.",
+    "quote_language": "fr",
+    "quote_gloss_en": "That of the mosque, and behind it the official grid published by the National Institute of Meteorology, governorate by governorate: it is the national reference, the one the mosques follow, and it is the one that is authoritative on the ground.",
+    "supports": {},
+    "retrieved_at": "2026-10-12"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://salam-muslim.com/horaires-priere/tunis/",
+    "source_type": "secondary",
+    "publisher": "salam-muslim.com",
+    "quote": "Le ministère des Affaires religieuses est l'autorité de tutelle du culte, et le Mufti de la République proclame le début des mois lunaires, ramadan et Aïd.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The Ministry of Religious Affairs is the supervisory authority for worship, and the Mufti of the Republic proclaims the beginning of the lunar months, Ramadan and Aid.",
+    "supports": {},
+    "retrieved_at": "2026-10-12"
+   },
+   {
+    "about": "timetable",
+    "source_url": "https://www.meteo.tn/fr/heures-prieres",
+    "source_type": "primary",
+    "publisher": "Institut National de la Météorologie (INM), Tunisia",
+    "quote": "Les heures de prières | Institut National de la Météorologie",
+    "quote_language": "fr",
+    "quote_gloss_en": "Prayer times | National Institute of Meteorology",
+    "supports": {},
+    "retrieved_at": "2026-10-27",
+    "authority_id": "a1"
+   },
+   {
+    "about": "usage",
+    "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
+    "source_type": "secondary",
+    "publisher": "Kapitalis",
+    "quote": "حسب الحساب الفلكي الذي أعلن عنه المعهد الوطني للرصد الجوي على موقعه الرسمي، مواعيد الافطار و السحور في تونس حسب الولايات خلال شهر رمضان لسنة 2022 م – 1443 هـ ستكون كالآتي",
+    "quote_language": "ar",
+    "quote_gloss_en": "According to the astronomical calculation announced by the National Institute of Meteorology on its official site, iftar and suhoor times in Tunisia by governorate for Ramadan 2022 / 1443 AH will be as follows",
+    "supports": {},
+    "retrieved_at": "2026-10-27",
+    "authority_id": "a1"
+   },
+   {
+    "about": "parameters",
+    "source_url": "https://api.aladhan.com/v1/methods",
+    "source_type": "secondary",
+    "publisher": "AlAdhan API",
+    "quote": "\"name\":\"Tunisia\",\"params\":{\"Fajr\":18,\"Isha\":18}",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-10-27",
+    "authority_id": "a1"
+   },
+   {
+    "about": "usage",
+    "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
+    "source_type": "secondary",
+    "publisher": "Kapitalis",
+    "quote": "حسب الحساب الفلكي الذي أعلن عنه المعهد الوطني للرصد الجوي على موقعه الرسمي، مواعيد الافطار و السحور في تونس حسب الولايات خلال شهر رمضان لسنة 2022 م – 1443 هـ ستكون كالآتي",
+    "quote_language": "ar",
+    "quote_gloss_en": "According to the astronomical calculation announced by the National Institute of Meteorology on its official site, iftar and suhoor times in Tunisia by governorate for Ramadan 2022 / 1443 AH will be as follows",
+    "supports": {},
+    "retrieved_at": "2026-10-27",
+    "authority_id": "a2"
+   },
+   {
+    "about": "parameters",
+    "source_url": "https://api.aladhan.com/v1/methods",
+    "source_type": "secondary",
+    "publisher": "AlAdhan API",
+    "quote": "\"name\":\"Tunisia\",\"params\":{\"Fajr\":18,\"Isha\":18}",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-10-27",
+    "authority_id": "a2"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "edge_case",
+    "country": "TN",
+    "source_url": "https://www.meteo.tn/fr/heures-prieres",
+    "quote": "Les heures de prières | Institut National de la Météorologie",
+    "quote_language": "fr",
+    "why": "Tunisia's official prayer times are published by a secular meteorological agency (INM), a public establishment under the Ministry of Transport rather than by the religious ministry, which affects how the package attributes the data source."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: A primary page (meteo.tn/fr/heures-prieres) confirms the National Institute of Meteorology publishes a national prayer-times grid, and secondary sources say it is the official reference followed by mosques; the Ministry of Religious Affairs is only described by secondary sources as the worship supervisory authority and its own site shows no prayer-times page. | a1: INM publishes the official daily times but no methodology was found; Fajr 18 / Isha 18 comes only from AlAdhan's method list. | a2: The Ministry's site was unreachable (503) and no Ministry methodology was found; times appear to be computed by INM, and only AlAdhan gives 18/18.",
+   "doubts": [
+    "The INM timetable table itself is JavaScript-rendered, so the grid content was not directly visible in the fetched page text.",
+    "The status of the INM grid as the authoritative/official one rests on a secondary travel-guide source, not on a legal text.",
+    "The relationship between INM and the Ministry of Religious Affairs (who mandates the published angles) is not documented in any fetched primary source.",
+    "prayertimes.cc labels its method 'Ministère des Affaires religieuses', creating ambiguous third-party attribution, though that is a third-party label, not a primary source.",
+    "No primary statement of Fajr/Isha angles, Asr school, offsets or rounding.",
+    "Ministry site affaires-religieuses.tn returned HTTP 503.",
+    "Ministry's own method, offsets and Asr school unknown.",
+    "Unclear whether the Ministry and INM use the same parameters."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1, a2)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 7,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://www.meteo.tn/fr/heures-prieres",
+    "domain": "meteo.tn",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/tunis/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/tunis/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.meteo.tn/fr/heures-prieres",
+    "domain": "meteo.tn",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
+    "domain": "kapitalis.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://api.aladhan.com/v1/methods",
+    "domain": "aladhan.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
+    "domain": "kapitalis.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://api.aladhan.com/v1/methods",
+    "domain": "aladhan.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

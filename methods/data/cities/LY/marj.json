@@ -1,0 +1,140 @@
+{
+ "city_id": "LY/marj",
+ "city": "Marj",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LY/marj",
+  "applies": "unknown",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "disputed_territory",
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://menas.co.uk/blog/tensions-between-libyas-madkhali-salafis-and-the-dar-al-ifta",
+    "source_type": "secondary",
+    "publisher": "MENAS Associates",
+    "quote": "Political divisions that escalated in the summer of 2014 resulted in the creation of several parallel bodies based in eastern Libya.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://menas.co.uk/blog/libyas-religious-tensions-bubble-to-the-surface-again",
+    "source_type": "secondary",
+    "publisher": "MENAS Associates",
+    "quote": "which is also in the hands of the Salafists, is equally condemnatory of the Ibadi sect.",
+    "quote_language": "en",
+    "quote_gloss_en": "(Eastern Libya's Awqaf Authority,) which is also in the hands of the Salafists, is equally condemnatory of the Ibadi sect.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The city lies in eastern Libya (Cyrenaica). Secondary sources report a parallel General Authority of Awqaf in the east since 2014 beside the Tripoli-based one; no prayer-time method or timetable of either body was found, so it is unknown whether the times differ.",
+   "doubts": [
+    "No primary page of either the Tripoli or the eastern Awqaf authority stating a calculation method or publishing a timetable was found.",
+    "Which Awqaf body is effective in this city is a political question and is not decided here; Sabha's control has varied and no source checked ties it to either body.",
+    "a1 parameters are null in the country research (secondary sources conflict)."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://apps.apple.com/app/id574303341",
+   "source_type": "secondary",
+   "publisher": "App Store listing of the third-party app Moaden Libya",
+   "quote": "عند فتح التطبيق لأول مرة ستجد أوقات الصلاة مطابقة للمسجد الذي تصلي فيه مع التحديد التلقائي للمدينة, فلست بحاجة لأي إعدادات.",
+   "quote_language": "ar",
+   "quote_gloss_en": "When you open the app for the first time you will find the prayer times matching the mosque you pray in, with automatic city detection, so you need no settings.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": "a1",
+  "authority_name": "General Authority for Endowments and Islamic Affairs, Libya",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary statement of method found on awqaf.gov.ly. Secondary sources conflict: prayertimes.cc attributes Libya to the Egyptian General Survey Authority method (which is 19.5/17.5, but the numbers are NOT stated on the cited page), while timesprayer.com says the Qatari method (18 degrees / Isha 90 min after Maghrib). Angles therefore left null. Highest major-city latitude is 32.9, so a high-latitude rule is likely irrelevant in practice."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://menas.co.uk/blog/tensions-between-libyas-madkhali-salafis-and-the-dar-al-ifta",
+    "domain": "menas.co.uk",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://menas.co.uk/blog/libyas-religious-tensions-bubble-to-the-surface-again",
+    "domain": "menas.co.uk",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://apps.apple.com/app/id574303341",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (No primary page of either the Tripoli or the eastern Awqaf authority stating a calculation method or publishing a timetable was found.; Which Awqaf body is effective in this city is a political question and is not decided here; Sabha's control has varied and no source checked ties it to either body.; a1 parameters are null in the country research (secondary sources conflict).)",
+   "Qwen: contested (a1: Fajr angle unverified (Egyptian 19.5 vs Qatari 18 attributed by conflicting secondary sites); a1: Isha definition unverified (17.5 degree vs 90 minutes after Maghrib); a1: No official methodology page, calendar PDF, or footnote found on awqaf.gov.ly; a1: No high-latitude rule or minute offsets published anywhere found)"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "city_id": "NI/managua",
+ "city": "Managua",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "NI/managua",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No timetable or method from the Centro Cultural Islámico de Nicaragua (Mezquita de Managua / Masjid Abu Bakr As-Siddiq) was found in a short search.",
+   "doubts": [
+    "A prayer-times app lists the Mezquita de Managua but says its iqama times are city-wide estimates, not mosque-submitted.",
+    "Only calculator/aggregator sites (IslamicFinder, UrduPoint, iHadis, eSalah, muslimandquran) came up; they disagree on method (MWL, Karachi, Umm al-Qura defaults) and none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

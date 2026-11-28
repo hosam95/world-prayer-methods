@@ -1,0 +1,98 @@
+{
+ "cities": [
+  {
+   "city_id": "BY/minsk",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://islam.by/2026-noyabr-minsk",
+     "source_type": "primary",
+     "publisher": "islam.by",
+     "quote": "Время намазов в Минске",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer times in Minsk",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a2",
+     "about": "authority_scope",
+     "source_url": "https://en.wikipedia.org/wiki/Islam_in_Belarus",
+     "source_type": "secondary",
+     "publisher": "Wikipedia",
+     "quote": "There are 30 religious organisations officially registered, and 25 religious communities, of which 24 are Sunni and one is Shia. Most Belarusian Muslims are Sunni, of the Hanafi school.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "islam.by (a1) publishes its own Minsk timetable; no other city authority found.",
+    "doubts": [
+     "High-latitude rule unknown: islam.by offers only Nov-Feb month tables and no method page was found; summer (white-night) handling not seen.",
+     "Two muftiates (islam.by/DUM a1 and MRO a2); which is the reference for prayer times is not established by a primary source.",
+     "a1's parameters are only a back-calculation (about Fajr 16, Isha 15), not published."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "BY/homel",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude",
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://islam.by/2026-noyabr-gomel",
+     "source_type": "primary",
+     "publisher": "islam.by",
+     "quote": "Время намаза в Гомеле на сегодня: точное расписание на ноябрь 2026",
+     "quote_language": "ru",
+     "quote_gloss_en": "Prayer time in Gomel today: exact schedule for November 2026",
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "authority_scope",
+     "source_url": "https://en.wikipedia.org/wiki/Islam_in_Belarus",
+     "source_type": "secondary",
+     "publisher": "Wikipedia",
+     "quote": "There are 30 religious organisations officially registered, and 25 religious communities, of which 24 are Sunni and one is Shia. Most Belarusian Muslims are Sunni, of the Hanafi school.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "islam.by (a1) lists Gomel as a timetable city, so the national community source applies; values not verified.",
+    "doubts": [
+     "High-latitude rule unknown: islam.by offers only Nov-Feb month tables and no method page was found; summer (white-night) handling not seen.",
+     "Two muftiates (islam.by/DUM a1 and MRO a2); which is the reference for prayer times is not established by a primary source.",
+     "Without JavaScript the Gomel page renders the Minsk table (h1 'Минске', identical rows), so Gomel's own times and any longitude shift could not be checked."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

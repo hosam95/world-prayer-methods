@@ -1,0 +1,56 @@
+{
+ "city_id": "MX/durango",
+ "city": "Durango",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MX/durango",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Mexico has no national prayer-time authority, and no mosque, Islamic centre or body in Durango publishing its own timetable or stating a calculation method was found.",
+   "doubts": [
+    "Searches (Spanish) for a Durango mosque/Islamic centre timetable found only directories and calculator/aggregator sites (IslamicFinder, salatomatic, zabihah, pray.zone, app2mob); app2mob shows 'Calculation method Muslim World League' for every Mexican city page, which is the site's own default, not local usage. app2mob's 'durango' page even resolves to Durango, Spain.",
+    "No Mawaqit listing for a Mexican mosque was found (Mawaqit search API not reachable by plain HTTP)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "iso2": "SE",
+ "reviewed_by": "claude-subagent",
+ "batch": "s15",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Islam.nu and Islamiska Forbundet (Stockholm Mosque) are real, major Swedish Muslim timetable publishers; no state authority exists. Possible missed (recollection, unverified): Sveriges Muslimska Rad; the files flag Diyanet, Ahmadiyya and Shia centres as unresearched."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 5,
+   "note": "Islam.nu 18/17: quote is in the PDF but describes the MWL fatwa; the PDF says Islam.nu chose to follow Islamic Finder, so 18/17 reaches Islam.nu via a third party. The PDF is on cdn.byenah.com, labelled primary though not an islam.nu host. a2 Isha 16 (Arabic) is in the page and correct; Fajr 18 and the high-latitude rule come from the Diyanet-hosted Congress declaration marked secondary. The Islamiska Forbundet source page reproduces the Congress statement; no sentence says the Association adopts it (Qwen admits). One a1 quote is rejected."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "Country T4 (no national authority); a1/a2 T3 follow the rules; a2 is T3 only because its Fajr claim sits on a secondary domain although Diyanet hosts the Congress text."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 3,
+   "note": "Stockholm, Gothenburg, Umea all use a2, community_split, high_latitude. The 21 June rows quoted are from islam.nu (a1) pages, while the Umea reasoning attributes the 5-hour-night replacement (Maghrib 23:07, Isha 00:00) to a2; the flag is real either way. The SE.a2 timetable file has no rows (city list only)."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "SE/a2",
+   "description": "Adoption of the 2021 Congress scheme by Islamiska Forbundet is inferred from a page that reproduces Congress documents; no sentence states it follows them for its Swedish tables."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "SE/a1",
+   "description": "'primary' PDF is hosted on cdn.byenah.com and says Islam.nu follows Islamic Finder (MWL 18/17); its summer rule is unstated."
+  },
+  {
+   "severity": "low",
+   "kind": "city_mismatch",
+   "record": "SE/umea",
+   "description": "City reasoning attributes the summer 5-hour-night replacement to a2, but the quoted 21 June row is from the islam.nu page (a1)."
+  }
+ ],
+ "owner_points": [
+  "Which Swedish timetable is the default: Islamiska Forbundet (Congress 18/16 with one-third-of-night rule) or Islam.nu (MWL 18/17, summer rule unstated)?",
+  "High-latitude Sweden (Umea, 63.8N): confirm which summer rule applies; the two tables differ."
+ ]
+}

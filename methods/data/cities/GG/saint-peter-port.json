@@ -1,0 +1,62 @@
+{
+ "city_id": "GG/saint-peter-port",
+ "city": "Saint Peter Port",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GG/saint-peter-port",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No mosque, Islamic centre, community body or published prayer timetable was found for Guernsey; only calculator/aggregator sites, which disagree on method. Which authority local Muslims follow is unknown.",
+   "doubts": [
+    "Searches found no Guernsey mosque or prayer room; the only Channel Islands centre surfaced was in Jersey (a different island), not checked as an authority for Guernsey.",
+    "Aggregators use different methods for Saint Peter Port (one says Umm al-Qura, another Karachi); none is evidence.",
+    "Own solar estimate (NOT evidence): at 49.46 N the sun sinks at most about 17.1 degrees below the horizon at the June solstice, so an 18-degree Fajr is not reached for several weeks around midsummer and a 17-degree Isha only barely; a high-latitude rule is needed and none is documented.",
+    "Guernsey may in practice follow UK (GB) community timetables; not evidenced."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "|lat| 49.5 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 49.5 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ]
+ }
+}

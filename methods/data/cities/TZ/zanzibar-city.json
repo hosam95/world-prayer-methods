@@ -1,0 +1,113 @@
+{
+ "city_id": "TZ/zanzibar-city",
+ "city": "Zanzibar City",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TZ/zanzibar-city",
+  "applies": "regional",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.ecoi.net/de/dokument/345255",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, International Religious Freedom Report: Tanzania)",
+    "quote": "On Zanzibar, the President of Zanzibar appoints the mufti, who serves as a leader of the Muslim community and as a public servant assisting with local governmental affairs.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.ecoi.net/de/dokument/345255",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, International Religious Freedom Report: Tanzania)",
+    "quote": "The Mufti of Zanzibar nominally approves all Islamic activities and supervises all mosques on Zanzibar.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Zanzibar's mosques are supervised by the Mufti of Zanzibar (a2), the country's regional authority for Zanzibar, not BAKWATA; no timetable or method from that office was found online.",
+   "doubts": [
+    "No official timetable, calculation method, Asr school or offsets of the Mufti of Zanzibar found (searches only returned third-party calculators that disagree with each other).",
+    "Whether Zanzibar practice differs from mainland (BAKWATA) practice is unknown; same time zone (Africa/Dar_es_Salaam).",
+    "Only a secondary source (US State Department report) documents the Mufti's role."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "a2",
+  "authority_name": "Office of the Mufti of Zanzibar",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.ecoi.net/de/dokument/345255",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ecoi.net/de/dokument/345255",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "city_id": "RS/beograd-belgrade",
+ "city": "Beograd (Belgrade)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RS/beograd-belgrade",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "source_type": "secondary",
+    "publisher": "Radio Slobodna Evropa",
+    "quote": "Nakon što su se dvije islamske zajednice u Srbiji ujedinile te sredinom augusta dogovorile da im sjedište bude u Novom Pazaru, institucije Srbije danas, kao jedinu zvanično registriranu, priznaju Islamsku zajednicu Srbije u Beogradu.",
+    "quote_language": "bs",
+    "quote_gloss_en": "After the two Islamic communities in Serbia united and agreed in mid-August on Novi Pazar as their seat, Serbian institutions today recognise the Islamic Community of Serbia in Belgrade as the only officially registered one.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://api.vaktija.ba/vaktija/v1/lokacije",
+    "source_type": "secondary",
+    "publisher": "vaktija.ba (Islamic Community in Bosnia and Herzegovina vaktija service)",
+    "quote": "Novi Pazar",
+    "quote_language": "bs",
+    "quote_gloss_en": "The IZ BiH vaktija location list includes Sandžak towns (Novi Pazar, Tutin, Sjenica, Prijepolje, Priboj, Nova Varoš) but not Belgrade.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Belgrade is the seat of the officially registered Islamic Community of Serbia (a1); no Belgrade-specific or regional timetable was found, and the Bosnian vaktija used in Sandžak (a2 side) does not list Belgrade.",
+   "doubts": [
+    "No vaktija or method published by a1 found (rijaset.rs and mesihat.org home pages have no prayer-time section); parameters unknown.",
+    "Third-party apps (vaktija.eu, Diyanet-style sites) list Belgrade but are not evidence; whether Belgrade mosques follow the Sarajevo/IZ BiH vaktija with a correction is not established."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Community of Serbia (Belgrade; Riyasat)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "domain": "slobodnaevropa.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://api.vaktija.ba/vaktija/v1/lokacije",
+    "domain": "vaktija.ba",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: other",
+   "Qwen: contested (authorities: No official vaktija page from either community was found.; authorities: The status after the unification charter (seat in Novi Pazar) versus the state register (Belgrade) is unsettled.; authorities: Which vaktija Belgrade mosques (Bajrakli) follow is not evidenced.)"
+  ]
+ }
+}

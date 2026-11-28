@@ -1,0 +1,115 @@
+{
+ "applies": "regional",
+ "authority_id": "a2",
+ "new_authority": {
+  "id": "c1",
+  "name": "Islamic Council of Victoria (ICV)",
+  "name_original": null,
+  "type": "religious_council",
+  "scope": "region",
+  "regions": [
+   "Victoria"
+  ],
+  "cities": [
+   "AU/melbourne"
+  ],
+  "community": null,
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "ICV's website serves a fixed 366-day Melbourne timetable (JSON at /api/prayer-times, West Melbourne address). Unsourced back-calculation against PrayTimes for all days matches Fajr 18 deg, Isha 17 deg, standard (Shafi) Asr, Maghrib at sunset, no offsets (mean error <=0.07 min, max 0.9); NOT evidence, no method statement found."
+  },
+  "official_timetable_url": "https://www.icv.org.au/api/prayer-times"
+ },
+ "differs_from_country": false,
+ "edge_cases": [
+  "regional_authority",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+   "source_type": "primary",
+   "publisher": "Darulfatwa - Islamic High Council of Australia",
+   "quote": "Prayer times mentioned here are approximate. Please be vigilant to observe the times in your area.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (app)",
+   "quote": "The Australian Federation of Islamic Councils (AFIC) publishes the official Australian prayer timetable based on MWL with Fajr at 18 degrees and Isha at 17 degrees.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 17
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://www.fiveprayer.app/prayer-times/melbourne",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (app website)",
+   "quote": "Melbourne mosques follow the Australian Federation of Islamic Councils (AFIC) standard, which is closely aligned with the Muslim World League (MWL) method and endorsed by the Islamic Council of Victoria (ICV).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://www.fiveprayer.app/prayer-times/melbourne",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (app website)",
+   "quote": "AFIC uses an 18-degree angle for Fajr and 17 degrees for Isha.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 17
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://www.icv.org.au/api/prayer-times",
+   "source_type": "primary",
+   "publisher": "Islamic Council of Victoria (ICV)",
+   "quote": "Islamic Council of Victoria (ICV)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "The state peak body ICV publishes its own Melbourne timetable; its times match the AFIC MWL 18/17 attribution (back-calculated), while Darulfatwa publishes separate approximate Melbourne times for its community.",
+  "doubts": [
+   "ICV publishes no method statement; 18/17 and standard Asr come from back-calculation only.",
+   "The ICV timetable is a fixed day-of-year table; whether it is re-issued per year is unknown.",
+   "Darulfatwa's Melbourne times differ (its back-calculated Isha is about 17.6 deg)."
+  ],
+  "contested": true
+ },
+ "city_id": "AU/melbourne",
+ "findings": []
+}

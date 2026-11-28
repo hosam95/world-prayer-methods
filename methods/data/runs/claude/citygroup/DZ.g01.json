@@ -1,0 +1,551 @@
+{
+ "cities": [
+  {
+   "city_id": "DZ/annaba",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "source_type": "primary",
+     "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+     "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+     "quote_language": "ar",
+     "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+     "quote_language": "fr",
+     "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "il ajoute en bas de page un tableau de corrections en minutes, prière par prière, pour chaque wilaya rattachée.",
+     "quote_language": "fr",
+     "quote_gloss_en": "At the foot of the page it adds a table of corrections in minutes, prayer by prayer, for each attached wilaya.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+     "quote_language": "fr",
+     "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Annaba follows the Ministry's official calendar; it is presumably in the Algiers group and gets a per-wilaya minute correction from that calendar's table.",
+    "doubts": [
+     "The calendars (marw.gov.dz/media/calendrier/1448/*.pdf) are scanned images with no extractable text, so the list of wilayas attached to each reference city and the per-wilaya minute corrections could not be read.",
+     "Group membership of Annaba (Algiers vs another reference city) is assumed, not read from the document.",
+     "Per-wilaya minute corrections are part of the official timetable; their values are unknown."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "DZ/el-djazair-algiers",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "source_type": "primary",
+     "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+     "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+     "quote_language": "ar",
+     "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+     "quote_language": "fr",
+     "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+     "quote_language": "fr",
+     "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "Algiers is the reference city of the Ministry's main official calendar; nothing city-specific differs.",
+    "doubts": [
+     "The calendars (marw.gov.dz/media/calendrier/1448/*.pdf) are scanned images with no extractable text, so the list of wilayas attached to each reference city and the per-wilaya minute corrections could not be read."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "DZ/boumerdes",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "source_type": "primary",
+     "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+     "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+     "quote_language": "ar",
+     "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+     "quote_language": "fr",
+     "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "il ajoute en bas de page un tableau de corrections en minutes, prière par prière, pour chaque wilaya rattachée.",
+     "quote_language": "fr",
+     "quote_gloss_en": "At the foot of the page it adds a table of corrections in minutes, prayer by prayer, for each attached wilaya.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+     "quote_language": "fr",
+     "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Boumerdes follows the Ministry's official calendar; it is presumably in the Algiers group and gets a per-wilaya minute correction from that calendar's table.",
+    "doubts": [
+     "The calendars (marw.gov.dz/media/calendrier/1448/*.pdf) are scanned images with no extractable text, so the list of wilayas attached to each reference city and the per-wilaya minute corrections could not be read.",
+     "Group membership of Boumerdes (Algiers vs another reference city) is assumed, not read from the document.",
+     "Per-wilaya minute corrections are part of the official timetable; their values are unknown."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "DZ/blida",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "source_type": "primary",
+     "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+     "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+     "quote_language": "ar",
+     "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+     "quote_language": "fr",
+     "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "il ajoute en bas de page un tableau de corrections en minutes, prière par prière, pour chaque wilaya rattachée.",
+     "quote_language": "fr",
+     "quote_gloss_en": "At the foot of the page it adds a table of corrections in minutes, prayer by prayer, for each attached wilaya.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+     "quote_language": "fr",
+     "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Blida follows the Ministry's official calendar; it is presumably in the Algiers group and gets a per-wilaya minute correction from that calendar's table.",
+    "doubts": [
+     "The calendars (marw.gov.dz/media/calendrier/1448/*.pdf) are scanned images with no extractable text, so the list of wilayas attached to each reference city and the per-wilaya minute corrections could not be read.",
+     "Group membership of Blida (Algiers vs another reference city) is assumed, not read from the document.",
+     "Per-wilaya minute corrections are part of the official timetable; their values are unknown."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "DZ/constantine",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "source_type": "primary",
+     "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+     "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+     "quote_language": "ar",
+     "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+     "quote_language": "fr",
+     "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "il ajoute en bas de page un tableau de corrections en minutes, prière par prière, pour chaque wilaya rattachée.",
+     "quote_language": "fr",
+     "quote_gloss_en": "At the foot of the page it adds a table of corrections in minutes, prayer by prayer, for each attached wilaya.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+     "quote_language": "fr",
+     "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Constantine follows the Ministry's official calendar; it is presumably in the Algiers group and gets a per-wilaya minute correction from that calendar's table.",
+    "doubts": [
+     "The calendars (marw.gov.dz/media/calendrier/1448/*.pdf) are scanned images with no extractable text, so the list of wilayas attached to each reference city and the per-wilaya minute corrections could not be read.",
+     "Group membership of Constantine (Algiers vs another reference city) is assumed, not read from the document.",
+     "Per-wilaya minute corrections are part of the official timetable; their values are unknown."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "DZ/setif",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "source_type": "primary",
+     "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+     "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+     "quote_language": "ar",
+     "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+     "quote_language": "fr",
+     "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "il ajoute en bas de page un tableau de corrections en minutes, prière par prière, pour chaque wilaya rattachée.",
+     "quote_language": "fr",
+     "quote_gloss_en": "At the foot of the page it adds a table of corrections in minutes, prayer by prayer, for each attached wilaya.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+     "quote_language": "fr",
+     "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Setif follows the Ministry's official calendar; it is presumably in the Algiers group and gets a per-wilaya minute correction from that calendar's table.",
+    "doubts": [
+     "The calendars (marw.gov.dz/media/calendrier/1448/*.pdf) are scanned images with no extractable text, so the list of wilayas attached to each reference city and the per-wilaya minute corrections could not be read.",
+     "Group membership of Setif (Algiers vs another reference city) is assumed, not read from the document.",
+     "Per-wilaya minute corrections are part of the official timetable; their values are unknown."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "DZ/oran",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "source_type": "primary",
+     "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+     "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+     "quote_language": "ar",
+     "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+     "quote_language": "fr",
+     "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "il ajoute en bas de page un tableau de corrections en minutes, prière par prière, pour chaque wilaya rattachée.",
+     "quote_language": "fr",
+     "quote_gloss_en": "At the foot of the page it adds a table of corrections in minutes, prayer by prayer, for each attached wilaya.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+     "quote_language": "fr",
+     "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Oran follows the Ministry's official calendar; it is presumably in the Algiers group and gets a per-wilaya minute correction from that calendar's table.",
+    "doubts": [
+     "The calendars (marw.gov.dz/media/calendrier/1448/*.pdf) are scanned images with no extractable text, so the list of wilayas attached to each reference city and the per-wilaya minute corrections could not be read.",
+     "Group membership of Oran (Algiers vs another reference city) is assumed, not read from the document.",
+     "Per-wilaya minute corrections are part of the official timetable; their values are unknown."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "DZ/batna",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "source_type": "primary",
+     "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+     "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+     "quote_language": "ar",
+     "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+     "quote_language": "fr",
+     "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "il ajoute en bas de page un tableau de corrections en minutes, prière par prière, pour chaque wilaya rattachée.",
+     "quote_language": "fr",
+     "quote_gloss_en": "At the foot of the page it adds a table of corrections in minutes, prayer by prayer, for each attached wilaya.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+     "source_type": "secondary",
+     "publisher": "salam-muslim.com",
+     "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+     "quote_language": "fr",
+     "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Batna follows the Ministry's official calendar; it is presumably in the Algiers group and gets a per-wilaya minute correction from that calendar's table.",
+    "doubts": [
+     "The calendars (marw.gov.dz/media/calendrier/1448/*.pdf) are scanned images with no extractable text, so the list of wilayas attached to each reference city and the per-wilaya minute corrections could not be read.",
+     "Group membership of Batna (Algiers vs another reference city) is assumed, not read from the document.",
+     "Per-wilaya minute corrections are part of the official timetable; their values are unknown."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

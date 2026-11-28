@@ -1,0 +1,121 @@
+{
+ "group_id": "KM.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T08:56:45Z"
+ },
+ "city_ids": [
+  "KM/moroni",
+  "KM/fomboni"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "KM/moroni",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://lagazettedescomores.com/assets/images2025/pdf/lagazette-4971.pdf",
+      "source_type": "secondary",
+      "publisher": "La Gazette des Comores (no. 4971, 6 Oct 2025)",
+      "quote": "Prières aux heures officielles Du 06 au 10 Octobre 2025",
+      "quote_language": "fr",
+      "quote_gloss_en": "Prayers at the official times, 6 to 10 October 2025 (single national table, no city named; issuer not stated).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://lagazettedescomores.com/assets/images2025/pdf/lagazette-4971.pdf",
+      "source_type": "secondary",
+      "publisher": "La Gazette des Comores (no. 4971, 6 Oct 2025)",
+      "quote": "Le muftorat fixe officiellement l’heure de la prière du vendredi à 13h00",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Muftorat officially sets the time of the Friday prayer at 13:00.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Moroni is the capital; the only official-looking schedule is the single national 'official times' table printed by La Gazette des Comores, and no regional authority was found.",
+     "doubts": [
+      "The Gazette's 'official times' table names no issuer (Muftorat/Dar al-Ifta or Ministry) and no city; its method parameters are unpublished (back-calculation only, inference)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "KM/fomboni",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "other"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://lagazettedescomores.com/assets/images2025/pdf/lagazette-4971.pdf",
+      "source_type": "secondary",
+      "publisher": "La Gazette des Comores (no. 4971, 6 Oct 2025)",
+      "quote": "Prières aux heures officielles Du 06 au 10 Octobre 2025",
+      "quote_language": "fr",
+      "quote_gloss_en": "Prayers at the official times, 6 to 10 October 2025 (single national table, no city named; issuer not stated).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://lagazettedescomores.com/assets/images2025/pdf/lagazette-4971.pdf",
+      "source_type": "secondary",
+      "publisher": "La Gazette des Comores (no. 4971, 6 Oct 2025)",
+      "quote": "Le nouvel horaire de prière du vendredi fait polémique à Mohéli",
+      "quote_language": "fr",
+      "quote_gloss_en": "The new Friday prayer time is controversial on Moheli (some Moheli mosques kept their usual time around noon).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://lagazettedescomores.com/assets/images2025/pdf/lagazette-4971.pdf",
+      "source_type": "secondary",
+      "publisher": "La Gazette des Comores (no. 4971, 6 Oct 2025)",
+      "quote": "À la mosquée de Fomboni centre, en revanche, la prière s’effectue traditionnellement autour de 13 heures",
+      "quote_language": "fr",
+      "quote_gloss_en": "At the Fomboni central mosque, by contrast, the (Friday) prayer is traditionally held around 13:00.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No separate timetable found for Fomboni (Moheli); it presumably uses the single national 'official times' table, about 2 minutes east of Moroni.",
+     "doubts": [
+      "The Gazette's 'official times' table names no issuer (Muftorat/Dar al-Ifta or Ministry) and no city; its method parameters are unpublished (back-calculation only, inference).",
+      "Moheli is an autonomous island; no island-level (Mwali) religious authority timetable was found.",
+      "Friday prayer time on Moheli was disputed after the Muftorat's 13:00 fatwa (some mosques kept noon); this concerns Jumu'ah, not the five daily times."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

@@ -1,0 +1,77 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": {"fajr": 0, "sunrise": -6, "dhuhr": 0, "asr": 0, "maghrib": 6, "isha": 0},
+    "notes": "Official Takvim 2026 (approved by the Presidency of BIK, called an official document) is computed for 42.5° N, 21° E with temkin 1.5° = 6 min; sunrise is shown 6 min earlier and sunset 6 min later than astronomical calendars (highest Kosovo mountains as horizon). Only sunrise/maghrib temkin is stated explicitly; whether temkin also applies to Fajr/Dhuhr/Asr/Isha is not stated, so those offsets are left 0 (unknown, not confirmed zero). Imsak column = start of fasting; Sabah prayer said to begin 20 min after Imsak (preferably 30). Bayram prayer 45 min after sunrise. Place differences: Sharri T+2, Ferizaj/Gjilan/Prishtina/Podujeva/Vushtrri T-1, Presheva T-2 min. Irtifa observation done at Deçan."
+  },
+  "official_timetable_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+      "source_type": "primary",
+      "publisher": "Bashkësia Islame e Kosovës (Dituria Islame, Takvimi 2026)",
+      "quote": "Ndërsa, Temkini i është dhë- në 1,5 gradë - përkatësisht 6 min.",
+      "quote_language": "sq",
+      "quote_gloss_en": "And the temkin is set at 1.5 degrees, i.e. 6 minutes.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+      "source_type": "primary",
+      "publisher": "Bashkësia Islame e Kosovës (Dituria Islame, Takvimi 2026)",
+      "quote": "lindja e diellit është llogaritur për 6 min. më herët se në të, ndërsa perë- ndimi i tij për 6 min. më vonë",
+      "quote_language": "sq",
+      "quote_gloss_en": "Sunrise is calculated 6 min earlier than in them [other astronomical calendars], and its sunset 6 min later.",
+      "supports": {"offsets_min": {"sunrise": -6, "maghrib": 6}},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+      "source_type": "primary",
+      "publisher": "Bashkësia Islame e Kosovës (Dituria Islame, Takvimi 2026)",
+      "quote": "Imsaku dhe kohët e namazit janë llogaritur dhe caktuar në bazë të gradës 42,5o të gjerësisë dhe asaj 21o të gjatë- sisë gjeografike të Kosovës.",
+      "quote_language": "sq",
+      "quote_gloss_en": "Imsak and the prayer times are calculated and set on the basis of 42.5 degrees latitude and 21 degrees longitude of Kosovo.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+      "source_type": "primary",
+      "publisher": "Bashkësia Islame e Kosovës (Dituria Islame, Takvimi 2026)",
+      "quote": "Sabahu, koha e faljes së tij, fillon 20 min. pas imsakut dhe vazhdon deri në momentin e lindjes së Diellit.",
+      "quote_language": "sq",
+      "quote_gloss_en": "Sabah: its prayer time begins 20 min after imsak and lasts until sunrise.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The official BIK Takvim states the sunrise/sunset temkin (6 min) and reference coordinates, but no Fajr/Isha angles or Asr school.",
+    "doubts": [
+      "Fajr (Imsak) and Isha angles not stated.",
+      "Asr school not stated.",
+      "Not stated whether temkin applies to Fajr, Dhuhr, Asr or Isha.",
+      "Single timetable for all Kosovo (42.5N 21E) with small place corrections; the bislame.net 'Sabahu' column may be Imsak+20 rather than true dawn."
+    ],
+    "contested": false
+  }
+}

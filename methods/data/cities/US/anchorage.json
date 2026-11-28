@@ -1,0 +1,307 @@
+{
+ "city_id": "US/anchorage",
+ "city": "Anchorage",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "US/anchorage",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Islamic Community Center of Anchorage Alaska (ICCAA, Masjid Abu Bakr Siddiq / Alaska Masjid)",
+   "name_original": null,
+   "type": "community_org",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "US/anchorage"
+   ],
+   "community": "Sunni (Anchorage Muslim community)",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": "Reported (news/Wikipedia, not the mosque's own statement): follows Mecca (Makkah) times, at least for the summer/Ramadan fast; exact scope (all prayers, whole year, or fasting only) not documented.",
+    "offsets_min": null,
+    "notes": "No published method, angles or timetable found on alaskamasjid.org; the site only posts congregation times (e.g. Isha 8:45 PM on 18 Feb 2026)."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable",
+   "other"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islamic_Community_Center_of_Anchorage_Alaska",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "the ICCAA has adopted Mecca time as its prayer schedule",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islamic_Community_Center_of_Anchorage_Alaska",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Some Muslims opt to pray local time, and estimate the prayer times in the summer when they cannot use the sun.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://alaskapublic.org/2013/07/18/muslims-adapt-for-holy-month-in-the-midnight-sun",
+    "source_type": "secondary",
+    "publisher": "Alaska Public Media (KSKA)",
+    "quote": "they basically told us that because we live so far north, we can follow the time of Mecca in Saudi Arabia.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://www.alaskamasjid.org",
+    "source_type": "primary",
+    "publisher": "Islamic Community Center of Anchorage Alaska (ICCAA)",
+    "quote": "Ramdan first Day: February 18, 2026 Isha Prayer: 8:45 PM and Taraweeh Prayer: 9:00 PM",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 15,
+     "isha_angle": 15
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.moonsighting.com/how-we.html",
+    "source_type": "primary",
+    "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+    "quote": "Therefore, at latitudes more than 60degrees, we slide down to 60degrees and calculate Fajr & Isha using the rule of Sab'u Lail in summer.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "high_latitude_rule": "above 60 deg latitude: compute at 60 deg with 1/7 of the night (Sab'u Lail) in summer"
+    },
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The city's main mosque (ICCAA) is reported to follow Mecca time for its schedule, unlike FCNA 15/15 and moonsighting.com (which slides to 60 deg with 1/7 of the night above 60 deg); the mosque itself publishes no method.",
+   "doubts": [
+    "The Mecca-time practice is only reported by Wikipedia and Alaska Public Media (2013: per a mosque leader, the 'North American FIC Council' allowed following Mecca for fasting; a 2016 article says the same for Ramadan). Whether it covers all five prayers all year, or only the fast in Ramadan, is not documented.",
+    "Wikipedia says this led to disagreement and some Muslims pray by local time, estimating summer times; no local rule for them is documented.",
+    "alaskamasjid.org shows only congregation times; no method is stated.",
+    "Derived: at 61.2N the Sun does not reach 15 deg below the horizon around the June solstice, so FCNA 15/15 alone gives no Fajr/Isha for weeks; FCNA states no high-latitude rule."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting Committee Worldwide",
+   "quote": "Therefore, at latitudes more than 60degrees, we slide down to 60degrees and calculate Fajr & Isha using the rule of Sab'u Lail in summer.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://en.wikipedia.org/wiki/Islamic_Community_Center_of_Anchorage_Alaska",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "Due to the differences in daylight hours between winter and summer, and due to there being no darkness in the summer at night, the ICCAA has adopted Mecca time as its prayer schedule,",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+   "source_type": "secondary",
+   "publisher": "International Astronomical Center (ICOP)",
+   "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "c1",
+  "authority_name": "Islamic Community Center of Anchorage Alaska (ICCAA, Masjid Abu Bakr Siddiq / Alaska Masjid)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": "Reported (news/Wikipedia, not the mosque's own statement): follows Mecca (Makkah) times, at least for the summer/Ramadan fast; exact scope (all prayers, whole year, or fasting only) not documented.",
+   "offsets_min": null,
+   "notes": "No published method, angles or timetable found on alaskamasjid.org; the site only posts congregation times (e.g. Isha 8:45 PM on 18 Feb 2026)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen edge case: other",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islamic_Community_Center_of_Anchorage_Alaska",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islamic_Community_Center_of_Anchorage_Alaska",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://alaskapublic.org/2013/07/18/muslims-adapt-for-holy-month-in-the-midnight-sun",
+    "domain": "alaskapublic.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.alaskamasjid.org",
+    "domain": "alaskamasjid.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://www.moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ]
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ]
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islamic_Community_Center_of_Anchorage_Alaska",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen edge case: other",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (The Mecca-time practice is only reported by Wikipedia and Alaska Public Media (2013: per a mosque leader, the 'North American FIC Council' allowed following Mecca for fasting; a 2016 article says the same for Ramadan). Whether it covers all five prayers all year, or only the fast in Ramadan, is not documented.; Wikipedia says this led to disagreement and some Muslims pray by local time, estimating)",
+   "Qwen: contested (authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.; authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).)"
+  ]
+ }
+}

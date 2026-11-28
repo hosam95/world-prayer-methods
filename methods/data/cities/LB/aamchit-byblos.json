@@ -1,0 +1,200 @@
+{
+ "city_id": "LB/aamchit-byblos",
+ "city": "Aamchit [Byblos]",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LB/aamchit-byblos",
+  "applies": "community_split",
+  "authority_id": "a1",
+  "new_authority": {
+   "id": "c1",
+   "name": "Office of Sayyid Muhammad Husayn Fadlallah (Bayynat) prayer-time service",
+   "name_original": "مواقيت الصلاة - بينات",
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [],
+   "community": "Shia",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Publishes a prayer-time tool for any city (JavaScript; no angles in page text). One of several Shia references in Lebanon: the Higher Islamic Shiite Council ('the highest authority for the community', L'Orient Today) and the offices of other marja' were not found publishing a timetable online."
+   },
+   "official_timetable_url": "https://www.bayynat.org.lb/prayer-time"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://today.lorientlejour.com/article/1495346/higher-islamic-shiite-council-says-ramadan-will-begin-on-thursday-feb-19.html",
+    "source_type": "secondary",
+    "publisher": "L'Orient Today",
+    "quote": "The office of Shiite dignitary Mohammad Hussein Fadlallah, as well as the mufti of the Lebanese Republic, Sheikh Abdellatif Derian (Dar al-Fatwa, the highest Sunni religious authority in Lebanon), had both announced Tuesday that the first day of Ramadan will fall on Wednesday, Feb. 18.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://today.lorientlejour.com/article/1495346/higher-islamic-shiite-council-says-ramadan-will-begin-on-thursday-feb-19.html",
+    "source_type": "secondary",
+    "publisher": "L'Orient Today",
+    "quote": "The office of Shiite dignitary Mohammad Hussein Fadlallah, as well as the mufti of the Lebanese Republic, Sheikh Abdellatif Derian (Dar al-Fatwa, the highest Sunni religious authority in Lebanon), had both announced Tuesday that the first day of Ramadan will fall on Wednesday, Feb. 18.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://today.lorientlejour.com/article/1495346/higher-islamic-shiite-council-says-ramadan-will-begin-on-thursday-feb-19.html",
+    "source_type": "secondary",
+    "publisher": "L'Orient Today",
+    "quote": "BEIRUT — Higher Islamic Shiite Council, the highest authority for the community in Lebanon, announced Wednesday that the month of Ramadan will begin on Thursday, Feb. 19, for Shiites.",
+    "quote_language": "en",
+    "quote_gloss_en": "Shows separate Shia religious references in Lebanon (here the Council, not Fadlallah's office) deciding religious calendar matters for Shiites.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://www.bayynat.org.lb/prayer-time",
+    "source_type": "primary",
+    "publisher": "Bayynat, office of Sayyid Muhammad Husayn Fadlallah",
+    "quote": "تحتسب أوائل الشهور الهجرية تلقائي وفقا للمدينة التي تختارها",
+    "quote_language": "ar",
+    "quote_gloss_en": "The beginnings of the Hijri months are calculated automatically according to the city you choose (city-based prayer-time/calendar tool).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Byblos district is mixed Christian, Shia and Sunni (common knowledge, not quoted); Muslim communities follow Dar al-Fatwa (a1) or Shia references (c1).",
+   "doubts": [
+    "Dar al-Fatwa's own site (darfatwa.gov.lb) does not resolve; no Sunni timetable or parameters found.",
+    "No Shia prayer-time parameters (Fajr angle, Maghrib after eastern redness) found in quotable text; the cited Sunni/Shia split evidence concerns month starts, not daily times.",
+    "Several Shia references exist (Higher Islamic Shiite Council, Fadlallah's office, offices of Khamenei/Sistani); which one a given mosque follows is not established."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "Lebanon's Dar al-Fatwa, the country's highest Sunni religious authority, publishes prayer times for the Sunni community, while Shia mosques may use slightly different calculation parameters.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": "c1",
+  "authority_name": "Office of Sayyid Muhammad Husayn Fadlallah (Bayynat) prayer-time service",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Publishes a prayer-time tool for any city (JavaScript; no angles in page text). One of several Shia references in Lebanon: the Higher Islamic Shiite Council ('the highest authority for the community', L'Orient Today) and the offices of other marja' were not found publishing a timetable online."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://today.lorientlejour.com/article/1495346/higher-islamic-shiite-council-says-ramadan-will-begin-on-thursday-feb-19.html",
+    "domain": "lorientlejour.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://today.lorientlejour.com/article/1495346/higher-islamic-shiite-council-says-ramadan-will-begin-on-thursday-feb-19.html",
+    "domain": "lorientlejour.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://today.lorientlejour.com/article/1495346/higher-islamic-shiite-council-says-ramadan-will-begin-on-thursday-feb-19.html",
+    "domain": "lorientlejour.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.bayynat.org.lb/prayer-time",
+    "domain": "bayynat.org.lb",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split",
+   "Qwen: contested (authorities: No daily prayer-timetable page was found on darelfatwa.gov.lb; official_timetable_url left null rather than guessed.; authorities: No evidence found for a Lebanese Shia (Jafari) timetable publisher, although a secondary page (al-adkar.com) suggests Shia azan times differ from the Sunni ones.; authorities: AlAdhan's default (Jordan Ministry of Awqaf, Fajr/Isha 18°) and both hints (Egyp)"
+  ]
+ }
+}

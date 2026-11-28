@@ -1,0 +1,298 @@
+{
+ "iso2": "CL",
+ "country": "Chile",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "CL",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Center of Chile (As-Salam Mosque)",
+      "name_original": "Centro Islámico de Chile",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://radioislam.cl/horarios-octubre/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://centroislamicodechile.cl/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile",
+      "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+      "quote_language": "es",
+      "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/inicio/",
+      "source_type": "primary",
+      "publisher": "Radio Islam Chile (Centro Islámico de Chile)",
+      "quote": "Listado de 18 diferentes ciudades con el horario de oraciones del mes en curso.",
+      "quote_language": "es",
+      "quote_gloss_en": "List of 18 different cities with the prayer times of the current month.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/horarios-octubre/",
+      "source_type": "primary",
+      "publisher": "Radio Islam Chile (Centro Islámico de Chile)",
+      "quote": "Punta Arenas - Magallanes",
+      "quote_language": "es",
+      "quote_gloss_en": "Punta Arenas - Magallanes (one of the cities with its own monthly PDF)",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Centro Islámico de Chile publishes monthly timetables for 18 Chilean cities, including Santiago, Viña del Mar-Valparaíso, Concepción, Coyhaique and Punta Arenas; no other publishing body was found.",
+     "doubts": [
+      "No state authority; it is a community body.",
+      "The timetable page URL (horarios-octubre) appears to change monthly."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Researcher's rough check (own solar calculation against the published table, NOT evidence): October 2026 PDFs: Santiago Fajr about -17.0°, Isha about -18.2°; Punta Arenas Fajr about -17.5°, Isha about -17.7°; Maghrib about 4-7 min after sunset; Asr shadow factor about 1.07. Per-city PDFs exist for all five listed cities (Santiago, Valparaíso via Viña del Mar, Concepción, Coyhaique, Punta Arenas) and could be used for a timetable check."
+     },
+     "official_timetable_url": "https://radioislam.cl/horarios-octubre/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://centroislamicodechile.cl/",
+       "source_type": "primary",
+       "publisher": "Centro Islámico de Chile",
+       "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+       "quote_language": "es",
+       "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The centre's timetables state no method; no parameter source found.",
+      "doubts": [
+       "All parameters unknown from text sources.",
+       "The high-latitude rule for Punta Arenas (53°S) in December is unknown; the October table still shows a regular Isha.",
+       "Timetable PDFs need PDF text extraction (pypdf is not installed for methods.py fetch)."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "CL",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Center of Chile (As-Salam Mosque)",
+    "name_original": "Centro Islámico de Chile",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://radioislam.cl/horarios-octubre/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Researcher's rough check (own solar calculation against the published table, NOT evidence): October 2026 PDFs: Santiago Fajr about -17.0°, Isha about -18.2°; Punta Arenas Fajr about -17.5°, Isha about -17.7°; Maghrib about 4-7 min after sunset; Asr shadow factor about 1.07. Per-city PDFs exist for all five listed cities (Santiago, Valparaíso via Viña del Mar, Concepción, Coyhaique, Punta Arenas) and could be used for a timetable check."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://centroislamicodechile.cl/",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile",
+    "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+    "quote_language": "es",
+    "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://radioislam.cl/inicio/",
+    "source_type": "primary",
+    "publisher": "Radio Islam Chile (Centro Islámico de Chile)",
+    "quote": "Listado de 18 diferentes ciudades con el horario de oraciones del mes en curso.",
+    "quote_language": "es",
+    "quote_gloss_en": "List of 18 different cities with the prayer times of the current month.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://radioislam.cl/horarios-octubre/",
+    "source_type": "primary",
+    "publisher": "Radio Islam Chile (Centro Islámico de Chile)",
+    "quote": "Punta Arenas - Magallanes",
+    "quote_language": "es",
+    "quote_gloss_en": "Punta Arenas - Magallanes (one of the cities with its own monthly PDF)",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://centroislamicodechile.cl/",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile",
+    "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+    "quote_language": "es",
+    "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Centro Islámico de Chile publishes monthly timetables for 18 Chilean cities, including Santiago, Viña del Mar-Valparaíso, Concepción, Coyhaique and Punta Arenas; no other publishing body was found. | a1: The centre's timetables state no method; no parameter source found.",
+   "doubts": [
+    "No state authority; it is a community body.",
+    "The timetable page URL (horarios-octubre) appears to change monthly.",
+    "All parameters unknown from text sources.",
+    "The high-latitude rule for Punta Arenas (53°S) in December is unknown; the October table still shows a regular Isha.",
+    "Timetable PDFs need PDF text extraction (pypdf is not installed for methods.py fetch)."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No state authority; it is a community body.",
+    "authorities: The timetable page URL (horarios-octubre) appears to change monthly.",
+    "a1: All parameters unknown from text sources.",
+    "a1: The high-latitude rule for Punta Arenas (53°S) in December is unknown; the October table still shows a regular Isha.",
+    "a1: Timetable PDFs need PDF text extraction (pypdf is not installed for methods.py fetch)."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:14Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://centroislamicodechile.cl/",
+    "domain": "centroislamicodechile.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://radioislam.cl/inicio/",
+    "domain": "radioislam.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://radioislam.cl/horarios-octubre/",
+    "domain": "radioislam.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://centroislamicodechile.cl/",
+    "domain": "centroislamicodechile.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No state authority; it is a community body.; authorities: The timetable page URL (horarios-octubre) appears to change monthly.; a1: All parameters unknown from text sources.; a1: The high-latitude rule for Punta Arenas (53°S) in December is unknown; the October table still shows a regular Isha.; a1: Timetable PDFs need PDF text extraction (pypdf is not installed for methods.py fetch).)"
+  ]
+ }
+}

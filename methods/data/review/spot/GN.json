@@ -1,0 +1,43 @@
+{
+  "iso2": "GN",
+  "reviewed_by": "claude-subagent",
+  "batch": "s04",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Secretariat General for Religious Affairs (state) and Islamic Council of Guinea are real national religious bodies. Neither is shown to publish prayer times; the file says so. Official site returned 403."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "All 6 are secondary and verified as strings. Almuslimplus 'MWL 18/17' is an app default, yet it is attached as supports fajr 18 / isha 17 for a1; athanpro and islamic-prayer-times.com name other methods, so apps disagree. The guineematin quote is only a page title (authority scope); the guineenews quote is a Tabaski date, not about prayer times; Isha-at-21h is a one-off Ramadan 2026 directive, not a parameter. Tier unaffected (secondary)."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 'no Fajr/Isha parameters' is correct."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 4,
+      "note": "All 11 cities national/a1, T4, low confidence, same wording; consistent with the country; tz Africa/Conakry plausible. 'Coyah (Conacry)' is only a name oddity."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "https://app.almuslimplus.com/fr/horaires-priere/guinea/conakry/2422465",
+      "description": "App default (MWL 18/17) recorded as supports fajr 18 / isha 17 under the Secretariat; the quote does not attribute it to the authority."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "https://guineenews.org/tag/conseil-islamique/",
+      "description": "Quote is about the Tabaski date, not prayer times; weak as usage evidence."
+    }
+  ],
+  "owner_points": [
+    "Guinea has no published method; apps disagree (MWL 18/17, UOIF 12/12, Egyptian, Oumma 15). The owner must choose a default or require a source from the Secretariat (affairesreligieuses.gov.gn blocks scripts)."
+  ]
+}

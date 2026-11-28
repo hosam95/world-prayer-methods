@@ -1,0 +1,57 @@
+{
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "EMB is a real, state-recognised body, but nothing shows it publishes a timetable: the claim comes from an app site (FivePrayer). Diyanet Belgium (a2) is a real community body (Turkish, Hanafi). Moroccan mosques (largest community) and the Grand Mosque of Brussels (Mawaqit) are only partly covered."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "The FivePrayer quotes do say 'MWL 18/17' and EMB, but the page is a private app whose own sample table the file calls astronomically impossible. The Hurriyet quote (Isha/Imsak not later than a third of the night) is accurate but concerns the 'high latitude' common European calendar; Brussels is not shown to fall under it. Bladi.net quotes used for Brussels/Antwerp say 'default method: Belgium MWL 18/17', a site default, not an EMB statement. Mawaqit June row (Fajr = sunrise - 90) verified from embedded page JSON."
+    },
+    "tier": {
+      "result": "too_high",
+      "note": "Country T3 is rule-correct (secondary only), but the whole 18/17 attribution is one private app plus an aggregator default; the Brussels Mawaqit table (Fajr sunrise-90) and Diyanet's fit (17.9/15.8) contradict it. Closer to T4 in substance."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 2,
+      "note": "Brussels and Antwerp read in full. Both T4, contested, needs_human. Brussels gets a city-specific Mawaqit authority; Antwerp has none. Both flag lat > 48.5 and the missing summer rule, a real cause. No coordinate or match problem."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "wrong_tier",
+      "record": "BE",
+      "description": "T3 rests on one private app site that the notes call implausible; contradicting local evidence (Grand Mosque Fajr = sunrise-90, Diyanet fit 17.9/15.8) is not counted as disagreement because it is unverified or states no parameters."
+    },
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "BE/antwerp",
+      "description": "bladi.net 'Methode par defaut: Belgique MWL 18/17' is filed as an a1 (EMB) parameter claim; the page names no EMB and describes a site default."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "BE.a2 timetable",
+      "description": "timetables/BE.a2.json has 7 verified rows and a fit (Fajr 17.9, Isha 15.8, sunrise -7, Dhuhr +5, Maghrib +6) but no T1 because Diyanet states no angles; the fit is evidence only."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "BE",
+      "description": "My recollection, unverified: the Grand Mosque of Brussels and Moroccan mosque federations may publish their own timetables; Mawaqit pages already show this."
+    }
+  ],
+  "owner_points": [
+    "Is EMB 18/17 acceptable as Belgium's method when only a private app attests it (BE.json a1)?",
+    "Summer rule at 50.8-51.2 N when 17-18 deg is never reached: EMB unknown; Diyanet uses a third-of-night cap; Grand Mosque Mawaqit uses Fajr = sunrise-90 and late Isha (cities/BE/bruxelles-brussels.json).",
+    "Which community timetable should a Belgian app use: EMB, Diyanet (Turkish), or the mosque's own (Moroccan, Mawaqit)?"
+  ],
+  "iso2": "BE",
+  "reviewed_by": "claude-subagent",
+  "batch": "s03"
+}

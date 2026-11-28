@@ -1,0 +1,86 @@
+{
+ "city_id": "KZ/aktau",
+ "city": "Aktau",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "KZ.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "KZ/aktau",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/43.635379/51.169135",
+    "source_type": "primary",
+    "publisher": "Spiritual Administration of Muslims of Kazakhstan (api.muftyat.kz prayer-time API)",
+    "quote": "\"latitude\":\"43.635379\",\"longitude\":\"51.169135\",\"year\":2026,\"city\":\"Ақтау қаласы\"",
+    "quote_language": "kk",
+    "quote_gloss_en": "QMDb prayer-time API: full 2026 timetable for this city (coordinates, year, city name in Kazakh).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "QMDb (a1) publishes its own timetable for this city through its API; no regional authority or community split found. Aktau uses UTC+5 like the rest of the country.",
+   "doubts": [
+    "QMDb does not publish its angles (country record). From its 2026 API times (my own solar computation, not a quote): Fajr and Isha at ~15° depression outside summer, Asr shadow factor ~2 (Hanafi), sunrise shown ~2 min early, Maghrib = sunset + 3 min in the south (Almaty, Shymkent, Aktau, Kyzylorda) and + 5 min in the north (Astana, Pavlodar, Semey, Ust-Kamenogorsk, Karaganda, Aktobe); 'imsak' is printed 10 min after 'fajr'.",
+    "All QMDb places carry timezone 5 (UTC+5, single national time zone since 1 March 2024); the tz database must be recent enough to reflect this.",
+    "AlAdhan's default for Aktau (Tehran method) is unrelated to the QMDb timetable."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:37Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of Kazakhstan (QMDb)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "hanafi",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Primary sources confirm QMDb uses its own proprietary method: the official timetable is footnoted 'Намаз уақыты ҚМДБ методологиясымен есептелген*.' (times calculated with QMDb methodology), and a dedicated settings page (namaz.muftyat.kz/kk/namaz/settings/) covers 'намаз уақытын есептеу методы, екінті намазын есептеу, уақыттарды қолмен түзету' (method of calculation, Asr calculation, manual time adjustments) — but the page content is JS-rendered and the actual angle values could not be retrieved. asr_school='hanafi' rests only on a secondary site (qoran.kz) recommending Hanafi Asr for the QMDb method; the community is Hanafi-majority but no QMDb document stating the shadow factor was found. A PDF titled 'Намаз уақыттары қалай есептеледі?' (namaztimes.kz/books/namaz/eng.pdf) likely describes the method but could not be read (PDF). No Ramadan-specific Isha rule or offset minutes found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/43.635379/51.169135",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

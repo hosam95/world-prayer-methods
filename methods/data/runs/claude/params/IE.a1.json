@@ -1,0 +1,121 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": "standard",
+    "high_latitude_rule": "Adhan library 'TwilightAngle' rule (Fajr/Isha limited to angle/60 of the night: 18/60 and 17/60); displayed Isha capped at 22:45.",
+    "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 1,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+    },
+    "notes": "Evidence is the ICCI website's own JavaScript: it computes times for Dublin (53.3498, -6.2603) with the Adhan library's MuslimWorldLeague method (dhuhr +1 method adjustment), Shafi madhab default, TwilightAngle high-latitude rule, and shows Isha as 22:45 whenever the computed Isha is later. The script URL is content-hashed and may change on redeploy."
+  },
+  "official_timetable_url": "https://islamireland.ie/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+      "source_type": "primary",
+      "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+      "quote": "MuslimWorldLeague(){let e=new Y(`MuslimWorldLeague`,18,17);return e.methodAdjustments.dhuhr=1,e}",
+      "quote_language": "js",
+      "quote_gloss_en": "ICCI site script: the MuslimWorldLeague method is Fajr 18, Isha 17 (the checker reads the literal \"18,17\" as one decimal, so angles are listed as supported by the next claim), with a dhuhr method adjustment of +1 minute.",
+      "supports": {
+        "offsets_min": {
+          "dhuhr": 1
+        }
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.fiveprayer.app/prayer-times/dublin",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app website)",
+      "quote": "The Islamic Cultural Centre of Ireland (ICCI) follows the Islamic Foundation UK method, which adopts the Muslim World League angles of 18 degrees for Fajr and 17 degrees for Isha below the horizon.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+      "source_type": "primary",
+      "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+      "quote": "let t=new te(53.3498,-6.2603),n=ge.MuslimWorldLeague();n.highLatitudeRule=R.TwilightAngle;",
+      "quote_language": "js",
+      "quote_gloss_en": "ICCI site script: Dublin coordinates, MuslimWorldLeague parameters, high-latitude rule set to TwilightAngle.",
+      "supports": {
+        "high_latitude_rule": "TwilightAngle (angle/60 of the night)"
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+      "source_type": "primary",
+      "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+      "quote": "case R.TwilightAngle:return{fajr:this.fajrAngle/60,isha:this.ishaAngle/60}",
+      "quote_language": "js",
+      "quote_gloss_en": "TwilightAngle rule: Fajr and Isha night portions are angle/60.",
+      "supports": {
+        "high_latitude_rule": "night portion = angle/60"
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+      "source_type": "primary",
+      "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+      "quote": "function Te(e){let t=Q(e),[n,r]=t.split(`:`).map(Number);return n>22||n===22&&r>=45?ve:t}",
+      "quote_language": "js",
+      "quote_gloss_en": "Displayed Isha: if the computed time is 22:45 or later, the fixed value ve (22:45) is shown instead.",
+      "supports": {
+        "high_latitude_rule": "Isha display capped at 22:45"
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+      "source_type": "primary",
+      "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+      "quote": "madhab=L.Shafi;highLatitudeRule=R.MiddleOfTheNight",
+      "quote_language": "js",
+      "quote_gloss_en": "Library defaults: Shafi madhab (standard Asr); default high-latitude rule middle of the night (overridden to TwilightAngle above).",
+      "supports": {
+        "asr_school": "standard"
+      },
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The ICCI website itself computes its Dublin timetable with MWL 18/17, TwilightAngle high-latitude rule and an Isha cap at 22:45, as its own script shows; no written methodology statement exists.",
+    "doubts": [
+      "Evidence is website code, not a religious ruling; the mosque's printed timetable may differ.",
+      "Script filename is hashed and may change."
+    ],
+    "contested": false
+  }
+}

@@ -1,0 +1,848 @@
+{
+ "iso2": "TM",
+ "country": "Turkmenistan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 375,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "TM",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Muslim Religious Board of Mavarannahr (Turkmenistan's Muslim Religious Board, part of the board seated in Tashkent)",
+      "name_original": "Mavarannahr musulman dini geňeşi (Mawarannahr Board)",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Council of Religious Affairs under the Cabinet of Ministers of Turkmenistan (state body monitoring clergy; Kaziat of Islamic judges registered with the Ministry of Justice)",
+      "name_original": "Ministrler Kabinetiniň döredendiginde dini işler geňeşi",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     },
+     {
+      "id": "a3",
+      "name": "T.C. Diyanet İşleri Başkanlığı (Presidency of Religious Affairs of Türkiye) — its timetable is republished for Turkmenistan cities by Turkish-language aggregators",
+      "name_original": "T.C. Diyanet İşleri Başkanlığı",
+      "type": "ministry",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Turkish-speaking community",
+      "official_timetable_url": "https://namazvakitleri.com.tr/ulke/186/turkmenistan-namaz-vakitleri"
+     },
+     {
+      "id": "a4",
+      "name": "Namaz wagty app (developer Azat Atayev, celocity) — commercial publisher claiming 'approved' prayer times for Turkmenistan",
+      "name_original": "Namaz wagty",
+      "type": "community_org",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+      "source_type": "secondary",
+      "publisher": "Wikipedia (sourced to Library of Congress A Country Study: Turkmenistan, 1996)",
+      "quote": "Turkmenistan's Muslim Religious Board, together with that of Uzbekistan, constitutes the Muslim Religious Board of Mavarannahr. The Mavarannahr Board is based in Tashkent and exerts considerable influence in appointments of religious leaders in Turkmenistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-09-23"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+      "source_type": "secondary",
+      "publisher": "Wikipedia (sourced to Library of Congress A Country Study: Turkmenistan, 1996)",
+      "quote": "The governing body of Islamic judges (Kaziat) is registered with Turkmenistan's Ministry of Justice, and a council of religious affairs under the Cabinet of Ministers monitors the activities of clergy.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-09-23"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.com.tr/ulke/186/turkmenistan-namaz-vakitleri",
+      "source_type": "secondary",
+      "publisher": "Namaz Vakitleri website (NVAPPS), aggregator claiming Diyanet-compatible times",
+      "quote": "Diyanet ezan saatleriyle birebir uyumlu, çok beğenilen ve güvenle kullanılan Namaz Vakitleri websitesi ve uygulamasında güncel vakitleri görebilir, ezan vakti saatlerini kontrol edebilir, sabah, öğle, ikindi, akşam ve yatsı namazlarını takip edebilirsiniz.",
+      "quote_language": "tr",
+      "quote_gloss_en": "In the Namaz Vakitleri website and app, exactly in line with Diyanet adhan times, you can see the current times, check the adhan times, and follow the morning, noon, afternoon, evening and night prayers.",
+      "supports": {},
+      "retrieved_at": "2026-09-23"
+     },
+     {
+      "authority_id": "a4",
+      "about": "timetable",
+      "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=en-US",
+      "source_type": "secondary",
+      "publisher": "Google Play listing for the app 'Namaz wagty' (developer Azat Atayev)",
+      "quote": "Approved Namaz times in Turkmenistan",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-09-23"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "TM",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+      "quote": "The Mavarannahr Board is based in Tashkent and exerts considerable influence in appointments of religious leaders in Turkmenistan.",
+      "quote_language": "en",
+      "why": "Turkmenistan's official Muslim board is a cross-border body headquartered in Uzbekistan, so no domestic official timetable publisher exists in TM itself."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No primary source or official Turkmen timetable page was found; the state religious structures are attested only by a secondary encyclopedia sourced to a 1996 study, and the actual published times in circulation are Turkish Diyanet-aligned aggregator sites and a commercial app.",
+     "doubts": [
+      "No official Turkmen authority page publishing prayer times was found; the Kaziat and the Council of Religious Affairs may publish times via channels (Telegram, mosque notices, print) not indexed in search.",
+      "The Mawarannahr Board's exact role and whether it endorses any published timetable could not be verified from a primary source.",
+      "The 'Namaz wagty' app's claim of 'approved' times does not name the approving authority.",
+      "Whether the 1996-sourced description of the council's structure is still current was not verifiable."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 230,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary publication of the Mavarannahr Board (Tashkent) on its prayer-time calculation method was located. Its apparent domains mawarannahr.uz (now a perfume brand) and muftiyat.uz (fetch failed) did not yield content. Secondary aggregator muwaqqit.net attributes Turkmenistan/Uzbekistan city times to the 'Spiritual Administration of Muslims of Russia' method (Fajr 16°, Isha 15°, Hanafi, middle of night), but this is the aggregator's attribution, not the board's published method, so no value is assigned to a1."
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [
+      {
+       "category": "other",
+       "country": "TM",
+       "source_url": "https://muwaqqit.net/uz/prayer-times/turkmenistan/ashgabat/ashgabat/",
+       "quote": "Hisoblash usuli: Spiritual Administration of Muslims of Russia · Fajr 16° · Isha 15° · Hanafi Asr.",
+       "quote_language": "uz",
+       "why": "Secondary aggregator attributes Ashgabat (Turkmenistan) times to the Russian Spiritual Administration method, showing which method a common app actually serves for this country even though it is not the Mavarannahr Board's own publication."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary source from the Mavarannahr Board (Tashkent) stating Fajr/Isha angles, Asr school, high-latitude rule, or offsets could be found within the search budget; its official web presence could not be reached or located.",
+      "doubts": [
+       "The board's official website/timetable page URL is unknown; mawarannahr.uz is no longer its site and muftiyat.uz did not load.",
+       "Whether the board publishes any method at all, or simply follows MWL/Kazan-style conventions used across Central Asia, is unverified.",
+       "Aggregator attributions (muwaqqit.net, namaz.day) may reflect the method actually used in practice but are not the board's own statements."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No prayer timetable or calculation method published by the Council of Religious Affairs (Gengesh) or the Turkmen Kaziat was found online; searches in Turkmen and Russian returned only third-party calculators (ihadis.com, IslamicFinder) and the Namaz wagty app (a4), whose 'approved' claim names no approving body."
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No online publication of prayer times or parameters by this state body was found.",
+      "doubts": [
+       "Whether the Gengesh or the Kaziat issues a printed calendar (not online) is unknown",
+       "Which authority the 'approved' times of the Namaz wagty app (a4) come from is not stated"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a3": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a3",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": {
+       "fajr": 0,
+       "sunrise": -7,
+       "dhuhr": 5,
+       "asr": 4,
+       "maghrib": 7,
+       "isha": 0
+      },
+      "notes": "Diyanet itself publishes Turkmenistan cities on namazvakitleri.diyanet.gov.tr (country id 159, e.g. Askabat 16408, also Atamyrat, Balkanabat, Bayramaly, Charjew ...), so the aggregator namazvakitleri.com.tr is not needed. Unsourced back-calculation (not evidence): Diyanet Askabat 2026-10-27 showed Imsak 05:58, Gunes 07:19 (astronomical 07:26), Ogle 12:55, Ikindi 15:53, Aksam 18:21 (astronomical sunset 18:14), Yatsi 19:37 = sun -18.1 deg at Imsak, -17.0 deg at Yatsi, Asr = 1x shadow +4 min, Dhuhr = solar noon +5 min. Isha 17 deg and standard Asr are widely attributed to Diyanet but no quotable page was found in this run."
+     },
+     "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+     "claims": [
+      {
+       "authority_id": "a3",
+       "about": "parameters",
+       "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+       "source_type": "primary",
+       "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+       "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+       "quote_language": "tr",
+       "quote_gloss_en": "Accordingly a 7-minute precaution is applied at sunrise/sunset: 7 minutes before sunrise is the end of the morning prayer and 7 minutes after sunset the start of Maghrib.",
+       "supports": {
+        "offsets_min": {
+         "sunrise": -7,
+         "maghrib": 7
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a3",
+       "about": "parameters",
+       "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+       "source_type": "primary",
+       "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+       "quote": "ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır.",
+       "quote_language": "tr",
+       "quote_gloss_en": "For Asr a 4-minute precaution is deemed sufficient; for Dhuhr, because of both precaution and the makruh time, Dhuhr begins 5 minutes after the sun is exactly at its zenith.",
+       "supports": {
+        "offsets_min": {
+         "asr": 4,
+         "dhuhr": 5
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a3",
+       "about": "parameters",
+       "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+       "source_type": "primary",
+       "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+       "quote": "İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+       "quote_language": "tr",
+       "quote_gloss_en": "No precaution at all is applied to the imsak and Isha times.",
+       "supports": {
+        "offsets_min": {
+         "fajr": 0,
+         "isha": 0
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a3",
+       "about": "parameters",
+       "source_url": "https://www.takvim.com.tr/Guncel/2013/07/17/diyanetten-imsak-vakti-aciklamasi-1374068706",
+       "source_type": "secondary",
+       "publisher": "Takvim (newspaper) quoting a Diyanet statement",
+       "quote": "Ancak Başkanlığımız, 1982 yılında imsak vaktinden temkini kaldırdığı sırada İslamın kolaylaştırma ilkesi doğrultusunda 19º yerine bilimsel bir kriter olan 18º'yi benimsemiştir.",
+       "quote_language": "tr",
+       "quote_gloss_en": "However, our Presidency, when it removed the precaution from the imsak time in 1982, adopted 18 degrees, a scientific criterion, instead of 19 degrees, in line with the Islamic principle of making things easy.",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a3",
+       "about": "timetable",
+       "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+       "source_type": "primary",
+       "publisher": "T.C. Diyanet İşleri Başkanlığı - Namaz Vakitleri",
+       "quote": "Askabat için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır.",
+       "quote_language": "tr",
+       "quote_gloss_en": "Prayer times for Ashgabat are calculated daily by the Presidency of Religious Affairs according to astronomical calculations and jurisprudential principles.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Diyanet's own temkin page gives all offsets and Diyanet publishes Ashgabat and other Turkmen cities itself; Fajr 18 deg comes from a newspaper quoting Diyanet, Isha angle and Asr school were not found in a quotable source.",
+      "doubts": [
+       "Isha 17 deg not stated in a fetched source (back-calculation gives 17.0)",
+       "Asr school not stated (back-calculation matches 1x shadow)",
+       "Diyanet scope in Turkmenistan is only the Turkish-speaking community; not the local authority"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a4": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a4",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Google Play listing (package com.akyolnm, publisher shown as celocity) claims 'approved' (tassyklanan) prayer times for any place in Turkmenistan but names neither the approving body nor any calculation parameter; the RuStore listing of the same package asks users to report wrong times. Times could be compared against the app to back-calculate its method; not done here."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a4",
+       "about": "usage",
+       "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=tk",
+       "source_type": "secondary",
+       "publisher": "Google Play listing of 'Namaz wagty' (celocity)",
+       "quote": "Türkmenistanda tassyklanan Namaz wagtlary. Namaz wagty programmasy Size Türkmenistanyñ islendik ýerinde tassyklanan namaz wagtlary",
+       "quote_language": "tk",
+       "quote_gloss_en": "Approved prayer times in Turkmenistan. The Namaz wagty program offers you approved prayer times anywhere in Turkmenistan",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a4",
+       "about": "usage",
+       "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=en-US",
+       "source_type": "secondary",
+       "publisher": "Google Play listing of 'Namaz wagty' (celocity)",
+       "quote": "Approved Namaz times in Turkmenistan \"Namaz wagty\" is an application that offers complete information about the schedule of prayers in Turkmenistan",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The app claims approved times for Turkmenistan but does not say who approved them or how they are calculated.",
+      "doubts": [
+       "Approving body not named",
+       "No Fajr/Isha angle, Asr school or offsets published"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "TM",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Muslim Religious Board of Mavarannahr (Turkmenistan's Muslim Religious Board, part of the board seated in Tashkent)",
+    "name_original": "Mavarannahr musulman dini geňeşi (Mawarannahr Board)",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary publication of the Mavarannahr Board (Tashkent) on its prayer-time calculation method was located. Its apparent domains mawarannahr.uz (now a perfume brand) and muftiyat.uz (fetch failed) did not yield content. Secondary aggregator muwaqqit.net attributes Turkmenistan/Uzbekistan city times to the 'Spiritual Administration of Muslims of Russia' method (Fajr 16°, Isha 15°, Hanafi, middle of night), but this is the aggregator's attribution, not the board's published method, so no value is assigned to a1."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Council of Religious Affairs under the Cabinet of Ministers of Turkmenistan (state body monitoring clergy; Kaziat of Islamic judges registered with the Ministry of Justice)",
+    "name_original": "Ministrler Kabinetiniň döredendiginde dini işler geňeşi",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No prayer timetable or calculation method published by the Council of Religious Affairs (Gengesh) or the Turkmen Kaziat was found online; searches in Turkmen and Russian returned only third-party calculators (ihadis.com, IslamicFinder) and the Namaz wagty app (a4), whose 'approved' claim names no approving body."
+    }
+   },
+   {
+    "id": "a3",
+    "name": "T.C. Diyanet İşleri Başkanlığı (Presidency of Religious Affairs of Türkiye) — its timetable is republished for Turkmenistan cities by Turkish-language aggregators",
+    "name_original": "T.C. Diyanet İşleri Başkanlığı",
+    "type": "ministry",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Turkish-speaking community",
+    "official_timetable_url": "https://namazvakitleri.com.tr/ulke/186/turkmenistan-namaz-vakitleri",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -7,
+      "dhuhr": 5,
+      "asr": 4,
+      "maghrib": 7,
+      "isha": 0
+     },
+     "notes": "Diyanet itself publishes Turkmenistan cities on namazvakitleri.diyanet.gov.tr (country id 159, e.g. Askabat 16408, also Atamyrat, Balkanabat, Bayramaly, Charjew ...), so the aggregator namazvakitleri.com.tr is not needed. Unsourced back-calculation (not evidence): Diyanet Askabat 2026-10-27 showed Imsak 05:58, Gunes 07:19 (astronomical 07:26), Ogle 12:55, Ikindi 15:53, Aksam 18:21 (astronomical sunset 18:14), Yatsi 19:37 = sun -18.1 deg at Imsak, -17.0 deg at Yatsi, Asr = 1x shadow +4 min, Dhuhr = solar noon +5 min. Isha 17 deg and standard Asr are widely attributed to Diyanet but no quotable page was found in this run."
+    }
+   },
+   {
+    "id": "a4",
+    "name": "Namaz wagty app (developer Azat Atayev, celocity) — commercial publisher claiming 'approved' prayer times for Turkmenistan",
+    "name_original": "Namaz wagty",
+    "type": "community_org",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Google Play listing (package com.akyolnm, publisher shown as celocity) claims 'approved' (tassyklanan) prayer times for any place in Turkmenistan but names neither the approving body nor any calculation parameter; the RuStore listing of the same package asks users to report wrong times. Times could be compared against the app to back-calculate its method; not done here."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (sourced to Library of Congress A Country Study: Turkmenistan, 1996)",
+    "quote": "Turkmenistan's Muslim Religious Board, together with that of Uzbekistan, constitutes the Muslim Religious Board of Mavarannahr. The Mavarannahr Board is based in Tashkent and exerts considerable influence in appointments of religious leaders in Turkmenistan.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-09-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (sourced to Library of Congress A Country Study: Turkmenistan, 1996)",
+    "quote": "The governing body of Islamic judges (Kaziat) is registered with Turkmenistan's Ministry of Justice, and a council of religious affairs under the Cabinet of Ministers monitors the activities of clergy.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-09-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.com.tr/ulke/186/turkmenistan-namaz-vakitleri",
+    "source_type": "secondary",
+    "publisher": "Namaz Vakitleri website (NVAPPS), aggregator claiming Diyanet-compatible times",
+    "quote": "Diyanet ezan saatleriyle birebir uyumlu, çok beğenilen ve güvenle kullanılan Namaz Vakitleri websitesi ve uygulamasında güncel vakitleri görebilir, ezan vakti saatlerini kontrol edebilir, sabah, öğle, ikindi, akşam ve yatsı namazlarını takip edebilirsiniz.",
+    "quote_language": "tr",
+    "quote_gloss_en": "In the Namaz Vakitleri website and app, exactly in line with Diyanet adhan times, you can see the current times, check the adhan times, and follow the morning, noon, afternoon, evening and night prayers.",
+    "supports": {},
+    "retrieved_at": "2026-09-23"
+   },
+   {
+    "authority_id": "a4",
+    "about": "timetable",
+    "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=en-US",
+    "source_type": "secondary",
+    "publisher": "Google Play listing for the app 'Namaz wagty' (developer Azat Atayev)",
+    "quote": "Approved Namaz times in Turkmenistan",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-09-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+    "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+    "quote_language": "tr",
+    "quote_gloss_en": "Accordingly a 7-minute precaution is applied at sunrise/sunset: 7 minutes before sunrise is the end of the morning prayer and 7 minutes after sunset the start of Maghrib.",
+    "supports": {
+     "offsets_min": {
+      "sunrise": -7,
+      "maghrib": 7
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+    "quote": "ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "For Asr a 4-minute precaution is deemed sufficient; for Dhuhr, because of both precaution and the makruh time, Dhuhr begins 5 minutes after the sun is exactly at its zenith.",
+    "supports": {
+     "offsets_min": {
+      "asr": 4,
+      "dhuhr": 5
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+    "quote": "İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+    "quote_language": "tr",
+    "quote_gloss_en": "No precaution at all is applied to the imsak and Isha times.",
+    "supports": {
+     "offsets_min": {
+      "fajr": 0,
+      "isha": 0
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://www.takvim.com.tr/Guncel/2013/07/17/diyanetten-imsak-vakti-aciklamasi-1374068706",
+    "source_type": "secondary",
+    "publisher": "Takvim (newspaper) quoting a Diyanet statement",
+    "quote": "Ancak Başkanlığımız, 1982 yılında imsak vaktinden temkini kaldırdığı sırada İslamın kolaylaştırma ilkesi doğrultusunda 19º yerine bilimsel bir kriter olan 18º'yi benimsemiştir.",
+    "quote_language": "tr",
+    "quote_gloss_en": "However, our Presidency, when it removed the precaution from the imsak time in 1982, adopted 18 degrees, a scientific criterion, instead of 19 degrees, in line with the Islamic principle of making things easy.",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı - Namaz Vakitleri",
+    "quote": "Askabat için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "Prayer times for Ashgabat are calculated daily by the Presidency of Religious Affairs according to astronomical calculations and jurisprudential principles.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a4",
+    "about": "usage",
+    "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=tk",
+    "source_type": "secondary",
+    "publisher": "Google Play listing of 'Namaz wagty' (celocity)",
+    "quote": "Türkmenistanda tassyklanan Namaz wagtlary. Namaz wagty programmasy Size Türkmenistanyñ islendik ýerinde tassyklanan namaz wagtlary",
+    "quote_language": "tk",
+    "quote_gloss_en": "Approved prayer times in Turkmenistan. The Namaz wagty program offers you approved prayer times anywhere in Turkmenistan",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a4",
+    "about": "usage",
+    "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=en-US",
+    "source_type": "secondary",
+    "publisher": "Google Play listing of 'Namaz wagty' (celocity)",
+    "quote": "Approved Namaz times in Turkmenistan \"Namaz wagty\" is an application that offers complete information about the schedule of prayers in Turkmenistan",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "TM",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+    "quote": "The Mavarannahr Board is based in Tashkent and exerts considerable influence in appointments of religious leaders in Turkmenistan.",
+    "quote_language": "en",
+    "why": "Turkmenistan's official Muslim board is a cross-border body headquartered in Uzbekistan, so no domestic official timetable publisher exists in TM itself."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No primary source or official Turkmen timetable page was found; the state religious structures are attested only by a secondary encyclopedia sourced to a 1996 study, and the actual published times in circulation are Turkish Diyanet-aligned aggregator sites and a commercial app. | a1: No primary source from the Mavarannahr Board (Tashkent) stating Fajr/Isha angles, Asr school, high-latitude rule, or offsets could be found within the search budget; its official web presence could not be reached or located. | a2: No online publication of prayer times or parameters by this state body was found. | a3: Diyanet's own temkin page gives all offsets and Diyanet publishes Ashgabat and other Turkmen cities itself; Fajr 18 deg comes from a newspaper quoting Diyanet, Isha angle and Asr school were not found in a quotable source. | a4: The app claims approved times for Turkmenistan but does not say who approved them or how they are calculated.",
+   "doubts": [
+    "No official Turkmen authority page publishing prayer times was found; the Kaziat and the Council of Religious Affairs may publish times via channels (Telegram, mosque notices, print) not indexed in search.",
+    "The Mawarannahr Board's exact role and whether it endorses any published timetable could not be verified from a primary source.",
+    "The 'Namaz wagty' app's claim of 'approved' times does not name the approving authority.",
+    "Whether the 1996-sourced description of the council's structure is still current was not verifiable.",
+    "The board's official website/timetable page URL is unknown; mawarannahr.uz is no longer its site and muftiyat.uz did not load.",
+    "Whether the board publishes any method at all, or simply follows MWL/Kazan-style conventions used across Central Asia, is unverified.",
+    "Aggregator attributions (muwaqqit.net, namaz.day) may reflect the method actually used in practice but are not the board's own statements.",
+    "Whether the Gengesh or the Kaziat issues a printed calendar (not online) is unknown",
+    "Which authority the 'approved' times of the Namaz wagty app (a4) come from is not stated",
+    "Isha 17 deg not stated in a fetched source (back-calculation gives 17.0)",
+    "Asr school not stated (back-calculation matches 1x shadow)",
+    "Diyanet scope in Turkmenistan is only the Turkish-speaking community; not the local authority",
+    "Approving body not named",
+    "No Fajr/Isha angle, Asr school or offsets published"
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No official Turkmen authority page publishing prayer times was found; the Kaziat and the Council of Religious Affairs may publish times via channels (Telegram, mosque notices, print) not indexed in search.",
+    "authorities: The Mawarannahr Board's exact role and whether it endorses any published timetable could not be verified from a primary source.",
+    "authorities: The 'Namaz wagty' app's claim of 'approved' times does not name the approving authority.",
+    "authorities: Whether the 1996-sourced description of the council's structure is still current was not verifiable."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1, a2, a4)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a3": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle']",
+     "only one domain states ['fajr_angle']"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a4": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 11
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.com.tr/ulke/186/turkmenistan-namaz-vakitleri",
+    "domain": "namazvakitleri.com.tr",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=en-US",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.takvim.com.tr/Guncel/2013/07/17/diyanetten-imsak-vakti-aciklamasi-1374068706",
+    "domain": "takvim.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=tk",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=en-US",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official Turkmen authority page publishing prayer times was found; the Kaziat and the Council of Religious Affairs may publish times via channels (Telegram, mosque notices, print) not indexed in search.; authorities: The Mawarannahr Board's exact role and whether it endorses any published timetable could not be verified from a primary source.; authorities: The 'Namaz wagty' app's c)"
+  ]
+ }
+}

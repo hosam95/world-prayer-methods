@@ -1,0 +1,62 @@
+{
+ "city_id": "GM/serrekunda",
+ "city": "Serrekunda",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "GM.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GM/serrekunda",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Nothing found that sets this city apart from the Supreme Islamic Council, but the national method itself is unsourced.",
+   "doubts": [
+    "No Gambia Supreme Islamic Council timetable or calculation method found online; the Council appears only for moon-sighting/date announcements (with the Office of the Imam Ratib of Banjul). Third-party sites disagree (MWL, Karachi).",
+    "Single time zone (Africa/Banjul); no regional authority or city timetable found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": "a1",
+  "authority_name": "Gambia Supreme Islamic Council",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No GSIC publication of a timetable or calculation method found online; the Council is visible mainly for moon-sighting announcements (Ramadan, Tobaski). Aggregators default Gambia to the Karachi method (18/18) as a generic template, not a council source. Gambia is Maliki-majority, so standard Asr is plausible but unsourced."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

@@ -1,0 +1,363 @@
+{
+ "cities": [
+  {
+   "city_id": "US/houston",
+   "applies": "city_specific",
+   "authority_id": "a1",
+   "new_authority": {
+    "id": "c1",
+    "name": "Islamic Society of Greater Houston (ISGH)",
+    "name_original": null,
+    "type": "official_timetable_publisher",
+    "scope": "city_list",
+    "regions": [],
+    "cities": [
+     "US/houston"
+    ],
+    "community": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Monthly timetables state the ISNA calculation method with standard (Hanbali/Maliki/Shafi) Asr; ISNA = 15/15 per FCNA (a1)."
+    },
+    "official_timetable_url": "https://isgh.org/"
+   },
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "c1",
+     "about": "parameters",
+     "source_url": "https://isgh.org/wp-content/uploads/2025/01/Prayer-Times_Oct-2025.pdf",
+     "source_type": "primary",
+     "publisher": "Islamic Society of Greater Houston",
+     "quote": "* Calculation Method: Islamic Society of North America - Hanbali, Maliki, & Shafi.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "standard"
+     },
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "ISGH, the council of Houston's main mosques, publishes monthly timetables computed with the ISNA method (a1) and standard Asr.",
+    "doubts": [
+     "Non-ISGH Houston mosques may use moonsighting.com (a2) or MWL."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "US/san-antonio",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "San Antonio: no local council method found; national community split a2/a1 applies.",
+    "doubts": [
+     "No state authority; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2); FCNA's own page (15/15, 2017) blocks scripts (HTTP 403).",
+     "No city council timetable found for this city."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "US/salt-lake-city",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Salt Lake City: no local council method found; national community split a2/a1 applies.",
+    "doubts": [
+     "No state authority; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2); FCNA's own page (15/15, 2017) blocks scripts (HTTP 403).",
+     "No city council timetable found for this city."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "US/denver",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Denver: no local council method found; national community split a2/a1 applies.",
+    "doubts": [
+     "No state authority; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2); FCNA's own page (15/15, 2017) blocks scripts (HTTP 403).",
+     "No city council timetable found for this city."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "US/el-paso",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "El Paso: no local council method found; national community split a2/a1 applies.",
+    "doubts": [
+     "No state authority; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2); FCNA's own page (15/15, 2017) blocks scripts (HTTP 403).",
+     "No city council timetable found for this city."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "US/detroit",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Detroit: no local council method found; national community split a2/a1 applies.",
+    "doubts": [
+     "No state authority; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2); FCNA's own page (15/15, 2017) blocks scripts (HTTP 403).",
+     "No city council timetable found for this city."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "US/seattle",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Seattle: no local council method found; national community split a2/a1 applies.",
+    "doubts": [
+     "No state authority; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2); FCNA's own page (15/15, 2017) blocks scripts (HTTP 403).",
+     "No city council timetable found for this city."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "US/portland",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Portland: no local council method found; national community split a2/a1 applies.",
+    "doubts": [
+     "No state authority; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2); FCNA's own page (15/15, 2017) blocks scripts (HTTP 403).",
+     "No city council timetable found for this city."
+    ],
+    "contested": true
+   }
+  }
+ ],
+ "findings": []
+}

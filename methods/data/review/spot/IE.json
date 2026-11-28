@@ -1,0 +1,44 @@
+{
+ "iso2": "IE",
+ "reviewed_by": "claude-subagent",
+ "batch": "s19",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "ICCI (Clonskeagh) and the Islamic Foundation of Ireland are real Dublin bodies, correctly community scope; no state authority exists."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 8,
+   "note": "Parameter claims on ICCI come from its own website JavaScript (MWL 18/17 via the Adhan library, TwilightAngle, dhuhr +1, Isha display cap 22:45): primary and verified, but code, not a stated rule. The checker reads the literal 'MuslimWorldLeague,18,17' as one decimal, so the Fajr/Isha angles are supported only by a secondary (FivePrayer), giving a1 T3. FivePrayer says ICCI follows the 'Islamic Foundation UK method', a different framing with the same angles."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "a1 T3 (angles not machine-read from the primary, one domain); country T4 (no national authority): follows the README rules, though a1's evidence is stronger than T3 suggests."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Dublin answer is community_split with authority_id null, so the script says 'no authority applies' although a1 has parameters. Its claims cite a re-hashed script (2.CdhprpeS.js) that returns HTTP 404 (unreadable); the country file uses 2.C3qPVS_0.js."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "IE/dublin",
+   "description": "City file sets authority null and tier T4 although the country holds ICCI parameters (MWL 18/17, TwilightAngle) for Dublin; its claims cite a script URL that is 404."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "IE",
+   "description": "a1 tier T3 is caused by the checker reading the JS literal as one number, not by weak evidence."
+  }
+ ],
+ "owner_points": [
+  "Ireland: whether ICCI (code shows MWL 18/17, TwilightAngle, Isha cap 22:45) or IFI (timetable data; Isha = Maghrib+90 around June per Qwen's own arithmetic) is the reference is the owner's call; they may differ in summer.",
+  "The hashed script URL changes on redeploy; consider keeping a stable copy of the evidence."
+ ]
+}

@@ -1,0 +1,296 @@
+{
+ "iso2": "BN",
+ "country": "Brunei Darussalam",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 235,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "BN",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Religious Affairs (MORA)",
+      "name_original": "Kementerian Hal Ehwal Ugama (KHEU)",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Religious_Affairs_(Brunei)",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "The Ministry of Religious Affairs (MORA or MoRA; Malay: Kementerian Hal Ehwal Ugama, KHEU) is a cabinet-level ministry in the government of Brunei which is responsible for the propagation of Islam and its upholding as the state religion, as well as oversees the Islamic religious education in the country.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-09"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://waktusolatbn.com/",
+      "source_type": "secondary",
+      "publisher": "waktusolatbn.com (unofficial prayer-times site)",
+      "quote": "Waktu Solat Rasmi · Berdasarkan Jadual KHEU",
+      "quote_language": "ms",
+      "quote_gloss_en": "Official Prayer Times · Based on the KHEU timetable",
+      "supports": {},
+      "retrieved_at": "2026-07-09"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "BN",
+      "source_url": "https://waktusolatbn.com/",
+      "quote": "Waktu Solat Rasmi · Berdasarkan Jadual KHEU",
+      "quote_language": "ms",
+      "why": "AlAdhan's default for Brunei cities is the Singapore MUIS method, yet Brunei has its own national ministry (KHEU/MORA) that publishes the official national prayer timetable."
+     },
+     {
+      "category": "edge_case",
+      "country": "BN",
+      "source_url": "https://waktusolatbn.com/",
+      "quote": "Tutong: + 1 minit | Belait: + 3 minit",
+      "quote_language": "ms",
+      "why": "An unofficial site claims Brunei's official KHEU timetable carries small district-level minute offsets (Tutong +1 min, Belait +3 min), which would matter for the Lambak city id in the Tutong district."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The single state authority is clearly the Ministry of Religious Affairs (KHEU/MORA) of Brunei, which runs an official national prayer-timetable page on mora.gov.bn; however the page content is JavaScript-rendered so I could only verify the authority's role via a secondary source.",
+     "doubts": [
+      "The raw HTML of mora.gov.bn's WaktuSembahyang page is JS-rendered; the search-index snippet 'Disediakan jadual waktu sembahyang bagi Negara Brunei Darussalam.' was not confirmed in the fetched page, so it was not used as a quote.",
+      "Whether the official KHEU timetable itself carries district offsets (e.g., Tutong +1 min, as claimed by waktusolatbn.com) is unverified against a primary source; Lambak is in the Tutong district.",
+      "The ministry's legacy domain kheu.gov.bn (per Wikipedia) and the current mora.gov.bn domain appear to be the same authority; only mora.gov.bn was live-verified."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "City exception from the official page: the national table is for Brunei-Muara; Belait district adds 3 minutes and Tutong district adds 1 minute to every prayer. The table itself loads by script (columns Imsak, Suboh, Syuruk, Doha, Zohor, Asar, Maghrib, Isyak) and no method statement was found."
+     },
+     "official_timetable_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+       "source_type": "primary",
+       "publisher": "Kementerian Hal Ehwal Ugama (KHEU), Brunei",
+       "quote": "Waktu Sembahyang bagi Daerah Belait hendaklah ditambah 3 minit dan Daerah Tutong hendaklah ditambah 1 minit.",
+       "quote_language": "ms",
+       "quote_gloss_en": "Prayer times for Belait District must be increased by 3 minutes and for Tutong District by 1 minute.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The official timetable page and its district adjustments were found, but no KHEU statement of Fajr/Isha angles, Asr school or ihtiyat minutes.",
+      "doubts": [
+       "Fajr/Isha angles unknown; app sites only say 'JAKIM-aligned' or 'MUIS' without angles, and JAKIM itself changed Subuh from 20 to 18 degrees in 2020 per Malaysian press, so the alignment matters.",
+       "Asr school (Shafi'i expected) and ihtiyat offsets not sourced.",
+       "Table values are script-loaded, so a timetable job needs a browser or another export."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "BN",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Religious Affairs (MORA)",
+    "name_original": "Kementerian Hal Ehwal Ugama (KHEU)",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "City exception from the official page: the national table is for Brunei-Muara; Belait district adds 3 minutes and Tutong district adds 1 minute to every prayer. The table itself loads by script (columns Imsak, Suboh, Syuruk, Doha, Zohor, Asar, Maghrib, Isyak) and no method statement was found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Religious_Affairs_(Brunei)",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Ministry of Religious Affairs (MORA or MoRA; Malay: Kementerian Hal Ehwal Ugama, KHEU) is a cabinet-level ministry in the government of Brunei which is responsible for the propagation of Islam and its upholding as the state religion, as well as oversees the Islamic religious education in the country.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://waktusolatbn.com/",
+    "source_type": "secondary",
+    "publisher": "waktusolatbn.com (unofficial prayer-times site)",
+    "quote": "Waktu Solat Rasmi · Berdasarkan Jadual KHEU",
+    "quote_language": "ms",
+    "quote_gloss_en": "Official Prayer Times · Based on the KHEU timetable",
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+    "source_type": "primary",
+    "publisher": "Kementerian Hal Ehwal Ugama (KHEU), Brunei",
+    "quote": "Waktu Sembahyang bagi Daerah Belait hendaklah ditambah 3 minit dan Daerah Tutong hendaklah ditambah 1 minit.",
+    "quote_language": "ms",
+    "quote_gloss_en": "Prayer times for Belait District must be increased by 3 minutes and for Tutong District by 1 minute.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "BN",
+    "source_url": "https://waktusolatbn.com/",
+    "quote": "Waktu Solat Rasmi · Berdasarkan Jadual KHEU",
+    "quote_language": "ms",
+    "why": "AlAdhan's default for Brunei cities is the Singapore MUIS method, yet Brunei has its own national ministry (KHEU/MORA) that publishes the official national prayer timetable."
+   },
+   {
+    "category": "edge_case",
+    "country": "BN",
+    "source_url": "https://waktusolatbn.com/",
+    "quote": "Tutong: + 1 minit | Belait: + 3 minit",
+    "quote_language": "ms",
+    "why": "An unofficial site claims Brunei's official KHEU timetable carries small district-level minute offsets (Tutong +1 min, Belait +3 min), which would matter for the Lambak city id in the Tutong district."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The single state authority is clearly the Ministry of Religious Affairs (KHEU/MORA) of Brunei, which runs an official national prayer-timetable page on mora.gov.bn; however the page content is JavaScript-rendered so I could only verify the authority's role via a secondary source. | a1: The official timetable page and its district adjustments were found, but no KHEU statement of Fajr/Isha angles, Asr school or ihtiyat minutes.",
+   "doubts": [
+    "The raw HTML of mora.gov.bn's WaktuSembahyang page is JS-rendered; the search-index snippet 'Disediakan jadual waktu sembahyang bagi Negara Brunei Darussalam.' was not confirmed in the fetched page, so it was not used as a quote.",
+    "Whether the official KHEU timetable itself carries district offsets (e.g., Tutong +1 min, as claimed by waktusolatbn.com) is unverified against a primary source; Lambak is in the Tutong district.",
+    "The ministry's legacy domain kheu.gov.bn (per Wikipedia) and the current mora.gov.bn domain appear to be the same authority; only mora.gov.bn was live-verified.",
+    "Fajr/Isha angles unknown; app sites only say 'JAKIM-aligned' or 'MUIS' without angles, and JAKIM itself changed Subuh from 20 to 18 degrees in 2020 per Malaysian press, so the alignment matters.",
+    "Asr school (Shafi'i expected) and ihtiyat offsets not sourced.",
+    "Table values are script-loaded, so a timetable job needs a browser or another export."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:13Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "rejected": 1,
+   "verified": 2
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Religious_Affairs_(Brunei)",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://waktusolatbn.com/",
+    "domain": "waktusolatbn.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+    "domain": "mora.gov.bn",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

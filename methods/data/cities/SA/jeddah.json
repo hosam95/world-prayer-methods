@@ -1,0 +1,108 @@
+{
+ "city_id": "SA/jeddah",
+ "city": "Jeddah",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "SA.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SA/jeddah",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+    "source_type": "secondary",
+    "publisher": "Okaz (news, reporting a Ministry of Islamic Affairs circular, 20 Jan 2026)",
+    "quote": "أصدرت وزارة الشؤون الإسلامية والدعوة والإرشاد مجموعةً من التعليمات والتوجيهات الخاصة بتهيئة المساجد خلال شهر رمضان المبارك 1447هـ، والتأكيد على الأنظمة والتعليمات المنظمة لعمل منسوبي المساجد في جميع مناطق المملكة",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Ministry of Islamic Affairs issued instructions for preparing mosques in Ramadan 1447 AH, affirming the rules for mosque staff in all regions of the Kingdom.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+    "source_type": "secondary",
+    "publisher": "Okaz (news, reporting a Ministry of Islamic Affairs circular, 20 Jan 2026)",
+    "quote": "كما شدد على الالتزام بمواعيد الأذان وفق تقويم أم القرى، ورفع أذان صلاة العشاء في الوقت المحدد",
+    "quote_language": "ar",
+    "quote_gloss_en": "It also stressed keeping the adhan times according to the Umm al-Qura calendar, and calling the Isha adhan at the set time.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The Ministry of Islamic Affairs directs mosques in all regions to call the adhan by the Umm al-Qura calendar (a1); no regional authority, time-zone difference or separate official timetable found.",
+   "doubts": [
+    "Umm al-Qura official site is JS-rendered; no primary page with per-city times or parameters could be quoted.",
+    "Ramadan Isha (120 min after Maghrib per the country record's secondary source) is not verified here."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a1",
+  "authority_name": "Umm Al-Qura Calendar (Official Saudi Calendar)",
+  "parameters": {
+   "fajr_angle": 18.5,
+   "isha_angle": null,
+   "isha_interval_min": 90,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Isha computed as 90 minutes after Maghrib on normal days; the PrayTimes table for the Makkah/Umm al-Qura row also shows '120 min during Ramadan' (secondary source, not quoted as a claim). PrayTimes historical note: Fajr angle was 19 degrees before Muharram 1430H (December 2008). Asr 'standard' rests on a single search-snippet source (prayertimeshub.com), not a fetched page. No source found for minute offsets (ihtiyat) or a high-latitude rule; Saudi cities all lie below ~28.4N so no published rule is expected. The official ummulqura.org.sa pages are client-side rendered and contain no methodology text, so no primary quote of the angles exists."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+    "domain": "okaz.com.sa",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+    "domain": "okaz.com.sa",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: No primary (official) source could be cited for any parameter value.; a1: The Ramadan Isha 120-minute rule is only attested in the PrayTimes table row and an unverified search snippet, not in a quoted claim.; a1: Asr school (standard) is backed only by a single search snippet from prayertimeshub.com.; a1: ITL's method-info lists Fajr 18° for Umm al-Qura, which conflicts with the 18.5° found he)"
+  ]
+ }
+}

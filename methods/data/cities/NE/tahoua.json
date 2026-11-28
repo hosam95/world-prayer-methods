@@ -1,0 +1,84 @@
+{
+ "city_id": "NE/tahoua",
+ "city": "Tahoua",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "NE.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "NE/tahoua",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://isubqo.com/horaires-des-prieres/niger",
+    "source_type": "secondary",
+    "publisher": "isubqo.com",
+    "quote": "Méthode: Muslim World League (MWL) Fuseau Horaire: Africa/Niamey",
+    "quote_language": "fr",
+    "quote_gloss_en": "Method: Muslim World League (MWL). Time zone: Africa/Niamey",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Single time zone, low latitude, and no regional or city authority with its own timetable was found, so the national authority applies as researched.",
+   "doubts": [
+    "No regional or city timetable from the Conseil Islamique du Niger or any regional body was found; the national parameters themselves come only from secondary sites (MWL default)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Council of Niger",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary publication of the Conseil Islamique du Niger (methodology page, regulation, or timetable) could be found; the angles come only from secondary prayer-time sites that default to the Muslim World League (18°/17°) for Niamey, not from the CIN itself. Asr is not attributable: sites display both standard and Hanafi times for Niger. High-latitude rules are not an issue for Niger (max city latitude ~17°). No Ramadan-specific interval rule found; CIN communiqués announce Ramadan start by moon sighting, not by calculation."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://isubqo.com/horaires-des-prieres/niger",
+    "domain": "isubqo.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "city_id": "AM/yerevan",
+ "city": "Yerevan",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "AM.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AM/yerevan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Yerevan",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Since restoration, it has become a religious and cultural center for the Iranians residing in Armenia and Iranian tourists visiting Armenia.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Yerevan",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Blue Mosque is the only active mosque in Armenia,[27][28] which has a small Muslim population (between 812[29] and 1,000 or 0.03% of the total population).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Yerevan is the only city and its Blue Mosque (Iranian-run, Shia) is the only active mosque, so the country authority is the city's; no timetable or parameters found.",
+   "doubts": [
+    "No published prayer timetable or calculation parameters of the Blue Mosque were found (only tourist pages with visiting hours).",
+    "Only secondary source (Wikipedia); Iranian-community use suggests Tehran-style Shia parameters, but this is not evidenced."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Blue Mosque of Yerevan (Iranian-run religious and cultural centre)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Yerevan",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Blue_Mosque,_Yerevan",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No national Muslim organisation or official timetable found.; authorities: Whether the mosque follows Iran's official (Tehran Institute of Geophysics) times is plausible but not evidenced.; authorities: Only one community body exists, so 'contested' reflects the absence of any authority rather than a dispute.)"
+  ]
+ }
+}

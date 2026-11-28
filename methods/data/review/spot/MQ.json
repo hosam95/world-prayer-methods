@@ -1,0 +1,43 @@
+{
+ "iso2": "MQ",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Country lists no authority; the city file names the Centre culturel islamique de Martinique as city-specific authority c1. Real body per the article, but country and city levels disagree."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "City claim (Outremers360) quote only says the association's president is proud; it supports that the association exists, not any timetable. Used as authority_scope, which is acceptable; verified; secondary."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4, no authority found: follows from the rules (no national authority means T4); evidence on file is consistent with it."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Fort-de-France is the right place; T4 'city-specific authority, no Fajr/Isha parameters'."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "MQ / MQ/fort-de-france",
+   "description": "Country file has no authority while the city has a city-specific authority c1 (no parameters); inconsistent but the tier is T4 either way."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "MQ",
+   "description": "From my recollection (unverified): French overseas territories may follow French national bodies (Grande Mosquee de Paris, UOIF-style 12 degrees); the file lists this only as a doubt."
+  }
+ ],
+ "owner_points": [
+  "Do French overseas territories (MQ, PF, PM, RE, NC) inherit a French national method, or stay T4 until local evidence appears?"
+ ]
+}

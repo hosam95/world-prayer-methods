@@ -1,0 +1,176 @@
+{
+ "city_id": "GB/sheffield",
+ "city": "Sheffield",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GB/sheffield",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+    "source_type": "primary",
+    "publisher": "East London Mosque",
+    "quote": "You should follow your nearest mosque. However, if it’s more than 20 miles to your nearest mosque, then it might be better to get a timetable calculated for your location. Visit moonsighting.com for further information.",
+    "quote_language": "en",
+    "quote_gloss_en": "Answer to people living outside the London timetable's area: no UK-wide timetable applies.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": null,
+    "about": "usage",
+    "source_url": "https://www.sheffield.ac.uk/chaplaincy/muslim/mosques",
+    "source_type": "secondary",
+    "publisher": "University of Sheffield Chaplaincy",
+    "quote": "Friday Prayer: Most staff and students go to either Muslim Welfare House or Risala Mosque. Prayer times are on their websites.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No Sheffield city authority or unified timetable was found; mosques publish their own times, so Sheffield is in the same UK community split as the country (Hizbul Ulama, moonsighting.com, Moon Sighting UK and other tables).",
+   "doubts": [
+    "Wifaqul Ulama (which publishes tables for Manchester, Nottingham and Newcastle) lists no Sheffield table, per a WebFetch reading of its salahtimes page.",
+    "The methods behind individual Sheffield mosque timetables (e.g. Madina Masjid, Muslim Welfare House) were not found stated anywhere.",
+    "High-latitude handling in summer (53.4 N) depends on whichever table a mosque follows."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+   "source_type": "primary",
+   "publisher": "Wifaqul Ulama (Britain)",
+   "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+   "source_type": "primary",
+   "publisher": "Wifaqul Ulama (Britain)",
+   "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "isha_angle": 15
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+   "source_type": "primary",
+   "publisher": "Wifaqul Ulama (Britain)",
+   "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "offsets_min": {
+     "maghrib": 5
+    }
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://www.wifaqululama.co.uk/highlat/",
+   "source_type": "primary",
+   "publisher": "Wifaqul Ulama (Britain)",
+   "quote": "This applies to the scenario when the twilight does not set for ʿIshāʾ times. Ishāʾ times at each latitude should be restricted to 65 minutes after the local Astronomical sunset on the longest day of the year, accounting for the refraction of sunlight.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://www.wifaqululama.co.uk/highlat/",
+   "source_type": "primary",
+   "publisher": "Wifaqul Ulama (Britain)",
+   "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+   "quote_language": "en",
+   "quote_gloss_en": "One of four haraj options listed; no single national solution was agreed.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "|lat| 53.4 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+    "domain": "eastlondonmosque.org.uk",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.sheffield.ac.uk/chaplaincy/muslim/mosques",
+    "domain": "sheffield.ac.uk",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": null,
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 53.4 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies",
+   "Qwen: contested (Wifaqul Ulama (which publishes tables for Manchester, Nottingham and Newcastle) lists no Sheffield table, per a WebFetch reading of its salahtimes page.; The methods behind individual Sheffield mosque timetables (e.g. Madina Masjid, Muslim Welfare House) were not found stated anywhere.; High-latitude handling in summer (53.4 N) depends on whichever table a mosque follows.)",
+   "Qwen: contested (authorities: London Central Mosque / Islamic Cultural Centre publishes a timetable (PDF) but I found no statement of its method; an app claims MWL 18/17, unverified.; authorities: HMNAO supplies sunrise, noon, Asr and sunset for most UK timetables but does not itself set Fajr/Isha rules.; authorities: Birmingham Central Mosque and other city timetables were not researched (budget).; a2: No primary)"
+  ]
+ }
+}

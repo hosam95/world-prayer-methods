@@ -1,0 +1,73 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 19,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": "standard",
+    "high_latitude_rule": null,
+    "offsets_min": {"fajr": 0, "sunrise": -3, "dhuhr": 5, "asr": 0, "maghrib": 5, "isha": 0},
+    "notes": "Values from secondary sources only (bladi.net says its Morocco default is calibrated on Habous publications). The Ministry portal is in maintenance; its home page shows the official timetable with a monthly JSON file (data/horaires-YYYY-MM.json, 190 places) that includes Laayoune (العيون), Smara, Boujdour, Tarfaya, Dakhla, Lagouira, Aousserd, Bir Gandouz, Bir Anzarane, Tifariti, Boukraa, Guelta Zemmour, Amgala, Akhfennir. The old URL habous.gov.ma/prieres/horaire-des-communes.html now returns 404. No methodology text from the Ministry found."
+  },
+  "official_timetable_url": "https://www.habous.gov.ma/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.bladi.net/horaires-priere/maroc/rabat.html",
+      "source_type": "secondary",
+      "publisher": "bladi.net",
+      "quote": "Méthode par défaut : Maroc — Ministère des Habous. Fajr est fixé à 19° sous l’horizon et Isha à 17°, Asr standard (ombre simple). Ajustements appliqués : Chourouq −3 min, Dhuhr +5 min, Maghrib +5 min.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Default method: Morocco — Ministry of Habous. Fajr is set at 19° below the horizon and Isha at 17°, standard Asr (single shadow). Adjustments applied: sunrise -3 min, Dhuhr +5 min, Maghrib +5 min.",
+      "supports": {"fajr_angle": 19, "isha_angle": 17, "asr_school": "standard", "offsets_min": {"sunrise": -3, "dhuhr": 5, "maghrib": 5}},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://forums.alkafeel.net/node/940002",
+      "source_type": "secondary",
+      "publisher": "forums.alkafeel.net",
+      "quote": "وتعتمد رابطة العالم الإسلامي وكثير من الدول الإسلامية الزاوية 18، في حين تعتمد مصر الزاوية 19.5 وتعتمد المغرب الزاوية 19.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Muslim World League and many Muslim countries adopt angle 18, while Egypt adopts 19.5 and Morocco adopts 19.",
+      "supports": {"fajr_angle": 19},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.habous.gov.ma/",
+      "source_type": "primary",
+      "publisher": "وزارة الأوقاف والشؤون الإسلامية",
+      "quote": "مواقيت الصلاة حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer times according to the official time of the Kingdom of Morocco (GMT).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [
+    {
+      "category": "official_timetable",
+      "country": "MA",
+      "source_url": "https://www.habous.gov.ma/",
+      "quote": "مواقيت الصلاة حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+      "quote_language": "ar",
+      "why": "The Habous portal is in maintenance; official Moroccan times are now served from www.habous.gov.ma with a monthly JSON file (data/horaires-2026-10.json), and the old horaire-des-communes.html URL is 404."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Two secondary sources agree on Fajr 19°, and one gives Isha 17°, standard Asr and the offsets; no Ministry methodology text was found.",
+    "doubts": [
+      "No primary Ministry statement of angles or offsets; values should be checked against the official JSON timetable for Laayoune/Dakhla.",
+      "Offsets (sunrise -3, Dhuhr +5, Maghrib +5) come from one secondary site.",
+      "Political status of Western Sahara aside, the Ministry timetable covers the listed cities directly."
+    ],
+    "contested": false
+  }
+}

@@ -1,0 +1,66 @@
+{
+ "city_id": "SL/kambia",
+ "city": "Kambia",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "SL.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SL/kambia",
+  "applies": "national",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional or city authority found; presumably national practice applies, which lacks a primary source.",
+   "doubts": [
+    "No primary timetable or method from any Sierra Leone Muslim body found; the national MWL 18/17 rests on secondary sites.",
+    "AlAdhan default (Morocco 19/17) differs from the secondary-source MWL values."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:43Z",
+  "authority_id": "a2",
+  "authority_name": "Supreme Islamic Council (Sierra Leone)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary source (official timetable, regulation, or fatwa) from the Supreme Islamic Council of Sierra Leone was found online. Values above rest on secondary sources: IslamicFinder (Fajr 18.0 deg, Isha 17.0 deg, non-Hanafi) and salahtimes.com (default 'Muslim World League', Asr 'Shafi', 'High Latitude Method None' for Sierra Leone). AlAdhan API deviates, applying Morocco's method (Fajr 19/Isha 17 with +5 min Dhuhr and Maghrib offsets) to Sierra Leone coordinates, which appears to be a data error, not a Sierra Leone rule. No Ramadan-specific rule or precaution offsets found."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a2 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle']"
+  ],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Could not verify whether any of the seven Muslim organizations (e.g., Supreme Islamic Council) publishes an official prayer timetable.; authorities: No official timetable URL found; all published timetables found are commercial calculators (IslamicFinder, Muslim Pro, Salahtimes).; authorities: The 2023 IRF report is a secondary source; a 2024 report or local sources (e.g., in Temne/Me)"
+  ]
+ }
+}

@@ -1,0 +1,333 @@
+{
+ "iso2": "BH",
+ "country": "Bahrain",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 179,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "BH",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Supreme Council for Islamic Affairs (Bahrain)",
+      "name_original": "المجلس الأعلى للشؤون الإسلامية",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.almajles.gov.bh/Programs/calendar/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+      "source_type": "primary",
+      "publisher": "المجلس الأعلى للشؤون الإسلامية (almajles.gov.bh)",
+      "quote": "بتوجيه سام من حضرة صاحب الجلالة الملك حمد بن عيسى ال خليفة، ملك مملكة البحرين المعظم أيده الله تعالى، أصدر المجلس الأعلى للشؤون الإسلامية التقويم البحريني وفق المعايير الشرعية والعلمية والفلكية توثيقًا لما تميز به الرواد الأوائل من أبناء البحرين في شتى العلوم ومنها علوم الفلك والحساب الفلكي، وامتدادًا للمنهجية التي وضعها علماء البحرين الأوائل في تحديد الأوقات الشرعية..",
+      "quote_language": "ar",
+      "quote_gloss_en": "By royal directive of King Hamad bin Isa Al Khalifa, the Supreme Council for Islamic Affairs issued the Bahraini Calendar in accordance with Sharia, scientific and astronomical criteria, in continuation of the methodology established by Bahrain's early scholars in determining the legal (prayer) times.",
+      "supports": {},
+      "retrieved_at": "2026-01-15"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+      "source_type": "primary",
+      "publisher": "المجلس الأعلى للشؤون الإسلامية (almajles.gov.bh)",
+      "quote": "اعتماد موقعين في مملكة البحرين لاحتساب مواقيت الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "Adopting two locations in the Kingdom of Bahrain for calculating prayer times",
+      "supports": {},
+      "retrieved_at": "2026-01-15"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "BH",
+      "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+      "quote": "اعتماد دخول الوقت الحقيقي لصلاة العشاء عندما تكون الشمس أسفل الأفق بمقدار (۱۸) درجة بدلًا من الوقت الاصطلاحي للدخول وقت صلاة العشاء، وذلك بإضافة (90) دقيقة إلى موعد صلاة المغرب بشكل ثابت طيلة أيام السنة.",
+      "quote_language": "ar",
+      "why": "Official Bahrain method parameters for the later job: Isha = 18 deg below horizon, implemented as a fixed +90 minutes after Maghrib all year (matches the ITL hint 'Fixed Ishaa Interval, Isha 90 min')."
+     },
+     {
+      "category": "edge_case",
+      "country": "BH",
+      "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+      "quote": "أولهما: أقصى شرق مدينة المحرق (منطقة دلمونيا) - خط عرض 26.27 (شمالًا (Nوخط طول68.50 (شرقًا E) لاحتساب وقت دخول صلاة الفجر وشروق الشمس في التقويم، وهذا يعادل تقديم دقيقة واحدة في صلاة الفجر.",
+      "quote_language": "ar",
+      "why": "Bahrain's official calendar uses different reference points per prayer group (east of Muharraq for Fajr/sunrise, western Salman city for Dhuhr-Asr-Maghrib-Isha), with ±1 minute offsets — an unusual dual-location scheme a generic calculator would miss; note the longitude 68.50 appears to be a typo for 50.50."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "A primary government source (almajles.gov.bh) states the Supreme Council for Islamic Affairs issued the official Bahraini Calendar with prayer times under royal directive, covering the whole kingdom via two reference locations.",
+     "doubts": [
+      "The Fajr angle for the calendar was not quoted in the fetched page section; only the Isha 18°/90-min rule and the two reference points were stated.",
+      "Whether the daily PDF timetable is also distributed through other official channels (mosque announcements, government app) was not verified.",
+      "No Shia-specific alternative timetable publisher was found, but none was actively sought."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The official calendar page https://www.almajles.gov.bh/Programs/calendar/ returns HTTP 403 to plain HTTP and to WebFetch, so its method could not be read. Only app pages were reachable, and they name different generic presets (Karachi, Umm al-Qura) without citing the Council."
+     },
+     "official_timetable_url": "https://www.almajles.gov.bh/Programs/calendar/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://ihadis.com/ru/countries/bahrain/prayer-times-manama",
+       "source_type": "secondary",
+       "publisher": "ihadis.com",
+       "quote": "The Bahrain prayer times are calculated using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in Bahrain .",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://gtaf.org/prayer-times/bahrain/madinat-isa/",
+       "source_type": "secondary",
+       "publisher": "GTAF / Sadiq app",
+       "quote": "Prayer times for Madinat `Isa are calculated using the Umm al-Qura, Makkah method with the Shafi Juristic for Asr, and may differ from local mosque announcements by a few minutes.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No statement of the Supreme Council's own method was reachable; the official calendar blocks automated access and app sites use differing generic presets.",
+      "doubts": [
+       "Fajr/Isha angles or Isha interval unknown (ITL hint 19.5 / 90 min is unverified).",
+       "Asr school, Maghrib rule and offsets unknown.",
+       "Bahrain also has a large Ja'fari community whose timetable may differ (Maghrib after sunset); not researched here.",
+       "Some sites say the Ministry of Justice, Islamic Affairs and Endowments announces times; which body issues the timetable is unconfirmed."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "BH",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Supreme Council for Islamic Affairs (Bahrain)",
+    "name_original": "المجلس الأعلى للشؤون الإسلامية",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.almajles.gov.bh/Programs/calendar/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The official calendar page https://www.almajles.gov.bh/Programs/calendar/ returns HTTP 403 to plain HTTP and to WebFetch, so its method could not be read. Only app pages were reachable, and they name different generic presets (Karachi, Umm al-Qura) without citing the Council."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+    "source_type": "primary",
+    "publisher": "المجلس الأعلى للشؤون الإسلامية (almajles.gov.bh)",
+    "quote": "بتوجيه سام من حضرة صاحب الجلالة الملك حمد بن عيسى ال خليفة، ملك مملكة البحرين المعظم أيده الله تعالى، أصدر المجلس الأعلى للشؤون الإسلامية التقويم البحريني وفق المعايير الشرعية والعلمية والفلكية توثيقًا لما تميز به الرواد الأوائل من أبناء البحرين في شتى العلوم ومنها علوم الفلك والحساب الفلكي، وامتدادًا للمنهجية التي وضعها علماء البحرين الأوائل في تحديد الأوقات الشرعية..",
+    "quote_language": "ar",
+    "quote_gloss_en": "By royal directive of King Hamad bin Isa Al Khalifa, the Supreme Council for Islamic Affairs issued the Bahraini Calendar in accordance with Sharia, scientific and astronomical criteria, in continuation of the methodology established by Bahrain's early scholars in determining the legal (prayer) times.",
+    "supports": {},
+    "retrieved_at": "2026-01-15"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+    "source_type": "primary",
+    "publisher": "المجلس الأعلى للشؤون الإسلامية (almajles.gov.bh)",
+    "quote": "اعتماد موقعين في مملكة البحرين لاحتساب مواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Adopting two locations in the Kingdom of Bahrain for calculating prayer times",
+    "supports": {},
+    "retrieved_at": "2026-01-15"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://ihadis.com/ru/countries/bahrain/prayer-times-manama",
+    "source_type": "secondary",
+    "publisher": "ihadis.com",
+    "quote": "The Bahrain prayer times are calculated using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in Bahrain .",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://gtaf.org/prayer-times/bahrain/madinat-isa/",
+    "source_type": "secondary",
+    "publisher": "GTAF / Sadiq app",
+    "quote": "Prayer times for Madinat `Isa are calculated using the Umm al-Qura, Makkah method with the Shafi Juristic for Asr, and may differ from local mosque announcements by a few minutes.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "BH",
+    "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+    "quote": "اعتماد دخول الوقت الحقيقي لصلاة العشاء عندما تكون الشمس أسفل الأفق بمقدار (۱۸) درجة بدلًا من الوقت الاصطلاحي للدخول وقت صلاة العشاء، وذلك بإضافة (90) دقيقة إلى موعد صلاة المغرب بشكل ثابت طيلة أيام السنة.",
+    "quote_language": "ar",
+    "why": "Official Bahrain method parameters for the later job: Isha = 18 deg below horizon, implemented as a fixed +90 minutes after Maghrib all year (matches the ITL hint 'Fixed Ishaa Interval, Isha 90 min')."
+   },
+   {
+    "category": "edge_case",
+    "country": "BH",
+    "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+    "quote": "أولهما: أقصى شرق مدينة المحرق (منطقة دلمونيا) - خط عرض 26.27 (شمالًا (Nوخط طول68.50 (شرقًا E) لاحتساب وقت دخول صلاة الفجر وشروق الشمس في التقويم، وهذا يعادل تقديم دقيقة واحدة في صلاة الفجر.",
+    "quote_language": "ar",
+    "why": "Bahrain's official calendar uses different reference points per prayer group (east of Muharraq for Fajr/sunrise, western Salman city for Dhuhr-Asr-Maghrib-Isha), with ±1 minute offsets — an unusual dual-location scheme a generic calculator would miss; note the longitude 68.50 appears to be a typo for 50.50."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: A primary government source (almajles.gov.bh) states the Supreme Council for Islamic Affairs issued the official Bahraini Calendar with prayer times under royal directive, covering the whole kingdom via two reference locations. | a1: No statement of the Supreme Council's own method was reachable; the official calendar blocks automated access and app sites use differing generic presets.",
+   "doubts": [
+    "The Fajr angle for the calendar was not quoted in the fetched page section; only the Isha 18°/90-min rule and the two reference points were stated.",
+    "Whether the daily PDF timetable is also distributed through other official channels (mosque announcements, government app) was not verified.",
+    "No Shia-specific alternative timetable publisher was found, but none was actively sought.",
+    "Fajr/Isha angles or Isha interval unknown (ITL hint 19.5 / 90 min is unverified).",
+    "Asr school, Maghrib rule and offsets unknown.",
+    "Bahrain also has a large Ja'fari community whose timetable may differ (Maghrib after sunset); not researched here.",
+    "Some sites say the Ministry of Justice, Islamic Affairs and Endowments announces times; which body issues the timetable is unconfirmed."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:13Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "unreadable": 2,
+   "verified": 2
+  },
+  "claims": [
+   {
+    "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+    "domain": "almajles.gov.bh",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://www.almajles.gov.bh/Programs/calendar/",
+    "domain": "almajles.gov.bh",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://ihadis.com/ru/countries/bahrain/prayer-times-manama",
+    "domain": "ihadis.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://gtaf.org/prayer-times/bahrain/madinat-isa/",
+    "domain": "gtaf.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

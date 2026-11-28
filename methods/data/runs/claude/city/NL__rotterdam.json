@@ -1,0 +1,52 @@
+{
+ "city_id": "NL/rotterdam",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude",
+  "diaspora"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/13980/rotterdam-prayer-times",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı",
+   "quote": "Prayer times for Rotterdam are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, on the common Europe calendar)",
+   "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+   "supports": {
+    "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+   },
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No Rotterdam authority; Diyanet (a1) publishes a Rotterdam timetable, and the Mawaqit pages of Moroccan-community mosques Othman and Ar Abou Bakr showed exactly the Diyanet times, suggesting Diyanet's timetable is widely used, but other mosques were not checked.",
+  "doubts": [
+   "Observation 23 Nov 2026: Diyanet Rotterdam Fajr 06:14, sunrise 08:08, Dhuhr 12:33, Asr 14:26, Maghrib 16:49, Isha 18:29; Mawaqit Moskee Othman and Moskee Ar Abou Bakr (Rotterdam) show identical times (06:14/08:08/12:33/14:26/16:49/18:29). Whether they follow Diyanet in summer too is unverified.",
+   "Essalam mosque (largest in Rotterdam) timetable/method not found.",
+   "Hürriyet's report of the Diyanet one-third-of-night rule concerns the common Europe calendar presented to DITIB (Germany); that the Dutch ISN/Diyanet timetable uses it is inferred, not stated for the Netherlands.",
+   "No Dutch national body (CMO) or Moroccan-Dutch federation (UMMON etc.) publishing a method was found; app sites claim MWL 18/17 with a one-seventh-night summer rule, unsourced.",
+   "Mawaqit times were read from the embedded JSON of plain-HTTP pages (not visible page text), so they are observations, not quotable claims."
+  ],
+  "contested": false
+ }
+}

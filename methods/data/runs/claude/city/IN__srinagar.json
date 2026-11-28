@@ -1,0 +1,32 @@
+{
+  "city_id": "IN/srinagar",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+    "id": "c1", "name": "Anjuman Auqaf Jama Masjid Srinagar (with the Mirwaiz Foundation)", "name_original": null,
+    "type": "official_timetable_publisher", "scope": "city_list", "regions": [], "cities": ["IN/srinagar"], "community": null,
+    "parameters": {"fajr_angle": null, "isha_angle": null, "isha_interval_min": null, "maghrib_angle": null,
+                   "maghrib_interval_min": null, "asr_school": null, "high_latitude_rule": null,
+                   "offsets_min": null, "notes": "Publishes a yearly printed calendar with daily prayer (Meeqat-us-Salaat), fasting and Zawal timings (editions reported for 2021, 2022-23, 2025). No online copy and no stated parameters found."},
+    "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": ["city_timetable", "disputed_territory"],
+  "claims": [
+    {"authority_id": "c1", "about": "timetable", "source_url": "https://kashmirlife.net/anjumam-auqaf-jamia-masjid-releases-annual-calendar-285231/", "source_type": "secondary",
+     "publisher": "Kashmir Life (news)",
+     "quote": "The Anjuman in a statement said the calendar for the year 2022-23, includes Meeqat-us-Salaat, Wa Saum timings.",
+     "quote_language": "en", "quote_gloss_en": "The yearly calendar of Anjuman Auqaf Jama Masjid Srinagar includes daily prayer and fasting timings.", "supports": {}, "retrieved_at": "2026-11-23"},
+    {"authority_id": "c1", "about": "timetable", "source_url": "https://knskashmir.com/mirwaiz-foundation-launches-annual-hijri-calendar-for-1446-1447-ah-(2025-ce)-191684", "source_type": "secondary",
+     "publisher": "KNS Kashmir (news agency)",
+     "quote": "The comprehensive calender includes Islamic months, daily prayer, and Zawal timings, making it an essential community resource.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-11-23"}
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Srinagar's main mosque body (Anjuman Auqaf Jama Masjid / Mirwaiz Foundation) publishes its own yearly prayer-time calendar, still reported for 2025; its method is unknown, so it may or may not match a1/a2. Time zone is IST like the rest of India.",
+    "doubts": ["The calendar's Fajr/Isha angles, Asr school and offsets are unknown; no online copy found.", "Jammu and Kashmir is disputed (India/Pakistan); Kashmir also has large Ahl-e-Hadith and Shia communities whose timetables were not found.", "No J&K Waqf Board or Grand Mufti prayer timetable found; the Grand Mufti was only seen announcing moon sighting."],
+    "contested": false
+  }
+}

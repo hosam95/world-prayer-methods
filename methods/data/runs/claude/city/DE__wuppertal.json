@@ -1,0 +1,63 @@
+{
+  "city_id": "DE/wuppertal",
+  "applies": "community_split",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "high_latitude"
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11031/gebetszeit-fur-wuppertal",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Presidency of Religious Affairs, Türkiye)",
+      "quote": "Die Gebetszeiten für Wuppertal werden täglich vom Präsidium für religiöse Angelegenheiten (Diyanet) auf Grundlage astronomischer Berechnungen und islamischer Rechtsgrundsätze aktualisiert.",
+      "quote_language": "de",
+      "quote_gloss_en": "The prayer times for Wuppertal are updated daily by the Presidency of Religious Affairs (Diyanet) on the basis of astronomical calculations and Islamic legal principles.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak the same measure as for Isha was taken into account.",
+      "supports": {
+        "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Nothing city-specific: Wuppertal (51.2°N) falls under the Germany-wide community split (DITIB/Diyanet a1, IGMG a2, VIKZ a3). Diyanet publishes a dedicated Wuppertal timetable and its 2023 common Europe calendar caps Isha/Imsak at one third of the shar'i night.",
+    "doubts": [
+      "No regional/city authority found; Germany has no state-level Islamic authority for prayer times.",
+      "Diyanet also lists separate pages for Wuppertal districts BARMEN(Wuppertal) 10365, VOHWINKEL 10366 and RONSDORF 11058; differences between them were not compared.",
+      "IGMG and VIKZ city calendars load via JavaScript; their values were not checked.",
+      "Observation only, not a quoted rule: Diyanet page for 23 Nov 2026 shows astronomical sunrise 08:01 vs shown 07:54 and astronomical sunset 16:34 vs Maghrib 16:41 (sunrise -7, Maghrib +7); owner to confirm with a source.",
+      "Diyanet's Fajr/Isha angles and Asr school not quoted from a primary source."
+    ],
+    "contested": false
+  }
+}

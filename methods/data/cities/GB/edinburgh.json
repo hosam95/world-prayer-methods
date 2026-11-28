@@ -1,0 +1,203 @@
+{
+ "city_id": "GB/edinburgh",
+ "city": "Edinburgh",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GB/edinburgh",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Edinburgh Central Mosque (Mosque of the Custodian of the Two Holy Mosques & Islamic Centre of Edinburgh)",
+   "name_original": null,
+   "type": "official_timetable_publisher",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "GB/edinburgh"
+   ],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": "Abnormal summer period (May-August): when the sign of Fajr/Isha disappears or becomes extreme, the time is estimated from one-third of the night at the same place (opinion of the International Conference of Prayer Times); stated as the method 'for this year'.",
+    "offsets_min": null,
+    "notes": "Normal-period Fajr/Isha angles are not stated; monthly timetables are image PDFs."
+   },
+   "official_timetable_url": "https://edmosque.org/prayer-times/"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "parameters",
+    "source_url": "https://edmosque.org/abnormal-summer-times/",
+    "source_type": "primary",
+    "publisher": "Edinburgh Central Mosque",
+    "quote": "The methodology used in the Mosque for this year is the opinion of the International Conference of Prayer Times in which the time of the prayer, when its sign disappears or becomes extreme, is estimated based on the length of one-third of the night in the same place.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://edmosque.org/abnormal-summer-times/",
+    "source_type": "primary",
+    "publisher": "Edinburgh Central Mosque",
+    "quote": "This happens because of the shallow depression of the sun below the horizon in this period, which is the reason for the bright summer nights you may have witnessed in Edinburgh. This lasts for three months, starting in May and ending in August.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://edmosque.org/abnormal-summer-times/",
+    "source_type": "primary",
+    "publisher": "Edinburgh Central Mosque",
+    "quote": "Other mosques may adopt other methodologies, like fixing Fajr time for the full abnormal period around 1:33 am which is also an acceptable approach. The important thing to remember is to stick to one approach for the full summer.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://edmosque.org/when-should-i-pray-ishaa-and-fajr-prayer-during-the-summer/",
+    "source_type": "primary",
+    "publisher": "Edinburgh Central Mosque",
+    "quote": "In the case of cities such as Edinburgh, which are situated at a high latitude where signs of nighttime disappear (and the two twilights unite) for around 3 months of the years, mosques must use a method to estimate the time for dawn and dusk which affect the time for fajr and ‘ishaa prayer. There are multiple accepted methods to make these estimations.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Edinburgh Central Mosque, the city's main mosque, publishes its own monthly timetable and states a one-third-of-the-night rule for the May-August abnormal period; it also says other Edinburgh mosques may use other methods (e.g. a fixed Fajr around 1:33 am).",
+   "doubts": [
+    "Normal-period Fajr/Isha angles of the mosque were not found; the monthly timetable PDF (Nov 2026) is an image without extractable text.",
+    "The page says 'for this year' without a year, so the summer rule may change between years.",
+    "Edinburgh is not in Wifaqul Ulama's list of city timetables; other Edinburgh mosques' methods were not checked."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://edmosque.org/abnormal-summer-times/",
+   "source_type": "primary",
+   "publisher": "Edinburgh Central Mosque",
+   "quote": "This lasts for three months, starting in May and ending in August.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": "c1",
+  "authority_name": "Edinburgh Central Mosque (Mosque of the Custodian of the Two Holy Mosques & Islamic Centre of Edinburgh)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": "Abnormal summer period (May-August): when the sign of Fajr/Isha disappears or becomes extreme, the time is estimated from one-third of the night at the same place (opinion of the International Conference of Prayer Times); stated as the method 'for this year'.",
+   "offsets_min": null,
+   "notes": "Normal-period Fajr/Isha angles are not stated; monthly timetables are image PDFs."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://edmosque.org/abnormal-summer-times/",
+    "domain": "edmosque.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://edmosque.org/abnormal-summer-times/",
+    "domain": "edmosque.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://edmosque.org/abnormal-summer-times/",
+    "domain": "edmosque.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://edmosque.org/when-should-i-pray-ishaa-and-fajr-prayer-during-the-summer/",
+    "domain": "edmosque.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://edmosque.org/abnormal-summer-times/",
+    "domain": "edmosque.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: London Central Mosque / Islamic Cultural Centre publishes a timetable (PDF) but I found no statement of its method; an app claims MWL 18/17, unverified.; authorities: HMNAO supplies sunrise, noon, Asr and sunset for most UK timetables but does not itself set Fajr/Isha rules.; authorities: Birmingham Central Mosque and other city timetables were not researched (budget).; a2: No primary)"
+  ]
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "city_id": "BN/bandar-seri-begawan",
+ "city": "Bandar Seri Begawan",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "BN.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BN/bandar-seri-begawan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+    "source_type": "primary",
+    "publisher": "Ministry of Religious Affairs (KHEU), Brunei",
+    "quote": "Waktu Sembahyang bagi Daerah Belait hendaklah ditambah 3 minit dan Daerah Tutong hendaklah ditambah 1 minit.",
+    "quote_language": "ms",
+    "quote_gloss_en": "Prayer times for Belait District are to be increased by 3 minutes and for Tutong District by 1 minute.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+    "source_type": "primary",
+    "publisher": "Ministry of Religious Affairs (KHEU), Brunei",
+    "quote": "Disediakan jadual waktu sembahyang bagi Negara Brunei Darussalam.",
+    "quote_language": "ms",
+    "quote_gloss_en": "A prayer timetable is provided for Brunei Darussalam.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "The city is in Brunei-Muara district, which uses the ministry's national table unchanged (only Belait +3 and Tutong +1 minutes are adjusted).",
+   "doubts": [
+    "The ministry page does not name Brunei-Muara as the base district explicitly; this is inferred from only Belait and Tutong receiving additions."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Religious Affairs (MORA)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "City exception from the official page: the national table is for Brunei-Muara; Belait district adds 3 minutes and Tutong district adds 1 minute to every prayer. The table itself loads by script (columns Imsak, Suboh, Syuruk, Doha, Zohor, Asar, Maghrib, Isyak) and no method statement was found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+    "domain": "mora.gov.bn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+    "domain": "mora.gov.bn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

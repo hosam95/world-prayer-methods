@@ -1,0 +1,47 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": 90,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": "Following a fatwa of Turkey's High Council of Religious Affairs for places above 45° latitude (times by estimation): Isha 1 h 20 min after Maghrib plus 10 min temkin = 1 h 30 min after Maghrib; Imsak = Diyanet imsak plus 15 min temkin, i.e. 105 min before sunrise. Recommended by the Rijaset's Department for Religious Affairs, valid until the Rijaset Fatwa Council decides otherwise.",
+    "offsets_min": null,
+    "notes": "Stated in the 2016 Ramadan explanation; the 2020 Ramadan vaktija for Ljubljana (Imsak 3:30, sunrise 5:15, Maghrib 20:43, Isha 22:13) is consistent with Isha = Maghrib + 90 and Imsak = sunrise - 105. Whether the year-round (non-Ramadan) vaktija uses the same rule was not confirmed. Fajr is defined as an interval before sunrise, not an angle. Regional corrections to the Ljubljana times are listed per city (Koper, Maribor, Jesenice, Celje)."
+  },
+  "official_timetable_url": "https://www.vaktija.si/",
+  "claims": [
+    {"authority_id": "a1", "about": "parameters",
+     "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+     "source_type": "primary", "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+     "quote": "Vrhovni svet za verska vprašanja Republike Turčije je sprejel fetvo (pravno rešitev), po kateri se za mesta, ki se nahajajo nad 45 stopinj geografske širine, čas molitve obračunava na podlagi ocene. Glede na to da je Zahodna Evropa nad 45 stopinj geografske širine (Ljubljana – 46°,3’25.01” S), po sprejeti fetvi omenjenega sveta nastopi čas jacije (druga večerna molitev) 1 uro in 20 minut po akšamu (prva večerna ali četrta petdnevna molitev).",
+     "quote_language": "sl", "quote_gloss_en": "Turkey's High Council of Religious Affairs adopted a fatwa under which, for places above 45 degrees latitude, prayer time is calculated by estimation. Since Western Europe is above 45 degrees (Ljubljana 46°3'25\"), under that fatwa Isha begins 1 hour 20 minutes after Maghrib.",
+     "supports": {"high_latitude_rule": "above 45° latitude: Isha by estimation, 1 h 20 min after Maghrib (Diyanet fatwa)"}, "retrieved_at": "2026-11-22"},
+    {"authority_id": "a1", "about": "parameters",
+     "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+     "source_type": "primary", "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+     "quote": "Predlagamo dodatek desetih minut, glede na to da Diyanetov izračun ne upošteva temkina (čakalno obdobje zaradi previdnosti), tako je čas za jacijo 1 uro in 30 minut po akšamu. Glede imsaka predlagamo, da se k Diyanetovemu izračunu doda 15 minut temkina, tako je obdobje med imsakom in vzhodom sonca dolgo 105 minut.",
+     "quote_language": "sl", "quote_gloss_en": "We propose adding ten minutes, since the Diyanet calculation does not include temkin (precautionary wait), so Isha is 1 hour 30 minutes after Maghrib. For imsak we propose adding 15 minutes of temkin to the Diyanet calculation, so the period between imsak and sunrise is 105 minutes.",
+     "supports": {"high_latitude_rule": "Isha 1 h 30 min after Maghrib; Imsak 105 min before sunrise"}, "retrieved_at": "2026-11-22"},
+    {"authority_id": "a1", "about": "usage",
+     "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+     "source_type": "primary", "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+     "quote": "Zato smo v Islamski skupnosti v Republiki Sloveniji na podlagi odgovorov fetva-emina in Uprave za verske posle Rijaseta Islamske skupnosti v BiH ramazansko vaktijo pripravili v skladu s priporočili, ki smo jih prejeli.",
+     "quote_language": "sl", "quote_gloss_en": "Therefore the Islamic Community in the RS prepared the Ramadan vaktija in line with the recommendations received from the fatwa-emin and the Department for Religious Affairs of the Rijaset of the Islamic Community in BiH.",
+     "supports": {}, "retrieved_at": "2026-11-22"}
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "A primary ISRS page states Isha = 1 h 30 min after Maghrib and Imsak = 105 min before sunrise (Diyanet >45° fatwa plus temkin), and the 2020 Ramadan timetable matches, but it is framed for the Ramadan vaktija and gives no Fajr/Isha angles or Asr school.",
+    "doubts": [
+      "isha_interval_min 90 is written in the quote as '1 uro in 30 minut'.",
+      "The rule is stated for the Ramadan vaktija (2016); not confirmed for the year-round vaktija or for years after 2020.",
+      "Asr school not stated (Bosnian Hanafi tradition is likely but unsourced here).",
+      "The rule was explicitly interim, 'until the Rijaset Fatwa Council decides otherwise'; no later decision was found."
+    ],
+    "contested": false
+  }
+}

@@ -1,0 +1,410 @@
+{
+ "group_id": "CA.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "CA/edmonton",
+  "CA/calgary",
+  "CA/st-john-s",
+  "CA/montreal",
+  "CA/ottawa",
+  "CA/toronto",
+  "CA/vancouver",
+  "CA/winnipeg"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "CA/edmonton",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 13,
+       "isha_angle": 13
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This is not a requirement, only a recommendation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "FCNA's Canada-wide 13/13 deg suggestion applies; no regional or city authority with other parameters was found.",
+     "doubts": [
+      "Derived (my calculation, not evidence): at 53.56N the Sun's maximum depression around 21 June is about 13.0 deg, so even FCNA's 13 deg is barely reached and the AlAdhan default 15 deg is not reached for several weeks; no Canadian high-latitude rule for this case was found.",
+      "FCNA's recommendation is North-America-wide and community-level (not state); mosques may instead follow the Moonsighting Committee (a2) or other settings; no city- or province-specific authority found.",
+      "FCNA gives no high-latitude rule and no fixed precaution minutes; the delay it mentions is optional."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CA/calgary",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 13,
+       "isha_angle": 13
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This is not a requirement, only a recommendation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FCNA's Canada-wide 13/13 deg suggestion applies; no regional or city authority with other parameters was found.",
+     "doubts": [
+      "Derived (my calculation, not evidence): at 51.05N the maximum depression near 21 June is about 15.5 deg, so 13 deg is always reached; 18 deg (and the AlAdhan default 15 deg near the solstice) is marginal or not reached; no Canadian high-latitude rule was found.",
+      "FCNA's recommendation is North-America-wide and community-level (not state); mosques may instead follow the Moonsighting Committee (a2) or other settings; no city- or province-specific authority found.",
+      "FCNA gives no high-latitude rule and no fixed precaution minutes; the delay it mentions is optional."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CA/st-john-s",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "timezone_differs"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 13,
+       "isha_angle": 13
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This is not a requirement, only a recommendation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FCNA's Canada-wide 13/13 deg suggestion applies; no regional or city authority with other parameters was found.",
+     "doubts": [
+      "FCNA's recommendation is North-America-wide and community-level (not state); mosques may instead follow the Moonsighting Committee (a2) or other settings; no city- or province-specific authority found.",
+      "FCNA gives no high-latitude rule and no fixed precaution minutes; the delay it mentions is optional.",
+      "Newfoundland uses its own UTC-3:30 zone (America/St_Johns); this changes clock times only, not the method."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CA/montreal",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 13,
+       "isha_angle": 13
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This is not a requirement, only a recommendation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FCNA's Canada-wide 13/13 deg suggestion applies; no regional or city authority with other parameters was found.",
+     "doubts": [
+      "FCNA's recommendation is North-America-wide and community-level (not state); mosques may instead follow the Moonsighting Committee (a2) or other settings; no city- or province-specific authority found.",
+      "FCNA gives no high-latitude rule and no fixed precaution minutes; the delay it mentions is optional."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CA/ottawa",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 13,
+       "isha_angle": 13
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This is not a requirement, only a recommendation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FCNA's Canada-wide 13/13 deg suggestion applies; no regional or city authority with other parameters was found.",
+     "doubts": [
+      "FCNA's recommendation is North-America-wide and community-level (not state); mosques may instead follow the Moonsighting Committee (a2) or other settings; no city- or province-specific authority found.",
+      "FCNA gives no high-latitude rule and no fixed precaution minutes; the delay it mentions is optional."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CA/toronto",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 13,
+       "isha_angle": 13
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This is not a requirement, only a recommendation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FCNA's Canada-wide 13/13 deg suggestion applies; no regional or city authority with other parameters was found.",
+     "doubts": [
+      "FCNA's recommendation is North-America-wide and community-level (not state); mosques may instead follow the Moonsighting Committee (a2) or other settings; no city- or province-specific authority found.",
+      "FCNA gives no high-latitude rule and no fixed precaution minutes; the delay it mentions is optional."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CA/vancouver",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 13,
+       "isha_angle": 13
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This is not a requirement, only a recommendation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FCNA's Canada-wide 13/13 deg suggestion applies; no regional or city authority with other parameters was found.",
+     "doubts": [
+      "Derived (my calculation, not evidence): at 49.25N the maximum depression near 21 June is about 17.3 deg, so FCNA's 13 deg is always reached; 18 deg is not, in midsummer.",
+      "FCNA's recommendation is North-America-wide and community-level (not state); mosques may instead follow the Moonsighting Committee (a2) or other settings; no city- or province-specific authority found.",
+      "FCNA gives no high-latitude rule and no fixed precaution minutes; the delay it mentions is optional."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CA/winnipeg",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 13,
+       "isha_angle": 13
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This is not a requirement, only a recommendation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "FCNA's Canada-wide 13/13 deg suggestion applies; no regional or city authority with other parameters was found.",
+     "doubts": [
+      "Derived (my calculation, not evidence): at 49.89N the maximum depression near 21 June is about 16.7 deg, so FCNA's 13 deg is always reached; 18 deg is not, in midsummer.",
+      "FCNA's recommendation is North-America-wide and community-level (not state); mosques may instead follow the Moonsighting Committee (a2) or other settings; no city- or province-specific authority found.",
+      "FCNA gives no high-latitude rule and no fixed precaution minutes; the delay it mentions is optional."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

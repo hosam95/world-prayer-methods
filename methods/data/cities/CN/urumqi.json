@@ -1,0 +1,159 @@
+{
+ "city_id": "CN/urumqi",
+ "city": "Ürümqi",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CN/urumqi",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "timezone_differs",
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+    "source_type": "primary",
+    "publisher": "China Islamic Association",
+    "quote": "中国伊斯兰教协会，英文名称为“China Islamic Association”，简称为中国伊协，它是中国各民族穆斯林的爱国宗教团体和伊斯兰教教务组织。",
+    "quote_language": "zh",
+    "quote_gloss_en": "The China Islamic Association is the patriotic religious organisation and Islamic religious-affairs body of Muslims of all ethnic groups in China.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Xinjiang_Time",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "In February 1986, the Chinese government approved the use of Xinjiang Time (UTC+06:00) in Xinjiang Uyghur Autonomous Region (excluding the area owned by Xinjiang Production and Construction Corps) for civil purposes, while military, railroad, aviation, and telecommunication sectors were supposed to continue using Beijing Time (UTC+08:00).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Xinjiang_Time",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The choice of time zone used in Xinjiang is roughly split along the ethnic divide, with most of the Han population observing Beijing Time, and most of the Uyghur population and some other ethnic groups following Xinjiang Time.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Xinjiang Islamic Association or Urumqi mosque timetable found; national body only. Clock-time edge case: official Beijing Time (UTC+8) versus Xinjiang Time (UTC+6, tz Asia/Urumqi), split along ethnic lines; prayer instants unchanged, displayed times differ by 2 h.",
+   "doubts": [
+    "Which clock Urumqi mosques display prayer times in is undocumented; the record's tz Asia/Urumqi (UTC+6) is not the official PRC time zone.",
+    "Xinjiang Islamic Association timetable not found.",
+    "The China Islamic Association (a1) publishes no prayer timetable or calculation method that could be found; fajr/isha angles, Asr school and offsets remain unknown.",
+    "Searches (Chinese and English) found no provincial Islamic association or main-mosque timetable for this city; only third-party calculator sites (muslim2china.com pages now 404, IslamicFinder, UrduPoint, pray.zone). WeChat-published mosque tables are not indexed, so local variation is unknown, not ruled out."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://en.wikipedia.org/wiki/Xinjiang_Time",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "The time offset is UTC+06:00, which is two hours behind Beijing Time and is the same offset used by Kyrgyzstan.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "China Islamic Association",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+    "domain": "chinaislam.net.cn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Xinjiang_Time",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Xinjiang_Time",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Xinjiang_Time",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (authorities: No page of chinaislam.net.cn (incl. its Islamic calendar page /web/calendar/list.shtml) shows prayer times or a method.; authorities: Regional bodies (e.g. Xinjiang, Ningxia, Gansu Islamic associations) and large mosques may publish their own timetables; none found, so regional variation is unknown, not ruled out.; authorities: Xinjiang cities (Urumqi, Kashgar, Yingxia) officially use)"
+  ]
+ }
+}

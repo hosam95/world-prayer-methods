@@ -1,0 +1,43 @@
+{
+ "iso2": "EE",
+ "reviewed_by": "claude-subagent",
+ "batch": "s18",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Estonian Islamic Centre is typed community, yet the city answer says applies=national. A second registered body (Dar al-Iftaa Kogudus) is unresearched."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Wikipedia quote says the Centre serves as the centre of worship (no mosque); supports scope only and names the Centre, not the Congregation."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no authority found, or no Fajr/Isha parameters (README rule)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Tallinn lat 59.4 flag is correct (no high-latitude rule)."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "EE",
+   "description": "Dar al-Iftaa Kogudus appears in a registry per the doubts; not researched."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "EE/tallinn",
+   "description": "applies=national for a community-scope authority."
+  }
+ ],
+ "owner_points": [
+  "Estonia (59.4 N): no method and no high-latitude rule found. Owner decides; Diyanet Tallinn timetable and its 1/3-night cap sit in findings only."
+ ]
+}

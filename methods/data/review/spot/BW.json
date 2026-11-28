@@ -1,0 +1,37 @@
+{
+ "iso2": "BW",
+ "reviewed_by": "claude-subagent",
+ "batch": "s18",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Botswana Muslim Association is typed community while the quote calls it 'the national umbrella body'; the tier reason therefore says 'no national authority'. Secondary eSalah only."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Quote says the BMA is the national umbrella body; matches use, but only one secondary source."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no authority found, or no Fajr/Isha parameters (README rule)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Gaborone inherits a1; fits."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "BW",
+   "description": "Scope 'community' conflicts with the quoted 'national umbrella body'. No tier change (T4 anyway: no Fajr/Isha parameters)."
+  }
+ ],
+ "owner_points": [
+  "Botswana: eSalah suggests Jamiatul Ulama South Africa timetables as a regional reference (unverified). Decide default."
+ ]
+}

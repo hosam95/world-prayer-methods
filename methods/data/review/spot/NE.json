@@ -1,0 +1,49 @@
+{
+  "iso2": "NE",
+  "reviewed_by": "claude-subagent",
+  "batch": "s09",
+  "verdict": "problems",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "Conseil Islamique du Niger is a real body that announces Ramadan, but no source shows it publishes daily prayer times; the evidence is a press article on Ramadan start."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 4,
+      "note": "The only claim with the 18/17 numbers (heure-de-priere.com/niger/niamey) is rejected: the cached page lists every method with its angles, not a Niger-specific one. The verified isubqo.com claim gives only 'Muslim World League' with no angles (supports empty). So 18/17 in params has no verified quote."
+    },
+    "tier": {
+      "result": "too_high",
+      "note": "T3 / agree_weak with no verified Fajr/Isha number and no evidence the authority publishes times; by README T4 (no parameters / no national authority) is closer."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 10,
+      "note": "All 10 cities are the same national answer (low latitude, one time zone) with only the isubqo.com usage claim; city confidence 'medium' is higher than the country's 'low' on the same evidence."
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "misused_quote",
+      "record": "NE",
+      "description": "Parameters Fajr 18/Isha 17 are carried in the answer, but the only quote stating them is rejected (page lists all methods). Remaining claims give the method name only."
+    },
+    {
+      "severity": "medium",
+      "kind": "wrong_tier",
+      "record": "NE",
+      "description": "T3 although no authority is shown to publish times and no numeric claim is verified; cities inherit T3 'disagree'."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "NE",
+      "description": "From my recollection, unverified: Association Islamique du Niger (AIN) is also a national religious body."
+    }
+  ],
+  "owner_points": [
+    "Is there any Niger body publishing prayer times? If not, decide whether the MWL 18/17 default (isubqo.com, secondary) is acceptable; it would need a source."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "iso2": "MK",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Islamic Religious Community (BFI) is the real national body; primary site bfi.mk."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 3,
+      "note": "Country quote is a home-page widget (Sabah 5:06 AM, Noon 11:51 AM) without date or city; verified but states no method. City quotes are a widget label Koha (Shkup) and the postal address; they support applicability and seat, no numbers."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 right: no Fajr/Isha value or timetable reproduced; widget has no date."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Skopje fits (seat of BFI)."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "MK",
+      "description": "Widget times without date or city are filed as timetable claims; they cannot feed any T1 reproduction, which the file itself says."
+    }
+  ],
+  "owner_points": [
+    "BFI's Takvimi app or timetable was not read; the owner may supply it. Skopje has Albanian and Turkish communities (Diyanet-style timetable unchecked)."
+  ]
+}

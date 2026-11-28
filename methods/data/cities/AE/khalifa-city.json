@@ -1,0 +1,110 @@
+{
+ "city_id": "AE/khalifa-city",
+ "city": "Khalifa City",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "AE.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AE/khalifa-city",
+  "applies": "regional",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.albayan.ae/news/uae/1142357",
+    "source_type": "secondary",
+    "publisher": "Al Bayan (news, reporting the federal Awqaf announcement)",
+    "quote": "أعلنت الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة عن مواقيت صلاة عيد الفطر المبارك لعام 1447 هجرية الموافق 2026 ميلادية، في كافة إمارات ومناطق الدولة.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The General Authority of Islamic Affairs, Endowments and Zakat announced the Eid al-Fitr 1447/2026 prayer times in all emirates and regions of the country.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.albayan.ae/news/uae/1142357",
+    "source_type": "secondary",
+    "publisher": "Al Bayan (news, reporting the federal Awqaf announcement)",
+    "quote": "ووفقاً للجدول المعلن، ستكون صلاة العيد في أبوظبي في تمام الساعة 6:44 صباحاً",
+    "quote_language": "ar",
+    "quote_gloss_en": "According to the announced table, the Eid prayer in Abu Dhabi is at 6:44 am.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Abu Dhabi emirate: the federal Awqaf authority (a2) publishes the times; no separate local authority found. Khalifa City is a suburb of Abu Dhabi city.",
+   "doubts": [
+    "Awqaf's prayer-times page is a JavaScript app with no static methodology; parameters for a2 rest on secondary sources (country record).",
+    "The country record scopes a2 to Abu Dhabi, but Awqaf is the federal authority and announces times for all emirates (including Dubai and Sharjah)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a2",
+  "authority_name": "General Authority of Islamic Affairs, Endowments and Zakat, Abu Dhabi",
+  "parameters": {
+   "fajr_angle": 19.5,
+   "isha_angle": null,
+   "isha_interval_min": 90,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Values rest on one secondary blog (calculatorvip.com) claiming a 'Gulf Region method' (Fajr 19.5, Isha fixed +90 min after Maghrib, Asr Shafi'i), consistent with the ITL hint; a second secondary source (gulfcalc.com) claims the Saudi Umm al-Qura angles (18.5°) instead. No primary awqaf.gov.ae document (methodology page, calendar footnote, PDF) could be located — the official prayer-times page is a JS app with no static methodology text. No evidence found for high-latitude rules or precaution offsets; Ramadan rule unverified."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle', 'isha (interval vs angle)']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://www.albayan.ae/news/uae/1142357",
+    "domain": "albayan.ae",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.albayan.ae/news/uae/1142357",
+    "domain": "albayan.ae",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.; authorities: awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title )"
+  ]
+ }
+}

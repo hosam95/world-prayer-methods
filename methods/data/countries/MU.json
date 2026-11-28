@@ -1,0 +1,311 @@
+{
+ "iso2": "MU",
+ "country": "Mauritius",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "MU",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Jummah Masjid, Port Louis",
+      "name_original": "Jummah Masjid de Port Louis",
+      "type": "official_timetable_publisher",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://namaztimes.jummahmasjid.org/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+      "source_type": "primary",
+      "publisher": "Jummah Masjid, Port Louis",
+      "quote": "Official namaz (prayer) times for Mauritius, provided by Jummah Masjid, Port Louis.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://jummahmasjid.org/",
+      "source_type": "primary",
+      "publisher": "Jummah Masjid, Port Louis",
+      "quote": "Port Louis et régions côtières / d'altitude similaire : heure de base, aucun ajustement.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Port Louis and coastal regions / regions of similar altitude: base time, no adjustment.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "edge_case",
+      "country": "MU",
+      "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+      "quote": "Curepipe, Vacoas, Phoenix, Forest Side, Moka, Quartier Militaire, Nouvelle France, Bois Chéri (+4 min Iftar/Maghrib, −4 min Sehri)",
+      "quote_language": "en",
+      "why": "Mauritius applies altitude-based regional offsets (2-4 min) to Maghrib and Sehri relative to the Port Louis base table."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Jummah Masjid of Port Louis publishes a daily namaz table and a web app it calls the official namaz times for Mauritius, with regional adjustments; there is no state Islamic authority.",
+     "doubts": [
+      "Other Mauritian bodies (e.g. Jamiat-ul-Ulama, other mosques) may publish their own timetables; none was found within the budget.",
+      "The 'official' wording is the mosque's self-description, not a government designation."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Base table is for Port Louis and coastal areas; inland regions add +2/+3/+4 min to Iftar/Maghrib and subtract the same from Sehri. The home page lists, per prayer, start (Debut), Azaan and Jamaat times, plus a separate Sehri limit (Soubh Sadiq)."
+     },
+     "official_timetable_url": "https://namaztimes.jummahmasjid.org/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://jummahmasjid.org/",
+       "source_type": "primary",
+       "publisher": "Jummah Masjid, Port Louis",
+       "quote": "Port Louis et régions côtières / d'altitude similaire : heure de base, aucun ajustement.",
+       "quote_language": "fr",
+       "quote_gloss_en": "Port Louis and coastal regions / regions of similar altitude: base time, no adjustment.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+       "source_type": "primary",
+       "publisher": "Jummah Masjid, Port Louis",
+       "quote": "Based on the official Jummah Masjid timetable.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The mosque publishes times but no statement of angles, Asr school or offsets was found.",
+      "doubts": [
+       "Not evidence, only an observation for the owner: on 2026-10-27 the home page showed Soubh Sadiq 04:12, Fajr start 04:22, sunrise 05:31, Asr start 16:25, Maghrib 18:19, Esha start 19:32; for Port Louis (20.16S 57.50E) I compute Fajr 18 deg 04:14, sunrise 05:31, Hanafi Asr 16:24, sunset 18:17, Isha 18 deg 19:34. This looks like 18/18 with Hanafi Asr and Maghrib about 2 min after sunset, with a Fajr 'start' 10 min after Subh Sadiq, but no source states it.",
+       "The table appears to be a fixed timetable bundled in the web app, not a stated calculation method."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "MU",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Jummah Masjid, Port Louis",
+    "name_original": "Jummah Masjid de Port Louis",
+    "type": "official_timetable_publisher",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://namaztimes.jummahmasjid.org/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Base table is for Port Louis and coastal areas; inland regions add +2/+3/+4 min to Iftar/Maghrib and subtract the same from Sehri. The home page lists, per prayer, start (Debut), Azaan and Jamaat times, plus a separate Sehri limit (Soubh Sadiq)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+    "source_type": "primary",
+    "publisher": "Jummah Masjid, Port Louis",
+    "quote": "Official namaz (prayer) times for Mauritius, provided by Jummah Masjid, Port Louis.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://jummahmasjid.org/",
+    "source_type": "primary",
+    "publisher": "Jummah Masjid, Port Louis",
+    "quote": "Port Louis et régions côtières / d'altitude similaire : heure de base, aucun ajustement.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Port Louis and coastal regions / regions of similar altitude: base time, no adjustment.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://jummahmasjid.org/",
+    "source_type": "primary",
+    "publisher": "Jummah Masjid, Port Louis",
+    "quote": "Port Louis et régions côtières / d'altitude similaire : heure de base, aucun ajustement.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Port Louis and coastal regions / regions of similar altitude: base time, no adjustment.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+    "source_type": "primary",
+    "publisher": "Jummah Masjid, Port Louis",
+    "quote": "Based on the official Jummah Masjid timetable.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "edge_case",
+    "country": "MU",
+    "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+    "quote": "Curepipe, Vacoas, Phoenix, Forest Side, Moka, Quartier Militaire, Nouvelle France, Bois Chéri (+4 min Iftar/Maghrib, −4 min Sehri)",
+    "quote_language": "en",
+    "why": "Mauritius applies altitude-based regional offsets (2-4 min) to Maghrib and Sehri relative to the Port Louis base table."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Jummah Masjid of Port Louis publishes a daily namaz table and a web app it calls the official namaz times for Mauritius, with regional adjustments; there is no state Islamic authority. | a1: The mosque publishes times but no statement of angles, Asr school or offsets was found.",
+   "doubts": [
+    "Other Mauritian bodies (e.g. Jamiat-ul-Ulama, other mosques) may publish their own timetables; none was found within the budget.",
+    "The 'official' wording is the mosque's self-description, not a government designation.",
+    "Not evidence, only an observation for the owner: on 2026-10-27 the home page showed Soubh Sadiq 04:12, Fajr start 04:22, sunrise 05:31, Asr start 16:25, Maghrib 18:19, Esha start 19:32; for Port Louis (20.16S 57.50E) I compute Fajr 18 deg 04:14, sunrise 05:31, Hanafi Asr 16:24, sunset 18:17, Isha 18 deg 19:34. This looks like 18/18 with Hanafi Asr and Maghrib about 2 min after sunset, with a Fajr 'start' 10 min after Subh Sadiq, but no source states it.",
+    "The table appears to be a fixed timetable bundled in the web app, not a stated calculation method."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Other Mauritian bodies (e.g. Jamiat-ul-Ulama, other mosques) may publish their own timetables; none was found within the budget.",
+    "authorities: The 'official' wording is the mosque's self-description, not a government designation."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+    "domain": "jummahmasjid.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jummahmasjid.org/",
+    "domain": "jummahmasjid.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jummahmasjid.org/",
+    "domain": "jummahmasjid.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+    "domain": "jummahmasjid.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Other Mauritian bodies (e.g. Jamiat-ul-Ulama, other mosques) may publish their own timetables; none was found within the budget.; authorities: The 'official' wording is the mosque's self-description, not a government designation.)"
+  ]
+ }
+}

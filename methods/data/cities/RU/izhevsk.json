@@ -1,0 +1,137 @@
+{
+ "city_id": "RU/izhevsk",
+ "city": "Izhevsk",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/izhevsk",
+  "applies": "community_split",
+  "authority_id": "a3",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM",
+    "quote": "Екатеринбург 2026 Ижевск 2026 Йошкар-Ола 2026 Волгоград 2026",
+    "quote_language": "ru",
+    "quote_gloss_en": "TsDUM 2026 timetables incl. Izhevsk.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/izhevsk/Izhevsk2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM",
+    "quote": "21 Вс. 1:39 3:32 12:31 18:22 21:26 23:09",
+    "quote_language": "ru",
+    "quote_gloss_en": "21 Jun (Sun): Fajr 1:39, sunrise 3:32, Dhuhr 12:31, Asr 18:22, Maghrib 21:26, Isha 23:09.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/izhevsk/Izhevsk2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM",
+    "quote": "23 Пн. 6:03 8:22 12:15 14:14 16:04 18:16",
+    "quote_language": "ru",
+    "quote_gloss_en": "23 Nov (Mon): Fajr 6:03, sunrise 8:22, Dhuhr 12:15, Asr 14:14, Maghrib 16:04, Isha 18:16.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "TsDUM (a3) publishes a 2026 Izhevsk timetable with finite Fajr/Isha in June; no timetable or site of the Udmurt republic muftiate was found, so whether local mosques follow TsDUM or a DUM RF-side body is open.",
+   "doubts": [
+    "No parameters or high-latitude rule stated by TsDUM; at 56.8 N twilight does not end in June, yet the table shows Fajr 1:39 / Isha 23:09 on 21 June.",
+    "Udmurt muftiate (and its affiliation) not found by web search; only aggregators returned."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a3",
+  "authority_name": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a3 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 56.8 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/izhevsk/Izhevsk2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/izhevsk/Izhevsk2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 56.8 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

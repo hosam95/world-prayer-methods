@@ -1,0 +1,49 @@
+{
+  "iso2": "ME",
+  "reviewed_by": "claude-subagent",
+  "batch": "s17",
+  "verdict": "problems",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Islamic Community in Montenegro is the national Muslim body; the Danas quote (secondary) supports its legitimacy. monteislam.com calls itself 'Prvi Islamski Web Portal', a portal, not clearly the Community's own site."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 3,
+      "note": "Country quotes are only a portal heading and a news sentence; they pass the substring check but support no parameter. The city claim on the same page ('19.5 za zoru, 17.5 za jaciju, standardna ikindija'; page says aligned with the official takvim and that the Community's takvim is authoritative) is verified but secondary and was not carried to the country record."
+    },
+    "tier": {
+      "result": "too_low",
+      "note": "Country tier T4 'no Fajr/Isha parameters', yet the Podgorica city record has a verified (secondary) claim for Fajr 19.5, Isha 17.5, standard Asr, and the T1 fit (Fajr 19.2, Isha 17.7, max 1 min) agrees. Under README rules that is T3, not T4."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 2,
+      "note": "Cetinje and Podgorica fit the national answer; Cetinje's missing town offset is honestly flagged (not on the 12-town list). Podgorica carries a flag for a rejected city timetable claim whose quote is a live daily-table string, so it can never match a later fetch; harmless."
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "wrong_tier",
+      "record": "ME",
+      "description": "Country T4 although the same portal page states 19.5/17.5/standard Asr (verified in ME/podgorica, secondary). Country parameters are null; country and city records differ."
+    },
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "ME/podgorica",
+      "description": "Rejected city timetable claim quotes volatile table text; the script flag 'city claim rejected' is spurious."
+    },
+    {
+      "severity": "low",
+      "kind": "wrong_authority",
+      "record": "ME",
+      "description": "monteislam.com is a web portal that defers to the Community's takvim; the official takvim itself was not located."
+    }
+  ],
+  "owner_points": [
+    "Is a portal that says 'aligned with the official takvim' acceptable as a T3 source for 19.5/17.5, or must the Islamic Community's own takvim be found? Page: https://www.monteislam.com/vaktija"
+  ]
+}

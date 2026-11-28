@@ -1,0 +1,44 @@
+{
+  "iso2": "MR",
+  "reviewed_by": "claude-subagent",
+  "batch": "s09",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Ministry of Islamic Affairs and Original Education (affairesislamiques.mr) is the real state authority; its homepage shows a prayer-times widget for Nouakchott (verified text)."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 4,
+      "note": "The widget text claim verifies. The 'usage' quote about a permanent seat for the committee 'لجنة مراقبة الاهلية' and the importance of المواقيت for Hajj and fasting concerns crescent monitoring, not daily prayer times; the country notes call it a crescent committee but the Qwen judgment calls it a prayer-times oversight committee. Rejected in one of two runs."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4: no Fajr/Isha parameters published."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "Nine cities are answered 'national' while their own text admits the ministry publishes only Nouakchott; no city selector found. Mbera (refugee camp) and Fassala are border places with no extra check."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "MR",
+      "description": "The committee quote concerns moon sighting and rites, not prayer-time calculation, and is described inconsistently in the record."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "MR/fassala",
+      "description": "Nine cities apply the national authority although only Nouakchott times are published; other cities' times are not evidenced."
+    }
+  ],
+  "owner_points": [
+    "Mauritania publishes only Nouakchott times on the ministry page: apply the Nouakchott method (unpublished) to the other cities? Observation in the notes, not a source: widget gave Fajr-sunrise 89 min and Maghrib-Isha 79 min on one day.",
+    "Find the ministry's method document (calendar PDF, decree)."
+  ]
+}

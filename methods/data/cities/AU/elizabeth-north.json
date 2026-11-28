@@ -1,0 +1,110 @@
+{
+ "city_id": "AU/elizabeth-north",
+ "city": "Elizabeth North",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app)",
+    "quote": "The Australian Federation of Islamic Councils (AFIC) publishes the official Australian prayer timetable based on MWL with Fajr at 18 degrees and Isha at 17 degrees.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.fiveprayer.app/prayer-times/adelaide",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app website)",
+    "quote": "There is no single official method for Australia, and Adelaide masjids do not all agree on one.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Elizabeth North is in metropolitan Adelaide; no regional authority found, and the only Adelaide-specific source (secondary) says there is no single method among Adelaide masjids.",
+   "doubts": [
+    "No South Australian or Adelaide authority timetable/method page found (Islamic Society of SA / Adelaide Mosque sites gave no server-rendered timetable).",
+    "Only a secondary app site describes Adelaide; it says masjids do not agree on one method.",
+    "Darulfatwa publishes times only for Sydney, Brisbane and Melbourne."
+   ],
+   "contested": true
+  },
+  "city_id": "AU/elizabeth-north",
+  "findings": []
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/adelaide",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other",
+   "Qwen: contested (No South Australian or Adelaide authority timetable/method page found (Islamic Society of SA / Adelaide Mosque sites gave no server-rendered timetable).; Only a secondary app site describes Adelaide; it says masjids do not agree on one method.; Darulfatwa publishes times only for Sydney, Brisbane and Melbourne.)",
+   "Qwen: contested (authorities: No AFIC page with a prayer timetable was found on afic.com.au; the AFIC claim is secondary and unverified.; authorities: ANIC (Australian National Imams Council), the Islamic Council of Victoria and the Lebanese Muslim Association (Lakemba Mosque) show prayer times or calendars, but their source/method was not found in plain HTML.; authorities: No timetable source was found for Perth,)"
+  ]
+ }
+}

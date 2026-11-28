@@ -1,0 +1,71 @@
+{
+ "city_id": "TR/konya",
+ "city": "Konya",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\citygroup",
+  "attempts": 1,
+  "secs": 481,
+  "split_at_utc": "2026-10-13T08:33:56Z"
+ },
+ "group": "TR.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TR/konya",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No city-specific authority or differing parameter found; third-party timetables (e.g. Hürriyet) present Konya's times as Diyanet-based, but the official diyanet.gov.tr city page itself was not directly verified in this group check.",
+   "doubts": [
+    "Could not directly locate/verify the official Konya page on namazvakitleri.diyanet.gov.tr within budget; the site's per-province structure makes its existence near-certain, but the quote-level evidence is missing.",
+    "Fajr/Isha angles rely on country-level evidence only."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:44Z",
+  "authority_id": "a1",
+  "authority_name": "Presidency of Religious Affairs (T.C. Diyanet İşleri Başkanlığı)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": -7,
+    "dhuhr": 5,
+    "asr": 4,
+    "maghrib": 7,
+    "isha": 0
+   },
+   "notes": "Diyanet's official temkin page (per 1982 Din İşleri Yüksek Kurulu decision, applied since 1983): 7 min temkin on sunrise (shown 7 min earlier) and sunset (Maghrib shown 7 min after sunset), 4 min for Asr, Dhuhr starts 5 min after zenith; no temkin for imsak/Isha. Official city pages corroborate: e.g. Diyadin 'Astronomik Güneş Doğuş 06:12' vs 'Güneş 06:05', 'Astronomik Güneş Batış 17:32' vs 'Akşam 17:39'. Fajr 18° / Isha 17° values are not stated on any page found on diyanet.gov.tr itself; they are stated by third parties describing the Diyanet method. Fazilet Takvimi (rival, non-official calendar) claims Diyanet lowered imsak from -19° to -18° in 1983 and objects to that. No Ramadan-specific change found."
+  },
+  "tier": "T1",
+  "reasons": [
+   "inherits a1 from the country (T1)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "agree_strong",
+  "certainty": "high",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: No primary Diyanet source found that explicitly states the 18°/17° angles; values rest on third-party descriptions.; a1: No high-latitude rule found (Turkey's max latitude ~41.3° makes this unlikely to be needed).; a1: No Ramadan-specific change found.; a1: Fazilet Takvimi disputes Diyanet's method, advocating -19° for imsak and retained temkin.)"
+  ]
+ }
+}

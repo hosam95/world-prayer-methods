@@ -1,0 +1,61 @@
+{
+ "city_id": "RU/salekhard",
+ "applies": "city_specific",
+ "authority_id": "a3",
+ "new_authority": null,
+ "differs_from_country": true,
+ "edge_cases": [
+  "polar",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia (Salekhard timetable 2026)",
+   "quote": "Салехард Январь Дата Фаджр Восход Зухр Аср Магриб Иша",
+   "quote_language": "ru",
+   "quote_gloss_en": "Salekhard, January: date, Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (start of the 2026 table; the URL path says Surgut).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia (Salekhard timetable 2026)",
+   "quote": "21 Вс. 2:11 4:45 12:37 18:00 20:26 22:46",
+   "quote_language": "ru",
+   "quote_gloss_en": "21 June 2026 (midnight sun): Fajr 2:11, sunrise 4:45, Dhuhr 12:37, Asr 18:00, Maghrib 20:26, Isha 22:46; a schedule printed although the sun does not set.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia (Salekhard timetable 2026)",
+   "quote": "21 Пн. 7:04 11:23 12:34 12:34 13:40 17:48",
+   "quote_language": "ru",
+   "quote_gloss_en": "21 December 2026 (near polar night): Fajr 7:04, sunrise 11:23, Dhuhr 12:34, Asr 12:34 (same minute as Dhuhr), Maghrib 13:40, Isha 17:48.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "The only official timetable found for Salekhard is TsDUM's (a3); it prints all five prayers year-round, but its polar-period method is unstated and partly inconsistent.",
+  "doubts": [
+   "TsDUM timetable pages print times only; no angles, Asr school, offsets or high-latitude rule are stated.",
+   "Midsummer (about 6 June to 6 July) prints a near-constant schedule not derived from the local sun; the borrowed reference place or rule is not stated.",
+   "Glitch rows around 4-5 June and 7-9 July (e.g. Fajr 17:54, Isha 6:41) and December rows with Asr equal to Dhuhr (12:34) show the table should not be copied blindly.",
+   "No YaNAO muftiate or Salekhard mosque timetable or polar rule was found."
+  ],
+  "contested": false
+ }
+}

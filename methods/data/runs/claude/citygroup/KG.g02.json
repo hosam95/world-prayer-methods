@@ -1,0 +1,67 @@
+{
+ "cities": [
+  {
+   "city_id": "KG/osh",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/2/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":2,\"title\":\"Ош\",\"region\":{\"id\":3,\"title\":\"Чоң шаарлар\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "DUMK (a1) publishes its own daily times for Osh (listed among the large cities); no regional authority found.",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "KG/nookat",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://muftiyat.kg/ru/api/v1/calendar/50/",
+     "source_type": "primary",
+     "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+     "quote": "{\"id\":50,\"title\":\"Ноокат\",\"region\":{\"id\":9,\"title\":\"Ошская область\"}",
+     "quote_language": "ru",
+     "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "DUMK (a1) publishes its own daily times for Nookat (Osh region).",
+    "doubts": [
+     "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+     "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

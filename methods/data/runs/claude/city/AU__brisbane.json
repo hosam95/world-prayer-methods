@@ -1,0 +1,35 @@
+{
+ "city_id": "AU/brisbane",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "other"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://www.fiveprayer.app/prayer-times/brisbane",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (app)",
+   "quote": "Australia has no single national standard, so some masjids follow other conventions — check the timetable at your own mosque.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Darulfatwa (a1) publishes approximate daily times for Brisbane (its scope already lists AU/brisbane), but no Brisbane mosque or Islamic Council of Queensland timetable or method was found; the only other source, an app site, says there is no national standard and that many Brisbane communities use ISNA 15/15, contradicting its own Sydney page that names AFIC MWL 18/17 as official.",
+  "doubts": [
+   "Islamic Council of Queensland, Holland Park Mosque (Islamic Society of Holland Park), Kuraby Mosque: no published timetable or method found in searches.",
+   "Darulfatwa times-of-prayer page returned HTTP 403 to plain HTTP in this run, so the Brisbane listing could not be re-checked.",
+   "FivePrayer Brisbane page: 'Many Brisbane communities use the ISNA method, with Fajr and Isha at 15 degrees below the horizon' (secondary, not attributable to a1 or a2), which conflicts with its Sydney page on AFIC 18/17."
+  ],
+  "contested": true
+ }
+}

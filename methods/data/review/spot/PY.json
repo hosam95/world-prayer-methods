@@ -1,0 +1,35 @@
+{
+ "iso2": "PY",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Centro Benefico Cultural Islamico de Asuncion (Wikipedia: largest Islamic organisation) is a real community body; the country file lists no authority but the city file lists it as c1."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Wikipedia quote 'The largest Islamic organization in Paraguay is the Islamic Beneficial Cultural Center of Asuncion...' fits authority_scope."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4, no authority found: follows from the rules (no national authority means T4); evidence on file is consistent with it."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Asuncion fits. Ciudad del Este (a larger Muslim community, per the doubts) is not among the cities."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "PY",
+   "description": "Country has no authority; city has c1 with no parameters (T4)."
+  }
+ ],
+ "owner_points": []
+}

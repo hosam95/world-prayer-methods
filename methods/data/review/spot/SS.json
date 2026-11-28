@@ -1,0 +1,37 @@
+{
+  "iso2": "SS",
+  "reviewed_by": "claude-subagent",
+  "batch": "s17",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "South Sudan Islamic Council is the national Muslim council but scope is recorded as 'community'; no timetable found."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 3,
+      "note": "ecoi.net quote (SSIC in peace bodies) and Eye Radio (moon sighting) are accurate, but the ecoi quote is also reused as 'usage' for prayer times, which it does not support."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 2,
+      "note": "Juba and Nimule inherit SSIC with no evidence and empty claim lists; copy-paste reasoning but low confidence is stated."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "SS",
+      "description": "ecoi.net peace-agreement quote duplicated as 'usage'; it shows nothing about prayer times."
+    }
+  ],
+  "owner_points": [
+    "Treat the SSIC as national authority (it declares Ramadan) even though it publishes no timetable?"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+ "city_id": "PS/tulkarm",
+ "city": "Tulkarm",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "PS.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PS/tulkarm",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Tulkarm is a West Bank city under the Palestinian Ministry of Awqaf (a1); no regional or city authority found.",
+   "doubts": [
+    "The ministry's own method/timetable is unverified (its site shows only one live widget, no city or parameters)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Awqaf and Religious Affairs (State of Palestine)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary source found stating the ministry's calculation method. The official site (www.palwakf.ps) displays live prayer times (e.g. footer widget: الفجر 5:16, الظهر 12:29, العصر 3:45, المغرب 6:16, العشاء 7:32) but publishes no angles, minute offsets, Asr school, or high-latitude rule. Secondary sites use different methods for Palestinian cities (timesprayer.today: Umm al-Qura/Makkah with Asr shafi'i for Jerusalem; gotopray.com: Jordan Awqaf method; timesprayer.com: Kuwait method for Gaza), so none can be attributed to the ministry."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The ministry's e-services page points to an Android app (khotaba.apk) for prayer times; no web timetable URL per city could be verified on pal-wakf.ps or khotaba.palwakf.ps.; authorities: No official website or timetable page of the Gaza (post-2007) Ministry of Awqaf was found; its role rests on secondary press reporting of its circulars.; authorities: AlAdhan's default of the Jordani)"
+  ]
+ }
+}

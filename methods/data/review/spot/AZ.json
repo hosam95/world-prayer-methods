@@ -1,0 +1,50 @@
+{
+  "iso2": "AZ",
+  "reviewed_by": "claude-subagent",
+  "batch": "s08",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "QMI (national, Caucasus Muslims Board) is the real supreme Muslim body. Islam Evi is a community publisher; official/sect status unconfirmed (stated in doubts). A possible Shia-community calendar (muselmanlar.com) was not followed up."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 8,
+      "note": "qafqazislam.com timetable and Ramadan-note quotes are fine. The havam.az 18/17 quote is stored under a1 (QMI) as usage though the file itself says that site's times differ from QMI's. One islamevi.az claim is a meta-description line. islamevi.az/namaz Asr (1x shadow) and Isha-until-midnight quotes say what they claim for a2."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 (no Fajr/Isha parameters for a1 or a2) follows. T1 for a2 failed: place not printed in the excerpt, so not matched to a major city."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "All 10 inherit QMI. City claims are substring lists of the QMI city selector (e.g. 'Gadabay Ganja Goranboy'); they show the name is listed, not that a timetable exists for that point. Saray is not a QMI selector name (assumed Absheron). Nakhchivan on Asia/Baku noted without flag."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "https://havam.az/namaz-vaxti",
+      "description": "18/17 quote about a third-party site is stored under a1 usage; it must not be read as a QMI parameter."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "AZ/saray",
+      "description": "Saray matched to the QMI Absheron entry by assumption; the selector quote does not name Saray."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "AZ/sirvan",
+      "description": "Selector quote has 'Sirvan' spelled Shirvan; match by transliteration."
+    }
+  ],
+  "owner_points": [
+    "QMI publishes timetables but no method. Secondary-site observations (Fajr and Maghrib about +12 min, Isha = Maghrib + 61 min, Asr 2x shadow) are inferred, not sourced: owner decides whether to use them or read the Namazin telimi PDF.",
+    "QMI (2x Asr, by inference) and Islam Evi (1x Asr, stated) disagree on the Asr school."
+  ]
+}

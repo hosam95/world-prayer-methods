@@ -1,0 +1,37 @@
+{
+ "iso2": "TV",
+ "reviewed_by": "claude-subagent",
+ "batch": "s22",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "No country authority; Ahmadiyya Muslim Community Tuvalu added as city-specific authority c1 (community scope), plausible."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Wikipedia claim (secondary) on Islam_in_Tuvalu states the Ahmadiyya mosque (1991) is the only mosque and Ahmadiyya missionaries serve there; it supports the authority's existence, not any method."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 'no authority found' / no Fajr/Isha parameters is right."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Funafuti: city-specific authority from a secondary page; sectarian_split flag is reasonable."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "TV/funafuti",
+   "description": "A city-specific authority built on a Wikipedia quote only; country file still lists no authority, so country and city records disagree on whether an authority exists."
+  }
+ ],
+ "owner_points": [
+  "Tuvalu: only the Ahmadiyya mission is present; decide whether Ahmadiyya practice or a generic fallback applies."
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "city_id": "CA/st-john-s",
+ "city": "St. John's",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CA/st-john-s",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Muslim Association of Newfoundland and Labrador (MANAL)",
+   "name_original": null,
+   "type": "official_timetable_publisher",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "CA/st-john-s"
+   ],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No method stated. Derived from MANAL's 2026 timetable: 15/15 degrees in winter (Fajr -14.9, Isha -15.2 on 1 Jan); in midsummer Fajr/Isha are 2 h from sunrise/sunset = night x 15/60, consistent with the angle-based high-latitude rule; Dhuhr a few minutes after solar noon."
+   },
+   "official_timetable_url": "https://www.manal.ca/sites/default/files/StJohnsPrayerTimes2026.pdf"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "timezone_differs",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 13,
+     "isha_angle": 13
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "This is not a requirement, only a recommendation.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://www.manal.ca/sites/default/files/StJohnsPrayerTimes2026.pdf",
+    "source_type": "primary",
+    "publisher": "Muslim Association of Newfoundland and Labrador",
+    "quote": "Prayer Times for St. John's, Newfoundland, Canada for 2026",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://www.manal.ca/sites/default/files/StJohnsPrayerTimes2026.pdf",
+    "source_type": "primary",
+    "publisher": "Muslim Association of Newfoundland and Labrador",
+    "quote": "21 03:04 05:03 13:04 17:18 21:03 23:03",
+    "quote_language": "en",
+    "quote_gloss_en": "June 21: Fajr 03:04, Sunrise 05:03, Dhuhr 13:04, Asr 17:18, Maghrib 21:03, Isha 23:03",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The city's Muslim association publishes its own yearly St. John's timetable; its times fit ISNA 15/15 with an angle-based summer adjustment rather than FCNA's 13/13. The separate UTC-3:30 zone changes only clock times.",
+   "doubts": [
+    "Derived (my calculation, not evidence): 1 Jan 2026 (UTC-3:30) Fajr 06:16 / Isha 17:55 give Sun -14.9 / -15.2 deg; 21 Jun (UTC-2:30) Fajr 03:04 / Isha 23:03 are exactly 2 h from sunrise 05:03 / sunset 21:03 (Sun ~-14 deg), matching night*15/60.",
+    "MANAL states no method or high-latitude rule; parameters are inferred only.",
+    "June Dhuhr 13:04 vs solar noon ~13:01: about +3 min precaution (inferred)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "c1",
+  "authority_name": "Muslim Association of Newfoundland and Labrador (MANAL)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No method stated. Derived from MANAL's 2026 timetable: 15/15 degrees in winter (Fajr -14.9, Isha -15.2 on 1 Jan); in midsummer Fajr/Isha are 2 h from sunrise/sunset = night x 15/60, consistent with the angle-based high-latitude rule; Dhuhr a few minutes after solar noon."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://www.manal.ca/sites/default/files/StJohnsPrayerTimes2026.pdf",
+    "domain": "manal.ca",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.manal.ca/sites/default/files/StJohnsPrayerTimes2026.pdf",
+    "domain": "manal.ca",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.; authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).; authorities: No Canadian national body with its own timetable method was found; FCNA')"
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "city_id": "RU/khanty-mansiysk",
+ "city": "Khanty-Mansiysk",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/khanty-mansiysk",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://dumrf.ru/",
+    "source_type": "primary",
+    "publisher": "DUM RF (dumrf.ru home page)",
+    "quote": "Время намазов на сегодня 13 Джумада-ль-Ахир (Москва):",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times for today, 13 Jumada al-Akhir (Moscow): the DUM RF home page shows a daily line for Moscow only (23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional muftiate timetable or high-latitude rule for this city (Khanty-Mansi Autonomous Okrug - Yugra) was found in searches; the national DUM RF (a1) is assumed by default.",
+   "doubts": [
+    "At about 61.0 N twilight does not end in summer; no rule from DUM RF or a regional board for this city was found (DUM RF publishes no method; its home page shows Moscow only). AlAdhan's 16/15 has no located source.",
+    "The only located Russian summer rule is DUM RT's for Tatarstan (Isha = sunset + 1 h 30 min, sahur ends 2 h before sunrise); it is stated for 'our region' only and is not evidence for this city.",
+    "Regional muftiates exist in Russia's regions (often affiliated with DUM RF or TsDUM) but no official site or timetable for this region was found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://dumrf.ru/",
+   "source_type": "primary",
+   "publisher": "DUM RF (dumrf.ru home page)",
+   "quote": "Время намазов на сегодня",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 61.0 >= 48.5 and the authority states no high-latitude rule"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 61.0 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

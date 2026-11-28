@@ -1,0 +1,71 @@
+{
+ "city_id": "TJ/qubodiyon",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://shuroiulamo.tj/ru/namaz",
+   "source_type": "primary",
+   "publisher": "Islamic Center of the Republic of Tajikistan (shuroiulamo.tj)",
+   "quote": "Календарь соответствует по времени Душанбе.",
+   "quote_language": "ru",
+   "quote_gloss_en": "The calendar corresponds to Dushanbe time.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://shuroiulamo.tj/tj/namaz",
+   "source_type": "primary",
+   "publisher": "Islamic Center of the Republic of Tajikistan (shuroiulamo.tj)",
+   "quote": "Тақвим мувофиқ ба шаҳри Душанбе гирифта шудааст.",
+   "quote_language": "tg",
+   "quote_gloss_en": "The calendar is drawn up for the city of Dushanbe.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://shuroiulamo.tj/ru/namaz",
+   "source_type": "primary",
+   "publisher": "Islamic Center of the Republic of Tajikistan (shuroiulamo.tj)",
+   "quote": "Города и районы, которые по времени отстают от времени города Душанбе: Кургантюбе - 4 минуты, Пенджекент - 5 минут, Шахритус - 5 минут, Айни - 5 минут.",
+   "quote_language": "ru",
+   "quote_gloss_en": "Cities and districts whose time lags Dushanbe: Kurgan-Tyube (now Bokhtar) 4 minutes, Panjakent 5, Shahritus 5, Ayni 5.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://shuroiulamo.tj/tj/namaz",
+   "source_type": "primary",
+   "publisher": "Islamic Center of the Republic of Tajikistan (shuroiulamo.tj)",
+   "quote": "Шаҳру ноҳияҳое, ки вақти онҳо баъд аз вақти шаҳри Душанбе аст: Бохтар - 4 дақиқа, Панҷакент - 5 дақиқа, Шаҳритус - 3 дақиқа, Айнӣ - 1 дақиқа, Н. Хусрав - 4 дақиқа, Турсунзода - 3 дақиқа.",
+   "quote_language": "tg",
+   "quote_gloss_en": "Cities and districts whose time is after Dushanbe's: Bokhtar 4 min, Panjakent 5, Shahritus 3, Ayni 1, N. Khusrav 4, Tursunzoda 3.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Qubodiyon (37.41N 68.19E) is not listed; neighbouring listed districts are Shahritus (+5 ru / +3 tj) and N. Khusrav (+4, tj only), so its times are later than Dushanbe by roughly 3-5 min.",
+  "doubts": [
+   "The Russian (/ru/namaz) and Tajik (/tj/namaz) versions of the same official page give different minute shifts for several cities; the owner must choose which footnote is authoritative.",
+   "Sign: 'ahead/before' (вперёд / пеш аз) means the city's times are earlier than Dushanbe's (negative shift); 'lag/after' (отстают / баъд аз) means later (positive). The footnote gives one shift per city, assumed for all prayers.",
+   "No shift is stated for Qubodiyon itself; choosing a neighbour's shift is the owner's decision."
+  ],
+  "contested": true
+ }
+}

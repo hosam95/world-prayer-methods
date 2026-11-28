@@ -1,0 +1,126 @@
+{
+ "city_id": "US/milwaukee",
+ "city": "Milwaukee",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "US/milwaukee",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "source_type": "secondary",
+    "publisher": "International Astronomical Center (ICOP)",
+    "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://moonsighting.com/how-we.html",
+    "source_type": "primary",
+    "publisher": "Moonsighting Committee Worldwide",
+    "quote": "These observations show that no fixed degrees can be used for Fajr & Isha.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Milwaukee: no local authority or mosque timetable stating a method was found; national FCNA/ISNA (a1) vs moonsighting.com (a2) split applies.",
+   "doubts": [
+    "Islamic Society of Milwaukee (ismonline.org) shows no server-rendered prayer times or method; only aggregator sites (ISNA defaults, unverified) were found.",
+    "No state, regional or city authority in the USA; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2). FCNA's own 2017 page blocks scripts (HTTP 403), so only ICOP's 2012 report (17.5/15, superseded) is quotable for a1."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+   "source_type": "secondary",
+   "publisher": "International Astronomical Center (ICOP)",
+   "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ]
+   },
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (Islamic Society of Milwaukee (ismonline.org) shows no server-rendered prayer times or method; only aggregator sites (ISNA defaults, unverified) were found.; No state, regional or city authority in the USA; each mosque chooses FCNA/ISNA 15/15 (a1) or moonsighting.com (a2). FCNA's own 2017 page blocks scripts (HTTP 403), so only ICOP's 2012 report (17.5/15, superseded) is quotable for a1.)",
+   "Qwen: contested (authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.; authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).)"
+  ]
+ }
+}

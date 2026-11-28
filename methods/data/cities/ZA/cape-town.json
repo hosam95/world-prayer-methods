@@ -1,0 +1,227 @@
+{
+ "city_id": "ZA/cape-town",
+ "city": "Cape Town",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ZA/cape-town",
+  "applies": "city_specific",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "city_timetable",
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "source_type": "primary",
+    "publisher": "Muslim Judicial Council (SA)",
+    "quote": "Daily and monthly prayer times for Cape Town.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "source_type": "primary",
+    "publisher": "Muslim Judicial Council (SA)",
+    "quote": "Please confirm congregational times with your local Masjid.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/cape-town",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app website)",
+    "quote": "The MJC uses the Muslim World League (MWL) calculation method with a Fajr angle of 18 degrees below the horizon and an Isha angle of 17 degrees.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.fiveprayer.app/prayer-times/cape-town",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app website)",
+    "quote": "The Muslim Judicial Council (MJC) is the primary Islamic authority for South Africa's Western Cape.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The MJC publishes its own monthly Cape Town timetable, separate from the Jamiatul Ulama KZN perpetual timetables. My fit of the MJC times matches Fajr 18 deg / Isha 17 deg with Shafi'i Asr and no offsets, which agrees with a secondary source; the MJC page itself states no method.",
+   "doubts": [
+    "Unverified fit by me (Cape Town -33.92, 18.42): MJC 23 Nov 2026 Fajr 03:52 = sun at -17.9 deg, Isha 21:08 = -17.0 deg; 1 Nov Fajr 04:14 = -18.1, Isha 20:40 = -16.9; sunrise/Maghrib at about -0.8 to -0.9 deg (no offset); Dhuhr 12:33 = solar noon; Asr 16:17 matches shadow factor 1 (Shafi'i).",
+    "The Fajr 18 / Isha 17 statement comes only from an app's marketing page, not from the MJC.",
+    "Hanafi communities in Cape Town may follow other timetables (e.g. Hanafi Asr/Isha columns like the Jamiat's); not checked."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://mjc.org.za/salaah-times/",
+   "source_type": "primary",
+   "publisher": "Muslim Judicial Council (SA)",
+   "quote": "Calculated for Cape Town (SAST). Please confirm congregational times with your local Masjid.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a8e12c9f28bf220e8243849cd2231fd9fb427566",
+   "source_type": "primary",
+   "publisher": "Jamiatul Ulama KwaZulu-Natal",
+   "quote": "Cape Town - 33°56'S, 18°28'E - Time Zone: +2.0",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a8e12c9f28bf220e8243849cd2231fd9fb427566",
+   "source_type": "primary",
+   "publisher": "Jamiatul Ulama KwaZulu-Natal",
+   "quote": "Zuhr Asr (S) Asr (H) Sunset Maghrib Isha (S) Isha (H)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:47Z",
+  "authority_id": "a2",
+  "authority_name": "Muslim Judicial Council (SA), Cape Town",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Method not stated on the MJC page. Unverified fit by me (Cape Town, 13 Oct 2026, one day only): Fajr 04:41 matches 18 deg, Isha 20:19 matches 17 deg (MWL-like), sunrise/Dhuhr/Maghrib with no offsets."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "domain": "mjc.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "domain": "mjc.org.za",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/cape-town",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/cape-town",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "domain": "mjc.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a8e12c9f28bf220e8243849cd2231fd9fb427566",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a8e12c9f28bf220e8243849cd2231fd9fb427566",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (Unverified fit by me (Cape Town -33.92, 18.42): MJC 23 Nov 2026 Fajr 03:52 = sun at -17.9 deg, Isha 21:08 = -17.0 deg; 1 Nov Fajr 04:14 = -18.1, Isha 20:40 = -16.9; sunrise/Maghrib at about -0.8 to -0.9 deg (no offset); Dhuhr 12:33 = solar noon; Asr 16:17 matches shadow factor 1 (Shafi'i).; The Fajr 18 / Isha 17 statement comes only from an app's marketing page, not from the MJC.; Hanafi communiti)",
+   "Qwen: contested (authorities: Jamiatul Ulama South Africa (Gauteng) was not researched; it may publish its own Gauteng timetable.; authorities: Neither body states its angles on the pages found; a linked Darul Ihsan 'Salaah Times Guide' PDF on jamiat.org.za returns 404.)"
+  ]
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "city_id": "IN/ahmedabad",
+ "city": "Ahmedabad",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IN/ahmedabad",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/ahmedabad-prayer-times",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Prayer Times in Ahmedabad GMT: 5.5 Height: 0.0 feet",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Ahmedabad Jama Masjid committee, Gujarat Waqf Board or city body was found publishing a timetable or method; Dawat-e-Islami (a2) has an Ahmedabad page, so the city follows the Indian community split.",
+   "doubts": [
+    "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+    "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
+    "Ahmedabad has Dawoodi Bohra and Shia communities with their own prayer times; not researched within budget.",
+    "Only tourism pages and aggregators found for Jama Masjid Ahmedabad; no namaz timetable."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:33Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/ahmedabad-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (authorities: Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.; authorities: Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shi)"
+  ]
+ }
+}

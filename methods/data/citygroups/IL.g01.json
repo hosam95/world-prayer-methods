@@ -1,0 +1,111 @@
+{
+ "group_id": "IL.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "IL/tel-aviv",
+  "IL/jerusalem"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "IL/jerusalem",
+    "applies": "city_specific",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Jerusalem Waqf and Al-Aqsa Mosque Affairs Department (Jordanian-appointed)",
+     "name_original": "دائرة أوقاف القدس وشؤون المسجد الأقصى",
+     "type": "religious_council",
+     "scope": "city_list",
+     "regions": [],
+     "cities": [
+      "IL/jerusalem"
+     ],
+     "community": "Sunni",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Administers Al-Aqsa under Jordan's Ministry of Awqaf; its calculation method was not found. The Palestinian Ministry of Awqaf / Dar al-Ifta (Ramallah) also claims Jerusalem."
+     },
+     "official_timetable_url": null
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "disputed_territory",
+     "regional_authority"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Jerusalem_Islamic_Waqf",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "organization responsible for controlling and managing the current Islamic edifices on the Al-Aqsa mosque compound",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Jerusalem_Islamic_Waqf",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "The Jerusalem Waqf is guided by a council composed of 18 members and headed by a director, all appointed by Jordan",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Jerusalem's Muslim religious life centres on Al-Aqsa, run by the Jordanian-appointed Waqf, while the Palestinian Authority's Awqaf/Dar al-Ifta also claim the city; Israel has no Muslim prayer-time authority in the country research.",
+     "doubts": [
+      "No Waqf, Jordanian or Palestinian official timetable or parameter statement for Jerusalem was found; AlAdhan's Jordan default (18/18) is not evidence.",
+      "Whether Al-Aqsa follows Jordan's Ministry of Awqaf times or the Palestinian ministry's is not established (they may coincide).",
+      "East/West Jerusalem status is disputed; owner decides which authority to attach."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IL/tel-aviv",
+    "applies": "unknown",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "other"
+    ],
+    "claims": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No authority was found for Tel Aviv-Yafo, whose Muslims are mainly the Arab community of Jaffa; Israel has no identified Muslim prayer-time authority.",
+     "doubts": [
+      "Arab Muslim citizens of Israel may follow Palestinian (Dar al-Ifta, Jerusalem) or Jordanian times, or local Islamic Movement/qadi timetables; none were found online.",
+      "No Jaffa mosque timetable or method statement was found."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

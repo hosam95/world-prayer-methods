@@ -1,0 +1,280 @@
+{
+ "group_id": "GB.g02",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "GB/leicester",
+  "GB/birmingham",
+  "GB/london",
+  "GB/bristol"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "GB/london",
+    "applies": "city_specific",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.londonprayertimes.com/",
+      "source_type": "secondary",
+      "publisher": "London Prayer Times (londonprayertimes.com)",
+      "quote": "The London Unified Prayer Times are used at a number of mosques in the capital, including East London Mosque, London Central Mosque and Croydon ICT.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.londonprayertimes.com/",
+      "source_type": "secondary",
+      "publisher": "London Prayer Times (londonprayertimes.com)",
+      "quote": "Here you can find the Unified Islamic Prayer Timetable for London.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "London has its own unified timetable (a1) used by East London Mosque, London Central Mosque and others; the country research already covers it.",
+     "doubts": [
+      "The usage claim is from a secondary site that republishes the timetable; the mosque's own methodology page was not re-fetched here.",
+      "Other community bodies (Wifaqul Ulama, Hizbul Ulama, ICOUK) also publish London timetables with different Fajr/Isha rules, so individual mosques may differ."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "GB/birmingham",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/birmingham"
+     ],
+     "community": "Sunni (Deobandi/Hanafi scholars)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: 18 deg; when 18 deg is not reached (perpetual twilight) Aqrabul-Ayyam or Nisful-Layl. Isha: 15 deg at or above 48 deg latitude, adjusted for 'Haraj' when very late; 18 deg below 48 deg.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Dhuhr = istiwa + 4 min; Maghrib = astronomical sunset + 5 min. Both Shafi and Hanafi Asr are given, so asr_school is null. Timetables are listed per area (Birmingham-Aston, -Highgate, -Smethwick, etc.) and Leicester."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr : 18 degrees is used to determine Subh-Sadiq (True Dawn) . During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Birmingham-Aston Birmingham-Aston Birmingham-Highgate Birmingham-Highgate Birmingham-Smethwick",
+      "quote_language": "en",
+      "quote_gloss_en": "The timetable list includes several Birmingham areas.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No single Birmingham authority was confirmed; Wifaqul Ulama publishes Birmingham area timetables with its own rules alongside the national community bodies (a2-a4).",
+     "doubts": [
+      "A 'Birmingham Unified Prayer Timetable' by Birmingham Central Mosque (MWL angles, one-seventh rule) is mentioned only by an app marketing page (fiveprayer.app) and could not be verified.",
+      "Which timetable most Birmingham mosques follow is not established."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "GB/leicester",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/leicester"
+     ],
+     "community": "Sunni (Deobandi/Hanafi scholars)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: 18 deg; when 18 deg is not reached (perpetual twilight) Aqrabul-Ayyam or Nisful-Layl. Isha: 15 deg at or above 48 deg latitude, adjusted for 'Haraj' when very late; 18 deg below 48 deg.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Dhuhr = istiwa + 4 min; Maghrib = astronomical sunset + 5 min. Both Shafi and Hanafi Asr are given, so asr_school is null."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr : 18 degrees is used to determine Subh-Sadiq (True Dawn) . During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Leicester Leicester Liverpool Liverpool",
+      "quote_language": "en",
+      "quote_gloss_en": "The timetable list includes Leicester.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Leicester has no confirmed city authority; Wifaqul Ulama publishes a Leicester timetable, while a2-a4 offer competing UK methods.",
+     "doubts": [
+      "No Leicester-wide unified timetable or council was found; mosque-level practice was not checked."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "GB/bristol",
+    "applies": "unknown",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Nothing specific to Bristol was found; the UK has only community bodies (a2-a4), none with national scope.",
+     "doubts": [
+      "Bristol is not in Wifaqul Ulama's timetable list; no Bristol mosque timetable or method statement was found.",
+      "Which of the competing UK methods Bristol mosques use is unknown."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

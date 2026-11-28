@@ -1,0 +1,79 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Islam.nu says it follows Islamic Finder's times based on the MWL fatwa (18/17). For 24 April - 19 August (Stockholm) it describes the 1986 fatwa (nearest place, latitude 45) and the 2009 fatwa (estimation, no return to nearest city) but does not state which rule its own tables use."
+  },
+  "official_timetable_url": "https://islam.nu/bonetider/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
+      "source_type": "primary",
+      "publisher": "Islam.nu",
+      "quote": "Deras fatwa kan summeras med att tiden för Fajr-bönen är [när solen befinner sig] 18 grader innan soluppgången och tiden för Isha-bönen är 17 grader efter solnedgången.",
+      "quote_language": "sv",
+      "quote_gloss_en": "Their fatwa (Islamic Fiqh Council 1986) can be summarised: Fajr when the sun is 18 degrees before sunrise and Isha 17 degrees after sunset.",
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
+      "source_type": "primary",
+      "publisher": "Islam.nu",
+      "quote": "Vi på Islam.nu har valt att följa de tider som är framtagna av Islamic Finder som är ett erkänt institut som tagit fram bönetider för nästan hela världen och som baserar sig på dessa beslut och gradtal från MWL.",
+      "quote_language": "sv",
+      "quote_gloss_en": "We at Islam.nu have chosen to follow the times produced by Islamic Finder, based on these MWL decisions and degree values.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
+      "source_type": "primary",
+      "publisher": "Islam.nu",
+      "quote": "Den första fatwan från 1986 föreslår att man under denna period ska gå efter bönetiderna på den närmsta platsen där dessa tecken kan skådas [på himlen]. De föreslår städer på breddgrad 45.",
+      "quote_language": "sv",
+      "quote_gloss_en": "The first fatwa (1986) proposes that during this period (no astronomical twilight) one follows the times of the nearest place where the signs are visible; they propose cities at latitude 45.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
+      "source_type": "primary",
+      "publisher": "Islam.nu",
+      "quote": "I den andra fatwan från 2009 valde man att under denna period uppskatta och fastställa tiderna för Fajr och Isha och att inte gå tillbaka till den närmsta staden där dessa tecken kan skådas.",
+      "quote_language": "sv",
+      "quote_gloss_en": "In the second fatwa (2009) they chose to estimate and fix Fajr and Isha during this period, not going back to the nearest city where the signs are visible.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Islam.nu's own 2017 document states it follows Islamic Finder/MWL 18/17; it presents two summer rules without stating which its tables use.",
+    "doubts": [
+      "Summer rule (24 Apr - 19 Aug) used by islam.nu tables not stated; Umeå (63.8 N) has no astronomical twilight for longer.",
+      "Document dates from 2017; current tables may differ. Source is a PDF (validation needs pypdf).",
+      "Asr school not stated."
+    ],
+    "contested": false
+  }
+}

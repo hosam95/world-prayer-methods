@@ -1,0 +1,137 @@
+{
+ "city_id": "IQ/erbil",
+ "city": "Erbil",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IQ/erbil",
+  "applies": "regional",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Ministry of Endowments and Religious Affairs, Kurdistan Regional Government (provincial Awqaf directorates)",
+   "name_original": "وەزارەتی ئەوقاف و کاروباری ئایینی",
+   "type": "ministry",
+   "scope": "region",
+   "regions": [
+    "Kurdistan Region (Erbil, Duhok, Sulaymaniyah governorates)"
+   ],
+   "cities": [],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Administers Kurdistan Region mosques and runs a centralised (simultaneous) adhan in Erbil, Zakho and Duhok; halted in Raparin for lack of budget. No published timetable or calculation parameters found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://rudaw.net/sorani/kurdistan/1005202515",
+    "source_type": "secondary",
+    "publisher": "Rudaw (Sorani)",
+    "quote": "بەڕێوەبەری ئەوقافی هەولێر رایگەیاند، لە تەواوی هەولێر، زاخۆ و دهۆک بانگدان کراوەتە مەرکەزی.",
+    "quote_language": "ckb",
+    "quote_gloss_en": "The director of Erbil Endowments announced that the adhan has been centralised throughout Erbil, Zakho and Duhok.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://www.kurdistan24.net/en/story/370930",
+    "source_type": "secondary",
+    "publisher": "Kurdistan24",
+    "quote": "The project of standardizing the Islamic call to prayer (Adhan) needs to be studied in detail by the Ministry of Endowments and Religious Affairs before a decision is made, said an official from the Ministry on Saturday.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Kurdistan Region city: mosques are run by the KRG Ministry of Endowments (not the federal endowments or Najaf), which runs a centralised adhan; its timetable and parameters were not found.",
+   "doubts": [
+    "No KRG Awqaf timetable or calculation parameters found; whether its times differ numerically from federal Sunni Endowment times is unknown (Athkar, secondary, uses the 'Sunni Endowment' method for Kurdistan cities).",
+    "The population is predominantly Sunni Kurdish; a1 (Najaf) is unlikely to apply to most mosques."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:36Z",
+  "authority_id": "c1",
+  "authority_name": "Ministry of Endowments and Religious Affairs, Kurdistan Regional Government (provincial Awqaf directorates)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Administers Kurdistan Region mosques and runs a centralised (simultaneous) adhan in Erbil, Zakho and Duhok; halted in Raparin for lack of budget. No published timetable or calculation parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://rudaw.net/sorani/kurdistan/1005202515",
+    "domain": "rudaw.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.kurdistan24.net/en/story/370930",
+    "domain": "kurdistan24.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (authorities: nojumi.org prayer-times pages are JavaScript-rendered, so no verbatim quote could be taken from the primary Shia source itself.; authorities: It is unverified whether Dar al-Ifta al-Iraqiyya (h-iftaa.com) actually publishes a prayer timetable; no such page was found on its site.; authorities: It is unclear whether Iraq's government waqf bodies (e.g., Iraqi Sunni Waqf Directorate) publ)"
+  ]
+ }
+}

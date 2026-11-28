@@ -1,0 +1,43 @@
+{
+ "iso2": "ZW",
+ "reviewed_by": "claude-subagent",
+ "batch": "s23",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "SCIAZ is a real national Sunni umbrella body but scope is entered as 'community'; Majlisul Ulama Zimbabwe is mentioned in doubts but not listed as an authority."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 2,
+   "note": "Both verified claims use the same Herald quote about sanctions and prayer for Zimbabwe. It confirms SCIAZ exists and its president's name; it says nothing on prayer times, so as an 'authority_scope' claim it is weak and as a 'usage' claim it is misused. supports is empty so no parameter depends on it."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no national authority, no Fajr/Isha parameters) follows the README rules."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Harare inherits a1 (T4); Qwen reasoning is honest about the lack of evidence."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "https://www.heraldonline.co.zw/prayer-for-zimbabwe-in-jerusalem/",
+   "description": "The 'usage' claim reuses the sanctions quote, which does not show SCIAZ publishes or uses any prayer-time method. It only passes the substring check."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "ZW",
+   "description": "From my unverified recollection, Majlisul Ulama Zimbabwe and local mosque timetables (Harare Jumma Masjid) may follow South-African-style timetables; not on file."
+  }
+ ],
+ "owner_points": [
+  "Which body Zimbabwean mosques follow (SCIAZ, Majlisul Ulama, Muslim Association of Zimbabwe) is unresolved; Qwen doubts mention a South-African-style timetable guess, unverified."
+ ]
+}

@@ -1,0 +1,483 @@
+{
+ "group_id": "IN.g21",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "city_ids": [
+  "IN/kozhikode",
+  "IN/tiruppur",
+  "IN/coimbatore",
+  "IN/tiruchirappalli",
+  "IN/ponnani",
+  "IN/thrissur",
+  "IN/kochi",
+  "IN/madurai"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "IN/kozhikode",
+    "applies": "regional",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Samastha Kerala Jamiyyathul Ulama",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "region",
+     "regions": [
+      "Kerala"
+     ],
+     "cities": [],
+     "community": "Sunni Shafi'i",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "asr_school inferred from the quoted Shafi'i school (Asr at shadow length 1x); no Samastha timetable or Fajr/Isha angles found."
+     },
+     "official_timetable_url": null
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "regional_authority"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "authority_scope",
+      "source_url": "https://samastha.info/about",
+      "source_type": "primary",
+      "publisher": "Samastha Kerala Jamiyyathul Ulama",
+      "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "usage",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "Most of the Muslims in Kerala follow Sunni Islam of Shāfiʿī School of thought.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Kerala Muslims follow the Shafi'i school (Samastha, primary), unlike the Hanafi a1/a2, so Asr (and possibly Isha) differ.",
+     "doubts": [
+      "No Samastha or Kerala timetable with stated angles found; a Kerala Sunni prayer app uses static per-district tables of unknown origin.",
+      "Samastha split into two bodies in 1989, and a large Mujahid (Salafi) minority exists; their timetables were not compared."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/tiruppur",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found.",
+      "Tamil Muslims are split between Hanafi (Rowther, Urdu-speaking) and Shafi'i (Marakkayar/Labbai) communities; no Tamil Nadu timetable publisher found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/coimbatore",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found.",
+      "Tamil Muslims are split between Hanafi (Rowther, Urdu-speaking) and Shafi'i (Marakkayar/Labbai) communities; no Tamil Nadu timetable publisher found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/tiruchirappalli",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found.",
+      "Tamil Muslims are split between Hanafi (Rowther, Urdu-speaking) and Shafi'i (Marakkayar/Labbai) communities; no Tamil Nadu timetable publisher found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/ponnani",
+    "applies": "regional",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Samastha Kerala Jamiyyathul Ulama",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "region",
+     "regions": [
+      "Kerala"
+     ],
+     "cities": [],
+     "community": "Sunni Shafi'i",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "asr_school inferred from the quoted Shafi'i school (Asr at shadow length 1x); no Samastha timetable or Fajr/Isha angles found."
+     },
+     "official_timetable_url": null
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "regional_authority"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "authority_scope",
+      "source_url": "https://samastha.info/about",
+      "source_type": "primary",
+      "publisher": "Samastha Kerala Jamiyyathul Ulama",
+      "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "usage",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "Most of the Muslims in Kerala follow Sunni Islam of Shāfiʿī School of thought.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Kerala Muslims follow the Shafi'i school (Samastha, primary), unlike the Hanafi a1/a2, so Asr (and possibly Isha) differ.",
+     "doubts": [
+      "No Samastha or Kerala timetable with stated angles found; a Kerala Sunni prayer app uses static per-district tables of unknown origin.",
+      "Samastha split into two bodies in 1989, and a large Mujahid (Salafi) minority exists; their timetables were not compared."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/thrissur",
+    "applies": "regional",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Samastha Kerala Jamiyyathul Ulama",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "region",
+     "regions": [
+      "Kerala"
+     ],
+     "cities": [],
+     "community": "Sunni Shafi'i",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "asr_school inferred from the quoted Shafi'i school (Asr at shadow length 1x); no Samastha timetable or Fajr/Isha angles found."
+     },
+     "official_timetable_url": null
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "regional_authority"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "authority_scope",
+      "source_url": "https://samastha.info/about",
+      "source_type": "primary",
+      "publisher": "Samastha Kerala Jamiyyathul Ulama",
+      "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "usage",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "Most of the Muslims in Kerala follow Sunni Islam of Shāfiʿī School of thought.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Kerala Muslims follow the Shafi'i school (Samastha, primary), unlike the Hanafi a1/a2, so Asr (and possibly Isha) differ.",
+     "doubts": [
+      "No Samastha or Kerala timetable with stated angles found; a Kerala Sunni prayer app uses static per-district tables of unknown origin.",
+      "Samastha split into two bodies in 1989, and a large Mujahid (Salafi) minority exists; their timetables were not compared."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/kochi",
+    "applies": "regional",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Samastha Kerala Jamiyyathul Ulama",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "region",
+     "regions": [
+      "Kerala"
+     ],
+     "cities": [],
+     "community": "Sunni Shafi'i",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "asr_school inferred from the quoted Shafi'i school (Asr at shadow length 1x); no Samastha timetable or Fajr/Isha angles found."
+     },
+     "official_timetable_url": null
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "regional_authority"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "authority_scope",
+      "source_url": "https://samastha.info/about",
+      "source_type": "primary",
+      "publisher": "Samastha Kerala Jamiyyathul Ulama",
+      "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "usage",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "Most of the Muslims in Kerala follow Sunni Islam of Shāfiʿī School of thought.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Kerala Muslims follow the Shafi'i school (Samastha, primary), unlike the Hanafi a1/a2, so Asr (and possibly Isha) differ.",
+     "doubts": [
+      "No Samastha or Kerala timetable with stated angles found; a Kerala Sunni prayer app uses static per-district tables of unknown origin.",
+      "Samastha split into two bodies in 1989, and a large Mujahid (Salafi) minority exists; their timetables were not compared."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/madurai",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found.",
+      "Tamil Muslims are split between Hanafi (Rowther, Urdu-speaking) and Shafi'i (Marakkayar/Labbai) communities; no Tamil Nadu timetable publisher found."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

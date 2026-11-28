@@ -1,0 +1,254 @@
+{
+ "group_id": "CL.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "CL/coyhaique",
+  "CL/punta-arenas",
+  "CL/valparaiso",
+  "CL/santiago",
+  "CL/concepcion"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "CL/santiago",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://centroislamicodechile.cl/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile",
+      "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+      "quote_language": "es",
+      "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-1.pdf",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+      "quote": "NOVIEMBRE 2026 - 1448 SANTIAGO",
+      "quote_language": "es",
+      "quote_gloss_en": "November 2026 (1448 AH) timetable for Santiago",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Centro Islámico de Chile (Santiago) publishes a monthly Santiago timetable; no other authority found.",
+     "doubts": [
+      "The Centre's timetables state no method; Fajr/Isha angles, Asr school and Maghrib delay are unknown from text.",
+      "Derived (my calculation, not evidence): 30 Nov 2026 Fajr 4:52 and Isha 22:17 put the Sun about 17.0 and 17.9 deg below the horizon."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CL/valparaiso",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://centroislamicodechile.cl/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile",
+      "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+      "quote_language": "es",
+      "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/horarios-noviembre/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+      "quote": "Viña del Mar - Valparaíso",
+      "quote_language": "es",
+      "quote_gloss_en": "Viña del Mar - Valparaíso (one of the monthly city PDFs)",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Covered by the Centre's joint Viña del Mar - Valparaíso monthly timetable.",
+     "doubts": [
+      "The Centre's timetables state no method; Fajr/Isha angles, Asr school and Maghrib delay are unknown from text.",
+      "The November 2026 link for Viña del Mar - Valparaíso points to the October PDF; the city is still on the published list."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CL/concepcion",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://centroislamicodechile.cl/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile",
+      "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+      "quote_language": "es",
+      "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-12.pdf",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+      "quote": "NOVIEMBRE 2026 - 1448 CONCEPCIÓN",
+      "quote_language": "es",
+      "quote_gloss_en": "November 2026 (1448 AH) timetable for Concepción",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Centre publishes a monthly Concepción timetable; no other authority found.",
+     "doubts": [
+      "The Centre's timetables state no method; Fajr/Isha angles, Asr school and Maghrib delay are unknown from text."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CL/coyhaique",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable",
+     "timezone_differs"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://centroislamicodechile.cl/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile",
+      "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+      "quote_language": "es",
+      "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-17.pdf",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+      "quote": "NOVIEMBRE 2026 - 1448 COYHAIQUE - PUERTO AYSÉN",
+      "quote_language": "es",
+      "quote_gloss_en": "November 2026 (1448 AH) timetable for Coyhaique - Puerto Aysén",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Centre publishes a monthly Coyhaique - Puerto Aysén timetable; no other authority found.",
+     "doubts": [
+      "The Centre's timetables state no method; Fajr/Isha angles, Asr school and Maghrib delay are unknown from text.",
+      "America/Coyhaique and America/Punta_Arenas keep UTC-3 all year while Santiago uses DST (UTC-4/-3); clock times only.",
+      "Derived (my calculation, not evidence): 30 Nov 2026 Fajr 3:36 and Isha 23:39 (UTC-3) put the Sun about 17.5 deg below the horizon for both."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "CL/punta-arenas",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable",
+     "timezone_differs"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://centroislamicodechile.cl/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile",
+      "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+      "quote_language": "es",
+      "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with daylight-saving updates.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-18.pdf",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+      "quote": "NOVIEMBRE 2026 - 1448 PUNTA ARENAS - MAGALLANES",
+      "quote_language": "es",
+      "quote_gloss_en": "November 2026 (1448 AH) timetable for Punta Arenas - Magallanes",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The Centre publishes a monthly Punta Arenas timetable, but its high-latitude handling is unstated.",
+     "doubts": [
+      "The Centre's timetables state no method; Fajr/Isha angles, Asr school and Maghrib delay are unknown from text.",
+      "America/Coyhaique and America/Punta_Arenas keep UTC-3 all year while Santiago uses DST (UTC-4/-3); clock times only.",
+      "Derived (my calculation, not evidence): in the November 2026 PDF the Sun is about 18.3/17.4 deg down at Fajr/Isha on 1 Nov but only about 12.5/12.4 deg on 30 Nov (Fajr 3:05, Isha 23:59 UTC-3), so some unstated high-latitude rule applies from early November; the rule (and the December/January behaviour, when the Sun stays above about 13.4 deg depression) is unknown.",
+      "No Chilean or regional ruling on Fajr/Isha when twilight persists was found."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

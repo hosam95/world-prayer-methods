@@ -1,0 +1,51 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Tokyo Camii monthly PDF timetables give Fajr as the congregation time 45 minutes before sunrise and Zuhr at a fixed 12:00 (Friday 12:30), so those columns are congregation times, not astronomical start times. No method is stated; the Diyanet (Turkey) affiliation suggests, unproven, the Diyanet method."
+  },
+  "official_timetable_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+      "source_type": "primary",
+      "publisher": "Tokyo Camii",
+      "quote": "1. Fajr prayer: 45 minutes before sunrise. 2. Zuhr prayer starts at 12:00.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+      "source_type": "primary",
+      "publisher": "Tokyo Camii",
+      "quote": "Welcome to Tokyo Camii Tokyo Camii and Diyanet Turkish Culture Center.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The Tokyo Camii timetable states congregation rules but not calculation angles; values left null.",
+    "doubts": [
+      "Isha angle, Maghrib rule and Asr school not stated; could be inferred by comparing PDF times with astronomy (not done).",
+      "Whether the Diyanet method with its temkin offsets is used is unconfirmed."
+    ],
+    "contested": false
+  }
+}

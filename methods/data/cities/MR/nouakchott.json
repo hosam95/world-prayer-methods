@@ -1,0 +1,84 @@
+{
+ "city_id": "MR/nouakchott",
+ "city": "Nouakchott",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "MR.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MR/nouakchott",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://affairesislamiques.mr/",
+    "source_type": "primary",
+    "publisher": "Ministry of Islamic Affairs and Indigenous Education (Mauritania)",
+    "quote": "مواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times (ministry homepage widget; the only city shown is Nouakchott)",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The ministry's own homepage widget publishes daily prayer times for Nouakchott.",
+   "doubts": [
+    "Parameters behind the widget are unpublished."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Islamic Affairs and Indigenous Education (Mauritania)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "The ministry's official site publishes per-city daily times via a widget on the homepage (sample: Nواكشوط, ربيع الثاني 1448: الفجْر 5:05 ص, الشروق 6:34 ص, الظُّهْر 1:09 م, العصر 4:30 م, المَغرب 7:44 م, العِشاء 09:03 م). No methodology page, angle specifications, offsets, or high-latitude rule were found on the site (tried ?q=calendar, ?q=mawaqit, ?q=mawagit, sitemap.xml; all 404). Descriptive observation, NOT a sourced claim: on that sample date the published Maghrib–Isha interval is 79 minutes and Fajr–Sunrise is 89 minutes. The minister's letter references a 'لجنة مراقبة الاهلية' (crescent committee) that oversees timings."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://affairesislamiques.mr/",
+    "domain": "affairesislamiques.mr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

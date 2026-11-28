@@ -1,0 +1,138 @@
+{
+ "city_id": "KH/phnum-penh-phnom-penh",
+ "city": "Phnum Pénh (Phnom Penh)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "KH/phnum-penh-phnom-penh",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Cham Muslim leadership at Chrouy Changvar (Mufti / Highest Council)",
+   "name_original": null,
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "KH/phnum-penh-phnom-penh"
+   ],
+   "community": "local Muslim community",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No published timetable or calculation method found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Cambodia",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The peninsula of Chrouy Changvar near Phnom Penh is considered the spiritual center of the Cham, and several high Muslim officials reside there.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Cambodia",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Although they show little interest in the pilgrimage to Mecca and in the five daily prayers, the traditional Cham do celebrate many Muslim festivals and rituals.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Phnom Penh (Chrouy Changvar) hosts Cambodia's senior Muslim officials, but no timetable or method published by the Mufti/Highest Council or a Phnom Penh mosque was found.",
+   "doubts": [
+    "No primary source from the Highest Council for Islamic Religious Affairs or the Mufti found; whether they follow JAKIM (Malaysian ties) is unverified.",
+    "Traditional Cham (Imam San) practice differs from orthodox Sunni practice on daily prayers; not a timetable difference as such.",
+    "Calculator sites (IslamicFinder, ihadis, app2mob, etc.) use different defaults (MWL, Karachi, ISNA); none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:37Z",
+  "authority_id": "c1",
+  "authority_name": "Cham Muslim leadership at Chrouy Changvar (Mufti / Highest Council)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published timetable or calculation method found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Cambodia",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Cambodia",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split",
+   "Qwen: contested (authorities: The Highest Council for Islamic Religious Affairs (Mufti of Cambodia) is the likely candidate but no page showing it publishes times was found.; authorities: Cham Muslims have strong ties to Malaysia; use of JAKIM-style tables (Fajr 20, Isha 18) is plausible but unproven.; authorities: No Khmer-language search was made.)"
+  ]
+ }
+}

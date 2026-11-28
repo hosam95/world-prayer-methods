@@ -1,0 +1,138 @@
+{
+ "city_id": "MD/chisinau",
+ "city": "Chișinău",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MD/chisinau",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Islam in Moldova (islamvmoldove.com, editorial team of Moldovan Muslims)",
+   "name_original": "Ислам в Молдове",
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "MD/chisinau"
+   ],
+   "community": "Sunni (Russian-speaking dawah website)",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Publishes daily computed times for Kishinev; method not named. Times shown for 26/11/2026 (Fajr 05:31, Sunrise 07:23, Maghrib 16:20, Isha 17:50) are consistent with Fajr about 18.5 deg and Isha 90 min after Maghrib (Umm al-Qura style) by the agent's own calculation; this is an inference, not a quoted parameter."
+   },
+   "official_timetable_url": "https://islamvmoldove.com/"
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://islamvmoldove.com/",
+    "source_type": "primary",
+    "publisher": "Ислам в Молдове",
+    "quote": "Время начала молитв в этом календаре может отличаться от реального времени в вашей местности, т.к. определение ведется математическим методом, а любой такой рассчёт может иметь ошибки.",
+    "quote_language": "ru",
+    "quote_gloss_en": "The prayer start times in this calendar may differ from the real time in your locality, because they are determined by a mathematical method, and any such calculation may have errors.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://www.islamvmoldove.com/about/",
+    "source_type": "primary",
+    "publisher": "Ислам в Молдове",
+    "quote": "Уважаемый посетитель, ваши братья (редакция сайта) – мусульмане из республики Молдова, – взяли на себя ответственность призывать к Аллаху в этом государстве",
+    "quote_language": "ru",
+    "quote_gloss_en": "Dear visitor, your brothers (the site's editors), Muslims from the Republic of Moldova, have taken on the responsibility of calling to Allah in this country",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The only city-level timetable found is a computed calendar on a Moldovan Muslim dawah website (not the Islamic League, a1); it names no method, and the times fit Umm al-Qura (Fajr 18.5, Isha +90 min) only by inference.",
+   "doubts": [
+    "The site is not shown to be run by the Islamic League of Moldova (a1) or any mosque; its scope is unclear.",
+    "Parameters inferred from displayed times (Fajr ~18.5 deg, Isha = Maghrib + 90 min, Asr consistent with Shafi'i) are not stated on the page.",
+    "No timetable of the Islamic League or the Islamic Cultural Centre in Chișinău was found; no Mawaqit page for a Chișinău mosque was found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "c1",
+  "authority_name": "Islam in Moldova (islamvmoldove.com, editorial team of Moldovan Muslims)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Publishes daily computed times for Kishinev; method not named. Times shown for 26/11/2026 (Fajr 05:31, Sunrise 07:23, Maghrib 16:20, Isha 17:50) are consistent with Fajr about 18.5 deg and Isha 90 min after Maghrib (Umm al-Qura style) by the agent's own calculation; this is an inference, not a quoted parameter."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islamvmoldove.com/",
+    "domain": "islamvmoldove.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islamvmoldove.com/about/",
+    "domain": "islamvmoldove.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: A mawaqit.net listing for 'Liga Islamică din Republica Moldova' was reported in search results but could not be opened (the page did not render it).; authorities: UrduPoint pages reportedly credit Leova/Ialoveni timings to the League, but the site blocked plain fetches.; authorities: Only secondary evidence (Wikipedia) for the League's role.; authorities: AlAdhan's Diyanet default is )"
+  ]
+ }
+}

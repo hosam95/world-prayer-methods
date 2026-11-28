@@ -1,0 +1,100 @@
+{
+ "cities": [
+  {
+   "city_id": "AF/herat",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "sectarian_split"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times are commonly calculated using the University of Islamic Sciences, Karachi method (Fajr/Isha 18°/18°).",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://islamicprayerstimes.com/world/afghanistan/1140026/herat",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "recalculated daily from the city's exact coordinates using the University of Islamic Sciences, Karachi method.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    },
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "There is a significant Shia minority of around 10–15%, mostly among the Hazara population, who follow the Twelver tradition.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Secondary sources apply the national Karachi method to Herat, but AlAdhan defaults to Tehran there and Herat has a Shia community, so it needs a deeper check.",
+    "doubts": [
+     "No primary quote from the Ministry (mohia.gov.af timetable is a scanned PDF); parameters are secondary.",
+     "Shia (Hazara) communities may use the Ja'fari/Tehran method; no Afghan Shia timetable found.",
+     "AlAdhan defaults Herat to the Tehran method (not evidence); no source found that a Herat authority uses Tehran parameters."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "AF/kandahar",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times are commonly calculated using the University of Islamic Sciences, Karachi method (Fajr/Isha 18°/18°).",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-10-27"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No provincial authority with different parameters found; the city follows the national Karachi-method convention.",
+    "doubts": [
+     "No primary quote from the Ministry (mohia.gov.af timetable is a scanned PDF); parameters are secondary.",
+     "Shia (Hazara) communities may use the Ja'fari/Tehran method; no Afghan Shia timetable found."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

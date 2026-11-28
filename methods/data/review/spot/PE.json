@@ -1,0 +1,43 @@
+{
+  "iso2": "PE",
+  "reviewed_by": "claude-subagent",
+  "batch": "s14",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Asociacion Islamica del Peru is a real community body (Mosque of Lima); correctly community scope. Wikipedia lists other bodies (Asociacion Islam Peru, Naqshbandi Haqqani)."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 3,
+      "note": "Claims are Wikipedia only (secondary): the Mosque of Lima and Islam in Peru pages say the association exists; claim 2 duplicates claim 0 under 'usage'. None says it publishes times."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 correct."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 5,
+      "note": "Arequipa, Chiclayo and Trujillo are marked applies=national to a Lima-only community body with no evidence it serves them (Qwen itself doubts it); Nepal, Taiwan and Katowice use 'unknown' in the same situation. Caleta Sanitaria coordinates (-12.09,-77.21) are the Lima coast, fine."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "city_mismatch",
+      "record": "PE/arequipa",
+      "description": "Distant cities inherit a Lima community body without evidence; 'unknown' would be consistent with other countries."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "PE",
+      "description": "Claim 2 ('usage') repeats the scope quote; Wikipedia only."
+    }
+  ],
+  "owner_points": [
+    "No sourced method for Peru; decide a default."
+  ]
+}

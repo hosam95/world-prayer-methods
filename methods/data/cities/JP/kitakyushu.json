@@ -1,0 +1,111 @@
+{
+ "city_id": "JP/kitakyushu",
+ "city": "Kitakyushu",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "group": "JP.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "JP/kitakyushu",
+  "applies": "national",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "http://www.muslim.or.jp/",
+    "source_type": "primary",
+    "publisher": "Japan Muslim Association",
+    "quote": "日本ムスリム協会は、日本における最初のムスリム（イスラーム教徒）団体です。",
+    "quote_language": "ja",
+    "quote_gloss_en": "The Japan Muslim Association is the first Muslim (Islam-believer) organisation in Japan.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "http://www.muslim.or.jp/",
+    "source_type": "primary",
+    "publisher": "Japan Muslim Association",
+    "quote": "src=\"https://www.islamicfinder.org/prayer-widget/1850147/shafi/1/0/18.0/17.0\"",
+    "quote_language": "en",
+    "quote_gloss_en": "The JMA homepage's sidebar headed 礼拝の時間 ('prayer times') embeds an IslamicFinder widget for location 1850147 (GeoNames id of Tokyo) with the parameters 'shafi' and 18.0/17.0, which appear to be the IslamicFinder juristic setting and Fajr/Isha angles (MWL-like); the meaning of the URL segments is inferred, not stated.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Japan has no official prayer-time authority and no local timetable was found for this city; the nationwide body (JMA) only shows a third-party IslamicFinder widget for Tokyo.",
+   "doubts": [
+    "No mosque or regional body in this city was found publishing its own timetable (local mosques were not individually checked within budget).",
+    "JMA's widget is an IslamicFinder embed for Tokyo; reading 18.0/17.0 as Fajr/Isha angles and 'shafi' as standard Asr is inferred from the URL, not stated by JMA.",
+    "Third-party sites disagree for Japan (MWL vs Karachi); none cites a Japanese authority."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:36Z",
+  "authority_id": "a2",
+  "authority_name": "Japan Muslim Association",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "http://www.muslim.or.jp/",
+    "domain": "muslim.or.jp",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://www.muslim.or.jp/",
+    "domain": "muslim.or.jp",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No timetable for cities outside Tokyo found.; authorities: Other bodies (Islamic Center Japan, local masjids) not researched for timetables.)"
+  ]
+ }
+}

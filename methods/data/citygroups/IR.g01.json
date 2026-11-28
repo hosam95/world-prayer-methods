@@ -1,0 +1,475 @@
+{
+ "group_id": "IR.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "city_ids": [
+  "IR/tabriz",
+  "IR/urmia",
+  "IR/rasht",
+  "IR/mashhad",
+  "IR/karaj",
+  "IR/tehran-tehran",
+  "IR/qom",
+  "IR/kermanshah"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "IR/tabriz",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://markazesh.com/time/prayer/",
+      "source_type": "secondary",
+      "publisher": "markazesh.com (prayer-times tool)",
+      "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+      "quote_language": "fa",
+      "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+      "source_type": "primary",
+      "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+      "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+      "quote_language": "fa",
+      "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hawzahnews.com/news/896560/",
+      "source_type": "secondary",
+      "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+      "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+      "quote_language": "fa",
+      "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+      "supports": {
+       "fajr_angle": 17.7
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+     "doubts": [
+      "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IR/urmia",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://markazesh.com/time/prayer/",
+      "source_type": "secondary",
+      "publisher": "markazesh.com (prayer-times tool)",
+      "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+      "quote_language": "fa",
+      "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+      "source_type": "primary",
+      "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+      "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+      "quote_language": "fa",
+      "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hawzahnews.com/news/896560/",
+      "source_type": "secondary",
+      "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+      "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+      "quote_language": "fa",
+      "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+      "supports": {
+       "fajr_angle": 17.7
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+     "doubts": [
+      "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IR/rasht",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://markazesh.com/time/prayer/",
+      "source_type": "secondary",
+      "publisher": "markazesh.com (prayer-times tool)",
+      "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+      "quote_language": "fa",
+      "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+      "source_type": "primary",
+      "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+      "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+      "quote_language": "fa",
+      "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hawzahnews.com/news/896560/",
+      "source_type": "secondary",
+      "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+      "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+      "quote_language": "fa",
+      "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+      "supports": {
+       "fajr_angle": 17.7
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+     "doubts": [
+      "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IR/mashhad",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://markazesh.com/time/prayer/",
+      "source_type": "secondary",
+      "publisher": "markazesh.com (prayer-times tool)",
+      "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+      "quote_language": "fa",
+      "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+      "source_type": "primary",
+      "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+      "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+      "quote_language": "fa",
+      "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hawzahnews.com/news/896560/",
+      "source_type": "secondary",
+      "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+      "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+      "quote_language": "fa",
+      "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+      "supports": {
+       "fajr_angle": 17.7
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+     "doubts": [
+      "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IR/karaj",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://markazesh.com/time/prayer/",
+      "source_type": "secondary",
+      "publisher": "markazesh.com (prayer-times tool)",
+      "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+      "quote_language": "fa",
+      "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+      "source_type": "primary",
+      "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+      "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+      "quote_language": "fa",
+      "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hawzahnews.com/news/896560/",
+      "source_type": "secondary",
+      "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+      "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+      "quote_language": "fa",
+      "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+      "supports": {
+       "fajr_angle": 17.7
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+     "doubts": [
+      "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IR/tehran-tehran",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://markazesh.com/time/prayer/",
+      "source_type": "secondary",
+      "publisher": "markazesh.com (prayer-times tool)",
+      "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+      "quote_language": "fa",
+      "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+      "source_type": "primary",
+      "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+      "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+      "quote_language": "fa",
+      "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hawzahnews.com/news/896560/",
+      "source_type": "secondary",
+      "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+      "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+      "quote_language": "fa",
+      "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+      "supports": {
+       "fajr_angle": 17.7
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+     "doubts": [
+      "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IR/qom",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://markazesh.com/time/prayer/",
+      "source_type": "secondary",
+      "publisher": "markazesh.com (prayer-times tool)",
+      "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+      "quote_language": "fa",
+      "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+      "source_type": "primary",
+      "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+      "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+      "quote_language": "fa",
+      "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hawzahnews.com/news/896560/",
+      "source_type": "secondary",
+      "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+      "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+      "quote_language": "fa",
+      "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+      "supports": {
+       "fajr_angle": 17.7
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+     "doubts": [
+      "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IR/kermanshah",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://markazesh.com/time/prayer/",
+      "source_type": "secondary",
+      "publisher": "markazesh.com (prayer-times tool)",
+      "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+      "quote_language": "fa",
+      "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+      "source_type": "primary",
+      "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+      "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+      "quote_language": "fa",
+      "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hawzahnews.com/news/896560/",
+      "source_type": "secondary",
+      "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+      "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+      "quote_language": "fa",
+      "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+      "supports": {
+       "fajr_angle": 17.7
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+     "doubts": [
+      "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

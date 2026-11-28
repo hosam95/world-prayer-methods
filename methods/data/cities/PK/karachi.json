@@ -1,0 +1,186 @@
+{
+ "city_id": "PK/karachi",
+ "city": "Karachi",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PK/karachi",
+  "applies": "city_specific",
+  "authority_id": "a4",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a4",
+    "about": "authority_scope",
+    "source_url": "https://www.banuri.edu.pk/namaz-times",
+    "source_type": "primary",
+    "publisher": "Jamia Uloom-ul-Islamia, Banuri Town",
+    "quote": "دائمی نقشہ اوقات نماز، سحر و افطار برائے کراچی",
+    "quote_language": "ur",
+    "quote_gloss_en": "Perpetual chart of prayer, sehri and iftar times for Karachi.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a4",
+    "about": "timetable",
+    "source_url": "https://www.banuri.edu.pk/namaz-times",
+    "source_type": "primary",
+    "publisher": "Jamia Uloom-ul-Islamia, Banuri Town",
+    "quote": "22 نومبر 05:33 06:53 12:18 16:07 17:43 19:02",
+    "quote_language": "ur",
+    "quote_gloss_en": "22 November: Fajr 05:33, sunrise 06:53, zawal 12:18, Asr 16:07, sunset 17:43, Isha 19:02.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Banuri Town publishes its own perpetual Karachi timetable (already authority a4); the 22 Nov row looks consistent with 18/18 and Hanafi Asr, the same parameters as the national convention a3, so no parameter difference was found.",
+   "doubts": [
+    "It is an institutional (madrasa) timetable, not a state one; no state timetable for Karachi was found.",
+    "The table prints zawal, not Dhuhr; its fatwa puts Dhuhr 5 min after zawal and asks for at least 3 min precaution, while a3 secondary pages use Dhuhr +1 min. Consistency with 18/18 was judged by eye, not computed."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a4",
+   "about": "timetable",
+   "source_url": "https://banuri.edu.pk/namaz-times",
+   "source_type": "primary",
+   "publisher": "Jamia Uloom-ul-Islamia, Banuri Town",
+   "quote": "دائمی نقشہ اوقات نماز، سحر و افطار برائے کراچی",
+   "quote_language": "ur",
+   "quote_gloss_en": "Perpetual chart of prayer, sehri and iftar times for Karachi",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://islamicprayerstimes.com/world/pakistan",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 18
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://islamicprayerstimes.com/world/pakistan",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": "a4",
+  "authority_name": "Jamia Uloom-ul-Islamia, Banuri Town (Karachi)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 18,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "hanafi",
+   "high_latitude_rule": "If white twilight (18°) never sets but red twilight does: Maghrib after sunset, Isha after red twilight (degree not fixed, observation-based, reported between 5.16 and 12), Fajr 1.5 hours before sunrise, sehri ends 2 hours before sunrise. If even red twilight never sets: Maghrib after sunset, Isha 1 hour after Maghrib, Fajr 1.5 hours before sunrise, sehri ends 2 hours before sunrise.",
+   "offsets_min": null,
+   "notes": "Darul Ifta of the seminary declares the chart shows the exact start times (عین ابتدائی وقت) and readers must apply precaution of a few minutes, at least 3: sehri ends >=3 min before Fajr, iftar >=3 min after sunset, adhan delayed 3 min. Secondary comparison (ezanim.app) finds the published Banuri Town timetable matches the 18°/18° calculation with a 0-minute difference, so no baked-in ihtiyat in the published table. Dhuhr time begins 5 minutes after zawal per the same fatwa; the table's زوال column prints zawal itself. A 15° opinion (Muftee Rashid Ahmed) is mentioned in the fatwa but explicitly not the institution's mufti-bih position. No Ramadan-specific Isha change found."
+  },
+  "tier": "T1",
+  "reasons": [
+   "inherits a4 from the country (T1)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.banuri.edu.pk/namaz-times",
+    "domain": "banuri.edu.pk",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.banuri.edu.pk/namaz-times",
+    "domain": "banuri.edu.pk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://banuri.edu.pk/namaz-times",
+    "domain": "banuri.edu.pk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/pakistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/pakistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_strong",
+  "certainty": "high",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (authorities: The 'no national timetable' claim rests on a single secondary source (ezanim.app); I could not find a primary statement from MoRA, but its website shows no prayer-timetable page (only moon-sighting and Hajj news).; authorities: No official prayer-timetable page of the University of Islamic Sciences, Karachi itself was found; its role is evidenced as the source of the convention, not a)"
+  ]
+ }
+}

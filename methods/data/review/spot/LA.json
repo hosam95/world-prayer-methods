@@ -1,0 +1,30 @@
+{
+  "iso2": "LA",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "ok",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Country lists none; the city file lists two mosque congregations (Azahar, Shafi'i; Jamia, Hanafi) as one authority c1. They are mosques, not timetable publishers, which the file itself says."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 2,
+      "note": "Both Wikipedia quotes correctly state the madhhab of each mosque; used only as usage."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: no authority found or no parameters on file."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Vientiane fits. The sectarian_split flag has a real cause (different Asr schools possible)."
+    }
+  },
+  "issues": [],
+  "owner_points": [
+    "Two congregations with different madhhabs: if a method is ever picked, the Asr school is a real owner decision for Vientiane (Wikipedia pages Azahar_Mosque and Vientiane_Jamia_Mosque)."
+  ]
+}

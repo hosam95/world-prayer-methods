@@ -1,0 +1,258 @@
+{
+ "city_id": "GB/birmingham",
+ "city": "Birmingham",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GB/birmingham",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Wifaqul Ulama (Britain) salah timetables",
+   "name_original": "Wifaqul Ulama (Britain)",
+   "type": "religious_council",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "GB/birmingham"
+   ],
+   "community": "Sunni (Deobandi/Hanafi ulama in Britain)",
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": "Fajr: 18 deg; during perpetual twilight Aqrabul-Ayyam or Nisful-Layl (the printed timetables use Nisful-Layl: Fajr at the middle of the night, about 01:06-01:11 in Birmingham in June). Isha: 15 deg at 48 deg latitude or higher, adjusted for Haraj during perpetual twilight.",
+    "offsets_min": null,
+    "notes": "Publishes 2026/2027 PDF timetables for several Birmingham areas (Aston, Highgate, Smethwick, Solihull, Stratford, Washwood Heath); both Shafi'i and Hanafi Asr are printed, so asr_school is null. Own reading of the Highgate June table (NOT evidence): Isha about 57-60 min after Maghrib under the Haraj adjustment; Maghrib about 5 min after sunset (the site has an article 'Why add extra minutes to Sunset?')."
+   },
+   "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "parameters",
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "source_type": "primary",
+    "publisher": "Wifaqul Ulama (Britain)",
+    "quote": "18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "parameters",
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "source_type": "primary",
+    "publisher": "Wifaqul Ulama (Britain)",
+    "quote": "15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+    "quote_language": "en",
+    "quote_gloss_en": "(About Isha.)",
+    "supports": {
+     "isha_angle": 15
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "parameters",
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "source_type": "primary",
+    "publisher": "Wifaqul Ulama (Britain)",
+    "quote": "During the days of perpetual twilight in the UK, Fajr will be estimated using the Nisful Layl method.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://www.wifaqululama.co.uk/images/salah/2026/Birmingham-Highgate.pdf",
+    "source_type": "primary",
+    "publisher": "Wifaqul Ulama (Britain)",
+    "quote": "21 01:09 04:44 13:13 17:34 18:49 21:39 22:36",
+    "quote_language": "en",
+    "quote_gloss_en": "21 June 2026, Birmingham-Highgate: Fajr 01:09 (middle of the night), sunrise 04:44, Dhuhr 13:13, Asr Shafi'i 17:34, Asr Hanafi 18:49, Maghrib 21:39, Isha 22:36.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Birmingham has no single authority: Wifaqul Ulama publishes Birmingham timetables with 18 deg Fajr, 15 deg Isha and Nisful-Layl in perpetual twilight, while a2/a3/a4 timetables also circulate; the city's main mosques' own methods were not found.",
+   "doubts": [
+    "Birmingham Central Mosque's own timetable/method was not found (only unverified secondary claims of a 'Birmingham unified timetable').",
+    "Which share of Birmingham mosques follows Wifaqul Ulama versus Hizbul Ulama (a2), moonsighting.com (a3) or ICOUK (a4) is unknown.",
+    "Isha 'adjusted due to Haraj' in summer is not specified numerically in the quoted text."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+   "source_type": "primary",
+   "publisher": "Wifaqul Ulama (Britain)",
+   "quote": "Fajr : 18 degrees is used to determine Subh-Sadiq (True Dawn) . During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+   "source_type": "primary",
+   "publisher": "Wifaqul Ulama (Britain)",
+   "quote": "5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "offsets_min": {
+     "maghrib": 5
+    }
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+   "source_type": "primary",
+   "publisher": "Wifaqul Ulama (Britain)",
+   "quote": "Birmingham-Aston Birmingham-Aston Birmingham-Highgate Birmingham-Highgate Birmingham-Smethwick",
+   "quote_language": "en",
+   "quote_gloss_en": "The timetable list includes several Birmingham areas.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": "c1",
+  "authority_name": "Wifaqul Ulama (Britain) salah timetables",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 15,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": "Fajr: 18 deg; during perpetual twilight Aqrabul-Ayyam or Nisful-Layl (the printed timetables use Nisful-Layl: Fajr at the middle of the night, about 01:06-01:11 in Birmingham in June). Isha: 15 deg at 48 deg latitude or higher, adjusted for Haraj during perpetual twilight.",
+   "offsets_min": null,
+   "notes": "Publishes 2026/2027 PDF timetables for several Birmingham areas (Aston, Highgate, Smethwick, Solihull, Stratford, Washwood Heath); both Shafi'i and Hanafi Asr are printed, so asr_school is null. Own reading of the Highgate June table (NOT evidence): Isha about 57-60 min after Maghrib under the Haraj adjustment; Maghrib about 5 min after sunset (the site has an article 'Why add extra minutes to Sunset?')."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "only one domain states ['fajr_angle', 'isha_angle']"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [
+   "AlAdhan default differs on ['isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "domain": "wifaqululama.co.uk",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "domain": "wifaqululama.co.uk",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "domain": "wifaqululama.co.uk",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.wifaqululama.co.uk/images/salah/2026/Birmingham-Highgate.pdf",
+    "domain": "wifaqululama.co.uk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "domain": "wifaqululama.co.uk",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "domain": "wifaqululama.co.uk",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+    "domain": "wifaqululama.co.uk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (Birmingham Central Mosque's own timetable/method was not found (only unverified secondary claims of a 'Birmingham unified timetable').; Which share of Birmingham mosques follows Wifaqul Ulama versus Hizbul Ulama (a2), moonsighting.com (a3) or ICOUK (a4) is unknown.; Isha 'adjusted due to Haraj' in summer is not specified numerically in the quoted text.)",
+   "Qwen: contested (authorities: London Central Mosque / Islamic Cultural Centre publishes a timetable (PDF) but I found no statement of its method; an app claims MWL 18/17, unverified.; authorities: HMNAO supplies sunrise, noon, Asr and sunset for most UK timetables but does not itself set Fajr/Isha rules.; authorities: Birmingham Central Mosque and other city timetables were not researched (budget).; a2: No primary)"
+  ]
+ }
+}

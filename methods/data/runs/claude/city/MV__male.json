@@ -1,0 +1,58 @@
+{
+ "city_id": "MV/male",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Islamic_Affairs_(Maldives)",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "Maintaining the prayer times followed in Maldives",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://apps.apple.com/us/app/-/id673543869",
+   "source_type": "secondary",
+   "publisher": "Namaadhu app (App Store listing)",
+   "quote": "The prayer times this app gives you are the prayer times you'll find on your islamic calendar publish by the authorities. They will be accurate to the minute! And that's not all, this app also lists prayer times for all (well, almost all) islands of Maldives.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://github.com/WovenCoast/mv-prayertimes",
+   "source_type": "secondary",
+   "publisher": "WovenCoast/mv-prayertimes (GitHub)",
+   "quote": "This package uses a JSON replicate of the database used in the salatmv app.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Malé is the capital and seat of the Ministry of Islamic Affairs, which maintains the national prayer times published as per-island tables; Malé's own row is the reference, so nothing differs for this city.",
+  "doubts": [
+   "islamicaffairs.gov.mv still not checked successfully (HTTP 403 earlier); the ministry's calculation parameters are unknown.",
+   "Maldivian times are tabulated per island; Malé's row in the salatmv database (GitHub repo) would be the reference to compare against angles."
+  ],
+  "contested": false
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "city_id": "RU/kazan",
+ "applies": "regional",
+ "authority_id": "a2",
+ "new_authority": null,
+ "differs_from_country": true,
+ "edge_cases": [
+  "high_latitude",
+  "regional_authority",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://dumrt.ru/help-info/prayertime/",
+   "source_type": "primary",
+   "publisher": "DUM RT",
+   "quote": "Җәйге вакытларда безнең җирлектә шәфәкъ кызыллыгы бетмәү сәбәпле, ястү намазының вакыты шәфәкъ кызыллыгына карап түгел, ә исәпләү ярдәмендә билгеләнә, ягъни кояш батканнан соң, 1 сәгать 30 минут калдырып укыла.",
+   "quote_language": "tt",
+   "quote_gloss_en": "In summer, because the red twilight does not disappear in our region, the Isha time is set by calculation rather than by the twilight: it is prayed 1 hour 30 minutes after sunset.",
+   "supports": {
+    "high_latitude_rule": "summer: Isha = sunset + 1 h 30 min"
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://dumrt.ru/help-info/prayertime/",
+   "source_type": "primary",
+   "publisher": "DUM RT",
+   "quote": "Җәйге вакытларда безнең җирлектә шәфәкъ белән таң кушылу сәбәпле, сәхәр вакыты таң беленү белән түгел, ә исәпләү ярдәмендә билгеләнә, ягъни кояш чыкканчы 2 сәгать алдан тәмамлана.",
+   "quote_language": "tt",
+   "quote_gloss_en": "In summer, because dusk and dawn merge in our region, the end of sahur is set by calculation rather than by dawn: it ends 2 hours before sunrise.",
+   "supports": {
+    "high_latitude_rule": "summer: Fajr/sahur end = sunrise - 2 h"
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://dumrt.ru/help-info/prayertime/",
+   "source_type": "primary",
+   "publisher": "DUM RT",
+   "quote": "Хәнәфи мәзһәбе буенча икенде намазының вакыты һәр нәрсәнең шәүләсе зәвәл вакытындагы шәүләсеннән тыш үз озынлыгына караганда ике тапкыр озынрак булу белән керә.",
+   "quote_language": "tt",
+   "quote_gloss_en": "According to the Hanafi school, Asr begins when every object's shadow, beyond its noon shadow, is twice its length.",
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://dumrt.ru/help-info/prayertime/",
+   "source_type": "primary",
+   "publisher": "DUM RT",
+   "quote": "2026 елга намаз вакытларын сакларга Шәһәрне, яки районны сайла:",
+   "quote_language": "tt",
+   "quote_gloss_en": "To save the prayer times for 2026, choose the city or district (the list that follows includes Казан, Kazan).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://dumrt.ru/help-info/prayertime/",
+   "source_type": "primary",
+   "publisher": "DUM RT",
+   "quote": "Татарстан мәчетләрендә иртәнге намаз шушы вакытта укыла.",
+   "quote_language": "tt",
+   "quote_gloss_en": "In the mosques of Tatarstan the morning prayer is prayed at this time (a separate congregational Fajr column in the table).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://www.business-gazeta.ru/article/505404",
+   "source_type": "secondary",
+   "publisher": "BUSINESS Online (column by Rustam Batyr, DUM RT)",
+   "quote": "Все дело в том, что летом (в Татарстане с 5 мая по 8 августа) в северных регионах (точнее, тех, что находятся выше 48-й параллели), к которым относится и наша республика (Казань, например, располагается на широте 55°) ночь как таковая не наступает: вечерние сумерки плавно перетекают в рассвет.",
+   "quote_language": "ru",
+   "quote_gloss_en": "In summer (in Tatarstan from 5 May to 8 August), in regions above the 48th parallel, including Tatarstan (Kazan is at 55°), night does not really fall: evening twilight flows into dawn.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia",
+   "quote": "Уфа -2026 Москва 2026 Санкт-Петербург 2026 Казань 2026 Астрахань 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "TsDUM timetables for 2026: Ufa, Moscow, Saint Petersburg, Kazan, Astrakhan.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "DUM RT (a2), the Tatarstan muftiate, publishes the official 2026 timetable with Kazan in its city list, Hanafi Asr, Maghrib at full sunset and a summer rule (Isha = sunset + 1 h 30 min; sahur/Fajr end = sunrise - 2 h).",
+  "doubts": [
+   "DUM RT states no Fajr/Isha depression angles for the non-summer period.",
+   "The summer window (5 May - 8 August) comes from a secondary column, not from DUM RT's page.",
+   "TsDUM (a3) also publishes a Kazan 2026 table; it was not compared with DUM RT's, and DUM RT's table also has a separate congregational Fajr column (mosque time) distinct from the dawn time."
+  ],
+  "contested": false
+ }
+}

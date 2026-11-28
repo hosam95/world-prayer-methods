@@ -1,0 +1,111 @@
+{
+ "city_id": "MH/majro-majuro",
+ "city": "Mājro (Majuro)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MH/majro-majuro",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Ahmadiyya Muslim Community, Marshall Islands (Baet-Ul-Ahad Mosque, Majuro)",
+   "name_original": null,
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "MH/majro-majuro"
+   ],
+   "community": "Ahmadiyya",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No published timetable or calculation method found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+   "diaspora"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Baet-Ul-Ahad_Mosque",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The mosque was opened in 2012 as the only mosque in the country.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Majuro's only mosque is the Ahmadiyya Baet-Ul-Ahad Mosque; no timetable or method published by it or by the Ahmadiyya community for Majuro was found.",
+   "doubts": [
+    "No Majuro-specific timetable from the Ahmadiyya community found; its general practice was not checked.",
+    "Calculator sites (IslamicFinder, pray.zone, gtaf, esalah, etc.) use differing default methods (MWL, Karachi, ISNA); none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "c1",
+  "authority_name": "Ahmadiyya Muslim Community, Marshall Islands (Baet-Ul-Ahad Mosque, Majuro)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published timetable or calculation method found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Baet-Ul-Ahad_Mosque",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

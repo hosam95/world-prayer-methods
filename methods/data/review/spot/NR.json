@@ -1,0 +1,37 @@
+{
+ "iso2": "NR",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "No authority; Wikipedia states there is no mosque. Consistent."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "City claim (Wikipedia, 'no mosque in Nauru') is rejected by the script, but the sentence is in the page; it is interrupted by citation markers [4][7] after 'present on the island,'. The rejection is a false negative of the quote check."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4, no authority found: follows from the rules (no national authority means T4); evidence on file is consistent with it."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Yaren is fine. The extra flag 'a city claim was rejected' comes from the citation markers, not from the evidence."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "data_error",
+   "record": "https://en.wikipedia.org/wiki/Islam_in_Nauru",
+   "description": "Quote omits the [4][7] citation markers that sit inside the sentence in the cached page, so the quote check rejects a correct quote and raises a flag."
+  }
+ ],
+ "owner_points": [
+  "The quote check could strip Wikipedia citation markers before matching; the Nauru figure of about 100 Muslims dates from 2005."
+ ]
+}

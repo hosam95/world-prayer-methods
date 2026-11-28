@@ -1,0 +1,157 @@
+{
+ "city_id": "SY/al-hasakah",
+ "city": "Al-Hasakah",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:47Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SY/al-hasakah",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "disputed_territory"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://sana.sy/locals/2519294/",
+    "source_type": "secondary",
+    "publisher": "SANA (Syrian Arab News Agency)",
+    "quote": "مدير أوقاف الحسكة: تسجيل جميع المساجد والعاملين فيها واعتماد بياناتهم",
+    "quote_language": "ar",
+    "quote_gloss_en": "Director of Hasakah Awqaf: all mosques and their staff registered and their data officially approved (headline on a SANA page, 2026).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://sana.sy/locals/2479222/",
+    "source_type": "secondary",
+    "publisher": "SANA (Syrian Arab News Agency)",
+    "quote": "أن قرار مجلس الأوقاف المركزي رقم /575/ القاضي بضمّ جميع مساجد سوريا إلى الوزارة وكفالة القائمين على الشعائر الدينية",
+    "quote_language": "ar",
+    "quote_gloss_en": "Central Awqaf Council decision no. 575 places all mosques of Syria under the Ministry [of Awqaf] and provides for those who perform religious functions.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The Syrian Ministry of Awqaf's Hasakah directorate reports registering the governorate's mosques in 2026, and decision 575 places all Syrian mosques under the ministry; no separate AANES prayer timetable was found.",
+   "doubts": [
+    "A Syrian outlet (Enab Baladi, May 2026, not fetchable by plain HTTP) reportedly said the Hasakah directorate registered 923 mosques 'in areas under Syrian government control', implying parts of the governorate may still have been outside it; the January 2026 government-SDF integration agreement was still being implemented.",
+    "The national ministry's own calculation parameters are still unknown (see country record: 19.5/17.5 vs 20/18 secondary attributions); this check only concerns which authority applies.",
+    "Evidence is SANA (state news agency) reporting on the ministry's directorates, not a prayer timetable for this city; no separate timetable from the former Autonomous Administration (AANES) was found either."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://masjidak.mow.gov.sy/",
+   "source_type": "primary",
+   "publisher": "Syrian Ministry of Awqaf (Masjedk app site)",
+   "quote": "تطبيق رسمي تابع لوزارة الأوقاف السورية مصمم لربط المسلمين ببيوت الله بطريقة سهلة, يوفر التطبيق معلومات دقيقة عن المساجد، أوقات الصلاة، والأنشطة الدينية في جميع أنحاء سوريا.",
+   "quote_language": "ar",
+   "quote_gloss_en": "An official app of the Syrian Ministry of Awqaf ... it provides accurate information about mosques, prayer times and religious activities throughout Syria.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://masjidak.mow.gov.sy/",
+   "source_type": "primary",
+   "publisher": "Syrian Ministry of Awqaf (Masjedk app site)",
+   "quote": "اعرف أوقات الصلاة بناءً على موقعك الجغرافي، وانسخها وشاركها",
+   "quote_language": "ar",
+   "quote_gloss_en": "Know the prayer times based on your geographic location, copy and share them.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:43Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Awqaf, Syrian Arab Republic (Syrian Ministry of Endowments)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary publication of the Syrian Ministry of Awqaf stating the calculation method was found (ministry site mow.gov.sy and its Masjedk app pages masjidak.mow.gov.sy publish prayer times 'based on geographic location' but no angles or offsets). Both secondary sources attribute the 'Egyptian General Authority of Survey' method to Syria but disagree on the numbers: PrayTimes.org lists 19.5° Fajr / 17.5° Isha (and Maghrib = sunset), while ITL (self-described tentative) lists 20° Fajr / 18° Isha. Asr school, high-latitude rule and fixed minute offsets are not documented in any source found. A human decision is required to choose between the two secondary attributions or to obtain a primary statement from the Ministry."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://sana.sy/locals/2519294/",
+    "domain": "sana.sy",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://sana.sy/locals/2479222/",
+    "domain": "sana.sy",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://masjidak.mow.gov.sy/",
+    "domain": "mow.gov.sy",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://masjidak.mow.gov.sy/",
+    "domain": "mow.gov.sy",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen: contested (a1: Fajr angle: 19.5 (PrayTimes) vs 20 (ITL) — unresolved; a1: Isha angle: 17.5 (PrayTimes) vs 18 (ITL) — unresolved; a1: Asr school (standard vs hanafi) not stated in any source found; a1: High-latitude rule not stated in any source found (moot below 37.1°N, but required for completeness); a1: No fixed minute offsets or Maghrib precaution documented; a1: Masjedk app may compute times from an unpu)"
+  ]
+ }
+}

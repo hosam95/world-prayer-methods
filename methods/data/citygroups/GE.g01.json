@@ -1,0 +1,54 @@
+{
+ "group_id": "GE.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "GE/tbilisi"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "GE/tbilisi",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://georgia.travel/jumah-mosque",
+      "source_type": "secondary",
+      "publisher": "Georgian National Tourism Administration (georgia.travel)",
+      "quote": "Tbilisi’s Jumah Mosque is the only mosque in the world where Shiite and Sunni Muslims have been praying together for more than 150 years.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Tbilisi's main (Jumah) mosque is shared by Sunni and Shia worshippers under the joint Administration of Muslims of All Georgia (a1), while Shia Azerbaijanis may also follow the Caucasus Muslim Board (a2); no published timetable or parameters were found for either.",
+     "doubts": [
+      "No official prayer timetable or calculation parameters from a1 or a2 were found online.",
+      "Shia (Jafari) practice would normally use a later Maghrib and different angles than Sunni practice; whether the shared mosque publishes one or two sets of times is unknown.",
+      "Aggregator eSalah reportedly uses the Tehran method for Azerbaijani-majority cities and MWL elsewhere; this is not evidence."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

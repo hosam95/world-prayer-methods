@@ -1,0 +1,85 @@
+{
+ "city_id": "LI/vaduz",
+ "city": "Vaduz",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LI/vaduz",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Liechtenstein",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Liechtenstein Türk Birliği is affiliated with the Turkish Diyanet İşleri Başkanlığı. It runs the Green Mosque ( Turkish : Yeşil Camii ).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Liechtenstein's Muslims are organised in a Turkish Diyanet-affiliated association (a2) and the Islamische Gemeinschaft (a1); neither was found publishing a timetable or method for Vaduz, so no single method can be named.",
+   "doubts": [
+    "The Diyanet affiliation of a2 suggests use of Diyanet's timetable, but no quote ties a method or timetable to it.",
+    "The Wikipedia page also names the umbrella body 'Dachverband islamischer Gemeinden der Ostschweiz und des Fürstentums Liechtenstein' (citation needed); its website or timetable, if any, was not found.",
+    "No published timetable or method for a1 (Islamische Gemeinschaft) was found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "no authority applies",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Liechtenstein",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (authorities: No timetable published by any Liechtenstein association was found.; authorities: The Diyanet-affiliated association probably follows Diyanet's timetable for the area, but this was not verified (Diyanet's namazvakitleri page for Liechtenstein not checked).; authorities: Wikipedia says the Islamic Community belongs to an eastern-Swiss umbrella body (citation needed), which may mean Swis)"
+  ]
+ }
+}

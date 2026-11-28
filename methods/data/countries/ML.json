@@ -1,0 +1,567 @@
+{
+ "iso2": "ML",
+ "country": "Mali",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 356,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "ML",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Haut Conseil Islamique du Mali (HCIM)",
+      "name_original": "Haut Conseil Islamique du Mali (HCIM)",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Ministry of Religious Affairs, Cult and Customs (Mali)",
+      "name_original": "Ministère des Affaires religieuses, du Culte et des Coutumes",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+      "source_type": "secondary",
+      "publisher": "Malijet (Le Témoin)",
+      "quote": "L'instance suprême des musulmans a aussi plaidé pour l'officialisation du mariage religieux ainsi que pour l'intégration de l'enseignement religieux dans le système scolaire, perçu comme un rempart indispensable contre l'intégrisme et l'extrémisme idéologique.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The supreme body of Muslims also pleaded for the officialisation of religious marriage and for the integration of religious teaching in the school system, seen as an indispensable bulwark against integralism and ideological extremism.",
+      "supports": {},
+      "retrieved_at": "2026-08-26"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+      "source_type": "secondary",
+      "publisher": "Malijet (Le Témoin)",
+      "quote": "À l'appel du Haut Conseil Islamique du Mali (HCIM), des centaines de fidèles se sont rassemblés samedi dernier au Palais de la Culture Amadou Hampâté Bâ.",
+      "quote_language": "fr",
+      "quote_gloss_en": "At the call of the Mali Supreme Islamic Council (HCIM), hundreds of faithful gathered last Saturday at the Amadou Hampâté Bâ Culture Palace (a national event).",
+      "supports": {},
+      "retrieved_at": "2026-08-26"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+      "source_type": "secondary",
+      "publisher": "Malijet (Le Témoin)",
+      "quote": "La présence du ministre des Affaires religieuses, du Culte et des Coutumes, le Dr Mahamadou Koné, ainsi que de nombreux érudits et notables du pays, a témoigné de l'importance cruciale de cette initiative pour les autorités de la transition.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The presence of the minister of Religious Affairs, Cult and Customs, Dr Mahamadou Koné, as well as many scholars and notables of the country, testified to the crucial importance of this initiative for the transition authorities.",
+      "supports": {},
+      "retrieved_at": "2026-08-26"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "ML",
+      "source_url": "https://مواقيت-الصلاة.com/country-132.html",
+      "quote": "تم حساب توقيت الصلاة في مالي باستخدام تقويم رابطة العالم الاسلامي",
+      "quote_language": "ar",
+      "why": "This secondary site claims Mali's prayer times are computed with the World Islamic League (Umm al-Qura/Makkah) calendar, which contradicts AlAdhan's Morocco(19/17) default for these cities — input for the later method job."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Only secondary (news) evidence confirms the existence and national role of the HCIM council and the ministry of religious affairs; no primary source or official prayer-timetable page for Mali was found, and no authority is evidenced to actually publish official prayer times.",
+     "doubts": [
+      "No official timetable URL found for either the HCIM or the ministry; no evidence either publishes prayer times.",
+      "Ministry naming varies across sources ('ministre des Affaires religieuses, du Culte et des Coutumes' vs 'ministre des Cultes, des Cultes et des Douanes'); exact official name unverified.",
+      "No HCIM website was found to check directly; all evidence comes from one news article.",
+      "Whether any community organisation in Mali publishes a de facto national timetable is unverified."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 285,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary HCIM source found; no official timetable page exists online. Fajr/Isha angles come only from secondary Bamako timetable sites (Muslim World League values). No high-latitude rule is relevant at Mali's latitudes (max ~16.8°N). Imsak is shown as 10 minutes before Fajr on heure-priere.org, but that is a site convention, not an HCIM ruling."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://heure-priere.org/mli/bamako",
+       "source_type": "secondary",
+       "publisher": "heure-priere.org",
+       "quote": "Fajr : 18 °",
+       "quote_language": "fr",
+       "quote_gloss_en": "Fajr angle: 18 degrees (method used for Bamako, Mali)",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://heure-priere.org/mli/bamako",
+       "source_type": "secondary",
+       "publisher": "heure-priere.org",
+       "quote": "Isha : 17 °",
+       "quote_language": "fr",
+       "quote_gloss_en": "Isha angle: 17 degrees (method used for Bamako, Mali)",
+       "supports": {
+        "isha_angle": 17
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://heure-de-priere.com/mali/bamako",
+       "source_type": "secondary",
+       "publisher": "heure-de-priere.com",
+       "quote": "Asr (Hanbali, Maliki, Shafi)",
+       "quote_language": "fr",
+       "quote_gloss_en": "Asr (standard, shadow = 1x object; the value displayed as default Bamako Asr)",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://athanpro.com/fr/countries/mali/bamako",
+       "source_type": "secondary",
+       "publisher": "Athan Pro",
+       "quote": "Fajr à Bamako, Mali, est à 05:15 aujourd'hui selon la méthode de calcul Mosque Prayer Times.",
+       "quote_language": "fr",
+       "quote_gloss_en": "Fajr in Bamako, Mali is at 05:15 today according to the Mosque Prayer Times calculation method (no angles disclosed).",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary HCIM publication (methodology page, regulation, or official timetable) could be located, so all values rest on secondary Bamako timetable sites that use Muslim World League angles (Fajr 18°, Isha 17°) and standard Asr.",
+      "doubts": [
+       "Could not verify whether the HCIM actually endorses or publishes any calculation method",
+       "No official HCIM website or timetable page was found",
+       "Athan Pro names the Bamako method 'Mosque Prayer Times' without parameters, so the 18°/17° attribution is unconfirmed by the authority itself",
+       "No evidence of fixed minute offsets or a Ramadan rule for Mali"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 274,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No official timetable or methodology page of the Ministère des Affaires religieuses, du Culte et des Coutumes (Mali) was found, and no primary (ministry/gazette) statement of angles, offsets or a high-latitude rule. Only secondary signal: the prayer app Gotopray states its default calculation method for Bamako, Mali is the Muslim World League (Ligue islamique mondiale), i.e. Fajr 18° / Isha 17° per standard method tables, but the page is behind a bot challenge so the quote could not be machine-verified, and it is an app default, not an authority statement. AlAdhan's official methods list (api.aladhan.com/v1/methods) contains no Mali-specific method. Mali's max major-city latitude (~16.8°) is far below the ~48.5° where high-latitude rules kick in, so a high-latitude rule is unlikely to be in practical use there."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://gotopray.com/fr/prayertimes/mali/",
+       "source_type": "secondary",
+       "publisher": "Gotopray (prayer-times app)",
+       "quote": "Les horaires de prière à Bamako - Mali sont calculés selon la méthode de calcul ( Ligue islamique mondiale (LIM) ).",
+       "quote_language": "fr",
+       "quote_gloss_en": "The prayer times for Bamako - Mali are calculated using the calculation method (World Islamic League / MWL).",
+       "supports": {},
+       "retrieved_at": "2026-07-14"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary publication of Mali's Ministry of Religious Affairs (or HCIM) stating calculation parameters could be found in the sources checked; the only secondary evidence is an app defaulting Mali to the Muslim World League method (18°/17°), which the app page blocked from direct verification. All parameter values are therefore left null rather than guessed.",
+      "doubts": [
+       "Fajr angle unverified for the Mali ministry; apps default Mali to MWL (18°) but this is not an authority statement.",
+       "Isha angle unverified; MWL default would be 17°, unconfirmed by any reachable primary or verifiable secondary source.",
+       "Asr school, minute offsets and high-latitude rule completely unknown.",
+       "Gotopray page is behind a bot challenge, so the cited quote may fail automatic verification.",
+       "No official timetable URL known; ministry website content on prayer times was not found in the searches performed."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "ML/bamako",
+     "place_name": "Bamako (athanpro.com)",
+     "rows": [],
+     "column_notes": "Columns would be Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha.",
+     "notes": "No usable rows: the month table is headed 'septembre' with no year printed, and Fajr/Sunrise/Dhuhr/Asr are identical (05:15/06:21/12:45/15:45) on every day of the month, apparently filled from one day's values; only Maghrib/Isha vary. Source is athanpro.com (third-party app site, 'Mosque Prayer Times' method), not HCIM."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "ML",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Haut Conseil Islamique du Mali (HCIM)",
+    "name_original": "Haut Conseil Islamique du Mali (HCIM)",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary HCIM source found; no official timetable page exists online. Fajr/Isha angles come only from secondary Bamako timetable sites (Muslim World League values). No high-latitude rule is relevant at Mali's latitudes (max ~16.8°N). Imsak is shown as 10 minutes before Fajr on heure-priere.org, but that is a site convention, not an HCIM ruling."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Ministry of Religious Affairs, Cult and Customs (Mali)",
+    "name_original": "Ministère des Affaires religieuses, du Culte et des Coutumes",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No official timetable or methodology page of the Ministère des Affaires religieuses, du Culte et des Coutumes (Mali) was found, and no primary (ministry/gazette) statement of angles, offsets or a high-latitude rule. Only secondary signal: the prayer app Gotopray states its default calculation method for Bamako, Mali is the Muslim World League (Ligue islamique mondiale), i.e. Fajr 18° / Isha 17° per standard method tables, but the page is behind a bot challenge so the quote could not be machine-verified, and it is an app default, not an authority statement. AlAdhan's official methods list (api.aladhan.com/v1/methods) contains no Mali-specific method. Mali's max major-city latitude (~16.8°) is far below the ~48.5° where high-latitude rules kick in, so a high-latitude rule is unlikely to be in practical use there."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+    "source_type": "secondary",
+    "publisher": "Malijet (Le Témoin)",
+    "quote": "L'instance suprême des musulmans a aussi plaidé pour l'officialisation du mariage religieux ainsi que pour l'intégration de l'enseignement religieux dans le système scolaire, perçu comme un rempart indispensable contre l'intégrisme et l'extrémisme idéologique.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The supreme body of Muslims also pleaded for the officialisation of religious marriage and for the integration of religious teaching in the school system, seen as an indispensable bulwark against integralism and ideological extremism.",
+    "supports": {},
+    "retrieved_at": "2026-08-26"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+    "source_type": "secondary",
+    "publisher": "Malijet (Le Témoin)",
+    "quote": "À l'appel du Haut Conseil Islamique du Mali (HCIM), des centaines de fidèles se sont rassemblés samedi dernier au Palais de la Culture Amadou Hampâté Bâ.",
+    "quote_language": "fr",
+    "quote_gloss_en": "At the call of the Mali Supreme Islamic Council (HCIM), hundreds of faithful gathered last Saturday at the Amadou Hampâté Bâ Culture Palace (a national event).",
+    "supports": {},
+    "retrieved_at": "2026-08-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+    "source_type": "secondary",
+    "publisher": "Malijet (Le Témoin)",
+    "quote": "La présence du ministre des Affaires religieuses, du Culte et des Coutumes, le Dr Mahamadou Koné, ainsi que de nombreux érudits et notables du pays, a témoigné de l'importance cruciale de cette initiative pour les autorités de la transition.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The presence of the minister of Religious Affairs, Cult and Customs, Dr Mahamadou Koné, as well as many scholars and notables of the country, testified to the crucial importance of this initiative for the transition authorities.",
+    "supports": {},
+    "retrieved_at": "2026-08-26"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://heure-priere.org/mli/bamako",
+    "source_type": "secondary",
+    "publisher": "heure-priere.org",
+    "quote": "Fajr : 18 °",
+    "quote_language": "fr",
+    "quote_gloss_en": "Fajr angle: 18 degrees (method used for Bamako, Mali)",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://heure-priere.org/mli/bamako",
+    "source_type": "secondary",
+    "publisher": "heure-priere.org",
+    "quote": "Isha : 17 °",
+    "quote_language": "fr",
+    "quote_gloss_en": "Isha angle: 17 degrees (method used for Bamako, Mali)",
+    "supports": {
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://heure-de-priere.com/mali/bamako",
+    "source_type": "secondary",
+    "publisher": "heure-de-priere.com",
+    "quote": "Asr (Hanbali, Maliki, Shafi)",
+    "quote_language": "fr",
+    "quote_gloss_en": "Asr (standard, shadow = 1x object; the value displayed as default Bamako Asr)",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://athanpro.com/fr/countries/mali/bamako",
+    "source_type": "secondary",
+    "publisher": "Athan Pro",
+    "quote": "Fajr à Bamako, Mali, est à 05:15 aujourd'hui selon la méthode de calcul Mosque Prayer Times.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Fajr in Bamako, Mali is at 05:15 today according to the Mosque Prayer Times calculation method (no angles disclosed).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://gotopray.com/fr/prayertimes/mali/",
+    "source_type": "secondary",
+    "publisher": "Gotopray (prayer-times app)",
+    "quote": "Les horaires de prière à Bamako - Mali sont calculés selon la méthode de calcul ( Ligue islamique mondiale (LIM) ).",
+    "quote_language": "fr",
+    "quote_gloss_en": "The prayer times for Bamako - Mali are calculated using the calculation method (World Islamic League / MWL).",
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "ML",
+    "source_url": "https://مواقيت-الصلاة.com/country-132.html",
+    "quote": "تم حساب توقيت الصلاة في مالي باستخدام تقويم رابطة العالم الاسلامي",
+    "quote_language": "ar",
+    "why": "This secondary site claims Mali's prayer times are computed with the World Islamic League (Umm al-Qura/Makkah) calendar, which contradicts AlAdhan's Morocco(19/17) default for these cities — input for the later method job."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Only secondary (news) evidence confirms the existence and national role of the HCIM council and the ministry of religious affairs; no primary source or official prayer-timetable page for Mali was found, and no authority is evidenced to actually publish official prayer times. | a1: No primary HCIM publication (methodology page, regulation, or official timetable) could be located, so all values rest on secondary Bamako timetable sites that use Muslim World League angles (Fajr 18°, Isha 17°) and standard Asr. | a2: No primary publication of Mali's Ministry of Religious Affairs (or HCIM) stating calculation parameters could be found in the sources checked; the only secondary evidence is an app defaulting Mali to the Muslim World League method (18°/17°), which the app page blocked from direct verification. All parameter values are therefore left null rather than guessed.",
+   "doubts": [
+    "No official timetable URL found for either the HCIM or the ministry; no evidence either publishes prayer times.",
+    "Ministry naming varies across sources ('ministre des Affaires religieuses, du Culte et des Coutumes' vs 'ministre des Cultes, des Cultes et des Douanes'); exact official name unverified.",
+    "No HCIM website was found to check directly; all evidence comes from one news article.",
+    "Whether any community organisation in Mali publishes a de facto national timetable is unverified.",
+    "Could not verify whether the HCIM actually endorses or publishes any calculation method",
+    "No official HCIM website or timetable page was found",
+    "Athan Pro names the Bamako method 'Mosque Prayer Times' without parameters, so the 18°/17° attribution is unconfirmed by the authority itself",
+    "No evidence of fixed minute offsets or a Ramadan rule for Mali",
+    "Fajr angle unverified for the Mali ministry; apps default Mali to MWL (18°) but this is not an authority statement.",
+    "Isha angle unverified; MWL default would be 17°, unconfirmed by any reachable primary or verifiable secondary source.",
+    "Asr school, minute offsets and high-latitude rule completely unknown.",
+    "Gotopray page is behind a bot challenge, so the cited quote may fail automatic verification.",
+    "No official timetable URL known; ministry website content on prayer times was not found in the searches performed."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1, a2)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "rejected": 1,
+   "verified": 7
+  },
+  "claims": [
+   {
+    "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+    "domain": "malijet.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+    "domain": "malijet.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://malijet.com/actualite_de_la_nation_malienne/310243-l%E2%80%99electrochoc-du-hcim-pour-le-terrorisme---la-cohesion-avant-l.html",
+    "domain": "malijet.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://heure-priere.org/mli/bamako",
+    "domain": "heure-priere.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://heure-priere.org/mli/bamako",
+    "domain": "heure-priere.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://heure-de-priere.com/mali/bamako",
+    "domain": "heure-de-priere.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://athanpro.com/fr/countries/mali/bamako",
+    "domain": "athanpro.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://gotopray.com/fr/prayertimes/mali/",
+    "domain": "gotopray.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

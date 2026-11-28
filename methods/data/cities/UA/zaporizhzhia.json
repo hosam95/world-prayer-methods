@@ -1,0 +1,87 @@
+{
+ "city_id": "UA/zaporizhzhia",
+ "city": "Zaporizhzhia",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "group": "UA.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "UA/zaporizhzhia",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
+    "quote_language": "uk",
+    "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Zaporizhzhia has its own DUMU branch calendar (2026).",
+   "doubts": [
+    "No method is stated in the DUMU calendars.",
+    "DUMU 'Umma' (a2) publishes no prayer times that were found; mosques of other muftiates may use other tables."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of Ukraine (DUMU, Mufti Akhmed Tamim)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.; authorities: DUMU calendars are PDFs; method unknown.)"
+  ]
+ }
+}

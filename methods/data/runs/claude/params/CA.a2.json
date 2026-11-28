@@ -1,0 +1,143 @@
+{
+ "authority_id": "a2",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": "Up to 55°: seasonal functions of latitude and day of year, compared with 18° (Fajr = later, Isha = earlier of the two). 55-60°: also 1/7 of the night (Fajr = later of Subh Sadiq and last 1/7; Isha = earlier of Shafaq and first 1/7). Above 60°: compute at 60° with the 1/7 rule in summer.",
+  "offsets_min": {
+   "fajr": 0,
+   "sunrise": 0,
+   "dhuhr": 5,
+   "asr": 0,
+   "maghrib": 3,
+   "isha": 0
+  },
+  "notes": "Fajr/Isha are not fixed angles: curve-fitted functions of latitude and season (Shaukat), bounded by 18° up to 55°. Isha uses Shafaq Ahmer in summer and Abyad in winter ('Shafaq General' option also described). Asr factor 1 (Shafi'i/Maliki/Hanbali) or 2 (Hanafi), user-selectable; Ja'fari 4/7 and Maghrib +17 min. Zero offsets mean none stated."
+ },
+ "official_timetable_url": "https://moonsighting.com/pray.php",
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting.com (Moonsighting Committee Worldwide)",
+   "quote": "From equator to 55degrees, the 18degrees depression angle calculations are compared with the values given by the functions of latitude and seasons and most favorable values are used, which means; For Fajr, the later of the two and for Isha the earlier of the two.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-13"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting.com (Moonsighting Committee Worldwide)",
+   "quote": "At higher latitudes where Fajr and Isha times are very close to each other, such as at latitudes between 55degrees and 60degrees, the rule of Sab'u Lail (1/7th of the night), is used because other methods give times that become hardship for those areas.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "high_latitude_rule": "55-60°: 1/7 of the night (Sab'u Lail)"
+   },
+   "retrieved_at": "2026-10-13"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting.com (Moonsighting Committee Worldwide)",
+   "quote": "Therefore, at latitudes more than 60degrees, we slide down to 60degrees and calculate Fajr & Isha using the rule of Sab'u Lail in summer.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "high_latitude_rule": "above 60°: use 60° with 1/7 rule in summer"
+   },
+   "retrieved_at": "2026-10-13"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting.com (Moonsighting Committee Worldwide)",
+   "quote": "For Sunni's, actual sunset is 3 minutes after theoretical sunset; for Shi'aas it is 17 minutes after theoretical sunset.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "offsets_min": {
+     "maghrib": 3
+    }
+   },
+   "retrieved_at": "2026-10-13"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting.com (Moonsighting Committee Worldwide)",
+   "quote": "Thus, 5 minutes should be added in Noon time for Zuhr.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "offsets_min": {
+     "dhuhr": 5
+    }
+   },
+   "retrieved_at": "2026-10-13"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting.com (Moonsighting Committee Worldwide)",
+   "quote": "The factor is 4/7 for Shi'aa; 1 for Shafi'i, Maaliki, Hanbali, and 2 for Hanafi.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-13"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting.com (Moonsighting Committee Worldwide)",
+   "quote": "Moonsighting.com uses Shafaq Ahmer in summer when nights are short and Shafaq Abyad in winter, when days are short.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-13"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+   "source_type": "secondary",
+   "publisher": "International Astronomical Center (ICOP)",
+   "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-13"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "moonsighting.com states its method itself, but Fajr/Isha are seasonal curve-fit functions, not angles; the coefficients are not on this page.",
+  "doubts": [
+   "The seasonal function coefficients (Shaukat's formulas) are not on the cited page; fajr_angle/isha_angle left null.",
+   "Maghrib +3 and Dhuhr +5 are presented as corrections/precautions; treated as offsets, not as a Maghrib interval.",
+   "Asr school is user-selectable on the site, so asr_school is null."
+  ],
+  "contested": false
+ }
+}

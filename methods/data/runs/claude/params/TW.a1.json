@@ -1,0 +1,79 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 4,
+      "isha": 0
+    },
+    "notes": "Ramadan note: suhoor (Fajr) per MWL 18.0 deg and the Central Weather Administration 2026 almanac for Taipei; iftar (Maghrib) has a manual 4-minute ihtiyat approved by the imam. Stopping to eat about 10 minutes before the Fajr adhan is advised (a recommendation, not a timetable offset). Other cities adjust locally."
+  },
+  "official_timetable_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+      "source_type": "primary",
+      "publisher": "Taipei Grand Mosque",
+      "quote": "Calculation Standard: The Fajr (Suhoor) time is calculated based on the Muslim World League standard (Fajr 18.0 degrees) and the 2026 Astronomical Almanac issued by the Central Weather Administration.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+      "source_type": "primary",
+      "publisher": "Taipei Grand Mosque",
+      "quote": "Iftar Safety Buffer: In accordance with the local practice of the Taipei Grand Mosque and the habits of the Muslim community in Taiwan, a 4-minute safety buffer (Ihtiyat) has been manually added to the Iftar time, which has been reviewed and approved by the Imam.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "offsets_min": {
+          "maghrib": 4
+        }
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+      "source_type": "primary",
+      "publisher": "Taipei Grand Mosque",
+      "quote": "附註：封齋時間參照伊斯蘭世界聯盟 （Muslim World League） 慣用的計算標準［Fajr 18.0 degrees］及中央氣象局编印之二0二六年天文日（台北時問表），",
+      "quote_language": "zh",
+      "quote_gloss_en": "Note: the fasting-start time follows the calculation standard customarily used by the Muslim World League [Fajr 18.0 degrees] and the 2026 astronomical almanac (Taipei table) printed by the Central Weather Bureau.",
+      "supports": {
+        "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The mosque's own page states Fajr 18.0 deg (MWL) and a 4-minute ihtiyat on iftar/Maghrib; Isha, Asr school and any high-latitude rule are not stated.",
+    "doubts": [
+      "The statement is in a Ramadan note; whether the daily (non-Ramadan) table uses the same rules is not stated.",
+      "Isha angle/interval and Asr school not stated.",
+      "Not evidence, only an observation for the owner: on 2026-10-27 the page's clock widgets showed Fajr 04:50, Asr 15:40, Maghrib 17:26, Isha 18:55; for Taipei (25.03N 121.54E) I compute Fajr 18 deg 04:41 (16 deg 04:50), Hanafi Asr 15:40, sunset 17:17, Isha 18 deg 18:34. So the daily widget does not match Fajr 18 deg; it may show congregation or stale times."
+    ],
+    "contested": false
+  }
+}

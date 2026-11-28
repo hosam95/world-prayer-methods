@@ -1,0 +1,976 @@
+{
+ "group_id": "GB.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "GB/edinburgh",
+  "GB/glasgow",
+  "GB/newcastle-upon-tyne",
+  "GB/leeds",
+  "GB/manchester",
+  "GB/liverpool",
+  "GB/sheffield",
+  "GB/nottingham"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "GB/edinburgh",
+    "applies": "city_specific",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Edinburgh Central Mosque",
+     "name_original": null,
+     "type": "official_timetable_publisher",
+     "scope": "city_list",
+     "regions": [],
+     "cities": [
+      "GB/edinburgh"
+     ],
+     "community": null,
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Abnormal summer period (May-August): one-third of the night method (opinion of the International Conference of Prayer Times); stated 'for this year'.",
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": "https://edmosque.org/abnormal-summer-times/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://edmosque.org/abnormal-summer-times/",
+      "source_type": "primary",
+      "publisher": "Edinburgh Central Mosque",
+      "quote": "The methodology used in the Mosque for this year is the opinion of the International Conference of Prayer Times in which the time of the prayer, when its sign disappears or becomes extreme, is estimated based on the length of one-third of the night in the same place.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "usage",
+      "source_url": "https://edmosque.org/abnormal-summer-times/",
+      "source_type": "primary",
+      "publisher": "Edinburgh Central Mosque",
+      "quote": "This lasts for three months, starting in May and ending in August.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Edinburgh Central Mosque publishes its own timetable and states a one-third-of-night rule for the abnormal summer period.",
+     "doubts": [
+      "Normal-period Fajr/Isha angles of the mosque not found.",
+      "The page says 'for this year' without a year; the rule may change.",
+      "Other Edinburgh mosques may follow other methods (the mosque itself says so)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "GB/glasgow",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/glasgow"
+     ],
+     "community": "Sunni (Deobandi, Hanafi)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: when 18 deg is not reached, Aqrabul-Ayyam (last day with 18 deg) or Nisful-Layl (half the night). Isha 15 deg at >=48 deg latitude, adjusted for haraj (no single national solution; options incl. lower of 15 deg and 1/7 night). When twilight does not set: Isha capped at 65 min after sunset of the longest day.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Asr Shafi'i (factor 1) and Hanafi (factor 2) both published."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "This applies to the scenario when the twilight does not set for ʿIshāʾ times. Ishāʾ times at each latitude should be restricted to 65 minutes after the local Astronomical sunset on the longest day of the year, accounting for the refraction of sunlight.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+      "quote_language": "en",
+      "quote_gloss_en": "One of four haraj options listed; no single national solution was agreed.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Glasgow  Glasgow",
+      "quote_language": "en",
+      "quote_gloss_en": "City listed among Wifaqul Ulama's downloadable salah timetables.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No single authority for Glasgow; Wifaqul Ulama (Deobandi) publishes a Glasgow timetable with 18/15 deg and explicit high-latitude rules, other communities use other tables.",
+     "doubts": [
+      "UK has no national authority; mosques follow different community timetables (London Unified/Hizbul Ulama observation tables a2, Moonsighting Committee a3, ICOUK a4, Wifaqul Ulama 18/15 deg). Which one each local mosque uses was not established.",
+      "Wifaqul Ulama lists several haraj options for late Isha and leaves the choice to local ulama.",
+      "Glasgow Central Mosque publishes its own timetable but its method was not found."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "GB/newcastle-upon-tyne",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/newcastle-upon-tyne"
+     ],
+     "community": "Sunni (Deobandi, Hanafi)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: when 18 deg is not reached, Aqrabul-Ayyam (last day with 18 deg) or Nisful-Layl (half the night). Isha 15 deg at >=48 deg latitude, adjusted for haraj (no single national solution; options incl. lower of 15 deg and 1/7 night). When twilight does not set: Isha capped at 65 min after sunset of the longest day.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Asr Shafi'i (factor 1) and Hanafi (factor 2) both published."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "This applies to the scenario when the twilight does not set for ʿIshāʾ times. Ishāʾ times at each latitude should be restricted to 65 minutes after the local Astronomical sunset on the longest day of the year, accounting for the refraction of sunlight.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+      "quote_language": "en",
+      "quote_gloss_en": "One of four haraj options listed; no single national solution was agreed.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Newcastle  Newcastle",
+      "quote_language": "en",
+      "quote_gloss_en": "City listed among Wifaqul Ulama's downloadable salah timetables.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No single authority for Newcastle; Wifaqul Ulama (Deobandi) publishes a Newcastle timetable with 18/15 deg and explicit high-latitude rules, other communities use other tables.",
+     "doubts": [
+      "UK has no national authority; mosques follow different community timetables (London Unified/Hizbul Ulama observation tables a2, Moonsighting Committee a3, ICOUK a4, Wifaqul Ulama 18/15 deg). Which one each local mosque uses was not established.",
+      "Wifaqul Ulama lists several haraj options for late Isha and leaves the choice to local ulama."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "GB/leeds",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/leeds"
+     ],
+     "community": "Sunni (Deobandi, Hanafi)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: when 18 deg is not reached, Aqrabul-Ayyam (last day with 18 deg) or Nisful-Layl (half the night). Isha 15 deg at >=48 deg latitude, adjusted for haraj (no single national solution; options incl. lower of 15 deg and 1/7 night). When twilight does not set: Isha capped at 65 min after sunset of the longest day.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Asr Shafi'i (factor 1) and Hanafi (factor 2) both published."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "This applies to the scenario when the twilight does not set for ʿIshāʾ times. Ishāʾ times at each latitude should be restricted to 65 minutes after the local Astronomical sunset on the longest day of the year, accounting for the refraction of sunlight.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+      "quote_language": "en",
+      "quote_gloss_en": "One of four haraj options listed; no single national solution was agreed.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Leeds  Leeds",
+      "quote_language": "en",
+      "quote_gloss_en": "City listed among Wifaqul Ulama's downloadable salah timetables.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No single authority for Leeds; Wifaqul Ulama (Deobandi) publishes a Leeds timetable with 18/15 deg and explicit high-latitude rules, other communities use other tables.",
+     "doubts": [
+      "UK has no national authority; mosques follow different community timetables (London Unified/Hizbul Ulama observation tables a2, Moonsighting Committee a3, ICOUK a4, Wifaqul Ulama 18/15 deg). Which one each local mosque uses was not established.",
+      "Wifaqul Ulama lists several haraj options for late Isha and leaves the choice to local ulama."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "GB/manchester",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/manchester"
+     ],
+     "community": "Sunni (Deobandi, Hanafi)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: when 18 deg is not reached, Aqrabul-Ayyam (last day with 18 deg) or Nisful-Layl (half the night). Isha 15 deg at >=48 deg latitude, adjusted for haraj (no single national solution; options incl. lower of 15 deg and 1/7 night). When twilight does not set: Isha capped at 65 min after sunset of the longest day.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Asr Shafi'i (factor 1) and Hanafi (factor 2) both published."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "This applies to the scenario when the twilight does not set for ʿIshāʾ times. Ishāʾ times at each latitude should be restricted to 65 minutes after the local Astronomical sunset on the longest day of the year, accounting for the refraction of sunlight.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+      "quote_language": "en",
+      "quote_gloss_en": "One of four haraj options listed; no single national solution was agreed.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Manchester-Didsbury  Manchester-Didsbury",
+      "quote_language": "en",
+      "quote_gloss_en": "City listed among Wifaqul Ulama's downloadable salah timetables.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No single authority for Manchester; Wifaqul Ulama (Deobandi) publishes a Manchester timetable with 18/15 deg and explicit high-latitude rules, other communities use other tables.",
+     "doubts": [
+      "UK has no national authority; mosques follow different community timetables (London Unified/Hizbul Ulama observation tables a2, Moonsighting Committee a3, ICOUK a4, Wifaqul Ulama 18/15 deg). Which one each local mosque uses was not established.",
+      "Wifaqul Ulama lists several haraj options for late Isha and leaves the choice to local ulama."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "GB/liverpool",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/liverpool"
+     ],
+     "community": "Sunni (Deobandi, Hanafi)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: when 18 deg is not reached, Aqrabul-Ayyam (last day with 18 deg) or Nisful-Layl (half the night). Isha 15 deg at >=48 deg latitude, adjusted for haraj (no single national solution; options incl. lower of 15 deg and 1/7 night). When twilight does not set: Isha capped at 65 min after sunset of the longest day.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Asr Shafi'i (factor 1) and Hanafi (factor 2) both published."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "This applies to the scenario when the twilight does not set for ʿIshāʾ times. Ishāʾ times at each latitude should be restricted to 65 minutes after the local Astronomical sunset on the longest day of the year, accounting for the refraction of sunlight.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+      "quote_language": "en",
+      "quote_gloss_en": "One of four haraj options listed; no single national solution was agreed.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Liverpool  Liverpool",
+      "quote_language": "en",
+      "quote_gloss_en": "City listed among Wifaqul Ulama's downloadable salah timetables.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No single authority for Liverpool; Wifaqul Ulama (Deobandi) publishes a Liverpool timetable with 18/15 deg and explicit high-latitude rules, other communities use other tables.",
+     "doubts": [
+      "UK has no national authority; mosques follow different community timetables (London Unified/Hizbul Ulama observation tables a2, Moonsighting Committee a3, ICOUK a4, Wifaqul Ulama 18/15 deg). Which one each local mosque uses was not established.",
+      "Wifaqul Ulama lists several haraj options for late Isha and leaves the choice to local ulama."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "GB/nottingham",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/nottingham"
+     ],
+     "community": "Sunni (Deobandi, Hanafi)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: when 18 deg is not reached, Aqrabul-Ayyam (last day with 18 deg) or Nisful-Layl (half the night). Isha 15 deg at >=48 deg latitude, adjusted for haraj (no single national solution; options incl. lower of 15 deg and 1/7 night). When twilight does not set: Isha capped at 65 min after sunset of the longest day.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Asr Shafi'i (factor 1) and Hanafi (factor 2) both published."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "This applies to the scenario when the twilight does not set for ʿIshāʾ times. Ishāʾ times at each latitude should be restricted to 65 minutes after the local Astronomical sunset on the longest day of the year, accounting for the refraction of sunlight.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+      "quote_language": "en",
+      "quote_gloss_en": "One of four haraj options listed; no single national solution was agreed.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Nottingham  Nottingham",
+      "quote_language": "en",
+      "quote_gloss_en": "City listed among Wifaqul Ulama's downloadable salah timetables.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No single authority for Nottingham; Wifaqul Ulama (Deobandi) publishes a Nottingham timetable with 18/15 deg and explicit high-latitude rules, other communities use other tables.",
+     "doubts": [
+      "UK has no national authority; mosques follow different community timetables (London Unified/Hizbul Ulama observation tables a2, Moonsighting Committee a3, ICOUK a4, Wifaqul Ulama 18/15 deg). Which one each local mosque uses was not established.",
+      "Wifaqul Ulama lists several haraj options for late Isha and leaves the choice to local ulama."
+     ],
+     "contested": true
+    }
+   },
+   {
+    "city_id": "GB/sheffield",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Wifaqul Ulama (Britain)",
+     "name_original": null,
+     "type": "religious_council",
+     "scope": "community",
+     "regions": [],
+     "cities": [
+      "GB/sheffield"
+     ],
+     "community": "Sunni (Deobandi, Hanafi)",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: when 18 deg is not reached, Aqrabul-Ayyam (last day with 18 deg) or Nisful-Layl (half the night). Isha 15 deg at >=48 deg latitude, adjusted for haraj (no single national solution; options incl. lower of 15 deg and 1/7 night). When twilight does not set: Isha capped at 65 min after sunset of the longest day.",
+      "offsets_min": {
+       "dhuhr": 4,
+       "maghrib": 5
+      },
+      "notes": "Asr Shafi'i (factor 1) and Hanafi (factor 2) both published."
+     },
+     "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "This applies to the scenario when the twilight does not set for ʿIshāʾ times. Ishāʾ times at each latitude should be restricted to 65 minutes after the local Astronomical sunset on the longest day of the year, accounting for the refraction of sunlight.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+      "quote_language": "en",
+      "quote_gloss_en": "One of four haraj options listed; no single national solution was agreed.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No single authority for Sheffield; only general UK community rules (Wifaqul Ulama) found.",
+     "doubts": [
+      "UK has no national authority; mosques follow different community timetables (London Unified/Hizbul Ulama observation tables a2, Moonsighting Committee a3, ICOUK a4, Wifaqul Ulama 18/15 deg). Which one each local mosque uses was not established.",
+      "Wifaqul Ulama lists several haraj options for late Isha and leaves the choice to local ulama.",
+      "Sheffield is not in Wifaqul Ulama's timetable list; its general UK rules are cited only as one community option."
+     ],
+     "contested": true
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

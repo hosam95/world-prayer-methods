@@ -1,0 +1,135 @@
+{
+ "city_id": "NO/trondheim",
+ "city": "Trondheim",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "NO/trondheim",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+    "source_type": "primary",
+    "publisher": "Islamsk Råd Norge",
+    "quote": "Dette vil resultere i at det etableres en felles base med bønnetider for alle byer og lokasjoner i Norge.",
+    "quote_language": "no",
+    "quote_gloss_en": "This will result in a common database of prayer times for all cities and locations in Norway.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+    "source_type": "primary",
+    "publisher": "Islamsk Råd Norge",
+    "quote": "Moskeene i nord-områdene prøver å samarbeide om å lage bønnetider, basert på nærmeste «normalt sted» og «normal dato».",
+    "quote_language": "no",
+    "quote_gloss_en": "(2000s) The mosques in the northern areas try to cooperate on making prayer times, based on the nearest 'normal place' and 'normal date'.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://apps.apple.com/il/app/aziza-prayer-times/id6458982872",
+    "source_type": "secondary",
+    "publisher": "Aziza Bonnetider (App Store listing)",
+    "quote": "In Norway, times follow the guidelines of the Islamic Council of Norway (IRN); anywhere else in the world, they are calculated for your location.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No regional authority or separate Trondheim timetable was found; IRN's common prayer-time base (bonnetid.no) covers all Norwegian cities, so the national body a1 applies. Trondheim (63.4 N) has no astronomical night around midsummer, and IRN's current rule for that period is not published in server-rendered text.",
+   "doubts": [
+    "IRN's current high-latitude rule for Fajr/Isha when twilight persists (May-July at 63.4 N) is not stated in fetchable text; the IRN history mentions 1/7 of the night (late 1990s) and nearest 'normal place/date' for northern mosques (2000s).",
+    "A search found no own timetable for Det Muslimske Samfunnet i Trondheim; only calculator sites (gtaf.org, dawateislami, ilmkidunya) whose summer Fajr times disagree by hours.",
+    "Own solar check (NOT evidence): at 63.4 N the sun stays above about -3 deg at the June solstice, so no angle-based Fajr/Isha exists for weeks."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Council Norway (joint prayer-time project, bonnetid.no)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "IRN's project page says late-1990s Norwegian tables split the night into 7 parts, and in the 2000s northern mosques used the nearest 'normal place' and 'normal date'; the current bonnetid.no rule (based on local observations) is not stated in server-rendered text."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 63.4 >= 48.5 and the authority states no high-latitude rule"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+    "domain": "irn.no",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+    "domain": "irn.no",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://apps.apple.com/il/app/aziza-prayer-times/id6458982872",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 63.4 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen: contested (authorities: bonnetid.no and info.bonnetid.no are JavaScript apps; no server-rendered method text found.; authorities: IRN's 'Bønnetidsmetoden' page (irn.no/bonnetids-tabel/) shows no method text in its HTML.; authorities: A 2022 IRN agreement PDF (scratch copy, URL not recovered) names ICC and Rabita as partners; Diyanet and Ahmadiyya mosques may publish their own tables.)"
+  ]
+ }
+}

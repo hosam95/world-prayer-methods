@@ -1,0 +1,66 @@
+{
+ "group_id": "GL.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "GL/nuuk"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "GL/nuuk",
+    "applies": "unknown",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": null,
+      "about": "usage",
+      "source_url": "https://religioningreenland.com/2024/09/24/islam-in-greenland/",
+      "source_type": "secondary",
+      "publisher": "Religion in Greenland (blog)",
+      "quote": "Greenland has never had a significant Muslim presence.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": null,
+      "about": "usage",
+      "source_url": "https://religioningreenland.com/2024/09/24/islam-in-greenland/",
+      "source_type": "secondary",
+      "publisher": "Religion in Greenland (blog)",
+      "quote": "Islam is as capable of adapting to different environments as any other mainstream religion, and there is no reason to believe that it could not cope with conditions in Greenland were a mosque to be erected there.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Greenland has no mosque and no Muslim authority, so no local method exists; Nuuk (64.2 N) needs a high-latitude rule from an outside authority (Denmark is the natural candidate, an owner decision).",
+     "doubts": [
+      "No authority, mosque or timetable for Nuuk was found; the blog implies there is no mosque.",
+      "At 64.2 N the sun sets every day but 18/17 deg twilight is not reached for months in summer, so the high-latitude rule decides Fajr/Isha; no source states which rule Muslims in Nuuk use.",
+      "The blog cites (as secondary) Scandinavian guidance offering three options for fasting under the midnight sun (12-hour split, Mecca/Medina times, nearest place with sunrise/sunset); this is not a Greenland authority."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

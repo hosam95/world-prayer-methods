@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Major City Coverage</title>
+<style>
+:root{--bg:#fff;--fg:#1f2430;--mut:#6b7280;--line:#e5e7eb;--card:#f6f7f9;--have:#0f9d6b;--miss:#c9ced6;--acc:#2563eb}
+@media (prefers-color-scheme:dark){:root{--bg:#14171d;--fg:#e6e8ee;--mut:#9aa3b2;--line:#2a2f3a;--card:#1c2029;--have:#34d399;--miss:#4a5160;--acc:#60a5fa}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:20px;margin:0 0 4px}p.s{color:var(--mut);margin:0 0 16px}
+.kpis{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+.k{background:var(--card);border-radius:10px;padding:10px 14px;min-width:140px}.k b{display:block;font-size:22px}.k span{color:var(--mut);font-size:12px}
+.bar{height:10px;background:var(--miss);border-radius:5px;overflow:hidden;margin-bottom:16px}.bar i{display:block;height:100%;background:var(--have)}
+.ctl{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px;align-items:center}
+.ctl button,.ctl input{background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:8px;padding:6px 10px;font:inherit;cursor:pointer}
+.ctl button.on{border-color:var(--acc);color:var(--acc)}
+canvas{width:100%;height:auto;background:var(--card);border-radius:10px;display:block}
+.leg{display:flex;gap:14px;color:var(--mut);font-size:12px;margin:8px 0 18px;flex-wrap:wrap}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+h2{font-size:15px;margin:22px 0 8px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}th{color:var(--mut);font-weight:600;font-size:12px;position:sticky;top:0;background:var(--bg)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.mini{width:90px;height:8px;background:var(--miss);border-radius:4px;overflow:hidden;display:inline-block;vertical-align:middle}.mini i{display:block;height:100%;background:var(--have)}
+.scroll{max-height:460px;overflow:auto;border:1px solid var(--line);border-radius:10px}
+#tip{position:fixed;pointer-events:none;background:var(--fg);color:var(--bg);padding:5px 8px;border-radius:6px;font-size:12px;display:none}
+</style></head><body><main>
+<h1>Major city coverage</h1>
+<p class="s">Cities with accuracy-test reference samples vs the major-city list (UN WUP 2025 agglomeration ≥ 500k, capitals, Muslim-majority top 10, extremes). Hover dots for details.</p>
+<div class="kpis" id="kpis"></div>
+<div class="bar"><i id="barfill"></i></div>
+<div class="ctl"><span style="color:var(--mut)">Rule:</span><span id="rulebtns" class="ctl" style="margin:0"></span>
+<input id="q" placeholder="Search city or country"><button id="onlymiss">Only missing</button></div>
+<canvas id="map" width="1160" height="560"></canvas>
+<div class="leg"><span><i style="background:var(--have)"></i>sampled</span><span><i style="background:var(--miss)"></i>not yet sampled</span><span>dot area grows with population; dashed lines are the tropics and polar circles</span></div>
+<h2>By country</h2>
+<div class="scroll"><table id="ct"><thead><tr><th>Country</th><th class="n">Cities</th><th class="n">Sampled</th><th>Coverage</th></tr></thead><tbody></tbody></table></div>
+<h2>Sampled cities</h2>
+<div class="scroll"><table id="st"><thead><tr><th>City</th><th>Country</th><th class="n">Lat</th><th>Datasets</th></tr></thead><tbody></tbody></table></div>
+<h2>Largest cities still missing</h2>
+<div class="scroll"><table id="mt"><thead><tr><th>City</th><th>Country</th><th class="n">Pop (k)</th><th>Rules</th></tr></thead><tbody></tbody></table></div>
+<div id="tip"></div>
+</main>
+<script>
+const D=__DATA__; // city,country,lat,lon,pop,rules,sampled,sets,tz
+const RULES={"all":"All","A":"≥500k","B":"Capital","C":"Holy","D":"Muslim top 10","E":"Lat extreme","F":"Odd time zone","G":"Already sampled"};
+let rule="all",onlyMiss=false,q="";
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const cv=document.getElementById("map"),cx=cv.getContext("2d"),W=cv.width,H=cv.height;
+const X=lon=>(lon+180)/360*W,Y=lat=>(90-lat)/180*H;
+const pass=d=>(rule==="all"||d[5].split(";").some(r=>r[0]===rule))&&(!onlyMiss||!d[6])&&(!q||(d[0]+" "+d[1]).toLowerCase().includes(q));
+function rad(p){return 2+Math.sqrt(Math.max(p,200))/22}
+function draw(){
+ cx.clearRect(0,0,W,H);cx.strokeStyle=css("--line");cx.lineWidth=1;cx.fillStyle=css("--mut");cx.font="11px system-ui";
+ for(let lon=-180;lon<=180;lon+=30){cx.beginPath();cx.moveTo(X(lon),0);cx.lineTo(X(lon),H);cx.stroke();}
+ for(let lat=-60;lat<=80;lat+=20){cx.beginPath();cx.moveTo(0,Y(lat));cx.lineTo(W,Y(lat));cx.stroke();cx.fillText(lat+"°",4,Y(lat)-3);}
+ cx.setLineDash([4,4]);for(const l of [66.5,-66.5,23.4,-23.4]){cx.beginPath();cx.moveTo(0,Y(l));cx.lineTo(W,Y(l));cx.stroke();}cx.setLineDash([]);
+ const vis=D.filter(pass).sort((a,b)=>a[6]-b[6]);
+ for(const d of vis){cx.beginPath();cx.arc(X(d[3]),Y(d[2]),rad(d[4]),0,7);cx.globalAlpha=d[6]?1:.65;cx.fillStyle=d[6]?css("--have"):css("--miss");cx.fill();
+  if(d[6]){cx.lineWidth=1.5;cx.strokeStyle=css("--bg");cx.stroke();}}
+ cx.globalAlpha=1;
+}
+function kpis(){
+ const v=D.filter(pass),s=v.filter(d=>d[6]).length,c=new Set(D.map(d=>d[1])),cs=new Set(D.filter(d=>d[6]).map(d=>d[1]));
+ document.getElementById("kpis").innerHTML=[[v.length,"cities in view"],[s,"sampled"],[v.length-s,"missing"],((100*s/Math.max(v.length,1)).toFixed(1)+"%","coverage"),[cs.size+" / "+c.size,"countries touched"]].map(a=>`<div class="k"><b>${a[0]}</b><span>${a[1]}</span></div>`).join("");
+ document.getElementById("barfill").style.width=(100*s/Math.max(v.length,1))+"%";
+}
+function tables(){
+ const v=D.filter(pass),by={};for(const d of v){(by[d[1]]??={n:0,s:0});by[d[1]].n++;by[d[1]].s+=d[6];}
+ const cr=Object.entries(by).sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0]));
+ document.querySelector("#ct tbody").innerHTML=cr.map(([k,o])=>`<tr><td>${k}</td><td class="n">${o.n}</td><td class="n">${o.s}</td><td><span class="mini"><i style="width:${100*o.s/o.n}%"></i></span> ${Math.round(100*o.s/o.n)}%</td></tr>`).join("");
+ document.querySelector("#st tbody").innerHTML=v.filter(d=>d[6]).sort((a,b)=>b[2]-a[2]).map(d=>`<tr><td>${d[0]}</td><td>${d[1]}</td><td class="n">${d[2].toFixed(1)}</td><td>${d[7].replace(/;/g,", ")}</td></tr>`).join("");
+ document.querySelector("#mt tbody").innerHTML=v.filter(d=>!d[6]).sort((a,b)=>b[4]-a[4]).slice(0,60).map(d=>`<tr><td>${d[0]}</td><td>${d[1]}</td><td class="n">${Math.round(d[4]).toLocaleString()}</td><td>${d[5].split(";").map(r=>r.slice(2)).join(", ")}</td></tr>`).join("");
+}
+function render(){draw();kpis();tables();}
+const rb=document.getElementById("rulebtns");
+for(const [k,l] of Object.entries(RULES)){const b=document.createElement("button");b.textContent=l+(k==="all"?"":" ("+D.filter(d=>d[5].split(";").some(r=>r[0]===k)).length+")");if(k==="all")b.className="on";b.onclick=()=>{rule=k;[...rb.children].forEach(x=>x.className="");b.className="on";render();};rb.appendChild(b);}
+document.getElementById("onlymiss").onclick=e=>{onlyMiss=!onlyMiss;e.target.className=onlyMiss?"on":"";render();};
+document.getElementById("q").oninput=e=>{q=e.target.value.toLowerCase();render();};
+const tip=document.getElementById("tip");
+cv.onmousemove=e=>{const r=cv.getBoundingClientRect(),mx=(e.clientX-r.left)*W/r.width,my=(e.clientY-r.top)*H/r.height;let best=null,bd=1e9;
+ for(const d of D.filter(pass)){const dx=X(d[3])-mx,dy=Y(d[2])-my,dd=dx*dx+dy*dy;if(dd<bd){bd=dd;best=d;}}
+ if(best&&bd<(rad(best[4])+4)**2){tip.style.display="block";tip.style.left=e.clientX+12+"px";tip.style.top=e.clientY+12+"px";tip.textContent=best[0]+", "+best[1]+" · "+Math.round(best[4]).toLocaleString()+"k · "+(best[6]?"sampled ("+best[7]+")":"not sampled")+" · "+best[8];}else tip.style.display="none";};
+cv.onmouseleave=()=>tip.style.display="none";
+render();
+</script></body></html>

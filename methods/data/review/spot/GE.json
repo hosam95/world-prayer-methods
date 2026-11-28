@@ -1,0 +1,37 @@
+{
+ "iso2": "GE",
+ "reviewed_by": "claude-subagent",
+ "batch": "s19",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Two community bodies (Administration of Muslims of All Georgia; Caucasus Muslim Board, Tbilisi office) from a 2011 EurasiaNet article; neither is shown to be national, so 'no national authority' follows. Date of source is old."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 4,
+   "note": "4 country claims, all from one EurasiaNet quote pair; each quote is repeated as both authority_scope and usage, so the 'usage' claims say nothing about prayer-time usage. City claims from georgia.travel (Jumah mosque, Shia and Sunni together) are about the mosque, not timings."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows the rule: community scope only, no parameters."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Tbilisi: community_split / sectarian_split flag is justified (Shia and Sunni share the Juma mosque)."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "GE",
+   "description": "The a1/a2 'usage' claims reuse the authority_scope quotes; they do not show that anyone uses a timetable."
+  }
+ ],
+ "owner_points": [
+  "Georgia: two rival bodies, a Sunni/Shia difference (Maghrib and Isha) and a 2011 source. The owner decides which community's times are used, if any, and a fallback method."
+ ]
+}

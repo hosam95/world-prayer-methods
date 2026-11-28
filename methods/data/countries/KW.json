@@ -1,0 +1,285 @@
+{
+ "iso2": "KW",
+ "country": "Kuwait",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 209,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "KW",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Awqaf and Islamic Affairs of Kuwait",
+      "name_original": "وزارة الأوقاف والشؤون الإسلامية",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://timesprayer.com/prayer-times-in-kuwait-m19j0t1.html",
+      "source_type": "secondary",
+      "publisher": "timesprayer.com",
+      "quote": "الكويت :الطريقة الرسمية الصادرة عن وزارة الأوقاف والشؤون الإسلامية في دولة الكويت.",
+      "quote_language": "ar",
+      "quote_gloss_en": "Kuwait: the official method issued by the Ministry of Awqaf and Islamic Affairs in the State of Kuwait.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.prayertime.online/kuwait/kuwait-city/",
+      "source_type": "secondary",
+      "publisher": "prayertime.online",
+      "quote": "Kuwait's Ministry of Awqaf and Islamic Affairs publishes the official timetable that mosques follow; the times here can differ from it by a few minutes.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "KW",
+      "source_url": "https://timesprayer.com/prayer-times-in-kuwait-m19j0t1.html",
+      "quote": "تم حساب هذه المواقيت وفق طريقة الكويت.",
+      "quote_language": "ar",
+      "why": "The official method used for Kuwait is labeled 'Kuwait' (the same Fajr 18 / Isha 17.5 parameters AlAdhan uses), while the ITL hint tentatively attributes 'University of Islamic Sciences, Karachi (Shafi'i)' to Kuwait, so the hint may be wrong."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Two independent secondary timetable sites name the Ministry of Awqaf and Islamic Affairs as the issuer of the official Kuwait timetable/method, and the ministry's official site and official social account exist, but the ministry's own site is JavaScript-rendered so no verbatim primary quote could be extracted.",
+     "doubts": [
+      "awqaf.gov.kw returned no extractable text, so no primary-source quote or a specific official timetable page URL could be verified",
+      "The ministry's name appears in sources both as وزارة الأوقاف والشؤون الإسلامية and as وزارة الشئون الإسلامية (spelling variants) on its official social account",
+      "The exact official timetable URL on awqaf.gov.kw is unknown"
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 17.5,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Values only from a secondary app page attributing them to the Ministry of Awqaf; no ministry publication found (awqaf.gov.kw is script-rendered, islam.gov.kw did not resolve)."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.fiveprayer.app/prayer-times/kuwait-city",
+       "source_type": "secondary",
+       "publisher": "FivePrayer app",
+       "quote": "Kuwait uses a calculation method published by the Ministry of Awqaf and Islamic Affairs, setting Fajr at 18 degrees and Isha at 17.5 degrees below the horizon.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17.5
+       },
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only a secondary app page states 18/17.5 for the Ministry of Awqaf; a second unofficial calculator site (khaleejcalculators.com) gives the same values but blocked plain HTTP.",
+      "doubts": [
+       "No primary ministry document found for the angles.",
+       "Asr school, Maghrib rule and minute offsets (tamkin) not found.",
+       "The ITL hint (Karachi 18/18) and some app sites (MWL 18/17) differ from 18/17.5; not verified, so not listed as contested."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "KW",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Awqaf and Islamic Affairs of Kuwait",
+    "name_original": "وزارة الأوقاف والشؤون الإسلامية",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17.5,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Values only from a secondary app page attributing them to the Ministry of Awqaf; no ministry publication found (awqaf.gov.kw is script-rendered, islam.gov.kw did not resolve)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://timesprayer.com/prayer-times-in-kuwait-m19j0t1.html",
+    "source_type": "secondary",
+    "publisher": "timesprayer.com",
+    "quote": "الكويت :الطريقة الرسمية الصادرة عن وزارة الأوقاف والشؤون الإسلامية في دولة الكويت.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Kuwait: the official method issued by the Ministry of Awqaf and Islamic Affairs in the State of Kuwait.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.prayertime.online/kuwait/kuwait-city/",
+    "source_type": "secondary",
+    "publisher": "prayertime.online",
+    "quote": "Kuwait's Ministry of Awqaf and Islamic Affairs publishes the official timetable that mosques follow; the times here can differ from it by a few minutes.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/kuwait-city",
+    "source_type": "secondary",
+    "publisher": "FivePrayer app",
+    "quote": "Kuwait uses a calculation method published by the Ministry of Awqaf and Islamic Affairs, setting Fajr at 18 degrees and Isha at 17.5 degrees below the horizon.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17.5
+    },
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "KW",
+    "source_url": "https://timesprayer.com/prayer-times-in-kuwait-m19j0t1.html",
+    "quote": "تم حساب هذه المواقيت وفق طريقة الكويت.",
+    "quote_language": "ar",
+    "why": "The official method used for Kuwait is labeled 'Kuwait' (the same Fajr 18 / Isha 17.5 parameters AlAdhan uses), while the ITL hint tentatively attributes 'University of Islamic Sciences, Karachi (Shafi'i)' to Kuwait, so the hint may be wrong."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Two independent secondary timetable sites name the Ministry of Awqaf and Islamic Affairs as the issuer of the official Kuwait timetable/method, and the ministry's official site and official social account exist, but the ministry's own site is JavaScript-rendered so no verbatim primary quote could be extracted. | a1: Only a secondary app page states 18/17.5 for the Ministry of Awqaf; a second unofficial calculator site (khaleejcalculators.com) gives the same values but blocked plain HTTP.",
+   "doubts": [
+    "awqaf.gov.kw returned no extractable text, so no primary-source quote or a specific official timetable page URL could be verified",
+    "The ministry's name appears in sources both as وزارة الأوقاف والشؤون الإسلامية and as وزارة الشئون الإسلامية (spelling variants) on its official social account",
+    "The exact official timetable URL on awqaf.gov.kw is unknown",
+    "No primary ministry document found for the angles.",
+    "Asr school, Maghrib rule and minute offsets (tamkin) not found.",
+    "The ITL hint (Karachi 18/18) and some app sites (MWL 18/17) differ from 18/17.5; not verified, so not listed as contested."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://timesprayer.com/prayer-times-in-kuwait-m19j0t1.html",
+    "domain": "timesprayer.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.prayertime.online/kuwait/kuwait-city/",
+    "domain": "prayertime.online",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/kuwait-city",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

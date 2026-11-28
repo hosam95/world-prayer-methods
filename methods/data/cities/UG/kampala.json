@@ -1,0 +1,129 @@
+{
+ "city_id": "UG/kampala",
+ "city": "Kampala",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "UG/kampala",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://umsc.or.ug",
+    "source_type": "primary",
+    "publisher": "Uganda Muslim Supreme Council",
+    "quote": "Plot No. 23-25 Old Kampala Road, P.O.Box 1146, Kampala-Uganda",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://umsc.or.ug",
+    "source_type": "primary",
+    "publisher": "Uganda Muslim Supreme Council",
+    "quote": "WELCOME TO UGANDA MUSLIM SUPREME COUNCIL",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Kampala is the seat of the UMSC (Old Kampala) and no separate city or regional authority or method was found, so the national authority applies; Kampala is on the equator with no latitude or time-zone issue.",
+   "doubts": [
+    "UMSC publishes no calculation method or timetable online (as found at country level); the parameters remain unknown.",
+    "A historic Kibuli vs. UMSC factional split exists in Ugandan Islam; no evidence found that it leads to different prayer-time methods.",
+    "Aggregators list different methods for Kampala (MWL, Karachi, Umm al-Qura); these are secondary defaults, not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://religionunplugged.com/news/2024/1/8/ugandas-high-court-order-deepens-divisions-among-muslims",
+   "source_type": "secondary",
+   "publisher": "Religion Unplugged",
+   "quote": "Before then, the Muslim fraternity had two main factions — each headed by its own mufti — with each one headquartered on a hill in Kampala with Mubaje’s UMSC based at Old Kampala and Supreme Mufti Muhammad Galabuzi’s group at Kibuli.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "a1",
+  "authority_name": "Uganda Muslim Supreme Council (UMSC)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://umsc.or.ug",
+    "domain": "umsc.or.ug",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://umsc.or.ug",
+    "domain": "umsc.or.ug",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://religionunplugged.com/news/2024/1/8/ugandas-high-court-order-deepens-divisions-among-muslims",
+    "domain": "religionunplugged.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

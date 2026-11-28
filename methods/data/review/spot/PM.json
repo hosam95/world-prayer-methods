@@ -1,0 +1,37 @@
+{
+ "iso2": "PM",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "No authority listed. Country answer cites a HelloAsso form of an 'Association Musulmans Sunnite Saint Pierre' (mosque renovation project)."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 0,
+   "note": "No claims on file."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4, no authority found: follows from the rules (no national authority means T4); evidence on file is consistent with it."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "City answer says 'no mosque, Islamic association or timetable found; the territory appears to have no organised Muslim community', which contradicts the country answer that found an association and a mosque renovation project."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "PM/saint-pierre",
+   "description": "City reasoning contradicts the country reasoning about a Muslim association and mosque project; neither is backed by a claim."
+  }
+ ],
+ "owner_points": [
+  "Do French overseas territories (MQ, PF, PM, RE, NC) inherit a French national method, or stay T4 until local evidence appears? Lat 46.8 N is below the 48.5 flag threshold, so no high-latitude flag arises."
+ ]
+}

@@ -1,0 +1,186 @@
+{
+ "city_id": "IN/srinagar",
+ "city": "Srinagar",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IN/srinagar",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Anjuman Auqaf Jama Masjid Srinagar (with the Mirwaiz Foundation)",
+   "name_original": null,
+   "type": "official_timetable_publisher",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "IN/srinagar"
+   ],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Publishes a yearly printed calendar with daily prayer (Meeqat-us-Salaat), fasting and Zawal timings (editions reported for 2021, 2022-23, 2025). No online copy and no stated parameters found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "city_timetable",
+   "disputed_territory"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://kashmirlife.net/anjumam-auqaf-jamia-masjid-releases-annual-calendar-285231/",
+    "source_type": "secondary",
+    "publisher": "Kashmir Life (news)",
+    "quote": "The Anjuman in a statement said the calendar for the year 2022-23, includes Meeqat-us-Salaat, Wa Saum timings.",
+    "quote_language": "en",
+    "quote_gloss_en": "The yearly calendar of Anjuman Auqaf Jama Masjid Srinagar includes daily prayer and fasting timings.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://knskashmir.com/mirwaiz-foundation-launches-annual-hijri-calendar-for-1446-1447-ah-(2025-ce)-191684",
+    "source_type": "secondary",
+    "publisher": "KNS Kashmir (news agency)",
+    "quote": "The comprehensive calender includes Islamic months, daily prayer, and Zawal timings, making it an essential community resource.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Srinagar's main mosque body (Anjuman Auqaf Jama Masjid / Mirwaiz Foundation) publishes its own yearly prayer-time calendar, still reported for 2025; its method is unknown, so it may or may not match a1/a2. Time zone is IST like the rest of India.",
+   "doubts": [
+    "The calendar's Fajr/Isha angles, Asr school and offsets are unknown; no online copy found.",
+    "Jammu and Kashmir is disputed (India/Pakistan); Kashmir also has large Ahl-e-Hadith and Shia communities whose timetables were not found.",
+    "No J&K Waqf Board or Grand Mufti prayer timetable found; the Grand Mufti was only seen announcing moon sighting."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+   "source_type": "primary",
+   "publisher": "Dawat-e-Islami",
+   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:35Z",
+  "authority_id": "c1",
+  "authority_name": "Anjuman Auqaf Jama Masjid Srinagar (with the Mirwaiz Foundation)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Publishes a yearly printed calendar with daily prayer (Meeqat-us-Salaat), fasting and Zawal timings (editions reported for 2021, 2022-23, 2025). No online copy and no stated parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen edge case: disputed_territory"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://kashmirlife.net/anjumam-auqaf-jamia-masjid-releases-annual-calendar-285231/",
+    "domain": "kashmirlife.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://knskashmir.com/mirwaiz-foundation-launches-annual-hijri-calendar-for-1446-1447-ah-(2025-ce)-191684",
+    "domain": "knskashmir.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen edge case: disputed_territory",
+   "Qwen: contested (authorities: Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.; authorities: Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shi)"
+  ]
+ }
+}

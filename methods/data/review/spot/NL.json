@@ -1,0 +1,50 @@
+{
+ "iso2": "NL",
+ "reviewed_by": "claude-subagent",
+ "batch": "s15",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Both bodies are community organisations (Turkish ISN/Diyanet, IGMG); no national authority exists, which the files say. Entry a1 is named after the Dutch foundation but its timetable is the Diyanet (Turkey) site page, conflating two entities. Moroccan-community mosques (UMMON/Mawaqit) are only an observation."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 4,
+   "note": "Hurriyet quote (one-third-of-night rule, Diyanet common Europe calendar) comes from a DITIB (Germany) briefing and is used as the Netherlands high_latitude_rule; Qwen admits the Dutch application is inferred. diyanet.nl 'claim' is menu text; IGMG claims are a city dropdown entry 'Amsterdam (NL)', entered twice. They pass the substring check but show only that pages exist."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no national authority; no Fajr/Isha parameters). The T1 fit for Diyanet Amsterdam (7 rows: Fajr 17.9, Isha 15.8, sunrise -7, Dhuhr +5, Maghrib +5) is evidence for the owner, not a tier."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 4,
+   "note": "Amsterdam, Rotterdam, The Hague, Utrecht: all community_split with a1, same high_latitude/diaspora edge cases; coordinates fit; each has its own Diyanet page claim."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "NL/a1",
+   "description": "high_latitude_rule 'Isha and Imsak not later than one third of the shar'i night' is sourced to a news article about the DITIB Germany meeting; its use for the Dutch Diyanet timetable is inferred."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "NL/a1,a2",
+   "description": "diyanet.nl and igmg.org 'timetable' quotes are navigation/dropdown text and show neither method nor timetable."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "NL/a1",
+   "description": "Authority name mixes 'Islamic Foundation Netherlands' with the Turkish Diyanet's own site."
+  }
+ ],
+ "owner_points": [
+  "Is the Diyanet-fitted timetable (Fajr about 18, Isha about 15.8 at Amsterdam) acceptable for Turkish-community mosques while Moroccan-community mosques differ by about 12 min on Fajr?",
+  "Which Dutch community wins when a city has two timetables (community_split)?"
+ ]
+}

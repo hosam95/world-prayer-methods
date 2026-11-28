@@ -1,0 +1,85 @@
+{
+ "city_id": "HK/sha-tin",
+ "city": "Sha Tin",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "HK.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "HK/sha-tin",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Hong_Kong",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "co-ordinates religious affairs and manages mosques and Muslim cemeteries in Hong Kong",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Hong Kong is one small territory with a single time zone, and the Incorporated Trustees (a1) co-ordinate religious affairs and manage its mosques, so the territory-wide authority applies.",
+   "doubts": [
+    "a1 publishes no calculation method (only a daily widget); aggregators variously claim Karachi or MWL for Hong Kong, which is not evidence.",
+    "The constituent Dawoodi Bohra community may keep its own times."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": "a1",
+  "authority_name": "Incorporated Trustees of the Islamic Community Fund of Hong Kong",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No methodology statement found. The home page shows only a daily widget of times."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Hong_Kong",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

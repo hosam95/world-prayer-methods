@@ -1,0 +1,44 @@
+{
+  "city_id": "GB/london",
+  "applies": "city_specific",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": ["city_timetable", "high_latitude"],
+  "claims": [
+    {"authority_id": "a1", "about": "authority_scope",
+     "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained", "source_type": "primary", "publisher": "East London Mosque",
+     "quote": "Several Mosques and Islamic centres in London agreed to a common timetable for the start times for each prayer, known as the London Unified Prayer Timetable.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-11-23"},
+    {"authority_id": "a1", "about": "parameters",
+     "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained", "source_type": "primary", "publisher": "East London Mosque",
+     "quote": "The daybreak time is based on the work of Hizbul Ulama . The sunrise time is taken from His Majesty's Nautical Almanac Office (HMNAO) , with 3 minutes taken off for safety to allow coverage of the whole M25 region.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {"offsets_min": {"sunrise": -3}}, "retrieved_at": "2026-11-23"},
+    {"authority_id": "a1", "about": "parameters",
+     "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained", "source_type": "primary", "publisher": "East London Mosque",
+     "quote": "The time is taken from HMNAO, with 5 minutes added to ensure the sun has cleared its zenith.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {"offsets_min": {"dhuhr": 5}}, "retrieved_at": "2026-11-23"},
+    {"authority_id": "a1", "about": "parameters",
+     "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained", "source_type": "primary", "publisher": "East London Mosque",
+     "quote": "The sunset time is taken from HMNAO, with 3 minutes added for safety to allow coverage of the whole M25 region.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {"offsets_min": {"maghrib": 3}}, "retrieved_at": "2026-11-23"},
+    {"authority_id": "a1", "about": "usage",
+     "source_url": "https://www.londonprayertimes.com/", "source_type": "secondary", "publisher": "londonprayertimes.com",
+     "quote": "The London Unified Prayer Times are used at a number of mosques in the capital, including East London Mosque, London Central Mosque and Croydon ICT.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-11-23"},
+    {"authority_id": "a1", "about": "parameters",
+     "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained", "source_type": "primary", "publisher": "East London Mosque",
+     "quote": "Determining the first light of day for Fajr (and the beginning of darkness for ‘Ishā) is not easy, especially during long summer days in northern latitudes. Scholars have approached this problem in various ways, which is why there are differences between timetables.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-11-23"}
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "London (M25 area) has its own agreed timetable, the London Unified Prayer Timetable (a1), with HMNAO-based sunrise -3, Zuhr +5 and sunset +3 and Hizbul Ulama observation tables for daybreak and Isha; this differs from the rest of the UK, where each community follows its own table.",
+    "doubts": [
+      "The page does not state a separate summer (persistent twilight) rule; Fajr/Isha come from the Hizbul Ulama tables all year, which are not formula-based, so a calculator can only approximate them.",
+      "Not every London mosque uses the unified timetable (the page itself tells people to follow their local mosque if it differs)."
+    ],
+    "contested": false
+  }
+}

@@ -1,0 +1,113 @@
+{
+ "city_id": "PK/faisalabad",
+ "city": "Faisalabad",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "PK.g03",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PK/faisalabad",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://islamicprayerstimes.com/world/pakistan",
+    "source_type": "secondary",
+    "publisher": "islamicprayerstimes.com",
+    "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://islamicprayerstimes.com/world/pakistan",
+    "source_type": "secondary",
+    "publisher": "islamicprayerstimes.com",
+    "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No regional or city authority with different parameters found; the city follows the national Karachi-method convention (18/18, Hanafi Asr).",
+   "doubts": [
+    "No primary MoRA methodology or timetable found; parameters rest on secondary sources.",
+    "Shia (Fiqh Jafaria) communities in Pakistan may follow their own times (e.g. Maghrib later than sunset); no primary Pakistani Shia timetable was found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Religious Affairs and Interfaith Harmony (MoRA)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 18,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "hanafi",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "All values rest on secondary sources; the Ministry (mra.gov.pk) was unreachable and no primary methodology page or official timetable URL was found. A Lahore site reports a standard 1-minute Ehtiyat added before the Maghrib Azan, but it is not ministry-sourced and is not asserted here. No high-latitude rule or Ramadan Isha change documented for this authority."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islamicprayerstimes.com/world/pakistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/pakistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The 'no national timetable' claim rests on a single secondary source (ezanim.app); I could not find a primary statement from MoRA, but its website shows no prayer-timetable page (only moon-sighting and Hajj news).; authorities: No official prayer-timetable page of the University of Islamic Sciences, Karachi itself was found; its role is evidenced as the source of the convention, not a)"
+  ]
+ }
+}

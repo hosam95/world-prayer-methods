@@ -1,0 +1,60 @@
+{
+ "city_id": "IL/jerusalem",
+ "applies": "city_specific",
+ "authority_id": null,
+ "new_authority": {
+  "id": "c1",
+  "name": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (custodian of the Islamic Waqf in Jerusalem)",
+  "name_original": "وزارة الأوقاف والشؤون والمقدسات الإسلامية",
+  "type": "ministry",
+  "scope": "city_list",
+  "regions": [],
+  "cities": [
+   "IL/jerusalem"
+  ],
+  "community": null,
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "The ministry's official prayer-time page offers Jerusalem as one of its cities, next to the Jordanian governorates. Parameters as researched for JO a1 (not verified for Jerusalem; the page states no method)."
+  },
+  "official_timetable_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime"
+ },
+ "differs_from_country": true,
+ "edge_cases": [
+  "disputed_territory",
+  "regional_authority"
+ ],
+ "claims": [
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan",
+   "quote": "القدس",
+   "quote_language": "ar",
+   "quote_gloss_en": "Jerusalem (an option in the city selector of the ministry's official prayer-times page, listed after the Jordanian cities)",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Israel has no documented prayer-time authority; Jordan's Awqaf ministry, which administers the Islamic Waqf of al-Aqsa, lists Jerusalem in its official prayer-time selector, so it is the best-evidenced publisher for the city. The Palestinian Ministry of Awqaf (PS a1) also serves Jerusalem's Muslims, and which timetable al-Aqsa's adhan follows was not proven.",
+  "doubts": [
+   "The Jerusalem times themselves sit behind an ASP.NET postback and were not retrieved; only the city option is quoted.",
+   "No source states that the al-Aqsa adhan follows the Jordanian timetable; the Jerusalem Waqf's own site was not found.",
+   "Competing candidates: Palestinian Ministry of Awqaf (palwakf.ps, states no method) and community mosques on Mawaqit (al-Aqsa page user-maintained, method not stated).",
+   "Jordan's own parameters (JO a1: Fajr 18 / Isha 18, Maghrib +5) are from secondary sources only."
+  ],
+  "contested": true
+ }
+}

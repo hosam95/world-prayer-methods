@@ -1,0 +1,43 @@
+{
+ "iso2": "MT",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "a1 is a single mosque/centre (Paola, administered by WICS per Wikipedia) labelled 'Islamic Centre in Malta', while Qwen's doubts say the 'Islamic Community of Malta' published the Ramadan timetable (Lovin Malta). The body that issues times may not be the one listed."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Wikipedia: 'is administered by the World Islamic Call Society (WICS)' is in the page and says who runs the mosque (Dom Mintoff Road). Supports the stated authority_scope only; nothing about times."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: community scope (no national authority) and no Fajr/Isha parameters. Correct under the rules."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Valletta 'applies: national a1', but a1 has scope community; 'inherits a1 from the country' hides this. Answer otherwise matches the country."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "MT/a1",
+   "description": "Authority identity mixes the WICS-run Paola mosque with the 'Islamic Community of Malta'; unclear which body publishes the Ramadan timetable."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "MT/valletta",
+   "description": "City says applies=national while a1 is scope community."
+  }
+ ],
+ "owner_points": [
+  "Which Maltese body counts as the authority: the WICS-run Mariam Al-Batool mosque or the Islamic Community of Malta? The Lovin Malta 2023 timetable (suhoor 3:39am on 23 March, about an hour before an 18-degree Fajr at Valletta by the file's own estimate) could not be cited (Cloudflare); it is a lead to check by hand."
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "iso2": "LY",
+ "country": "Libya",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 365,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "LY",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "General Authority for Endowments and Islamic Affairs, Libya",
+      "name_original": "الهيئة العامة للأوقاف والشؤون الإسلامية - دولة ليبيا",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [
+       "LY/tarabulus-tripoli",
+       "LY/benghazi",
+       "LY/misrata",
+       "LY/al-zawiyah",
+       "LY/sabha",
+       "LY/tubruq",
+       "LY/bayda",
+       "LY/marj"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://awqaf.gov.ly/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://awqaf.gov.ly/about/",
+      "source_type": "primary",
+      "publisher": "General Authority for Endowments and Islamic Affairs (awqaf.gov.ly)",
+      "quote": "الهيئة العامة للأوقاف والشؤون الإسلامية هيئة حكومية أعيد تنظيمها بموجب قرار رقم (26) لسنة 2016م وهي مؤسسة تختص بالدعوة إلى الإسلام الوسطي المعتدل وفق الشريعة الإسلامية وتعنى بكل ما يتعلق بالمساجد ومراكز التحفيظ والعناية بالوقف والاستثمار فيه.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The General Authority for Endowments and Islamic Affairs is a government body reorganized under Decision No. (26) of 2016, an institution specialized in da'wah to moderate Islam per the Sharia and concerned with everything related to mosques, memorization centers, and endowment care and investment.",
+      "supports": {},
+      "retrieved_at": "2026-09-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://awqaf.gov.ly/",
+      "source_type": "primary",
+      "publisher": "General Authority for Endowments and Islamic Affairs (awqaf.gov.ly)",
+      "quote": "مواقيت الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer times — section heading on the authority's homepage, which displays live daily prayer times (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha) selectable by city, from Tripoli to Sabha, Benghazi, Misrata, Tubruq, Bayda, Zawiyah and Marj among 22 listed cities.",
+      "supports": {},
+      "retrieved_at": "2026-09-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "LY",
+      "source_url": "https://awqaf.gov.ly/",
+      "quote": "طرابلس إجدابيا البريقة البيضاء الخمس المرج الزاوية الكفرة امساعد اجدابيا بنغازي بني وليد جالو درنة رأس لانوف زلطن سبها سرت طبرق إغدامس مصراتة هون",
+      "quote_language": "ar",
+      "why": "The official Awqaf timetable lists 22 cities but omits Qabilat alturki and Sayyad (Gharyan area), so the method job has no official source for those two cities."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "A primary source (awqaf.gov.ly, the state Awqaf body's own site) defines the authority as a government body in charge of mosques and shows its own prayer-times section covering the major cities including 8 of the 10 target cities. No competing official timetable publisher was found.",
+     "doubts": [
+      "The awqaf city list omits Qabilat alturki and Sayyad; no evidence found for a separate authority or timetable for them.",
+      "Post-2014 Libya's divided government was not verified; it is unconfirmed whether this is the only or the de-facto body across all regions.",
+      "retrieved_at estimated from the latest dated news on the page, not from a verified clock."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 383,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary statement of method found on awqaf.gov.ly. Secondary sources conflict: prayertimes.cc attributes Libya to the Egyptian General Survey Authority method (which is 19.5/17.5, but the numbers are NOT stated on the cited page), while timesprayer.com says the Qatari method (18 degrees / Isha 90 min after Maghrib). Angles therefore left null. Highest major-city latitude is 32.9, so a high-latitude rule is likely irrelevant in practice."
+     },
+     "official_timetable_url": "https://awqaf.gov.ly/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://awqaf.gov.ly/",
+       "source_type": "primary",
+       "publisher": "الهيئة العامة للأوقاف والشؤون الإسلامية - ليبيا",
+       "quote": "مواقيت الصلاة",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer times (homepage section listing per-city daily times, e.g. Tripoli: Fajr 05:45, Sunrise 07:09, Dhuhr 12:56, Asr 16:08, Maghrib 18:40, Isha 20:00; no calculation method stated)",
+       "supports": {},
+       "retrieved_at": "2026-07-17"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.prayertimes.cc/ar/libya/",
+       "source_type": "secondary",
+       "publisher": "prayertimes.cc",
+       "quote": "طريقة حساب العصر : شافعي",
+       "quote_language": "ar",
+       "quote_gloss_en": "Asr calculation method: Shafi'i (i.e. standard, 1x shadow)",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-07-17"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.prayertimes.cc/ar/libya/",
+       "source_type": "secondary",
+       "publisher": "prayertimes.cc",
+       "quote": "طريقة حساب أوقات الصلاة:   الهيئة المصرية العامة للمساحة",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer-time calculation method: Egyptian General Survey Authority (that method elsewhere corresponds to Fajr 19.5 / Isha 17.5, but those numbers are not stated on this page)",
+       "supports": {},
+       "retrieved_at": "2026-07-17"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://timesprayer.com/prayer-times-in-al-marj-m16j1t0.html",
+       "source_type": "secondary",
+       "publisher": "timesprayer.com",
+       "quote": "يتم حساب مواقيت الصلاة في المرج، ليبيا باستخدام طريقة قطر",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer times in Al Marj, Libya are calculated using the Qatari method (conflicts with the Egyptian-method attribution above)",
+       "supports": {},
+       "retrieved_at": "2026-07-17"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The primary site publishes times but states no method, angles, or offsets; the only method attributions come from two secondary sites that disagree (Egyptian General Survey Authority vs Qatari method), so Fajr/Isha values cannot be assigned.",
+      "doubts": [
+       "Fajr angle unverified (Egyptian 19.5 vs Qatari 18 attributed by conflicting secondary sites)",
+       "Isha definition unverified (17.5 degree vs 90 minutes after Maghrib)",
+       "No official methodology page, calendar PDF, or footnote found on awqaf.gov.ly",
+       "No high-latitude rule or minute offsets published anywhere found"
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "LY",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "General Authority for Endowments and Islamic Affairs, Libya",
+    "name_original": "الهيئة العامة للأوقاف والشؤون الإسلامية - دولة ليبيا",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [
+     "LY/tarabulus-tripoli",
+     "LY/benghazi",
+     "LY/misrata",
+     "LY/al-zawiyah",
+     "LY/sabha",
+     "LY/tubruq",
+     "LY/bayda",
+     "LY/marj"
+    ],
+    "community": "Sunni",
+    "official_timetable_url": "https://awqaf.gov.ly/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary statement of method found on awqaf.gov.ly. Secondary sources conflict: prayertimes.cc attributes Libya to the Egyptian General Survey Authority method (which is 19.5/17.5, but the numbers are NOT stated on the cited page), while timesprayer.com says the Qatari method (18 degrees / Isha 90 min after Maghrib). Angles therefore left null. Highest major-city latitude is 32.9, so a high-latitude rule is likely irrelevant in practice."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://awqaf.gov.ly/about/",
+    "source_type": "primary",
+    "publisher": "General Authority for Endowments and Islamic Affairs (awqaf.gov.ly)",
+    "quote": "الهيئة العامة للأوقاف والشؤون الإسلامية هيئة حكومية أعيد تنظيمها بموجب قرار رقم (26) لسنة 2016م وهي مؤسسة تختص بالدعوة إلى الإسلام الوسطي المعتدل وفق الشريعة الإسلامية وتعنى بكل ما يتعلق بالمساجد ومراكز التحفيظ والعناية بالوقف والاستثمار فيه.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The General Authority for Endowments and Islamic Affairs is a government body reorganized under Decision No. (26) of 2016, an institution specialized in da'wah to moderate Islam per the Sharia and concerned with everything related to mosques, memorization centers, and endowment care and investment.",
+    "supports": {},
+    "retrieved_at": "2026-09-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://awqaf.gov.ly/",
+    "source_type": "primary",
+    "publisher": "General Authority for Endowments and Islamic Affairs (awqaf.gov.ly)",
+    "quote": "مواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times — section heading on the authority's homepage, which displays live daily prayer times (Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha) selectable by city, from Tripoli to Sabha, Benghazi, Misrata, Tubruq, Bayda, Zawiyah and Marj among 22 listed cities.",
+    "supports": {},
+    "retrieved_at": "2026-09-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://awqaf.gov.ly/",
+    "source_type": "primary",
+    "publisher": "الهيئة العامة للأوقاف والشؤون الإسلامية - ليبيا",
+    "quote": "مواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times (homepage section listing per-city daily times, e.g. Tripoli: Fajr 05:45, Sunrise 07:09, Dhuhr 12:56, Asr 16:08, Maghrib 18:40, Isha 20:00; no calculation method stated)",
+    "supports": {},
+    "retrieved_at": "2026-07-17"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.prayertimes.cc/ar/libya/",
+    "source_type": "secondary",
+    "publisher": "prayertimes.cc",
+    "quote": "طريقة حساب العصر : شافعي",
+    "quote_language": "ar",
+    "quote_gloss_en": "Asr calculation method: Shafi'i (i.e. standard, 1x shadow)",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-07-17"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.prayertimes.cc/ar/libya/",
+    "source_type": "secondary",
+    "publisher": "prayertimes.cc",
+    "quote": "طريقة حساب أوقات الصلاة:   الهيئة المصرية العامة للمساحة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer-time calculation method: Egyptian General Survey Authority (that method elsewhere corresponds to Fajr 19.5 / Isha 17.5, but those numbers are not stated on this page)",
+    "supports": {},
+    "retrieved_at": "2026-07-17"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://timesprayer.com/prayer-times-in-al-marj-m16j1t0.html",
+    "source_type": "secondary",
+    "publisher": "timesprayer.com",
+    "quote": "يتم حساب مواقيت الصلاة في المرج، ليبيا باستخدام طريقة قطر",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times in Al Marj, Libya are calculated using the Qatari method (conflicts with the Egyptian-method attribution above)",
+    "supports": {},
+    "retrieved_at": "2026-07-17"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "LY",
+    "source_url": "https://awqaf.gov.ly/",
+    "quote": "طرابلس إجدابيا البريقة البيضاء الخمس المرج الزاوية الكفرة امساعد اجدابيا بنغازي بني وليد جالو درنة رأس لانوف زلطن سبها سرت طبرق إغدامس مصراتة هون",
+    "quote_language": "ar",
+    "why": "The official Awqaf timetable lists 22 cities but omits Qabilat alturki and Sayyad (Gharyan area), so the method job has no official source for those two cities."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: A primary source (awqaf.gov.ly, the state Awqaf body's own site) defines the authority as a government body in charge of mosques and shows its own prayer-times section covering the major cities including 8 of the 10 target cities. No competing official timetable publisher was found. | a1: The primary site publishes times but states no method, angles, or offsets; the only method attributions come from two secondary sites that disagree (Egyptian General Survey Authority vs Qatari method), so Fajr/Isha values cannot be assigned.",
+   "doubts": [
+    "The awqaf city list omits Qabilat alturki and Sayyad; no evidence found for a separate authority or timetable for them.",
+    "Post-2014 Libya's divided government was not verified; it is unconfirmed whether this is the only or the de-facto body across all regions.",
+    "retrieved_at estimated from the latest dated news on the page, not from a verified clock.",
+    "Fajr angle unverified (Egyptian 19.5 vs Qatari 18 attributed by conflicting secondary sites)",
+    "Isha definition unverified (17.5 degree vs 90 minutes after Maghrib)",
+    "No official methodology page, calendar PDF, or footnote found on awqaf.gov.ly",
+    "No high-latitude rule or minute offsets published anywhere found"
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: Fajr angle unverified (Egyptian 19.5 vs Qatari 18 attributed by conflicting secondary sites)",
+    "a1: Isha definition unverified (17.5 degree vs 90 minutes after Maghrib)",
+    "a1: No official methodology page, calendar PDF, or footnote found on awqaf.gov.ly",
+    "a1: No high-latitude rule or minute offsets published anywhere found"
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://awqaf.gov.ly/about/",
+    "domain": "awqaf.gov.ly",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqaf.gov.ly/",
+    "domain": "awqaf.gov.ly",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqaf.gov.ly/",
+    "domain": "awqaf.gov.ly",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.prayertimes.cc/ar/libya/",
+    "domain": "prayertimes.cc",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.prayertimes.cc/ar/libya/",
+    "domain": "prayertimes.cc",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://timesprayer.com/prayer-times-in-al-marj-m16j1t0.html",
+    "domain": "timesprayer.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Fajr angle unverified (Egyptian 19.5 vs Qatari 18 attributed by conflicting secondary sites); a1: Isha definition unverified (17.5 degree vs 90 minutes after Maghrib); a1: No official methodology page, calendar PDF, or footnote found on awqaf.gov.ly; a1: No high-latitude rule or minute offsets published anywhere found)"
+  ]
+ }
+}

@@ -1,0 +1,53 @@
+{
+  "city_id": "FI/jyvaskyla",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "high_latitude"
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://ansar.fi/?p=19467",
+      "source_type": "primary",
+      "publisher": "Majlis Ansarullah Finland (Ahmadiyya Muslim Jamaat Finland)",
+      "quote": "Daily Sahr, Iftar & Prayer Timings for each city are available at the following link: https://ansar.fi/prayer-times/",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [
+    {
+      "category": "official_timetable",
+      "country": "FI",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/12933/prayer-time-for-jyvaskylayvsk",
+      "quote": "Prayer times for Jyvaskyla(yvsk) are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence. Today (14 Cemaziyelahir 1448), the Fajr time for Jyvaskyla(yvsk) is 06:02, sunrise is at 08:44, Dhuhr is at 12:08, Asr is at 13:07, Maghrib is at 15:22, and Isha is at 17:47.",
+      "quote_language": "en",
+      "why": "Diyanet (Türkiye) publishes its own daily timetable for Jyvaskyla(yvsk); Turkish-community mosques likely follow it, a candidate community authority not in the country list."
+    },
+    {
+      "category": "high_latitude_ruling",
+      "country": "FI",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "why": "Diyanet's common Europe high-latitude calendar (from 2023) caps Isha and Imsak at one third of the shar'i night; would govern Diyanet's timetable for this city if its Europe-wide scope is confirmed."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Nothing city-specific found for Jyväskylä (62.2°N): the Finland-wide community split applies (Ahmadiyya a1 publishes per-city timings; a2/a3 publish none found). The open question is the summer high-latitude rule, which no Finnish body states in fetchable text.",
+    "doubts": [
+      "No Finnish Sunni body (Tatar congregation a2, Islamic Society of Finland a3) publishes fetchable times or a method; local mosques likely use apps/Mawaqit with varying methods.",
+      "Ahmadiyya per-city timings (ansar.fi/prayer-times) load by JavaScript; method and summer rule unknown.",
+      "Diyanet (Turkish community) is not in the Finland authority list; its city timetable and Europe-wide 1/3-night cap are findings only.",
+      "Observation only: Diyanet page 23 Nov 2026 shows astronomical sunrise 08:51 vs shown 08:44, astronomical sunset 15:15 vs Maghrib 15:22 (7-minute shifts); Fajr 06:01-06:02 nearly identical across Finnish cities and Tallinn, suggesting a capped Fajr, not verified."
+    ],
+    "contested": true
+  }
+}

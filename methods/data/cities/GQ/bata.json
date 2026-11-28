@@ -1,0 +1,64 @@
+{
+ "city_id": "GQ/bata",
+ "city": "Bata",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:16Z"
+ },
+ "group": "GQ.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GQ/bata",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Nothing city-specific found; the country's only identified body (Malabo Mosque community) applies, but it publishes no parameters.",
+   "doubts": [
+    "a1 has no published parameters or timetable; only calculator sites were found.",
+    "No separate authority for Bata/mainland found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": "a1",
+  "authority_name": "Muslim community of Equatorial Guinea (Malabo Mosque)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No prayer timetable or method published for Equatorial Guinea found.; authorities: Egyptian imams suggest the Egyptian method may be used, but this is an inference, not evidence.; authorities: No organisation name beyond the imam of the Malabo Mosque found; Bata unknown.)"
+  ]
+ }
+}

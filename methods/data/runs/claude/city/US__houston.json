@@ -1,0 +1,74 @@
+{
+ "city_id": "US/houston",
+ "applies": "city_specific",
+ "authority_id": "a1",
+ "new_authority": {
+  "id": "c1",
+  "name": "Islamic Society of Greater Houston (ISGH)",
+  "name_original": null,
+  "type": "official_timetable_publisher",
+  "scope": "city_list",
+  "regions": [],
+  "cities": [
+   "US/houston"
+  ],
+  "community": null,
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Monthly timetables state the ISNA calculation method with standard (Hanbali/Maliki/Shafi) Asr; ISNA = 15/15 per FCNA (a1)."
+  },
+  "official_timetable_url": "https://isgh.org/wp-content/uploads/2025/01/Prayer-Times_Oct-2025.pdf"
+ },
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://isgh.org/wp-content/uploads/2025/01/Prayer-Times_Oct-2025.pdf",
+   "source_type": "primary",
+   "publisher": "Islamic Society of Greater Houston",
+   "quote": "Calculation Method: Islamic Society of North America - Hanbali, Maliki, & Shafi.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "standard"
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+   "source_type": "primary",
+   "publisher": "Fiqh Council of North America",
+   "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 15,
+    "isha_angle": 15
+   },
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "ISGH, the umbrella of Houston's main masjids, publishes monthly timetables computed with the ISNA method (a1, 15/15) and standard Asr; same parameters as a1.",
+  "doubts": [
+   "Non-ISGH Houston masjids may use moonsighting.com (a2) or other methods.",
+   "ISGH's PDF does not state whether any precaution minutes are added; isgh.org homepage returns HTTP 403 to scripts."
+  ],
+  "contested": false
+ }
+}

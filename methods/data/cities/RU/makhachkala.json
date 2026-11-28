@@ -1,0 +1,191 @@
+{
+ "city_id": "RU/makhachkala",
+ "city": "Makhachkala",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/makhachkala",
+  "applies": "regional",
+  "authority_id": "a4",
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "regional_authority",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a4",
+    "about": "timetable",
+    "source_url": "https://islamdag.ru/vremya-namaza/mahachkala",
+    "source_type": "primary",
+    "publisher": "islamdag.ru (Dagestan Muftiate-affiliated portal)",
+    "quote": "Время намаза в Махачкале 23 Ноябрь 2026 05:15 Фаджр 06:49 Восход 11:41 Зухр 14:03 Аср 16:25 Магриб 17:43 Иша",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times in Makhachkala, 23 November 2026: Fajr 05:15, sunrise 06:49, Zuhr 11:41, Asr 14:03, Maghrib 16:25, Isha 17:43.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a4",
+    "about": "authority_scope",
+    "source_url": "https://www.minbar.su/jour/article/download/894/567",
+    "source_type": "secondary",
+    "publisher": "Minbar. Islamic Studies 2021 (M.Z. Magomedov, head of the Dagestan Muftiate's prayer-time commission)",
+    "quote": "были официально утверждены и рекомендованы Муфтиятом для использования местными общинами новые расписания намазов,",
+    "quote_language": "ru",
+    "quote_gloss_en": "(At the 2017 Council of Dagestan scholars) new prayer timetables were officially approved and recommended by the Muftiate for use by local communities.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a4",
+    "about": "usage",
+    "source_url": "https://www.minbar.su/jour/article/download/894/567",
+    "source_type": "secondary",
+    "publisher": "Minbar. Islamic Studies 2021 (M.Z. Magomedov, head of the Dagestan Muftiate's prayer-time commission)",
+    "quote": "Эти наблюдения проводились на протяжении двух лет в таких городах, как Махачкала, Каспийск",
+    "quote_language": "ru",
+    "quote_gloss_en": "These observations were carried out over two years in cities such as Makhachkala, Kaspiysk (the Muftiate commission's observation-based timetables).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a4",
+    "about": "usage",
+    "source_url": "https://www.minbar.su/jour/article/download/894/567",
+    "source_type": "secondary",
+    "publisher": "Minbar. Islamic Studies 2021 (M.Z. Magomedov, head of the Dagestan Muftiate's prayer-time commission)",
+    "quote": "Однако в некоторых населенных пунктах Дагестана обновленные расписания не были приняты.",
+    "quote_language": "ru",
+    "quote_gloss_en": "However, in some localities of Dagestan the updated timetables were not adopted.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The Dagestan Muftiate (a4) uses its own timetables, set by a commission from two years of visual observation (Makhachkala among the observed cities) and approved in 2017; islamdag.ru publishes the Makhachkala table. This differs from the national DUM RF.",
+   "doubts": [
+    "No angles or Asr school are stated. My own solar computation from islamdag's 23 Nov 2026 row (not a quote): Fajr ~17.5 deg, Isha ~14.9 deg, Asr altitude 18.2 deg (matches Shafi'i shadow ratio 1, not Hanafi), Zuhr ~5 min after solar noon, Maghrib ~3 min after sunset.",
+    "islamdag.ru names its founder as the charity 'Put'', not the Muftiate itself; its role as the Muftiate's official timetable comes from earlier research.",
+    "The article says some localities did not adopt the updated timetables, so some local mosques may still use older schedules."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a4",
+   "about": "timetable",
+   "source_url": "https://islamdag.ru/vremya-namaza/mahachkala",
+   "source_type": "primary",
+   "publisher": "Muftiate of the Republic of Dagestan (islamdag.ru)",
+   "quote": "Время намаза в Махачкале",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer times in Makhachkala",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a4",
+  "authority_name": "Muftiate of the Republic of Dagestan",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a4 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islamdag.ru/vremya-namaza/mahachkala",
+    "domain": "islamdag.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.minbar.su/jour/article/download/894/567",
+    "domain": "minbar.su",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a4",
+    "status": "unreadable",
+    "reasons": [
+     "ConnectTimeout: HTTPSConnectionPool(host='www.minbar.su', port=443): Max retries exceeded with url: /jour/article/download/894/567 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.minbar.su', port=443) at 0x16394f01950>, 'Connection to www.minbar.su timed out. (connect timeout=20)'))"
+    ]
+   },
+   {
+    "source_url": "https://www.minbar.su/jour/article/download/894/567",
+    "domain": "minbar.su",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a4",
+    "status": "unreadable",
+    "reasons": [
+     "ConnectTimeout: HTTPSConnectionPool(host='www.minbar.su', port=443): Max retries exceeded with url: /jour/article/download/894/567 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.minbar.su', port=443) at 0x16394f01950>, 'Connection to www.minbar.su timed out. (connect timeout=20)'))"
+    ]
+   },
+   {
+    "source_url": "https://www.minbar.su/jour/article/download/894/567",
+    "domain": "minbar.su",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a4",
+    "status": "unreadable",
+    "reasons": [
+     "ConnectTimeout: HTTPSConnectionPool(host='www.minbar.su', port=443): Max retries exceeded with url: /jour/article/download/894/567 (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.minbar.su', port=443) at 0x16394f01950>, 'Connection to www.minbar.su timed out. (connect timeout=20)'))"
+    ]
+   },
+   {
+    "source_url": "https://islamdag.ru/vremya-namaza/mahachkala",
+    "domain": "islamdag.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

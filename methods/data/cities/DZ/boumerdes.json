@@ -1,0 +1,176 @@
+{
+ "city_id": "DZ/boumerdes",
+ "city": "Boumerdes",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "DZ/boumerdes",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.algerie360.com/application-adhan-algerie-officielle-horaires-priere/",
+    "source_type": "secondary",
+    "publisher": "Algérie 360",
+    "quote": "Elle couvre plus de 60 villes algériennes. Les horaires suivent le calendrier officiel du ministère, établi selon la méthode de calcul algérienne.",
+    "quote_language": "fr",
+    "quote_gloss_en": "It (the ministry's official Adhan El Djazair app) covers more than 60 Algerian cities. The times follow the ministry's official calendar, established by the Algerian calculation method.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No regional authority, time-zone, sectarian or latitude issue found; the Ministry of Religious Affairs publishes the official times for each wilaya/city itself, so the national authority a1 applies.",
+   "doubts": [
+    "The ministry's own calendar (marw.gov.dz) could not be read: the server refused connections (ECONNREFUSED) and the old marw.dz calendar URLs now redirect to an unrelated Quran-prize site, so per-wilaya minute corrections, angles and any footnotes are unverified.",
+    "The edge case 'city_timetable' is the ministry's own per-city timetable (same national authority), not a separate regional authority; no wilaya directorate publishing its own method was found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+   "source_type": "primary",
+   "publisher": "Ministry of Religious Affairs and Endowments (Algeria)",
+   "quote": "من خلال الرابط 01 : مواقيت الصلاة لمدينة الجزائر والمدن المرتبطة بها",
+   "quote_language": "ar",
+   "quote_gloss_en": "Via link 01: prayer times for the city of Algiers and the cities linked to it.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+   "source_type": "secondary",
+   "publisher": "salam-muslim.com",
+   "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas — celui d’Alger couvre également les wilayas rattachées — auxquels s’ajoute une application mobile officielle du ministère, hébergée sur son propre site.",
+   "quote_language": "fr",
+   "quote_gloss_en": "In Algeria prayer times are published by the Ministry of Religious Affairs and Wakfs as annual calendars per group of wilayas (the Algiers one also covers the attached wilayas), plus an official ministry mobile app.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+   "source_type": "secondary",
+   "publisher": "salam-muslim.com",
+   "quote": "il ajoute en bas de page un tableau de corrections en minutes, prière par prière, pour chaque wilaya rattachée.",
+   "quote_language": "fr",
+   "quote_gloss_en": "At the foot of the page it adds a table of corrections in minutes, prayer by prayer, for each attached wilaya.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+   "source_type": "secondary",
+   "publisher": "salam-muslim.com",
+   "quote": "L’option 18° correspond aux angles du calendrier officiel du ministère des Affaires religieuses et des Wakfs — nous l’avons rétro-calculé sur le calendrier qu’il publie, et l’écart est de l’ordre de la minute.",
+   "quote_language": "fr",
+   "quote_gloss_en": "The 18° option matches the angles of the ministry's official calendar; we back-calculated it from the published calendar, with a difference of about one minute.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:30Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Religious Affairs and Endowments (Algeria)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Angles and Asr school come from a secondary source (IslamicFinder), not from a MARW primary document. MARW publishes official daily timetables and yearly PDF calendars (e.g. https://www.marw.dz/media/calendrier/1442/alger.pdf) whose footnotes could not be read (PDF fetch returned HTTP 400). No high-latitude rule, minute offsets, Maghrib interval or Ramadan-specific Isha rule found; Algeria's max |lat| is ~36.9 so high-latitude rules are unlikely to be needed."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.algerie360.com/application-adhan-algerie-officielle-horaires-priere/",
+    "domain": "algerie360.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "domain": "marw.gov.dz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ]
+ }
+}

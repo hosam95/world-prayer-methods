@@ -1,0 +1,91 @@
+{
+ "city_id": "LB/sidon",
+ "city": "Sidon",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LB/sidon",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+    "source_type": "secondary",
+    "publisher": "islamicprayerstimes.com",
+    "quote": "Lebanon's Dar al-Fatwa, the country's highest Sunni religious authority, publishes prayer times for the Sunni community, while Shia mosques may use slightly different calculation parameters.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Sidon is a Sunni-majority city (seat of a regional Dar al-Fatwa), so Dar al-Fatwa (a1) applies to most mosques; Shia residents of the surrounding area follow Ja'fari timetables, as elsewhere in Lebanon.",
+   "doubts": [
+    "Dar al-Fatwa's site (darfatwa.gov.lb) still does not resolve (2026-11-22); no Sunni method or timetable text found, and no regional Dar al-Fatwa (Tripoli/North, Sidon/South) timetable was found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": "a1",
+  "authority_name": "Dar al-Fatwa of the Lebanese Republic (Grand Mufti's office)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No Dar al-Fatwa methodology or timetable page found; darfatwa.gov.lb did not resolve (DNS failure) on 2026-10-27."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split",
+   "Qwen: contested (authorities: No daily prayer-timetable page was found on darelfatwa.gov.lb; official_timetable_url left null rather than guessed.; authorities: No evidence found for a Lebanese Shia (Jafari) timetable publisher, although a secondary page (al-adkar.com) suggests Shia azan times differ from the Sunni ones.; authorities: AlAdhan's default (Jordan Ministry of Awqaf, Fajr/Isha 18°) and both hints (Egyp)"
+  ]
+ }
+}

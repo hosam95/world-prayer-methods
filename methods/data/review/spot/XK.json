@@ -1,0 +1,44 @@
+{
+ "iso2": "XK",
+ "reviewed_by": "claude-subagent",
+ "batch": "s12",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Islamic Community of Kosovo (BIK) is the real national body; official Takvim 2026 PDF on dituriaislame.com and bislame.net."
+  },
+  "claims": {
+   "result": "issue",
+   "note": "Checked all 9 country claims. Q0 (book tender notice) and Q1/Q2 only show site existence; Q3 and Q4 were rejected. The temkin 6-min quotes (Q5, Q6) say what they are used for. Q8 (Sabahu starts 20 min after Imsak) is about the Fajr/Imsak distinction and states no angle.",
+   "checked": 9
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 'no Fajr/Isha parameters': BIK Takvim states only the 42.5N/21E base and +/-6 min temkin, no angles."
+  },
+  "cities": {
+   "result": "issue",
+   "note": "8 cities all inherit BIK. 'No listed difference' for Prizren, Peje, Gjakova rests on a quote naming only three places (Prishtina/Podujeva/Vushtrri -1 min), so absence from the full list is not proven; Mitrovica's disputed status was handled.",
+   "checked": 8
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "XK",
+   "description": "The BIK homepage quote 'Kryesia ... SHPALL TENDER PER BOTIMIN E LIBRAVE' (a book tender notice) is attached as a usage claim; it proves nothing about prayer times."
+  },
+  {
+   "severity": "low",
+   "kind": "city_mismatch",
+   "record": "XK/prizren",
+   "description": "'Prizren has no listed difference' is asserted from a 3-place quote; the full list of place differences is not read, so Prizren/Peje/Gjakova corrections could exist."
+  }
+ ],
+ "owner_points": [
+  "BIK Takvim states no Fajr/Isha angles; Imsak vs Sabah (+20 min) in the Takvim must be understood before Fajr is mapped (countries/XK.json notes). Decide the Fajr/Isha angle from a timetable fit.",
+  "namaz.kmsh.al (Albania) also covers Kosovo with different shifts; decide that BIK governs Kosovo cities."
+ ]
+}

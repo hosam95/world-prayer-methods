@@ -1,0 +1,49 @@
+{
+ "iso2": "VN",
+ "reviewed_by": "claude-subagent",
+ "batch": "s12",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "The HCMC Islamic Community Representative Board is a real community body (not national); no national authority, matching country T4."
+  },
+  "claims": {
+   "result": "ok",
+   "note": "Only 2 claims: the Fatherland Front newspaper quote supports only that the board exists; the iHadis Karachi quote was rejected by the checker (not in page) and rightly discarded.",
+   "checked": 2
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: no parameters, no national authority."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "All 8 cities unknown/T4 with no claims; consistent. The slug a-nang for Da Nang drops the leading D (diacritic) but the city is correct.",
+   "checked": 8
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "VN/a-nang",
+   "description": "City id slug 'a-nang' lost the letter D of Da Nang; harmless unless ids are matched by slug elsewhere."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "VN",
+   "description": "The country Qwen reasoning mentions the iHadis Karachi sentence although that claim was rejected by the quote check; it is correctly labelled template text."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "VN",
+   "description": "From my recollection (unverified): Cham Muslim communities in An Giang (Chau Doc) and Ninh Thuan have their own mosque boards; Long Xuyen is in An Giang. Not researched for timetables."
+  }
+ ],
+ "owner_points": [
+  "Decide a fallback method for Vietnam; no evidence exists in the files (Cham community ties to Malaysia are only a Qwen suspicion)."
+ ]
+}

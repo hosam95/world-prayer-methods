@@ -1,0 +1,64 @@
+{
+ "city_id": "SO/baidoa",
+ "city": "Baidoa",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "SO.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SO/baidoa",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Presumed to follow the federal Ministry of Endowments; no regional or city authority with its own timetable was found.",
+   "doubts": [
+    "No timetable or calculation method of the federal Ministry of Endowments and Islamic Affairs was found; mesa.gov.so returns HTTP 403 to plain HTTP.",
+    "In South West State federal member state; any state-level religious-affairs timetable not checked in depth."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:43Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Endowments and Islamic Affairs of the Federal Republic of Somalia",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary or secondary source found that states the calculation method (Fajr/Isha angles, Asr school, offsets) used by the Ministry of Endowments and Islamic Affairs of the Federal Republic of Somalia. The ministry publishes Hajj-related schedules (e.g., via Hiiraan Online) but no published prayer-time methodology page was located. Somalia's highest major-city latitude (~9.9°) makes a high-latitude rule largely irrelevant in practice."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official daily prayer-timetable URL found for either the federal ministry (mesa.gov.so) or Somaliland's ministry (their published channel appears to be the Facebook page facebook.com/wasaaradadiintajsl).; authorities: The Somaliland timetable evidence covers only the one-off Eid prayer schedule by region, not a standing daily schedule.; authorities: Puntland also has its own religi)"
+  ]
+ }
+}

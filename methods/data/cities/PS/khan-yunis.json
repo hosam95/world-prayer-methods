@@ -1,0 +1,73 @@
+{
+ "city_id": "PS/khan-yunis",
+ "city": "Khan Yunis",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:47Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PS/khan-yunis",
+  "applies": "regional",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "regional_authority",
+   "disputed_territory"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The city is in the Gaza Strip, where the country research lists a separate Gaza Ministry of Awqaf (a2) beside the Ramallah ministry (a1); no primary timetable or method of either was found, so whether the times differ from a1 is unknown.",
+   "doubts": [
+    "No official Gaza ministry timetable or method page was found; aggregators disagree (timesprayer.com defaults to Umm al-Qura, others MWL), which is not authority evidence.",
+    "Which ministry is effective is a political question and is not decided here; wartime disruption may mean no current official timetable exists."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a2",
+  "authority_name": "Ministry of Awqaf and Religious Affairs (Gaza Strip)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary source found for the Gaza ministry's calculation method. Secondary aggregators conflict: timesprayer.com claims the Makkah-Umm al-Qura method (18.5 deg Fajr, Isha 90 min after Maghrib; its displayed times are consistent with a 90-minute Isha interval), while al-adkar.com claims the Muslim World League method (18/17). Asr 'standard' (shadow = 1x) is asserted only by the secondary timesprayer.com page, not by the authority itself. Gaza's latitude (~31.5) makes a high-latitude rule irrelevant in practice. The ministry's official site (palwakf.ps) was checked but no timetable or methodology page was found on it."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: disputed_territory"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: disputed_territory",
+   "Qwen: contested (No official Gaza ministry timetable or method page was found; aggregators disagree (timesprayer.com defaults to Umm al-Qura, others MWL), which is not authority evidence.; Which ministry is effective is a political question and is not decided here; wartime disruption may mean no current official timetable exists.)",
+   "Qwen: contested (authorities: The ministry's e-services page points to an Android app (khotaba.apk) for prayer times; no web timetable URL per city could be verified on pal-wakf.ps or khotaba.palwakf.ps.; authorities: No official website or timetable page of the Gaza (post-2007) Ministry of Awqaf was found; its role rests on secondary press reporting of its circulars.; authorities: AlAdhan's default of the Jordani)"
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+  "authority_id": "a2",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No Ministry publication found; Ramadan timings reported as computed by INM (a1). Angles only from AlAdhan's 'Tunisia' method (secondary), which AlAdhan does not attribute to a named body."
+  },
+  "official_timetable_url": "https://www.meteo.tn/fr/heures-prieres",
+  "claims": [
+    {
+      "about": "usage",
+      "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
+      "source_type": "secondary",
+      "publisher": "Kapitalis",
+      "quote": "حسب الحساب الفلكي الذي أعلن عنه المعهد الوطني للرصد الجوي على موقعه الرسمي، مواعيد الافطار و السحور في تونس حسب الولايات خلال شهر رمضان لسنة 2022 م – 1443 هـ ستكون كالآتي",
+      "quote_language": "ar",
+      "quote_gloss_en": "According to the astronomical calculation announced by the National Institute of Meteorology on its official site, iftar and suhoor times in Tunisia by governorate for Ramadan 2022 / 1443 AH will be as follows",
+      "supports": {},
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a2"
+    },
+    {
+      "about": "parameters",
+      "source_url": "https://api.aladhan.com/v1/methods",
+      "source_type": "secondary",
+      "publisher": "AlAdhan API",
+      "quote": "\"name\":\"Tunisia\",\"params\":{\"Fajr\":18,\"Isha\":18}",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+      },
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a2"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The Ministry's site was unreachable (503) and no Ministry methodology was found; times appear to be computed by INM, and only AlAdhan gives 18/18.",
+    "doubts": [
+      "Ministry's own method, offsets and Asr school unknown.",
+      "Unclear whether the Ministry and INM use the same parameters."
+    ],
+    "contested": false
+  }
+}

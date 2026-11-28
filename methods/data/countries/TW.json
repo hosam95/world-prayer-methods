@@ -1,0 +1,445 @@
+{
+ "iso2": "TW",
+ "country": "China, Taiwan Province of China",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "TW",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Taipei Grand Mosque",
+      "name_original": "台北清真寺",
+      "type": "official_timetable_publisher",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+       "TW/taipei"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://www.taipeimosque.org.tw/about_ramadan.php"
+     },
+     {
+      "id": "a2",
+      "name": "Chinese Muslim Association",
+      "name_original": "中國回教協會",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+      "source_type": "primary",
+      "publisher": "Taipei Grand Mosque",
+      "quote": "Regional Adjustments: For Suhoor and Iftar times in cities outside of Taipei, please adjust accordingly or consult your nearest local mosque.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Taipei_Grand_Mosque",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "The mosque houses the headquarters of the Chinese Muslim Association, the largest Islamic organization in Taiwan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Taipei Grand Mosque publishes its own timetable page for Taipei and tells other cities to adjust or ask their local mosque; it houses the headquarters of the Chinese Muslim Association (secondary source). There is no state Islamic authority.",
+     "doubts": [
+      "No page of the Chinese Muslim Association itself publishing prayer times was found; its link to the times is only that it shares the Taipei Grand Mosque premises.",
+      "Taichung, Kaohsiung, Tainan and Hsinchu have their own mosques (not researched); the Taipei page says times outside Taipei must be adjusted locally.",
+      "The mosque's site also links a mosque-display web app (prayer-times.mosqueprayers.workers.dev) whose code takes times from the AlAdhan API with a configurable method (ISNA is the default in its code); the configured method is unknown."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": {
+       "fajr": 0,
+       "sunrise": 0,
+       "dhuhr": 0,
+       "asr": 0,
+       "maghrib": 4,
+       "isha": 0
+      },
+      "notes": "Ramadan note: suhoor (Fajr) per MWL 18.0 deg and the Central Weather Administration 2026 almanac for Taipei; iftar (Maghrib) has a manual 4-minute ihtiyat approved by the imam. Stopping to eat about 10 minutes before the Fajr adhan is advised (a recommendation, not a timetable offset). Other cities adjust locally."
+     },
+     "official_timetable_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+       "source_type": "primary",
+       "publisher": "Taipei Grand Mosque",
+       "quote": "Calculation Standard: The Fajr (Suhoor) time is calculated based on the Muslim World League standard (Fajr 18.0 degrees) and the 2026 Astronomical Almanac issued by the Central Weather Administration.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+       "source_type": "primary",
+       "publisher": "Taipei Grand Mosque",
+       "quote": "Iftar Safety Buffer: In accordance with the local practice of the Taipei Grand Mosque and the habits of the Muslim community in Taiwan, a 4-minute safety buffer (Ihtiyat) has been manually added to the Iftar time, which has been reviewed and approved by the Imam.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "offsets_min": {
+         "maghrib": 4
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+       "source_type": "primary",
+       "publisher": "Taipei Grand Mosque",
+       "quote": "附註：封齋時間參照伊斯蘭世界聯盟 （Muslim World League） 慣用的計算標準［Fajr 18.0 degrees］及中央氣象局编印之二0二六年天文日（台北時問表），",
+       "quote_language": "zh",
+       "quote_gloss_en": "Note: the fasting-start time follows the calculation standard customarily used by the Muslim World League [Fajr 18.0 degrees] and the 2026 astronomical almanac (Taipei table) printed by the Central Weather Bureau.",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "The mosque's own page states Fajr 18.0 deg (MWL) and a 4-minute ihtiyat on iftar/Maghrib; Isha, Asr school and any high-latitude rule are not stated.",
+      "doubts": [
+       "The statement is in a Ramadan note; whether the daily (non-Ramadan) table uses the same rules is not stated.",
+       "Isha angle/interval and Asr school not stated.",
+       "Not evidence, only an observation for the owner: on 2026-10-27 the page's clock widgets showed Fajr 04:50, Asr 15:40, Maghrib 17:26, Isha 18:55; for Taipei (25.03N 121.54E) I compute Fajr 18 deg 04:41 (16 deg 04:50), Hanafi Asr 15:40, sunset 17:17, Isha 18 deg 18:34. So the daily widget does not match Fajr 18 deg; it may show congregation or stale times."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No prayer-time publication or methodology of the Chinese Muslim Association itself was found.",
+      "doubts": [
+       "The association is headquartered at the Taipei Grand Mosque (a1), whose published parameters may be the de facto ones, but no source says so."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "TW",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Taipei Grand Mosque",
+    "name_original": "台北清真寺",
+    "type": "official_timetable_publisher",
+    "scope": "city_list",
+    "regions": [],
+    "cities": [
+     "TW/taipei"
+    ],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 4,
+      "isha": 0
+     },
+     "notes": "Ramadan note: suhoor (Fajr) per MWL 18.0 deg and the Central Weather Administration 2026 almanac for Taipei; iftar (Maghrib) has a manual 4-minute ihtiyat approved by the imam. Stopping to eat about 10 minutes before the Fajr adhan is advised (a recommendation, not a timetable offset). Other cities adjust locally."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Chinese Muslim Association",
+    "name_original": "中國回教協會",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "source_type": "primary",
+    "publisher": "Taipei Grand Mosque",
+    "quote": "Regional Adjustments: For Suhoor and Iftar times in cities outside of Taipei, please adjust accordingly or consult your nearest local mosque.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Taipei_Grand_Mosque",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The mosque houses the headquarters of the Chinese Muslim Association, the largest Islamic organization in Taiwan.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "source_type": "primary",
+    "publisher": "Taipei Grand Mosque",
+    "quote": "Calculation Standard: The Fajr (Suhoor) time is calculated based on the Muslim World League standard (Fajr 18.0 degrees) and the 2026 Astronomical Almanac issued by the Central Weather Administration.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "source_type": "primary",
+    "publisher": "Taipei Grand Mosque",
+    "quote": "Iftar Safety Buffer: In accordance with the local practice of the Taipei Grand Mosque and the habits of the Muslim community in Taiwan, a 4-minute safety buffer (Ihtiyat) has been manually added to the Iftar time, which has been reviewed and approved by the Imam.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "offsets_min": {
+      "maghrib": 4
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+    "source_type": "primary",
+    "publisher": "Taipei Grand Mosque",
+    "quote": "附註：封齋時間參照伊斯蘭世界聯盟 （Muslim World League） 慣用的計算標準［Fajr 18.0 degrees］及中央氣象局编印之二0二六年天文日（台北時問表），",
+    "quote_language": "zh",
+    "quote_gloss_en": "Note: the fasting-start time follows the calculation standard customarily used by the Muslim World League [Fajr 18.0 degrees] and the 2026 astronomical almanac (Taipei table) printed by the Central Weather Bureau.",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Taipei Grand Mosque publishes its own timetable page for Taipei and tells other cities to adjust or ask their local mosque; it houses the headquarters of the Chinese Muslim Association (secondary source). There is no state Islamic authority. | a1: The mosque's own page states Fajr 18.0 deg (MWL) and a 4-minute ihtiyat on iftar/Maghrib; Isha, Asr school and any high-latitude rule are not stated. | a2: No prayer-time publication or methodology of the Chinese Muslim Association itself was found.",
+   "doubts": [
+    "No page of the Chinese Muslim Association itself publishing prayer times was found; its link to the times is only that it shares the Taipei Grand Mosque premises.",
+    "Taichung, Kaohsiung, Tainan and Hsinchu have their own mosques (not researched); the Taipei page says times outside Taipei must be adjusted locally.",
+    "The mosque's site also links a mosque-display web app (prayer-times.mosqueprayers.workers.dev) whose code takes times from the AlAdhan API with a configurable method (ISNA is the default in its code); the configured method is unknown.",
+    "The statement is in a Ramadan note; whether the daily (non-Ramadan) table uses the same rules is not stated.",
+    "Isha angle/interval and Asr school not stated.",
+    "Not evidence, only an observation for the owner: on 2026-10-27 the page's clock widgets showed Fajr 04:50, Asr 15:40, Maghrib 17:26, Isha 18:55; for Taipei (25.03N 121.54E) I compute Fajr 18 deg 04:41 (16 deg 04:50), Hanafi Asr 15:40, sunset 17:17, Isha 18 deg 18:34. So the daily widget does not match Fajr 18 deg; it may show congregation or stale times.",
+    "The association is headquartered at the Taipei Grand Mosque (a1), whose published parameters may be the de facto ones, but no source says so."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No page of the Chinese Muslim Association itself publishing prayer times was found; its link to the times is only that it shares the Taipei Grand Mosque premises.",
+    "authorities: Taichung, Kaohsiung, Tainan and Hsinchu have their own mosques (not researched); the Taipei page says times outside Taipei must be adjusted locally.",
+    "authorities: The mosque's site also links a mosque-display web app (prayer-times.mosqueprayers.workers.dev) whose code takes times from the AlAdhan API with a configurable method (ISNA is the default in its code); the configured method is unknown."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "only one domain states ['fajr_angle']"
+    ],
+    "scope": "city_list",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "domain": "taipeimosque.org.tw",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Taipei_Grand_Mosque",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "domain": "taipeimosque.org.tw",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "domain": "taipeimosque.org.tw",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+    "domain": "taipeimosque.org.tw",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No page of the Chinese Muslim Association itself publishing prayer times was found; its link to the times is only that it shares the Taipei Grand Mosque premises.; authorities: Taichung, Kaohsiung, Tainan and Hsinchu have their own mosques (not researched); the Taipei page says times outside Taipei must be adjusted locally.; authorities: The mosque's site also links a mosque-display w)"
+  ]
+ }
+}

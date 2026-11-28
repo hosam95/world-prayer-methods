@@ -1,0 +1,44 @@
+{
+ "iso2": "KE",
+ "reviewed_by": "claude-subagent",
+ "batch": "s15",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "SUPKEM is the main Muslim umbrella body but no source says it sets prayer times; the Chief Kadhi's office is judicial. For Mombasa and Nairobi the Jamia Mosque Committee (Nairobi), with the Kenya Meteorological Department, is added as city authority c1 via its Ramadhan timetable."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "SUPKEM quote ('Streamlining registration, certification, and community empowerment...') is website tagline text and does not itself state scope or role; the ecoi.net qadi-court sentence is about courts. The Jamia PDF quotes are genuine and in context (Mombasa column present, Suhoor/Iftar only)."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "Country T4 'no national authority'; c1 T4 (no Fajr/Isha parameters). Both follow from the rules."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 3,
+   "note": "Nairobi and Mombasa get c1 (its table has both columns); Nakuru 'unknown'. Coordinates fit. The back-calculated ~18 deg Fajr is labelled not evidence."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "KE/a1",
+   "description": "SUPKEM quote is a tagline, not a statement of scope or role."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "KE/mombasa",
+   "description": "Jamia Mosque Committee (Nairobi) is applied to Mombasa because its table has a Mombasa column; coastal Shafi'i/Bohra communities may follow others (noted in doubts)."
+  }
+ ],
+ "owner_points": [
+  "Is a Nairobi mosque committee's Ramadan timetable acceptable as the authority for Mombasa?",
+  "Should the Kenya Meteorological Department be researched as a possible authority?"
+ ]
+}

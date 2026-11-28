@@ -1,0 +1,107 @@
+{
+ "city_id": "SY/latakia",
+ "city": "Latakia",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "SY.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SY/latakia",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://masjidak.mow.gov.sy/",
+    "source_type": "primary",
+    "publisher": "Syrian Ministry of Awqaf (Masjedk app site)",
+    "quote": "تطبيق رسمي تابع لوزارة الأوقاف السورية مصمم لربط المسلمين ببيوت الله بطريقة سهلة, يوفر التطبيق معلومات دقيقة عن المساجد، أوقات الصلاة، والأنشطة الدينية في جميع أنحاء سوريا.",
+    "quote_language": "ar",
+    "quote_gloss_en": "An official app of the Syrian Ministry of Awqaf ... it provides accurate information about mosques, prayer times and religious activities throughout Syria.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://masjidak.mow.gov.sy/",
+    "source_type": "primary",
+    "publisher": "Syrian Ministry of Awqaf (Masjedk app site)",
+    "quote": "اعرف أوقات الصلاة بناءً على موقعك الجغرافي، وانسخها وشاركها",
+    "quote_language": "ar",
+    "quote_gloss_en": "Know the prayer times based on your geographic location, copy and share them.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "The Ministry's official app publishes location-based prayer times for all of Syria; no regional or city authority was found.",
+   "doubts": [
+    "The Ministry's calculation parameters themselves are not published (see country notes)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:43Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Awqaf, Syrian Arab Republic (Syrian Ministry of Endowments)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary publication of the Syrian Ministry of Awqaf stating the calculation method was found (ministry site mow.gov.sy and its Masjedk app pages masjidak.mow.gov.sy publish prayer times 'based on geographic location' but no angles or offsets). Both secondary sources attribute the 'Egyptian General Authority of Survey' method to Syria but disagree on the numbers: PrayTimes.org lists 19.5° Fajr / 17.5° Isha (and Maghrib = sunset), while ITL (self-described tentative) lists 20° Fajr / 18° Isha. Asr school, high-latitude rule and fixed minute offsets are not documented in any source found. A human decision is required to choose between the two secondary attributions or to obtain a primary statement from the Ministry."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://masjidak.mow.gov.sy/",
+    "domain": "mow.gov.sy",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://masjidak.mow.gov.sy/",
+    "domain": "mow.gov.sy",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Fajr angle: 19.5 (PrayTimes) vs 20 (ITL) — unresolved; a1: Isha angle: 17.5 (PrayTimes) vs 18 (ITL) — unresolved; a1: Asr school (standard vs hanafi) not stated in any source found; a1: High-latitude rule not stated in any source found (moot below 37.1°N, but required for completeness); a1: No fixed minute offsets or Maghrib precaution documented; a1: Masjedk app may compute times from an unpu)"
+  ]
+ }
+}

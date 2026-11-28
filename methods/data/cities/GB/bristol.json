@@ -1,0 +1,62 @@
+{
+ "city_id": "GB/bristol",
+ "city": "Bristol",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GB/bristol",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Nothing Bristol-specific was found: no city council or unified timetable, and the mosque timetables found (Bristol Jamia Mosque website, Al-Baseera Bristol monthly PDF) print times without stating a method.",
+   "doubts": [
+    "Bristol is not in Wifaqul Ulama's list of city timetables.",
+    "Al-Baseera Bristol's August 2026 PDF (https://albaseera.org/wp-content/uploads/2026/07/Augst-2026.pdf) and bristoljamiamosque.co.uk give daily times but no method; the method could only be inferred by fitting angles, which was not done.",
+    "The UK has no national authority; mosques follow different community timetables (a1/a2 observation tables, a3 Moonsighting Committee, a4 ICOUK, Wifaqul Ulama 18/15 deg). Which one each local mosque uses was not established."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "|lat| 51.5 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 51.5 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies",
+   "Qwen: contested (authorities: London Central Mosque / Islamic Cultural Centre publishes a timetable (PDF) but I found no statement of its method; an app claims MWL 18/17, unverified.; authorities: HMNAO supplies sunrise, noon, Asr and sunset for most UK timetables but does not itself set Fajr/Isha rules.; authorities: Birmingham Central Mosque and other city timetables were not researched (budget).; a2: No primary)"
+  ]
+ }
+}

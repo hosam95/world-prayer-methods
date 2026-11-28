@@ -1,0 +1,529 @@
+{
+ "iso2": "CH",
+ "country": "Switzerland",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "CH",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Federation of Islamic Umbrella Organisations of Switzerland (FIDS)",
+      "name_original": "Föderation islamischer Dachorganisationen Schweiz",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (multi-ethnic umbrella)",
+      "official_timetable_url": "https://fids.ch/gebetszeiten/"
+     },
+     {
+      "id": "a2",
+      "name": "Diyanet timetable (Turkish-Islamic Foundation for Switzerland mosques)",
+      "name_original": "Diyanet İşleri Başkanlığı",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Turkish, Hanafi)",
+      "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://fids.ch/gebetszeiten/",
+      "source_type": "primary",
+      "publisher": "FIDS",
+      "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+      "quote_language": "de",
+      "quote_gloss_en": "FIDS prayer-times page with per-city timetables (Basel, Bern, ... Zürich).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://fids.ch/gebetszeiten/",
+      "source_type": "primary",
+      "publisher": "FIDS",
+      "quote": "Föderation islamischer Dachorganisationen Schweiz Bahnstrasse 80 8105 Regensdorf ZH",
+      "quote_language": "de",
+      "quote_gloss_en": "Federation of Islamic Umbrella Organisations of Switzerland, Regensdorf ZH (publisher of the page).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "quote": "Prayer times for Zurih are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No state Islamic authority in Switzerland; FIDS, the main national umbrella, publishes per-city timetables (and the SwissMosque app), and Turkish mosques have the Diyanet timetable.",
+     "doubts": [
+      "FIDS per-city pages (e.g. /gebetszeiten/zuerich/) return a WordPress error, so FIDS's timetable source is unknown.",
+      "Cantonal umbrellas (e.g. VIOZ Zürich) and the Swiss Turkish Diyanet foundation's own pages not researched."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": "https://fids.ch/gebetszeiten/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://fids.ch/gebetszeiten/",
+       "source_type": "primary",
+       "publisher": "FIDS",
+       "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+       "quote_language": "de",
+       "quote_gloss_en": "FIDS per-city prayer-times list.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "FIDS lists per-city timetables but the city pages were broken (HTTP 500) and no methodology was found.",
+      "doubts": [
+       "All parameters unknown.",
+       "Third-party sites (Bladi) label a 'Suisse - MWL 18/17' method; not attributable to FIDS."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Diyanet common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak (Fajr) uses the same measure.",
+      "offsets_min": null,
+      "notes": "On 27 Oct 2026 the Diyanet Zurich page showed Fajr 05:18, Sun 06:54, Maghrib 17:25, Isha 18:49 with 'Astronomik Sunrise 07:01 / Sunset 17:18' (sunrise -7, maghrib +7; observation, not evidence)."
+     },
+     "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+       "source_type": "secondary",
+       "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+       "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+       "quote_language": "tr",
+       "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+       "supports": {
+        "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+       "source_type": "secondary",
+       "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+       "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+       "quote_language": "tr",
+       "quote_gloss_en": "Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of civil-society organisations active in Europe.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only the Europe high-latitude cap is evidenced (secondary news quoting the Diyanet official); Diyanet's Fajr/Isha angles and temkin were not found in a citable Diyanet source.",
+      "doubts": [
+       "Fajr/Isha angles not stated by a citable source; the timetable itself matches about 18/16 (see notes), like the IGGÖ congress method (AT).",
+       "Temkin offsets not stated in a citable source; the timetable shows sunrise and maghrib 7 min from its own 'astronomical' values.",
+       "How 'one third of the shar'i night' is measured is not stated.",
+       "Asr school not found."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "CH/zurich",
+     "place_name": "Zurih",
+     "rows": [
+      {
+       "date": "2027-01-01",
+       "fajr": "06:21",
+       "sunrise": "08:06",
+       "dhuhr": "12:34",
+       "asr": "14:31",
+       "maghrib": "16:52",
+       "isha": "18:25"
+      },
+      {
+       "date": "2027-01-11",
+       "fajr": "06:21",
+       "sunrise": "08:04",
+       "dhuhr": "12:38",
+       "asr": "14:41",
+       "maghrib": "17:03",
+       "isha": "18:34"
+      },
+      {
+       "date": "2027-01-21",
+       "fajr": "06:16",
+       "sunrise": "07:58",
+       "dhuhr": "12:42",
+       "asr": "14:53",
+       "maghrib": "17:16",
+       "isha": "18:46"
+      },
+      {
+       "date": "2027-01-31",
+       "fajr": "06:08",
+       "sunrise": "07:47",
+       "dhuhr": "12:44",
+       "asr": "15:05",
+       "maghrib": "17:31",
+       "isha": "18:58"
+      },
+      {
+       "date": "2027-02-05",
+       "fajr": "06:02",
+       "sunrise": "07:40",
+       "dhuhr": "12:45",
+       "asr": "15:12",
+       "maghrib": "17:39",
+       "isha": "19:05"
+      },
+      {
+       "date": "2027-02-10",
+       "fajr": "05:56",
+       "sunrise": "07:33",
+       "dhuhr": "12:45",
+       "asr": "15:18",
+       "maghrib": "17:47",
+       "isha": "19:12"
+      },
+      {
+       "date": "2027-02-20",
+       "fajr": "05:41",
+       "sunrise": "07:17",
+       "dhuhr": "12:45",
+       "asr": "15:30",
+       "maghrib": "18:03",
+       "isha": "19:26"
+      }
+     ],
+     "column_notes": "fajr=Fajr (Diyanet İmsak column, the only dawn column), sunrise=Sun, dhuhr=Dhuhr, asr=Asr, maghrib=Maghrib, isha=Isha.",
+     "notes": "Diyanet 'Yearly Prayer Times for Zurih' (Zurich)."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "CH",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Federation of Islamic Umbrella Organisations of Switzerland (FIDS)",
+    "name_original": "Föderation islamischer Dachorganisationen Schweiz",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (multi-ethnic umbrella)",
+    "official_timetable_url": "https://fids.ch/gebetszeiten/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Diyanet timetable (Turkish-Islamic Foundation for Switzerland mosques)",
+    "name_original": "Diyanet İşleri Başkanlığı",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Turkish, Hanafi)",
+    "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Diyanet common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak (Fajr) uses the same measure.",
+     "offsets_min": null,
+     "notes": "On 27 Oct 2026 the Diyanet Zurich page showed Fajr 05:18, Sun 06:54, Maghrib 17:25, Isha 18:49 with 'Astronomik Sunrise 07:01 / Sunset 17:18' (sunrise -7, maghrib +7; observation, not evidence)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://fids.ch/gebetszeiten/",
+    "source_type": "primary",
+    "publisher": "FIDS",
+    "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+    "quote_language": "de",
+    "quote_gloss_en": "FIDS prayer-times page with per-city timetables (Basel, Bern, ... Zürich).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://fids.ch/gebetszeiten/",
+    "source_type": "primary",
+    "publisher": "FIDS",
+    "quote": "Föderation islamischer Dachorganisationen Schweiz Bahnstrasse 80 8105 Regensdorf ZH",
+    "quote_language": "de",
+    "quote_gloss_en": "Federation of Islamic Umbrella Organisations of Switzerland, Regensdorf ZH (publisher of the page).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı",
+    "quote": "Prayer times for Zurih are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://fids.ch/gebetszeiten/",
+    "source_type": "primary",
+    "publisher": "FIDS",
+    "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+    "quote_language": "de",
+    "quote_gloss_en": "FIDS per-city prayer-times list.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+    "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+    "supports": {
+     "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+    "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+    "quote_language": "tr",
+    "quote_gloss_en": "Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of civil-society organisations active in Europe.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No state Islamic authority in Switzerland; FIDS, the main national umbrella, publishes per-city timetables (and the SwissMosque app), and Turkish mosques have the Diyanet timetable. | a1: FIDS lists per-city timetables but the city pages were broken (HTTP 500) and no methodology was found. | a2: Only the Europe high-latitude cap is evidenced (secondary news quoting the Diyanet official); Diyanet's Fajr/Isha angles and temkin were not found in a citable Diyanet source.",
+   "doubts": [
+    "FIDS per-city pages (e.g. /gebetszeiten/zuerich/) return a WordPress error, so FIDS's timetable source is unknown.",
+    "Cantonal umbrellas (e.g. VIOZ Zürich) and the Swiss Turkish Diyanet foundation's own pages not researched.",
+    "All parameters unknown.",
+    "Third-party sites (Bladi) label a 'Suisse - MWL 18/17' method; not attributable to FIDS.",
+    "Fajr/Isha angles not stated by a citable source; the timetable itself matches about 18/16 (see notes), like the IGGÖ congress method (AT).",
+    "Temkin offsets not stated in a citable source; the timetable shows sunrise and maghrib 7 min from its own 'astronomical' values.",
+    "How 'one third of the shar'i night' is measured is not stated.",
+    "Asr school not found."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: FIDS per-city pages (e.g. /gebetszeiten/zuerich/) return a WordPress error, so FIDS's timetable source is unknown.",
+    "authorities: Cantonal umbrellas (e.g. VIOZ Zürich) and the Swiss Turkish Diyanet foundation's own pages not researched."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:14Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://fids.ch/gebetszeiten/",
+    "domain": "fids.ch",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://fids.ch/gebetszeiten/",
+    "domain": "fids.ch",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://fids.ch/gebetszeiten/",
+    "domain": "fids.ch",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: FIDS per-city pages (e.g. /gebetszeiten/zuerich/) return a WordPress error, so FIDS's timetable source is unknown.; authorities: Cantonal umbrellas (e.g. VIOZ Zürich) and the Swiss Turkish Diyanet foundation's own pages not researched.)"
+  ]
+ }
+}

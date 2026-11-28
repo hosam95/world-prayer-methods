@@ -1,0 +1,270 @@
+{
+ "iso2": "GR",
+ "country": "Greece",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "GR",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Muftis of Thrace (Komotini, Xanthi, Didymoteicho; state-appointed)",
+      "name_original": "Μουφτήδες της Θράκης",
+      "type": "religious_council",
+      "scope": "region",
+      "regions": [
+       "Eastern Macedonia and Thrace (Western Thrace)"
+      ],
+      "cities": [],
+      "community": "Sunni (Muslim minority of Thrace)",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.iefimerida.gr/ellada/gg-thriskeymaton-politeia-tima-ramazani",
+      "source_type": "secondary",
+      "publisher": "iefimerida.gr (quoting ΑΠΕ-ΜΠΕ)",
+      "quote": "στο επίσημο Ιφτάρ (δείπνο κατάλυσης της νηστείας) που παρέθεσαν απόψε στην Ξάνθη οι τρεις Τοποτηρητές Μουφτήδες της Θράκης σε θεσμικούς εκπροσώπους και παράγοντες της μουσουλμανικής μειονότητας",
+      "quote_language": "el",
+      "quote_gloss_en": "at the official iftar given tonight in Xanthi by the three interim (locum tenens) Muftis of Thrace to institutional representatives and figures of the Muslim minority",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Greece",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "Consequently, the Mufti, as a religious leader of all the Muslims in Greece, was given power by law to make decisions regarding the personal status of the Muslim minority.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The only state-recognised Muslim religious officials are the muftis of Thrace, but no page showing them (or anyone) publishing an official prayer timetable was found; Athens and Thessaloniki have no mufti.",
+     "doubts": [
+      "No official prayer timetable found for Greece; neither listed city (Athens, Thessaloniki) is in the muftis' region.",
+      "News reports describe rival elected muftis alongside the state-appointed ones in Komotini and Xanthi; their timetables, if any, were not found.",
+      "Diyanet (Turkey) lists Greek towns on namazvakitleri.diyanet.gov.tr; whether Greek Muslims or the muftis follow it is not evidenced.",
+      "No Athens community organisation (e.g. the Muslim Association of Greece, the state-run Votanikos mosque) was seen publishing a timetable."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://www.iefimerida.gr/ellada/gg-thriskeymaton-politeia-tima-ramazani",
+       "source_type": "secondary",
+       "publisher": "iefimerida.gr (quoting ΑΠΕ-ΜΠΕ)",
+       "quote": "οι τρεις Τοποτηρητές Μουφτήδες της Θράκης",
+       "quote_language": "el",
+       "quote_gloss_en": "the three interim Muftis of Thrace",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or calculation statement from the muftis of Thrace was found.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school and offsets all unknown.",
+       "Whether the Thrace community follows Diyanet (Turkey) calculations is plausible but not evidenced."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "GR",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Muftis of Thrace (Komotini, Xanthi, Didymoteicho; state-appointed)",
+    "name_original": "Μουφτήδες της Θράκης",
+    "type": "religious_council",
+    "scope": "region",
+    "regions": [
+     "Eastern Macedonia and Thrace (Western Thrace)"
+    ],
+    "cities": [],
+    "community": "Sunni (Muslim minority of Thrace)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.iefimerida.gr/ellada/gg-thriskeymaton-politeia-tima-ramazani",
+    "source_type": "secondary",
+    "publisher": "iefimerida.gr (quoting ΑΠΕ-ΜΠΕ)",
+    "quote": "στο επίσημο Ιφτάρ (δείπνο κατάλυσης της νηστείας) που παρέθεσαν απόψε στην Ξάνθη οι τρεις Τοποτηρητές Μουφτήδες της Θράκης σε θεσμικούς εκπροσώπους και παράγοντες της μουσουλμανικής μειονότητας",
+    "quote_language": "el",
+    "quote_gloss_en": "at the official iftar given tonight in Xanthi by the three interim (locum tenens) Muftis of Thrace to institutional representatives and figures of the Muslim minority",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Greece",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Consequently, the Mufti, as a religious leader of all the Muslims in Greece, was given power by law to make decisions regarding the personal status of the Muslim minority.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.iefimerida.gr/ellada/gg-thriskeymaton-politeia-tima-ramazani",
+    "source_type": "secondary",
+    "publisher": "iefimerida.gr (quoting ΑΠΕ-ΜΠΕ)",
+    "quote": "οι τρεις Τοποτηρητές Μουφτήδες της Θράκης",
+    "quote_language": "el",
+    "quote_gloss_en": "the three interim Muftis of Thrace",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The only state-recognised Muslim religious officials are the muftis of Thrace, but no page showing them (or anyone) publishing an official prayer timetable was found; Athens and Thessaloniki have no mufti. | a1: No timetable or calculation statement from the muftis of Thrace was found.",
+   "doubts": [
+    "No official prayer timetable found for Greece; neither listed city (Athens, Thessaloniki) is in the muftis' region.",
+    "News reports describe rival elected muftis alongside the state-appointed ones in Komotini and Xanthi; their timetables, if any, were not found.",
+    "Diyanet (Turkey) lists Greek towns on namazvakitleri.diyanet.gov.tr; whether Greek Muslims or the muftis follow it is not evidenced.",
+    "No Athens community organisation (e.g. the Muslim Association of Greece, the state-run Votanikos mosque) was seen publishing a timetable.",
+    "Fajr/Isha angles, Asr school and offsets all unknown.",
+    "Whether the Thrace community follows Diyanet (Turkey) calculations is plausible but not evidenced."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No official prayer timetable found for Greece; neither listed city (Athens, Thessaloniki) is in the muftis' region.",
+    "authorities: News reports describe rival elected muftis alongside the state-appointed ones in Komotini and Xanthi; their timetables, if any, were not found.",
+    "authorities: Diyanet (Turkey) lists Greek towns on namazvakitleri.diyanet.gov.tr; whether Greek Muslims or the muftis follow it is not evidenced.",
+    "authorities: No Athens community organisation (e.g. the Muslim Association of Greece, the state-run Votanikos mosque) was seen publishing a timetable."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "region",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://www.iefimerida.gr/ellada/gg-thriskeymaton-politeia-tima-ramazani",
+    "domain": "iefimerida.gr",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Greece",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.iefimerida.gr/ellada/gg-thriskeymaton-politeia-tima-ramazani",
+    "domain": "iefimerida.gr",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official prayer timetable found for Greece; neither listed city (Athens, Thessaloniki) is in the muftis' region.; authorities: News reports describe rival elected muftis alongside the state-appointed ones in Komotini and Xanthi; their timetables, if any, were not found.; authorities: Diyanet (Turkey) lists Greek towns on namazvakitleri.diyanet.gov.tr; whether Greek Muslims or the m)"
+  ]
+ }
+}

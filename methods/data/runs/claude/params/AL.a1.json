@@ -1,0 +1,52 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "KMSH publishes a yearly calendar (PDF) computed for Tirana (41°20' N, 19°49' E) with fixed per-city minute shifts for other towns (e.g. Durrës +2, Korçë -5, Prishtinë -4, Shkup -6); the same shift applies to all prayers. No angles, Asr school or precaution minutes are stated. namaz.kmsh.al is a JavaScript app fed by an API (no method text)."
+  },
+  "official_timetable_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+      "source_type": "primary",
+      "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+      "quote": "Llogaritja në minuta e lëvizjes së orarit të faljes, nga pika e referimit - Tiranë, për disa nga qytetet e Shqipërisë dhe trevat shqiptare.",
+      "quote_language": "sq",
+      "quote_gloss_en": "Calculation in minutes of the shift of the prayer timetable from the reference point Tirana, for some cities of Albania and Albanian-inhabited areas.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namaz.kmsh.al/",
+      "source_type": "primary",
+      "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH)",
+      "quote": "Kohët e namazit për qytetet e Shqipërisë, Kosovës dhe Maqedonisë së Veriut.",
+      "quote_language": "sq",
+      "quote_gloss_en": "Prayer times for the cities of Albania, Kosovo and North Macedonia.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The official KMSH calendar and web timetable exist, but neither states Fajr/Isha angles, Asr school or offsets.",
+    "doubts": [
+      "Fajr and Isha angles not stated in any KMSH source found.",
+      "Asr school and precaution minutes not stated.",
+      "Other towns use a fixed Tirana shift rather than their own computation; a timetable back-calculation is needed."
+    ],
+    "contested": false
+  }
+}

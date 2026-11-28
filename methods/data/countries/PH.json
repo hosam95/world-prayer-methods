@@ -1,0 +1,237 @@
+{
+ "iso2": "PH",
+ "country": "Philippines",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "PH",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Bangsamoro Darul Ifta'",
+      "name_original": "Bangsamoro Darul Ifta'",
+      "type": "fatwa_body",
+      "scope": "region",
+      "regions": [
+       "Bangsamoro Autonomous Region in Muslim Mindanao (BARMM)"
+      ],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://bangsamoro.gov.ph/news/latest-news/eidl-fitr-to-be-held-april-22-in-ph-after-moon-not-sighted-bangsamoro-darul-ifta-says/",
+      "source_type": "primary",
+      "publisher": "BARMM Official Website (Bangsamoro Government)",
+      "quote": "COTABATO CITY—The Bangsamoro Darul Ifta (BDI) announced tonight, April 20, that the crescent moon was not sighted, signifying that Eid’l Fitr will be on Saturday, April 22, 2023.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The Bangsamoro Darul Ifta is the official regional fatwa body (its moon-sighting role is on the BARMM government site), but no prayer timetable from it was retrievable, none of the 11 listed cities lies in BARMM, and no national body publishing prayer times was found.",
+     "doubts": [
+      "bdi.bangsamoro.gov.ph currently returns an Under Construction page; search snippets mention a BARMM prayer time schedule there, unverified.",
+      "The National Commission on Muslim Filipinos (NCMF) may coordinate nationally; no prayer timetable from it found.",
+      "Zamboanga, Davao and Cagayan de Oro are outside BARMM; whether BDI times are used there is unknown."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://ihadis.com/en/countries/philippines",
+       "source_type": "secondary",
+       "publisher": "iHadis (prayer-time website)",
+       "quote": "The Islamic Prayer Times for Philippines are calculated based on Manila , using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in the region.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No parameters from the Bangsamoro Darul Ifta found (website offline); only a secondary template sentence asserting Karachi.",
+      "doubts": [
+       "All parameters unknown.",
+       "The iHadis Karachi sentence is template text repeated identically for every country page (China, Japan, Philippines, Myanmar, Viet Nam); it is not evidence of local practice."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "PH",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Bangsamoro Darul Ifta'",
+    "name_original": "Bangsamoro Darul Ifta'",
+    "type": "fatwa_body",
+    "scope": "region",
+    "regions": [
+     "Bangsamoro Autonomous Region in Muslim Mindanao (BARMM)"
+    ],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://bangsamoro.gov.ph/news/latest-news/eidl-fitr-to-be-held-april-22-in-ph-after-moon-not-sighted-bangsamoro-darul-ifta-says/",
+    "source_type": "primary",
+    "publisher": "BARMM Official Website (Bangsamoro Government)",
+    "quote": "COTABATO CITY—The Bangsamoro Darul Ifta (BDI) announced tonight, April 20, that the crescent moon was not sighted, signifying that Eid’l Fitr will be on Saturday, April 22, 2023.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://ihadis.com/en/countries/philippines",
+    "source_type": "secondary",
+    "publisher": "iHadis (prayer-time website)",
+    "quote": "The Islamic Prayer Times for Philippines are calculated based on Manila , using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in the region.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Bangsamoro Darul Ifta is the official regional fatwa body (its moon-sighting role is on the BARMM government site), but no prayer timetable from it was retrievable, none of the 11 listed cities lies in BARMM, and no national body publishing prayer times was found. | a1: No parameters from the Bangsamoro Darul Ifta found (website offline); only a secondary template sentence asserting Karachi.",
+   "doubts": [
+    "bdi.bangsamoro.gov.ph currently returns an Under Construction page; search snippets mention a BARMM prayer time schedule there, unverified.",
+    "The National Commission on Muslim Filipinos (NCMF) may coordinate nationally; no prayer timetable from it found.",
+    "Zamboanga, Davao and Cagayan de Oro are outside BARMM; whether BDI times are used there is unknown.",
+    "All parameters unknown.",
+    "The iHadis Karachi sentence is template text repeated identically for every country page (China, Japan, Philippines, Myanmar, Viet Nam); it is not evidence of local practice."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: bdi.bangsamoro.gov.ph currently returns an Under Construction page; search snippets mention a BARMM prayer time schedule there, unverified.",
+    "authorities: The National Commission on Muslim Filipinos (NCMF) may coordinate nationally; no prayer timetable from it found.",
+    "authorities: Zamboanga, Davao and Cagayan de Oro are outside BARMM; whether BDI times are used there is unknown."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "region",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://bangsamoro.gov.ph/news/latest-news/eidl-fitr-to-be-held-april-22-in-ph-after-moon-not-sighted-bangsamoro-darul-ifta-says/",
+    "domain": "bangsamoro.gov.ph",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://ihadis.com/en/countries/philippines",
+    "domain": "ihadis.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: bdi.bangsamoro.gov.ph currently returns an Under Construction page; search snippets mention a BARMM prayer time schedule there, unverified.; authorities: The National Commission on Muslim Filipinos (NCMF) may coordinate nationally; no prayer timetable from it found.; authorities: Zamboanga, Davao and Cagayan de Oro are outside BARMM; whether BDI times are used there is unknown.)"
+  ]
+ }
+}

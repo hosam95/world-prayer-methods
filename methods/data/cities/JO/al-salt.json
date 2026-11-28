@@ -1,0 +1,101 @@
+{
+ "city_id": "JO/al-salt",
+ "city": "Al Salt",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "JO/al-salt",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+    "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+    "quote_language": "ar",
+    "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "The national Ministry of Awqaf (a1) publishes the official timetable for this city as the zone table 'عمان، البلقاء، الزرقاء، مادبا'; no regional or community authority with different times exists. The 'city_timetable' edge case means a shared zone table, not a different method.",
+   "doubts": [
+    "Official timetable = Ministry zone table 'عمان، البلقاء، الزرقاء، مادبا'. Al Salt is the capital of Balqa Governorate, which the Ministry lists in the shared Amman-Balqa-Zarqa-Madaba table.",
+    "My own check (praycalc.py, not a quote): the Ministry's default table 'عمان، البلقاء، الزرقاء، مادبا' for 22 Nov and 1 Dec 2026 (e.g. 22/11/2026: 05:45 07:04 12:23 03:14 05:40 06:59) matches Fajr 18 / Isha 18 at Amman within 1 min, with sunrise about 7 min early and Maghrib about 6 min after astronomical sunset; Fajr 19.5 or 20 would be 7-9 min off. At this city's own coordinates the same table is within about 1-2 min of 18/18.",
+    "The Ministry does not state which reference point its shared zone table is computed for (a minute or two of local difference is possible).",
+    "The Ministry page gives times only; no primary statement of angles or offsets."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:36Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 18,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": 0,
+    "dhuhr": 0,
+    "asr": 0,
+    "maghrib": 5,
+    "isha": 0
+   },
+   "notes": "No primary ministry statement of the calculation method was found; the official timetable page (awqaf.gov.jo/ar/Pages/PrayerTime) lists times only, without angles or offsets. Isha is angle-based (18°) per all secondary sources, not a fixed interval. Fajr is contested: two secondary sites say 18°, while ITL (self-described 'tentative') attributes the Egyptian GAO 20°/18° to Jordan, and islamicdates.org claims Jordan's default is MWL (18°/17°). A +5 min Maghrib precaution (after astronomical sunset) is reported by one secondary site only (prayertimesglobal meta description; not verified on the ministry's own site). No Ramadan change, Asr school, or high-latitude rule documented (highest major-city latitude 32.6°N, below high-latitude concerns)."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+    "domain": "awqaf.gov.jo",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (a1: No primary (ministry) statement of Fajr/Isha angles, offsets, Asr school, or high-latitude rule located; a ministry PDF calendar or methodology memo may exist but was not found within budget.; a1: Fajr angle is contested: 18° (fiveprayer.app, prayertimesglobal) vs 20° (ITL, self-described tentative) vs MWL attribution (islamicdates.org).; a1: The +5 min Maghrib offset rests on a single seconda)"
+  ]
+ }
+}

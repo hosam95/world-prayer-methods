@@ -1,0 +1,95 @@
+{
+ "city_id": "TR/istanbul",
+ "city": "Istanbul",
+ "stage": "city",
+ "run": {
+  "dir": "data\\runs\\city",
+  "attempts": 1,
+  "secs": 67,
+  "split_at_utc": "2026-10-12T18:36:57Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TR/istanbul",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/9541/istanbul-prayer-times",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı",
+    "quote": "Fajr 05:41 Sun 07:05 Dhuhr 12:56 Asr 16:03 Maghrib 18:37 Isha 19:56 ... Astronomik Sunrise 07:12 ... Astronomik Sunset 18:30",
+    "quote_language": "tr",
+    "quote_gloss_en": "Diyanet's official Istanbul page: Sun (sunrise) 07:05 vs Astronomical sunrise 07:12 (7 min early) and Maghrib 18:37 vs Astronomical sunset 18:30 (7 min late), matching the national temkin offsets.",
+    "supports": {
+     "offsets_min": {
+      "sunrise": -7,
+      "maghrib": 7
+     }
+    },
+    "retrieved_at": "2025-07-20"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "The Diyanet publishes the official Istanbul timetable directly (city page 9541); no separate Istanbul municipal, provincial, or community authority publishes prayer times, and the observed 7-min temkin offsets on the city page match the national parameters.",
+   "doubts": [
+    "No explicit statement of Fajr 18° / Isha 17° angles found on the Diyanet Istanbul page; angles remain third-party-described for the Diyanet method as noted in the country research."
+   ],
+   "contested": false
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:44Z",
+  "authority_id": "a1",
+  "authority_name": "Presidency of Religious Affairs (T.C. Diyanet İşleri Başkanlığı)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": -7,
+    "dhuhr": 5,
+    "asr": 4,
+    "maghrib": 7,
+    "isha": 0
+   },
+   "notes": "Diyanet's official temkin page (per 1982 Din İşleri Yüksek Kurulu decision, applied since 1983): 7 min temkin on sunrise (shown 7 min earlier) and sunset (Maghrib shown 7 min after sunset), 4 min for Asr, Dhuhr starts 5 min after zenith; no temkin for imsak/Isha. Official city pages corroborate: e.g. Diyadin 'Astronomik Güneş Doğuş 06:12' vs 'Güneş 06:05', 'Astronomik Güneş Batış 17:32' vs 'Akşam 17:39'. Fajr 18° / Isha 17° values are not stated on any page found on diyanet.gov.tr itself; they are stated by third parties describing the Diyanet method. Fazilet Takvimi (rival, non-official calendar) claims Diyanet lowered imsak from -19° to -18° in 1983 and objects to that. No Ramadan-specific change found."
+  },
+  "tier": "T1",
+  "reasons": [
+   "inherits a1 from the country (T1)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/9541/istanbul-prayer-times",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_strong",
+  "certainty": "high",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: No primary Diyanet source found that explicitly states the 18°/17° angles; values rest on third-party descriptions.; a1: No high-latitude rule found (Turkey's max latitude ~41.3° makes this unlikely to be needed).; a1: No Ramadan-specific change found.; a1: Fazilet Takvimi disputes Diyanet's method, advocating -19° for imsak and retained temkin.)"
+  ]
+ }
+}

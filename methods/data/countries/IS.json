@@ -1,0 +1,429 @@
+{
+ "iso2": "IS",
+ "country": "Iceland",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "IS",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Icelandic Muslim Association",
+      "name_original": "Félag múslima á Íslandi",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Islamic Foundation of Iceland",
+      "name_original": "Stofnun múslima á Íslandi",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     },
+     {
+      "id": "a3",
+      "name": "Islamic Cultural Centre of Iceland",
+      "name_original": "Menningarsetur múslima á Íslandi",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "\"The Icelandic Muslim Association\" (Félag múslima á Íslandi) has 569 members.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "\"The Islamic Foundation of Iceland\" (Stofnun múslima á Íslandi) has 870 members.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "\"The Islamic Cultural Centre of Iceland\" (Menningarsetur múslima á Íslandi) has 690 members.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "high_latitude_ruling",
+      "country": null,
+      "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+      "quote": "The time of Fajr and the time of ‘Isha should also be estimated in approximate terms even when there is a sign on the horizon to indicate the time if adhering to the right time were to lead to exceptional hardship such as when the time of ‘Isha or Fajr commences after one third of the night has passed.",
+      "quote_language": "en",
+      "why": "Europe-wide Diyanet/ECFR Congress scheme (2021): Fajr/Isha estimated from the last day with a visible sign, and also estimated where they would fall after one third of the night; relevant to all Nordic countries."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Three small registered Muslim associations exist; none was found publishing a prayer timetable.",
+     "doubts": [
+      "No timetable or method from any Icelandic Muslim organisation found; search results were only calculator sites.",
+      "Reykjavík (64.1 N) has no astronomical twilight for months; summer rule unknown."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or method published by this organisation was found.",
+      "doubts": [
+       "All parameters and the summer rule unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or method published by this organisation was found.",
+      "doubts": [
+       "All parameters and the summer rule unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a3": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a3",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or method published by this organisation was found.",
+      "doubts": [
+       "All parameters and the summer rule unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "IS",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Icelandic Muslim Association",
+    "name_original": "Félag múslima á Íslandi",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Islamic Foundation of Iceland",
+    "name_original": "Stofnun múslima á Íslandi",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a3",
+    "name": "Islamic Cultural Centre of Iceland",
+    "name_original": "Menningarsetur múslima á Íslandi",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "\"The Icelandic Muslim Association\" (Félag múslima á Íslandi) has 569 members.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "\"The Islamic Foundation of Iceland\" (Stofnun múslima á Íslandi) has 870 members.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "\"The Islamic Cultural Centre of Iceland\" (Menningarsetur múslima á Íslandi) has 690 members.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "high_latitude_ruling",
+    "country": null,
+    "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "quote": "The time of Fajr and the time of ‘Isha should also be estimated in approximate terms even when there is a sign on the horizon to indicate the time if adhering to the right time were to lead to exceptional hardship such as when the time of ‘Isha or Fajr commences after one third of the night has passed.",
+    "quote_language": "en",
+    "why": "Europe-wide Diyanet/ECFR Congress scheme (2021): Fajr/Isha estimated from the last day with a visible sign, and also estimated where they would fall after one third of the night; relevant to all Nordic countries."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Three small registered Muslim associations exist; none was found publishing a prayer timetable. | a1: No timetable or method published by this organisation was found. | a2: No timetable or method published by this organisation was found. | a3: No timetable or method published by this organisation was found.",
+   "doubts": [
+    "No timetable or method from any Icelandic Muslim organisation found; search results were only calculator sites.",
+    "Reykjavík (64.1 N) has no astronomical twilight for months; summer rule unknown.",
+    "All parameters and the summer rule unknown.",
+    "All parameters and the summer rule unknown.",
+    "All parameters and the summer rule unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No timetable or method from any Icelandic Muslim organisation found; search results were only calculator sites.",
+    "authorities: Reykjavík (64.1 N) has no astronomical twilight for months; summer rule unknown."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a3": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Iceland",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No timetable or method from any Icelandic Muslim organisation found; search results were only calculator sites.; authorities: Reykjavík (64.1 N) has no astronomical twilight for months; summer rule unknown.)"
+  ]
+ }
+}

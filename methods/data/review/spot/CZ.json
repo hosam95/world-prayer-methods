@@ -1,0 +1,43 @@
+{
+ "iso2": "CZ",
+ "reviewed_by": "claude-subagent",
+ "batch": "s18",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "UMO is community scope; Islamic Foundation in Prague (c1) runs UMO business per cs.wikipedia, so c1 may equal a1 (own doubt). Turkish prayer room in Strasnice unresearched."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 4,
+   "note": "Both UMO claims reuse one quote (condemnation of the Paris attacks): shows UMO speaking as a national body but says nothing on prayer times; the 'usage' use is irrelevant. cs.wikipedia quote is genuine."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no parameters. Prague's Ramadan PDF has 7 verified rows but no timetable job/fit was run (city-specific authority)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Prague city-specific c1 fits; lat 50.1 flag is real."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "CZ/praha-prague",
+   "description": "A primary Prague timetable (islam.cz PDF) is verified but no fit was run; Qwen's own reading (Fajr ~67 min before sunrise, Isha ~68 after Maghrib, about 12 degrees) is unverified and far from 18."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://www.umocr.cz/",
+   "description": "Condemnation statement used as 'usage' for prayer times."
+  }
+ ],
+ "owner_points": [
+  "Prague: the Islamic Foundation timetable seems to use a small twilight angle (~12 degrees by Qwen's reading); owner to decide whether it is the method, and whether c1 merges with a1."
+ ]
+}

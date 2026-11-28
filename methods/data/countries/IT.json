@@ -1,0 +1,224 @@
+{
+ "iso2": "IT",
+ "country": "Italy",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "IT",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Union of Islamic Communities of Italy (UCOII)",
+      "name_original": "Unione delle Comunità Islamiche d'Italia",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.dire.it/12-04-2021/621135-comincia-il-ramadan-ma-la-preghiera-e-anticipata-per-rispettare-il-coprifuoco/",
+      "source_type": "secondary",
+      "publisher": "Agenzia Dire",
+      "quote": "spiega alla ‘Dire’ Yassine Lafram, presidente dell’Unione delle comunità islamiche d’Italia (Ucoii) e della comunità bolognese",
+      "quote_language": "it",
+      "quote_gloss_en": "explains Yassine Lafram, president of UCOII, about adapting the last evening prayer schedule in mosques during the 2021 curfew (no timetable).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://religionlink.com/database/the-union-of-islamic-communities-in-italy/",
+      "source_type": "secondary",
+      "publisher": "ReligionLink",
+      "quote": "is an organization that holds conferences on the relationship between Italian Muslims and the government",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No state authority and no national timetable found; UCOII is the largest network but no published timetable or method was located (ucoii.org returned an empty page).",
+     "doubts": [
+      "Grande Moschea di Roma (Centro Islamico Culturale d'Italia), COREIS and Confederazione Islamica Italiana sites did not respond; not assessed.",
+      "Diyanet's Europe calendar covers Italian cities but no Italian body was shown to adopt it."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No UCOII timetable or method found.",
+      "doubts": [
+       "All parameters unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "IT",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Union of Islamic Communities of Italy (UCOII)",
+    "name_original": "Unione delle Comunità Islamiche d'Italia",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.dire.it/12-04-2021/621135-comincia-il-ramadan-ma-la-preghiera-e-anticipata-per-rispettare-il-coprifuoco/",
+    "source_type": "secondary",
+    "publisher": "Agenzia Dire",
+    "quote": "spiega alla ‘Dire’ Yassine Lafram, presidente dell’Unione delle comunità islamiche d’Italia (Ucoii) e della comunità bolognese",
+    "quote_language": "it",
+    "quote_gloss_en": "explains Yassine Lafram, president of UCOII, about adapting the last evening prayer schedule in mosques during the 2021 curfew (no timetable).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://religionlink.com/database/the-union-of-islamic-communities-in-italy/",
+    "source_type": "secondary",
+    "publisher": "ReligionLink",
+    "quote": "is an organization that holds conferences on the relationship between Italian Muslims and the government",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No state authority and no national timetable found; UCOII is the largest network but no published timetable or method was located (ucoii.org returned an empty page). | a1: No UCOII timetable or method found.",
+   "doubts": [
+    "Grande Moschea di Roma (Centro Islamico Culturale d'Italia), COREIS and Confederazione Islamica Italiana sites did not respond; not assessed.",
+    "Diyanet's Europe calendar covers Italian cities but no Italian body was shown to adopt it.",
+    "All parameters unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Grande Moschea di Roma (Centro Islamico Culturale d'Italia), COREIS and Confederazione Islamica Italiana sites did not respond; not assessed.",
+    "authorities: Diyanet's Europe calendar covers Italian cities but no Italian body was shown to adopt it."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 2
+  },
+  "claims": [
+   {
+    "source_url": "https://www.dire.it/12-04-2021/621135-comincia-il-ramadan-ma-la-preghiera-e-anticipata-per-rispettare-il-coprifuoco/",
+    "domain": "dire.it",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://religionlink.com/database/the-union-of-islamic-communities-in-italy/",
+    "domain": "religionlink.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Grande Moschea di Roma (Centro Islamico Culturale d'Italia), COREIS and Confederazione Islamica Italiana sites did not respond; not assessed.; authorities: Diyanet's Europe calendar covers Italian cities but no Italian body was shown to adopt it.)"
+  ]
+ }
+}

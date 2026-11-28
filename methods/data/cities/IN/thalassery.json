@@ -1,0 +1,246 @@
+{
+ "city_id": "IN/thalassery",
+ "city": "Thalassery",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IN/thalassery",
+  "applies": "regional",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Samastha Kerala Jamiyyathul Ulama (timetable by Dr. Musthafa Darimi Karipur, approved by the Samastha Kerala Islam Matha Vidyabhyasa Board)",
+   "name_original": "സമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമ",
+   "type": "religious_council",
+   "scope": "region",
+   "regions": [
+    "Kerala"
+   ],
+   "cities": [],
+   "community": "Sunni Shafi'i (Samastha)",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": "standard",
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "asr_school from the quoted Shafi'i school, not a stated parameter. Per-town perpetual table (location 208 = Thalassery). Unsourced back-calculation from this table (NOT evidence): Fajr at about 19.6-20.0 deg depression, Isha about 18.4-18.7 deg, Maghrib about 3-4 min after sunset, Dhuhr about 4 min after transit, Asr shadow factor about 1.0; i.e. possibly 18/18 (or 19/18) plus precaution minutes."
+   },
+   "official_timetable_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/208.json"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://samastha.info/about",
+    "source_type": "primary",
+    "publisher": "Samastha Kerala Jamiyyathul Ulama",
+    "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://www.musthafadarimikaripur.com",
+    "source_type": "primary",
+    "publisher": "Al-Minhaj / Musthafa Darimi Karipur (timetable author)",
+    "quote": "Keralathile sunni vibhagangal upayogikkunna niskara samayangal krityamayi ariyanulla Malayalam calendar",
+    "quote_language": "ml",
+    "quote_gloss_en": "A Malayalam calendar to know exactly the prayer times used by the Sunni groups of Kerala.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://www.musthafadarimikaripur.com",
+    "source_type": "primary",
+    "publisher": "Al-Minhaj / Musthafa Darimi Karipur (timetable author)",
+    "quote": "സമസ്ത, സുപ്രഭാതം കലണ്ടറുകൾ പ്രകാരം",
+    "quote_language": "ml",
+    "quote_gloss_en": "According to the Samastha and Suprabhaatham calendars.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "source_type": "secondary",
+    "publisher": "KERALA-AZAN-DATA (GitHub Pages digitisation)",
+    "quote": "Prepared with the approval of the Samastha Kerala Islam Matha Vidyabhyasa Board",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "source_type": "secondary",
+    "publisher": "KERALA-AZAN-DATA (GitHub Pages digitisation)",
+    "quote": "These timings are intended for use in all Masjids for Baang (Azaan) and Prayer",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/208.json",
+    "source_type": "secondary",
+    "publisher": "KERALA-AZAN-DATA (digitised Samastha-approved table)",
+    "quote": "\"date\": \"01-01\", \"fajr\": \"5:24\", \"sunrise\": \"6:48\", \"dhuhr\": \"12:35\", \"asr\": \"3:51\", \"maghrib\": \"6:18\", \"isha\": \"7:33\"",
+    "quote_language": "en",
+    "quote_gloss_en": "Thalassery, 1 January: Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (12-hour clock, no AM/PM).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Kerala Sunni mosques follow Samastha (Shafi'i), not the Hanafi a1/a2; a Samastha-approved per-town perpetual table by Dr. Musthafa Darimi Karipur exists and lists Thalassery explicitly.",
+   "doubts": [
+    "The Samastha approval is stated by the timetable author's site and a third-party GitHub digitisation, not on a samastha.info page; the original PDF tables were not fetched (author site text is in legacy ASCII-font Malayalam).",
+    "No stated Fajr/Isha angles, Maghrib/Dhuhr precaution minutes or Asr rule from Samastha; values in notes are back-calculated only.",
+    "Kerala also has the rival Samastha (AP/Kanthapuram) faction and Mujahid (KNM, Salafi) and Jamaat-e-Islami communities whose timetables were not compared."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "Most of the Muslims in Kerala follow Sunni Islam of Shāfiʿī School of thought.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:35Z",
+  "authority_id": "c1",
+  "authority_name": "Samastha Kerala Jamiyyathul Ulama (timetable by Dr. Musthafa Darimi Karipur, approved by the Samastha Kerala Islam Matha Vidyabhyasa Board)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "asr_school from the quoted Shafi'i school, not a stated parameter. Per-town perpetual table (location 208 = Thalassery). Unsourced back-calculation from this table (NOT evidence): Fajr at about 19.6-20.0 deg depression, Isha about 18.4-18.7 deg, Maghrib about 3-4 min after sunset, Dhuhr about 4 min after transit, Asr shadow factor about 1.0; i.e. possibly 18/18 (or 19/18) plus precaution minutes."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://samastha.info/about",
+    "domain": "samastha.info",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.musthafadarimikaripur.com",
+    "domain": "musthafadarimikaripur.com",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.musthafadarimikaripur.com",
+    "domain": "musthafadarimikaripur.com",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ]
+   },
+   {
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "domain": "github.io",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "domain": "github.io",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/208.json",
+    "domain": "github.io",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (authorities: Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.; authorities: Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shi)"
+  ]
+ }
+}

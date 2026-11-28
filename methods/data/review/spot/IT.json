@@ -1,0 +1,43 @@
+{
+ "iso2": "IT",
+ "reviewed_by": "claude-subagent",
+ "batch": "s13",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "UCOII is a real Muslim federation (community scope) but there is no evidence it publishes timetables. Centro Islamico Culturale d'Italia (Grande Moschea di Roma), COREIS and Confederazione Islamica Italiana are unassessed because their sites did not respond."
+  },
+  "claims": {
+   "result": "ok",
+   "note": "Dire.it quote only names Lafram as UCOII president; the religionlink quote describes UCOII as a conference organizer. Both support existence only, supports empty.",
+   "checked": 2
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: no parameters."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "Genoa, Milan, Naples, Palermo, Rome, Turin all inherit a1 (T4), no flags; Rome notes the separate Grand Mosque body. Identical text is expected.",
+   "checked": 6
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "possible_missed_authority",
+   "record": "IT",
+   "description": "From recollection (unverified): Centro Islamico Culturale d'Italia (Grande Moschea di Roma) and COREIS are other national-level bodies; neither was assessed because their sites failed to load."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://religionlink.com/database/the-union-of-islamic-communities-in-italy/",
+   "description": "Quote describes UCOII as holding conferences; supports existence only, not any prayer practice."
+  }
+ ],
+ "owner_points": [
+  "Italy has no sourced method; retry the authority search for the Grande Moschea di Roma and COREIS before choosing a fallback."
+ ]
+}

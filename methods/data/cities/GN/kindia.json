@@ -1,0 +1,64 @@
+{
+ "city_id": "GN/kindia",
+ "city": "Kindia",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "GN.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GN/kindia",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Nothing found that sets this city apart from the national authority (SGAR), but the national method itself is unsourced.",
+   "doubts": [
+    "No primary source: no SGAR or Islamic Council of Guinea timetable or calculation method found online (affairesreligieuses.gov.gn returns 403); only third-party calculators (MWL, Oumma 15 degrees) that disagree.",
+    "Single time zone (Africa/Conakry) and no regional religious authority or separate timetable found for this city."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": "a1",
+  "authority_name": "General Secretariat for Religious Affairs (Guinea)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary source found. The authority's official site (https://affairesreligieuses.gov.gn/) is inaccessible (HTTP 403) and no methodology page, regulation, or official timetable was located. Secondary apps disagree on the method used for Conakry (MWL 18/17, UOIF 12/12, unnamed 'Mosque Prayer Times', Egyptian), none of which are attributed to the authority. The authority is known to announce Ramadan by moon sighting via the 20h30 news bulletin on RTG and to issue one-off prayer-time directives (e.g. Isha moved to 21h on the sighting eve)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: www.affairesreligieuses.gov.gn (official site of the Secrétariat Général des Affaires Religieuses, confirmed by links from other .gov.gn sites) returned HTTP 403; its contents, including any timetable, could not be inspected.; authorities: No prayer timetable (monthly or annual) from any Guinean authority was found on the open web; it may be distributed only via media, mosques, or soc)"
+  ]
+ }
+}

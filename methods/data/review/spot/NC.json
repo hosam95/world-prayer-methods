@@ -1,0 +1,44 @@
+{
+ "iso2": "NC",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Association des Musulmans de Nouvelle-Caledonie / Centre Islamique de Noumea is a real community body; its name appears only in the Mawaqit page source. Scope community. A second mosque (Bourail) is not covered."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "The single claim quotes the Mawaqit page title; it proves the page exists, not any method. Mawaqit is secondary, status verified."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: community scope, no parameters, secondary source only. Correct."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Noumea fits (applies a1 by inheritance). Mawaqit times are loaded by JavaScript, so the cached text has no times."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "NC",
+   "description": "Qwen's observation (Fajr near 18 degrees, Isha fixed at 19:45, Asr standard) is not evidence and no fit was possible because the table is JavaScript-loaded."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "NC/a1",
+   "description": "official_timetable_url is a Mawaqit page, a secondary domain, not an official timetable."
+  }
+ ],
+ "owner_points": [
+  "Do French overseas territories (MQ, PF, PM, RE, NC) inherit a French national method, or stay T4 until local evidence appears?",
+  "Mawaqit shows Isha as fixed congregational times (19:45) in New Caledonia: do you want a calculated method anyway?"
+ ]
+}

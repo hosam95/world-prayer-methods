@@ -1,0 +1,69 @@
+{
+ "city_id": "EC/quito",
+ "city": "Quito",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "EC/quito",
+  "applies": "unknown",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Quito has the Islamic Center of Ecuador (a1) and the Al-Salam mosque (Comunidad Islámica del Ecuador), but neither was found to publish a timetable or method online; only aggregator pages were found.",
+   "doubts": [
+    "No timetable or method from the Centro Islámico del Ecuador or the As-Salam / Khaled Ibn Al Waleed mosques found.",
+    "Sources disagree which Quito body runs the As-Salam mosque."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:30Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Center of Ecuador (Quito)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: other",
+   "Qwen: contested (authorities: No official or community timetable found for either centre.; authorities: Each centre may serve only its own city; not evidenced.)"
+  ]
+ }
+}

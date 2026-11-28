@@ -1,0 +1,63 @@
+{
+ "city_id": "TT/port-of-spain",
+ "city": "Port of Spain",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:58:46Z"
+ },
+ "group": "TT.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TT/port-of-spain",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "ASJA is the only body found; no ASJA timetable or method was found, and nothing suggests Port of Spain differs from the country picture.",
+   "doubts": [
+    "No ASJA-published timetable or parameters found; aggregators disagree (Karachi vs ISNA defaults). Other Trinidad Muslim bodies (e.g. TIA, Shia groups) not checked."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "a1",
+  "authority_name": "Anjuman Sunnat-ul-Jamaat Association (ASJA)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No ASJA, TML or TIA timetable or calculation method was found; four searches returned only third-party calculators (UrduPoint MWL, eSalah Karachi, Al-Habib MWL), which disagree.; authorities: ASJA's role as a timetable publisher is unproven; it is listed only as the main community body.; authorities: Wikipedia says ASJA members are Sunni Hanafi, which may matter for Asr, but no source)"
+  ]
+ }
+}

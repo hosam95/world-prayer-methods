@@ -1,0 +1,129 @@
+{
+ "city_id": "BR/maceio",
+ "city": "Maceió",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "BR.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BR/maceio",
+  "applies": "national",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://institutoislamico.org.br/horarios-salat",
+    "source_type": "primary",
+    "publisher": "Instituto Islâmico Brasileiro",
+    "quote": "Os horários são calculados pelo método Muslim World League (MWL), amplamente utilizado no Brasil e adotado pela maioria das comunidades islâmicas brasileiras.",
+    "quote_language": "pt",
+    "quote_gloss_en": "The times are calculated with the Muslim World League (MWL) method, widely used in Brazil and adopted by most Brazilian Islamic communities.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://institutoislamico.org.br/horarios-salat",
+    "source_type": "primary",
+    "publisher": "Instituto Islâmico Brasileiro",
+    "quote": "Use o seletor para escolher entre 25 cidades brasileiras.",
+    "quote_language": "pt",
+    "quote_gloss_en": "Use the selector to choose among 25 Brazilian cities (this city is in the selector list).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.fambras.org.br/en/prayer-pime",
+    "source_type": "primary",
+    "publisher": "FAMBRAS",
+    "quote": "It should be done at dawn, at least 15 minutes before sunrise.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Listed in the Instituto Islâmico Brasileiro's 25-city timetable (MWL); no city or regional authority found.",
+   "doubts": [
+    "No regional, state or city Islamic authority with its own timetable or parameters was found for Brazil; the national picture is two community bodies (FAMBRAS without stated parameters, Instituto Islâmico Brasileiro naming MWL without stated angles).",
+    "MWL angles (commonly 18/17) and the Asr school are not stated in any quote."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": "a2",
+  "authority_name": "Brazilian Islamic Institute",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Method named MWL, but the page gives no angles. Researcher's rough check (own solar calculation against the published table, NOT evidence): São Paulo 13/10/2026 row (04:18 / 05:35 / 15:21 / 18:10 / 19:23) gives sun about -18.1° at Fajr, -17.0° at Isha, Asr shadow factor about 1.0, Maghrib at sunset."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://institutoislamico.org.br/horarios-salat",
+    "domain": "institutoislamico.org.br",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://institutoislamico.org.br/horarios-salat",
+    "domain": "institutoislamico.org.br",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fambras.org.br/en/prayer-pime",
+    "domain": "fambras.org.br",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No FAMBRAS timetable or calculation method found.; authorities: The Instituto Islâmico Brasileiro claims MWL is used by most Brazilian communities; not confirmed by any other body.; authorities: Large mosques (Mesquita Brasil, São Paulo; CDIAL) were not found to publish a method.; a1: Fajr, Isha, Asr, Maghrib and high-latitude rule all unknown for FAMBRAS.)"
+  ]
+ }
+}

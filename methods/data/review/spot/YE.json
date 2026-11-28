@@ -1,0 +1,56 @@
+{
+ "iso2": "YE",
+ "reviewed_by": "claude-subagent",
+ "batch": "s11",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Two rival administrations: a1 yemenawqaf.org (Aden government) and a2 awqaf.ye (Sanaa). a2 is recorded as 'the same ministry's older/alternate name', which is unverified; its 'official government site' quote is a generic footer."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 9,
+   "note": "a1 quotes are real but show only an 'approved' Aden table, no parameters. a2 quotes are page chrome (selector labels, footer, date line). Several claims were rejected, and some Taiz/Hawrah quotes are political news sentences used as location evidence."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no Fajr/Isha parameters) is correct."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 10,
+   "note": "Sanaa, Dhamar, Hodeidah, Ibb, Yarim get a2; Aden and Bi'r Rubak get a1; Taiz, Al Majidi, Hawrah are 'no authority applies' though awqaf.ye offers a Taiz entry. All cities except Aden and Bi'r Rubak carry a rejected city claim."
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "wrong_authority",
+   "record": "YE/a2",
+   "description": "a2 (awqaf.ye, Sanaa) is presented as the same ministry under an older name with national scope; it is the Sanaa-side timetable, and applying it as national authority to Houthi-held and contested cities rests on no verified claim."
+  },
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "YE/ta-izz",
+   "description": "Taiz is 'no authority applies' while a2's selector lists Taiz; the quotes cited from yemenawqaf.org about the siege of Taiz show no timetable or authority for the city."
+  },
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "YE/san-a-sana-a",
+   "description": "Cited quote 'Sanaa, Tahrir, Qiyada street' and the date line are page text, not evidence of authority or method."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "YE/bi-r-rubak",
+   "description": "Bi'r Rubak is assigned to a1 (Aden table) with no source showing why."
+  }
+ ],
+ "owner_points": [
+  "Which Yemeni administration's timetable (Aden vs Sanaa) is acceptable per region; 8 cities are flagged disputed_territory.",
+  "Neither site states a method; the Aden table and the Sanaa table (Isha 54 min after Maghrib on 27 Oct) look different, see countries/YE.json a1/a2 notes."
+ ]
+}

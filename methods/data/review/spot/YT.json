@@ -1,0 +1,43 @@
+{
+ "iso2": "YT",
+ "reviewed_by": "claude-subagent",
+ "batch": "s15",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Mayotte is a French department; CFCM (national, France) and UMF are listed as national authorities for Mayotte cities, but neither publishes Mayotte times. The Grand Cadi of Mayotte is the local religious reference (dates only) and is added city-specific; a CDCM (departmental council) was not verified."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 3,
+   "note": "CFCM quotes (verified) show it represents Islam in France and a 2021 Fajr curfew exemption; nothing on calculation. The UMF quote 'angles astronomiques 18 et 15' is rejected: the cached page text lacks it (JS-rendered; quote came from a search snippet), so 18/15 is rightly left out of parameters. City claims: Grand Cadi announces Eid (verified); two others rejected."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no Fajr/Isha parameters) is right; the unverified UMF 18/15 does not lift it."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 3,
+   "note": "Mamoudzou, Dzaoudzi, Sada all use c1 (Grand Cadi), applies=regional, T4, with flags for regional authority and rejected claim. Coordinates and tz fit."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "YT/a2",
+   "description": "UMF reportedly states (search snippet, not in cached text) that times use 18 and 15 degrees for France and overseas communes; unverified, could become a primary claim if the live page is read."
+  },
+  {
+   "severity": "low",
+   "kind": "wrong_authority",
+   "record": "YT/a1,a2",
+   "description": "CFCM and UMF are attached to Mayotte cities as national authorities with no evidence they publish for Mayotte."
+  }
+ ],
+ "owner_points": [
+  "Is the Grand Cadi (dates only) plus UMF 18/15 an acceptable basis for Mayotte, or does Mayotte follow another body?"
+ ]
+}

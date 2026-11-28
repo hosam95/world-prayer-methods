@@ -1,0 +1,70 @@
+{
+  "iso2": "US",
+  "reviewed_by": "claude-subagent",
+  "batch": "s04",
+  "verdict": "problems",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "FCNA and Moonsighting Committee are real but community-scope bodies; correctly no national authority. ISGH (Houston) and ICCAA (Anchorage) are real city-level bodies. ISNA as a body and Shia centres (e.g. Islamic Center of America) are not modelled as authorities. moonsighting.com is the Moonsighting Committee's own site but is classed as a secondary domain, so its own method statements never count as primary."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 8,
+      "note": "Moonsighting how-we.html quotes (55/60 deg 1/7 rule, Maghrib +3, Dhuhr +5) say what supports says (checked in cached page). The key FCNA 15/15 quote is HTTP 403 in the cache, so it cannot be string-checked; the whole US parameter claim rests on it. Detroit: fiveprayer.app 'ISNA widely used' is an app page, tagged as supporting fajr/isha 15 for a1 (secondary, tier unaffected). Seattle's 'adhan published on Masjidal' quote supports no parameter; the 15/15 match is the agent's own back-calculation, not quotable."
+    },
+    "tier": {
+      "result": "too_high",
+      "note": "Country is T4 ('no national authority') but 22 cities carry T3 with reason 'inherits a1 from the country (T3)' and applies=national, although a1 is community scope, not national. Same authority, two tiers. a1 itself is T3 with no verified primary claim (FCNA page 403)."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 9,
+      "note": "Read all 39 judgment fields and 9 answers in full. Anchorage/Campbell correct (Campbell is the Anchorage-municipality CDP at 61.13N, tz America/Anchorage); both carry one rejected claim (alaskamasjid.org Isha 8:45 PM quote not in page) and the Mecca-time practice rests on Wikipedia/news only. Houston city-specific ISGH is T4 although its PDF states ISNA (PDF 403, unverified). 17 cities are community_split (no authority) while 22 are national a1 with no stated reason for the difference; Austin/Chicago answers are near-identical to NYC/Seattle ones."
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "wrong_tier",
+      "record": "US (22 cities, e.g. US/seattle, US/new-york-city, US/honolulu)",
+      "description": "City tier T3 'inherits a1 from the country' and applies=national, but country tier is T4 'no national authority' and a1 is community-scope; cities look better evidenced than the country."
+    },
+    {
+      "severity": "high",
+      "kind": "misused_quote",
+      "record": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "description": "The only source for the US 15/15 parameters is unreadable (HTTP 403), so every city inheriting a1 rests on an unchecked quote; the verified support is only ICOP 2012 which says 17.5/15 (superseded)."
+    },
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "US/austin, US/chicago, US/dallas and 14 other cities",
+      "description": "Cities marked community_split (no authority) while similar cities (Houston, Phoenix) are national a1; the split is not explained by any city evidence."
+    },
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "US/detroit https://www.fiveprayer.app/prayer-times/dearborn",
+      "description": "App page statement 'ISNA widely used' is attached as supporting fajr/isha 15 for a1; it is mosque usage, not FCNA's statement."
+    },
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "US/anchorage, US/campbell",
+      "description": "A rejected city claim (alaskamasjid.org) remains in the answer; Mecca-time practice rests on Wikipedia and a 2013 news item. Both cities are above 60N."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "US",
+      "description": "Recollection, unverified: ISNA's own statement of its method, and Shia bodies for Ja'fari practice (Detroit/Dearborn), are not listed."
+    }
+  ],
+  "owner_points": [
+    "Which US method(s) to treat as default: FCNA 15/15 (2017; fiqhcouncil.org page not readable by script) or Moonsighting Committee functions (moonsighting.com/how-we.html), since neither is a national authority.",
+    "Should moonsighting.com be treated as primary for its own method (it is the authority's own site)?",
+    "Anchorage/Campbell (>60N): Mecca-time practice vs 1/7 rule at 60N (alaskapublic.org 2013 quote, Wikipedia ICCAA page); the owner must decide the high-latitude rule.",
+    "Detroit/Dearborn: a Shia (Ja'fari, Maghrib delay) source is needed."
+  ]
+}

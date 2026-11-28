@@ -1,0 +1,61 @@
+{
+ "city_id": "RE/saint-denis",
+ "city": "Saint-Denis",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RE/saint-denis",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No authority, mosque association or timetable publishing prayer times for Saint-Denis de La Réunion was found; online results are aggregators or concern Saint-Denis near Paris.",
+   "doubts": [
+    "Noor-e-Islam mosque (main mosque, Gujarati-origin Hanafi community) publishes no timetable found online; Asr school unknown.",
+    "Aggregators differ (IslamicFinder; an Oumma page for La Réunion reportedly uses 15 deg, last seen 2021); none is evidence. Bladi.net/calendriersolaire 'Saint-Denis' pages are for Saint-Denis (93), France, not Réunion.",
+    "AlAdhan's Umm al-Qura default is not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ]
+ }
+}

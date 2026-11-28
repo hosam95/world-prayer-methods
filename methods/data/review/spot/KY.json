@@ -1,0 +1,37 @@
+{
+  "iso2": "KY",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Country file lists none; the city file creates c1 Islamic Society of the Cayman Islands (community_org) from Wikipedia. The body is real and the sentence says it serves Muslims in the country, so the country file is the thin one."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 2,
+      "note": "Both Wikipedia quotes (society established to serve Muslims; mosque since 2007 with daily prayers) support the existence and role of c1; neither supports a method, and none is claimed."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: no authority found or no parameters on file."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "George Town fits (Grand Cayman)."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "KY",
+      "description": "Country file has no authority while the city file has c1 with national-looking scope; country and city answers are not aligned."
+    }
+  ],
+  "owner_points": [
+    "No evidence of a method; owner decides a fallback."
+  ]
+}

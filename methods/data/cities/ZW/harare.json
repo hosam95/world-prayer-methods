@@ -1,0 +1,64 @@
+{
+ "city_id": "ZW/harare",
+ "city": "Harare",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "group": "ZW.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ZW/harare",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Harare is the capital and seat of the national bodies; no regional or city authority with its own timetable was found, so the country authority a1 is assumed, but neither it nor Majlisul Ulama Zimbabwe publishes parameters online.",
+   "doubts": [
+    "No official timetable or calculation parameters from SCIAZ or Majlisul Ulama Zimbabwe found online; only aggregator sites (UrduPoint, IslamicFinder, salahtimes.com), which use different methods (MWL, Karachi) and disagree by several minutes.",
+    "Which body (SCIAZ, Majlisul Ulama Zimbabwe, Muslim Association of Zimbabwe) Harare mosques actually follow is unconfirmed; a printed mosque timetable (e.g. Jumma Masjid Harare) may exist offline."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:47Z",
+  "authority_id": "a1",
+  "authority_name": "Supreme Council of Islamic Affairs in Zimbabwe (SCIAZ)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No SCIAZ or Majlisul Ulama Zimbabwe timetable found; Harare mosques may follow South-African-style timetables (unverified).; authorities: AlAdhan's Umm al-Qura default is not evidence of local practice.; a1: Fajr, Isha, Asr school and offsets all unknown.; a1: Only calculator sites (ihadis, IslamicFinder; MWL/Karachi defaults) list times for this country; they are not evidence.)"
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "iso2": "ZA",
+ "reviewed_by": "claude-subagent",
+ "batch": "s11",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Jamiatul Ulama KZN (community, Durban) and MJC (Cape Town) are real. Jamiatul Ulama South Africa (Gauteng) was not researched (own doubts)."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 6,
+   "note": "Verified quotes are titles and disclaimers ('Perpetual Salaah Times for Durban', 'Calculated for Cape Town'); none carries parameters. The fiveprayer.app 18/17 claim for MJC is a secondary app page."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 'no national authority' follows the rule; both authorities lack Fajr/Isha."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 10,
+   "note": "Johannesburg, Pretoria, Evaton, Tembisa, Klipgat, Masetjhaba View, Bloemfontein and Gqeberha are applied 'national' to a1, a KZN community body, with only a page listing the city. Cape Town is correctly city-specific."
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "city_mismatch",
+   "record": "ZA/johannesburg",
+   "description": "KZN's Jamiat (community scope) is applied as 'national' to Gauteng, Free State and Eastern Cape cities; Qwen's own doubts admit the Gauteng Jamiatul Ulama South Africa was not checked."
+  },
+  {
+   "severity": "medium",
+   "kind": "data_error",
+   "record": "ZA.a2 timetable",
+   "description": "timetables/ZA.a2.json has city_id null: 'Cape Town' was not matched to ZA/cape-town, so 7 verified MJC rows were never fitted."
+  },
+  {
+   "severity": "medium",
+   "kind": "possible_missed_authority",
+   "record": "ZA",
+   "description": "From my recollection (unverified): Jamiatul Ulama South Africa (Gauteng) publishes its own timetables; UUCSA is a national umbrella."
+  }
+ ],
+ "owner_points": [
+  "South Africa has no single authority: decide per-region authorities (KZN Jamiat, MJC, Gauteng).",
+  "Jamiat KZN gives both Isha (S)/(H) and Asr (S)/(H) columns; which a city uses is a community choice.",
+  "MJC Cape Town fit by the agent (18 deg Fajr / 17 deg Isha) is unverified; the ZA.a2 timetable needs a city match to produce a fit."
+ ]
+}

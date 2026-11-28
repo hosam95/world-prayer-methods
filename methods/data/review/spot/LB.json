@@ -1,0 +1,56 @@
+{
+ "iso2": "LB",
+ "reviewed_by": "claude-subagent",
+ "batch": "s12",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Dar al-Fatwa (Sunni, national scope) is a real body, but only Sunni; no Shia body is listed nationally. The Shia 'authority' used by cities (c1) is Bayynat (Fadlallah's office), with its Fajr parameter taken from Al-Iman TV, a TV channel, which is not that authority."
+  },
+  "claims": {
+   "result": "issue",
+   "note": "3 country claims and the Tyre/Beirut/Baalbek city claims checked. Country claim 1 quote only says 'the official page' (proves existence, not a timetable or method). The Bayynat quote about Hijri months is filed as 'timetable'/'authority_scope'. The L'Orient quotes are about the Ramadan start, not prayer times.",
+   "checked": 8
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no Fajr/Isha parameters for Dar al-Fatwa; city-specific Shia c1 also T4."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "9 cities all T4, sectarian_split flagged for all; Tyre and Zahle hold a Fajr 18 deg claim for c1 only from Al-Iman TV. Beirut/Baalbek/Nabatieh c1 have no parameters.",
+   "checked": 9
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "LB/bayrut-beirut, LB/baalbek, LB/tyre",
+   "description": "The Bayynat quote ('beginnings of the Hijri months are calculated according to the city you choose') is used as a 'timetable'/'authority_scope' claim for a prayer-time service; it is about the lunar calendar. Verified only in the substring sense."
+  },
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "LB/tyre",
+   "description": "c1 is named as Bayynat/Fadlallah's office but its Fajr 18 deg parameter comes from an Al-Iman TV PDF (Nov 2022), a media outlet not shown to follow Bayynat or any marja'. Tagged secondary, so the tier is unaffected."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "LB/bayrut-beirut",
+   "description": "The L'Orient Today quotes on the Ramadan start show Shia and Sunni bodies decide the calendar separately; they say nothing about prayer-time calculation."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "LB",
+   "description": "Country-level Dar al-Fatwa claims: one is only a page title ('official page') and two are secondary sites (waqtazan, islamicprayerstimes) asserting a 'Dar al-Fatwa method' without parameters."
+  }
+ ],
+ "owner_points": [
+  "Decide how to treat the Lebanese Shia community (Higher Islamic Shiite Council, Fadlallah office, other marja' offices): none of them has a verified timetable method in the files.",
+  "Dar al-Fatwa has no stated Fajr/Isha parameters; the owner must choose a method (its timetable was not located; AlAdhan default is Jordan 18/18, hints say Egyptian; see countries/LB.json doubts)."
+ ]
+}

@@ -1,0 +1,641 @@
+{
+ "iso2": "FR",
+ "country": "France",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "FR",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Grand Mosque of Paris",
+      "name_original": "Grande Mosquée de Paris",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Muslim community in France)",
+      "official_timetable_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris"
+     },
+     {
+      "id": "a2",
+      "name": "Muslims of France (formerly UOIF)",
+      "name_original": "Musulmans de France (ex-Union des organisations islamiques de France)",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Muslim community in France)",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+      "source_type": "primary",
+      "publisher": "Grande Mosquée de Paris",
+      "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+      "quote_language": "fr",
+      "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+      "source_type": "secondary",
+      "publisher": "Saphirnews",
+      "quote": "Pour déterminer ses horaires, l’UOIF se fonde sur le 12e degré de latitude quand la GMP choisit de prendre en compte le 18e degré de latitude. Des choix différents qui font qu’il y a un écart de près de 30 minutes entre les calendriers de l’UOIF et ceux de la GMP pour les prières de l’icha (prière de la nuit) et du sobh (prière de l’aube).",
+      "quote_language": "fr",
+      "quote_gloss_en": "To set its times the UOIF uses the 12th degree while the GMP uses the 18th degree; hence a gap of nearly 30 minutes between UOIF and GMP calendars for Isha and Sobh (Fajr).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://abargenteuil.fr/blog/ligue-islamique-mondiale-horaire-priere/",
+      "source_type": "secondary",
+      "publisher": "abargenteuil.fr (mosque association blog)",
+      "quote": "Le choix « officiel » est celui des calendriers de l’UOIF, soit un angle de 12 degrés.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The 'official' choice is that of the UOIF calendars, i.e. an angle of 12 degrees.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "FR",
+      "source_url": "https://www.musulmansdefrance.fr/horaires-de-prieres/",
+      "quote": "Casinozer France : Bonus 500€ + 200 Free Spins",
+      "quote_language": "fr",
+      "why": "The musulmansdefrance.fr domain now serves an unrelated casino page, so no primary Musulmans de France timetable or method page could be found there."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "France has no state authority for prayer times; the Grande Mosquée de Paris publishes timetables for many French cities and Musulmans de France (ex-UOIF) is widely cited for the 12° calendar, but the evidence on the latter is secondary only.",
+     "doubts": [
+      "The GMP timetable page is a Wix page showing images; no method statement on the GMP site was found.",
+      "No primary Musulmans de France timetable or method page found; musulmansdefrance.fr now shows a casino page.",
+      "Other bodies (CFCM, other mosque federations, Al-Kanz with 18°/15°, Mawaqit mosques) were not researched as separate authorities."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 18,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "From 2012 secondary press (Saphirnews, quoting the GMP denying a change from 18°). Al-Kanz (2012) reported the GMP used 15° in summer (a reader comment there says 15° Fajr / 13° Isha). At 18° Paris has no end of astronomical twilight around the June solstice, so some summer rule must exist; it is undocumented."
+     },
+     "official_timetable_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+       "source_type": "secondary",
+       "publisher": "Saphirnews",
+       "quote": "Pour déterminer ses horaires, l’UOIF se fonde sur le 12e degré de latitude quand la GMP choisit de prendre en compte le 18e degré de latitude. Des choix différents qui font qu’il y a un écart de près de 30 minutes entre les calendriers de l’UOIF et ceux de la GMP pour les prières de l’icha (prière de la nuit) et du sobh (prière de l’aube).",
+       "quote_language": "fr",
+       "quote_gloss_en": "To set its times the UOIF uses the 12th degree while the GMP uses the 18th degree; hence a gap of nearly 30 minutes between UOIF and GMP calendars for Isha and Sobh (Fajr).",
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+       "source_type": "secondary",
+       "publisher": "Saphirnews",
+       "quote": "L’instance utilise donc toujours l’angle du 18e degré, correspondant au crépuscule astronomique, contrairement à l’UOIF, qui tient compte du crépuscule nautique et donc du 12e degré de latitude.",
+       "quote_language": "fr",
+       "quote_gloss_en": "The body (GMP) thus still uses the 18th-degree angle (astronomical twilight), unlike the UOIF which uses nautical twilight, the 12th degree.",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.al-kanz.org/2012/07/25/calendrier-ramadan-mosquee-paris/",
+       "source_type": "secondary",
+       "publisher": "Al-Kanz",
+       "quote": "Durant l’année, la mosquée de Paris utilise l’angle 18°, mais, semble-t-il, en été, elle préconise le 15°.",
+       "quote_language": "fr",
+       "quote_gloss_en": "During the year the Paris mosque uses the 18° angle but, apparently, in summer it recommends 15°.",
+       "supports": {
+        "fajr_angle": 15
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+       "source_type": "primary",
+       "publisher": "Grande Mosquée de Paris",
+       "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+       "quote_language": "fr",
+       "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only 2012 secondary sources state the GMP angle (18°), and one reports a 15° summer practice; no GMP method page was found.",
+      "doubts": [
+       "Isha 18° rests on a sentence covering both Isha and Sobh; no source states the Isha angle alone.",
+       "No source after 2012 for the GMP method; it may have changed.",
+       "Asr school, Maghrib definition, offsets and the summer/high-latitude rule are undocumented."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": 12,
+      "isha_angle": 12,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "12° gives a Fajr/Isha all year in mainland France. Saphirnews quotes the UOIF president that 18° cannot be kept all year, one reason for choosing 12°. Secondary sources only."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+       "source_type": "secondary",
+       "publisher": "Saphirnews",
+       "quote": "Pour déterminer ses horaires, l’UOIF se fonde sur le 12e degré de latitude quand la GMP choisit de prendre en compte le 18e degré de latitude. Des choix différents qui font qu’il y a un écart de près de 30 minutes entre les calendriers de l’UOIF et ceux de la GMP pour les prières de l’icha (prière de la nuit) et du sobh (prière de l’aube).",
+       "quote_language": "fr",
+       "quote_gloss_en": "To set its times the UOIF uses the 12th degree while the GMP uses the 18th degree; hence a gap of nearly 30 minutes between UOIF and GMP calendars for Isha and Sobh (Fajr).",
+       "supports": {
+        "fajr_angle": 12,
+        "isha_angle": 12
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+       "source_type": "secondary",
+       "publisher": "Saphirnews",
+       "quote": "Pourtant, cette rumeur paraissait plausible car, selon Ahmed Jaballah, le président de l’UOIF, il est impossible de conserver le 18e degré toute l’année. C’est d’ailleurs l’une des raisons qui a poussé l’UOIF a choisir le 12e degré de latitude pour établir son calendrier d’horaires de prière car, dans ce cas, le même degré est valable toute l’année.",
+       "quote_language": "fr",
+       "quote_gloss_en": "According to Ahmed Jaballah, UOIF president, the 18th degree cannot be kept all year; this is one reason the UOIF chose the 12th degree for its calendar, since that degree works all year.",
+       "supports": {
+        "fajr_angle": 12
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://abargenteuil.fr/blog/ligue-islamique-mondiale-horaire-priere/",
+       "source_type": "secondary",
+       "publisher": "abargenteuil.fr (mosque association blog)",
+       "quote": "Depuis sa création, l’UOIF a adopté l’avis du 12e degré par conviction",
+       "quote_language": "fr",
+       "quote_gloss_en": "Since its creation the UOIF has adopted the 12th-degree opinion by conviction.",
+       "supports": {
+        "fajr_angle": 12
+       },
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [
+      {
+       "category": "data_error",
+       "country": "FR",
+       "source_url": "https://www.musulmansdefrance.fr/horaires-de-prieres/",
+       "quote": "Casinozer France : Bonus 500€ + 200 Free Spins",
+       "quote_language": "fr",
+       "why": "The musulmansdefrance.fr domain now serves an unrelated casino page, so no primary Musulmans de France timetable or method page could be found there."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Several secondary sources agree that the UOIF / Musulmans de France calendar uses 12° for Fajr and Isha; no primary MF document was found.",
+      "doubts": [
+       "No primary Musulmans de France source; its former domain now hosts a casino page.",
+       "Isha 12° rests on sentences about 'the 12th degree' for the calendar as a whole.",
+       "Asr school, Maghrib definition and offsets unknown."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "FR",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Grand Mosque of Paris",
+    "name_original": "Grande Mosquée de Paris",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Muslim community in France)",
+    "official_timetable_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "From 2012 secondary press (Saphirnews, quoting the GMP denying a change from 18°). Al-Kanz (2012) reported the GMP used 15° in summer (a reader comment there says 15° Fajr / 13° Isha). At 18° Paris has no end of astronomical twilight around the June solstice, so some summer rule must exist; it is undocumented."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Muslims of France (formerly UOIF)",
+    "name_original": "Musulmans de France (ex-Union des organisations islamiques de France)",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Muslim community in France)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": 12,
+     "isha_angle": 12,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "12° gives a Fajr/Isha all year in mainland France. Saphirnews quotes the UOIF president that 18° cannot be kept all year, one reason for choosing 12°. Secondary sources only."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+    "source_type": "primary",
+    "publisher": "Grande Mosquée de Paris",
+    "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+    "quote_language": "fr",
+    "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "source_type": "secondary",
+    "publisher": "Saphirnews",
+    "quote": "Pour déterminer ses horaires, l’UOIF se fonde sur le 12e degré de latitude quand la GMP choisit de prendre en compte le 18e degré de latitude. Des choix différents qui font qu’il y a un écart de près de 30 minutes entre les calendriers de l’UOIF et ceux de la GMP pour les prières de l’icha (prière de la nuit) et du sobh (prière de l’aube).",
+    "quote_language": "fr",
+    "quote_gloss_en": "To set its times the UOIF uses the 12th degree while the GMP uses the 18th degree; hence a gap of nearly 30 minutes between UOIF and GMP calendars for Isha and Sobh (Fajr).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://abargenteuil.fr/blog/ligue-islamique-mondiale-horaire-priere/",
+    "source_type": "secondary",
+    "publisher": "abargenteuil.fr (mosque association blog)",
+    "quote": "Le choix « officiel » est celui des calendriers de l’UOIF, soit un angle de 12 degrés.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The 'official' choice is that of the UOIF calendars, i.e. an angle of 12 degrees.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "source_type": "secondary",
+    "publisher": "Saphirnews",
+    "quote": "Pour déterminer ses horaires, l’UOIF se fonde sur le 12e degré de latitude quand la GMP choisit de prendre en compte le 18e degré de latitude. Des choix différents qui font qu’il y a un écart de près de 30 minutes entre les calendriers de l’UOIF et ceux de la GMP pour les prières de l’icha (prière de la nuit) et du sobh (prière de l’aube).",
+    "quote_language": "fr",
+    "quote_gloss_en": "To set its times the UOIF uses the 12th degree while the GMP uses the 18th degree; hence a gap of nearly 30 minutes between UOIF and GMP calendars for Isha and Sobh (Fajr).",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "source_type": "secondary",
+    "publisher": "Saphirnews",
+    "quote": "L’instance utilise donc toujours l’angle du 18e degré, correspondant au crépuscule astronomique, contrairement à l’UOIF, qui tient compte du crépuscule nautique et donc du 12e degré de latitude.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The body (GMP) thus still uses the 18th-degree angle (astronomical twilight), unlike the UOIF which uses nautical twilight, the 12th degree.",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.al-kanz.org/2012/07/25/calendrier-ramadan-mosquee-paris/",
+    "source_type": "secondary",
+    "publisher": "Al-Kanz",
+    "quote": "Durant l’année, la mosquée de Paris utilise l’angle 18°, mais, semble-t-il, en été, elle préconise le 15°.",
+    "quote_language": "fr",
+    "quote_gloss_en": "During the year the Paris mosque uses the 18° angle but, apparently, in summer it recommends 15°.",
+    "supports": {
+     "fajr_angle": 15
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+    "source_type": "primary",
+    "publisher": "Grande Mosquée de Paris",
+    "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+    "quote_language": "fr",
+    "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "source_type": "secondary",
+    "publisher": "Saphirnews",
+    "quote": "Pour déterminer ses horaires, l’UOIF se fonde sur le 12e degré de latitude quand la GMP choisit de prendre en compte le 18e degré de latitude. Des choix différents qui font qu’il y a un écart de près de 30 minutes entre les calendriers de l’UOIF et ceux de la GMP pour les prières de l’icha (prière de la nuit) et du sobh (prière de l’aube).",
+    "quote_language": "fr",
+    "quote_gloss_en": "To set its times the UOIF uses the 12th degree while the GMP uses the 18th degree; hence a gap of nearly 30 minutes between UOIF and GMP calendars for Isha and Sobh (Fajr).",
+    "supports": {
+     "fajr_angle": 12,
+     "isha_angle": 12
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "source_type": "secondary",
+    "publisher": "Saphirnews",
+    "quote": "Pourtant, cette rumeur paraissait plausible car, selon Ahmed Jaballah, le président de l’UOIF, il est impossible de conserver le 18e degré toute l’année. C’est d’ailleurs l’une des raisons qui a poussé l’UOIF a choisir le 12e degré de latitude pour établir son calendrier d’horaires de prière car, dans ce cas, le même degré est valable toute l’année.",
+    "quote_language": "fr",
+    "quote_gloss_en": "According to Ahmed Jaballah, UOIF president, the 18th degree cannot be kept all year; this is one reason the UOIF chose the 12th degree for its calendar, since that degree works all year.",
+    "supports": {
+     "fajr_angle": 12
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://abargenteuil.fr/blog/ligue-islamique-mondiale-horaire-priere/",
+    "source_type": "secondary",
+    "publisher": "abargenteuil.fr (mosque association blog)",
+    "quote": "Depuis sa création, l’UOIF a adopté l’avis du 12e degré par conviction",
+    "quote_language": "fr",
+    "quote_gloss_en": "Since its creation the UOIF has adopted the 12th-degree opinion by conviction.",
+    "supports": {
+     "fajr_angle": 12
+    },
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "FR",
+    "source_url": "https://www.musulmansdefrance.fr/horaires-de-prieres/",
+    "quote": "Casinozer France : Bonus 500€ + 200 Free Spins",
+    "quote_language": "fr",
+    "why": "The musulmansdefrance.fr domain now serves an unrelated casino page, so no primary Musulmans de France timetable or method page could be found there."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: France has no state authority for prayer times; the Grande Mosquée de Paris publishes timetables for many French cities and Musulmans de France (ex-UOIF) is widely cited for the 12° calendar, but the evidence on the latter is secondary only. | a1: Only 2012 secondary sources state the GMP angle (18°), and one reports a 15° summer practice; no GMP method page was found. | a2: Several secondary sources agree that the UOIF / Musulmans de France calendar uses 12° for Fajr and Isha; no primary MF document was found.",
+   "doubts": [
+    "The GMP timetable page is a Wix page showing images; no method statement on the GMP site was found.",
+    "No primary Musulmans de France timetable or method page found; musulmansdefrance.fr now shows a casino page.",
+    "Other bodies (CFCM, other mosque federations, Al-Kanz with 18°/15°, Mawaqit mosques) were not researched as separate authorities.",
+    "Isha 18° rests on a sentence covering both Isha and Sobh; no source states the Isha angle alone.",
+    "No source after 2012 for the GMP method; it may have changed.",
+    "Asr school, Maghrib definition, offsets and the summer/high-latitude rule are undocumented.",
+    "No primary Musulmans de France source; its former domain now hosts a casino page.",
+    "Isha 12° rests on sentences about 'the 12th degree' for the calendar as a whole.",
+    "Asr school, Maghrib definition and offsets unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: The GMP timetable page is a Wix page showing images; no method statement on the GMP site was found.",
+    "authorities: No primary Musulmans de France timetable or method page found; musulmansdefrance.fr now shows a casino page.",
+    "authorities: Other bodies (CFCM, other mosque federations, Al-Kanz with 18°/15°, Mawaqit mosques) were not researched as separate authorities.",
+    "a1: Isha 18° rests on a sentence covering both Isha and Sobh; no source states the Isha angle alone.",
+    "a1: No source after 2012 for the GMP method; it may have changed.",
+    "a1: Asr school, Maghrib definition, offsets and the summer/high-latitude rule are undocumented.",
+    "a2: No primary Musulmans de France source; its former domain now hosts a casino page.",
+    "a2: Isha 12° rests on sentences about 'the 12th degree' for the calendar as a whole.",
+    "a2: Asr school, Maghrib definition and offsets unknown."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "verified claims disagree on ['fajr_angle']"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['isha_angle']"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 10
+  },
+  "claims": [
+   {
+    "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+    "domain": "grandemosqueedeparis.fr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "domain": "saphirnews.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://abargenteuil.fr/blog/ligue-islamique-mondiale-horaire-priere/",
+    "domain": "abargenteuil.fr",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "domain": "saphirnews.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "domain": "saphirnews.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.al-kanz.org/2012/07/25/calendrier-ramadan-mosquee-paris/",
+    "domain": "al-kanz.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+    "domain": "grandemosqueedeparis.fr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "domain": "saphirnews.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+    "domain": "saphirnews.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://abargenteuil.fr/blog/ligue-islamique-mondiale-horaire-priere/",
+    "domain": "abargenteuil.fr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The GMP timetable page is a Wix page showing images; no method statement on the GMP site was found.; authorities: No primary Musulmans de France timetable or method page found; musulmansdefrance.fr now shows a casino page.; authorities: Other bodies (CFCM, other mosque federations, Al-Kanz with 18°/15°, Mawaqit mosques) were not researched as separate authorities.; a1: Isha 18° rests )"
+  ]
+ }
+}

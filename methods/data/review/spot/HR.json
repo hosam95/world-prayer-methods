@@ -1,0 +1,43 @@
+{
+ "iso2": "HR",
+ "reviewed_by": "claude-subagent",
+ "batch": "s19",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Islamic Community in Croatia (Mesihat) is the real national body; national scope is right."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 4,
+   "note": "4 verified claims. 'SLUZBENE VAKTIJE IZ-E' is a menu label (a vaktija section exists). The Reis-ul-ulema inauguration quote shows the Mesihat head exists, not timetable use. The vaktija.eu quote is a generic sentence about all countries (secondary). 'Vaktija i obavijesti za ramazan 2025.' is a news title. None states a parameter."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: no Fajr/Isha parameters; correct."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Zagreb follows the country answer. Its one claim ('Zadar Zagreb Powered by vaktija.eu') was rejected: in the cached text of the widget the city names run together without spaces (e.g. 'vinkovciZadarZagreb Powered by vaktija.eu' on the vaktija page), so the spaced quote does not match. The fact is true; the rejection is a text-extraction artifact."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "HR/zagreb",
+   "description": "City claim rejected only because widget city names have no spaces in the cached text; the page does show a vaktija.eu-powered widget listing Zagreb."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "HR",
+   "description": "Recollection, unverified: the Rijaset of the Islamic Community in Bosnia and Herzegovina issues a takvim Croatian communities may follow; Qwen's doubts mention it, but nothing is quoted."
+  }
+ ],
+ "owner_points": [
+  "Croatia: the Zagreb vaktija exists only as images (one row noted: 1 Mar 2025 Fajr 4:51 ... Isha 19:08). The owner may want it transcribed to fit a method. Whether Croatia follows the BiH Rijaset method is unsourced."
+ ]
+}

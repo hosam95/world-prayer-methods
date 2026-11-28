@@ -1,0 +1,56 @@
+{
+ "city_id": "AD/andorra-la-vella",
+ "city": "Andorra la Vella",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AD/andorra-la-vella",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Andorran mosque, Islamic centre or body publishing prayer times or a calculation method was found; only calculator sites (IslamicFinder MWL default, etc.).",
+   "doubts": [
+    "English Wikipedia (Islam in Andorra) says there is no purpose-built mosque; a search snippet mentioned a Mawaqit entry 'Centre Cultural Islàmic d'Andorra', but its page could not be located (listing page served a login page; guessed slugs 404), so its method/times are unknown.",
+    "Calculator sites disagree (MWL, Karachi, etc.); none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

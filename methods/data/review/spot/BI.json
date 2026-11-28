@@ -1,0 +1,37 @@
+{
+ "iso2": "BI",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "COMIBU is the national Muslim community body of Burundi; the source (Iwacu) shows it as the Muslim community's representative only, not a timetable role."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 2,
+   "note": "The two claims are the same Iwacu quote (political tolerance for the 2020 elections); it names COMIBU but proves only existence. supports is empty."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no parameters)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Bujumbura and Gitega inherit a1; coordinates plausible; no flags; answers are near-identical but nothing city-specific is known."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "BI a1",
+   "description": "The quote shows a national body but scope is 'community', so the tier reason reads 'no national authority'; ET's EIASC is entered as 'national'. The tier is T4 either way (no parameters), but the wording is inconsistent."
+  }
+ ],
+ "owner_points": [
+  "No method evidence for Burundi; owner chooses a default."
+ ]
+}

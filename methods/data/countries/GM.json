@@ -1,0 +1,263 @@
+{
+ "iso2": "GM",
+ "country": "Gambia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 287,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "GM",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Gambia Supreme Islamic Council",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Gambia_Supreme_Islamic_Council",
+      "source_type": "secondary",
+      "publisher": "Wikipedia (English)",
+      "quote": "The Gambia Supreme Islamic Council (GSIC or SIC) is the leading Muslim organization in the West African nation of The Gambia, based in Serekunda.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-09"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://en.wikipedia.org/wiki/Gambia_Supreme_Islamic_Council",
+      "source_type": "secondary",
+      "publisher": "Wikipedia (English)",
+      "quote": "The council also specifies the dates of Muslim holidays in Gambia, such as for Eid al-Adha.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-09"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No primary source or state ministry publishing official daily prayer times for The Gambia was found; only the quasi-official Gambia Supreme Islamic Council is documented (secondarily) as the leading Muslim body, and its documented mandate covers holiday dates, not daily prayer timetables.",
+     "doubts": [
+      "No official prayer-timetable page for The Gambia could be located; all available timetables (IslamicFinder, Muslim Pro, Salahtimes, prayerstimings) are third-party calculators, not authorities.",
+      "GSIC's role is documented only by secondary sources (Wikipedia, news); no GSIC official website with a prayer-timetable page was found.",
+      "The Gambia Muslim Association (GMA) exists (per Wikipedia) but no evidence was found that it publishes prayer times.",
+      "Whether GSIC's holiday-date announcements are de facto relied on for prayer practice is unverified; the later parameter job should treat AlAdhan's nearest-point default (Morocco) as unverified.",
+      "A search snippet mentioned the 'Office of Imam Ratib of Banjul' jointly with GSIC issuing religious announcements (thepoint.gm), but the page was not fetched and no prayer-timetable role was verifiable."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No GSIC publication of a timetable or calculation method found online; the Council is visible mainly for moon-sighting announcements (Ramadan, Tobaski). Aggregators default Gambia to the Karachi method (18/18) as a generic template, not a council source. Gambia is Maliki-majority, so standard Asr is plausible but unsourced."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://ihadis.com/en/countries/gambia-the/prayer-times-janjanbureh",
+       "source_type": "secondary",
+       "publisher": "ihadis.com",
+       "quote": "The Islamic Prayer Times are calculated using the University of Islamic Sciences, Karachi method,which is the most widely followed calculation method in Gambia, The.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary source from the Gambia Supreme Islamic Council was found; only an aggregator's generic Karachi default.",
+      "doubts": [
+       "GSIC timetable and method not found online; may be distributed offline or via mosques/radio.",
+       "Fajr and Isha angles unknown; the Karachi claim is an aggregator template, not evidence of GSIC practice.",
+       "Asr school and offsets unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "GM",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Gambia Supreme Islamic Council",
+    "name_original": null,
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No GSIC publication of a timetable or calculation method found online; the Council is visible mainly for moon-sighting announcements (Ramadan, Tobaski). Aggregators default Gambia to the Karachi method (18/18) as a generic template, not a council source. Gambia is Maliki-majority, so standard Asr is plausible but unsourced."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Gambia_Supreme_Islamic_Council",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (English)",
+    "quote": "The Gambia Supreme Islamic Council (GSIC or SIC) is the leading Muslim organization in the West African nation of The Gambia, based in Serekunda.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Gambia_Supreme_Islamic_Council",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (English)",
+    "quote": "The council also specifies the dates of Muslim holidays in Gambia, such as for Eid al-Adha.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://ihadis.com/en/countries/gambia-the/prayer-times-janjanbureh",
+    "source_type": "secondary",
+    "publisher": "ihadis.com",
+    "quote": "The Islamic Prayer Times are calculated using the University of Islamic Sciences, Karachi method,which is the most widely followed calculation method in Gambia, The.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No primary source or state ministry publishing official daily prayer times for The Gambia was found; only the quasi-official Gambia Supreme Islamic Council is documented (secondarily) as the leading Muslim body, and its documented mandate covers holiday dates, not daily prayer timetables. | a1: No primary source from the Gambia Supreme Islamic Council was found; only an aggregator's generic Karachi default.",
+   "doubts": [
+    "No official prayer-timetable page for The Gambia could be located; all available timetables (IslamicFinder, Muslim Pro, Salahtimes, prayerstimings) are third-party calculators, not authorities.",
+    "GSIC's role is documented only by secondary sources (Wikipedia, news); no GSIC official website with a prayer-timetable page was found.",
+    "The Gambia Muslim Association (GMA) exists (per Wikipedia) but no evidence was found that it publishes prayer times.",
+    "Whether GSIC's holiday-date announcements are de facto relied on for prayer practice is unverified; the later parameter job should treat AlAdhan's nearest-point default (Morocco) as unverified.",
+    "A search snippet mentioned the 'Office of Imam Ratib of Banjul' jointly with GSIC issuing religious announcements (thepoint.gm), but the page was not fetched and no prayer-timetable role was verifiable.",
+    "GSIC timetable and method not found online; may be distributed offline or via mosques/radio.",
+    "Fajr and Isha angles unknown; the Karachi claim is an aggregator template, not evidence of GSIC practice.",
+    "Asr school and offsets unknown."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Gambia_Supreme_Islamic_Council",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Gambia_Supreme_Islamic_Council",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://ihadis.com/en/countries/gambia-the/prayer-times-janjanbureh",
+    "domain": "ihadis.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

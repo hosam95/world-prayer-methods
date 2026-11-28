@@ -1,0 +1,56 @@
+{
+ "iso2": "BD",
+ "reviewed_by": "claude-subagent",
+ "batch": "s05",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Islamic Foundation Bangladesh is a real state body (Ministry of Religious Affairs). Its only primary claim is the page header 'Government of the People's Republic of Bangladesh', which shows state status, not that it publishes prayer times; that role rests on secondary sites."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "Country: 2 verified (the primary header quote, which says nothing about prayer times, and one kivabe.com secondary) and 1 rejected (kivabe quote not in page). The params job returned no claims because web tools were broken that session (its own notes say so), so country parameters are all null. City answers (separate runs) hold secondary quotes: Fajr 18/Isha 18 (fiveprayer.app), 'close to Karachi' (islamicprayerstimes.com), and a bdnews24 quote that the schedule mainly applies to Dhaka district while 64 district Sehri/Iftar schedules were prepared. They match their quotes but are not on the country record."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows the README rule (no Fajr/Isha parameters), but only because the params job failed on a tool outage, not because evidence is absent. The 'official timetable' used for the fit is kivabe.com, a third-party copy; the fit on its Dhaka rows gives Fajr 17.3, Isha 18.3, Hanafi Asr, Dhuhr/Maghrib offset about +4 (page notes 3 min precaution): consistent with Karachi 18/18, evidence only."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 17,
+   "note": "All 17 inherit a1/T4 with identical text. City claims state 18/18 from secondaries while the city record's parameters are null (country/city mismatch). Kutubdia notes AlAdhan defaults to JAKIM (Fajr 20), correctly not treated as evidence. No Dhaka-versus-district difference is explored although bdnews24 says the schedule mainly fits Dhaka."
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "data_error",
+   "record": "BD/a1 params",
+   "description": "The parameter job ran with non-functional web tools (run 2026-10-27, notes: 'No evidence could be collected'); country parameters are empty and T4 comes from the outage. Re-run before the owner reviews Bangladesh."
+  },
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "BD/dhaka",
+   "description": "City answers hold Fajr 18/Isha 18 secondary claims that the country record lacks, so country and city evidence are inconsistent."
+  },
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "https://kivabe.com/namaz/en/?zilla=1",
+   "description": "The 'official timetable' used for the fit is a private site copying the Foundation's schedule; one of its country-level claims was rejected."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://islamicfoundation.gov.bd/",
+   "description": "The primary authority_scope quote is a government header, not a statement about prayer times."
+  }
+ ],
+ "owner_points": [
+  "Re-run the Bangladesh authority and params jobs, then decide the method. Current evidence only suggests Karachi-like 18/18 (secondary) and a Hanafi-looking Asr in the copied schedule; nothing primary.",
+  "Decide whether the Dhaka schedule applies to all districts (bdnews24 quote says it is primarily for Dhaka and surrounding areas) and whether the 3 minute precaution is part of the method."
+ ]
+}

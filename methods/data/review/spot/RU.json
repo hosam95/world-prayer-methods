@@ -1,0 +1,70 @@
+{
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "DUM RF (a1), DUM RT (a2), TsDUM (a3), Dagestan Muftiate (a4) are real bodies. a1 is listed as national, but its only claim is a copyright footer, which does not show national scope or any timetable. a4 rests on islamdag.ru, a portal that names a charity as founder (secondary). Several regional muftiates are absent from the authority list."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 6,
+      "note": "Read the dumrt.ru page: the Tatar quotes for Isha = sunset + 1h30 (summer), sahur end = sunrise - 2h (summer), Hanafi Asr and Maghrib at full sunset say what 'supports' says. Caveat: the sahur quote is about the end of sahur, used as 'Fajr/sahur end'; summer dates are not given. The dumso.ru noon+5 quote is correct (checked in cache). The Tatarstan Isha rule is reused as an a2 claim on Murmansk, flagged Tatarstan only."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 for every authority: no angles or Fajr/Isha parameters stated anywhere, so T4 follows the README rule. Country T4 (weakest national authority a1) is consistent."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 14,
+      "note": "Read all 45 judgment fields; opened Kazan, Saratov, Makhachkala, Norilsk, Moscow, Salekhard, Krasnodar, Yakutsk, Ufa, Volgograd, Murmansk. Answers are mostly consistent and not blind copies (Salekhard polar glitches, Ufa fixed intervals noted). Problems: Moscow is in a3's city list and has a quoted TsDUM table but resolves to a1; Saratov and Makhachkala each have a rejected timetable claim (Saratov: cached page now shows another date, so a live table fails the check); Makhachkala's three minbar.su claims are unreadable (timeout)."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "RU.a4 timetable",
+      "description": "timetables/RU.a4.json fails with 'timetable place is not one of the major cities (no coordinates)': place_name 'Makhachkala' (Cyrillic) was not matched to RU/makhachkala, which exists. Seven rows were verified but the comparison never ran (it would also lack parameters)."
+    },
+    {
+      "severity": "medium",
+      "kind": "wrong_authority",
+      "record": "RU/moskva-moscow",
+      "description": "a3.cities lists RU/moskva-moscow and a TsDUM Moscow timetable was quoted (23 Nov 6:04 ... 18:20), yet the city applies 'national' a1, whose Moscow line differs (Fajr 06:07, Asr 13:51, Isha 18:03). The record is marked contested, but the authority choice is unsettled."
+    },
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "https://dumrf.ru/upravlenie",
+      "description": "The only quote is a copyright line; it shows the site exists, not national scope or a timetable role for DUM RF. National scope for a1 is unproven in the files."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "RU/saratov",
+      "description": "Rejected timetable claim on dumso.ru (page content changes daily). The city-specific authority c1 (DUMSO, +5 min Dhuhr) is still supported by verified quotes."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "RU/norilsk",
+      "description": "Sectarian claims come from a 2007 islamawareness.net article quoted under a1 usage; they do not bear on any timetable."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "RU",
+      "description": "My recollection, unverified: the Spiritual Administration of Muslims of Bashkortostan, the Muftiate of Chechnya and a Moscow-region DUM publish timetables for their regions."
+    }
+  ],
+  "owner_points": [
+    "Which body is the official source for Moscow and Saint Petersburg: DUM RF (a1, daily Moscow line) or TsDUM (a3, annual table)? They differ by 17 min on Isha on 23 Nov 2026 (cities/RU/moskva-moscow.json).",
+    "Ufa: TsDUM's table looks like fixed intervals (Fajr -1h40, Isha +1h30), not angles; this contradicts the earlier grouped inference of 18/17 (cities/RU/ufa.json doubts).",
+    "Summer rule for Russia's north: only DUM RT states one (Isha = sunset+1h30, sahur end = sunrise-2h, Tatarstan only). Murmansk, Norilsk, Vorkuta, Salekhard have no rule; Salekhard's TsDUM table has glitch rows in June and Asr = Dhuhr in December.",
+    "Dagestan (Makhachkala) follows a Shafi'i observation-based table (islamdag.ru); the source is secondary and the Minbar article was unreadable."
+  ],
+  "iso2": "RU",
+  "reviewed_by": "claude-subagent",
+  "batch": "s03"
+}

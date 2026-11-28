@@ -1,0 +1,44 @@
+{
+ "iso2": "CH",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "FIDS (umbrella federation) and Diyanet as two 'community' authorities is a reasonable reading since Switzerland has no state Islamic body. FIDS page lists city timetables. a2 is Diyanet Turkey's own page, not a Swiss body; the label 'for Switzerland mosques' is not in any quote."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 5,
+   "note": "FIDS claims are verified but weak (a list of city names; the federation's postal address). The a2 high_latitude_rule claim is a Hurriyet report on a DITIB information meeting in Germany (Essen/Duesseldorf/Koeln) about the 2023 common calendar for high latitudes in Europe; it states the one-third-of-the-night limit but names neither Switzerland nor Diyanet's Swiss mosques."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no Fajr/Isha stated). The Diyanet timetable fit (Fajr 18.0, Isha 15.8, sunrise -7, Dhuhr +5, Maghrib +6, Asr standard) is evidence only. T1 did not run for lack of parameters."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Zurich and Bern read in full. Both say FIDS and Diyanet times match minute for minute on the dates compared; the cached fids.ch/gebetszeiten/zuerich/ page shows the rows (the country doubt 'city pages return HTTP 500' is outdated). Coordinates fit (47.4N, 46.9N)."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "CH a2 high_latitude_rule (hurriyet.com.tr DITIB article)",
+   "description": "The one-third rule is quoted for the Europe common calendar at high latitudes from a German meeting; nothing shows it applies at Swiss latitudes (47N) or to a2 for CH."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "CH a1/a2",
+   "description": "FIDS rows equal Diyanet's to the minute, so FIDS probably republishes Diyanet's table and the two are not independent. The fit is in timetables/CH.a2.json."
+  }
+ ],
+ "owner_points": [
+  "Does Switzerland use the Diyanet Europe common calendar (Isha capped at one third of the night)? The only source is the Hurriyet DITIB article, not Swiss-specific.",
+  "Are FIDS and Diyanet one practice or two for Swiss users? Times are identical."
+ ]
+}

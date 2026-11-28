@@ -1,0 +1,65 @@
+{
+ "city_id": "ML/timbuktu",
+ "city": "Timbuktu",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "ML.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ML/timbuktu",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional or city authority found; presumably follows the national HCIM practice, which itself lacks a primary source.",
+   "doubts": [
+    "No HCIM or ministry timetable or regional timetable found online for this city; the national method itself comes only from secondary sites (MWL 18/17).",
+    "AlAdhan default (Morocco 19/17) differs from the secondary-source MWL values.",
+    "Northern Mali (Timbuktu/Gao regions) has armed-group presence; no evidence found of a separate authority or timetable there."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "a1",
+  "authority_name": "Haut Conseil Islamique du Mali (HCIM)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary HCIM source found; no official timetable page exists online. Fajr/Isha angles come only from secondary Bamako timetable sites (Muslim World League values). No high-latitude rule is relevant at Mali's latitudes (max ~16.8°N). Imsak is shown as 10 minutes before Fajr on heure-priere.org, but that is a site convention, not an HCIM ruling."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle']"
+  ],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

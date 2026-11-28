@@ -1,0 +1,32 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "ACJU publishes zone tables (13 district zones), not angles. The tables state they follow the calculations of the late M.I. Abdus Samad Makdoomi. Each table adds a height correction for apartments (Fajr/Sunrise -1 or -2 min, Maghrib/Isha +1 or +2 min by storey) and asks that Sahr end 2 minutes before Fajr. Unsourced back-calculation (Colombo, 13 Oct 2026 table: Fajr 4:40, Isha 7:07, Asr 3:17) gives roughly Fajr ~19.9 deg, Isha ~18.2 deg, standard (shadow 1x) Asr; this is NOT evidence."
+  },
+  "official_timetable_url": "https://www.acju.lk/prayer-times/",
+  "claims": [
+    {"authority_id": "a1", "about": "timetable",
+     "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf", "source_type": "primary", "publisher": "All Ceylon Jamiyyathul Ulama",
+     "quote": "This prayer time schedule has been prepared based on the calculations used by the late Al-`Alim M.I. Abdus Samad Makdoomi (Rahmatullahi Alayhi), the former president of the All Ceylon Jamiyyathul Ulama and the founder of the Hassaniyya Arabic College.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-10-13"},
+    {"authority_id": "a1", "about": "timetable",
+     "source_url": "https://www.acju.lk/wp-content/uploads/2025/07/01-COLOMBO-DISTRICT-GAMPAHA-DISTRICT-KALUTARA-DISTRICT-10-Oct.pdf", "source_type": "primary", "publisher": "All Ceylon Jamiyyathul Ulama",
+     "quote": "Note: Kindly requested to set the end of Sahr two minutes before Fajr time.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-10-13"}
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The official ACJU tables are found, but no ACJU page states the Fajr/Isha angles or Asr school; only the name of the scholar whose calculations are used.",
+    "doubts": ["Fajr and Isha angles not published; a rough back-calculation suggests about 20/18 deg but is not evidence.", "Whether the tables include any precaution minutes is unknown.", "Asr school not stated (tables look like standard/Shafi'i)."],
+    "contested": false
+  }
+}

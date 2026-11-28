@@ -1,0 +1,56 @@
+{
+ "city_id": "VE/caracas",
+ "city": "Caracas",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "VE/caracas",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No national authority was found for the country, and no local mosque or Islamic centre timetable with a stated method could be found and quoted for this city.",
+   "doubts": [
+    "Searches (Spanish and English) found no Venezuelan mosque or Islamic centre (e.g. Mezquita Sheikh Ibrahim Al-Ibrahim, Caracas) publishing times with a stated method; only aggregators (IslamicFinder, muslimandquran, athancity/app2mob, urdupoint) with differing defaults.",
+    "No national body (e.g. Centro Islámico de Venezuela) was found publishing a timetable; Sunni and Shia (e.g. Centro Islámico Imam Al-Hadi) communities exist and may differ, unverified."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:46Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "city_id": "TW/taipei",
+ "applies": "city_specific",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+   "source_type": "primary",
+   "publisher": "Taipei Grand Mosque",
+   "quote": "The Fajr (Suhoor) time is calculated based on the Muslim World League standard (Fajr 18.0 degrees) and the 2026 Astronomical Almanac issued by the Central Weather Administration.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+   "source_type": "primary",
+   "publisher": "Taipei Grand Mosque",
+   "quote": "a 4-minute safety buffer (Ihtiyat) has been manually added to the Iftar time, which has been reviewed and approved by the Imam.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "offsets_min": {
+     "maghrib": 4
+    }
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+   "source_type": "primary",
+   "publisher": "Taipei Grand Mosque",
+   "quote": "Regional Adjustments: For Suhoor and Iftar times in cities outside of Taipei, please adjust accordingly or consult your nearest local mosque.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "The Taipei Grand Mosque publishes Taipei's own times (Fajr 18 deg MWL, Maghrib +4 min ihtiyat); it is the national reference a1 and its table is for Taipei itself.",
+  "doubts": [
+   "Isha angle/interval and Asr school are not stated on the page.",
+   "The method text is in the Ramadan note; year-round use of the same rules is not stated.",
+   "On 2026-11-23 the page's daily widget showed Fajr 05:05, Asr 15:35, Maghrib 17:13, Isha 18:40; not checked against the stated method (may be congregation or rounded times)."
+  ],
+  "contested": false
+ }
+}

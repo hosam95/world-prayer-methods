@@ -1,0 +1,73 @@
+{
+ "city_id": "FI/turku",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Turku.pdf",
+   "source_type": "primary",
+   "publisher": "Ahmadiyya Muslim Jamaat Finland, Department of Tarbiyyat (via Majlis Ansarullah Finland site ansar.fi)",
+   "quote": "Prayer Timings - AMJ Finland",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Turku.pdf",
+   "source_type": "primary",
+   "publisher": "Ahmadiyya Muslim Jamaat Finland, Department of Tarbiyyat",
+   "quote": "01.06.2026 03:30 13:44 18:07 21:30 23:00",
+   "quote_language": "en",
+   "quote_gloss_en": "Row for 1 June 2026 (Date Fajar Zuhur Asr Maghrib Isha): Fajr 03:30, Zuhr 13:44, Asr 18:07, Maghrib 21:30, Isha 23:00; Fajr 03:30, Maghrib 21:30 and Isha 23:00 stay fixed through June.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Turku.pdf",
+   "source_type": "primary",
+   "publisher": "Ahmadiyya Muslim Jamaat Finland, Department of Tarbiyyat",
+   "quote": "01.01.2026 08:04 12:50 13:27 15:35 17:05",
+   "quote_language": "en",
+   "quote_gloss_en": "Row for 1 January 2026 (Date Fajar Zuhur Asr Maghrib Isha).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Turku.pdf",
+   "source_type": "primary",
+   "publisher": "Ahmadiyya Muslim Jamaat Finland, Department of Tarbiyyat",
+   "quote": "01.10.2026 06:05 13:36 16:06 19:07 20:37",
+   "quote_language": "en",
+   "quote_gloss_en": "Row for 1 October 2026 (Date Fajar Zuhur Asr Maghrib Isha); Isha is 90 minutes after Maghrib on this row.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "No regional or city authority found; as nationally, Finnish Muslim bodies are separate communities. The Ahmadiyya community (a1) publishes its own Turku timetable PDF for 2026, which uses fixed summer times (Fajr 03:30, Maghrib 21:30, Isha 23:00 through June) and clamped winter times, i.e. a community high-latitude practice rather than angles.",
+  "doubts": [
+   "The rule behind a1's fixed/clamped times is not stated in the PDF; pattern is read from the rows only (outside the fixed periods Isha appears to be Maghrib + 90 min, not verified as a stated rule).",
+   "By my own estimate the June Maghrib of 21:30 is before astronomical sunset at this latitude; this needs the owner's review, it is not a quoted rule.",
+   "No timetable or high-latitude rule found for the Sunni bodies a2/a3 or for local mosques; local mosques listed on Mawaqit may use their own calendars.",
+   "The PDF covers January to October 2026 only (10 pages)."
+  ],
+  "contested": true
+ }
+}

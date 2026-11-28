@@ -1,0 +1,38 @@
+{
+  "city_id": "SA/medina",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": ["other"],
+  "claims": [
+    {"authority_id": "a1", "about": "parameters",
+     "source_url": "https://www.al-madina.com/ampArticle/727314", "source_type": "secondary", "publisher": "Al-Madina newspaper (SPA wire, Riyadh, 12 Apr 2021)",
+     "quote": "جاء فيه التأكيد على أئمة المساجد ومؤذنيها بالالتزام بأن تكون المدة بين صلاتي المغرب والعشاء في شهر رمضان (ساعتين) حسب توقيت أم القرى",
+     "quote_language": "ar",
+     "quote_gloss_en": "[The Ministry of Islamic Affairs circular] stressed that mosque imams and muezzins must keep the interval between Maghrib and Isha prayers in Ramadan at (two hours) according to Umm al-Qura timing.",
+     "supports": {}, "retrieved_at": "2026-11-22"},
+    {"authority_id": "a1", "about": "parameters",
+     "source_url": "https://praytimes.org/docs/calculation", "source_type": "secondary", "publisher": "PrayTimes.org",
+     "quote": "90 minutes after Maghrib, 120 minutes during Ramadan",
+     "quote_language": "en", "quote_gloss_en": null,
+     "supports": {"isha_interval_min": 90}, "retrieved_at": "2026-11-22"},
+    {"authority_id": "a1", "about": "usage",
+     "source_url": "https://www.almowaten.net/2021/04/%D9%85%D9%88%D8%B9%D8%AF-%D8%A3%D8%B0%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D9%85%D9%86-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-2/", "source_type": "secondary", "publisher": "Al-Marsd / Al-Mowaten newspaper",
+     "quote": "يحين موعد أذان المغرب اليوم السادس من رمضان عند الساعة 06:42 مساءً في مكة المكرمة، فيما يكون عند الساعة 06:45 في المدينة المنورة",
+     "quote_language": "ar",
+     "quote_gloss_en": "Maghrib adhan on the 6th of Ramadan is at 06:42 pm in Mecca and at 06:45 in Medina (the article attributes the times to the Umm al-Qura calendar).",
+     "supports": {}, "retrieved_at": "2026-11-22"}
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Medina follows the national Umm al-Qura calendar; no separate Medina timetable or parameters were found. The edge case is Ramadan: a Ministry of Islamic Affairs circular (via SPA) requires two hours between Maghrib and Isha in Ramadan, which matches PrayTimes' '120 minutes during Ramadan' for Umm al-Qura.",
+    "doubts": [
+      "No page of the General Authority for the Affairs of the Grand Mosque and the Prophet's Mosque itself stating the Prophet's Mosque adhan/Isha timing in Ramadan was found; the circular is addressed to mosques under the Ministry, which does not administer the two Harams.",
+      "The 2021 circular is phrased as an addendum to COVID-era mosque circulars; whether the two-hour Ramadan Isha rule is standing practice in later years is not proven by it (it matches the long-standing Umm al-Qura convention per PrayTimes, a secondary source).",
+      "The Ramadan quote says 'two hours' in words, so isha_interval_min 120 is not entered in supports."
+    ],
+    "contested": false
+  }
+}

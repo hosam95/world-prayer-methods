@@ -1,0 +1,185 @@
+{
+ "city_id": "RU/saint-petersburg",
+ "city": "Saint Petersburg",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/saint-petersburg",
+  "applies": "city_specific",
+  "authority_id": "a3",
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "high_latitude",
+   "regional_authority",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://www.fontanka.ru/2013/09/18/68818501/",
+    "source_type": "secondary",
+    "publisher": "Fontanka.ru (2013 interview with Mufti Ravil Pancheev)",
+    "quote": "Духовное управление мусульман Санкт-Петербурга и Северо-Западного региона России входит в состав Центрального духовного управления мусульман России",
+    "quote_language": "ru",
+    "quote_gloss_en": "The Spiritual Administration of Muslims of Saint Petersburg and the North-West Region of Russia is part of the Central Spiritual Administration of Muslims of Russia (TsDUM).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/Spb.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia (Saint Petersburg timetable 2026)",
+    "quote": "Санкт-Петербург Январь Дата Фаджр Восход Зухр Аср Магриб Иша",
+    "quote_language": "ru",
+    "quote_gloss_en": "Saint Petersburg, January: date, Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (start of the 2026 table).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/Spb.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia (Saint Petersburg timetable 2026)",
+    "quote": "21 Вс. 1:59 3:33 13:03 19:03 22:28 23:53",
+    "quote_language": "ru",
+    "quote_gloss_en": "21 June 2026 (Sunday, white nights): Fajr 1:59, sunrise 3:33, Dhuhr 13:03, Asr 19:03, Maghrib 22:28, Isha 23:53 (Isha 85 min after Maghrib, Fajr 94 min before sunrise).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/Spb.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia (Saint Petersburg timetable 2026)",
+    "quote": "21 Пн. 7:12 9:58 12:59 14:09 15:56 18:33",
+    "quote_language": "ru",
+    "quote_gloss_en": "21 December 2026 (Monday): Fajr 7:12, sunrise 9:58, Dhuhr 12:59, Asr 14:09, Maghrib 15:56, Isha 18:33.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The Saint Petersburg & North-West DUM (Mufti Pancheev) belongs to TsDUM (a3), and TsDUM publishes a 2026 Saint Petersburg timetable that keeps Isha and Fajr through the white nights.",
+   "doubts": [
+    "TsDUM timetable pages print times only; no angles, Asr school, offsets or high-latitude rule are stated.",
+    "White-nights rule not stated: in June the table keeps Isha ~85 min after Maghrib and Fajr ~94 min before sunrise although twilight does not end at 59.9N; whether that is a fixed interval, nearest-latitude or another rule is unknown.",
+    "The affiliation quote is a 2013 secondary interview; no DUM SPb site or own timetable was found online (dumspb.ru is an unrelated youth palace).",
+    "DUM RF (a1) also has communities in the city; which body each mosque follows is not documented."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia",
+   "quote": "Уфа -2026 Москва 2026 Санкт-Петербург 2026 Казань 2026 Астрахань 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "TsDUM timetables for 2026: Ufa, Moscow, Saint Petersburg, Kazan, Astrakhan.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a3",
+  "authority_name": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a3 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 59.9 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.fontanka.ru/2013/09/18/68818501/",
+    "domain": "fontanka.ru",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/Spb.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/Spb.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/Spb.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 59.9 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

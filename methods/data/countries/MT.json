@@ -1,0 +1,201 @@
+{
+ "iso2": "MT",
+ "country": "Malta",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "MT",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Centre in Malta / Mariam Al-Batool Mosque, Paola (administered by the World Islamic Call Society)",
+      "name_original": null,
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Mariam_Al-Batool_Mosque",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "is administered by the World Islamic Call Society (WICS)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Malta has no state prayer-time authority; the Paola mosque (Islamic Centre, run by the World Islamic Call Society) is the main Sunni community body and is reported to issue a Ramadan timetable, but no timetable page or method was found online.",
+     "doubts": [
+      "mariamalbatool.com (the centre's site per Wikipedia) shows no prayer times or method.",
+      "Lovin Malta (2023) reports that the Islamic Community of Malta published a Ramadan timetable (first day 23 March 2023: last suhoor 3:39am, iftar 6:18pm); the page is behind Cloudflare, so it is not cited as a claim. 3:39am is much earlier than any common Fajr angle at Valletta (about 4:37 CET at 18 degrees), so it may be a misprint or another convention.",
+      "A Mawaqit listing for an Aisha Umm al-Mu'minin mosque in Malta and Shia or other groups may publish separate times; not verified.",
+      "AlAdhan's Tunisia default is not evidence."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No parameters published by the Islamic Centre in Malta were found online.",
+      "doubts": [
+       "No stated Fajr/Isha angle, Asr school or offsets found from the Islamic Centre / WICS.",
+       "Third-party calculators for Malta default to MWL 18/17; that is not evidence of the centre's method.",
+       "The 2023 Ramadan timetable reported by Lovin Malta (iftar 6:18pm vs computed sunset about 6:15pm CET on 23 March) hints at a few minutes of Maghrib precaution; inference only, not a stated parameter."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "MT",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Centre in Malta / Mariam Al-Batool Mosque, Paola (administered by the World Islamic Call Society)",
+    "name_original": null,
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Mariam_Al-Batool_Mosque",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "is administered by the World Islamic Call Society (WICS)",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Malta has no state prayer-time authority; the Paola mosque (Islamic Centre, run by the World Islamic Call Society) is the main Sunni community body and is reported to issue a Ramadan timetable, but no timetable page or method was found online. | a1: No parameters published by the Islamic Centre in Malta were found online.",
+   "doubts": [
+    "mariamalbatool.com (the centre's site per Wikipedia) shows no prayer times or method.",
+    "Lovin Malta (2023) reports that the Islamic Community of Malta published a Ramadan timetable (first day 23 March 2023: last suhoor 3:39am, iftar 6:18pm); the page is behind Cloudflare, so it is not cited as a claim. 3:39am is much earlier than any common Fajr angle at Valletta (about 4:37 CET at 18 degrees), so it may be a misprint or another convention.",
+    "A Mawaqit listing for an Aisha Umm al-Mu'minin mosque in Malta and Shia or other groups may publish separate times; not verified.",
+    "AlAdhan's Tunisia default is not evidence.",
+    "No stated Fajr/Isha angle, Asr school or offsets found from the Islamic Centre / WICS.",
+    "Third-party calculators for Malta default to MWL 18/17; that is not evidence of the centre's method.",
+    "The 2023 Ramadan timetable reported by Lovin Malta (iftar 6:18pm vs computed sunset about 6:15pm CET on 23 March) hints at a few minutes of Maghrib precaution; inference only, not a stated parameter."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: mariamalbatool.com (the centre's site per Wikipedia) shows no prayer times or method.",
+    "authorities: Lovin Malta (2023) reports that the Islamic Community of Malta published a Ramadan timetable (first day 23 March 2023: last suhoor 3:39am, iftar 6:18pm); the page is behind Cloudflare, so it is not cited as a claim. 3:39am is much earlier than any common Fajr angle at Valletta (about 4:37 CET at 18 degrees), so it may be a misprint or another convention.",
+    "authorities: A Mawaqit listing for an Aisha Umm al-Mu'minin mosque in Malta and Shia or other groups may publish separate times; not verified.",
+    "authorities: AlAdhan's Tunisia default is not evidence."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Mariam_Al-Batool_Mosque",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: mariamalbatool.com (the centre's site per Wikipedia) shows no prayer times or method.; authorities: Lovin Malta (2023) reports that the Islamic Community of Malta published a Ramadan timetable (first day 23 March 2023: last suhoor 3:39am, iftar 6:18pm); the page is behind Cloudflare, so it is not cited as a claim. 3:39am is much earlier than any common Fajr angle at Valletta (about 4:)"
+  ]
+ }
+}

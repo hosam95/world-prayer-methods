@@ -1,0 +1,50 @@
+{
+ "iso2": "PH",
+ "reviewed_by": "claude-subagent",
+ "batch": "s07",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Bangsamoro Darul Ifta' is a real regional fatwa body, but its only evidence is a moon-sighting/Eid announcement; none of the 11 cities lies in BARMM. NCMF is named only in doubts. Darul Ifta-11 (Davao) is real per a GMA article."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 2,
+   "note": "Country has 2 claims: BDI Eid moon-sighting quote (verified; fine for 'exists as regional fatwa body') and the iHadis template quote (rejected, correctly). The same Feb 2026 GMA moon-sighting quote is reused as 'authority_scope' for a1 in Angeles, Cagayan de Oro and Zamboanga; it does not mention those cities or prayer times."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: no parameters, no national authority."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 11,
+   "note": "All 11 read; Davao, Iloilo, Manila, Zamboanga, Cagayan de Oro, Angeles opened. Cities mostly 'unknown'. Iloilo c1 and Manila c1 authorities are mosques cited by a news item/Wikipedia (largest mosque), with no timetable. Davao c1 Darul Ifta-11 is moon-sighting only. Nothing contradicts the city matches."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "PH/angeles, cagayan-de-oro, zamboanga-city (a1 authority_scope claim)",
+   "description": "GMA quote about moon-sighting teams in BARMM, Iligan and Misamis Oriental does not tie BDI to prayer times in these cities (Angeles not mentioned at all)."
+  },
+  {
+   "severity": "low",
+   "kind": "wrong_authority",
+   "record": "PH/iloilo-city, PH/manila",
+   "description": "City authorities c1 are mosques identified by a news item or Wikipedia; they are not shown to publish times, so the 'authority' adds nothing."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "PH",
+   "description": "From my recollection (unverified): NCMF and PAGASA-supplied calculations for Darul Ifta calendars; one search snippet in the doubts says ARMM Darul Ifta used a PAGASA formula."
+  }
+ ],
+ "owner_points": [
+  "Philippines has no evidenced method. Decide whether to follow the BARMM Darul Ifta (not located) or a fallback for all cities. Source: countries/PH.json qwen_judgment doubts (bdi.bangsamoro.gov.ph under construction).",
+  "A Mindanews snippet (June 2016) says the then-ARMM Darul Ifta computed prayer times with a PAGASA formula; not fetched, worth a targeted check."
+ ]
+}

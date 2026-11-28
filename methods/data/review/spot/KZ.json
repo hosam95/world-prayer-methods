@@ -1,0 +1,62 @@
+{
+  "iso2": "KZ",
+  "reviewed_by": "claude-subagent",
+  "batch": "s09",
+  "verdict": "problems",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "QMDb (Spiritual Administration of Muslims of Kazakhstan) is the real national muftiate and its site lists all 10 cities. Its scope is recorded as 'city_list', and the country reason then reads 'no national authority', which is a mislabel."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 7,
+      "note": "Country claims verify but only prove the site and a footnote; the parameters claim is a settings-page sentence with no numbers. The city deep checks found much stronger primary evidence (prayTimes.js: QMDB fajr 15 / isha 15; settings page script: kmdb sets Hanafi Asr, AngleBased, ISNA 15/15; I confirmed both in the cached text and raw HTML) that never reached the country record."
+    },
+    "tier": {
+      "result": "too_low",
+      "note": "Country is T4 with null parameters although verified primary claims on muftyat.kz in the city files state Fajr/Isha 15, Hanafi, angle-based rule (one domain, so T3 under the two-domain rule, possibly more with a T1 run on the official API). The country tier ignores this."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "The 6 high-latitude cities got single deep answers with the parameters; the 4 grouped cities (Almaty, Shymkent, Aktau, Kyzylorda) say 'QMDb does not publish its angles', contradicting the deep answers. Deep answers also add their own computations (offsets) in doubts, which is not evidence."
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "wrong_tier",
+      "record": "KZ",
+      "description": "Country parameters are null and tier T4 while city files hold verified primary claims (prayTimes.js QMDB fajr 15/isha 15; settings page script sets Hanafi + AngleBased). The evidence is not merged into the country record."
+    },
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "KZ/astana",
+      "description": "The claim listing 'Angle-Based / 1/2 of night / 1/7 / none' is only the dropdown of options on the settings page; it does not say QMDb uses angle-based. The real support is an inline script (kmdb sets highLats AngleBased), cited only in doubts."
+    },
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "KZ",
+      "description": "Authority scope 'city_list' makes the reason 'no national authority' although QMDb is the national body covering all cities."
+    },
+    {
+      "severity": "medium",
+      "kind": "city_mismatch",
+      "record": "KZ/almaty",
+      "description": "Grouped answers for Almaty, Shymkent, Aktau, Kyzylorda say QMDb publishes no angles; this contradicts the deep answers for the same authority."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "KZ",
+      "description": "No T1 timetable job was run although the official API (api.muftyat.kz) is a machine-readable official timetable."
+    }
+  ],
+  "owner_points": [
+    "Accept QMDb = ISNA angles 15/15 + Hanafi Asr + angle-based rule as read from muftyat.kz's own code (namaz.muftyat.kz/static/namaz/js/prayTimes.js and the settings page inline script)? Angle-based as the high-latitude rule for Astana, Pavlodar etc. is a religious/technical rule only the owner can approve.",
+    "Imsak printed 10 min after Fajr in the API and Maghrib = sunset + 3/5 min (checker's own observation, unsourced): decide whether they matter."
+  ]
+}

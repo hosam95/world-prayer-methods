@@ -1,0 +1,82 @@
+{
+ "city_id": "LB/tyre",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": {
+  "id": "c1",
+  "name": "Shia (Ja'fari) prayer timetables in Lebanon: Sayyid Fadlallah office (Bayynat) and Al-Iman TV",
+  "name_original": "مواقيت الصلاة - بينات، العلامة المرجع السيد محمد حسين فضل الله",
+  "type": "community_org",
+  "scope": "community",
+  "regions": [],
+  "cities": [],
+  "community": "Shia",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Al-Iman TV's Beirut timetable (Nov 2022) states Fajr at 18 degrees; its definitions (text partly garbled by PDF extraction) place Maghrib at the disappearance of the eastern redness, estimated 13 min after sunset, and print separate columns for sunset and 'dhahab al-humra'. Isha and Imsak not quotable (table: Imsak = Fajr - 10 min). Bayynat's prayer-time tool is JavaScript only. Other Shia references (Supreme Islamic Shia Council, offices of Khamenei and Sistani) not checked."
+  },
+  "official_timetable_url": "https://www.bayynat.org.lb/prayer-time"
+ },
+ "differs_from_country": true,
+ "edge_cases": [
+  "sectarian_split"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "Lebanon's Dar al-Fatwa, the country's highest Sunni religious authority, publishes prayer times for the Sunni community, while Shia mosques may use slightly different calculation parameters.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://www.bayynat.org.lb/prayer-time",
+   "source_type": "primary",
+   "publisher": "Bayynat (office of Sayyid Muhammad Husayn Fadlallah)",
+   "quote": "تحتسب أوائل الشهور الهجرية تلقائي وفقا للمدينة التي تختارها",
+   "quote_language": "ar",
+   "quote_gloss_en": "The beginnings of the Hijri months are calculated automatically according to the city you choose.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://www.alimantv.com.lb/uploadImages/DocumentFiles/%D9%85%D9%88%D8%A7%D9%82%D9%8A%D8%AA%20%D8%AA%D8%B4%D8%B1%D9%8A%D9%86%20%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A-638028264613429513.pdf",
+   "source_type": "secondary",
+   "publisher": "Al-Iman TV (alimantv.com.lb), Beirut prayer timetable November 2022",
+   "quote": "وقد اعتمدنا لتحديد الفجر الصادق الزاوية 18  درجة",
+   "quote_language": "ar",
+   "quote_gloss_en": "To determine the true dawn we adopted the angle of 18 degrees.",
+   "supports": {
+    "fajr_angle": 18
+   },
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Tyre has a Shia-majority population; Shia mosques follow Ja'fari timetables (Fajr 18 degrees, Maghrib after the eastern redness), while the Sunni minority follows Dar al-Fatwa (a1).",
+  "doubts": [
+   "Dar al-Fatwa's site (darfatwa.gov.lb) still does not resolve (2026-11-22); no Sunni method or timetable text found, and no regional Dar al-Fatwa (Tripoli/North, Sidon/South) timetable was found.",
+   "Al-Iman TV's affiliation with Sayyid Fadlallah's office is my belief, not quoted; the PDF itself names no marja'.",
+   "Shia Maghrib (eastern redness, about 13 min after sunset) appears in the Al-Iman PDF only in garbled extracted text, so it is not cited as a claim."
+  ],
+  "contested": false
+ }
+}

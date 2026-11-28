@@ -1,0 +1,109 @@
+{
+ "city_id": "ZA/evaton",
+ "city": "Evaton",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "group": "ZA.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ZA/evaton",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a68df82095e7342ed09dfddbdc513f21e6686b65",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama KwaZulu-Natal",
+    "quote": "Vereeniging - 26°39'S, 27°58'E - Time Zone: +2.0",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a68df82095e7342ed09dfddbdc513f21e6686b65",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama KwaZulu-Natal",
+    "quote": "Zuhr Asr (S) Asr (H) Sunset Maghrib Isha (S) Isha (H)",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Jamiatul Ulama KZN (a1) publishes a perpetual timetable for this city or its nearest listed town; no other regional authority found.",
+   "doubts": [
+    "Jamiat KZN has no listing named for this city; nearest listing used: Vereeniging (about 15 km south).",
+    "Jamiat KZN timetables give both Asr (S)/(H) and Isha (S)/(H) columns; which a masjid uses (Gauteng and KZN communities are largely Hanafi, Cape Town largely Shafi'i) is a community choice not stated per city.",
+    "Jamiat KZN states no angles (its guide PDF link is dead); no separate Jamiatul Ulama South Africa (Gauteng) timetable found online; app sites claim MWL 18/17 deg for Johannesburg (not evidence)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:47Z",
+  "authority_id": "a1",
+  "authority_name": "Jamiatul Ulama KwaZulu-Natal (Council of Muslim Theologians, Durban)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Timetable columns: Suhoor Ends, Fajr, Sunrise, Zawaal, Zuhr, Asr (S), Asr (H), Sunset, Maghrib, Isha (S), Isha (H). Method not stated. Unverified fit by me (Durban, 1 Oct 2026, one day only): Fajr = 18 deg, Suhoor ends 5 min earlier; Isha (S) ~15 deg, Isha (H) ~18 deg; Zuhr = Zawaal + 10 min; Maghrib = listed Sunset + 6 min."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a68df82095e7342ed09dfddbdc513f21e6686b65",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a68df82095e7342ed09dfddbdc513f21e6686b65",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Jamiatul Ulama South Africa (Gauteng) was not researched; it may publish its own Gauteng timetable.; authorities: Neither body states its angles on the pages found; a linked Darul Ihsan 'Salaah Times Guide' PDF on jamiat.org.za returns 404.)"
+  ]
+ }
+}

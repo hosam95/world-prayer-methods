@@ -1,0 +1,161 @@
+{
+ "city_id": "YE/yarim",
+ "city": "Yarim",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "YE/yarim",
+  "applies": "national",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "disputed_territory"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+    "quote": "اختر المحافظة / المدينة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Select governorate / city (selector of the awqaf.ye timetable; entries include Sanaa, Aden, Taiz, Ibb - city, Hodeidah - city, Dhamar)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+    "quote": "صنعاء، التحرير، شارع القيادة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Sanaa, Al-Tahrir, Al-Qiyadah Street (address of the awqaf.ye body)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Houthi-administered town in Ibb governorate; awqaf.ye (a2) has no Yarim entry, the nearest are 'إب - المدينة' and 'ذمار'.",
+   "doubts": [
+    "Which awqaf.ye entry (Ibb city or Dhamar) best represents Yarim is not stated by the source.",
+    "Neither awqaf.ye (a2) nor yemenawqaf.org (a1) states its calculation parameters; the two publish separate timetables with different values.",
+    "awqaf.ye returned HTTP 503/403 on 2026-11-22; its governorate list is quoted from the project's cached copy of 2026-10-13.",
+    "Territorial control is general knowledge, not quoted; the owner decides which timetable to use, never the legitimacy question."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://awqaf.ye/Home/payertimespage",
+   "source_type": "primary",
+   "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+   "quote": "قائمة مواقيت الصلاة يرجى تحديد موقعك للتحقق من مواقيت الصلاة: اختر السنة اختر شهرا اختر المحافظة / المدينة",
+   "quote_language": "ar",
+   "quote_gloss_en": "Prayer times list - please specify your location to check prayer times: select year, select month, select governorate / city",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://awqaf.ye/Home/payertimespage",
+   "source_type": "primary",
+   "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+   "quote": "موقع حكومي رسمي تابع للجمهورية اليمنية",
+   "quote_language": "ar",
+   "quote_gloss_en": "Official government site of the Republic of Yemen",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:46Z",
+  "authority_id": "a2",
+  "authority_name": "General Authority for Awqaf and Guidance (awqaf.ye timetable portal, same ministry's older/alternate name and domain)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Timetable selectable for ~30 governorates/cities, years 2021-2026. Sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40 (Isha 54 min after Maghrib). No method statement on the page."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "a city claim was rejected (quote not in source)"
+  ]
+ }
+}

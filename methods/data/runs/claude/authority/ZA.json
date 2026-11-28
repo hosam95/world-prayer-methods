@@ -1,0 +1,95 @@
+{
+  "iso2": "ZA",
+  "authorities": [
+    {
+      "id": "a1",
+      "name": "Jamiatul Ulama KwaZulu-Natal (Council of Muslim Theologians, Durban)",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Hanafi and Shafi'i columns)",
+      "official_timetable_url": "https://jamiat.org.za/salaah-times.php?ref=pst"
+    },
+    {
+      "id": "a2",
+      "name": "Muslim Judicial Council (SA), Cape Town",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+        "ZA/cape-town"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://mjc.org.za/salaah-times/"
+    }
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://jamiat.org.za/",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama KZN",
+      "quote": "Perpetual Salaah & Ramadan Timetables for 400+ Southern African Cities",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama KZN",
+      "quote": "Perpetual Salaah Times for Durban",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://mjc.org.za/salaah-times/",
+      "source_type": "primary",
+      "publisher": "Muslim Judicial Council (SA)",
+      "quote": "Daily and monthly prayer times for Cape Town.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://mjc.org.za/salaah-times/",
+      "source_type": "primary",
+      "publisher": "Muslim Judicial Council (SA)",
+      "quote": "Calculated for Cape Town (SAST). Please confirm congregational times with your local Masjid.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    }
+  ],
+  "city_exceptions": [
+    {
+      "city_id": "ZA/cape-town",
+      "reason": "The Muslim Judicial Council publishes its own Cape Town timetable, which differs from the Jamiatul Ulama KZN perpetual timetables."
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No state authority; two major ulama bodies publish timetables on their own sites (Jamiatul Ulama KZN for 400+ southern African cities, MJC for Cape Town).",
+    "doubts": [
+      "Jamiatul Ulama South Africa (Gauteng) was not researched; it may publish its own Gauteng timetable.",
+      "Neither body states its angles on the pages found; a linked Darul Ihsan 'Salaah Times Guide' PDF on jamiat.org.za returns 404."
+    ],
+    "contested": true
+  }
+}

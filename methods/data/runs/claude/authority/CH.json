@@ -1,0 +1,76 @@
+{
+  "iso2": "CH",
+  "authorities": [
+    {
+      "id": "a1",
+      "name": "Federation of Islamic Umbrella Organisations of Switzerland (FIDS)",
+      "name_original": "Föderation islamischer Dachorganisationen Schweiz",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (multi-ethnic umbrella)",
+      "official_timetable_url": "https://fids.ch/gebetszeiten/"
+    },
+    {
+      "id": "a2",
+      "name": "Diyanet timetable (Turkish-Islamic Foundation for Switzerland mosques)",
+      "name_original": "Diyanet İşleri Başkanlığı",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Turkish, Hanafi)",
+      "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times"
+    }
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://fids.ch/gebetszeiten/",
+      "source_type": "primary",
+      "publisher": "FIDS",
+      "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+      "quote_language": "de",
+      "quote_gloss_en": "FIDS prayer-times page with per-city timetables (Basel, Bern, ... Zürich).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://fids.ch/gebetszeiten/",
+      "source_type": "primary",
+      "publisher": "FIDS",
+      "quote": "Föderation islamischer Dachorganisationen Schweiz Bahnstrasse 80 8105 Regensdorf ZH",
+      "quote_language": "de",
+      "quote_gloss_en": "Federation of Islamic Umbrella Organisations of Switzerland, Regensdorf ZH (publisher of the page).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/14547/zurih-prayer-times",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "quote": "Prayer times for Zurih are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No state Islamic authority in Switzerland; FIDS, the main national umbrella, publishes per-city timetables (and the SwissMosque app), and Turkish mosques have the Diyanet timetable.",
+    "doubts": [
+      "FIDS per-city pages (e.g. /gebetszeiten/zuerich/) return a WordPress error, so FIDS's timetable source is unknown.",
+      "Cantonal umbrellas (e.g. VIOZ Zürich) and the Swiss Turkish Diyanet foundation's own pages not researched."
+    ],
+    "contested": true
+  }
+}

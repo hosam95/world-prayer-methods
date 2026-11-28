@@ -1,0 +1,43 @@
+{
+ "iso2": "NZ",
+ "reviewed_by": "claude-subagent",
+ "batch": "s13",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "FIANZ is the real national federation of Islamic associations and publishes city tables for about 20 NZ cities, but is typed scope=community, which makes the script say 'no national authority'."
+  },
+  "claims": {
+   "result": "issue",
+   "note": "Claim 1 (fianz.com city list) only shows the page lists cities. Claims 2 and 3 are the same fiveprayer.app sentence (app marketing page, secondary) saying FIANZ uses MWL; supports is empty so no parameter was taken, which is correct. The page text confirms the sentence but it is not FIANZ's own statement.",
+   "checked": 3
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows from no Fajr/Isha parameters; the reason text 'no national authority' is a side effect of scope=community and is misleading."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "Auckland, Christchurch, Dunedin, Glenfield, Hamilton, Papakura, Wellington all use FIANZ tables; suburbs are correctly mapped to Auckland. Dunedin flagged 'other' for a possible summer adjustment; at 45.9S the sun reaches about -20.7 degrees at the December solstice, so the file's remark that this is not a forced high-latitude case is plausible.",
+   "checked": 7
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "NZ/a1",
+   "description": "FIANZ is national in reach but scope is 'community', so country_tier_reason says 'no national authority'. Consider scope=national; the tier stays T4 either way."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://www.fiveprayer.app/prayer-times/auckland",
+   "description": "App marketing page used for 'usage' and 'parameters' about FIANZ-MWL; secondary, and it conflicts with the file's own back-calculation (about 18/18). Correctly left unused."
+  }
+ ],
+ "owner_points": [
+  "FIANZ publishes timetables but no method. The file's back-calculation (Fajr/Isha about 18 deg in Auckland, about 16/15 in Dunedin in summer) is not evidence; decide whether to fit FIANZ's timetable (JS-rendered admin-ajax data) or accept MWL as provisional. See data/countries/NZ.json authority notes."
+ ]
+}

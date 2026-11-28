@@ -1,0 +1,41 @@
+{
+ "group_id": "LV.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "city_ids": [
+  "LV/riga"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "LV/riga",
+    "applies": "unknown",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No country authority was found earlier and two searches found no official timetable or stated method from a Latvian Muslim organisation, only third-party calculator sites that disagree with each other.",
+     "doubts": [
+      "Search results name the Islamic Cultural Center of Latvia (operating the Riga masjid), the Latvian Muslim Religious Centre (Idel) and the Riga Muslim Community, but none published a timetable or calculation method that could be found.",
+      "Riga is at 56.95 N: in summer the sun does not reach 18/17 deg below the horizon, so a high-latitude rule is needed; none is documented for Latvia.",
+      "Third-party sites for Riga variously claim MWL or Karachi methods; these are secondary and not evidence of local practice."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

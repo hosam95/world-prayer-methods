@@ -1,0 +1,37 @@
+{
+ "iso2": "HU",
+ "reviewed_by": "claude-subagent",
+ "batch": "s19",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Hungarian Muslim Church (MME) is a real body, community scope is correct; other bodies (Magyar Iszlam Kozosseg) are not listed because no timetable was found."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "3 claims, two of them identical. The scope claim is the site tagline ('The website of the Hungarian Muslim Church'); the timetable quote is a page description. Both pass the substring check but say nothing about method."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: no Fajr/Isha parameters, community scope only; correct. The T1 attempt failed ('no Fajr/Isha parameters', 1 row verified)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Budapest (47.5 N) inherits a1; no high-latitude flag (below 48.5), consistent with the script rule."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "HU",
+   "description": "The same timetable claim is stored twice (identical quote and URL)."
+  }
+ ],
+ "owner_points": [
+  "Hungary: the MME site gives a live Budapest widget (22 Nov 2026 values in the notes) and static monthly tables that appear to use a different method; the owner decides which counts and whether to fit parameters to it."
+ ]
+}

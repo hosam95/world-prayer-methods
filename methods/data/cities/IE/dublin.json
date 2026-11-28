@@ -1,0 +1,180 @@
+{
+ "city_id": "IE/dublin",
+ "city": "Dublin",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IE/dublin",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.CdhprpeS.js",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (website script)",
+    "quote": "n=de.MuslimWorldLeague();n.highLatitudeRule=N.TwilightAngle;",
+    "quote_language": "en",
+    "quote_gloss_en": "The ICCI site computes its Dublin times with the Adhan library's Muslim World League method and the TwilightAngle high-latitude rule.",
+    "supports": {
+     "high_latitude_rule": "TwilightAngle (Adhan library)"
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.CdhprpeS.js",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (website script)",
+    "quote": "be=`22:45`",
+    "quote_language": "en",
+    "quote_gloss_en": "Constant 22:45 used by the script as the latest displayed Isha time.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://islamicfoundation.ie/api/timetable/",
+    "source_type": "primary",
+    "publisher": "Islamic Foundation of Ireland (timetable data behind islamicfoundation.ie/timetable/)",
+    "quote": "\"21\": [[2, 46], [4, 53], [13, 29], [17, 55], [22, 0], [23, 30]]",
+    "quote_language": "en",
+    "quote_gloss_en": "IFI's stored annual table, June 21 row: Fajr 02:46, Sunrise 04:53, Dhuhr 13:29, Asr 17:55, Maghrib 22:00, Isha 23:30 (the file has a row keyed 21 in every month; this is the one in month 6).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Dublin's two main Sunni centres publish different timetables: ICCI (a1) computes MWL 18/17 with the TwilightAngle rule and caps displayed Isha at 22:45, while IFI (a2) serves a fixed annual table whose summer Isha is about 90 minutes after Maghrib (23:30 on June 21) and Fajr 02:46.",
+   "doubts": [
+    "IFI's table states no method; from its own rows, Isha is Maghrib + 90 min from about June 1 to early July and Fajr is about 120-127 min before sunrise in June; the rule behind this is not stated (own arithmetic, NOT a quote).",
+    "The ICCI page labels its widget 'Loading IACAD Dublin Prayer Timetable...', yet the script computes MWL locally; what IACAD refers to is unclear.",
+    "The ICCI script URL is content-hashed and will change on redeploy; the IFI data URL is an API endpoint, not a human-readable page."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://islamicfoundation.ie/site/assets/files/1621/dublin_ramadan_timetable_2026.pdf",
+   "source_type": "primary",
+   "publisher": "Islamic Foundation of Ireland",
+   "quote": "Ramadan Timetable for DUBLIN (1447 H. - 2026 A.D.)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://islamicfoundation.ie/site/assets/files/1621/dublin_ramadan_timetable_2026.pdf",
+   "source_type": "primary",
+   "publisher": "Islamic Foundation of Ireland",
+   "quote": "THU 1 19 Feb 05:53 07:34 12:41 15:11 17:44 19:19",
+   "quote_language": "en",
+   "quote_gloss_en": "Ramadan day 1, 19 Feb 2026: Fajr 05:53, sunrise 07:34, Dhuhr 12:41, Asr 15:11, Maghrib 17:44, Isha 19:19.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:33Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "|lat| 53.3 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.CdhprpeS.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ]
+   },
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.CdhprpeS.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ]
+   },
+   {
+    "source_url": "https://islamicfoundation.ie/api/timetable/",
+    "domain": "islamicfoundation.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicfoundation.ie/site/assets/files/1621/dublin_ramadan_timetable_2026.pdf",
+    "domain": "islamicfoundation.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicfoundation.ie/site/assets/files/1621/dublin_ramadan_timetable_2026.pdf",
+    "domain": "islamicfoundation.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 53.3 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (IFI's table states no method; from its own rows, Isha is Maghrib + 90 min from about June 1 to early July and Fajr is about 120-127 min before sunrise in June; the rule behind this is not stated (own arithmetic, NOT a quote).; The ICCI page labels its widget 'Loading IACAD Dublin Prayer Timetable...', yet the script computes MWL locally; what IACAD refers to is unclear.; The ICCI script URL is con)",
+   "Qwen: contested (authorities: IFI timetable is a Flutter app with no server-rendered text; its method is unknown.; authorities: Which timetable most Irish mosques follow is not established.)"
+  ]
+ }
+}

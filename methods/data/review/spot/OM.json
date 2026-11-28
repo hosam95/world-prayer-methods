@@ -1,0 +1,50 @@
+{
+  "iso2": "OM",
+  "reviewed_by": "claude-subagent",
+  "batch": "s10",
+  "verdict": "problems",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "MARA (Ministry of Endowments and Religious Affairs) is the plausible single national publisher; scope 'national' rests on the page wording 'all regions of the Sultanate'. Its pages are unreadable to the extractor (too little text), so the primary claims are unverified, though calendar_page4.asp is cached and readable."
+    },
+    "claims": {
+      "result": "issue",
+      "note": "omancalc.com is a private calculator; its 'Umm al-Qura 18.5/90' label is not evidence of ministry practice. The AlAdhan quote is rejected yet the parameter notes still lean on it. The four primary claims are unreadable and support no parameter.",
+      "checked": 3
+    },
+    "tier": {
+      "result": "too_high",
+      "note": "T3 is built on one verified secondary claim (omancalc). The ministry's own all-regions table, cached at mara.gov.om/arabic/calendar_page4.asp and cited in the city answers, gives Muscat Maghrib 05:37 and Isha 06:48 (71 min), which contradicts the Isha = 90 min parameter. That is a disagreement with the official timetable, so T4 or a flagged disagreement fits better."
+    },
+    "cities": {
+      "result": "issue",
+      "note": "All 10 city judgments carry only the inherited Qwen 'contested' flag. The city doubts say the ministry table contradicts Isha 90 min, but this never reaches the country parameters, the tier or a flag, and the cities have contested=false. Salalah, Dahariz and Seeb assignments are reasonable (Muscat/Salalah rows).",
+      "checked": 10
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "data_error",
+      "record": "OM",
+      "description": "Country parameter isha_interval_min=90 is contradicted by the ministry's own timetable (Muscat Maghrib 05:37, Isha 06:48 = 71 min on the fetch date). City answers record this in their doubts, but the country file does not."
+    },
+    {
+      "severity": "medium",
+      "kind": "wrong_tier",
+      "record": "OM",
+      "description": "Tier T3 is too high given the official-timetable disagreement; no timetable/fit job was run although the table is cached and readable."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "https://omancalc.com/prayer/",
+      "description": "Private calculator labelling Oman 'Umm al-Qura' is used as the only verified parameter source."
+    }
+  ],
+  "owner_points": [
+    "Run the timetable/fit job on calendar_page4.asp (Muscat, Salalah, Sohar rows) so the owner sees the angles/Isha interval the ministry actually follows.",
+    "Decide Fajr (18.5 vs 19.5 vs fitted) and the Isha rule once the official table is fitted; the 90-minute figure is not supported by the ministry table."
+  ]
+}

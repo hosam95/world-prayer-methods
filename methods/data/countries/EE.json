@@ -1,0 +1,191 @@
+{
+ "iso2": "EE",
+ "country": "Estonia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "EE",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Estonian Islamic Centre (Estonian Islamic Congregation)",
+      "name_original": "Eesti Islami Kogudus",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Estonia",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "The number of practicing Muslims is small and, in the absence of a mosque, the Estonian Islamic Centre serves as a center of worship.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The Estonian Islamic Centre in Tallinn is the main place of worship; no published timetable or method was found.",
+     "doubts": [
+      "No website with prayer times found for Eesti Islami Kogudus; islam.ee is an unrelated critical journal.",
+      "A second body (Eesti Islami Šuura Nõukogu Dar al-Iftaa Kogudus) appears in a company registry; not researched."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or method published by the Estonian Islamic Centre was found.",
+      "doubts": [
+       "All parameters and the summer rule unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "EE",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Estonian Islamic Centre (Estonian Islamic Congregation)",
+    "name_original": "Eesti Islami Kogudus",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Estonia",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The number of practicing Muslims is small and, in the absence of a mosque, the Estonian Islamic Centre serves as a center of worship.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Estonian Islamic Centre in Tallinn is the main place of worship; no published timetable or method was found. | a1: No timetable or method published by the Estonian Islamic Centre was found.",
+   "doubts": [
+    "No website with prayer times found for Eesti Islami Kogudus; islam.ee is an unrelated critical journal.",
+    "A second body (Eesti Islami Šuura Nõukogu Dar al-Iftaa Kogudus) appears in a company registry; not researched.",
+    "All parameters and the summer rule unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No website with prayer times found for Eesti Islami Kogudus; islam.ee is an unrelated critical journal.",
+    "authorities: A second body (Eesti Islami Šuura Nõukogu Dar al-Iftaa Kogudus) appears in a company registry; not researched."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:15Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Estonia",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No website with prayer times found for Eesti Islami Kogudus; islam.ee is an unrelated critical journal.; authorities: A second body (Eesti Islami Šuura Nõukogu Dar al-Iftaa Kogudus) appears in a company registry; not researched.)"
+  ]
+ }
+}

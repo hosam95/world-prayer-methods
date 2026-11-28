@@ -1,0 +1,63 @@
+{
+ "iso2": "UA",
+ "reviewed_by": "claude-subagent",
+ "batch": "s13",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "DUMU (islam.ua) and DUMU Umma are real muftiates, both scope community; no Crimean or other body checked. The DUMU Umma claim only quotes its name."
+  },
+  "claims": {
+   "result": "issue",
+   "note": "DUMU claims quote the calendar page title and city list: they show a timetable exists, not a method. Donetsk claims: an Ukrinform piece on the closing of the mosque (authority context) and a Wikipedia time-zone sentence attached to a1 as 'usage', which is not about prayer practice.",
+   "checked": 3
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: no Fajr/Isha parameters at either authority."
+  },
+  "cities": {
+   "result": "issue",
+   "note": "Lviv is assigned to a2 (Umma, via a Mawaqit page) although the a1 calendar page lists Lviv among its cities. Donetsk (unknown authority, Moscow time) and the Kharkiv/Kyiv/Lviv latitude flags are justified. Dnipro, Odesa, Zaporizhzhia inherit a1 correctly.",
+   "checked": 7
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "city_mismatch",
+   "record": "UA/lviv",
+   "description": "Lviv is assigned to DUMU Umma (a2) from a Mawaqit page, but the DUMU a1 calendar page lists Lviv among its calendar cities (a1 claim quote). Authority choice for Lviv should be reviewed."
+  },
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "UA/kyiv-kiev",
+   "description": "City answer reads the DUMU Kyiv PDF as fixed Fajr = sunrise minus 100 min and Isha = Maghrib + 90/100 min, with Dhuhr/Maghrib margins of several minutes; this is the answer's own arithmetic, not a stated rule, and was read from a copy saved by another batch (islam.ua returned 429/403). Not verifiable here."
+  },
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "UA/donetsk",
+   "description": "The Wikipedia 'Time in Ukraine' sentence is attached to a1 as 'usage'; it only supports the time-zone flag."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "UA",
+   "description": "From recollection (unverified): the Muftiate of Crimea and Russian-aligned structures in occupied territories are not listed."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "UA/kharkiv",
+   "description": "Kharkiv calendar PDF could not be fetched; flagged as unchecked in the answer."
+  }
+ ],
+ "owner_points": [
+  "Ukraine: DUMU publishes city PDFs without a method, and the file's reading of the Kyiv PDF suggests fixed intervals. Decide whether to adopt fixed-interval times or a calculated method (data/cities/UA/kyiv-kiev.json doubts).",
+  "Donetsk (occupied, Moscow time): decide which authority, if any, applies; the file calls this a political/owner decision.",
+  "Lviv: DUMU (a1) or DUMU Umma (a2)?"
+ ]
+}

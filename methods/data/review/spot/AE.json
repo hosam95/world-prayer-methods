@@ -1,0 +1,63 @@
+{
+ "iso2": "AE",
+ "reviewed_by": "claude-subagent",
+ "batch": "s07",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "IACAD (Dubai) and the General Authority of Islamic Affairs, Endowments and Zakat (Abu Dhabi/federal) are real. a2 is scoped as 'region Abu Dhabi' in the country record but Fujairah and Ras Al Khaimah are answered 'national, a2', and city doubts call Awqaf 'federal'. Sharjah's Department of Islamic Affairs appears only as a city authority."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 8,
+   "note": "a2 parameters fajr 19.5 and isha interval 90 come only from the calculatorvip.com claim, which is rejected (quote not in page); the only verified claim on the angle says 18.5 (gulfcalc.com), so the stored parameter contradicts the evidence. The dubaiuncover quote filed under a1 parameters explicitly says the numbers are not IACAD's. IACAD and Awqaf page claims are unreadable (blocked/JS). Claims 0, 1, 6 (app store, news) only say times are sourced from IACAD."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (a1 no Fajr/Isha parameters; a2 disagreement; no national authority), but the a2 conflict is partly an artefact: 19.5 has no verified support."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 10,
+   "note": "All 10 read, 5 opened. Fujairah and RAK use an Awqaf Eid-prayer announcement for all emirates as scope/usage evidence, which says nothing about calculation. Al Saja'a Industrial (Sharjah) gets Sharjah authority c1 while the country file lists it under a1 Dubai. Al Aamerah's location is assumed by the model."
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "misused_quote",
+   "record": "AE a2 parameters (calculatorvip.com)",
+   "description": "fajr_angle 19.5 and isha_interval_min 90 on a2 rest on a rejected claim; the verified gulfcalc claim says 18.5. The parameter value is unsupported."
+  },
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "AE/fujairah, AE/ras-al-khaimah",
+   "description": "a2 (scope: Abu Dhabi region) applied as 'national' on the basis of an Eid prayer time announcement; scope and quote do not show it sets daily times for these emirates."
+  },
+  {
+   "severity": "medium",
+   "kind": "data_error",
+   "record": "AE/al-saja-a-industrial",
+   "description": "Country record lists the city under a1 (Dubai) while the city answer says Sharjah (c1). At 25.32N 55.63E the city answer looks right."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "AE a1 parameters (dubaiuncover.com)",
+   "description": "Quote disclaims that Gulf Region numbers are IACAD's; it is evidence against attributing them, filed as an a1 claim."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "AE",
+   "description": "From my recollection (unverified): the Emirates Fatwa Council and the International Astronomical Center (Abu Dhabi) are named in UAE sources as setting official times."
+  }
+ ],
+ "owner_points": [
+  "Is Awqaf (Abu Dhabi) the federal authority for all emirates, or is each emirate (IACAD Dubai, Sharjah Dept. of Islamic Affairs) separate? Source: albayan.ae/news/uae/1142357 (Eid announcement) vs countries/AE.json a2 scope.",
+  "IACAD says it uses 'astronomical Sharia-compliant criteria' under the International Astronomical Center but publishes no angles (iacad.gov.ae/en/prayer-times, unreadable by the fetcher); get the angles from the source?",
+  "Fajr 18.5 (gulfcalc, Umm al-Qura-like) vs 19.5 (AlAdhan Gulf Region) for Abu Dhabi: both secondary."
+ ]
+}

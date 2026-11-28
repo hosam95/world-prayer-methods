@@ -1,0 +1,137 @@
+{
+ "city_id": "ME/podgorica",
+ "city": "Podgorica",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "group": "ME.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ME/podgorica",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.monteislam.com/vaktija",
+    "source_type": "secondary",
+    "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori), Vaktija",
+    "quote": "Vremena se računaju za Podgorica (19.5° za zoru, 17.5° za jaciju, standardna ikindija), a ostala mjesta se pomjeraju za utvrđen broj minuta — isto kako je objavljeno u zvaničnom takvimu.",
+    "quote_language": "sr-Latn-ME",
+    "quote_gloss_en": "Times are calculated for Podgorica (19.5 deg for Fajr, 17.5 deg for Isha, standard Asr), and other places are shifted by a fixed number of minutes, the same as published in the official takvim.",
+    "supports": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5,
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.monteislam.com/vaktija",
+    "source_type": "secondary",
+    "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori), Vaktija",
+    "quote": "Obračun je usklađen sa zvanično objavljenim vremenima; za konačnu potvrdu mjerodavan je takvim Islamske zajednice u Crnoj Gori.",
+    "quote_language": "sr-Latn-ME",
+    "quote_gloss_en": "The calculation is aligned with the officially published times; for final confirmation the takvim of the Islamic Community in Montenegro is authoritative.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.monteislam.com/vaktija",
+    "source_type": "secondary",
+    "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori), Vaktija",
+    "quote": "Podgorica sutra Zora04:57Zora04:56Akšam16:23",
+    "quote_language": "sr-Latn-ME",
+    "quote_gloss_en": "Podgorica, tomorrow: Fajr 04:57 ... Maghrib 16:23 (daily overview).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "Podgorica is the reference city of the Islamic Community in Montenegro takvim; the portal states 19.5/17.5 deg and standard Asr for it.",
+   "doubts": [
+    "monteislam.com describes itself as an Islamic web portal and defers to the Islamic Community's takvim; it may not be the Islamic Community's own site, so the angles are marked secondary.",
+    "Sunrise/Dhuhr/Maghrib minute offsets (back-calculated earlier at about -8/+1/+8 min) are not stated on the page."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Community in Montenegro",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No stated parameters found. Own back-calculation from the Podgorica October 2026 table (not evidence): Fajr ~19.4 deg, Isha ~17.7 deg, sunrise ~-8 min, Dhuhr ~+1, standard Asr ~0, Maghrib ~+8 min. All 12 towns share Podgorica's times shifted by whole minutes."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "a city claim was rejected (quote not in source)"
+  ]
+ }
+}

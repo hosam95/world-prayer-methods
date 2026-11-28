@@ -1,0 +1,61 @@
+{
+ "city_id": "MX/torreon",
+ "city": "Torreón",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MX/torreon",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Mexico has no national prayer-time authority, and a short search found no mosque, Islamic centre or body in Torreón that publishes a timetable or names its calculation method. Its mosque (Mezquita Suraya) is reported to be mainly Shia-attended, so a Shia (e.g. Jafari) method may be used locally, but nothing quotable states it.",
+   "doubts": [
+    "Wikipedia and press (Milenio, Telediario) describe Mezquita Suraya, Av. Guadalajara 1007, as founded in 1989 by a Shia community with mostly Shia attendees; no published timetable or method found (Zabihah lists blank times).",
+    "Possible sectarian split versus Sunni communities elsewhere in Mexico; unverified for prayer times.",
+    "AlAdhan's ISNA default for Mexico is not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split"
+  ]
+ }
+}

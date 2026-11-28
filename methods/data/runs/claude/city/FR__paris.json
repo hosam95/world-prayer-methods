@@ -1,0 +1,26 @@
+{
+ "city_id": "FR/paris",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": ["high_latitude", "city_timetable"],
+ "claims": [
+  {"authority_id": "a1", "about": "timetable", "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris", "source_type": "primary",
+   "publisher": "Grande Mosquée de Paris",
+   "quote": "Horaires des prières : Paris | Grande Mosquée de Paris", "quote_language": "fr",
+   "quote_gloss_en": "Prayer times: Paris | Grand Mosque of Paris (the page shows the mosque's monthly timetable for Paris as an image).",
+   "supports": {}, "retrieved_at": "2026-11-23"}
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Paris is the seat of a1 (Grande Mosquée de Paris), which publishes its own monthly Paris timetable; no regional authority differs, but France stays split between a1 and a2 and the GMP method is not stated anywhere in text.",
+  "doubts": [
+   "The GMP timetable is only an image ('Heures des Prières de Paris et ses Banlieues 2026 - 1448 Selon Paris', November 2026); no method, angle or summer rule is printed.",
+   "Own back-calculation from the November 2026 image (NOT evidence): Fajr at sun about 16.2 deg (1 Nov) to 15.5 deg (30 Nov) below the horizon, Isha at about 15.2 to 14.2 deg; sunrise as computed, Maghrib about 3 min after sunset. This fits neither 18 deg nor 12 deg, so the a1 parameters (18/18) may be outdated or the times include fixed offsets.",
+   "The high-latitude/summer rule for Paris (48.85 N, 18 deg not reached around the June solstice) is still undocumented; only the current month's image was available."
+  ],
+  "contested": true
+ }
+}

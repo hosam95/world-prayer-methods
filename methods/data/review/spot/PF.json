@@ -1,0 +1,43 @@
+{
+ "iso2": "PF",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "No authority; the Papeete mosque (closed 2013) is mentioned; current status unknown."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Two Wikipedia 'usage' quotes about the imam and the closure are in the page; they do not concern prayer times, so they are context only. No parameter depends on them."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4, no authority found: follows from the rules (no national authority means T4); evidence on file is consistent with it."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Papeete fits."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "PF/papeete",
+   "description": "Both 'usage' claims describe the mosque's history, not any timetable usage."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "PF",
+   "description": "From my recollection (unverified): French national bodies (Grande Mosquee de Paris, CFCM) were not checked, as the file notes."
+  }
+ ],
+ "owner_points": [
+  "Do French overseas territories (MQ, PF, PM, RE, NC) inherit a French national method, or stay T4 until local evidence appears?"
+ ]
+}

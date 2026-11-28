@@ -1,0 +1,37 @@
+{
+ "iso2": "CK",
+ "reviewed_by": "claude-subagent",
+ "batch": "s18",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Country lists none; Masjid Fatimah appears only as a city-level new authority (consistent with the evidence, but not in the country authorities)."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "RNZ quote ('five prayers a day') verified and used as usage only; no parameter depends on it."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no authority found, or no Fajr/Isha parameters (README rule)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Avarua gets city-specific c1 (T4). The mosque is in Titikaveka on Rarotonga, not in Avarua itself; the city match is by island."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "city_mismatch",
+   "record": "CK/avarua",
+   "description": "Mosque is in Titikaveka (same island); 'cities: CK/avarua' is an approximation."
+  }
+ ],
+ "owner_points": [
+  "Cook Islands: one home mosque, no method; may follow NZ/Fiji bodies. Owner default needed."
+ ]
+}

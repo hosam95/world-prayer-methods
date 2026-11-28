@@ -1,0 +1,33 @@
+{
+ "city_id": "FR/lille",
+ "applies": "community_split",
+ "authority_id": "a2",
+ "new_authority": {
+  "id": "c1", "name": "Grande Mosquée de Lille (Mawaqit timetable)", "name_original": "Grande Mosquée de Lille",
+  "type": "official_timetable_publisher", "scope": "city_list", "regions": [], "cities": ["FR/lille"], "community": null,
+  "parameters": {"fajr_angle": null, "isha_angle": null, "isha_interval_min": null, "maghrib_angle": null,
+                 "maghrib_interval_min": null, "asr_school": null, "high_latitude_rule": null,
+                 "offsets_min": null, "notes": "No method is stated. Own back-calculation from the 2026 calendar embedded in the mosque's Mawaqit page (NOT evidence): Fajr and Isha both at the sun about 12.2-12.9 deg below the horizon all year, including 21 June (Fajr 03:36, Isha 00:04), Maghrib about 3 min after sunset. This fits a2's 12/12 with about 2 minutes of precaution, so no summer rule is needed at 12 deg."},
+  "official_timetable_url": "https://mawaqit.net/fr/grande-mosquee-de-lille-lille-59000-france"
+ },
+ "differs_from_country": false,
+ "edge_cases": ["high_latitude", "city_timetable"],
+ "claims": [
+  {"authority_id": "c1", "about": "usage", "source_url": "https://mawaqit.net/fr/grande-mosquee-de-lille-lille-59000-france", "source_type": "secondary",
+   "publisher": "Mawaqit (page managed for Grande Mosquée de Lille)",
+   "quote": "Grande Mosquée de Lille | Mawaqit - Horaire de prière, Mosquée", "quote_language": "fr",
+   "quote_gloss_en": "Grande Mosquée de Lille | Mawaqit - Prayer times, Mosque", "supports": {}, "retrieved_at": "2026-11-23"},
+  {"authority_id": "c1", "about": "timetable", "source_url": "https://mawaqit.net/fr/grande-mosquee-de-lille-lille-59000-france", "source_type": "secondary",
+   "publisher": "Mawaqit (page managed for Grande Mosquée de Lille)",
+   "quote": "\"21\":[\"03:36\",\"05:35\",\"13:55\",\"18:11\",\"22:07\",\"00:04\"]", "quote_language": "en",
+   "quote_gloss_en": "June 21 row (Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha): Fajr and Isha at about 12.2-12.3 deg below the horizon, i.e. a 12-degree-type timetable with no high-latitude rule needed.",
+   "supports": {}, "retrieved_at": "2026-11-23"}
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No regional authority for Lille was found; the city's Grande Mosquée publishes a timetable that back-calculates to about 12 deg (as a2), but France stays split between a1 and a2.",
+  "doubts": ["The 12-deg match is my own back-calculation; the mosque states no method or affiliation.", "Mosques following a1 (GMP) at 18 deg would need an undocumented summer rule at Lille's 50.7 N."],
+  "contested": true
+ }
+}

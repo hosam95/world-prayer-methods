@@ -1,0 +1,50 @@
+{
+  "iso2": "KG",
+  "reviewed_by": "claude-subagent",
+  "batch": "s08",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "DUMK (Muftiyat) is the national religious body; its site publishes a per-city calendar and an API by coordinates."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "time-namaz.com /metodika does list 'DUM Kyrgyzstana 18 16' and the Bishkek page says 'Metod: DUM Kyrgyzstana, mazhab hanafi', but it is an app site. The DUMK API quote (sunset 18:44, maghrib 18:51) is real and supports the +7 Maghrib. The muftiyat.kg info 'usage' claim is just the organisation heading."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T3 correct: angles on one secondary domain. No T1 attempted although DUMK's own API gives dated official times; a fit could confirm 18/16 and +7."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "Most cities match DUMK location entries with region. Jalal-Abad city has no own entry and is represented by Suzak and Bazar-Korgon; Kok-Moynok Eki by Balykchy; Ak-Bulun by an entry that is only 'very probably' the same place."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "KG/jalal-abad",
+      "description": "No DUMK entry for Jalal-Abad itself; claims cite Suzak and Bazar-Korgon entries."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "KG/kok-moynok-eki",
+      "description": "Uses the Balykchy entry as nearest; the coordinates endpoint would be exact."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "KG",
+      "description": "No timetable (T1/fit) run although the official DUMK API supplies dated rows."
+    }
+  ],
+  "owner_points": [
+    "Isha 16 (not MWL 17) and Hanafi Asr rest on an app that reproduces DUMK's table: accept as T3 or ask DUMK.",
+    "Is Maghrib +7 a precaution or a definition?"
+  ]
+}

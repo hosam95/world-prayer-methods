@@ -1,0 +1,34 @@
+{
+ "city_id": "DZ/boumerdes",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://www.algerie360.com/application-adhan-algerie-officielle-horaires-priere/",
+   "source_type": "secondary",
+   "publisher": "Algérie 360",
+   "quote": "Elle couvre plus de 60 villes algériennes. Les horaires suivent le calendrier officiel du ministère, établi selon la méthode de calcul algérienne.",
+   "quote_language": "fr",
+   "quote_gloss_en": "It (the ministry's official Adhan El Djazair app) covers more than 60 Algerian cities. The times follow the ministry's official calendar, established by the Algerian calculation method.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "No regional authority, time-zone, sectarian or latitude issue found; the Ministry of Religious Affairs publishes the official times for each wilaya/city itself, so the national authority a1 applies.",
+  "doubts": [
+   "The ministry's own calendar (marw.gov.dz) could not be read: the server refused connections (ECONNREFUSED) and the old marw.dz calendar URLs now redirect to an unrelated Quran-prize site, so per-wilaya minute corrections, angles and any footnotes are unverified.",
+   "The edge case 'city_timetable' is the ministry's own per-city timetable (same national authority), not a separate regional authority; no wilaya directorate publishing its own method was found."
+  ],
+  "contested": false
+ }
+}

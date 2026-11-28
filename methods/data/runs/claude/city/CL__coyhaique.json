@@ -1,0 +1,60 @@
+{
+  "city_id": "CL/coyhaique",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "city_timetable",
+    "timezone_differs"
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://centroislamicodechile.cl/",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile",
+      "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+      "quote_language": "es",
+      "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with time-change updates.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-17.pdf",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+      "quote": "NOVIEMBRE 2026 - 1448 COYHAIQUE - PUERTO AYSÉN",
+      "quote_language": "es",
+      "quote_gloss_en": "November 2026 (1448 AH) timetable for Coyhaique - Puerto Aysén",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-17.pdf",
+      "source_type": "primary",
+      "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+      "quote": "lunes 30 de noviembre 3:36 6:01 13:43 17:51 21:25 23:39",
+      "quote_language": "es",
+      "quote_gloss_en": "Monday 30 November: Fajr 3:36, sunrise 6:01, Dhuhr 13:43, Asr 17:51, Maghrib 21:25, Isha 23:39",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The Centre publishes a monthly Coyhaique - Puerto Aysén timetable; the only local difference is the clock (Aysén keeps UTC-3 all year), which changes clock times, not the method.",
+    "doubts": [
+      "The Centre's monthly PDFs give clock times only and state no method: Fajr/Isha angles, Asr school, Maghrib delay and any offsets are unknown from text.",
+      "America/Coyhaique keeps UTC-3 all year while Santiago switches between UTC-4 and UTC-3; Dhuhr in the November PDF (13:38-13:43) fits UTC-3 for 72.06 W. Whether the Centre follows Aysén's own clock in Chilean winter (when Santiago is UTC-4) must be checked in a winter-month PDF.",
+      "Derived (my calculation, not evidence): 30 Nov Fajr 3:36 and Isha 23:39 (UTC-3) put the Sun about 17.5 deg below the horizon."
+    ],
+    "contested": false
+  }
+}

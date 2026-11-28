@@ -1,0 +1,491 @@
+{
+ "iso2": "GN",
+ "country": "Guinea",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 348,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "GN",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "General Secretariat for Religious Affairs (Guinea)",
+      "name_original": "Secrétariat Général des Affaires Religieuses",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Islamic Council of Guinea",
+      "name_original": "Conseil Islamique de Guinée",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://guineematin.com/2023/10/06/appel-au-secretariat-general-des-affaires-religieuses-et-au-conseil-islamique-de-guinee/",
+      "source_type": "secondary",
+      "publisher": "Guinématin (news outlet)",
+      "quote": "Appel au Secrétariat Général des Affaires Religieuses et au Conseil Islamique de Guinée - Guineematin.com",
+      "quote_language": "fr",
+      "quote_gloss_en": "Appeal to the General Secretariat for Religious Affairs and to the Islamic Council of Guinea",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://guineenews.org/tag/conseil-islamique/",
+      "source_type": "secondary",
+      "publisher": "Guinéenews (news outlet)",
+      "quote": "À l'instar des pays du monde musulman, la République de Guinée célébrera la fête de l'Aid El Kebir ou la fête de Tabaski ce dimanche 16 juin 2024.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Like the countries of the Muslim world, the Republic of Guinea will celebrate the festival of Aid El Kebir (Tabaski) this Sunday 16 June 2024. (Official announcement on a page tagged 'Conseil Islamique')",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "GN",
+      "source_url": "https://guineenews.org/tag/conseil-islamique/",
+      "quote": "L'annonce a été faite à travers un communiqué lu à la télévision nationale dans la soirée de...",
+      "quote_language": "fr",
+      "why": "Shows that official religious date announcements in Guinea are made via communiqué read on national television, indicating the channel through which any official timetable would be published."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Two national religious bodies (the government's General Secretariat for Religious Affairs and the Islamic Council of Guinea) are confirmed to exist and handle national religious matters, but no source — primary or otherwise — was found showing that either publishes official prayer times for Guinea, and the state body's website (www.affairesreligieuses.gov.gn) returned HTTP 403 on all attempts.",
+     "doubts": [
+      "www.affairesreligieuses.gov.gn (official site of the Secrétariat Général des Affaires Religieuses, confirmed by links from other .gov.gn sites) returned HTTP 403; its contents, including any timetable, could not be inspected.",
+      "No prayer timetable (monthly or annual) from any Guinean authority was found on the open web; it may be distributed only via media, mosques, or social channels.",
+      "The Tabaski-announcement quote is on a page tagged 'Conseil Islamique' rather than explicitly signed by the council in the fetched excerpt.",
+      "The Islamic Council's denomination (listed as Sunni) is inferred from context, not stated in the fetched text.",
+      "Whether the Secretariat or the Council (or both) hold the timetable role is unresolved."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 497,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary source found. The authority's official site (https://affairesreligieuses.gov.gn/) is inaccessible (HTTP 403) and no methodology page, regulation, or official timetable was located. Secondary apps disagree on the method used for Conakry (MWL 18/17, UOIF 12/12, unnamed 'Mosque Prayer Times', Egyptian), none of which are attributed to the authority. The authority is known to announce Ramadan by moon sighting via the 20h30 news bulletin on RTG and to issue one-off prayer-time directives (e.g. Isha moved to 21h on the sighting eve)."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://app.almuslimplus.com/fr/horaires-priere/guinea/conakry/2422465",
+       "source_type": "secondary",
+       "publisher": "Al Muslim Plus (prayer-times app, site's own default method)",
+       "quote": "La méthode de calcul utilisée ici est celle de la Muslim World League, qui fixe l'angle du Fajr à 18° et celui de l'Isha à 17°.",
+       "quote_language": "fr",
+       "quote_gloss_en": "The calculation method used here is that of the Muslim World League, which sets the Fajr angle at 18° and the Isha angle at 17°.",
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://athanpro.com/fr/countries/guinea/conakry",
+       "source_type": "secondary",
+       "publisher": "Athan Pro (prayer-times app)",
+       "quote": "Les horaires de Conakry utilisent ses coordonnées, le fuseau horaire Africa/Conakry et la méthode Mosque Prayer Times.",
+       "quote_language": "fr",
+       "quote_gloss_en": "Conakry's times use its coordinates, the Africa/Conakry time zone and the 'Mosque Prayer Times' method (no angles published).",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamic-prayer-times.com/guinea/conakry/",
+       "source_type": "secondary",
+       "publisher": "islamic-prayer-times.com (prayer-times site, site's own default method)",
+       "quote": "The default calculation method for Fajr is \"Union of Islamic Organizations of France\", since the Fajr and Isha prayer times using this method are calculated based on navigational twilight.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://guineematin.com/2026/02/17/debut-du-ramadan-2026-voici-ce-qui-est-prevu-par-le-secretariat-des-affaires-religieuses-selon-dr-souleymane-sidibe/",
+       "source_type": "secondary",
+       "publisher": "Guineematin.com (news, quoting the authority's Director of Islamic Affairs)",
+       "quote": "Parmi les mesures annoncées, figure le report exceptionnel de la prière d'Icha du mardi à 21 heures sur toute l'étendue du territoire.",
+       "quote_language": "fr",
+       "quote_gloss_en": "Among the announced measures is the exceptional postponement of the Isha prayer on Tuesday to 9 pm across the whole territory (one-off directive before the official Ramadan announcement).",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [
+      {
+       "category": "other",
+       "country": "GN",
+       "source_url": "https://guineematin.com/2026/02/17/debut-du-ramadan-2026-voici-ce-qui-est-prevu-par-le-secretariat-des-affaires-religieuses-selon-dr-souleymane-sidibe/",
+       "quote": "Conformément à la tradition islamique, si le croissant lunaire est observé le 29e jour, le lendemain sera déclaré premier jour du Ramadan. Dans le cas contraire, le mois sera complété à 30 jours.",
+       "quote_language": "fr",
+       "why": "Shows the Guinean authority determines the Ramadan start by moon sighting and that its official announcements (via RTG at 20h30) are the binding channel for prayer practice, which software for Guinea should mirror."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary source from the General Secretariat for Religious Affairs was found (official site blocked with HTTP 403, no published timetable or methodology located), and secondary apps disagree about which method even applies to Conakry (MWL 18/17 vs UOIF 12/12 vs unnamed 'Mosque Prayer Times').",
+      "doubts": [
+       "Fajr/Isha angles of the authority itself are unverified; the 18°/17° (MWL) figure comes only from an app's site default, not from the authority.",
+       "Asr school (standard vs hanafi) unknown for Guinea.",
+       "No high-latitude rule or fixed minute offsets (ihtiyat/tamkin) published anywhere found.",
+       "The official site affairesreligieuses.gov.gn was inaccessible (403); a timetable page may exist there but could not be checked.",
+       "Whether the authority publishes an official annual prayer calendar at all is unconfirmed."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No timetable or calculation method published online by the Conseil Islamique de Guinée was found; French-language searches returned only third-party calculators (IslamicFinder with MWL default, islamicprayerstimes.com, athkarapp.com). Max latitude 11.4, so no high-latitude rule is needed."
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No online publication by the Islamic Council of Guinea on prayer times or parameters was found.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school and offsets unknown; times may be set locally per mosque or by printed calendars not online",
+       "Relationship to the Secretariat General for Religious Affairs (a1) on timetables not documented"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "GN",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "General Secretariat for Religious Affairs (Guinea)",
+    "name_original": "Secrétariat Général des Affaires Religieuses",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary source found. The authority's official site (https://affairesreligieuses.gov.gn/) is inaccessible (HTTP 403) and no methodology page, regulation, or official timetable was located. Secondary apps disagree on the method used for Conakry (MWL 18/17, UOIF 12/12, unnamed 'Mosque Prayer Times', Egyptian), none of which are attributed to the authority. The authority is known to announce Ramadan by moon sighting via the 20h30 news bulletin on RTG and to issue one-off prayer-time directives (e.g. Isha moved to 21h on the sighting eve)."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Islamic Council of Guinea",
+    "name_original": "Conseil Islamique de Guinée",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No timetable or calculation method published online by the Conseil Islamique de Guinée was found; French-language searches returned only third-party calculators (IslamicFinder with MWL default, islamicprayerstimes.com, athkarapp.com). Max latitude 11.4, so no high-latitude rule is needed."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://guineematin.com/2023/10/06/appel-au-secretariat-general-des-affaires-religieuses-et-au-conseil-islamique-de-guinee/",
+    "source_type": "secondary",
+    "publisher": "Guinématin (news outlet)",
+    "quote": "Appel au Secrétariat Général des Affaires Religieuses et au Conseil Islamique de Guinée - Guineematin.com",
+    "quote_language": "fr",
+    "quote_gloss_en": "Appeal to the General Secretariat for Religious Affairs and to the Islamic Council of Guinea",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://guineenews.org/tag/conseil-islamique/",
+    "source_type": "secondary",
+    "publisher": "Guinéenews (news outlet)",
+    "quote": "À l'instar des pays du monde musulman, la République de Guinée célébrera la fête de l'Aid El Kebir ou la fête de Tabaski ce dimanche 16 juin 2024.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Like the countries of the Muslim world, the Republic of Guinea will celebrate the festival of Aid El Kebir (Tabaski) this Sunday 16 June 2024. (Official announcement on a page tagged 'Conseil Islamique')",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://app.almuslimplus.com/fr/horaires-priere/guinea/conakry/2422465",
+    "source_type": "secondary",
+    "publisher": "Al Muslim Plus (prayer-times app, site's own default method)",
+    "quote": "La méthode de calcul utilisée ici est celle de la Muslim World League, qui fixe l'angle du Fajr à 18° et celui de l'Isha à 17°.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The calculation method used here is that of the Muslim World League, which sets the Fajr angle at 18° and the Isha angle at 17°.",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://athanpro.com/fr/countries/guinea/conakry",
+    "source_type": "secondary",
+    "publisher": "Athan Pro (prayer-times app)",
+    "quote": "Les horaires de Conakry utilisent ses coordonnées, le fuseau horaire Africa/Conakry et la méthode Mosque Prayer Times.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Conakry's times use its coordinates, the Africa/Conakry time zone and the 'Mosque Prayer Times' method (no angles published).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamic-prayer-times.com/guinea/conakry/",
+    "source_type": "secondary",
+    "publisher": "islamic-prayer-times.com (prayer-times site, site's own default method)",
+    "quote": "The default calculation method for Fajr is \"Union of Islamic Organizations of France\", since the Fajr and Isha prayer times using this method are calculated based on navigational twilight.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://guineematin.com/2026/02/17/debut-du-ramadan-2026-voici-ce-qui-est-prevu-par-le-secretariat-des-affaires-religieuses-selon-dr-souleymane-sidibe/",
+    "source_type": "secondary",
+    "publisher": "Guineematin.com (news, quoting the authority's Director of Islamic Affairs)",
+    "quote": "Parmi les mesures annoncées, figure le report exceptionnel de la prière d'Icha du mardi à 21 heures sur toute l'étendue du territoire.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Among the announced measures is the exceptional postponement of the Isha prayer on Tuesday to 9 pm across the whole territory (one-off directive before the official Ramadan announcement).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "GN",
+    "source_url": "https://guineenews.org/tag/conseil-islamique/",
+    "quote": "L'annonce a été faite à travers un communiqué lu à la télévision nationale dans la soirée de...",
+    "quote_language": "fr",
+    "why": "Shows that official religious date announcements in Guinea are made via communiqué read on national television, indicating the channel through which any official timetable would be published."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Two national religious bodies (the government's General Secretariat for Religious Affairs and the Islamic Council of Guinea) are confirmed to exist and handle national religious matters, but no source — primary or otherwise — was found showing that either publishes official prayer times for Guinea, and the state body's website (www.affairesreligieuses.gov.gn) returned HTTP 403 on all attempts. | a1: No primary source from the General Secretariat for Religious Affairs was found (official site blocked with HTTP 403, no published timetable or methodology located), and secondary apps disagree about which method even applies to Conakry (MWL 18/17 vs UOIF 12/12 vs unnamed 'Mosque Prayer Times'). | a2: No online publication by the Islamic Council of Guinea on prayer times or parameters was found.",
+   "doubts": [
+    "www.affairesreligieuses.gov.gn (official site of the Secrétariat Général des Affaires Religieuses, confirmed by links from other .gov.gn sites) returned HTTP 403; its contents, including any timetable, could not be inspected.",
+    "No prayer timetable (monthly or annual) from any Guinean authority was found on the open web; it may be distributed only via media, mosques, or social channels.",
+    "The Tabaski-announcement quote is on a page tagged 'Conseil Islamique' rather than explicitly signed by the council in the fetched excerpt.",
+    "The Islamic Council's denomination (listed as Sunni) is inferred from context, not stated in the fetched text.",
+    "Whether the Secretariat or the Council (or both) hold the timetable role is unresolved.",
+    "Fajr/Isha angles of the authority itself are unverified; the 18°/17° (MWL) figure comes only from an app's site default, not from the authority.",
+    "Asr school (standard vs hanafi) unknown for Guinea.",
+    "No high-latitude rule or fixed minute offsets (ihtiyat/tamkin) published anywhere found.",
+    "The official site affairesreligieuses.gov.gn was inaccessible (403); a timetable page may exist there but could not be checked.",
+    "Whether the authority publishes an official annual prayer calendar at all is unconfirmed.",
+    "Fajr/Isha angles, Asr school and offsets unknown; times may be set locally per mosque or by printed calendars not online",
+    "Relationship to the Secretariat General for Religious Affairs (a1) on timetables not documented"
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: www.affairesreligieuses.gov.gn (official site of the Secrétariat Général des Affaires Religieuses, confirmed by links from other .gov.gn sites) returned HTTP 403; its contents, including any timetable, could not be inspected.",
+    "authorities: No prayer timetable (monthly or annual) from any Guinean authority was found on the open web; it may be distributed only via media, mosques, or social channels.",
+    "authorities: The Tabaski-announcement quote is on a page tagged 'Conseil Islamique' rather than explicitly signed by the council in the fetched excerpt.",
+    "authorities: The Islamic Council's denomination (listed as Sunni) is inferred from context, not stated in the fetched text.",
+    "authorities: Whether the Secretariat or the Council (or both) hold the timetable role is unresolved.",
+    "a1: Fajr/Isha angles of the authority itself are unverified; the 18°/17° (MWL) figure comes only from an app's site default, not from the authority.",
+    "a1: Asr school (standard vs hanafi) unknown for Guinea.",
+    "a1: No high-latitude rule or fixed minute offsets (ihtiyat/tamkin) published anywhere found.",
+    "a1: The official site affairesreligieuses.gov.gn was inaccessible (403); a timetable page may exist there but could not be checked.",
+    "a1: Whether the authority publishes an official annual prayer calendar at all is unconfirmed."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1, a2)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://guineematin.com/2023/10/06/appel-au-secretariat-general-des-affaires-religieuses-et-au-conseil-islamique-de-guinee/",
+    "domain": "guineematin.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://guineenews.org/tag/conseil-islamique/",
+    "domain": "guineenews.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://app.almuslimplus.com/fr/horaires-priere/guinea/conakry/2422465",
+    "domain": "almuslimplus.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://athanpro.com/fr/countries/guinea/conakry",
+    "domain": "athanpro.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamic-prayer-times.com/guinea/conakry/",
+    "domain": "islamic-prayer-times.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://guineematin.com/2026/02/17/debut-du-ramadan-2026-voici-ce-qui-est-prevu-par-le-secretariat-des-affaires-religieuses-selon-dr-souleymane-sidibe/",
+    "domain": "guineematin.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: www.affairesreligieuses.gov.gn (official site of the Secrétariat Général des Affaires Religieuses, confirmed by links from other .gov.gn sites) returned HTTP 403; its contents, including any timetable, could not be inspected.; authorities: No prayer timetable (monthly or annual) from any Guinean authority was found on the open web; it may be distributed only via media, mosques, or soc)"
+  ]
+ }
+}

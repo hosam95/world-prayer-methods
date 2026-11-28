@@ -1,0 +1,51 @@
+{
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Kemenag RI / Ditjen Bimas Islam is the real national authority and publishes timetables for all regencies (CNN Indonesia quote). Muhammadiyah (community body, Fajr -18 per Qwen's finding) is not listed as an authority; see issue."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "Fajr 20: NU Online quote (Dirjen Bimas Islam) fits. Isha 18 and Asr standard come only from salat.id and a Mimika regional reprint; both say what supports says. Misuse: the Asr quote '6. Ashar saat panjang bayangan Matahari = panjang' contains no ihtiyat or number yet is used for offsets_min 2; the Syuruq quote ('dikurangi ihtiyati 2') is tagged offsets 2 though the stored offset is -2."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T3 follows the README: every parameter claim is secondary (NU Online, a regional reprint, a private method guide); no primary Kemenag page states Fajr/Isha."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 12,
+      "note": "All 41 cities apply a1, T3, disagree/needs_human. Read Bandung, Malang, Jakarta, Cipanas, Kuningan in full. Answers are near copy-paste but justifiably so (one national authority); elevation bands for hill towns are Qwen's unverified estimates and are labelled so. No wrong city matches or time-zone flags seen."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "https://mimikamuslim.com/artikel/detail/210",
+      "description": "The Asr quote has no ihtiyat text but supports offsets_min 2; the Syuruq quote supports offset magnitude 2 while the stored value is -2. The 2-minute Asr offset is not shown by its quote."
+    },
+    {
+      "severity": "medium",
+      "kind": "possible_missed_authority",
+      "record": "ID",
+      "description": "My recollection, unverified: Muhammadiyah (Majelis Tarjih) publishes its own timetables with Fajr -18 deg; the Kompas finding in ID.json mentions the dispute. It is a community body, not a replacement for Kemenag."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "ID/bandung",
+      "description": "The 2017 Walisongo study says the central SIHAT system ignored elevation; whether today's Bimas timetable applies the elevation table is unverified, so elevation offsets for hill towns are doubtful."
+    }
+  ],
+  "owner_points": [
+    "Fajr 20 deg vs the debated -19/-18 deg: Kemenag reaffirmed -20 in Dec 2020 (nu.or.id) while the Dec 2025 Kompas piece records dissenting findings from -18 to -13 (ID.json finding).",
+    "Isha 18 deg and the 2-minute ihtiyat rest on a regional Kemenag reprint (Mimika) and salat.id; no Kemenag RI primary page was loaded.",
+    "Whether the elevation table (Maghrib +, sunrise -, 0 to +6 min) should be applied to hill towns such as Bandung, Cipanas, Tarogong, Malang."
+  ],
+  "iso2": "ID",
+  "reviewed_by": "claude-subagent",
+  "batch": "s03"
+}

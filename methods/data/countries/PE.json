@@ -1,0 +1,262 @@
+{
+ "iso2": "PE",
+ "country": "Peru",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "PE",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Association of Peru",
+      "name_original": "Asociación Islámica del Perú",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Mosque_of_Lima",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "It is the main place of the Muslim community in Peru, it is the celebration point for Ramadan and it is the main headquarters of the Islamic Association of Peru.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Peru",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "There are a handful of Islamic organizations in Peru, including the Asociación Islámica del Perú, the Musulmanes Peruanos of Naqshbandi Haqqani Tariqa and Asociación Islam Peru, in Lima.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Peru has no state Islamic authority; the Asociación Islámica del Perú runs the main mosque in Lima (Magdalena del Mar). No timetable published by it was found; other small organisations exist.",
+     "doubts": [
+      "No official or community timetable with a stated method found.",
+      "Only Lima has a documented community; other listed cities have no evidence."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://en.wikipedia.org/wiki/Mosque_of_Lima",
+       "source_type": "secondary",
+       "publisher": "Wikipedia",
+       "quote": "It is the main place of the Muslim community in Peru, it is the celebration point for Ramadan and it is the main headquarters of the Islamic Association of Peru.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-22"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or calculation statement from this organisation was found online.",
+      "doubts": [
+       "Fajr/Isha angles, Maghrib rule, Asr school and offsets all unknown.",
+       "AlAdhan's ISNA default for these cities is not evidence.",
+       "A mosque aggregator (mosquee-proche.com) lists times for the association, but its source and method are unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "PE",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Association of Peru",
+    "name_original": "Asociación Islámica del Perú",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Mosque_of_Lima",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "It is the main place of the Muslim community in Peru, it is the celebration point for Ramadan and it is the main headquarters of the Islamic Association of Peru.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Peru",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "There are a handful of Islamic organizations in Peru, including the Asociación Islámica del Perú, the Musulmanes Peruanos of Naqshbandi Haqqani Tariqa and Asociación Islam Peru, in Lima.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Mosque_of_Lima",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "It is the main place of the Muslim community in Peru, it is the celebration point for Ramadan and it is the main headquarters of the Islamic Association of Peru.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Peru has no state Islamic authority; the Asociación Islámica del Perú runs the main mosque in Lima (Magdalena del Mar). No timetable published by it was found; other small organisations exist. | a1: No timetable or calculation statement from this organisation was found online.",
+   "doubts": [
+    "No official or community timetable with a stated method found.",
+    "Only Lima has a documented community; other listed cities have no evidence.",
+    "Fajr/Isha angles, Maghrib rule, Asr school and offsets all unknown.",
+    "AlAdhan's ISNA default for these cities is not evidence.",
+    "A mosque aggregator (mosquee-proche.com) lists times for the association, but its source and method are unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No official or community timetable with a stated method found.",
+    "authorities: Only Lima has a documented community; other listed cities have no evidence."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Mosque_of_Lima",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Peru",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Mosque_of_Lima",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official or community timetable with a stated method found.; authorities: Only Lima has a documented community; other listed cities have no evidence.)"
+  ]
+ }
+}

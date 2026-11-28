@@ -1,0 +1,488 @@
+{
+ "group_id": "MY.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "city_ids": [
+  "MY/kota-bharu",
+  "MY/bukit-mertajam",
+  "MY/george-town",
+  "MY/ipoh",
+  "MY/kuala-lumpur",
+  "MY/putrajaya",
+  "MY/seremban",
+  "MY/malacca-city"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "MY/kota-bharu",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "KTN01 - Bachok, Kota Bharu, Machang, Pasir Mas, Pasir Puteh, Tanah Merah, Tumpat, Kuala Krai, Mukim Chiku",
+      "quote_language": "ms",
+      "quote_gloss_en": "e-Solat zone KTN01 covering this city",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://mufti.penang.gov.my/index.php/awam/senarai-penerbitan/517-Buletin-Al-Huda-Keluaran-17-Bil-1-2021/file",
+      "source_type": "primary",
+      "publisher": "Jabatan Mufti Negeri Pulau Pinang (Buletin Al-Huda 2021)",
+      "quote": "Selepas kajian penyelidikan secara mendalam dan menyeluruh dengan menggunakan pelbagai kaedah oleh pakar-pakar falak di Malaysia didapati hitungan sudut tunduk atau nilai altitud matahari berada pada 18 darjah di bawah ufuk adalah lebih tepat dalam penentuan permulaan waktu solat subuh di Malaysia. Pertimbangan inilah yang menyebabkan mengapa berlakunya perubahan waktu solat subuh di seluruh Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "After in-depth research by falak experts in Malaysia, the sun's depression of 18 degrees below the horizon was found more accurate for the start of Subuh in Malaysia. This is why Subuh times changed throughout Malaysia.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://juffas.muftiselangor.gov.my/index.php/jurnal/article/download/36/26/436",
+      "source_type": "primary",
+      "publisher": "Journal of Fatwa and Falak Selangor (Jabatan Mufti Negeri Selangor)",
+      "quote": "Bagi perhitungan waktu solat Subuh di Malaysia pada tahun sebelum 2019 adalah menggunakan beberapa parameter altitud matahari di bawah ufuk yang berbeza seperti 19⁰ bagi negeri Kelantan dan 20⁰ bagi negeri-negeri lain di Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "Before 2019, Subuh in Malaysia was computed with different solar depression parameters, such as 19 deg for Kelantan and 20 deg for the other states.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "JAKIM's e-Solat publishes this city's times as zone KTN01 and the 2019 national 18 deg Subuh ruling applies across Malaysia.",
+     "doubts": [
+      "Fatwa/falak authority formally lies with each state's Mufti department; e-Solat (JAKIM) lists the state zones, but whether the state publishes a separately computed timetable was not checked.",
+      "Kelantan used 19 deg for Subuh before the 2019 national ruling; the state appears to have moved to the uniform 18 deg, but no Kelantan Mufti page confirming the current value was fetched."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MY/bukit-mertajam",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "PNG01 - Seluruh Negeri Pulau Pinang",
+      "quote_language": "ms",
+      "quote_gloss_en": "e-Solat zone PNG01 covering this city",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://mufti.penang.gov.my/index.php/awam/senarai-penerbitan/517-Buletin-Al-Huda-Keluaran-17-Bil-1-2021/file",
+      "source_type": "primary",
+      "publisher": "Jabatan Mufti Negeri Pulau Pinang (Buletin Al-Huda 2021)",
+      "quote": "Selepas kajian penyelidikan secara mendalam dan menyeluruh dengan menggunakan pelbagai kaedah oleh pakar-pakar falak di Malaysia didapati hitungan sudut tunduk atau nilai altitud matahari berada pada 18 darjah di bawah ufuk adalah lebih tepat dalam penentuan permulaan waktu solat subuh di Malaysia. Pertimbangan inilah yang menyebabkan mengapa berlakunya perubahan waktu solat subuh di seluruh Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "After in-depth research by falak experts in Malaysia, the sun's depression of 18 degrees below the horizon was found more accurate for the start of Subuh in Malaysia. This is why Subuh times changed throughout Malaysia.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "JAKIM's e-Solat publishes this city's times as zone PNG01 and the 2019 national 18 deg Subuh ruling applies across Malaysia.",
+     "doubts": [
+      "Fatwa/falak authority formally lies with each state's Mufti department; e-Solat (JAKIM) lists the state zones, but whether the state publishes a separately computed timetable was not checked."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MY/george-town",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "PNG01 - Seluruh Negeri Pulau Pinang",
+      "quote_language": "ms",
+      "quote_gloss_en": "e-Solat zone PNG01 covering this city",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://mufti.penang.gov.my/index.php/awam/senarai-penerbitan/517-Buletin-Al-Huda-Keluaran-17-Bil-1-2021/file",
+      "source_type": "primary",
+      "publisher": "Jabatan Mufti Negeri Pulau Pinang (Buletin Al-Huda 2021)",
+      "quote": "Selepas kajian penyelidikan secara mendalam dan menyeluruh dengan menggunakan pelbagai kaedah oleh pakar-pakar falak di Malaysia didapati hitungan sudut tunduk atau nilai altitud matahari berada pada 18 darjah di bawah ufuk adalah lebih tepat dalam penentuan permulaan waktu solat subuh di Malaysia. Pertimbangan inilah yang menyebabkan mengapa berlakunya perubahan waktu solat subuh di seluruh Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "After in-depth research by falak experts in Malaysia, the sun's depression of 18 degrees below the horizon was found more accurate for the start of Subuh in Malaysia. This is why Subuh times changed throughout Malaysia.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "JAKIM's e-Solat publishes this city's times as zone PNG01 and the 2019 national 18 deg Subuh ruling applies across Malaysia.",
+     "doubts": [
+      "Fatwa/falak authority formally lies with each state's Mufti department; e-Solat (JAKIM) lists the state zones, but whether the state publishes a separately computed timetable was not checked."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MY/ipoh",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "PRK02 - Kuala Kangsar, Sg. Siput , Ipoh, Batu Gajah, Kampar",
+      "quote_language": "ms",
+      "quote_gloss_en": "e-Solat zone PRK02 covering this city",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://mufti.penang.gov.my/index.php/awam/senarai-penerbitan/517-Buletin-Al-Huda-Keluaran-17-Bil-1-2021/file",
+      "source_type": "primary",
+      "publisher": "Jabatan Mufti Negeri Pulau Pinang (Buletin Al-Huda 2021)",
+      "quote": "Selepas kajian penyelidikan secara mendalam dan menyeluruh dengan menggunakan pelbagai kaedah oleh pakar-pakar falak di Malaysia didapati hitungan sudut tunduk atau nilai altitud matahari berada pada 18 darjah di bawah ufuk adalah lebih tepat dalam penentuan permulaan waktu solat subuh di Malaysia. Pertimbangan inilah yang menyebabkan mengapa berlakunya perubahan waktu solat subuh di seluruh Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "After in-depth research by falak experts in Malaysia, the sun's depression of 18 degrees below the horizon was found more accurate for the start of Subuh in Malaysia. This is why Subuh times changed throughout Malaysia.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "JAKIM's e-Solat publishes this city's times as zone PRK02 and the 2019 national 18 deg Subuh ruling applies across Malaysia.",
+     "doubts": [
+      "Fatwa/falak authority formally lies with each state's Mufti department; e-Solat (JAKIM) lists the state zones, but whether the state publishes a separately computed timetable was not checked."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MY/kuala-lumpur",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "WLY01 - Kuala Lumpur, Putrajaya",
+      "quote_language": "ms",
+      "quote_gloss_en": "e-Solat zone WLY01 covering this city",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://mufti.penang.gov.my/index.php/awam/senarai-penerbitan/517-Buletin-Al-Huda-Keluaran-17-Bil-1-2021/file",
+      "source_type": "primary",
+      "publisher": "Jabatan Mufti Negeri Pulau Pinang (Buletin Al-Huda 2021)",
+      "quote": "Selepas kajian penyelidikan secara mendalam dan menyeluruh dengan menggunakan pelbagai kaedah oleh pakar-pakar falak di Malaysia didapati hitungan sudut tunduk atau nilai altitud matahari berada pada 18 darjah di bawah ufuk adalah lebih tepat dalam penentuan permulaan waktu solat subuh di Malaysia. Pertimbangan inilah yang menyebabkan mengapa berlakunya perubahan waktu solat subuh di seluruh Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "After in-depth research by falak experts in Malaysia, the sun's depression of 18 degrees below the horizon was found more accurate for the start of Subuh in Malaysia. This is why Subuh times changed throughout Malaysia.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "JAKIM's e-Solat publishes this city's times as zone WLY01 and the 2019 national 18 deg Subuh ruling applies across Malaysia.",
+     "doubts": [
+      "Fatwa/falak authority formally lies with each state's Mufti department; e-Solat (JAKIM) lists the state zones, but whether the state publishes a separately computed timetable was not checked."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MY/putrajaya",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "WLY01 - Kuala Lumpur, Putrajaya",
+      "quote_language": "ms",
+      "quote_gloss_en": "e-Solat zone WLY01 covering this city",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://mufti.penang.gov.my/index.php/awam/senarai-penerbitan/517-Buletin-Al-Huda-Keluaran-17-Bil-1-2021/file",
+      "source_type": "primary",
+      "publisher": "Jabatan Mufti Negeri Pulau Pinang (Buletin Al-Huda 2021)",
+      "quote": "Selepas kajian penyelidikan secara mendalam dan menyeluruh dengan menggunakan pelbagai kaedah oleh pakar-pakar falak di Malaysia didapati hitungan sudut tunduk atau nilai altitud matahari berada pada 18 darjah di bawah ufuk adalah lebih tepat dalam penentuan permulaan waktu solat subuh di Malaysia. Pertimbangan inilah yang menyebabkan mengapa berlakunya perubahan waktu solat subuh di seluruh Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "After in-depth research by falak experts in Malaysia, the sun's depression of 18 degrees below the horizon was found more accurate for the start of Subuh in Malaysia. This is why Subuh times changed throughout Malaysia.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "JAKIM's e-Solat publishes this city's times as zone WLY01 and the 2019 national 18 deg Subuh ruling applies across Malaysia.",
+     "doubts": [
+      "Fatwa/falak authority formally lies with each state's Mufti department; e-Solat (JAKIM) lists the state zones, but whether the state publishes a separately computed timetable was not checked."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MY/seremban",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "NGS03 - Port Dickson, Seremban",
+      "quote_language": "ms",
+      "quote_gloss_en": "e-Solat zone NGS03 covering this city",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://mufti.penang.gov.my/index.php/awam/senarai-penerbitan/517-Buletin-Al-Huda-Keluaran-17-Bil-1-2021/file",
+      "source_type": "primary",
+      "publisher": "Jabatan Mufti Negeri Pulau Pinang (Buletin Al-Huda 2021)",
+      "quote": "Selepas kajian penyelidikan secara mendalam dan menyeluruh dengan menggunakan pelbagai kaedah oleh pakar-pakar falak di Malaysia didapati hitungan sudut tunduk atau nilai altitud matahari berada pada 18 darjah di bawah ufuk adalah lebih tepat dalam penentuan permulaan waktu solat subuh di Malaysia. Pertimbangan inilah yang menyebabkan mengapa berlakunya perubahan waktu solat subuh di seluruh Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "After in-depth research by falak experts in Malaysia, the sun's depression of 18 degrees below the horizon was found more accurate for the start of Subuh in Malaysia. This is why Subuh times changed throughout Malaysia.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "JAKIM's e-Solat publishes this city's times as zone NGS03 and the 2019 national 18 deg Subuh ruling applies across Malaysia.",
+     "doubts": [
+      "Fatwa/falak authority formally lies with each state's Mufti department; e-Solat (JAKIM) lists the state zones, but whether the state publishes a separately computed timetable was not checked."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "MY/malacca-city",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "MLK01 - SELURUH NEGERI MELAKA",
+      "quote_language": "ms",
+      "quote_gloss_en": "e-Solat zone MLK01 covering this city",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://mufti.penang.gov.my/index.php/awam/senarai-penerbitan/517-Buletin-Al-Huda-Keluaran-17-Bil-1-2021/file",
+      "source_type": "primary",
+      "publisher": "Jabatan Mufti Negeri Pulau Pinang (Buletin Al-Huda 2021)",
+      "quote": "Selepas kajian penyelidikan secara mendalam dan menyeluruh dengan menggunakan pelbagai kaedah oleh pakar-pakar falak di Malaysia didapati hitungan sudut tunduk atau nilai altitud matahari berada pada 18 darjah di bawah ufuk adalah lebih tepat dalam penentuan permulaan waktu solat subuh di Malaysia. Pertimbangan inilah yang menyebabkan mengapa berlakunya perubahan waktu solat subuh di seluruh Malaysia.",
+      "quote_language": "ms",
+      "quote_gloss_en": "After in-depth research by falak experts in Malaysia, the sun's depression of 18 degrees below the horizon was found more accurate for the start of Subuh in Malaysia. This is why Subuh times changed throughout Malaysia.",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "JAKIM's e-Solat publishes this city's times as zone MLK01 and the 2019 national 18 deg Subuh ruling applies across Malaysia.",
+     "doubts": [
+      "Fatwa/falak authority formally lies with each state's Mufti department; e-Solat (JAKIM) lists the state zones, but whether the state publishes a separately computed timetable was not checked."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

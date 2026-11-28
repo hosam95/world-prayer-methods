@@ -1,0 +1,61 @@
+{
+ "city_id": "SR/paramaribo",
+ "city": "Paramaribo",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SR/paramaribo",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No authority (Madjlies Moeslimien Suriname, Surinaamse Islamitische Vereniging, SIS, Ahmadiyya) publishing a prayer-time method or timetable for Paramaribo was found online; only aggregators and an old private astronomical table exist.",
+   "doubts": [
+    "The only Paramaribo-specific table found is Rob van Gent's (Utrecht University webspace, 2012-2014, https://webspace.science.uu.nl/~gent0113/islam/salat/salat_2013_sr.pdf) with plain -18/-12 twilight columns; it is a private astronomical table, not an authority.",
+    "Several communities (Javanese MMS/SIS, Hindustani SIV, Ahmadiyya) may each use their own timetable; none was found online (keynews.sr articles blocked plain HTTP with 403).",
+    "Aggregators disagree (one uses Karachi, esalah uses MWL); none is evidence of local usage."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:43Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ]
+ }
+}

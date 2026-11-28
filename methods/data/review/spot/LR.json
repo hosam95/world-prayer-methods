@@ -1,0 +1,43 @@
+{
+  "iso2": "LR",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "NMCL is a real national Muslim council (named with the National Imams Council, League of Islamic Scholars and Grand Mufti office), but is typed scope=community, so the tier reason no national authority is a labelling artefact."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 2,
+      "note": "One quote, used twice (scope and usage), lists the bodies that met on Ramadan start. It supports scope loosely; as usage it says nothing about prayer times."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 right: no parameters."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Monrovia answer applies=unknown while the country names NMCL; reasonable since no timetable is tied to it."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "LR",
+      "description": "Same Ramadan-meeting quote counted as both authority_scope and usage; it only shows the bodies exist and coordinate moon sighting."
+    },
+    {
+      "severity": "low",
+      "kind": "wrong_authority",
+      "record": "LR",
+      "description": "NMCL scope=community although a national council; other national bodies (Imams Council, Grand Mufti office) are not listed."
+    }
+  ],
+  "owner_points": [
+    "Which Liberian body (NMCL, Imams Council, Grand Mufti) the owner treats as the reference; none publishes times on file."
+  ]
+}

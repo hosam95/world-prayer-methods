@@ -1,0 +1,44 @@
+{
+ "iso2": "AF",
+ "reviewed_by": "claude-subagent",
+ "batch": "s07",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Ministry of Guidance, Hajj and Religious Affairs (mohia.gov.af) is the national body, self-described as the highest religious body; it publishes an official Kabul table (scanned PDF)."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 5,
+   "note": "Scope quote is correct. Timetable claims quote only the page title and a PDF URL. Parameters (Karachi 18/18, Hanafi Asr) come from afghanistan.af (a site's own method line, not the ministry's) and, in city files, islamicprayerstimes.com ('commonly calculated'); the PrayTimes quote is rejected. Qwen's reasoning says 'two independent secondary sources agree' but only one domain is verified for the angles (the PrayTimes table is a global default list)."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T3 is right: secondary only, single domain. T1 impossible with a scanned PDF."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 10,
+   "note": "All 10 read, 5 opened. They inherit a1 (T3). City claims reuse the generic islamicprayerstimes.com sentence, a global remark rather than city evidence. Herat is flagged sectarian_split with the AlAdhan Tehran default noted. No coordinate or match problems; no high-latitude issue."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "AF a1 parameters (afghanistan.af, islamicprayerstimes.com)",
+   "description": "Karachi 18/18 and Hanafi Asr are stated by aggregator sites, not by the ministry; whether afghanistan.af is official is unverified, and the generic 'commonly calculated' sentence is reused for every city."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "AF country qwen_judgment",
+   "description": "Says two independent secondary sources agree, but only afghanistan.af is verified for the angles."
+  }
+ ],
+ "owner_points": [
+  "Accept Karachi 18/18 with Hanafi Asr for Afghanistan on secondary evidence, or require the ministry's scanned Kabul PDF to be read (fit_timetable)? Source: mohia.gov.af 2025-02 prayer-times PDF.",
+  "Shia minority (Herat, Hazara areas) may use the Tehran method (Fajr 16/Isha 14 per app sites); decide if a split is needed."
+ ]
+}

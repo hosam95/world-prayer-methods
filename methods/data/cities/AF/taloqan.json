@@ -1,0 +1,88 @@
+{
+ "city_id": "AF/taloqan",
+ "city": "Taloqan",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "AF.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AF/taloqan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+    "source_type": "secondary",
+    "publisher": "islamicprayerstimes.com",
+    "quote": "Prayer times are commonly calculated using the University of Islamic Sciences, Karachi method (Fajr/Isha 18°/18°).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No provincial authority with different parameters found; the city follows the national Karachi-method convention.",
+   "doubts": [
+    "No primary quote from the Ministry (mohia.gov.af timetable is a scanned PDF); parameters are secondary.",
+    "Shia (Hazara) communities may use the Ja'fari/Tehran method; no Afghan Shia timetable found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Guidance, Hajj and Religious Affairs (Islamic Emirate of Afghanistan)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 18,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "hanafi",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No methodology statement is published on mohia.gov.af; the official timetable is a 1-page scanned PDF with no text layer, so no primary quote of the angles could be obtained. Secondary sources (afghanistan.af, PrayTimes) agree on University of Islamic Sciences, Karachi method for Afghanistan: Fajr 18 deg, Isha 18 deg, Maghrib at sunset, Asr shadow 2x (Hanafi, described as مستحب/mustahab). A Shia portal also lists the Tehran method (Fajr 16, Isha 14) for Ja'fari communities in Afghanistan. No fixed minute offsets, ihtiyat or high-latitude rule found (max city latitude 36.7 deg, so high-latitude handling is likely irrelevant in practice)."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

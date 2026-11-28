@@ -1,0 +1,43 @@
+{
+ "iso2": "ZM",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Islamic Supreme Council of Zambia is a real national Muslim body; scope 'community' and the only evidence is a 2011 news item (excluded from a constitution committee), which shows existence, not a role in prayer times."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Both claims (same quote filed as scope and as usage) only show the body exists; supports is empty so nothing is misused."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 'no national authority' follows: no parameters, no timetable."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 3,
+   "note": "Cities inherit a1 and T4 correctly. But each city's only claim is a South African council's (Jamiatul Ulama KZN) perpetual listing such as 'Lusaka, Zambia - 15 25 S, 28 17 E - Time Zone: +2.0', filed under a1, which is not a Zambian body and says nothing about a method. Coordinates and time zone are right."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "ZM/lusaka, ZM/kitwe, ZM/ndola",
+   "description": "City 'timetable' claims quote a KwaZulu-Natal listing (jamiat.org.za) and are attached to a1, the Zambian council. They show only coordinates/time zone, not the Zambian authority's practice."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "ZM",
+   "description": "Recollection, unverified: a Muslim Association of Zambia (and an 'Islamic Council of Zambia', as the Anadolu doubt says) may be national bodies; no check was possible offline."
+  }
+ ],
+ "owner_points": [
+  "No evidence of any Zambian body's method; owner chooses a default for ZM (data/countries/ZM.json doubts)."
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "iso2": "PS",
+ "reviewed_by": "claude-subagent",
+ "batch": "s07",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Palestinian Ministry of Awqaf (a1, national) and Gaza Ministry of Awqaf (a2, region) are real. Jordan's Awqaf ministry is added as c1 for Jerusalem and East Jerusalem only in the city files (not in the country list), with scope=city_list but cities=[]."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 6,
+   "note": "a1 scope quote (ministry established 1994) is fine. a1 'timetable' quote only says the app shows prayer times, not a timetable or method. a2 asr_school 'standard' comes from timesprayer.com, an aggregator whose method claim (Umm al-Qura) conflicts with al-adkar.com (MWL) and is not the ministry's own statement. Claim 6 is correctly rejected. The Jordan c1 scope quote is just a list of place names ending in Al-Quds from awqaf.gov.jo and does not say the ministry publishes times for it."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no parameters; weakest national authority a1) follows."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 10,
+   "note": "All 10 read, 5 opened. West Bank cities inherit a1 with no city claims; Gaza Strip cities use a2. Jerusalem and Al-Quds (East Jerusalem) are separate records with the same copied c1 answer. The timezone flag for Jerusalem and Modi'in Illit has a real cause (Asia/Hebron vs Asia/Jerusalem DST). Modi'in Illit is an Israeli locality; no authority, flagged correctly."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "PS/jerusalem, PS/al-quds-east-jerusalem (c1 claim, awqaf.gov.jo PrayerTime)",
+   "description": "Quote is a list of place names; it shows Al-Quds is on a Jordan ministry page, not that the ministry sets its prayer times."
+  },
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "PS a2 parameters (timesprayer.com)",
+   "description": "asr_school 'standard' for the Gaza ministry rests on an aggregator's generic text; the aggregators contradict each other on the method."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "PS/jerusalem, PS/al-quds-east-jerusalem",
+   "description": "New authority c1 has scope city_list but cities=[] (noted as a validator workaround); scope and cities are inconsistent."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "PS claim palwakf.ps/ar/eservices",
+   "description": "Quote about the app's content is labelled 'timetable' but shows no timetable."
+  }
+ ],
+ "owner_points": [
+  "Which authority governs Jerusalem prayer times: Palestinian ministry (a1), Jordan Awqaf (c1) or another? Source: awqaf.gov.jo/ar/Pages/PrayerTime lists Al-Quds; method unstated.",
+  "Gaza: separate Gaza ministry (a2) vs a1; no primary method for either. Source: motqdmon.com 2023 report of a Gaza ministry circular.",
+  "Modi'in Illit: no Muslim authority; decide a fallback."
+ ]
+}

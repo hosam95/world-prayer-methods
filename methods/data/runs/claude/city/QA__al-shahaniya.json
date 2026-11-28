@@ -1,0 +1,59 @@
+{
+ "city_id": "QA/al-shahaniya",
+ "applies": "regional",
+ "authority_id": "a2",
+ "new_authority": null,
+ "differs_from_country": true,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+   "source_type": "primary",
+   "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+   "quote": "فقد انتهينا إلــى اعتماد مواقيت الصلاة لمدينة الدوحة مرجعًا",
+   "quote_language": "ar",
+   "quote_gloss_en": "We have adopted the prayer times of Doha as the reference.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+   "source_type": "primary",
+   "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+   "quote": "يشمل هــذا الًاعتماد مــدن الساحل الشـرقي ابــتــداءً من مدينة الخور شمالًاً وحتى مدينة الوكرة جنوبًا؛ حيث تتطابق مواقيت هذه المدن بشكل كامل مع مواقيت مدينة الدوحة",
+   "quote_language": "ar",
+   "quote_gloss_en": "This adoption covers the east-coast cities from Al Khor in the north to Al Wakrah in the south, whose times match Doha's completely.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "http://www.qatarch.com/cal",
+   "source_type": "primary",
+   "publisher": "Qatar Calendar House (qatarch.com prayer-times page)",
+   "quote": "الدوحة الشمال مسيعيد دخان أبوسمرة حالول",
+   "quote_language": "ar",
+   "quote_gloss_en": "Doha, Al Shamal, Mesaieed, Dukhan, Abu Samra, Halul (the Qatari locations offered by the official prayer-time page).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Al-Shahaniya (25.36 N, 51.24 E) is inland, about 0.29 degrees west of Doha (roughly 1 min later by longitude), outside the east-coast Doha-reference range; none of the official locations (Doha, Al Shamal, Mesaieed, Dukhan, Abu Samra, Halul) covers it.",
+  "doubts": [
+   "No official text names Al-Shahaniya or gives its correction; it lies between Doha and Dukhan, and Dukhan is Doha +2 to +4 min on the sampled day.",
+   "Unquoted observation (not evidence): the qatarch.com/cal page embeds per-location times in a script; on the cached day (2026-10-13 fetch) Doha (id 3) 04:14/05:31/11:21/14:41/17:11/18:41, Al Shamal (id 6) 04:16/05:32/11:22/14:41/17:11/18:41, Dukhan (id 14) 04:18/05:33/11:23/14:44/17:13/18:43, Abu Samra (id 15) 04:17/05:33/11:23/14:43/17:13/18:43, Mesaieed (id 13) 04:15/05:30/11:20/14:41/17:10/18:40, i.e. Al Shamal is Doha +2/+1/+1/0/0/0 and Dukhan +4/+2/+2/+3/+2/+2 minutes.",
+   "The monthly calendar PDF prints six '+N' minute values per day (e.g. 1 Rabi II 1448 / 12 Sep 2026: 5+ 2+ 4+ 2+ 2+ 1+), but their labels are vector graphics, so the text does not show which place or prayer each value belongs to."
+  ],
+  "contested": false
+ }
+}

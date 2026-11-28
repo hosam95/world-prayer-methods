@@ -1,0 +1,107 @@
+{
+ "city_id": "CD/kikwit",
+ "city": "Kikwit",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "CD.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CD/kikwit",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://acp.cd/nation/la-comico-prete-a-faire-appel-pour-les-30-musulmans-condamnes-a-mort/",
+    "source_type": "secondary",
+    "publisher": "Agence Congolaise de Presse (ACP)",
+    "quote": "La communauté islamique de la République démocratique du Congo (COMICO) a annoncé sa décision de faire appel à la justice pour les 30 musulmans condamnés à mort suite à l’incident survenu à la clôture du ramadan le 13 mai dernier",
+    "quote_language": "fr",
+    "quote_gloss_en": "The Islamic Community of the DRC (COMICO) announced its decision to appeal for the 30 Muslims sentenced to death after the incident at the close of Ramadan on 13 May.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://afrique.le360.ma/societe/la-communaute-musulmane-de-kinshasa-observe-le-ramadan-dans-la-piete_USEZQTSNWNDETDGS7VFR4H7GWI",
+    "source_type": "secondary",
+    "publisher": "Le360 Afrique",
+    "quote": "L’imam Youssouf Dibondo et Cheikh Abdallah Mangala se disputent la gestion des musulmans de la RDC, mais ces derniers restent fidèles à leur religion.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Imam Youssouf Dibondo and Sheikh Abdallah Mangala dispute the leadership of the DRC's Muslims, but the Muslims remain faithful to their religion.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Only COMICO, the national Muslim community body, was found; no regional or city authority or timetable for this city.",
+   "doubts": [
+    "COMICO publishes no prayer-time parameters or timetable that could be found online; the method is unknown.",
+    "COMICO leadership has been disputed between rival imams (le360 quote); whether that affects timetables is unknown.",
+    "The DRC has two time zones: west (Kinshasa, Kikwit) UTC+1, centre/east UTC+2; this changes clock times only."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Community of the Democratic Republic of the Congo (COMICO)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://acp.cd/nation/la-comico-prete-a-faire-appel-pour-les-30-musulmans-condamnes-a-mort/",
+    "domain": "acp.cd",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://afrique.le360.ma/societe/la-communaute-musulmane-de-kinshasa-observe-le-ramadan-dans-la-piete_USEZQTSNWNDETDGS7VFR4H7GWI",
+    "domain": "le360.ma",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

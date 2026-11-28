@@ -1,0 +1,43 @@
+{
+ "iso2": "SK",
+ "reviewed_by": "claude-subagent",
+ "batch": "s22",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Islamic Foundation in Slovakia (community) is the only organisation timetable found; no state authority."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Both claims quote only the PDF title ('FASTING AND PRAYER TIMES IN SLOVAKIA'); they prove the timetable exists, nothing about method."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no parameters, no national authority) is right."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Bratislava: applies='national' for a community authority; the only data are Ramadan 2023 rows. Country note says 'Isha 65 min after Maghrib' while the city doubts and the fit favour 12 degree angles."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "SK/a1",
+   "description": "Country parameter note presents Isha as 65 min after Maghrib; fit shows 12/11.7 degree angles reproduce all 7 rows (66 min also fits within 1 min), so the interval reading is not established."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "SK/bratislava",
+   "description": "Column meaning (Imsak vs Fajr) inferred from image headings."
+  }
+ ],
+ "owner_points": [
+  "Slovakia: timetable fits Fajr ~12, Isha ~11.7 (evidence only, Ramadan 2023); decide whether to adopt or use a fallback."
+ ]
+}

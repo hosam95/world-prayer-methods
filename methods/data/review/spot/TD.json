@@ -1,0 +1,38 @@
+{
+ "iso2": "TD",
+ "reviewed_by": "claude-subagent",
+ "batch": "s11",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "authorities list is empty; Chad has a national Islamic body (recollection, unverified: Conseil Superieur des Affaires Islamiques) that the run never found or ruled out."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 0,
+   "note": "No claims on file; only a Wikipedia finding about secularism (secondary, not a timetable source)."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 'no authority found' follows the README rule."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 10,
+   "note": "All 10 cities are 'unknown', T4, no authority; consistent with the country record."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "possible_missed_authority",
+   "record": "TD",
+   "description": "From my recollection (unverified): the Conseil Superieur des Affaires Islamiques (CSAI) is Chad's national Muslim body; the run reports none and used a 'secular state' Wikipedia finding as the reason. One search pass finding nothing is weak evidence."
+  }
+ ],
+ "owner_points": [
+  "Chad has no authority or parameters on file: decide whether to research CSAI (recollection) or leave it as an explicit fallback-method case (AlAdhan default is GASH/Umm al-Qura by nearest home point; one aggregator claims MWL, unverified).",
+  "The only 'official' claim found (lemuslimpost.com: MWL) was deliberately not cited because its quote could not be verified; see countries/TD.json qwen_judgment.doubts."
+ ]
+}

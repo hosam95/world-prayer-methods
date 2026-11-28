@@ -1,0 +1,92 @@
+{
+ "city_id": "EC/guayaquil",
+ "city": "Guayaquil",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "EC/guayaquil",
+  "applies": "unknown",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.eltelegrafo.com.ec/noticias/sociedad/220/mujeres-islamitas-ecuatorianas-viven-con-alegria-su-religiosidad",
+    "source_type": "secondary",
+    "publisher": "El Telégrafo (newspaper)",
+    "quote": "en la mezquita Jesús, del Centro Islámico Al Hijra, de Urdesa Central",
+    "quote_language": "es",
+    "quote_gloss_en": "at the Jesús mosque of the Al Hijra Islamic Centre in Urdesa Central (Guayaquil)",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Guayaquil's main Muslim body is the Al Hijra Islamic Centre (a2, mosque in Urdesa Central), but no timetable or calculation method published by it was found.",
+   "doubts": [
+    "No prayer timetable or method from Al Hijra / Centro Islámico de Guayaquil found online (no official website found).",
+    "Sources disagree whether 'Centro Islámico de Guayaquil' and 'Centro Islámico Al Hijra' are the same body."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:30Z",
+  "authority_id": "a2",
+  "authority_name": "Al Hijra Islamic Center (Guayaquil)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.eltelegrafo.com.ec/noticias/sociedad/220/mujeres-islamitas-ecuatorianas-viven-con-alegria-su-religiosidad",
+    "domain": "eltelegrafo.com.ec",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: other",
+   "Qwen: contested (authorities: No official or community timetable found for either centre.; authorities: Each centre may serve only its own city; not evidenced.)"
+  ]
+ }
+}

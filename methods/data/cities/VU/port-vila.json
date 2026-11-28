@@ -1,0 +1,109 @@
+{
+ "city_id": "VU/port-vila",
+ "city": "Port Vila",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "VU/port-vila",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Port Vila Grand Mosque / Vanuatu Muslim community",
+   "name_original": null,
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "VU/port-vila"
+   ],
+   "community": "Muslim community",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": null
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Vanuatu",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Port Vila Grand Mosque, the first mosque in Vanuatu, opened in 1992.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-27"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Port Vila has a small Muslim community (Port Vila Grand Mosque, Mele prayer hall), but no mosque or body publishing a timetable or stating a calculation method was found.",
+   "doubts": [
+    "No published timetable or method from the Port Vila Grand Mosque or any Vanuatu Islamic body was found; only third-party calculators (IslamicFinder, urdupoint, pray.zone) with differing defaults.",
+    "Community history sources disagree on founding dates (1992 vs 2010 mosque)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:46Z",
+  "authority_id": "c1",
+  "authority_name": "Port Vila Grand Mosque / Vanuatu Muslim community",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Vanuatu",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

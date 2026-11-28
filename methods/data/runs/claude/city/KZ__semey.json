@@ -1,0 +1,89 @@
+{
+ "city_id": "KZ/semey",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (namaz.muftyat.kz, official prayer-time site)",
+   "quote": "QMDB: { name: 'Qazaqstan Musylmandary Dini basqarmasy', params: { fajr: 15, isha: 15 } }",
+   "quote_language": "en",
+   "quote_gloss_en": "Calculation-method table in the JavaScript of QMDb's own prayer-time site: QMDb method = Fajr 15 degrees, Isha 15 degrees.",
+   "supports": {
+    "fajr_angle": 15,
+    "isha_angle": 15
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://namaz.muftyat.kz/kk/namaz/settings/",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (namaz.muftyat.kz, official prayer-time site)",
+   "quote": "Қазақстан мұсылмандарының ұстанатын шариғит мектебі Ханафи мәзһабы болғандықтан ҚМДБ әдісін таңдаған қазақстандық қолданушылар үшін автоматты түрде екінті намазын ханафи әдісі арқылы шығарып береді.",
+   "quote_language": "kk",
+   "quote_gloss_en": "Because the Muslims of Kazakhstan follow the Hanafi school, for users who choose the QMDb method the Asr prayer is automatically calculated by the Hanafi method.",
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://namaz.muftyat.kz/kk/namaz/settings/",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (namaz.muftyat.kz, official prayer-time site)",
+   "quote": "Жоғары ендік Бұрыштық(Angle-Based Method) Түннің 1/2(Middle of the Night) Түннің 1/7-і(One-Seventh of the Night) Есепке алмау",
+   "quote_language": "kk",
+   "quote_gloss_en": "Settings page, 'High latitude' selector: Angle-based method / 1/2 of the night (middle of the night) / 1/7 of the night / Do not apply. (The selector is disabled when the QMDb method is chosen; the page script then forces Angle-Based, see doubts.)",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (namaz.muftyat.kz, official prayer-time site)",
+   "quote": "'AngleBased',  // angle/60th of night",
+   "quote_language": "en",
+   "quote_gloss_en": "Definition of the Angle-Based high-latitude rule in QMDb's script: Fajr/Isha are limited to (angle/60) of the night, i.e. 15/60 = 1/4 of the night for the QMDb 15-degree angles.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://api.muftyat.kz/prayer-times/2026/50.404976/80.249235",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (api.muftyat.kz prayer-time API)",
+   "quote": "{\"imsak\":\"01:44\",\"fajr\":\"01:34\",\"sunrise\":\"03:23\",\"dhuhr\":\"11:46\",\"asr\":\"17:21\",\"sunset\":\"19:54\",\"maghrib\":\"19:59\",\"isha\":\"21:47\",\"midnight\":\"23:41\",\"Date\":\"2026-06-21\"}",
+   "quote_language": "en",
+   "quote_gloss_en": "QMDb's official times for this city on 21 June 2026 (summer solstice), UTC+5: distinct Fajr and Isha are still printed.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "high",
+  "reasoning": "QMDb (a1) publishes this city's timetable itself; its own site code sets the QMDb method to Fajr/Isha 15 degrees, Hanafi Asr and the Angle-Based high-latitude rule (Fajr/Isha capped at 15/60 = 1/4 of the night). No regional authority or community split found.",
+  "doubts": [
+   "Inline script of the settings page (skipped by the quote checker because it sits inside <script>, so cited here verbatim instead of as a claim): \"if($method === 'kmdb') { $asr='hanafi'; $highLats='AngleBased'; prayTimes.setMethod('ISNA'); }\" and \"if($c1<48) { if($i===1) $add-=3; else if($i>1 && $i<5) $add+=3; } else { if($i===1) $add-=5; else if($i>1 && $i<5) $add+=5; }\" (i: 0 fajr, 1 sunrise, 2 dhuhr, 3 asr, 4 maghrib, 5 isha). So for latitude >= 48: sunrise -5 min, dhuhr/asr/maghrib +5 min, fajr/isha 0; below 48: -3/+3.",
+   "My own check (praycalc.py, not a quote): Fajr/Isha 15, Hanafi Asr, angle_based, offsets sunrise -5 / dhuhr +5 / asr +5 / maghrib +5, UTC+5 reproduces the QMDb API for Astana, Pavlodar, Semey, Ust-Kamenogorsk, Karaganda and Aktobe on all 365 days of 2026 with 0 minutes difference; without the high-latitude rule Fajr/Isha differ by up to 43-109 min in summer.",
+   "No QMDb fatwa or written ruling text explaining the choice of the angle-based rule was found; the evidence is the authority's own published calculator and timetable.",
+   "QMDb's 'imsak' is printed 10 min after 'fajr' (PrayTimes default '10 min' setting applied after the wrong reference); Kazakhstan is UTC+5 nationwide since 1 March 2024."
+  ],
+  "contested": false
+ }
+}

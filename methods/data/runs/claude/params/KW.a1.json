@@ -1,0 +1,40 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17.5,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Values only from a secondary app page attributing them to the Ministry of Awqaf; no ministry publication found (awqaf.gov.kw is script-rendered, islam.gov.kw did not resolve)."
+  },
+  "official_timetable_url": null,
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.fiveprayer.app/prayer-times/kuwait-city",
+      "source_type": "secondary",
+      "publisher": "FivePrayer app",
+      "quote": "Kuwait uses a calculation method published by the Ministry of Awqaf and Islamic Affairs, setting Fajr at 18 degrees and Isha at 17.5 degrees below the horizon.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {"fajr_angle": 18, "isha_angle": 17.5},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Only a secondary app page states 18/17.5 for the Ministry of Awqaf; a second unofficial calculator site (khaleejcalculators.com) gives the same values but blocked plain HTTP.",
+    "doubts": [
+      "No primary ministry document found for the angles.",
+      "Asr school, Maghrib rule and minute offsets (tamkin) not found.",
+      "The ITL hint (Karachi 18/18) and some app sites (MWL 18/17) differ from 18/17.5; not verified, so not listed as contested."
+    ],
+    "contested": false
+  }
+}

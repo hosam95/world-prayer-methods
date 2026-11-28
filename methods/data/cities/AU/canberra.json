@@ -1,0 +1,91 @@
+{
+ "city_id": "AU/canberra",
+ "city": "Canberra",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "AU.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AU/canberra",
+  "applies": "national",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app)",
+    "quote": "The Australian Federation of Islamic Councils (AFIC) publishes the official Australian prayer timetable based on MWL with Fajr at 18 degrees and Isha at 17 degrees.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Canberra/ACT authority found; the only country-wide attribution is the AFIC timetable (secondary).",
+   "doubts": [
+    "No Canberra Islamic Centre timetable or method was found; AFIC use is unevidenced for Canberra specifically."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a2",
+  "authority_name": "Australian Federation of Islamic Councils (AFIC)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Values come only from a commercial app page (FivePrayer) describing AFIC's timetable as MWL 18/17; no AFIC publication found."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a2 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle', 'isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No AFIC page with a prayer timetable was found on afic.com.au; the AFIC claim is secondary and unverified.; authorities: ANIC (Australian National Imams Council), the Islamic Council of Victoria and the Lebanese Muslim Association (Lakemba Mosque) show prayer times or calendars, but their source/method was not found in plain HTML.; authorities: No timetable source was found for Perth,)"
+  ]
+ }
+}

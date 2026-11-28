@@ -1,0 +1,601 @@
+{
+ "iso2": "DE",
+ "country": "Germany",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "DE",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "DITIB (Turkish-Islamic Union for Religious Affairs) - Diyanet timetable",
+      "name_original": "Diyanet İşleri Türk İslam Birliği",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Turkish, Hanafi)",
+      "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/Home/Index/"
+     },
+     {
+      "id": "a2",
+      "name": "Islamic Community Milli Görüş (IGMG)",
+      "name_original": "Islamische Gemeinschaft Millî Görüş",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Turkish)",
+      "official_timetable_url": "https://www.igmg.org/gebetskalender/"
+     },
+     {
+      "id": "a3",
+      "name": "Association of Islamic Cultural Centres (VIKZ) - Fazilet timetable",
+      "name_original": "Verband der Islamischen Kulturzentren",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Turkish, Hanafi)",
+      "official_timetable_url": "https://www.vikz.de/de/gebetszeiten.html"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.ditib.de/",
+      "source_type": "primary",
+      "publisher": "DITIB",
+      "quote": "Gebetszeiten",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times (DITIB's homepage button links to namazvakitleri.diyanet.gov.tr, Diyanet's timetable).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet",
+      "quote": "İleri enlemlerdeki namaz vakitleri konusunda gerçekleştirilen Uluslararası Hicri Takvim Birliği Kongresi’nde kabul edilen ortak takvim, Din İşleri Yüksek Kurulu Başkanı Prof. Dr. Abdurrahman Haçkalı başkanlığındaki bir heyet tarafından Köln’de tanıtıldı.",
+      "quote_language": "tr",
+      "quote_gloss_en": "The common calendar for prayer times at high latitudes, adopted at the International Hijri Calendar Union Congress, was presented in Cologne (at DITIB HQ) by a delegation led by the head of Diyanet's High Council of Religious Affairs.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "IGMG",
+      "quote": "Aachen (DE)Aalen (DE)Achern (DE)Achim (DE)",
+      "quote_language": "de",
+      "quote_gloss_en": "IGMG Gebetskalender page: per-city list for Germany (Aachen, Aalen, Achern, Achim, ...).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ",
+      "quote": "Copyright Gebetszeiten © 2025 | Fazilet Neşriyat",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times copyright Fazilet Neşriyat (the Fazilet calendar).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No state authority; the large Turkish umbrella bodies each publish per-city timetables (DITIB via Diyanet, IGMG own calendar, VIKZ via Fazilet).",
+     "doubts": [
+      "Zentralrat der Muslime and Arab/Bosnian/Moroccan communities not researched.",
+      "Which body most German Muslims follow is not established."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Diyanet/DITIB common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak uses the same measure.",
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/Home/Index/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+       "source_type": "secondary",
+       "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+       "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+       "quote_language": "tr",
+       "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+       "supports": {
+        "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+       },
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only the high-latitude cap is evidenced (secondary news quoting the Diyanet official); Diyanet's Fajr/Isha angles were not found in a citable source.",
+      "doubts": [
+       "Fajr/Isha angles unknown (third-party sites claim 18/17; not evidence).",
+       "How 'one third of the shar'i night' is measured is not stated.",
+       "Asr school not found."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": "https://www.igmg.org/gebetskalender/",
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "IGMG publishes a per-city calendar but no method text was found.",
+      "doubts": [
+       "All parameters unknown; possibly part of the 2023 common Europe calendar - not verified."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a3": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a3",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "VIKZ shows the Fazilet Neşriyat calendar (with a separate Imsak column)."
+     },
+     "official_timetable_url": "https://www.vikz.de/de/gebetszeiten.html",
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "VIKZ uses Fazilet's timetable; Fazilet's parameters were not researched.",
+      "doubts": [
+       "All parameters unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": null,
+     "place_name": "Ankara (excerpt shows 'Jährliche Gebetszeiten für Ankara', not a German city)",
+     "rows": [
+      {
+       "date": "2027-01-01",
+       "fajr": "06:33",
+       "sunrise": "08:03",
+       "dhuhr": "12:57",
+       "asr": "15:20",
+       "maghrib": "17:40",
+       "isha": "19:05"
+      },
+      {
+       "date": "2027-01-15",
+       "fajr": "06:33",
+       "sunrise": "08:02",
+       "dhuhr": "13:03",
+       "asr": "15:32",
+       "maghrib": "17:54",
+       "isha": "19:17"
+      },
+      {
+       "date": "2027-01-29",
+       "fajr": "06:27",
+       "sunrise": "07:53",
+       "dhuhr": "13:07",
+       "asr": "15:46",
+       "maghrib": "18:10",
+       "isha": "19:31"
+      },
+      {
+       "date": "2027-02-12",
+       "fajr": "06:15",
+       "sunrise": "07:39",
+       "dhuhr": "13:08",
+       "asr": "16:00",
+       "maghrib": "18:27",
+       "isha": "19:46"
+      },
+      {
+       "date": "2027-02-26",
+       "fajr": "05:57",
+       "sunrise": "07:20",
+       "dhuhr": "13:07",
+       "asr": "16:11",
+       "maghrib": "18:43",
+       "isha": "20:01"
+      },
+      {
+       "date": "2027-03-05",
+       "fajr": "05:47",
+       "sunrise": "07:10",
+       "dhuhr": "13:05",
+       "asr": "16:16",
+       "maghrib": "18:51",
+       "isha": "20:08"
+      },
+      {
+       "date": "2027-03-12",
+       "fajr": "05:36",
+       "sunrise": "06:59",
+       "dhuhr": "13:04",
+       "asr": "16:21",
+       "maghrib": "18:58",
+       "isha": "20:16"
+      }
+     ],
+     "column_notes": "fajr=Morgengebet (Fastenbeginn) i.e. Diyanet İmsak, the only dawn column; sunrise=Sonnenaufgang; dhuhr=Mittagsgebet; asr=Nachmittagsgebet; maghrib=Abendgebet; isha=Nachtgebet.",
+     "notes": "The cached page is the Diyanet site's default yearly table for Ankara (Türkiye), not Berlin or any German city, so city_id is null. Data identical to TR.a1."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "DE",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "DITIB (Turkish-Islamic Union for Religious Affairs) - Diyanet timetable",
+    "name_original": "Diyanet İşleri Türk İslam Birliği",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Turkish, Hanafi)",
+    "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/Home/Index/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Diyanet/DITIB common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak uses the same measure.",
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Islamic Community Milli Görüş (IGMG)",
+    "name_original": "Islamische Gemeinschaft Millî Görüş",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Turkish)",
+    "official_timetable_url": "https://www.igmg.org/gebetskalender/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a3",
+    "name": "Association of Islamic Cultural Centres (VIKZ) - Fazilet timetable",
+    "name_original": "Verband der Islamischen Kulturzentren",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Turkish, Hanafi)",
+    "official_timetable_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "VIKZ shows the Fazilet Neşriyat calendar (with a separate Imsak column)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.ditib.de/",
+    "source_type": "primary",
+    "publisher": "DITIB",
+    "quote": "Gebetszeiten",
+    "quote_language": "de",
+    "quote_gloss_en": "Prayer times (DITIB's homepage button links to namazvakitleri.diyanet.gov.tr, Diyanet's timetable).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet",
+    "quote": "İleri enlemlerdeki namaz vakitleri konusunda gerçekleştirilen Uluslararası Hicri Takvim Birliği Kongresi’nde kabul edilen ortak takvim, Din İşleri Yüksek Kurulu Başkanı Prof. Dr. Abdurrahman Haçkalı başkanlığındaki bir heyet tarafından Köln’de tanıtıldı.",
+    "quote_language": "tr",
+    "quote_gloss_en": "The common calendar for prayer times at high latitudes, adopted at the International Hijri Calendar Union Congress, was presented in Cologne (at DITIB HQ) by a delegation led by the head of Diyanet's High Council of Religious Affairs.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.igmg.org/gebetskalender/",
+    "source_type": "primary",
+    "publisher": "IGMG",
+    "quote": "Aachen (DE)Aalen (DE)Achern (DE)Achim (DE)",
+    "quote_language": "de",
+    "quote_gloss_en": "IGMG Gebetskalender page: per-city list for Germany (Aachen, Aalen, Achern, Achim, ...).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "source_type": "primary",
+    "publisher": "VIKZ",
+    "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+    "quote_language": "de",
+    "quote_gloss_en": "You can display the daily prayer times by city.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a3",
+    "about": "usage",
+    "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "source_type": "primary",
+    "publisher": "VIKZ",
+    "quote": "Copyright Gebetszeiten © 2025 | Fazilet Neşriyat",
+    "quote_language": "de",
+    "quote_gloss_en": "Prayer times copyright Fazilet Neşriyat (the Fazilet calendar).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+    "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+    "supports": {
+     "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+    },
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No state authority; the large Turkish umbrella bodies each publish per-city timetables (DITIB via Diyanet, IGMG own calendar, VIKZ via Fazilet). | a1: Only the high-latitude cap is evidenced (secondary news quoting the Diyanet official); Diyanet's Fajr/Isha angles were not found in a citable source. | a2: IGMG publishes a per-city calendar but no method text was found. | a3: VIKZ uses Fazilet's timetable; Fazilet's parameters were not researched.",
+   "doubts": [
+    "Zentralrat der Muslime and Arab/Bosnian/Moroccan communities not researched.",
+    "Which body most German Muslims follow is not established.",
+    "Fajr/Isha angles unknown (third-party sites claim 18/17; not evidence).",
+    "How 'one third of the shar'i night' is measured is not stated.",
+    "Asr school not found.",
+    "All parameters unknown; possibly part of the 2023 common Europe calendar - not verified.",
+    "All parameters unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Zentralrat der Muslime and Arab/Bosnian/Moroccan communities not researched.",
+    "authorities: Which body most German Muslims follow is not established."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:14Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a3": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://www.ditib.de/",
+    "domain": "ditib.de",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.igmg.org/gebetskalender/",
+    "domain": "igmg.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "domain": "vikz.de",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "domain": "vikz.de",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Zentralrat der Muslime and Arab/Bosnian/Moroccan communities not researched.; authorities: Which body most German Muslims follow is not established.)"
+  ]
+ }
+}

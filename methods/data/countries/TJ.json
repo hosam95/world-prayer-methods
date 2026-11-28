@@ -1,0 +1,561 @@
+{
+ "iso2": "TJ",
+ "country": "Tajikistan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 228,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "TJ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Center of the Republic of Tajikistan (Council of Scholars, Shuroi Ulamo)",
+      "name_original": "Исламский Центр Республики Таджикистан / Шӯрои уламои Маркази исломии Ҷумҳурии Тоҷикистон",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://shuroiulamo.tj/ru/namaz"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://shuroiulamo.tj/ru",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "© 2014-2017 Shuroiulamo.tj — официальный сайт Исламского Центра Республики Таджикистан.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Shuroiulamo.tj — the official website of the Islamic Center of the Republic of Tajikistan.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Cities and districts that are ahead in time relative to the city of Dushanbe: Istaravshan 5 min, Kulob 5 min, Khujand 7 min, Rosh 7 min, Kani Badam 9 min, Ishkashim 9 min, Asht 9 min, Khorog 12 min, Murgab 20 min.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "TJ",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+      "quote_language": "ru",
+      "why": "The official Tajik calendar ships with per-city minute offsets from Dushanbe (e.g. Khujand +7 min, Kulob +5 min) that a parameter job may need."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "A single primary source, shuroiulamo.tj, self-describes as the official site of the Islamic Center of the Republic of Tajikistan and publishes the national prayer calendar with per-city adjustments covering the listed cities.",
+     "doubts": [
+      "The official calendar is published only as Dushanbe time plus city offsets; the underlying calculation method and Isha offset are not stated on the page (a parameter job).",
+      "The footer copyright reads 2014-2017 although the site is clearly maintained and current, so the footer wording is stale.",
+      "I did not verify whether the government's Ministry of Religious Affairs issues any competing official timetable; no evidence of one was found, but absence of evidence is not proof of absence."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 2,
+     "secs": 2137,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "hanafi",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary publication of the calculation method was found; shuroiulamo.tj publishes only the timetable. The official Dushanbe calendar shows Isha starting exactly 90 minutes after Maghrib in every row of October 2026 (e.g., 18:00→19:30), consistent with a fixed interval of 90 min, which at latitude ~38.6°N in this season is nearly indistinguishable from a 17° angle (~87 min). Secondary source time-namaz.com labels the Council's method '18° / 17°'; an older cached version of one of its city pages stated '(угол Фаджр — по календарю, Иша — Магриб + 90 мин)' but that text is no longer on the live page and is therefore uncitable. A plain 18° Fajr calculation yields ~04:57 vs the published 05:03, so the effective Fajr angle may actually be ~17°. The footnote on the official page lists longitude-based corrections for other cities (e.g., Истаравшан +5 мин, Худжанд +7 мин, Мургаб +20 мин, Кургантюбе −4 мин) — these are geographic time-zone adjustments, not ihtiyat offsets. Maghrib coincides with sunset. Tajikistan's max latitude (~40.3°N) does not require a high-latitude rule; none is published."
+     },
+     "official_timetable_url": "https://shuroiulamo.tj/ru/namaz",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://shuroiulamo.tj/ru/namaz",
+       "source_type": "primary",
+       "publisher": "Islamic Center of the Republic of Tajikistan (Shuroi Ulamo)",
+       "quote": "Вторник 13.10.2026 02.05.1448 05:03 - 06:29 12:40 - 16:05 16:06 - 17:39 17:40 - 17:59 18:00 - 18:40 19:30 - 05:02",
+       "quote_language": "ru",
+       "quote_gloss_en": "Official timetable row for Tue 13.10.2026, Dushanbe: Fajr 05:03–06:29, Dhuhr 12:40–16:05, Asr 16:06–17:39, sunset window 17:40–17:59, Maghrib 18:00–18:40, Isha 19:30–05:02 (Isha is exactly 90 minutes after Maghrib; this pattern holds for the whole month).",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://shuroiulamo.tj/ru/namaz",
+       "source_type": "primary",
+       "publisher": "Islamic Center of the Republic of Tajikistan (Shuroi Ulamo)",
+       "quote": "Календарь соответствует по времени Душанбе.",
+       "quote_language": "ru",
+       "quote_gloss_en": "The calendar matches Dushanbe time. (Followed by a list of other cities/districts ahead of or behind Dushanbe time by 4–20 minutes — longitude-based corrections, e.g. Истаравшан 5, Худжанд 7, Мургаб 20, Кургантюбе −4, Пенджекент −5.)",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://time-namaz.com/tadzikistan/dusanbe/dushanbe",
+       "source_type": "secondary",
+       "publisher": "time-namaz.com (prayer-time aggregator)",
+       "quote": "Совет улемов Таджикистана — 18° / 17°",
+       "quote_language": "ru",
+       "quote_gloss_en": "In the calculation-method selector: 'Council of Scholars of Tajikistan — 18° / 17°' (Fajr 18°, Isha 17°).",
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://time-namaz.com/tadzikistan/dusanbe/dushanbe",
+       "source_type": "secondary",
+       "publisher": "time-namaz.com (prayer-time aggregator)",
+       "quote": "Расчёт: метод Совет улемов Таджикистана, мазхаб ханафи",
+       "quote_language": "ru",
+       "quote_gloss_en": "Calculation: method of the Council of Scholars of Tajikistan, madhab hanafi (Asr computed per the Hanafi school).",
+       "supports": {
+        "asr_school": "hanafi"
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://vaqtinamoz.asia/tj/dushanbe",
+       "source_type": "secondary",
+       "publisher": "vaqtinamoz.asia (Tajik-language prayer-time site)",
+       "quote": "Манбаъ: Шӯрои уламои Тоҷикистон",
+       "quote_language": "tg",
+       "quote_gloss_en": "Source: Council of Scholars (Shuroi Ulamo) of Tajikistan. (Times shown are identical to the official calendar, e.g. 13.10: Fajr 05:03, Dhuhr 12:40, Asr 16:06, Maghrib 18:00, Isha 19:30.)",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [
+      {
+       "category": "other_country_authority",
+       "country": "UZ",
+       "source_url": "https://time-namaz.com/tadzikistan/dusanbe/dushanbe",
+       "quote": "Управление мусульман Узбекистана — 15° / 15°",
+       "quote_language": "ru",
+       "why": "Same secondary registry attributes the Uzbek Muslim Board's method as Fajr 15° / Isha 15°, useful cross-check for the neighboring country record."
+      },
+      {
+       "category": "other_country_authority",
+       "country": "KG",
+       "source_url": "https://time-namaz.com/tadzikistan/dusanbe/dushanbe",
+       "quote": "ДУМ Кыргызстана — 18° / 16°",
+       "quote_language": "ru",
+       "why": "Same registry attributes the Kyrgyzstan DUM method as Fajr 18° / Isha 16°, useful for the neighboring country record."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The primary source (the Council's official timetable) states no angles or intervals; the only citable angles (18°/17°) come from a secondary aggregator, and the official calendar's Isha is exactly Maghrib + 90 min every day, which the secondary site's own stale text also described as a fixed 90-minute interval. Asr (Hanafi) and Maghrib-at-sunset are reasonably supported.",
+      "doubts": [
+       "Isha: fixed 90 min after Maghrib (pattern in primary calendar, uncitable as a number) vs 17° angle (secondary) — cannot be settled without a Council methodology document.",
+       "Fajr angle: published 05:03 fits ~17° better than the stated 18° (~04:57), so 18° is uncertain.",
+       "No official statement found on Ramadan-specific Isha handling or on any ihtiyat/rounding offsets.",
+       "The exact 'Иша — Магриб + 90 мин' text appeared only in a stale search snippet of time-namaz.com and is no longer on the live page, so it could not be cited."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "TJ/dushanbe",
+     "place_name": "Душанбе",
+     "rows": [
+      {
+       "date": "2026-10-01",
+       "fajr": "04:51",
+       "sunrise": "06:17",
+       "dhuhr": "12:40",
+       "asr": "16:25",
+       "maghrib": "18:19",
+       "isha": "19:49"
+      },
+      {
+       "date": "2026-10-06",
+       "fajr": "04:56",
+       "sunrise": "06:22",
+       "dhuhr": "12:40",
+       "asr": "16:17",
+       "maghrib": "18:11",
+       "isha": "19:41"
+      },
+      {
+       "date": "2026-10-11",
+       "fajr": "05:01",
+       "sunrise": "06:27",
+       "dhuhr": "12:40",
+       "asr": "16:09",
+       "maghrib": "18:03",
+       "isha": "19:33"
+      },
+      {
+       "date": "2026-10-16",
+       "fajr": "05:06",
+       "sunrise": "06:32",
+       "dhuhr": "12:40",
+       "asr": "16:01",
+       "maghrib": "17:55",
+       "isha": "19:25"
+      },
+      {
+       "date": "2026-10-21",
+       "fajr": "05:11",
+       "sunrise": "06:37",
+       "dhuhr": "12:40",
+       "asr": "15:53",
+       "maghrib": "17:47",
+       "isha": "19:17"
+      },
+      {
+       "date": "2026-10-26",
+       "fajr": "05:16",
+       "sunrise": "06:41",
+       "dhuhr": "12:40",
+       "asr": "15:48",
+       "maghrib": "17:42",
+       "isha": "19:12"
+      },
+      {
+       "date": "2026-10-31",
+       "fajr": "05:21",
+       "sunrise": "06:46",
+       "dhuhr": "12:40",
+       "asr": "15:43",
+       "maghrib": "17:37",
+       "isha": "19:07"
+      }
+     ],
+     "column_notes": "Table prints time ranges. fajr=start of Фаджр range; sunrise=END of Фаджр range (no separate sunrise column); dhuhr=start of Зухр range; asr=start of Аср range; maghrib=start of Магриб range; isha=start of Иша range. A separate makruh column (sunset period before Maghrib) was ignored.",
+     "notes": "Dhuhr start is a fixed 12:40 every day. Sunrise is inferred from the end of the Fajr window, not a printed sunrise column. Maghrib start is about 20 min after the makruh (sunset) window begins; Isha starts ~50 min after Maghrib's range ends."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "TJ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Center of the Republic of Tajikistan (Council of Scholars, Shuroi Ulamo)",
+    "name_original": "Исламский Центр Республики Таджикистан / Шӯрои уламои Маркази исломии Ҷумҳурии Тоҷикистон",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://shuroiulamo.tj/ru/namaz",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary publication of the calculation method was found; shuroiulamo.tj publishes only the timetable. The official Dushanbe calendar shows Isha starting exactly 90 minutes after Maghrib in every row of October 2026 (e.g., 18:00→19:30), consistent with a fixed interval of 90 min, which at latitude ~38.6°N in this season is nearly indistinguishable from a 17° angle (~87 min). Secondary source time-namaz.com labels the Council's method '18° / 17°'; an older cached version of one of its city pages stated '(угол Фаджр — по календарю, Иша — Магриб + 90 мин)' but that text is no longer on the live page and is therefore uncitable. A plain 18° Fajr calculation yields ~04:57 vs the published 05:03, so the effective Fajr angle may actually be ~17°. The footnote on the official page lists longitude-based corrections for other cities (e.g., Истаравшан +5 мин, Худжанд +7 мин, Мургаб +20 мин, Кургантюбе −4 мин) — these are geographic time-zone adjustments, not ihtiyat offsets. Maghrib coincides with sunset. Tajikistan's max latitude (~40.3°N) does not require a high-latitude rule; none is published."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://shuroiulamo.tj/ru",
+    "source_type": "primary",
+    "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+    "quote": "© 2014-2017 Shuroiulamo.tj — официальный сайт Исламского Центра Республики Таджикистан.",
+    "quote_language": "ru",
+    "quote_gloss_en": "Shuroiulamo.tj — the official website of the Islamic Center of the Republic of Tajikistan.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "source_type": "primary",
+    "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+    "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+    "quote_language": "ru",
+    "quote_gloss_en": "Cities and districts that are ahead in time relative to the city of Dushanbe: Istaravshan 5 min, Kulob 5 min, Khujand 7 min, Rosh 7 min, Kani Badam 9 min, Ishkashim 9 min, Asht 9 min, Khorog 12 min, Murgab 20 min.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "source_type": "primary",
+    "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+    "quote": "Календарь соответствует по времени Душанбе.",
+    "quote_language": "ru",
+    "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "source_type": "primary",
+    "publisher": "Islamic Center of the Republic of Tajikistan (Shuroi Ulamo)",
+    "quote": "Вторник 13.10.2026 02.05.1448 05:03 - 06:29 12:40 - 16:05 16:06 - 17:39 17:40 - 17:59 18:00 - 18:40 19:30 - 05:02",
+    "quote_language": "ru",
+    "quote_gloss_en": "Official timetable row for Tue 13.10.2026, Dushanbe: Fajr 05:03–06:29, Dhuhr 12:40–16:05, Asr 16:06–17:39, sunset window 17:40–17:59, Maghrib 18:00–18:40, Isha 19:30–05:02 (Isha is exactly 90 minutes after Maghrib; this pattern holds for the whole month).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "source_type": "primary",
+    "publisher": "Islamic Center of the Republic of Tajikistan (Shuroi Ulamo)",
+    "quote": "Календарь соответствует по времени Душанбе.",
+    "quote_language": "ru",
+    "quote_gloss_en": "The calendar matches Dushanbe time. (Followed by a list of other cities/districts ahead of or behind Dushanbe time by 4–20 minutes — longitude-based corrections, e.g. Истаравшан 5, Худжанд 7, Мургаб 20, Кургантюбе −4, Пенджекент −5.)",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://time-namaz.com/tadzikistan/dusanbe/dushanbe",
+    "source_type": "secondary",
+    "publisher": "time-namaz.com (prayer-time aggregator)",
+    "quote": "Совет улемов Таджикистана — 18° / 17°",
+    "quote_language": "ru",
+    "quote_gloss_en": "In the calculation-method selector: 'Council of Scholars of Tajikistan — 18° / 17°' (Fajr 18°, Isha 17°).",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://time-namaz.com/tadzikistan/dusanbe/dushanbe",
+    "source_type": "secondary",
+    "publisher": "time-namaz.com (prayer-time aggregator)",
+    "quote": "Расчёт: метод Совет улемов Таджикистана, мазхаб ханафи",
+    "quote_language": "ru",
+    "quote_gloss_en": "Calculation: method of the Council of Scholars of Tajikistan, madhab hanafi (Asr computed per the Hanafi school).",
+    "supports": {
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://vaqtinamoz.asia/tj/dushanbe",
+    "source_type": "secondary",
+    "publisher": "vaqtinamoz.asia (Tajik-language prayer-time site)",
+    "quote": "Манбаъ: Шӯрои уламои Тоҷикистон",
+    "quote_language": "tg",
+    "quote_gloss_en": "Source: Council of Scholars (Shuroi Ulamo) of Tajikistan. (Times shown are identical to the official calendar, e.g. 13.10: Fajr 05:03, Dhuhr 12:40, Asr 16:06, Maghrib 18:00, Isha 19:30.)",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "TJ",
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+    "quote_language": "ru",
+    "why": "The official Tajik calendar ships with per-city minute offsets from Dushanbe (e.g. Khujand +7 min, Kulob +5 min) that a parameter job may need."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: A single primary source, shuroiulamo.tj, self-describes as the official site of the Islamic Center of the Republic of Tajikistan and publishes the national prayer calendar with per-city adjustments covering the listed cities. | a1: The primary source (the Council's official timetable) states no angles or intervals; the only citable angles (18°/17°) come from a secondary aggregator, and the official calendar's Isha is exactly Maghrib + 90 min every day, which the secondary site's own stale text also described as a fixed 90-minute interval. Asr (Hanafi) and Maghrib-at-sunset are reasonably supported.",
+   "doubts": [
+    "The official calendar is published only as Dushanbe time plus city offsets; the underlying calculation method and Isha offset are not stated on the page (a parameter job).",
+    "The footer copyright reads 2014-2017 although the site is clearly maintained and current, so the footer wording is stale.",
+    "I did not verify whether the government's Ministry of Religious Affairs issues any competing official timetable; no evidence of one was found, but absence of evidence is not proof of absence.",
+    "Isha: fixed 90 min after Maghrib (pattern in primary calendar, uncitable as a number) vs 17° angle (secondary) — cannot be settled without a Council methodology document.",
+    "Fajr angle: published 05:03 fits ~17° better than the stated 18° (~04:57), so 18° is uncertain.",
+    "No official statement found on Ramadan-specific Isha handling or on any ihtiyat/rounding offsets.",
+    "The exact 'Иша — Магриб + 90 мин' text appeared only in a stale search snippet of time-namaz.com and is no longer on the live page, so it could not be cited."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: Isha: fixed 90 min after Maghrib (pattern in primary calendar, uncitable as a number) vs 17° angle (secondary) — cannot be settled without a Council methodology document.",
+    "a1: Fajr angle: published 05:03 fits ~17° better than the stated 18° (~04:57), so 18° is uncertain.",
+    "a1: No official statement found on Ramadan-specific Isha handling or on any ihtiyat/rounding offsets.",
+    "a1: The exact 'Иша — Магриб + 90 мин' text appeared only in a stale search snippet of time-namaz.com and is no longer on the live page, so it could not be cited."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 8
+  },
+  "claims": [
+   {
+    "source_url": "https://shuroiulamo.tj/ru",
+    "domain": "shuroiulamo.tj",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "domain": "shuroiulamo.tj",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "domain": "shuroiulamo.tj",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "domain": "shuroiulamo.tj",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://shuroiulamo.tj/ru/namaz",
+    "domain": "shuroiulamo.tj",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://time-namaz.com/tadzikistan/dusanbe/dushanbe",
+    "domain": "time-namaz.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://time-namaz.com/tadzikistan/dusanbe/dushanbe",
+    "domain": "time-namaz.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://vaqtinamoz.asia/tj/dushanbe",
+    "domain": "vaqtinamoz.asia",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Isha: fixed 90 min after Maghrib (pattern in primary calendar, uncitable as a number) vs 17° angle (secondary) — cannot be settled without a Council methodology document.; a1: Fajr angle: published 05:03 fits ~17° better than the stated 18° (~04:57), so 18° is uncertain.; a1: No official statement found on Ramadan-specific Isha handling or on any ihtiyat/rounding offsets.; a1: The exact 'Иша —)"
+  ]
+ }
+}

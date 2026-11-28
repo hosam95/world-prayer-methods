@@ -1,0 +1,43 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Only an app website (FivePrayer) attributes MWL 18/17 to the EMB and the Grand Mosque of Brussels; its sample summer table (Fajr 3:34 at 18 deg in late June) is astronomically impossible for Brussels, so the source is weak."
+  },
+  "official_timetable_url": null,
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app website)",
+      "quote": "The Grand Mosque of Brussels and the Executive of Muslims of Belgium (EMB) use the Muslim World League (MWL) method with Fajr at 18 degrees and Isha at 17 degrees.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+      },
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Only a secondary app website states 18/17 for the EMB; no EMB document was retrievable.",
+    "doubts": [
+      "At Brussels (50.9 N) the sun does not reach 17-18 deg below the horizon around the June solstice; the EMB high-latitude rule is unknown.",
+      "Asr school and offsets unknown.",
+      "Source contains an astronomically impossible sample time, lowering trust."
+    ],
+    "contested": false
+  }
+}

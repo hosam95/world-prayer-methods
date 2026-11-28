@@ -1,0 +1,36 @@
+{
+ "city_id": "JO/der-abi-saeed",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+   "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+   "quote_language": "ar",
+   "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "The national Ministry of Awqaf (a1) publishes the official timetable for this city as the zone table 'اربد'; no regional or community authority with different times exists. The 'city_timetable' edge case means a shared zone table, not a different method.",
+  "doubts": [
+   "Official timetable = Ministry zone table 'اربد'. Deir Abi Said (Al-Koura district, Irbid Governorate, near the Jordan Valley escarpment); whether the Irbid or the Northern Jordan Valley ('الأغوار الشمالية') table is meant for it is not stated.",
+   "My own check (praycalc.py, not a quote): the Ministry's default table 'عمان، البلقاء، الزرقاء، مادبا' for 22 Nov and 1 Dec 2026 (e.g. 22/11/2026: 05:45 07:04 12:23 03:14 05:40 06:59) matches Fajr 18 / Isha 18 at Amman within 1 min, with sunrise about 7 min early and Maghrib about 6 min after astronomical sunset; Fajr 19.5 or 20 would be 7-9 min off. This was checked for the Amman zone only; the other zones are presumably the same method at their own reference point (not verified).",
+   "The zone tables other than the default are rendered by an ASP.NET postback and could not be retrieved with plain HTTP, so this city's zone table was not compared to computed times.",
+   "The Ministry page gives times only; no primary statement of angles or offsets."
+  ],
+  "contested": false
+ }
+}

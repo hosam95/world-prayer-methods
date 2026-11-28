@@ -1,0 +1,106 @@
+{
+ "city_id": "FO/torshavn",
+ "city": "Tórshavn",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "FO/torshavn",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": null,
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Religion_in_the_Faroe_Islands",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Ahmadi Muslims in the country.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": null,
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Religion_in_the_Faroe_Islands",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "According to the 2011 Census: there were 33,018 Christians (95.44%), 23 Muslims (0.07%), 7 Hindus (0.02%), 66 Buddhists (0.19%), 12 Jews (0.03%), 13 Baháʼís (0.04%), 3 Sikhs (0.01%), 149 Others (0.43%), 85 with more than one belief (0.25%) and 1,397 with no religion (4.04%).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No mosque, Islamic authority or local timetable found for Tórshavn; the 2011 census counted 23 Muslims, and a small Ahmadi group is mentioned, so no local method could be documented.",
+   "doubts": [
+    "The small Ahmadi group may follow an Ahmadiyya Denmark or Scandinavian timetable; not found or verified.",
+    "The Faroes are part of the Danish realm; whether a Danish body publishes Tórshavn times was not found.",
+    "At 62 N Fajr/Isha angles are not reached in summer; no local high-latitude rule found.",
+    "The Ahmadi quote is the end of a sentence listing small groups (Seventh-day Adventists, Jehovah's Witnesses and Ahmadi Muslims) in the Faroe Islands."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "|lat| 62.0 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Religion_in_the_Faroe_Islands",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": null,
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Religion_in_the_Faroe_Islands",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": null,
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 62.0 >= 48.5 and the authority states no high-latitude rule",
+   "no authority applies"
+  ]
+ }
+}

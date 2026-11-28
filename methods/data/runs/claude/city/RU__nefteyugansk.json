@@ -1,0 +1,72 @@
+{
+ "city_id": "RU/nefteyugansk",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://dumrf.ru/",
+   "source_type": "primary",
+   "publisher": "DUM RF (dumrf.ru home page)",
+   "quote": "Время намазов на сегодня",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer times for today (the line is labelled Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://muslim.ru/",
+   "source_type": "primary",
+   "publisher": "muslim.ru (DUM RF / Council of Muftis portal)",
+   "quote": "Расписание намазов",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer timetable (a single daily line labelled 'В Москве' / in Moscow, identical to dumrf.ru: 23 Nov 2026 Fajr 06:07, Isha 18:03). No method or other cities are given.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "authority_scope",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia",
+   "quote": "Уфа -2026 Москва 2026 Санкт-Петербург 2026 Казань 2026 Астрахань 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "TsDUM 2026 timetables list (Ufa, Moscow, St Petersburg, Kazan, Astrakhan, ...). The list has no Murmansk, Nizhny Novgorod, Megion, Nefteyugansk or Nizhnevartovsk; its northern entry (URL path 'Surgut') is Salekhard.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://dumrt.ru/help-info/prayertime/",
+   "source_type": "primary",
+   "publisher": "DUM RT",
+   "quote": "Җәйге вакытларда безнең җирлектә шәфәкъ кызыллыгы бетмәү сәбәпле, ястү намазының вакыты шәфәкъ кызыллыгына карап түгел, ә исәпләү ярдәмендә билгеләнә, ягъни кояш батканнан соң, 1 сәгать 30 минут калдырып укыла.",
+   "quote_language": "tt",
+   "quote_gloss_en": "In summer, because the red twilight does not disappear in our region, Isha is set by calculation: 1 hour 30 minutes after sunset. (Tatarstan only; the only Russian muftiate high-latitude rule found, not stated for this city.)",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No regional (KhMAO-Yugra) authority or timetable found; national DUM RF (a1) assumed by default, its high-latitude rule unknown.",
+  "doubts": [
+   "DUM RF (a1) publishes only a daily Moscow line (dumrf.ru, muslim.ru) with no method, angles, Asr school or high-latitude rule; AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+   "Searches (Russian) found no regional muftiate site or timetable for this city; only third-party calculators (pray.zone, urdupoint, ilmkidunya), which disagree.",
+   "TsDUM has no table for Khanty-Mansi (Yugra) cities; no website of the KhMAO-Yugra muftiate was found.",
+   "No authority rule found for summer nights when twilight does not end (~61N); DUM RT's Tatarstan rule (Isha = sunset + 1 h 30 min, Fajr = sunrise - 2 h) is regional and not shown to apply here."
+  ],
+  "contested": false
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "city_id": "BO/la-paz",
+ "city": "La Paz",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:16Z"
+ },
+ "group": "BO.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BO/la-paz",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Bolivia",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Yebel An Nur Mosque remains self-funded with close ties to the Sunni Bolivian Islamic Center of Santa Cruz while the As-Salam Mosque receives both Sunni and Shia followers, connections, and funding.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Only the country community body is known; no regional authority or own timetable found.",
+   "doubts": [
+    "No timetable or calculation parameters of any Bolivian Muslim body found; AlAdhan's ISNA default is not evidence.",
+    "La Paz's As-Salam mosque serves both Sunni and Shia; its practice is unknown (possible community split)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": "a1",
+  "authority_name": "Bolivian Islamic Center (Santa Cruz)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Bolivia",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official or community timetable found.; authorities: The La Paz As-Salam mosque serves both Sunni and Shia; its practice is unknown.)"
+  ]
+ }
+}

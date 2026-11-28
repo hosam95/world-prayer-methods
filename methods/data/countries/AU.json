@@ -1,0 +1,445 @@
+{
+ "iso2": "AU",
+ "country": "Australia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "AU",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Darulfatwa - Islamic High Council of Australia",
+      "name_original": null,
+      "type": "fatwa_body",
+      "scope": "community",
+      "regions": [],
+      "cities": [
+       "AU/sydney",
+       "AU/brisbane",
+       "AU/melbourne"
+      ],
+      "community": "Sunni (Darulfatwa community)",
+      "official_timetable_url": "https://www.darulfatwa.org.au/en/times-of-prayer/"
+     },
+     {
+      "id": "a2",
+      "name": "Australian Federation of Islamic Councils (AFIC)",
+      "name_original": null,
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+      "source_type": "primary",
+      "publisher": "Darulfatwa - Islamic High Council of Australia",
+      "quote": "Prayer times mentioned here are approximate. Please be vigilant to observe the times in your area.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app)",
+      "quote": "The Australian Federation of Islamic Councils (AFIC) publishes the official Australian prayer timetable based on MWL with Fajr at 18 degrees and Isha at 17 degrees.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app)",
+      "quote": "Lakemba Mosque, Auburn Gallipoli Mosque, and the overwhelming majority of Sydney mosques follow the AFIC-published timetable.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "edge_case",
+      "country": "AU",
+      "source_url": "https://islamqa.org/hanafi/fatwa-org-au/21558/fajr-and-isha-timings/",
+      "quote": "Red twilight disappears from the horizon when the centre of the sun is 15 degrees below the horizon; and white twilight disappears from the horizon when the centre of the sun is 18 degrees below the horizon. This is the view of the majority of scholars of the Indo-Pak subcontinent.",
+      "quote_language": "en",
+      "why": "Darul Ifta Australia (fatwa.org.au, Melbourne, Hanafi) gives Isha/Fajr angle guidance that differs from the MWL 18/17 attributed to AFIC, showing Australian Hanafi communities may use other angles."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Australia has no state Islamic authority. Darulfatwa publishes approximate times for Sydney, Brisbane and Melbourne on its own site; AFIC's role as publisher of a national timetable rests only on a commercial app page.",
+     "doubts": [
+      "No AFIC page with a prayer timetable was found on afic.com.au; the AFIC claim is secondary and unverified.",
+      "ANIC (Australian National Imams Council), the Islamic Council of Victoria and the Lebanese Muslim Association (Lakemba Mosque) show prayer times or calendars, but their source/method was not found in plain HTML.",
+      "No timetable source was found for Perth, Adelaide or Canberra."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:22Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Darulfatwa publishes daily times for Sydney, Brisbane and Melbourne, described as approximate; no method page found. Unsourced back-calculation from its Sydney times for 13 Oct 2026 (Fajr 04:48, Asr 16:21, Maghrib 19:09, Isha 20:31) gives about Fajr 18.5 deg, Isha 17.6 deg, standard Asr, Maghrib about 1-2 min after sunset; NOT evidence."
+     },
+     "official_timetable_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+       "source_type": "primary",
+       "publisher": "Darulfatwa - Islamic High Council of Australia",
+       "quote": "Prayer times mentioned here are approximate. Please be vigilant to observe the times in your area.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only the published times were found; no Darulfatwa statement of angles, Asr school or offsets.",
+      "doubts": [
+       "Fajr/Isha angles not stated.",
+       "Asr school not stated.",
+       "Whether Maghrib includes precaution minutes is unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Values come only from a commercial app page (FivePrayer) describing AFIC's timetable as MWL 18/17; no AFIC publication found."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+       "source_type": "secondary",
+       "publisher": "FivePrayer (app)",
+       "quote": "The Australian Federation of Islamic Councils (AFIC) publishes the official Australian prayer timetable based on MWL with Fajr at 18 degrees and Isha at 17 degrees.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+       },
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only one secondary app source states 18/17 for AFIC; AFIC's own site shows no timetable or method.",
+      "doubts": [
+       "AFIC's own publication of a timetable is unverified.",
+       "Asr school, offsets and Maghrib rule unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "AU",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Darulfatwa - Islamic High Council of Australia",
+    "name_original": null,
+    "type": "fatwa_body",
+    "scope": "community",
+    "regions": [],
+    "cities": [
+     "AU/sydney",
+     "AU/brisbane",
+     "AU/melbourne"
+    ],
+    "community": "Sunni (Darulfatwa community)",
+    "official_timetable_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Darulfatwa publishes daily times for Sydney, Brisbane and Melbourne, described as approximate; no method page found. Unsourced back-calculation from its Sydney times for 13 Oct 2026 (Fajr 04:48, Asr 16:21, Maghrib 19:09, Isha 20:31) gives about Fajr 18.5 deg, Isha 17.6 deg, standard Asr, Maghrib about 1-2 min after sunset; NOT evidence."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Australian Federation of Islamic Councils (AFIC)",
+    "name_original": null,
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Values come only from a commercial app page (FivePrayer) describing AFIC's timetable as MWL 18/17; no AFIC publication found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+    "source_type": "primary",
+    "publisher": "Darulfatwa - Islamic High Council of Australia",
+    "quote": "Prayer times mentioned here are approximate. Please be vigilant to observe the times in your area.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app)",
+    "quote": "The Australian Federation of Islamic Councils (AFIC) publishes the official Australian prayer timetable based on MWL with Fajr at 18 degrees and Isha at 17 degrees.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app)",
+    "quote": "Lakemba Mosque, Auburn Gallipoli Mosque, and the overwhelming majority of Sydney mosques follow the AFIC-published timetable.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+    "source_type": "primary",
+    "publisher": "Darulfatwa - Islamic High Council of Australia",
+    "quote": "Prayer times mentioned here are approximate. Please be vigilant to observe the times in your area.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app)",
+    "quote": "The Australian Federation of Islamic Councils (AFIC) publishes the official Australian prayer timetable based on MWL with Fajr at 18 degrees and Isha at 17 degrees.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "edge_case",
+    "country": "AU",
+    "source_url": "https://islamqa.org/hanafi/fatwa-org-au/21558/fajr-and-isha-timings/",
+    "quote": "Red twilight disappears from the horizon when the centre of the sun is 15 degrees below the horizon; and white twilight disappears from the horizon when the centre of the sun is 18 degrees below the horizon. This is the view of the majority of scholars of the Indo-Pak subcontinent.",
+    "quote_language": "en",
+    "why": "Darul Ifta Australia (fatwa.org.au, Melbourne, Hanafi) gives Isha/Fajr angle guidance that differs from the MWL 18/17 attributed to AFIC, showing Australian Hanafi communities may use other angles."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Australia has no state Islamic authority. Darulfatwa publishes approximate times for Sydney, Brisbane and Melbourne on its own site; AFIC's role as publisher of a national timetable rests only on a commercial app page. | a1: Only the published times were found; no Darulfatwa statement of angles, Asr school or offsets. | a2: Only one secondary app source states 18/17 for AFIC; AFIC's own site shows no timetable or method.",
+   "doubts": [
+    "No AFIC page with a prayer timetable was found on afic.com.au; the AFIC claim is secondary and unverified.",
+    "ANIC (Australian National Imams Council), the Islamic Council of Victoria and the Lebanese Muslim Association (Lakemba Mosque) show prayer times or calendars, but their source/method was not found in plain HTML.",
+    "No timetable source was found for Perth, Adelaide or Canberra.",
+    "Fajr/Isha angles not stated.",
+    "Asr school not stated.",
+    "Whether Maghrib includes precaution minutes is unknown.",
+    "AFIC's own publication of a timetable is unverified.",
+    "Asr school, offsets and Maghrib rule unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No AFIC page with a prayer timetable was found on afic.com.au; the AFIC claim is secondary and unverified.",
+    "authorities: ANIC (Australian National Imams Council), the Islamic Council of Victoria and the Lebanese Muslim Association (Lakemba Mosque) show prayer times or calendars, but their source/method was not found in plain HTML.",
+    "authorities: No timetable source was found for Perth, Adelaide or Canberra."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 5
+  },
+  "claims": [
+   {
+    "source_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+    "domain": "darulfatwa.org.au",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.darulfatwa.org.au/en/times-of-prayer/",
+    "domain": "darulfatwa.org.au",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No AFIC page with a prayer timetable was found on afic.com.au; the AFIC claim is secondary and unverified.; authorities: ANIC (Australian National Imams Council), the Islamic Council of Victoria and the Lebanese Muslim Association (Lakemba Mosque) show prayer times or calendars, but their source/method was not found in plain HTML.; authorities: No timetable source was found for Perth,)"
+  ]
+ }
+}

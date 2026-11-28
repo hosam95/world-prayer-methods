@@ -1,0 +1,476 @@
+{
+ "iso2": "SY",
+ "country": "Syrian Arab Republic",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 131,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "SY",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Awqaf, Syrian Arab Republic (Syrian Ministry of Endowments)",
+      "name_original": "وزارة الأوقاف في الجمهورية العربية السورية",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://masjidak.mow.gov.sy/ar"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://masjidak.mow.gov.sy/ar",
+      "source_type": "primary",
+      "publisher": "Syrian Ministry of Awqaf (app site)",
+      "quote": "تطبيق رسمي تابع لوزارة الأوقاف السورية مصمم لربط المسلمين ببيوت الله بطريقة سهلة, يوفر التطبيق معلومات دقيقة عن المساجد، أوقات الصلاة، والأنشطة الدينية في جميع أنحاء سوريا.",
+      "quote_language": "ar",
+      "quote_gloss_en": "An official app belonging to the Syrian Ministry of Awqaf, designed to connect Muslims to the Houses of God in an easy way; the app provides accurate information about mosques, prayer times, and religious activities throughout Syria.",
+      "supports": {},
+      "retrieved_at": "2026-02-07"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://mow.gov.sy/",
+      "source_type": "primary",
+      "publisher": "Syrian Ministry of Awqaf (official website)",
+      "quote": "تطبيق رسمي تابع لوزارة الأوقاف يتيح للمستخدمين الوصول إلى معلومات المساجد وأنشطتها وخدماتها، بالإضافة إلى متابعة الإعلانات الرسمية والمحلية بسهولة وموثوقية",
+      "quote_language": "ar",
+      "quote_gloss_en": "An official app belonging to the Ministry of Awqaf that allows users to access information about mosques and their activities and services, in addition to following official and local announcements easily and reliably.",
+      "supports": {},
+      "retrieved_at": "2026-02-07"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "SY",
+      "source_url": "https://masjidak.mow.gov.sy/ar",
+      "quote": "تطبيق رسمي تابع لوزارة الأوقاف السورية مصمم لربط المسلمين ببيوت الله بطريقة سهلة, يوفر التطبيق معلومات دقيقة عن المساجد، أوقات الصلاة، والأنشطة الدينية في جميع أنحاء سوريا.",
+      "quote_language": "ar",
+      "why": "AlAdhan's default for all 10 Syrian cities is attributed to the Jordanian 'Ministry of Awqaf, Islamic Affairs and Holy Places', but Syria has its own Ministry of Awqaf (mow.gov.sy) that officially publishes prayer times nationwide, so the attributed authority is a foreign ministry."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The Syrian Ministry of Awqaf's own website and its official Masjidak app page both state, in primary sources, that the ministry publishes accurate prayer times throughout all of Syria, making it the single national authority. No competing national body or city-specific timetable was found.",
+     "doubts": [
+      "The ministry's website and app were found online, but no dedicated web-based monthly timetable page (PDF/calendar) was located; the app is the main delivery channel.",
+      "No evidence was found of the exact calculation parameters the ministry uses (out of scope for this job).",
+      "Post-2024 political changes could affect which body issues official timetables going forward; only the current ministry site was verified."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 386,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary publication of the Syrian Ministry of Awqaf stating the calculation method was found (ministry site mow.gov.sy and its Masjedk app pages masjidak.mow.gov.sy publish prayer times 'based on geographic location' but no angles or offsets). Both secondary sources attribute the 'Egyptian General Authority of Survey' method to Syria but disagree on the numbers: PrayTimes.org lists 19.5° Fajr / 17.5° Isha (and Maghrib = sunset), while ITL (self-described tentative) lists 20° Fajr / 18° Isha. Asr school, high-latitude rule and fixed minute offsets are not documented in any source found. A human decision is required to choose between the two secondary attributions or to obtain a primary statement from the Ministry."
+     },
+     "official_timetable_url": "https://masjidak.mow.gov.sy/ar",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://masjidak.mow.gov.sy/ar",
+       "source_type": "primary",
+       "publisher": "وزارة الأوقاف السورية (Syrian Ministry of Awqaf)",
+       "quote": "تطبيق رسمي تابع لوزارة الأوقاف يتيح للمستخدمين الوصول إلى معلومات المساجد وأنشطتها وخدماتها، بالإضافة إلى متابعة الإعلانات الرسمية والمحلية بسهولة وموثوقية",
+       "quote_language": "ar",
+       "quote_gloss_en": "An official application under the Ministry of Awqaf that lets users access mosque information, activities and services, and follow official and local announcements easily and reliably.",
+       "supports": {},
+       "retrieved_at": "2027-02-25"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://masjidak.mow.gov.sy/ar",
+       "source_type": "primary",
+       "publisher": "وزارة الأوقاف السورية (Syrian Ministry of Awqaf)",
+       "quote": "أوقات الصلاة بناءً على الموقع الجغرافي اعرف أوقات الصلاة بناءً على موقعك الجغرافي، وانسخها وشاركها",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer times based on geographic location: find out prayer times based on your geographic location, copy them and share them.",
+       "supports": {},
+       "retrieved_at": "2027-02-25"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://praytimes.org/docs/methods",
+       "source_type": "secondary",
+       "publisher": "PrayTimes.org",
+       "quote": "Egyptian General Authority of Survey Egypt Africa, Syria, Lebanon, Malaysia",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2027-02-25"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://praytimes.org/docs/methods",
+       "source_type": "secondary",
+       "publisher": "PrayTimes.org",
+       "quote": "Egypt 19.5° 17.5° = Sensetmid Sunset to Sunrise",
+       "quote_language": "en",
+       "quote_gloss_en": "Parameters of the 'Egypt' (EGAS) method: Fajr angle 19.5°, Isha angle 17.5°, Maghrib = sunset, midnight = midpoint, sunset-to-sunrise night definition.",
+       "supports": {
+        "fajr_angle": 19.5,
+        "isha_angle": 17.5
+       },
+       "retrieved_at": "2027-02-25"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+       "source_type": "secondary",
+       "publisher": "ITL (Arabeyes open-source prayer-time library)",
+       "quote": "Egyptian General Authority of Survey * Fajr Angle: 20 * Ishaa Angle: 18 * Used in: Indonesia, Iraq, Jordan, Lebanon, Malaysia, Singapore, Syria, parts of Africa, parts of the United States",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 20,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2027-02-25"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+       "source_type": "secondary",
+       "publisher": "ITL (Arabeyes open-source prayer-time library)",
+       "quote": "The ITL uses the above organization names in a very \"tentative\" manner, as no contacts have been made to obtain the correct (or up-to-date) numbers as published by such organizations.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2027-02-25"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary document from the Syrian Ministry of Awqaf stating the calculation method could be located; the ministry's own site and Masjedk app publish prayer times but disclose no angles or offsets. The only supporting evidence is two secondary tables that agree the method is 'Egyptian General Authority of Survey' for Syria but disagree on the numbers (19.5/17.5 vs 20/18), with ITL explicitly labeling its attributions as tentative.",
+      "doubts": [
+       "Fajr angle: 19.5 (PrayTimes) vs 20 (ITL) — unresolved",
+       "Isha angle: 17.5 (PrayTimes) vs 18 (ITL) — unresolved",
+       "Asr school (standard vs hanafi) not stated in any source found",
+       "High-latitude rule not stated in any source found (moot below 37.1°N, but required for completeness)",
+       "No fixed minute offsets or Maghrib precaution documented",
+       "Masjedk app may compute times from an unpublished API; its method could differ from both secondary tables"
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "SY",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Awqaf, Syrian Arab Republic (Syrian Ministry of Endowments)",
+    "name_original": "وزارة الأوقاف في الجمهورية العربية السورية",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://masjidak.mow.gov.sy/ar",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary publication of the Syrian Ministry of Awqaf stating the calculation method was found (ministry site mow.gov.sy and its Masjedk app pages masjidak.mow.gov.sy publish prayer times 'based on geographic location' but no angles or offsets). Both secondary sources attribute the 'Egyptian General Authority of Survey' method to Syria but disagree on the numbers: PrayTimes.org lists 19.5° Fajr / 17.5° Isha (and Maghrib = sunset), while ITL (self-described tentative) lists 20° Fajr / 18° Isha. Asr school, high-latitude rule and fixed minute offsets are not documented in any source found. A human decision is required to choose between the two secondary attributions or to obtain a primary statement from the Ministry."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://masjidak.mow.gov.sy/ar",
+    "source_type": "primary",
+    "publisher": "Syrian Ministry of Awqaf (app site)",
+    "quote": "تطبيق رسمي تابع لوزارة الأوقاف السورية مصمم لربط المسلمين ببيوت الله بطريقة سهلة, يوفر التطبيق معلومات دقيقة عن المساجد، أوقات الصلاة، والأنشطة الدينية في جميع أنحاء سوريا.",
+    "quote_language": "ar",
+    "quote_gloss_en": "An official app belonging to the Syrian Ministry of Awqaf, designed to connect Muslims to the Houses of God in an easy way; the app provides accurate information about mosques, prayer times, and religious activities throughout Syria.",
+    "supports": {},
+    "retrieved_at": "2026-02-07"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://mow.gov.sy/",
+    "source_type": "primary",
+    "publisher": "Syrian Ministry of Awqaf (official website)",
+    "quote": "تطبيق رسمي تابع لوزارة الأوقاف يتيح للمستخدمين الوصول إلى معلومات المساجد وأنشطتها وخدماتها، بالإضافة إلى متابعة الإعلانات الرسمية والمحلية بسهولة وموثوقية",
+    "quote_language": "ar",
+    "quote_gloss_en": "An official app belonging to the Ministry of Awqaf that allows users to access information about mosques and their activities and services, in addition to following official and local announcements easily and reliably.",
+    "supports": {},
+    "retrieved_at": "2026-02-07"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://masjidak.mow.gov.sy/ar",
+    "source_type": "primary",
+    "publisher": "وزارة الأوقاف السورية (Syrian Ministry of Awqaf)",
+    "quote": "تطبيق رسمي تابع لوزارة الأوقاف يتيح للمستخدمين الوصول إلى معلومات المساجد وأنشطتها وخدماتها، بالإضافة إلى متابعة الإعلانات الرسمية والمحلية بسهولة وموثوقية",
+    "quote_language": "ar",
+    "quote_gloss_en": "An official application under the Ministry of Awqaf that lets users access mosque information, activities and services, and follow official and local announcements easily and reliably.",
+    "supports": {},
+    "retrieved_at": "2027-02-25"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://masjidak.mow.gov.sy/ar",
+    "source_type": "primary",
+    "publisher": "وزارة الأوقاف السورية (Syrian Ministry of Awqaf)",
+    "quote": "أوقات الصلاة بناءً على الموقع الجغرافي اعرف أوقات الصلاة بناءً على موقعك الجغرافي، وانسخها وشاركها",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times based on geographic location: find out prayer times based on your geographic location, copy them and share them.",
+    "supports": {},
+    "retrieved_at": "2027-02-25"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://praytimes.org/docs/methods",
+    "source_type": "secondary",
+    "publisher": "PrayTimes.org",
+    "quote": "Egyptian General Authority of Survey Egypt Africa, Syria, Lebanon, Malaysia",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2027-02-25"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://praytimes.org/docs/methods",
+    "source_type": "secondary",
+    "publisher": "PrayTimes.org",
+    "quote": "Egypt 19.5° 17.5° = Sensetmid Sunset to Sunrise",
+    "quote_language": "en",
+    "quote_gloss_en": "Parameters of the 'Egypt' (EGAS) method: Fajr angle 19.5°, Isha angle 17.5°, Maghrib = sunset, midnight = midpoint, sunset-to-sunrise night definition.",
+    "supports": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5
+    },
+    "retrieved_at": "2027-02-25"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+    "source_type": "secondary",
+    "publisher": "ITL (Arabeyes open-source prayer-time library)",
+    "quote": "Egyptian General Authority of Survey * Fajr Angle: 20 * Ishaa Angle: 18 * Used in: Indonesia, Iraq, Jordan, Lebanon, Malaysia, Singapore, Syria, parts of Africa, parts of the United States",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 20,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2027-02-25"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+    "source_type": "secondary",
+    "publisher": "ITL (Arabeyes open-source prayer-time library)",
+    "quote": "The ITL uses the above organization names in a very \"tentative\" manner, as no contacts have been made to obtain the correct (or up-to-date) numbers as published by such organizations.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2027-02-25"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "SY",
+    "source_url": "https://masjidak.mow.gov.sy/ar",
+    "quote": "تطبيق رسمي تابع لوزارة الأوقاف السورية مصمم لربط المسلمين ببيوت الله بطريقة سهلة, يوفر التطبيق معلومات دقيقة عن المساجد، أوقات الصلاة، والأنشطة الدينية في جميع أنحاء سوريا.",
+    "quote_language": "ar",
+    "why": "AlAdhan's default for all 10 Syrian cities is attributed to the Jordanian 'Ministry of Awqaf, Islamic Affairs and Holy Places', but Syria has its own Ministry of Awqaf (mow.gov.sy) that officially publishes prayer times nationwide, so the attributed authority is a foreign ministry."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Syrian Ministry of Awqaf's own website and its official Masjidak app page both state, in primary sources, that the ministry publishes accurate prayer times throughout all of Syria, making it the single national authority. No competing national body or city-specific timetable was found. | a1: No primary document from the Syrian Ministry of Awqaf stating the calculation method could be located; the ministry's own site and Masjedk app publish prayer times but disclose no angles or offsets. The only supporting evidence is two secondary tables that agree the method is 'Egyptian General Authority of Survey' for Syria but disagree on the numbers (19.5/17.5 vs 20/18), with ITL explicitly labeling its attributions as tentative.",
+   "doubts": [
+    "The ministry's website and app were found online, but no dedicated web-based monthly timetable page (PDF/calendar) was located; the app is the main delivery channel.",
+    "No evidence was found of the exact calculation parameters the ministry uses (out of scope for this job).",
+    "Post-2024 political changes could affect which body issues official timetables going forward; only the current ministry site was verified.",
+    "Fajr angle: 19.5 (PrayTimes) vs 20 (ITL) — unresolved",
+    "Isha angle: 17.5 (PrayTimes) vs 18 (ITL) — unresolved",
+    "Asr school (standard vs hanafi) not stated in any source found",
+    "High-latitude rule not stated in any source found (moot below 37.1°N, but required for completeness)",
+    "No fixed minute offsets or Maghrib precaution documented",
+    "Masjedk app may compute times from an unpublished API; its method could differ from both secondary tables"
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: Fajr angle: 19.5 (PrayTimes) vs 20 (ITL) — unresolved",
+    "a1: Isha angle: 17.5 (PrayTimes) vs 18 (ITL) — unresolved",
+    "a1: Asr school (standard vs hanafi) not stated in any source found",
+    "a1: High-latitude rule not stated in any source found (moot below 37.1°N, but required for completeness)",
+    "a1: No fixed minute offsets or Maghrib precaution documented",
+    "a1: Masjedk app may compute times from an unpublished API; its method could differ from both secondary tables"
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:23Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 5,
+   "rejected": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://masjidak.mow.gov.sy/ar",
+    "domain": "mow.gov.sy",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mow.gov.sy/",
+    "domain": "mow.gov.sy",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://masjidak.mow.gov.sy/ar",
+    "domain": "mow.gov.sy",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://masjidak.mow.gov.sy/ar",
+    "domain": "mow.gov.sy",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://praytimes.org/docs/methods",
+    "domain": "praytimes.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://praytimes.org/docs/methods",
+    "domain": "praytimes.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+    "domain": "github.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+    "domain": "github.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Fajr angle: 19.5 (PrayTimes) vs 20 (ITL) — unresolved; a1: Isha angle: 17.5 (PrayTimes) vs 18 (ITL) — unresolved; a1: Asr school (standard vs hanafi) not stated in any source found; a1: High-latitude rule not stated in any source found (moot below 37.1°N, but required for completeness); a1: No fixed minute offsets or Maghrib precaution documented; a1: Masjedk app may compute times from an unpu)"
+  ]
+ }
+}

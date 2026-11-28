@@ -1,0 +1,56 @@
+{
+  "iso2": "SL",
+  "reviewed_by": "claude-subagent",
+  "batch": "s10",
+  "verdict": "problems",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "IRCSL (a1) is an interfaith body and, by Qwen's own note, not a prayer-time publisher; it is listed as a national authority with parameters. a2 to a4 are real Muslim organisations (State Dept IRF quote, unreadable at fetch, HTTP 403) but none is shown to publish times."
+    },
+    "claims": {
+      "result": "issue",
+      "note": "All parameters come from prayerall.com (a private aggregator) and islamicfinder.org. The a3 'Asr standard' claim uses a sentence about Maliki tolerance, which does not state an Asr rule. The a3 'usage' quote only says the Congress gives guidance, not its method. The three salahtimes.com quotes are rejected, yet the judgment text cites 'two independent secondary services'.",
+      "checked": 6
+    },
+    "tier": {
+      "result": "ok",
+      "note": "a1-a3 T3 and a4 T4 follow the rules; the country T4 comes only from a4 having no parameters. Cities use a2 (T3), so country T4 and city T3 differ."
+    },
+    "cities": {
+      "result": "issue",
+      "note": "10 cities, all national/a2 with low confidence and no city flags. The same 18/17 is repeated for a1, a2 and a3 from one aggregator, and attributed to the Supreme Islamic Council for which no source exists.",
+      "checked": 10
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "wrong_authority",
+      "record": "SL/a1",
+      "description": "The Inter-Religious Council is not a prayer-time authority yet carries Fajr 18 / Isha 17 and a T3 tier."
+    },
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "https://prayerall.com/sierra-leone",
+      "description": "Maliki/tolerance sentence used as the Asr-school claim for a1 and a3."
+    },
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "SL/a2",
+      "description": "Qwen reasoning counts salahtimes.com as support although its three quotes were rejected."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "SL",
+      "description": "Cities are T3 under a2 while the country is T4; which authority applies is unclear."
+    }
+  ],
+  "owner_points": [
+    "Is any Sierra Leone body (Supreme Islamic Council, Muslim Congress, Council of Imams) to be treated as the authority, or is the country MWL 18/17 by default with no authority?",
+    "Re-read the State Dept IRF 2023 page (HTTP 403 at fetch) to confirm the organisation list."
+  ]
+}

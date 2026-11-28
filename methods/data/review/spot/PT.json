@@ -1,0 +1,43 @@
+{
+  "iso2": "PT",
+  "reviewed_by": "claude-subagent",
+  "batch": "s17",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "CIL (Lisbon community) is real and publishes per-city PDFs and hsalah.info, but it is a community body labelled 'national'; Qwen itself says Portugal has no state religious authority. hsalah.info ownership is inferred ('verificados pela CIL')."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 4,
+      "note": "Isha '(12o + 3 min)' quote is a table header in the Lisboa PDF directly above the Isha column (PDF text confirms context); 'Magrib calculado com base no ocaso arredondado' is stated. The bare header quote only makes sense with the table context. Two Isha columns are printed (12 deg + 3 min, and 01:20), so the rule is ambiguous."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T3 is right: only one domain (the CIL PDF host) states Isha 12; Fajr angle and Asr school not stated."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 2,
+      "note": "Lisbon and Porto both use CIL per-city PDFs; answers fit."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "PT",
+      "description": "Isha parameter rests on a table header quote; the PDF prints two Isha columns (12 deg + 3 min, and 1h20 after sunset), so which one the CIL calls its rule is not stated."
+    },
+    {
+      "severity": "low",
+      "kind": "wrong_authority",
+      "record": "PT",
+      "description": "Scope 'national' for a Lisbon community body is generous; other Portuguese bodies not examined."
+    }
+  ],
+  "owner_points": [
+    "Which Isha column (12 deg + 3 min, or the fixed 01:20 interval) is the CIL rule, and is CIL acceptable as the national reference?"
+  ]
+}

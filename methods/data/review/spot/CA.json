@@ -1,0 +1,63 @@
+{
+ "iso2": "CA",
+ "reviewed_by": "claude-subagent",
+ "batch": "s12",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "FCNA and the Moonsighting Committee are real bodies but community scope, not national (country T4 is right). City-level bodies (MIA Winnipeg, BCMA, MANAL) appear only in city files."
+  },
+  "claims": {
+   "result": "issue",
+   "note": "Checked 8 country and 6 city claims. FCNA 13/13 (Canada) is stated verbatim but its page returned HTTP 403, so it is unreadable and never counted; the MIA PDFs also 403. moonsighting.com claims are marked secondary because the domain is on the secondary list although it is the authority itself. FCNA quotes in city files are not misused.",
+   "checked": 14
+  },
+  "tier": {
+   "result": "ok",
+   "note": "Country T4 (no national authority) follows; FCNA T3 because its primary pages are unreadable, consistent with the README rules. Winnipeg T3 rests on unreadable MIA PDFs (rule gives T3 for unverified), so it is not too high."
+  },
+  "cities": {
+   "result": "issue",
+   "note": "8 cities. Calgary claims cite moonsighting (a2) but the city is assigned FCNA a1 13/13; Edmonton inherits FCNA although its answer says the main mosque timetable does not match 13/13 (agree_weak); Vancouver and St. John's have only derived 18/15 and 15/15 back-calculations.",
+   "checked": 8
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "data_error",
+   "record": "CA (moonsighting.com claims)",
+   "description": "moonsighting.com is the authority of a2 yet its claims are downgraded to secondary because the domain is on the global secondary list, so a2's primary evidence is never counted."
+  },
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "CA/calgary",
+   "description": "Claims listed are a2 (moonsighting) quotes while the city's authority/parameters are a1 FCNA 13/13; the note argues neither needs a fallback, but the cited evidence does not support the assigned parameters."
+  },
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "CA/edmonton",
+   "description": "Answer says the city's main mosque timetable does not match FCNA 13/13 yet the city is assigned FCNA 13/13 as national; T3 and 'agree_weak' hide this contradiction."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "CA/winnipeg",
+   "description": "All parameter claims (15/15, summer Isha options) are unreadable (HTTP 403); only the committee-membership claim is verified, so the T3 parameters are unverified."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "CA",
+   "description": "From my recollection (unverified): other Canadian bodies such as the Muslim Association of Canada or the Canadian Council of Imams may publish calendar methods; none was researched."
+  }
+ ],
+ "owner_points": [
+  "Approve or reject FCNA 13/13 for Canada: the FCNA text is not fetchable (403) and big-city mosque timetables fit 15/15 or 18/15 (BCMA ~18/15, MANAL 15/15, MIA 15/15, per city notes).",
+  "Moonsighting.com functions are not angles; decide whether to accept them as a method for Canadian cities, and its 1/7-night rule (55-60 deg) for Edmonton and north.",
+  "Re-fetch the FCNA and MIA pages manually so their quotes can be verified."
+ ]
+}

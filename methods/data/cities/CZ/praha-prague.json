@@ -1,0 +1,206 @@
+{
+ "city_id": "CZ/praha-prague",
+ "city": "Praha (Prague)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CZ/praha-prague",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Islamic Foundation in Prague",
+   "name_original": "Islámská nadace v Praze",
+   "type": "official_timetable_publisher",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "CZ/praha-prague"
+   ],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Publishes a Prague Ramadan timetable (Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha) and runs the Prague mosque's Mawaqit screen; method and high-latitude rule not stated."
+   },
+   "official_timetable_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf",
+    "source_type": "primary",
+    "publisher": "Islámská nadace v Praze (islam.cz)",
+    "quote": "Časy modliteb na ramadán – Praha",
+    "quote_language": "cs",
+    "quote_gloss_en": "Prayer times for Ramadan - Prague",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf",
+    "source_type": "primary",
+    "publisher": "Islámská nadace v Praze (islam.cz)",
+    "quote": "1.3.2026 Ne Sun 05:37 06:44 12:20 15:08 17:46 18:53",
+    "quote_language": "cs",
+    "quote_gloss_en": "1 March 2026, Sunday: Fajr 05:37, sunrise 06:44, Dhuhr 12:20, Asr 15:08, Maghrib 17:46, Isha 18:53.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://cs.wikipedia.org/wiki/%C3%9Ast%C5%99ed%C3%AD_muslimsk%C3%BDch_obc%C3%AD",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (cs)",
+    "quote": "Proto také již roku 2000 předá Prof. Šilhavý zástupcům Islámských nadací v Brně a v Praze veškerou agendu související s UMO.",
+    "quote_language": "cs",
+    "quote_gloss_en": "Therefore already in 2000 Prof. Šilhavý hands over all ÚMO-related business to the representatives of the Islamic Foundations in Brno and Prague.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The only Prague timetable found is the Islamic Foundation in Prague's Ramadan table (Feb-Mar 2026); the Foundation carries ÚMO's (a1) business, so this may in effect be the national body's timetable. No method or high-latitude rule is stated anywhere.",
+   "doubts": [
+    "Because the Islamic Foundations in Prague and Brno run ÚMO's agenda, 'city_specific' c1 may be the same body as a1; the owner should decide whether to merge (applies 'national').",
+    "No year-round Prague timetable or high-latitude rule found; Prague (50.1 N) has no end of 18-degree twilight around midsummer. The Prague mosque's Mawaqit screen (association 'Islamic Foundation in Prague') exposes no method in its page data.",
+    "Own reading of the Ramadan table (not evidence): Fajr ~67-68 min before sunrise and Isha ~68 min after Maghrib throughout, roughly consistent with a ~12-degree twilight angle in late February; unverified.",
+    "islam.cz lists a separate Turkish prayer room in Praha-Strašnice, which may follow the Diyanet timetable (not checked)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf",
+   "source_type": "primary",
+   "publisher": "Islámská nadace v Praze (islam.cz)",
+   "quote": "19.2.2026 Čt Thu 05:55 07:03 12:21 14:55 17:29 18:37",
+   "quote_language": "cs",
+   "quote_gloss_en": "19 Feb 2026, Thursday: Fajr 05:55, sunrise 07:03, Dhuhr 12:21, Asr 14:55, Maghrib 17:29, Isha 18:37.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://islam.cz/2026/02/16/oznameni-o-zacatku-ramadanu-1447-h-2026/",
+   "source_type": "primary",
+   "publisher": "Islámská nadace v Praze (islam.cz)",
+   "quote": "Islámská nadace v Praze dále oznamuje, že modlitby išá a taráwíh se budou v mešitě „Černý most“ konat vždy 30 minut po vyhlášení azánu modlitby išá, a to od první noci ramadánu.",
+   "quote_language": "cs",
+   "quote_gloss_en": "The Islamic Foundation in Prague further announces that Isha and Tarawih prayers will be held in the 'Černý most' mosque always 30 minutes after the Isha adhan, from the first night of Ramadan.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:29Z",
+  "authority_id": "c1",
+  "authority_name": "Islamic Foundation in Prague",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Publishes a Prague Ramadan timetable (Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha) and runs the Prague mosque's Mawaqit screen; method and high-latitude rule not stated."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "|lat| 50.1 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf",
+    "domain": "islam.cz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf",
+    "domain": "islam.cz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cs.wikipedia.org/wiki/%C3%9Ast%C5%99ed%C3%AD_muslimsk%C3%BDch_obc%C3%AD",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.cz/wp-content/uploads/2026/02/Ramadan-2026-Praha.pdf",
+    "domain": "islam.cz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.cz/2026/02/16/oznameni-o-zacatku-ramadanu-1447-h-2026/",
+    "domain": "islam.cz",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 50.1 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No timetable publisher found for Prague; ÚMO site is old and lists no prayer times.; authorities: Turkish (Süleymaniye) and other Prague mosques' practice not researched.)"
+  ]
+ }
+}

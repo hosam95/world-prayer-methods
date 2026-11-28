@@ -1,0 +1,146 @@
+{
+ "city_id": "SA/dammam",
+ "city": "Dammam",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:47Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SA/dammam",
+  "applies": "community_split",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.sistani.org/arabic/qa/0268/",
+    "source_type": "primary",
+    "publisher": "Office of Sayyid Ali al-Sistani",
+    "quote": "إذا أحرز غروب الشمس في وقتٍ سابق فلزوم التأخير حتى زوال الحمرة المشرقية مبنيٌّ على الاحتياط الوجوبي عند سماحة السيد (دام ظله)",
+    "quote_language": "ar",
+    "quote_gloss_en": "If sunset was established earlier, the requirement to delay (Maghrib) until the eastern redness disappears is based on obligatory precaution according to His Eminence.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [
+   {
+    "category": "high_latitude_ruling",
+    "country": null,
+    "source_url": "https://www.sistani.org/arabic/qa/0268/",
+    "quote": "نعم إذا فرض بقاء الحمرة وعدم زوالها فالاعتبار حينئذٍ يكون بغروب الشمس.",
+    "quote_language": "ar",
+    "why": "Sistani's office (answering a questioner in northern Sweden): where the eastern redness never disappears, Maghrib is reckoned from sunset; relevant to Shia Maghrib at high latitudes."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Official mosque times follow the Umm al-Qura calendar (a1). The Eastern Province has a Twelver Shia community; a leading marja's office ties Maghrib to the disappearance of the eastern redness (later than sunset), so Shia practice likely differs, but no local Shia timetable for this city was retrieved.",
+   "doubts": [
+    "The Qatif Astronomy Society publishes Hijri calendars with prayer times (qasweb.org/files/calendars/1447.pdf, per a search snippet) but the site timed out; its parameters and whether it covers this city are unknown.",
+    "The size of the Shia community in this city and which marja' local Shia follow were not sourced; the Sistani quote is general, not city-specific.",
+    "No numeric Shia parameters (Fajr angle, Maghrib angle or minutes) were quoted."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+   "source_type": "secondary",
+   "publisher": "Okaz (news, reporting a Ministry of Islamic Affairs circular, 20 Jan 2026)",
+   "quote": "أصدرت وزارة الشؤون الإسلامية والدعوة والإرشاد مجموعةً من التعليمات والتوجيهات الخاصة بتهيئة المساجد خلال شهر رمضان المبارك 1447هـ، والتأكيد على الأنظمة والتعليمات المنظمة لعمل منسوبي المساجد في جميع مناطق المملكة",
+   "quote_language": "ar",
+   "quote_gloss_en": "The Ministry of Islamic Affairs issued instructions for preparing mosques in Ramadan 1447 AH, affirming the rules for mosque staff in all regions of the Kingdom.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+   "source_type": "secondary",
+   "publisher": "Okaz (news, reporting a Ministry of Islamic Affairs circular, 20 Jan 2026)",
+   "quote": "كما شدد على الالتزام بمواعيد الأذان وفق تقويم أم القرى، ورفع أذان صلاة العشاء في الوقت المحدد",
+   "quote_language": "ar",
+   "quote_gloss_en": "It also stressed keeping the adhan times according to the Umm al-Qura calendar, and calling the Isha adhan at the set time.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a1",
+  "authority_name": "Umm Al-Qura Calendar (Official Saudi Calendar)",
+  "parameters": {
+   "fajr_angle": 18.5,
+   "isha_angle": null,
+   "isha_interval_min": 90,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Isha computed as 90 minutes after Maghrib on normal days; the PrayTimes table for the Makkah/Umm al-Qura row also shows '120 min during Ramadan' (secondary source, not quoted as a claim). PrayTimes historical note: Fajr angle was 19 degrees before Muharram 1430H (December 2008). Asr 'standard' rests on a single search-snippet source (prayertimeshub.com), not a fetched page. No source found for minute offsets (ihtiyat) or a high-latitude rule; Saudi cities all lie below ~28.4N so no published rule is expected. The official ummulqura.org.sa pages are client-side rendered and contain no methodology text, so no primary quote of the angles exists."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.sistani.org/arabic/qa/0268/",
+    "domain": "sistani.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+    "domain": "okaz.com.sa",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+    "domain": "okaz.com.sa",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split",
+   "Qwen: contested (The Qatif Astronomy Society publishes Hijri calendars with prayer times (qasweb.org/files/calendars/1447.pdf, per a search snippet) but the site timed out; its parameters and whether it covers this city are unknown.; The size of the Shia community in this city and which marja' local Shia follow were not sourced; the Sistani quote is general, not city-specific.; No numeric Shia parameters (Fajr ang)",
+   "Qwen: contested (a1: No primary (official) source could be cited for any parameter value.; a1: The Ramadan Isha 120-minute rule is only attested in the PrayTimes table row and an unverified search snippet, not in a quoted claim.; a1: Asr school (standard) is backed only by a single search snippet from prayertimeshub.com.; a1: ITL's method-info lists Fajr 18° for Umm al-Qura, which conflicts with the 18.5° found he)"
+  ]
+ }
+}

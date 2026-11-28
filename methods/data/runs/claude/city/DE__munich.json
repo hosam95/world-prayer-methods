@@ -1,0 +1,69 @@
+{
+ "city_id": "DE/munich",
+ "applies": "community_split",
+ "authority_id": null,
+ "new_authority": {
+  "id": "c1",
+  "name": "Islamic Centre Munich (Islamisches Zentrum München)",
+  "name_original": "Islamisches Zentrum München / المركز الإسلامي في ميونخ",
+  "type": "official_timetable_publisher",
+  "scope": "city_list",
+  "regions": [],
+  "cities": [
+   "DE/munich"
+  ],
+  "community": "Sunni (Arab-led mosque, founding member of the Zentralrat der Muslime)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Publishes monthly PDF timetables 'for the city of Munich and surroundings'; no method stated. Agent's own estimate from one row (26 Nov 2026), NOT stated by the source: Fajr ~18 deg, Isha ~16 deg, sunrise about 6 min early and Maghrib about 6 min after astronomical sunset, Dhuhr ~5 min after noon, Asr shadow factor ~1 (Shafi'i)."
+  },
+  "official_timetable_url": "https://www.islamisches-zentrum-muenchen.de/links-downloads/"
+ },
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://www.islamisches-zentrum-muenchen.de/wp-content/uploads/2026/01/11-November-2026.pdf",
+   "source_type": "primary",
+   "publisher": "Islamisches Zentrum München",
+   "quote": "Gebetszeiten für die Stadt München für den Monat November 2026",
+   "quote_language": "de",
+   "quote_gloss_en": "Prayer times for the city of Munich for the month of November 2026",
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://www.islamisches-zentrum-muenchen.de/wp-content/uploads/2026/01/11-November-2026.pdf",
+   "source_type": "primary",
+   "publisher": "Islamisches Zentrum München",
+   "quote": "Do 26 15 05:45 07:30 12:06 14:10 16:32 18:04",
+   "quote_language": "de",
+   "quote_gloss_en": "Thursday 26 (15 Jumada II): Fajr 05:45, sunrise 07:30, Dhuhr 12:06, Asr 14:10, Maghrib 16:32, Isha 18:04",
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Munich has a city timetable from the Islamisches Zentrum München (also mirrored on its Mawaqit page), alongside the Turkish community bodies (DITIB a1, IGMG a2, VIKZ a3) that publish their own calendars; no single city authority.",
+  "doubts": [
+   "IZM does not state its calculation method; the angles in notes are the agent's estimate from one day and need checking against more rows.",
+   "Did not check whether DITIB/IGMG/VIKZ Munich mosques use different times from IZM."
+  ],
+  "contested": true
+ }
+}

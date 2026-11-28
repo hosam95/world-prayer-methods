@@ -1,0 +1,37 @@
+{
+ "city_id": "IN/chennai",
+ "applies": "community_split",
+ "authority_id": null,
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "sectarian_split"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.dawateislami.net/prayer-times/world/india/chennai-prayer-times",
+   "source_type": "primary",
+   "publisher": "Dawat-e-Islami",
+   "quote": "Prayer Times in Chennai GMT: 5.5 Height: 0.0 feet",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No Chennai-specific authority (Government Chief Kazi of Tamil Nadu, Jamathul Ulama Sabai, Wallajah Big Mosque) was found publishing a timetable or method; Dawat-e-Islami (a2) publishes a Chennai page, so Chennai follows the Indian community split.",
+  "doubts": [
+   "The Dawat-e-Islami Chennai page served real content on the first plain-HTTP fetch but later returned only the generic IP-located page, so the quote may fail automated verification.",
+   "Tamil Muslims are widely reported to include a large Shafi'i community alongside Urdu-speaking Hanafis, which would change Asr; no quotable Chennai source on this was found.",
+   "Thousand Lights Mosque (Shia) exists in Chennai; no Shia timetable for Chennai was found.",
+   "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source."
+  ],
+  "contested": false
+ }
+}

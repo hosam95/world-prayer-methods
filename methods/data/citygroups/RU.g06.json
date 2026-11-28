@@ -1,0 +1,220 @@
+{
+ "group_id": "RU.g06",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "city_ids": [
+  "RU/makhachkala",
+  "RU/izhevsk",
+  "RU/samara",
+  "RU/saratov",
+  "RU/volgograd"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "RU/makhachkala",
+    "applies": "regional",
+    "authority_id": "a4",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "regional_authority",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a4",
+      "about": "timetable",
+      "source_url": "https://islamdag.ru/vremya-namaza/mahachkala",
+      "source_type": "primary",
+      "publisher": "Muftiate of the Republic of Dagestan (islamdag.ru)",
+      "quote": "Время намаза в Махачкале",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times in Makhachkala",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Dagestan's Muftiate (a4) publishes its own Makhachkala timetable on islamdag.ru.",
+     "doubts": [
+      "islamdag.ru states no method (angles, Asr school) on the page; Shafi'i majority suggests Shafi'i Asr but this is unsourced.",
+      "islamdag.ru could not be fetched with curl (certificate revocation check offline); quote taken via WebFetch."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "RU/izhevsk",
+    "applies": "community_split",
+    "authority_id": "a3",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+      "source_type": "primary",
+      "publisher": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+      "quote": "Екатеринбург 2026 Ижевск 2026 Йошкар-Ола 2026 Волгоград 2026",
+      "quote_language": "ru",
+      "quote_gloss_en": "Yekaterinburg 2026, Izhevsk 2026, Yoshkar-Ola 2026, Volgograd 2026 (TsDUM timetable city list)",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://cdum.ru/time-namaz/izhevsk/Izhevsk2015.php",
+      "source_type": "primary",
+      "publisher": "TsDUM",
+      "quote": "21 Вс. 1:39 3:32 12:31 18:22 21:26 23:09",
+      "quote_language": "ru",
+      "quote_gloss_en": "21 June (Sun): Fajr 1:39, sunrise 3:32, Dhuhr 12:31, Asr 18:22, Maghrib 21:26, Isha 23:09",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "TsDUM (a3) publishes a 2026 Izhevsk timetable with finite Fajr/Isha in June; the Udmurt muftiate (DUM RF side) timetable was not found.",
+     "doubts": [
+      "TsDUM timetable pages give times only; no angles, Asr school or high-latitude rule are stated.",
+      "At 56.9 N twilight does not end in June, yet TsDUM shows Isha 23:09 and Fajr 1:39 on 21 June; the rule behind these is unknown.",
+      "No timetable from the Udmurt Republic muftiate (affiliated with DUM RF) found; DUM RF (a1) parameters unknown."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "RU/samara",
+    "applies": "community_split",
+    "authority_id": "a3",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+      "source_type": "primary",
+      "publisher": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+      "quote": "Ростов-на-Дону 2026 Салехард 2026 Самара 2026 Ульяновск 2026",
+      "quote_language": "ru",
+      "quote_gloss_en": "Rostov-on-Don 2026, Salekhard 2026, Samara 2026, Ulyanovsk 2026 (TsDUM timetable city list)",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://cdum.ru/time-namaz/samara/Samara2015.php",
+      "source_type": "primary",
+      "publisher": "TsDUM",
+      "quote": "21 Вс. 2:01 4:10 12:43 18:25 21:13 23:09",
+      "quote_language": "ru",
+      "quote_gloss_en": "21 June (Sun): Fajr 2:01, sunrise 4:10, Dhuhr 12:43, Asr 18:25, Maghrib 21:13, Isha 23:09",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "TsDUM (a3) publishes a 2026 Samara timetable; no Samara regional muftiate timetable was found.",
+     "doubts": [
+      "TsDUM timetable pages give times only; no angles, Asr school or high-latitude rule are stated.",
+      "21 June: Isha 116 min after Maghrib and Fajr 129 min before sunrise, although the sun stays above about -13.4 deg; rule unknown.",
+      "DUM RF (a1) and the Samara regional DUM publish no timetable that was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "RU/saratov",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No regional timetable for Saratov found; Saratov is not in TsDUM's city list, so DUM RF (a1) applies by default.",
+     "doubts": [
+      "DUM RF (a1) parameters and high-latitude rule are unknown.",
+      "No timetable from the Saratov regional DUM found in searches; only calculator sites.",
+      "At 51.5 N an 18/16-degree twilight does not end around the June solstice."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "RU/volgograd",
+    "applies": "community_split",
+    "authority_id": "a3",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude",
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+      "source_type": "primary",
+      "publisher": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+      "quote": "Екатеринбург 2026 Ижевск 2026 Йошкар-Ола 2026 Волгоград 2026",
+      "quote_language": "ru",
+      "quote_gloss_en": "Yekaterinburg 2026, Izhevsk 2026, Yoshkar-Ola 2026, Volgograd 2026 (TsDUM timetable city list)",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://cdum.ru/time-namaz/%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4/Volgograd.php",
+      "source_type": "primary",
+      "publisher": "TsDUM",
+      "quote": "21 Вс. 1:33* 3:57 12:06 17:37 20:10 23:16",
+      "quote_language": "ru",
+      "quote_gloss_en": "21 June (Sun): Fajr 1:33 (asterisked), sunrise 3:57, Dhuhr 12:06, Asr 17:37, Maghrib 20:10, Isha 23:16",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "TsDUM (a3) publishes a 2026 Volgograd timetable; Fajr around mid-June is asterisked without explanation.",
+     "doubts": [
+      "TsDUM timetable pages give times only; no angles, Asr school or high-latitude rule are stated.",
+      "The asterisk on mid-June Fajr times (e.g. 1:33*) is not explained on the page; likely marks a summer estimate, unconfirmed.",
+      "No Volgograd regional DUM timetable found; DUM RF (a1) parameters unknown."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

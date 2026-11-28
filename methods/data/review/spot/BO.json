@@ -1,0 +1,50 @@
+{
+ "iso2": "BO",
+ "reviewed_by": "claude-subagent",
+ "batch": "s07",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Bolivian Islamic Center (Santa Cruz) is a real community body, but the only evidence is a Wikipedia sentence about two mosques' ties to it. It is not shown to publish prayer times; scope is community yet applied to every city."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 2,
+   "note": "Both claims are the same Wikipedia quote (filed as authority_scope and usage). It says the Yebel An Nur Mosque has close ties to the Center and the As-Salam Mosque serves Sunni and Shia; it neither establishes the Center as a timetable authority nor any method."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no parameters, no national authority."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 4,
+   "note": "All 4 read. Answers are copy-paste 'national, a1' with the same Wikipedia quote, including Sucre, Cochabamba and La Paz, though a1 is a Santa Cruz community body. La Paz is flagged only in doubts for the Sunni/Shia mosque."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "BO/cochabamba, la-paz, sucre",
+   "description": "Santa Cruz community org applied as 'national' to other cities with no evidence it covers them."
+  },
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "BO claims (Wikipedia Islam_in_Bolivia)",
+   "description": "Quote about mosque funding and ties does not support the Center as a prayer-time authority."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "BO/la-paz",
+   "description": "As-Salam mosque is Sunni and Shia but no sectarian_split edge case was recorded."
+  }
+ ],
+ "owner_points": [
+  "Bolivia has no evidenced prayer-time source; choose a fallback for all 4 cities. Source: countries/BO.json qwen_judgment (no timetable found).",
+  "La Paz: is a Sunni/Shia split relevant (As-Salam mosque)?"
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "city_id": "IN/kochi",
+ "city": "Kochi",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IN/kochi",
+  "applies": "regional",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Samastha Kerala Jamiyyathul Ulama",
+   "name_original": null,
+   "type": "religious_council",
+   "scope": "region",
+   "regions": [
+    "Kerala"
+   ],
+   "cities": [],
+   "community": "Sunni Shafi'i (Kerala)",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Samastha states Kerala Muslims follow the Shafi'i school (unlike the Hanafi a1/a2), which would put Asr at shadow length 1x (standard), but no Samastha source states Asr or any timetable parameter; left null for the owner. No published Samastha/Kerala timetable or Fajr/Isha angles found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://samastha.info/about",
+    "source_type": "primary",
+    "publisher": "Samastha Kerala Jamiyyathul Ulama",
+    "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Most of the Muslims in Kerala follow Sunni Islam of Shāfiʿī School of thought.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Kochi is in Kerala, whose Muslims follow the Shafi'i school per Samastha's own site, so the Hanafi national-level bodies a1/a2 likely do not reflect local Asr practice; no Kerala timetable with parameters was found.",
+   "doubts": [
+    "No Samastha, Kerala Qazi or Kerala Waqf Board timetable or Fajr/Isha angles found in Malayalam or English searches; timetables online are aggregators (IslamicFinder, al-habib.info using Karachi 18/18).",
+    "Samastha split into two bodies (EK and AP factions) and the Mujahid (KNM, Salafi) and Jamaat-e-Islami communities are sizeable; whether their timetables differ was not checked.",
+    "Asr school is inferred from the Shafi'i madhhab, not stated by a source; owner to decide."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:34Z",
+  "authority_id": "c1",
+  "authority_name": "Samastha Kerala Jamiyyathul Ulama",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Samastha states Kerala Muslims follow the Shafi'i school (unlike the Hanafi a1/a2), which would put Asr at shadow length 1x (standard), but no Samastha source states Asr or any timetable parameter; left null for the owner. No published Samastha/Kerala timetable or Fajr/Isha angles found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://samastha.info/about",
+    "domain": "samastha.info",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (authorities: Darul Uloom Deoband's own site (darulifta-deoband.com) returned 403 to plain HTTP; its role is shown only by a secondary quote, and no Deoband timetable was found.; authorities: Other major bodies likely publish regional timetables (e.g. Imarat-e-Shariah in Bihar/Odisha/Jharkhand, Jamia Nizamia in Hyderabad, Samastha / Kerala bodies for Shafi'i Kerala, Barelvi centres in Bareilly, Shi)"
+  ]
+ }
+}

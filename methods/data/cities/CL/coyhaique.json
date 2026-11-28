@@ -1,0 +1,136 @@
+{
+ "city_id": "CL/coyhaique",
+ "city": "Coyhaique",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CL/coyhaique",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable",
+   "timezone_differs"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://centroislamicodechile.cl/",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile",
+    "quote": "Los Horarios de Oraciones para 18 ciudades de Chile se publican antes del término del mes anterior, con las actualizaciones de cambios de hora.",
+    "quote_language": "es",
+    "quote_gloss_en": "The prayer timetables for 18 Chilean cities are published before the end of the previous month, with time-change updates.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-17.pdf",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+    "quote": "NOVIEMBRE 2026 - 1448 COYHAIQUE - PUERTO AYSÉN",
+    "quote_language": "es",
+    "quote_gloss_en": "November 2026 (1448 AH) timetable for Coyhaique - Puerto Aysén",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-17.pdf",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de Chile (Radio Islam Chile)",
+    "quote": "lunes 30 de noviembre 3:36 6:01 13:43 17:51 21:25 23:39",
+    "quote_language": "es",
+    "quote_gloss_en": "Monday 30 November: Fajr 3:36, sunrise 6:01, Dhuhr 13:43, Asr 17:51, Maghrib 21:25, Isha 23:39",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The Centre publishes a monthly Coyhaique - Puerto Aysén timetable; the only local difference is the clock (Aysén keeps UTC-3 all year), which changes clock times, not the method.",
+   "doubts": [
+    "The Centre's monthly PDFs give clock times only and state no method: Fajr/Isha angles, Asr school, Maghrib delay and any offsets are unknown from text.",
+    "America/Coyhaique keeps UTC-3 all year while Santiago switches between UTC-4 and UTC-3; Dhuhr in the November PDF (13:38-13:43) fits UTC-3 for 72.06 W. Whether the Centre follows Aysén's own clock in Chilean winter (when Santiago is UTC-4) must be checked in a winter-month PDF.",
+    "Derived (my calculation, not evidence): 30 Nov Fajr 3:36 and Isha 23:39 (UTC-3) put the Sun about 17.5 deg below the horizon."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Center of Chile (As-Salam Mosque)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Researcher's rough check (own solar calculation against the published table, NOT evidence): October 2026 PDFs: Santiago Fajr about -17.0°, Isha about -18.2°; Punta Arenas Fajr about -17.5°, Isha about -17.7°; Maghrib about 4-7 min after sunset; Asr shadow factor about 1.07. Per-city PDFs exist for all five listed cities (Santiago, Valparaíso via Viña del Mar, Concepción, Coyhaique, Punta Arenas) and could be used for a timetable check."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://centroislamicodechile.cl/",
+    "domain": "centroislamicodechile.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-17.pdf",
+    "domain": "radioislam.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://radioislam.cl/wp-content/uploads/2026/10/Noviembre-2026-17.pdf",
+    "domain": "radioislam.cl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: No state authority; it is a community body.; authorities: The timetable page URL (horarios-octubre) appears to change monthly.; a1: All parameters unknown from text sources.; a1: The high-latitude rule for Punta Arenas (53°S) in December is unknown; the October table still shows a regular Isha.; a1: Timetable PDFs need PDF text extraction (pypdf is not installed for methods.py fetch).)"
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "city_id": "MX/veracruz",
+ "city": "Veracruz",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MX/veracruz",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Mexico has no national prayer-time authority, and a short search found no mosque, Islamic centre or body in Veracruz that publishes a timetable or names its calculation method.",
+   "doubts": [
+    "Search results were only aggregator pages (pray.zone, gtaf.org, ilmkidunya, IslamicFinder, athkarapp) using their own defaults (e.g. gtaf.org states Muslim World League); these are secondary and not the community's choice.",
+    "No mosque or Muslim community body in Veracruz port was found in the search results.",
+    "AlAdhan's ISNA default for Mexico is not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ]
+ }
+}

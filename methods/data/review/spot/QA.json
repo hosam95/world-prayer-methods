@@ -1,0 +1,44 @@
+{
+  "iso2": "QA",
+  "reviewed_by": "claude-subagent",
+  "batch": "s14",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Dar al-Taqwim al-Qatari (a2) is a real national publisher; its page and PDF cite a 2008 Cabinet decision making it the sole state calendar. The Ministry of Awqaf (a1) is real but its prayer-time role rests only on a secondary wikiqatar page; the Dar calls itself a private institution."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 6,
+      "note": "Checked claims 0,3,4,5,8,9 in context: scope and Doha-reference quotes (qatarch.com page and Rabia II 1448 PDF) say what is claimed. Fajr 18 (AlAdhan JSON) and 19.5 (ITL doc) are both correctly secondary and both include Isha 90 min."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 comes from two secondary sources disagreeing on Fajr (18 vs 19.5) plus no primary Fajr/Isha value. That fits the README rule (verified claims disagree), but the disagreement is between copied global tables, not between authorities; T3 would also be defensible. Owner decides."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 6,
+      "note": "Al Khor, Doha, Wakrah correctly use the Doha reference (PDF note). Al Dhakira, Ras Laffan and Al-Shahaniya are outside the stated range and are flagged with the printed per-location offsets (Al Shamal Doha +0..2). Al-Shahaniya and Ras Laffan have applies=regional while a2 is a national authority (inconsistent label, harmless)."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "QA",
+      "description": "T4 rests on a secondary-vs-secondary Fajr disagreement (AlAdhan 18 vs ITL 19.5); neither is evidence of Qatari practice."
+    },
+    {
+      "severity": "low",
+      "kind": "wrong_authority",
+      "record": "QA/a1",
+      "description": "Ministry of Awqaf authority supported only by wikiqatar.com (secondary); no primary quote that it publishes prayer times."
+    }
+  ],
+  "owner_points": [
+    "Fajr for Qatar: 18 or 19.5? The only primary data is the Calendar House Doha table (Isha = Maghrib+90); a fit of the printed times would settle it (no data/timetables record for QA).",
+    "Which Doha-reference offsets should Ras Laffan, Al Dhakira and Al-Shahaniya use (Al Shamal / Dukhan printed offsets of +0..4 min)?"
+  ]
+}

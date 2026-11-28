@@ -1,0 +1,43 @@
+{
+  "iso2": "PW",
+  "reviewed_by": "claude-subagent",
+  "batch": "s17",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Bangladesh Islam Association (Palau) is a community body documented only by Wikipedia; scope 'community' and T4 are right. The Sunni label is an assumption (Qwen says so)."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 3,
+      "note": "All claims are Wikipedia/news. 'Palau has only two mosques' is filed as usage for the association but does not mention it."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4, no parameters, no national authority."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 2,
+      "note": "Koror is 'applies: unknown, no authority' while its own reasoning says a1 is the likely reference; Ngerulmud is 'applies: unknown' yet authority_id a1. Inconsistent between the two cities."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "PW",
+      "description": "'Palau has only two mosques' does not support the association as a usage source."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "PW/koror, PW/ngerulmud",
+      "description": "Inconsistent authority assignment between the two cities."
+    }
+  ],
+  "owner_points": [
+    "Is a Bangladeshi migrant community association acceptable as a reference, or should Palau stay on a fallback?"
+  ]
+}

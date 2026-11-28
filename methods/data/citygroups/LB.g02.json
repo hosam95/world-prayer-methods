@@ -1,0 +1,86 @@
+{
+ "group_id": "LB.g02",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T08:56:45Z"
+ },
+ "city_ids": [
+  "LB/tyre"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "LB/tyre",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": {
+     "id": "c1",
+     "name": "Office of Sayyid Muhammad Husayn Fadlallah (Bayynat) prayer-time service",
+     "name_original": "مواقيت الصلاة - بينات، العلامة المرجع السيد محمد حسين فضل الله",
+     "type": "community_org",
+     "scope": "community",
+     "regions": [],
+     "cities": [],
+     "community": "Shia",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "JavaScript prayer-time tool for any city; no angles or Maghrib definition in page text. One of several Shia references in Lebanon (others: Supreme Islamic Shia Council, offices of Khamenei and Sistani), not checked."
+     },
+     "official_timetable_url": "https://www.bayynat.org.lb/prayer-time"
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+      "source_type": "secondary",
+      "publisher": "islamicprayerstimes.com",
+      "quote": "Lebanon's Dar al-Fatwa, the country's highest Sunni religious authority, publishes prayer times for the Sunni community, while Shia mosques may use slightly different calculation parameters.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "c1",
+      "about": "authority_scope",
+      "source_url": "https://www.bayynat.org.lb/prayer-time",
+      "source_type": "primary",
+      "publisher": "Bayynat, office of Sayyid Muhammad Husayn Fadlallah",
+      "quote": "تحتسب أوائل الشهور الهجرية تلقائي وفقا للمدينة التي تختارها",
+      "quote_language": "ar",
+      "quote_gloss_en": "The beginnings of the Hijri months are calculated automatically according to the city you choose.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Tyre has a Shia-majority population with Sunni and Christian communities; Sunnis follow Dar al-Fatwa (a1), Shia follow marja' offices that publish their own prayer times.",
+     "doubts": [
+      "Dar al-Fatwa's site (darfatwa.gov.lb) did not resolve; no Sunni method or timetable text found.",
+      "Shia parameters (e.g. Maghrib at disappearance of eastern redness, Fajr angle) not found in any quoted text."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

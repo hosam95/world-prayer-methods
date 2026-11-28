@@ -1,0 +1,43 @@
+{
+  "iso2": "BG",
+  "reviewed_by": "claude-subagent",
+  "batch": "s17",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Chief Mufti's Office is the national body; the timetable page is on grandmufti.bg."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 2,
+      "note": "Both claims are the heading 'Vremenata za molitva'; no sentence states authority scope or that the table is official."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 no parameters; follows."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Sofia only; the Qwen back-calculation is said to use 'Sofia October 2026', but BG.a1.json says city and month are not printed, so the Sofia basis is an assumption."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "BG",
+      "description": "Country notes' back-calculation (Fajr ~18.4, Isha ~17.3) is attributed to a Sofia October 2026 table; the timetable record says the page prints day numbers only, no month or city."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "BG",
+      "description": "Primary claim is a page heading only."
+    }
+  ],
+  "owner_points": [
+    "Which city does the grandmufti.bg table show by default (cannot be told from the cache)? Re-fetch with the city selector."
+  ]
+}

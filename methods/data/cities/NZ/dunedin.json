@@ -1,0 +1,93 @@
+{
+ "city_id": "NZ/dunedin",
+ "city": "Dunedin",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "NZ/dunedin",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://fianz.com/prayer-times/",
+    "source_type": "primary",
+    "publisher": "Federation of Islamic Associations of New Zealand",
+    "quote": "Auckland, New Zealand Blenheim, New Zealand Christchurch, New Zealand Dunedin, New Zealand",
+    "quote_language": "en",
+    "quote_gloss_en": "City list of FIANZ's monthly prayer-time table.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "FIANZ (a1) lists Dunedin in its city prayer-time table; the local Otago Muslim Association (Masjid Al Huda) page gives only a fixed Friday prayer time and no own daily timetable or method, so nothing city-specific was found.",
+   "doubts": [
+    "FIANZ states no parameters; its city table loads via admin-ajax, so Dunedin values were not read from server-rendered text.",
+    "Earlier back-calculation (NOT evidence) suggested FIANZ's Dunedin summer Fajr/Isha are shallower (~16/15 deg) than Auckland's (~18 deg), i.e. an unstated summer adjustment at 45.9 S (18 deg twilight still ends there at the December solstice, so this is not a forced high-latitude case).",
+    "Otago Muslim Association page (otagomuslim.co.nz/?p=24) only says Friday prayer is 1:15 to 2:00pm all year regardless of daylight saving; no daily times found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": "a1",
+  "authority_name": "Federation of Islamic Associations of New Zealand (FIANZ)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No FIANZ method statement found. A secondary app says FIANZ uses MWL. FIANZ's site has two widgets: a city table (plugin 'city-prayer-times', data via admin-ajax) and a geolocation widget whose script calls the AlAdhan API with method=3 (MWL). Unsourced back-calculation of the city table (Auckland 13 Oct 2026: Fajr 05:11, Isha 21:05) gives about Fajr 18 deg and Isha 18 deg (not MWL's 17), standard Asr, Maghrib at sunset; Dunedin 21 Dec 2026 (Fajr 03:30, Isha 23:30) gives only about 16/15 deg, so some high-latitude adjustment seems applied in summer. NOT evidence."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://fianz.com/prayer-times/",
+    "domain": "fianz.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: other",
+   "Qwen: contested (authorities: The FIANZ timetable is loaded by JavaScript; the static page shows only the city list.; authorities: Individual mosques or other groups may publish their own times; none were checked.)"
+  ]
+ }
+}

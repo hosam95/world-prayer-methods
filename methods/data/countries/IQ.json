@@ -1,0 +1,663 @@
+{
+ "iso2": "IQ",
+ "country": "Iraq",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 324,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "IQ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Office of the Supreme Religious Authority (Marja'iyya) in Najaf al-Ashraf, publishing prayer times via the Astronomical Research Center (A.R.C.)",
+      "name_original": "مكتب المرجعية الدينية في النجف الأشرف / مركز البحوث والدراسات الفلكية",
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Shia",
+      "official_timetable_url": "https://english.nojumi.org/prayertimes"
+     },
+     {
+      "id": "a2",
+      "name": "Iraqi Dar al-Ifta (Office of the Mufti of the Republic of Iraq)",
+      "name_original": "دار الافتاء العراقية",
+      "type": "fatwa_body",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "I.M.A.M. Foundation (imam-us.org)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "I.M.A.M. Foundation (imam-us.org)",
+      "quote": "نلفت عناية المؤمنين الكرام إلى أن مؤسسة إمام تعتمد أوقات الصلاة التي يتبناها مكتب المرجعية الدينية في النجف الأشرف، والتي تتوفر عبر موقع مركز البحوث والدراسات الفلكية (https://arabic.nojumi.org/) التابع لها.",
+      "quote_language": "ar",
+      "quote_gloss_en": "We draw the attention of honorable believers that I.M.A.M. Foundation adopts the prayer times upheld by the Office of the Religious Authority in Najaf al-Ashraf, available via the site of the Astronomical Research and Studies Center affiliated with it.",
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://www.h-iftaa.com/",
+      "source_type": "primary",
+      "publisher": "Iraqi Dar al-Ifta (h-iftaa.com)",
+      "quote": "دار الافتاء العراقية – الموقع الرسمي",
+      "quote_language": "ar",
+      "quote_gloss_en": "Iraqi Dar al-Ifta – Official Website",
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://www.h-iftaa.com/",
+      "source_type": "primary",
+      "publisher": "Iraqi Dar al-Ifta (h-iftaa.com)",
+      "quote": "تعلن دار الإفتاء العراقية، أنه لم تثبت رؤية هلال شهر شعبان لعام 1447",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Iraqi Dar al-Ifta announces that the sighting of the Shawwal moon for 1447 has not been confirmed (official moon-sighting announcement).",
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "IQ",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "quote": "The standard utilized by the Office in Najaf al-Ashraf determines the onset of dawn based on the widely accepted astronomical calculation of an 18-degree angle.",
+      "quote_language": "en",
+      "why": "Suggests the Shia Najaf authority uses Fajr 18 (not 16), which conflicts with AlAdhan's default Shia Qum 16 assignment for Iraqi cities; relevant to the later parameters job."
+     },
+     {
+      "category": "other",
+      "country": "IQ",
+      "source_url": "https://imam-us.org/prair-time-apps",
+      "quote": "those who wish to practice religious precaution (ihtiyat) may choose to delay their Fajr prayer by approximately 15 minutes. This adjustment corresponds to a 16-degree angle",
+      "quote_language": "en",
+      "why": "Explains the 16-degree ihtiyat option tied to the 15-minute precaution, a parameter detail for the later job."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Shia authority (Najaf Marja'iyya via A.R.C. at nojumi.org) is well documented as a prayer-times publisher for Iraq, but only via secondary quotes; the state Dar al-Ifta's official site confirms its role as the Mufti's body (fatwas, moon sightings) but no prayer-timetable page was found there. No single national timetable publisher (e.g., awqaf ministry) was identified.",
+     "doubts": [
+      "nojumi.org prayer-times pages are JavaScript-rendered, so no verbatim quote could be taken from the primary Shia source itself.",
+      "It is unverified whether Dar al-Ifta al-Iraqiyya (h-iftaa.com) actually publishes a prayer timetable; no such page was found on its site.",
+      "It is unclear whether Iraq's government waqf bodies (e.g., Iraqi Sunni Waqf Directorate) publish official prayer times; only a Facebook page was found.",
+      "No evidence was found distinguishing any of the 16 listed cities or Iraqi Kurdistan (Erbil, Duhok, Sulaymaniyah, Zakho) from the rest of the country."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 373,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": {
+       "fajr": 15,
+       "sunrise": 0,
+       "dhuhr": 0,
+       "asr": 0,
+       "maghrib": 0,
+       "isha": 0
+      },
+      "notes": "The 15-minute Fajr value is an optional religious precaution (ihtiyat) that makes the time LATER (+15), described by the US office of the same Marja'iyya as 'approximately 15 minutes', equivalent to a 16-degree angle. Isha angle/interval, Maghrib rule, Asr school, and high-latitude rule could not be verified within budget: nojumi.org (the authority's own site, English and Arabic) is JavaScript-rendered and only page titles could be retrieved; no static methodology page or PDF calendar was found. The Arabic timetable UI lists غروب (sunset) and المغرب (Maghrib) as separate rows, suggesting Maghrib is computed after sunset, but no value was stated."
+     },
+     "official_timetable_url": "https://english.nojumi.org/prayertimes",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://imam-us.org/prayer-time-apps",
+       "source_type": "secondary",
+       "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+       "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-07-18"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://imam-us.org/prayer-time-apps",
+       "source_type": "secondary",
+       "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+       "quote": "The standard utilized by the Office in Najaf al-Ashraf determines the onset of dawn based on the widely accepted astronomical calculation of an 18-degree angle. Because establishing the exact entry of prayer time remains the personal responsibility of each individual believer (mukallaf), those who wish to practice religious precaution (ihtiyat) may choose to delay their Fajr prayer by approximately 15 minutes. This adjustment corresponds to a 16-degree angle, which is the calculation method adopted by certain other Islamic astronomical centers.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "offsets_min": {
+         "fajr": 15
+        }
+       },
+       "retrieved_at": "2026-07-18"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://imam-us.org/prayer-time-apps",
+       "source_type": "secondary",
+       "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+       "quote": "فمكتب النجف الأشرف يعتمد على ما هو المشهور في تحديد وقت الفجر وهو زاوية انخفاض قرص الشمس تحت ۱٨ درجة. ولكون أن تحديد وقت دخول الصلاة والاطمئنان إليه هو من شأن المكلّف، فبإمكان الراغبين في الاحتياط تأخير صلاة الفجر لنحو ۱٥ دقيقة ليحصل الاطمئنان، وهذا ما يعادل زاوية ۱٦ المعيار الذي يعتمده عدد من مراكز الفلك الأخرى.",
+       "quote_language": "ar",
+       "quote_gloss_en": "The Office in Najaf al-Ashraf relies on the widely known criterion for Fajr: the sun's disk descending below 18 degrees. Since verifying the entry of prayer time is each believer's own responsibility, those wishing to observe precaution (ihtiyat) may delay Fajr by about 15 minutes for certainty, which corresponds to a 16-degree angle — the criterion adopted by a number of other astronomical centers.",
+       "supports": {
+        "fajr_angle": 18,
+        "offsets_min": {
+         "fajr": 15
+        }
+       },
+       "retrieved_at": "2026-07-18"
+      }
+     ],
+     "findings": [
+      {
+       "category": "high_latitude_ruling",
+       "country": "US",
+       "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+       "quote": "Short answer: The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+       "quote_language": "en",
+       "why": "A fiqh council's high-latitude angle ruling (US/Canada), useful for the wider goal of per-region prayer-time methods."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Fajr = 18° and a +15-minute ihtiyat are stated by the Marja'iyya's own US office, but no primary nojumi.org methodology page could be retrieved (JS-rendered), and Isha, Maghrib, Asr and high-latitude values are entirely unverified.",
+      "doubts": [
+       "Isha angle or interval not found in any retrievable source",
+       "Maghrib rule (sunset vs. minutes after sunset) not stated",
+       "Asr school (standard vs. hanafi) not stated",
+       "High-latitude rule not stated; the US office only notes long Fajr-to-sunrise periods in northern summer",
+       "The 15-minute Fajr offset is an optional precaution, not confirmed as applied in the official timetables"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 395,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No calculation-methodology or timetable page found on the official site (h-iftaa.com), which hosts only fatwas and news. Per Wikipedia, the Dar al-Ifta was abolished in 1976 and its religious role passed to the Iraqi Ministry of Endowments and Religious Affairs (وزارة الأوقاف والشؤون الدينية), which likely publishes the official Iraqi prayer calendar — should be checked in a separate record. The ITL hint (Fajr 20 / Isha 18 for Iraq) is unsourced secondary information and was not used."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://ar.wikipedia.org/wiki/دار_الإفتاء_العراقية",
+       "source_type": "secondary",
+       "publisher": "Wikipedia (ar)",
+       "quote": "موقع الويب\nالموقع الرسمي (https://www.h-iftaa.com/)",
+       "quote_language": "ar",
+       "quote_gloss_en": "Infobox: Website — the official website (https://www.h-iftaa.com/)",
+       "supports": {},
+       "retrieved_at": "2026-09-24"
+      },
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://ar.wikipedia.org/wiki/دار_الإفتاء_العراقية",
+       "source_type": "secondary",
+       "publisher": "Wikipedia (ar)",
+       "quote": "وفي سنة 1976م أُلغيت دار الإفتاء، وأصبحت المرجعية الدينية هي لوزارة الأوقاف والشؤون الدينية، غيرَ أن منصب المفتي بقي، وكان حينئذٍ الشيخ عبد الكريم المدرّس هو المفتي.",
+       "quote_language": "ar",
+       "quote_gloss_en": "In 1976 the Dar al-Ifta was abolished and the religious reference became the Ministry of Endowments and Religious Affairs, although the Mufti post remained, at that time held by Sheikh Abd al-Karim al-Mudarris.",
+       "supports": {},
+       "retrieved_at": "2026-09-24"
+      }
+     ],
+     "findings": [
+      {
+       "category": "other",
+       "country": "IQ",
+       "source_url": "https://ar.wikipedia.org/wiki/دار_الإفتاء_العراقية",
+       "quote": "وفي سنة 1976م أُلغيت دار الإفتا، وأصبحت المرجعية الدينية هي لوزارة الأوقاف والشؤون الدينية، غيرَ أن منصب المفتي بقي، وكان حينئذٍ الشيخ عبد الكريم المدرّس هو المفتي.",
+       "quote_language": "ar",
+       "why": "Official Iraqi prayer-time publication likely belongs to the Ministry of Endowments and Religious Affairs rather than the Mufti's office, so the Ministry's calendar is the better primary source for Iraqi Sunni prayer times."
+      },
+      {
+       "category": "data_error",
+       "country": "IQ",
+       "source_url": "https://prayertimesglobal.com/ar/prayer-times/baghdad/",
+       "quote": "مواقيت الصلاة في بغداد اليوم من الفجر إلى العشاء لعاصمة العراق على دجلة، بحساب رابطة العالم الإسلامي (فجر 18 درجة، عشاء 17 درجة) وتوقيت Asia/Baghdad دون تغيير صيفي.",
+       "quote_language": "ar",
+       "why": "A third-party Baghdad timetable page claims to use the Muslim World League method (Fajr 18, Isha 17) for Iraq, which conflicts with the ITL hint (20/18) and with AlAdhan's default — illustrating that no consensus Iraqi method exists in third-party data."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The authority's own website (h-iftaa.com) was inspected and contains no prayer timetable or calculation methodology, and no other source found in budget states the Dar al-Ifta's angles or offsets. All parameter values are therefore unverified.",
+      "doubts": [
+       "No Fajr angle found from any source for this authority.",
+       "No Isha angle or fixed interval found.",
+       "No Asr shadow rule, high-latitude rule, or minute offsets found.",
+       "The h-iftaa.com site may not be fully crawled/indexed; a deeper crawl (sitemap, PDF calendars, Arabic Ramadan announcements) could still reveal a timetable.",
+       "The actual publisher of official Iraqi Sunni prayer calendars is likely the Ministry of Endowments, not this authority."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "IQ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Office of the Supreme Religious Authority (Marja'iyya) in Najaf al-Ashraf, publishing prayer times via the Astronomical Research Center (A.R.C.)",
+    "name_original": "مكتب المرجعية الدينية في النجف الأشرف / مركز البحوث والدراسات الفلكية",
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Shia",
+    "official_timetable_url": "https://english.nojumi.org/prayertimes",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 15,
+      "sunrise": 0,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+     },
+     "notes": "The 15-minute Fajr value is an optional religious precaution (ihtiyat) that makes the time LATER (+15), described by the US office of the same Marja'iyya as 'approximately 15 minutes', equivalent to a 16-degree angle. Isha angle/interval, Maghrib rule, Asr school, and high-latitude rule could not be verified within budget: nojumi.org (the authority's own site, English and Arabic) is JavaScript-rendered and only page titles could be retrieved; no static methodology page or PDF calendar was found. The Arabic timetable UI lists غروب (sunset) and المغرب (Maghrib) as separate rows, suggesting Maghrib is computed after sunset, but no value was stated."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Iraqi Dar al-Ifta (Office of the Mufti of the Republic of Iraq)",
+    "name_original": "دار الافتاء العراقية",
+    "type": "fatwa_body",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No calculation-methodology or timetable page found on the official site (h-iftaa.com), which hosts only fatwas and news. Per Wikipedia, the Dar al-Ifta was abolished in 1976 and its religious role passed to the Iraqi Ministry of Endowments and Religious Affairs (وزارة الأوقاف والشؤون الدينية), which likely publishes the official Iraqi prayer calendar — should be checked in a separate record. The ITL hint (Fajr 20 / Isha 18 for Iraq) is unsourced secondary information and was not used."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "source_type": "secondary",
+    "publisher": "I.M.A.M. Foundation (imam-us.org)",
+    "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "source_type": "secondary",
+    "publisher": "I.M.A.M. Foundation (imam-us.org)",
+    "quote": "نلفت عناية المؤمنين الكرام إلى أن مؤسسة إمام تعتمد أوقات الصلاة التي يتبناها مكتب المرجعية الدينية في النجف الأشرف، والتي تتوفر عبر موقع مركز البحوث والدراسات الفلكية (https://arabic.nojumi.org/) التابع لها.",
+    "quote_language": "ar",
+    "quote_gloss_en": "We draw the attention of honorable believers that I.M.A.M. Foundation adopts the prayer times upheld by the Office of the Religious Authority in Najaf al-Ashraf, available via the site of the Astronomical Research and Studies Center affiliated with it.",
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.h-iftaa.com/",
+    "source_type": "primary",
+    "publisher": "Iraqi Dar al-Ifta (h-iftaa.com)",
+    "quote": "دار الافتاء العراقية – الموقع الرسمي",
+    "quote_language": "ar",
+    "quote_gloss_en": "Iraqi Dar al-Ifta – Official Website",
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.h-iftaa.com/",
+    "source_type": "primary",
+    "publisher": "Iraqi Dar al-Ifta (h-iftaa.com)",
+    "quote": "تعلن دار الإفتاء العراقية، أنه لم تثبت رؤية هلال شهر شعبان لعام 1447",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Iraqi Dar al-Ifta announces that the sighting of the Shawwal moon for 1447 has not been confirmed (official moon-sighting announcement).",
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "source_type": "secondary",
+    "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+    "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "source_type": "secondary",
+    "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+    "quote": "The standard utilized by the Office in Najaf al-Ashraf determines the onset of dawn based on the widely accepted astronomical calculation of an 18-degree angle. Because establishing the exact entry of prayer time remains the personal responsibility of each individual believer (mukallaf), those who wish to practice religious precaution (ihtiyat) may choose to delay their Fajr prayer by approximately 15 minutes. This adjustment corresponds to a 16-degree angle, which is the calculation method adopted by certain other Islamic astronomical centers.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "offsets_min": {
+      "fajr": 15
+     }
+    },
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "source_type": "secondary",
+    "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+    "quote": "فمكتب النجف الأشرف يعتمد على ما هو المشهور في تحديد وقت الفجر وهو زاوية انخفاض قرص الشمس تحت ۱٨ درجة. ولكون أن تحديد وقت دخول الصلاة والاطمئنان إليه هو من شأن المكلّف، فبإمكان الراغبين في الاحتياط تأخير صلاة الفجر لنحو ۱٥ دقيقة ليحصل الاطمئنان، وهذا ما يعادل زاوية ۱٦ المعيار الذي يعتمده عدد من مراكز الفلك الأخرى.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Office in Najaf al-Ashraf relies on the widely known criterion for Fajr: the sun's disk descending below 18 degrees. Since verifying the entry of prayer time is each believer's own responsibility, those wishing to observe precaution (ihtiyat) may delay Fajr by about 15 minutes for certainty, which corresponds to a 16-degree angle — the criterion adopted by a number of other astronomical centers.",
+    "supports": {
+     "fajr_angle": 18,
+     "offsets_min": {
+      "fajr": 15
+     }
+    },
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://ar.wikipedia.org/wiki/دار_الإفتاء_العراقية",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (ar)",
+    "quote": "موقع الويب\nالموقع الرسمي (https://www.h-iftaa.com/)",
+    "quote_language": "ar",
+    "quote_gloss_en": "Infobox: Website — the official website (https://www.h-iftaa.com/)",
+    "supports": {},
+    "retrieved_at": "2026-09-24"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://ar.wikipedia.org/wiki/دار_الإفتاء_العراقية",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (ar)",
+    "quote": "وفي سنة 1976م أُلغيت دار الإفتاء، وأصبحت المرجعية الدينية هي لوزارة الأوقاف والشؤون الدينية، غيرَ أن منصب المفتي بقي، وكان حينئذٍ الشيخ عبد الكريم المدرّس هو المفتي.",
+    "quote_language": "ar",
+    "quote_gloss_en": "In 1976 the Dar al-Ifta was abolished and the religious reference became the Ministry of Endowments and Religious Affairs, although the Mufti post remained, at that time held by Sheikh Abd al-Karim al-Mudarris.",
+    "supports": {},
+    "retrieved_at": "2026-09-24"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "IQ",
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "quote": "The standard utilized by the Office in Najaf al-Ashraf determines the onset of dawn based on the widely accepted astronomical calculation of an 18-degree angle.",
+    "quote_language": "en",
+    "why": "Suggests the Shia Najaf authority uses Fajr 18 (not 16), which conflicts with AlAdhan's default Shia Qum 16 assignment for Iraqi cities; relevant to the later parameters job."
+   },
+   {
+    "category": "other",
+    "country": "IQ",
+    "source_url": "https://imam-us.org/prair-time-apps",
+    "quote": "those who wish to practice religious precaution (ihtiyat) may choose to delay their Fajr prayer by approximately 15 minutes. This adjustment corresponds to a 16-degree angle",
+    "quote_language": "en",
+    "why": "Explains the 16-degree ihtiyat option tied to the 15-minute precaution, a parameter detail for the later job."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Shia authority (Najaf Marja'iyya via A.R.C. at nojumi.org) is well documented as a prayer-times publisher for Iraq, but only via secondary quotes; the state Dar al-Ifta's official site confirms its role as the Mufti's body (fatwas, moon sightings) but no prayer-timetable page was found there. No single national timetable publisher (e.g., awqaf ministry) was identified. | a1: Fajr = 18° and a +15-minute ihtiyat are stated by the Marja'iyya's own US office, but no primary nojumi.org methodology page could be retrieved (JS-rendered), and Isha, Maghrib, Asr and high-latitude values are entirely unverified. | a2: The authority's own website (h-iftaa.com) was inspected and contains no prayer timetable or calculation methodology, and no other source found in budget states the Dar al-Ifta's angles or offsets. All parameter values are therefore unverified.",
+   "doubts": [
+    "nojumi.org prayer-times pages are JavaScript-rendered, so no verbatim quote could be taken from the primary Shia source itself.",
+    "It is unverified whether Dar al-Ifta al-Iraqiyya (h-iftaa.com) actually publishes a prayer timetable; no such page was found on its site.",
+    "It is unclear whether Iraq's government waqf bodies (e.g., Iraqi Sunni Waqf Directorate) publish official prayer times; only a Facebook page was found.",
+    "No evidence was found distinguishing any of the 16 listed cities or Iraqi Kurdistan (Erbil, Duhok, Sulaymaniyah, Zakho) from the rest of the country.",
+    "Isha angle or interval not found in any retrievable source",
+    "Maghrib rule (sunset vs. minutes after sunset) not stated",
+    "Asr school (standard vs. hanafi) not stated",
+    "High-latitude rule not stated; the US office only notes long Fajr-to-sunrise periods in northern summer",
+    "The 15-minute Fajr offset is an optional precaution, not confirmed as applied in the official timetables",
+    "No Fajr angle found from any source for this authority.",
+    "No Isha angle or fixed interval found.",
+    "No Asr shadow rule, high-latitude rule, or minute offsets found.",
+    "The h-iftaa.com site may not be fully crawled/indexed; a deeper crawl (sitemap, PDF calendars, Arabic Ramadan announcements) could still reveal a timetable.",
+    "The actual publisher of official Iraqi Sunni prayer calendars is likely the Ministry of Endowments, not this authority."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: nojumi.org prayer-times pages are JavaScript-rendered, so no verbatim quote could be taken from the primary Shia source itself.",
+    "authorities: It is unverified whether Dar al-Ifta al-Iraqiyya (h-iftaa.com) actually publishes a prayer timetable; no such page was found on its site.",
+    "authorities: It is unclear whether Iraq's government waqf bodies (e.g., Iraqi Sunni Waqf Directorate) publish official prayer times; only a Facebook page was found.",
+    "authorities: No evidence was found distinguishing any of the 16 listed cities or Iraqi Kurdistan (Erbil, Duhok, Sulaymaniyah, Zakho) from the rest of the country."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a2)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle']",
+     "only one domain states ['fajr_angle']"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "rejected": 5,
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "domain": "imam-us.org",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "domain": "imam-us.org",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.h-iftaa.com/",
+    "domain": "h-iftaa.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.h-iftaa.com/",
+    "domain": "h-iftaa.com",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "domain": "imam-us.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "domain": "imam-us.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "domain": "imam-us.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://ar.wikipedia.org/wiki/دار_الإفتاء_العراقية",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://ar.wikipedia.org/wiki/دار_الإفتاء_العراقية",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: nojumi.org prayer-times pages are JavaScript-rendered, so no verbatim quote could be taken from the primary Shia source itself.; authorities: It is unverified whether Dar al-Ifta al-Iraqiyya (h-iftaa.com) actually publishes a prayer timetable; no such page was found on its site.; authorities: It is unclear whether Iraq's government waqf bodies (e.g., Iraqi Sunni Waqf Directorate) publ)"
+  ]
+ }
+}

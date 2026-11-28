@@ -1,0 +1,139 @@
+{
+ "city_id": "JP/tokyo-tokyo",
+ "city": "Tōkyō (Tokyo)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "JP/tokyo-tokyo",
+  "applies": "city_specific",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://tokyocamii.org/prayertime/",
+    "source_type": "primary",
+    "publisher": "Tokyo Camii and Diyanet Turkish Culture Center",
+    "quote": "Prayer Timetable – PDF Please click the link below to download PDF. Prayer Timetable – November 2026",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Tokyo Camii (a1, Diyanet Turkey affiliated) publishes monthly Tokyo PDF timetables (May-November 2026 linked), so a city timetable exists, but no calculation method is stated on its page. The Japan Muslim Association (a2) shows no own timetable; its home page sidebar 'prayer times' widget is an IslamicFinder embed for Tokyo with Shafi Asr and 18/17 degree angles, i.e. a different, generic method.",
+   "doubts": [
+    "Tokyo Camii PDFs (e.g. https://tokyocamii.org/wp-content/uploads/2026/11/PrayertimeNovember2026.pdf, Word-generated) could not be text-extracted here (no pypdf); earlier country research found Fajr there is a congregation time 45 min before sunrise and Zuhr fixed at 12:00, so they are congregation times, not start times.",
+    "JMA evidence is only the iframe URL https://www.islamicfinder.org/prayer-widget/1850147/shafi/1/0/18.0/17.0 in the HTML of https://www.muslim.or.jp/ (an attribute, not quotable page text); it shows a widget default, not a stated JMA method.",
+    "Whether Tokyo Camii start times equal Diyanet's own computed Tokyo times (namazvakitleri.diyanet.gov.tr) was not checked."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+   "source_type": "primary",
+   "publisher": "Tokyo Camii",
+   "quote": "1. Fajr prayer: 45 minutes before sunrise. 2. Zuhr prayer starts at 12:00.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "http://www.muslim.or.jp/",
+   "source_type": "primary",
+   "publisher": "Japan Muslim Association",
+   "quote": "src=\"https://www.islamicfinder.org/prayer-widget/1850147/shafi/1/0/18.0/17.0\"",
+   "quote_language": "en",
+   "quote_gloss_en": "The JMA homepage's sidebar headed 礼拝の時間 ('prayer times') embeds an IslamicFinder widget for location 1850147 (GeoNames id of Tokyo) with the parameters 'shafi' and 18.0/17.0, which appear to be the IslamicFinder juristic setting and Fajr/Isha angles (MWL-like); the meaning of the URL segments is inferred, not stated.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:37Z",
+  "authority_id": "a1",
+  "authority_name": "Tokyo Camii and Diyanet Turkish Culture Center",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Tokyo Camii monthly PDF timetables give Fajr as the congregation time 45 minutes before sunrise and Zuhr at a fixed 12:00 (Friday 12:30), so those columns are congregation times, not astronomical start times. No method is stated; the Diyanet (Turkey) affiliation suggests, unproven, the Diyanet method."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://tokyocamii.org/prayertime/",
+    "domain": "tokyocamii.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+    "domain": "tokyocamii.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://www.muslim.or.jp/",
+    "domain": "muslim.or.jp",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (Tokyo Camii PDFs (e.g. https://tokyocamii.org/wp-content/uploads/2026/11/PrayertimeNovember2026.pdf, Word-generated) could not be text-extracted here (no pypdf); earlier country research found Fajr there is a congregation time 45 min before sunrise and Zuhr fixed at 12:00, so they are congregation times, not start times.; JMA evidence is only the iframe URL https://www.islamicfinder.org/prayer-wid)",
+   "Qwen: contested (authorities: No timetable for cities outside Tokyo found.; authorities: Other bodies (Islamic Center Japan, local masjids) not researched for timetables.)"
+  ]
+ }
+}

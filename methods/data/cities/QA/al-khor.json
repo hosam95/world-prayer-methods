@@ -1,0 +1,107 @@
+{
+ "city_id": "QA/al-khor",
+ "city": "Al Khor",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "QA.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "QA/al-khor",
+  "applies": "national",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+    "source_type": "primary",
+    "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+    "quote": "فقد انتهينا إلــى اعتماد مواقيت الصلاة لمدينة الدوحة مرجعًا",
+    "quote_language": "ar",
+    "quote_gloss_en": "We have concluded to adopt the prayer times of Doha city as the reference.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+    "source_type": "primary",
+    "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+    "quote": "يشمل هــذا الًاعتماد مــدن الساحل الشـرقي ابــتــداءً من مدينة الخور شمالًاً وحتى مدينة الوكرة جنوبًا؛ حيث تتطابق مواقيت هذه المدن بشكل كامل مع مواقيت مدينة الدوحة",
+    "quote_language": "ar",
+    "quote_gloss_en": "This adoption covers the east-coast cities from Al Khor in the north to Al Wakrah in the south, whose times fully match Doha's times.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "The official Qatar calendar names this city as covered by the Doha reference times (east coast from Al Khor to Al Wakrah).",
+   "doubts": [
+    "Parameters behind the Doha times (Fajr angle 18 vs 19.5) are still disputed at country level."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a2",
+  "authority_name": "Qatar Calendar Institute (Dar al-Taqwim al-Qatari), under Sheikh Abdullah Al-Ansari Complex",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": 90,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Isha 90 min after Maghrib agreed by both secondary tables; Fajr disputed (AlAdhan 18 vs ITL 19.5). Qatar Calendar House PDF (Sep 12 2026, Doha): Fajr 4:00, Sunrise 5:19, Dhuhr 11:31, Asr 2:59, Maghrib 5:44, Isha 7:14 (Isha exactly 90 min after Maghrib). Calendar note: Doha times are the reference for east-coast cities Al Khor to Al Wakrah; per-city +N minute differences are printed for other places."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4) Rabia II 1448.pdf",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Fajr angle unresolved between 18 and 19.5; no primary statement.; a1: Asr school, offsets and Ramadan Isha rule not found.; a1: Ministry's own site/app (islam.gov.qa) not checked successfully.; a2: Fajr angle unresolved; could be back-derived from the printed tables.; a2: Asr school, sunrise/Dhuhr offsets and Ramadan Isha rule not stated.)"
+  ]
+ }
+}

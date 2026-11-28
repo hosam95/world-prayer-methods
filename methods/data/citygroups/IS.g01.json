@@ -1,0 +1,118 @@
+{
+ "group_id": "IS.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "city_ids": [
+  "IS/reykjavik"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "IS/reykjavik",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://felagmuslima.is/manadartimar",
+      "source_type": "primary",
+      "publisher": "Félag Múslíma á Íslandi",
+      "quote": "Isha-tíminn (azans) er miðaður við 90 mínútur eftir Maghrib og iqamah er 10 mínútum eftir azan.",
+      "quote_language": "is",
+      "quote_gloss_en": "The Isha time (adhan) is set at 90 minutes after Maghrib and the iqamah is 10 minutes after the adhan.",
+      "supports": {
+       "isha_interval_min": 90
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": null,
+      "about": "usage",
+      "source_url": "https://islam.is/en/",
+      "source_type": "secondary",
+      "publisher": "islam.is (independent site, not affiliated with any mosque)",
+      "quote": "The three mosques in Reykjavík publish almost the same times; the biggest difference is Isha in summer.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islam.is/en/",
+      "source_type": "secondary",
+      "publisher": "islam.is (independent site, not affiliated with any mosque)",
+      "quote": "FMÍ keep Isha 90 min after Maghrib all year; in the lightest weeks of summer the site's Isha is earlier (see below).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "isha_interval_min": 90
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://islam.is/en/",
+      "source_type": "secondary",
+      "publisher": "islam.is (independent site, not affiliated with any mosque)",
+      "quote": "The same times as this site, except Fajr about 5 min earlier in autumn and winter, and summer Isha sooner after Maghrib, close to the Fiqh Academy's estimate.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://islam.is/en/",
+      "source_type": "secondary",
+      "publisher": "islam.is (independent site, not affiliated with any mosque)",
+      "quote": "The same rules as the Grand Mosque; checked against its tables for June–October 2026.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": null,
+      "about": "parameters",
+      "source_url": "https://islam.is/en/",
+      "source_type": "secondary",
+      "publisher": "islam.is (independent site, not affiliated with any mosque)",
+      "quote": "The mosques in Iceland put dawn at about 14°, and the site follows them; by 18°, the fast would begin about 40 min earlier in Ramadan 2027.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Three community mosques publish near-identical Reykjavik tables; FMÍ (a1, primary) fixes Isha at 90 min after Maghrib all year, while the Grand Mosque (a2) and ICCI (a3) use a shorter summer Isha.",
+     "doubts": [
+      "Fajr at about 14 degrees and its summer cap (14.2/60 of the night) come only from the secondary islam.is site, not from a mosque's own method statement.",
+      "The exact summer Isha rule of the Grand Mosque (a2) and ICCI (a3) is described only as close to the MWL Fiqh Academy 45-degree estimate; grandmosque-iceland.is and icci.is pages gave no method in plain HTML.",
+      "Asr school: islam.is says it calculates Asr Shafi'i; not confirmed on a mosque page."
+     ],
+     "contested": true
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

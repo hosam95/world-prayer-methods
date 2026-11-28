@@ -1,0 +1,281 @@
+{
+ "iso2": "SG",
+ "country": "Singapore",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 160,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "SG",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Majlis Ugama Islam Singapura (Islamic Religious Council of Singapore, MUIS)",
+      "name_original": "Majlis Ugama Islam Singapura",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [
+       "SG/singapore",
+       "SG/sembawang"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://www.muis.gov.sg/resources/islamic-calendar/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muis.gov.sg/about-us/",
+      "source_type": "primary",
+      "publisher": "MUIS (muis.gov.sg)",
+      "quote": "The Islamic Religious Council of Singapore (MUIS) was established as a statutory body in 1968. The role of MUIS is to see that the many and varied interests of Singapore's Muslim community are looked after.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-02-17"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.muis.gov.sg/resources/islamic-calendar/",
+      "source_type": "primary",
+      "publisher": "MUIS (muis.gov.sg)",
+      "quote": "Key Islamic dates and prayer timetable.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-02-17"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "SG",
+      "source_url": "https://data.gov.sg/datasets/d_a6a206cba471fe04b62dd886ef5eaf22/view",
+      "quote": "This dataset provides the official Muslim prayer times in Singapore, consolidated from all available published timetables. It is updated annually following the release of the new Muslim prayer timetable.",
+      "quote_language": "en",
+      "why": "Singapore's national open-data portal publishes MUIS prayer timetables as machine-readable data, a ready source for software; note the page is JS-rendered so the quote (from the search snippet) may not appear in a raw fetch."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "MUIS's own site states it is the statutory body (Islamic Religious Council of Singapore) and it publishes the annual national prayer timetable PDFs on muis.gov.sg, with the government data portal corroborating.",
+     "doubts": [
+      "The about-us quote establishes MUIS's statutory role over the Muslim community but does not explicitly say it alone sets prayer times; the timetable PDFs on the official site are strong but I did not open a PDF to confirm city-level coverage of Sembawang.",
+      "MUIS is generally understood to serve the (Shafi'i) Muslim community broadly; the exact community label was not stated on the pages fetched."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No MUIS methodology statement found (timetable and Imsakiah PDFs carry times only). Unsourced back-check for orientation only: with Fajr 20 / Isha 18 the praycalc times for 2026-01-01 Singapore are 05:43 07:06 13:08 16:33 19:10 20:24 vs official 05:44 07:08 13:10 16:34 19:11 20:25, i.e. consistent with 20/18 plus roughly 1-2 min added to each time. Not evidence; the owner should not use it as a claim."
+     },
+     "official_timetable_url": "https://isomer-user-content.by.gov.sg/48/f989baef-c5eb-440e-b3bb-874626a0664e/Prayer%20timetable%202026.pdf",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://isomer-user-content.by.gov.sg/48/f989baef-c5eb-440e-b3bb-874626a0664e/Prayer%20timetable%202026.pdf",
+       "source_type": "primary",
+       "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+       "quote": "PRAYER TIMES FOR SINGAPORE",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The official MUIS 2026 timetable PDF (linked from muis.gov.sg/resources/islamic-calendar/) was found, but neither it nor any MUIS fatwa page found states the angles or ihtiyat minutes.",
+      "doubts": [
+       "Fajr/Isha angles not stated in a citable source (hints say 20/18; only app pages repeat this).",
+       "Ihtiyat minute offsets not stated; back-computation suggests about +1 to +2 min on each time.",
+       "Asr school not stated (Shafi'i, standard, expected but unsourced)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "SG",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Majlis Ugama Islam Singapura (Islamic Religious Council of Singapore, MUIS)",
+    "name_original": "Majlis Ugama Islam Singapura",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [
+     "SG/singapore",
+     "SG/sembawang"
+    ],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.muis.gov.sg/resources/islamic-calendar/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No MUIS methodology statement found (timetable and Imsakiah PDFs carry times only). Unsourced back-check for orientation only: with Fajr 20 / Isha 18 the praycalc times for 2026-01-01 Singapore are 05:43 07:06 13:08 16:33 19:10 20:24 vs official 05:44 07:08 13:10 16:34 19:11 20:25, i.e. consistent with 20/18 plus roughly 1-2 min added to each time. Not evidence; the owner should not use it as a claim."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.muis.gov.sg/about-us/",
+    "source_type": "primary",
+    "publisher": "MUIS (muis.gov.sg)",
+    "quote": "The Islamic Religious Council of Singapore (MUIS) was established as a statutory body in 1968. The role of MUIS is to see that the many and varied interests of Singapore's Muslim community are looked after.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-02-17"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.muis.gov.sg/resources/islamic-calendar/",
+    "source_type": "primary",
+    "publisher": "MUIS (muis.gov.sg)",
+    "quote": "Key Islamic dates and prayer timetable.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-02-17"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://isomer-user-content.by.gov.sg/48/f989baef-c5eb-440e-b3bb-874626a0664e/Prayer%20timetable%202026.pdf",
+    "source_type": "primary",
+    "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+    "quote": "PRAYER TIMES FOR SINGAPORE",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "SG",
+    "source_url": "https://data.gov.sg/datasets/d_a6a206cba471fe04b62dd886ef5eaf22/view",
+    "quote": "This dataset provides the official Muslim prayer times in Singapore, consolidated from all available published timetables. It is updated annually following the release of the new Muslim prayer timetable.",
+    "quote_language": "en",
+    "why": "Singapore's national open-data portal publishes MUIS prayer timetables as machine-readable data, a ready source for software; note the page is JS-rendered so the quote (from the search snippet) may not appear in a raw fetch."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: MUIS's own site states it is the statutory body (Islamic Religious Council of Singapore) and it publishes the annual national prayer timetable PDFs on muis.gov.sg, with the government data portal corroborating. | a1: The official MUIS 2026 timetable PDF (linked from muis.gov.sg/resources/islamic-calendar/) was found, but neither it nor any MUIS fatwa page found states the angles or ihtiyat minutes.",
+   "doubts": [
+    "The about-us quote establishes MUIS's statutory role over the Muslim community but does not explicitly say it alone sets prayer times; the timetable PDFs on the official site are strong but I did not open a PDF to confirm city-level coverage of Sembawang.",
+    "MUIS is generally understood to serve the (Shafi'i) Muslim community broadly; the exact community label was not stated on the pages fetched.",
+    "Fajr/Isha angles not stated in a citable source (hints say 20/18; only app pages repeat this).",
+    "Ihtiyat minute offsets not stated; back-computation suggests about +1 to +2 min on each time.",
+    "Asr school not stated (Shafi'i, standard, expected but unsourced)."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://www.muis.gov.sg/about-us/",
+    "domain": "muis.gov.sg",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.muis.gov.sg/resources/islamic-calendar/",
+    "domain": "muis.gov.sg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://isomer-user-content.by.gov.sg/48/f989baef-c5eb-440e-b3bb-874626a0664e/Prayer%20timetable%202026.pdf",
+    "domain": "by.gov.sg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

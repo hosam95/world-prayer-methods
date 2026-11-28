@@ -1,0 +1,103 @@
+{
+ "city_id": "AL/tirane-tirana",
+ "city": "Tiranë (Tirana)",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "AL.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AL/tirane-tirana",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH), Kalendari 2026",
+    "quote": "Referimi: Tirana",
+    "quote_language": "sq",
+    "quote_gloss_en": "Reference: Tirana",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Komuniteti Mysliman i Shqipërisë (KMSH), Kalendari 2026",
+    "quote": "Llogaritja në minuta e lëvizjes së orarit të faljes, nga pika e referimit - Tiranë, për disa nga qytetet e Shqipërisë dhe trevat shqiptare.",
+    "quote_language": "sq",
+    "quote_gloss_en": "Calculation in minutes of the shift of the prayer timetable from the reference point Tirana, for some cities of Albania and Albanian-inhabited areas.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "Tirana is the KMSH calendar's reference point (no shift).",
+   "doubts": [],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Muslim Community of Albania (KMSH)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "KMSH publishes a yearly calendar (PDF) computed for Tirana (41°20' N, 19°49' E) with fixed per-city minute shifts for other towns (e.g. Durrës +2, Korçë -5, Prishtinë -4, Shkup -6); the same shift applies to all prayers. No angles, Asr school or precaution minutes are stated. namaz.kmsh.al is a JavaScript app fed by an API (no method text)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+    "domain": "kmsh.al",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.kmsh.al/wp-content/uploads/2026/01/Kalendari-KMSH-2026.pdf",
+    "domain": "kmsh.al",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

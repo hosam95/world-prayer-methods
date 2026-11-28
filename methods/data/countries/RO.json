@@ -1,0 +1,294 @@
+{
+ "iso2": "RO",
+ "country": "Romania",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "RO",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Mufti's Office of the Muslim Religion in Romania (Muftiyat, Constanța)",
+      "name_original": "Muftiatul Cultului Musulman din România",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Romania",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "Its interests are represented by the Muftiyat (Muftiyatul Cultului Musulman din România), which was created as the reunion of two separate such institutions.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "http://web.archive.org/web/20170210143446/http://www.muftiyat.ro/ramazan-2015-2/",
+      "source_type": "primary",
+      "publisher": "Muftiatul Cultului Musulman din România (muftiyat.ro, Wayback Machine copy)",
+      "quote": "Imsakiye București",
+      "quote_language": "ro",
+      "quote_gloss_en": "Ramadan timetable (imsakiye) Bucharest; the 2015 page lists imsakiye for Bucharest, Cernavodă, Tulcea, Medgidia, Mangalia, Isaccea, Hârșova and Constanța.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "http://web.archive.org/web/20130806073119/http://www.muftiyat.ro:80/2013/07/11/kostence-ramazan-2013-imsakiyesi-2/",
+      "source_type": "primary",
+      "publisher": "Muftiatul Cultului Musulman din România (muftiyat.ro, Wayback Machine copy)",
+      "quote": "Ramazan 2013 İmsakiyesi",
+      "quote_language": "tr",
+      "quote_gloss_en": "Ramadan 2013 timetable (post titled 'Köstence – Ramazan 2013 İmsakiyesi', i.e. Constanța)",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Muftiyat is the recognised representative of Romanian Muslims and its own (archived) site published Ramadan imsakiye for Bucharest, Constanța and other cities; no current year-round timetable was found.",
+     "doubts": [
+      "muftiyat.ro now returns HTTP 410 and no successor site was found; evidence of timetables comes only from Wayback copies (2013, 2015), whose timetables are images/Facebook photos.",
+      "Only Ramadan timetables (imsakiye) were seen, not a year-round calendar.",
+      "Turkish media (CNN Türk) show Bucharest Ramadan times 'provided by Diyanet'; whether the Muftiyat uses Turkey's Diyanet times is not established.",
+      "AlAdhan's Diyanet default is not evidence."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No published calculation parameters found; the Muftiyat's archived imsakiye were images without a stated method."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "http://web.archive.org/web/20170210143446/http://www.muftiyat.ro/ramazan-2015-2/",
+       "source_type": "primary",
+       "publisher": "Muftiatul Cultului Musulman din România (muftiyat.ro, Wayback Machine copy)",
+       "quote": "Imsakiye Constanța",
+       "quote_language": "ro",
+       "quote_gloss_en": "Ramadan timetable Constanța (linked as a Facebook photo, no method stated)",
+       "supports": {},
+       "retrieved_at": "2026-11-22"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The Muftiyat published Ramadan timetables, but no statement of Fajr/Isha angles, Asr school or offsets was found.",
+      "doubts": [
+       "Fajr, Isha, Asr school, high-latitude rule and offsets all unknown.",
+       "Possible use of Turkey's Diyanet times (Turkish/Tatar community, Turkish media cite Diyanet times for Bucharest) is unverified.",
+       "The official site muftiyat.ro is gone (HTTP 410); the 2013 imsakiye image is not archived."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "RO",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Mufti's Office of the Muslim Religion in Romania (Muftiyat, Constanța)",
+    "name_original": "Muftiatul Cultului Musulman din România",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No published calculation parameters found; the Muftiyat's archived imsakiye were images without a stated method."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Romania",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Its interests are represented by the Muftiyat (Muftiyatul Cultului Musulman din România), which was created as the reunion of two separate such institutions.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "http://web.archive.org/web/20170210143446/http://www.muftiyat.ro/ramazan-2015-2/",
+    "source_type": "primary",
+    "publisher": "Muftiatul Cultului Musulman din România (muftiyat.ro, Wayback Machine copy)",
+    "quote": "Imsakiye București",
+    "quote_language": "ro",
+    "quote_gloss_en": "Ramadan timetable (imsakiye) Bucharest; the 2015 page lists imsakiye for Bucharest, Cernavodă, Tulcea, Medgidia, Mangalia, Isaccea, Hârșova and Constanța.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "http://web.archive.org/web/20130806073119/http://www.muftiyat.ro:80/2013/07/11/kostence-ramazan-2013-imsakiyesi-2/",
+    "source_type": "primary",
+    "publisher": "Muftiatul Cultului Musulman din România (muftiyat.ro, Wayback Machine copy)",
+    "quote": "Ramazan 2013 İmsakiyesi",
+    "quote_language": "tr",
+    "quote_gloss_en": "Ramadan 2013 timetable (post titled 'Köstence – Ramazan 2013 İmsakiyesi', i.e. Constanța)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "http://web.archive.org/web/20170210143446/http://www.muftiyat.ro/ramazan-2015-2/",
+    "source_type": "primary",
+    "publisher": "Muftiatul Cultului Musulman din România (muftiyat.ro, Wayback Machine copy)",
+    "quote": "Imsakiye Constanța",
+    "quote_language": "ro",
+    "quote_gloss_en": "Ramadan timetable Constanța (linked as a Facebook photo, no method stated)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Muftiyat is the recognised representative of Romanian Muslims and its own (archived) site published Ramadan imsakiye for Bucharest, Constanța and other cities; no current year-round timetable was found. | a1: The Muftiyat published Ramadan timetables, but no statement of Fajr/Isha angles, Asr school or offsets was found.",
+   "doubts": [
+    "muftiyat.ro now returns HTTP 410 and no successor site was found; evidence of timetables comes only from Wayback copies (2013, 2015), whose timetables are images/Facebook photos.",
+    "Only Ramadan timetables (imsakiye) were seen, not a year-round calendar.",
+    "Turkish media (CNN Türk) show Bucharest Ramadan times 'provided by Diyanet'; whether the Muftiyat uses Turkey's Diyanet times is not established.",
+    "AlAdhan's Diyanet default is not evidence.",
+    "Fajr, Isha, Asr school, high-latitude rule and offsets all unknown.",
+    "Possible use of Turkey's Diyanet times (Turkish/Tatar community, Turkish media cite Diyanet times for Bucharest) is unverified.",
+    "The official site muftiyat.ro is gone (HTTP 410); the 2013 imsakiye image is not archived."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Romania",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://web.archive.org/web/20170210143446/http://www.muftiyat.ro/ramazan-2015-2/",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://web.archive.org/web/20130806073119/http://www.muftiyat.ro:80/2013/07/11/kostence-ramazan-2013-imsakiyesi-2/",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://web.archive.org/web/20170210143446/http://www.muftiyat.ro/ramazan-2015-2/",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

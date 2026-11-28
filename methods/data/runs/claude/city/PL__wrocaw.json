@@ -1,0 +1,36 @@
+{
+ "city_id": "PL/wrocaw",
+ "applies": "community_split",
+ "authority_id": "a2",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+   "source_type": "primary",
+   "publisher": "Liga Muzułmańska w RP (Rada Imamów)",
+   "quote": "Czasy modlitw Ramadan 2026/1447",
+   "quote_language": "pl",
+   "quote_gloss_en": "Prayer times Ramadan 2026/1447 (page of per-city timetable images from the Council of Imams of the Muslim League; the Wrocław sheet is https://www.islam.info.pl/wp-content/uploads/2026/02/Wroclawa-2026R-1_000001.jpg).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "The Muslim League's Council of Imams (a2) publishes a Wrocław Ramadan 2026 sheet (image only); own back-calculation (NOT evidence) puts Fadżr and Isza at about 12.2 and 11.8 deg below the horizon on 19.02 and 19.03 (i.e. 12/12 deg), Imsak = Fadżr - 10 min, sunrise/Maghrib as computed. No MZR (a1) timetable found.",
+  "doubts": [
+   "Sheet is an image; method is not stated, angles are my back-calculation (19.02: Imsak 5:34, Fadżr 5:44, Szuruk 6:55, Zuhr 12:06, Asr 14:43, Magrib 17:16, Isza 18:26).",
+   "Only Ramadan (Feb-Mar) times found; at 12 deg no high-latitude rule is needed here (sun reaches about 15.5 deg below the horizon at the June solstice), but a1/a2 summer practice and Asr school are not stated.",
+   "Two Muslim bodies (MZR Tatar a1, Muslim League a2); MZR's method unknown."
+  ],
+  "contested": true
+ }
+}

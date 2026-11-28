@@ -1,0 +1,220 @@
+{
+ "cities": [
+  {
+   "city_id": "FR/lille",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+     "source_type": "primary",
+     "publisher": "Grande Mosquée de Paris",
+     "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+     "quote_language": "fr",
+     "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Lille follows one of the two national community timetables (GMP 18 deg or Musulmans de France 12 deg); no city-specific authority found.",
+    "doubts": [
+     "France has no single authority: Grande Mosquée de Paris (a1, 18 deg per 2012 press) and Musulmans de France (a2, 12 deg) publish different times; many local mosques run their own Mawaqit timetables.",
+     "The summer high-latitude rule of either authority is undocumented."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "FR/paris",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+     "source_type": "primary",
+     "publisher": "Grande Mosquée de Paris",
+     "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+     "quote_language": "fr",
+     "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Paris follows one of the two national community timetables (GMP 18 deg or Musulmans de France 12 deg); no city-specific authority found.",
+    "doubts": [
+     "France has no single authority: Grande Mosquée de Paris (a1, 18 deg per 2012 press) and Musulmans de France (a2, 12 deg) publish different times; many local mosques run their own Mawaqit timetables.",
+     "The summer high-latitude rule of either authority is undocumented."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "FR/lyon",
+   "applies": "city_specific",
+   "authority_id": null,
+   "new_authority": {
+    "id": "c1",
+    "name": "Grande Mosquée de Lyon",
+    "name_original": null,
+    "type": "official_timetable_publisher",
+    "scope": "city_list",
+    "regions": [],
+    "cities": [
+     "FR/lyon"
+    ],
+    "community": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    },
+    "official_timetable_url": "https://mosquee-lyon.org/horaires-de-priere/"
+   },
+   "differs_from_country": true,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "c1",
+     "about": "timetable",
+     "source_url": "https://mosquee-lyon.org/horaires-de-priere/",
+     "source_type": "primary",
+     "publisher": "Grande Mosquée de Lyon",
+     "quote": "Horaires de prière - Grande Mosquée de Lyon",
+     "quote_language": "fr",
+     "quote_gloss_en": "Prayer times - Grande Mosquée de Lyon",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "c1",
+     "about": "usage",
+     "source_url": "https://www.lyoncapitale.fr/?p=126811",
+     "source_type": "secondary",
+     "publisher": "Lyon Capitale (2018)",
+     "quote": "Bien sûr, nous nous renseignons parfois sur ce type de site, mais nous vérifions toujours les horaires de prière auprès de la Grande Mosquée de Lyon.",
+     "quote_language": "fr",
+     "quote_gloss_en": "Of course we sometimes look at such sites, but we always check the prayer times with the Grande Mosquée de Lyon.",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Lyon Muslims reportedly follow the Grande Mosquée de Lyon's own timetable (published via Mawaqit); its parameters were not found.",
+    "doubts": [
+     "The GML timetable is a JavaScript Mawaqit widget; angles (12/15/18 deg) not documented in plain text.",
+     "Third-party calendars say Lyon uses 12 deg (UOIF), unverified."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "FR/bordeaux",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+     "source_type": "primary",
+     "publisher": "Grande Mosquée de Paris",
+     "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+     "quote_language": "fr",
+     "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Bordeaux follows one of the two national community timetables (GMP 18 deg or Musulmans de France 12 deg); no city-specific authority found.",
+    "doubts": [
+     "France has no single authority: Grande Mosquée de Paris (a1, 18 deg per 2012 press) and Musulmans de France (a2, 12 deg) publish different times; many local mosques run their own Mawaqit timetables.",
+     "The summer high-latitude rule of either authority is undocumented."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "FR/toulouse",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Toulouse follows one of the two national community timetables (GMP 18 deg or Musulmans de France 12 deg); no city-specific authority found.",
+    "doubts": [
+     "France has no single authority: Grande Mosquée de Paris (a1, 18 deg per 2012 press) and Musulmans de France (a2, 12 deg) publish different times; many local mosques run their own Mawaqit timetables.",
+     "The summer high-latitude rule of either authority is undocumented.",
+     "Toulouse is not named in the GMP city list excerpt."
+    ],
+    "contested": true
+   }
+  },
+  {
+   "city_id": "FR/marseille",
+   "applies": "community_split",
+   "authority_id": null,
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+     "source_type": "primary",
+     "publisher": "Grande Mosquée de Paris",
+     "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+     "quote_language": "fr",
+     "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Marseille follows one of the two national community timetables (GMP 18 deg or Musulmans de France 12 deg); no city-specific authority found.",
+    "doubts": [
+     "France has no single authority: Grande Mosquée de Paris (a1, 18 deg per 2012 press) and Musulmans de France (a2, 12 deg) publish different times; many local mosques run their own Mawaqit timetables.",
+     "The summer high-latitude rule of either authority is undocumented."
+    ],
+    "contested": true
+   }
+  }
+ ],
+ "findings": []
+}

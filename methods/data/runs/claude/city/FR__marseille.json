@@ -1,0 +1,27 @@
+{
+ "city_id": "FR/marseille",
+ "applies": "community_split",
+ "authority_id": null,
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": ["city_timetable"],
+ "claims": [
+  {"authority_id": "a2", "about": "timetable", "source_url": "https://mawaqit.net/fr/mosquee-en-nour-marseille-13003-france-1", "source_type": "secondary",
+   "publisher": "Mawaqit (page managed for Mosquée En Nour, Marseille 13003)",
+   "quote": "\"21\":[\"04:31\",\"05:58\",\"13:46\",\"17:46\",\"21:25\",\"22:45\"]", "quote_language": "en",
+   "quote_gloss_en": "June 21 row (Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha) of one Marseille mosque: Fajr at about 12.6 deg (12-degree type), Isha 80 min after Maghrib.",
+   "supports": {}, "retrieved_at": "2026-11-23"},
+  {"authority_id": "a1", "about": "timetable", "source_url": "https://mawaqit.net/fr/mosquee-dair-bel-marseille-13011-france", "source_type": "secondary",
+   "publisher": "Mawaqit (page managed for Mosquée d'Air-Bel, Marseille 13011)",
+   "quote": "\"21\":[\"04:09\",\"05:58\",\"13:40\",\"17:46\",\"21:27\",\"22:49\"]", "quote_language": "en",
+   "quote_gloss_en": "June 21 row of another Marseille mosque: Fajr at about 15 deg below the horizon, Isha 82 min after Maghrib (in winter Isha is near 18-20 deg).",
+   "supports": {}, "retrieved_at": "2026-11-23"}
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No regional authority (e.g. a CRCM PACA timetable) or city-wide reference mosque was found for Marseille; individual mosques publish their own Mawaqit timetables with different settings, so the national a1/a2 split applies at city level too.",
+  "doubts": ["The angles and intervals are my own back-calculation from the embedded calendars (NOT evidence); the authority_id on the claims only marks which national option each timetable resembles (En Nour ~12 deg like a2; Air-Bel Fajr ~15 deg, neither exactly).", "No large central Marseille mosque timetable was found."],
+  "contested": true
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No methodology stated on iszlam.com. The site shows a live daily Budapest widget (22 Nov 2026: fajr 5:10, sunrise 6:58, dhuhr 11:30, asr 13:42, maghrib 16:01, isha 17:44) and static monthly tables (no year, 12-hour afternoon times) that look like a different, possibly outdated calculation. The Al-Huda mosque (Budapest) of the same church also publishes times on Mawaqit (secondary)."
+  },
+  "official_timetable_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://iszlam.com/az-iszlam-pillerei/iszlam-ima/imaidok/",
+      "source_type": "primary",
+      "publisher": "Magyarországi Muszlimok Egyháza",
+      "quote": "Itt találja a magyarországi imaidőket hónapokra bontva, januártól decemberig.",
+      "quote_language": "hu",
+      "quote_gloss_en": "Here you find the prayer times for Hungary broken down by month, from January to December.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "MME publishes prayer-time tables but no page states the Fajr/Isha angles, Asr school, offsets or high-latitude rule.",
+    "doubts": [
+      "Fajr, Isha, Asr, offsets and summer high-latitude handling (Budapest 47.5 N) unknown.",
+      "The static monthly tables and the daily widget disagree in style and possibly in method; reverse-engineering either needs care."
+    ],
+    "contested": false
+  }
+}

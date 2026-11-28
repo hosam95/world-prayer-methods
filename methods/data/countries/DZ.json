@@ -1,0 +1,354 @@
+{
+ "iso2": "DZ",
+ "country": "Algeria",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 201,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "DZ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Religious Affairs and Endowments (Algeria)",
+      "name_original": "وزارة الشؤون الدينية والأوقاف",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://marw.gov.dz/index.php/en/node/1501"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+      "source_type": "primary",
+      "publisher": "Ministry of Religious Affairs and Endowments of Algeria (marw.gov.dz)",
+      "quote": "يوميه رسمية مع جدول زمني لمواقيت الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "An official daily (publication) with a timetable of prayer times (linked separately for Alger and its associated cities, Djelfa and its associated cities, Adrar and its associated cities)",
+      "supports": {},
+      "retrieved_at": "2026-10-12"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+      "source_type": "secondary",
+      "publisher": "salam-muslim.com (unofficial prayer-times site)",
+      "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas",
+      "quote_language": "fr",
+      "quote_gloss_en": "In Algeria, prayer times are published by the Ministry of Religious Affairs and Endowments, in the form of annual calendars per group of wilayas",
+      "supports": {},
+      "retrieved_at": "2026-10-12"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "DZ",
+      "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+      "quote": "Le seul écart résiduel porte sur le Maghrib, que le calendrier officiel place environ trois minutes après le coucher réel, par prudence",
+      "quote_language": "fr",
+      "why": "Suggests the official Algerian calendar may apply a ~3 minute delay to Maghrib relative to astronomical sunset — relevant to the parameter job (secondary source, needs verification against the ministry's PDF)."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The ministry's own official site (marw.gov.dz) hosts a prayer-times page presenting an official daily timetable for city groups covering the wilayas, and an independent secondary source explicitly names the Ministry of Religious Affairs and Endowments as the publisher of Algeria's prayer-time calendars.",
+     "doubts": [
+      "The ministry's page only shows three city-group links (Alger, Djelfa, Adrar) plus 'associated cities'; I did not open the underlying PDFs to confirm all 10 listed cities fall within the groups and their minute-correction tables.",
+      "AlAdhan assigns one city (Annaba, lat 36.88) the Tunisia method; no evidence was found that any Algerian city officially follows a different authority than the ministry.",
+      "The ministry's exact calculation angles/offsets are not stated on the page found (that is the later parameter job)."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 248,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Angles and Asr school come from a secondary source (IslamicFinder), not from a MARW primary document. MARW publishes official daily timetables and yearly PDF calendars (e.g. https://www.marw.dz/media/calendrier/1442/alger.pdf) whose footnotes could not be read (PDF fetch returned HTTP 400). No high-latitude rule, minute offsets, Maghrib interval or Ramadan-specific Isha rule found; Algeria's max |lat| is ~36.9 so high-latitude rules are unlikely to be needed."
+     },
+     "official_timetable_url": "https://marw.gov.dz/index.php/en/node/1501",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.islamicfinder.org/ar/world/algeria/40166637/arrondissement-d-alger-prayer-times/",
+       "source_type": "secondary",
+       "publisher": "IslamicFinder (Arabic)",
+       "quote": "وزارة الشؤون الدينية والأوقاف الجزائرية تغيير الإعدادات. الفجر 18.0 درجة، العشاء 17.0 درجة، مالكي,حنبلي,شافعي.",
+       "quote_language": "ar",
+       "quote_gloss_en": "Algerian Ministry of Religious Affairs and Endowments (settings option). Fajr 18.0 degrees, Isha 17.0 degrees, Maliki, Hanbali, Shafi'i.",
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17,
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-02-14"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+       "source_type": "primary",
+       "publisher": "Ministry of Religious Affairs and Endowments, Algeria (marw.gov.dz)",
+       "quote": "يومية رسمية مع جدول زمني لمواقيت الصلاة",
+       "quote_language": "ar",
+       "quote_gloss_en": "Official daily with a timetable of prayer times.",
+       "supports": {},
+       "retrieved_at": "2026-02-14"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://www.islamicfinder.org/world/algeria/2507480/algiers-prayer-times/",
+       "source_type": "secondary",
+       "publisher": "IslamicFinder (English)",
+       "quote": "How are prayer times calculated in Algiers? All prayer times are calculated by Islamicfinder based on these factors: Your location, Algerian Ministry of Religious Affairs and Wakfs, your time zone, and Islamicfinder settings that you can also change on this page.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-02-14"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Two independent secondary sources (IslamicFinder's per-city settings page and the Mawaqit help-centre hint) agree on Fajr 18° / Isha 17° for the Algerian Ministry, and the official timetable page on marw.gov.dz is confirmed, but no primary MARW methodology text could be read (PDF fetch failed), so values rest on secondary evidence only.",
+      "doubts": [
+       "No primary MARW document (methodology page, calendar footnote or fatwa) was read to confirm the angles",
+       "The exact verbatim settings text on IslamicFinder pages may differ slightly from the search-indexed snippet (e.g. 'Shafi'i' apostrophe)",
+       "Asr school inferred from the madhabs listed (Hanbali/Maliki/Shafi'i); MARW itself did not state it in a source I could read",
+       "No evidence found for fixed minute offsets, Maghrib interval, or a high-latitude rule"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "DZ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Religious Affairs and Endowments (Algeria)",
+    "name_original": "وزارة الشؤون الدينية والأوقاف",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Angles and Asr school come from a secondary source (IslamicFinder), not from a MARW primary document. MARW publishes official daily timetables and yearly PDF calendars (e.g. https://www.marw.dz/media/calendrier/1442/alger.pdf) whose footnotes could not be read (PDF fetch returned HTTP 400). No high-latitude rule, minute offsets, Maghrib interval or Ramadan-specific Isha rule found; Algeria's max |lat| is ~36.9 so high-latitude rules are unlikely to be needed."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "source_type": "primary",
+    "publisher": "Ministry of Religious Affairs and Endowments of Algeria (marw.gov.dz)",
+    "quote": "يوميه رسمية مع جدول زمني لمواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "An official daily (publication) with a timetable of prayer times (linked separately for Alger and its associated cities, Djelfa and its associated cities, Adrar and its associated cities)",
+    "supports": {},
+    "retrieved_at": "2026-10-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "source_type": "secondary",
+    "publisher": "salam-muslim.com (unofficial prayer-times site)",
+    "quote": "En Algérie, les horaires de prière sont publiés par le ministère des Affaires religieuses et des Wakfs, sous forme de calendriers annuels par groupe de wilayas",
+    "quote_language": "fr",
+    "quote_gloss_en": "In Algeria, prayer times are published by the Ministry of Religious Affairs and Endowments, in the form of annual calendars per group of wilayas",
+    "supports": {},
+    "retrieved_at": "2026-10-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.islamicfinder.org/ar/world/algeria/40166637/arrondissement-d-alger-prayer-times/",
+    "source_type": "secondary",
+    "publisher": "IslamicFinder (Arabic)",
+    "quote": "وزارة الشؤون الدينية والأوقاف الجزائرية تغيير الإعدادات. الفجر 18.0 درجة، العشاء 17.0 درجة، مالكي,حنبلي,شافعي.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Algerian Ministry of Religious Affairs and Endowments (settings option). Fajr 18.0 degrees, Isha 17.0 degrees, Maliki, Hanbali, Shafi'i.",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-02-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "source_type": "primary",
+    "publisher": "Ministry of Religious Affairs and Endowments, Algeria (marw.gov.dz)",
+    "quote": "يومية رسمية مع جدول زمني لمواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Official daily with a timetable of prayer times.",
+    "supports": {},
+    "retrieved_at": "2026-02-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.islamicfinder.org/world/algeria/2507480/algiers-prayer-times/",
+    "source_type": "secondary",
+    "publisher": "IslamicFinder (English)",
+    "quote": "How are prayer times calculated in Algiers? All prayer times are calculated by Islamicfinder based on these factors: Your location, Algerian Ministry of Religious Affairs and Wakfs, your time zone, and Islamicfinder settings that you can also change on this page.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-02-14"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "DZ",
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "quote": "Le seul écart résiduel porte sur le Maghrib, que le calendrier officiel place environ trois minutes après le coucher réel, par prudence",
+    "quote_language": "fr",
+    "why": "Suggests the official Algerian calendar may apply a ~3 minute delay to Maghrib relative to astronomical sunset — relevant to the parameter job (secondary source, needs verification against the ministry's PDF)."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: The ministry's own official site (marw.gov.dz) hosts a prayer-times page presenting an official daily timetable for city groups covering the wilayas, and an independent secondary source explicitly names the Ministry of Religious Affairs and Endowments as the publisher of Algeria's prayer-time calendars. | a1: Two independent secondary sources (IslamicFinder's per-city settings page and the Mawaqit help-centre hint) agree on Fajr 18° / Isha 17° for the Algerian Ministry, and the official timetable page on marw.gov.dz is confirmed, but no primary MARW methodology text could be read (PDF fetch failed), so values rest on secondary evidence only.",
+   "doubts": [
+    "The ministry's page only shows three city-group links (Alger, Djelfa, Adrar) plus 'associated cities'; I did not open the underlying PDFs to confirm all 10 listed cities fall within the groups and their minute-correction tables.",
+    "AlAdhan assigns one city (Annaba, lat 36.88) the Tunisia method; no evidence was found that any Algerian city officially follows a different authority than the ministry.",
+    "The ministry's exact calculation angles/offsets are not stated on the page found (that is the later parameter job).",
+    "No primary MARW document (methodology page, calendar footnote or fatwa) was read to confirm the angles",
+    "The exact verbatim settings text on IslamicFinder pages may differ slightly from the search-indexed snippet (e.g. 'Shafi'i' apostrophe)",
+    "Asr school inferred from the madhabs listed (Hanbali/Maliki/Shafi'i); MARW itself did not state it in a source I could read",
+    "No evidence found for fixed minute offsets, Maghrib interval, or a high-latitude rule"
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:14Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 5
+  },
+  "claims": [
+   {
+    "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "domain": "marw.gov.dz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islamicfinder.org/ar/world/algeria/40166637/arrondissement-d-alger-prayer-times/",
+    "domain": "islamicfinder.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "domain": "marw.gov.dz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islamicfinder.org/world/algeria/2507480/algiers-prayer-times/",
+    "domain": "islamicfinder.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

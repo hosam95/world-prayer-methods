@@ -1,0 +1,51 @@
+{
+ "group_id": "BZ.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:16Z"
+ },
+ "city_ids": [
+  "BZ/belmopan"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "BZ/belmopan",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Masjid_al-Falah,_Belize_City",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "It serves as the religious headquarters of the Islamic Mission of Belize (IMB), which oversees its operations.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Only city; the IMB community body applies by default, but it publishes no method.",
+     "doubts": [
+      "No IMB website or timetable found; IMB is based in Belize City, not Belmopan.",
+      "An Ahmadiyya mosque also exists in Belize; not researched. AlAdhan's ISNA default is not evidence."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

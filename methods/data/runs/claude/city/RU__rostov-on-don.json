@@ -1,0 +1,60 @@
+{
+ "city_id": "RU/rostov-on-don",
+ "applies": "city_specific",
+ "authority_id": "a3",
+ "new_authority": null,
+ "differs_from_country": true,
+ "edge_cases": [
+  "regional_authority",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/Rostov-na-Dony/Rostov.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia (Rostov-on-Don timetable 2026)",
+   "quote": "Ростов-на-Дону Январь Дата Фаджр Восход Зухр Аср Магриб Иша",
+   "quote_language": "ru",
+   "quote_gloss_en": "Rostov-on-Don, January: date, Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (start of the 2026 table).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/Rostov-na-Dony/Rostov.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia (Rostov-on-Don timetable 2026)",
+   "quote": "21 Вс. 1:22 4:23 12:25 17:53 20:23 23:04",
+   "quote_language": "ru",
+   "quote_gloss_en": "21 June 2026 (Sunday): Fajr 1:22, sunrise 4:23, Dhuhr 12:25, Asr 17:53, Maghrib 20:23, Isha 23:04.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "usage",
+   "source_url": "https://news.mail.ru/society/71036866/",
+   "source_type": "secondary",
+   "publisher": "news.mail.ru (Eid al-Adha 2026 report)",
+   "quote": "Как сообщается на сайте Центрального духовного управления мусульман Ростовской области, богослужение началось в 7:00",
+   "quote_language": "ru",
+   "quote_gloss_en": "As reported on the site of the Central Spiritual Administration of Muslims of Rostov Oblast, the service began at 7:00 (the regional body carries the TsDUM-style name).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "TsDUM (a3) publishes its own 2026 Rostov-on-Don timetable, and the local regional body is named Central Spiritual Administration of Muslims of Rostov Oblast, which suggests TsDUM affiliation.",
+  "doubts": [
+   "TsDUM timetable pages print times only; no angles, Asr school, offsets or high-latitude rule are stated.",
+   "The regional body's affiliation to TsDUM is inferred from its name only; its own site and timetable were not found (dumro.ru refused connections).",
+   "DUM RF (a1) is also present nationally; which body each Rostov mosque follows is not documented."
+  ],
+  "contested": false
+ }
+}

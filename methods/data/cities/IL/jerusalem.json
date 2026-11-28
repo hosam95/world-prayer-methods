@@ -1,0 +1,165 @@
+{
+ "city_id": "IL/jerusalem",
+ "city": "Jerusalem",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IL/jerusalem",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (custodian of the Islamic Waqf in Jerusalem)",
+   "name_original": "وزارة الأوقاف والشؤون والمقدسات الإسلامية",
+   "type": "ministry",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "IL/jerusalem"
+   ],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "The ministry's official prayer-time page offers Jerusalem as one of its cities, next to the Jordanian governorates. Parameters as researched for JO a1 (not verified for Jerusalem; the page states no method)."
+   },
+   "official_timetable_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "disputed_territory",
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan",
+    "quote": "القدس",
+    "quote_language": "ar",
+    "quote_gloss_en": "Jerusalem (an option in the city selector of the ministry's official prayer-times page, listed after the Jordanian cities)",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Israel has no documented prayer-time authority; Jordan's Awqaf ministry, which administers the Islamic Waqf of al-Aqsa, lists Jerusalem in its official prayer-time selector, so it is the best-evidenced publisher for the city. The Palestinian Ministry of Awqaf (PS a1) also serves Jerusalem's Muslims, and which timetable al-Aqsa's adhan follows was not proven.",
+   "doubts": [
+    "The Jerusalem times themselves sit behind an ASP.NET postback and were not retrieved; only the city option is quoted.",
+    "No source states that the al-Aqsa adhan follows the Jordanian timetable; the Jerusalem Waqf's own site was not found.",
+    "Competing candidates: Palestinian Ministry of Awqaf (palwakf.ps, states no method) and community mosques on Mawaqit (al-Aqsa page user-maintained, method not stated).",
+    "Jordan's own parameters (JO a1: Fajr 18 / Isha 18, Maghrib +5) are from secondary sources only."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://en.wikipedia.org/wiki/Jerusalem_Islamic_Waqf",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "organization responsible for controlling and managing the current Islamic edifices on the Al-Aqsa mosque compound",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://en.wikipedia.org/wiki/Jerusalem_Islamic_Waqf",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "The Jerusalem Waqf is guided by a council composed of 18 members and headed by a director, all appointed by Jordan",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:33Z",
+  "authority_id": "c1",
+  "authority_name": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (custodian of the Islamic Waqf in Jerusalem)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "The ministry's official prayer-time page offers Jerusalem as one of its cities, next to the Jordanian governorates. Parameters as researched for JO a1 (not verified for Jerusalem; the page states no method)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+    "domain": "awqaf.gov.jo",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Jerusalem_Islamic_Waqf",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Jerusalem_Islamic_Waqf",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (The Jerusalem times themselves sit behind an ASP.NET postback and were not retrieved; only the city option is quoted.; No source states that the al-Aqsa adhan follows the Jordanian timetable; the Jerusalem Waqf's own site was not found.; Competing candidates: Palestinian Ministry of Awqaf (palwakf.ps, states no method) and community mosques on Mawaqit (al-Aqsa page user-maintained, method not stat)",
+   "Qwen: contested (authorities: Candidate bodies not documented with a citable page: the Islamic Waqf Department in Jerusalem (under Jordan's Awqaf ministry, for al-Aqsa / East Jerusalem), the Palestinian Ministry of Awqaf (pal-wakf.ps showed no timetable page), the Islamic Council for Ifta in Israel, the Islamic Movement, and Israel's Sharia courts.; authorities: Jerusalem may follow the Jerusalem Waqf / Jordanian )"
+  ]
+ }
+}

@@ -1,0 +1,483 @@
+{
+ "group_id": "UZ.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T08:56:45Z"
+ },
+ "city_ids": [
+  "UZ/nukus",
+  "UZ/jizzakh",
+  "UZ/samarqand",
+  "UZ/shahrisabz",
+  "UZ/qarshi",
+  "UZ/toshkent-tashkent",
+  "UZ/namangan",
+  "UZ/andijon"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "UZ/nukus",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+      "source_type": "primary",
+      "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+      "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+      "quote_language": "uz",
+      "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namoz-vaqti.uz/",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+      "quote": "Nukus shahri",
+      "quote_language": "uz",
+      "quote_gloss_en": "Location option 'Nukus shahri' in the namoz-vaqti.uz prayer-times selector.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Covered by the Muslim Board of Uzbekistan's national taqvim (relayed per city by namoz-vaqti.uz); no regional authority, time-zone or community difference found.",
+     "doubts": [
+      "Muslim Board of Uzbekistan publishes no calculation parameters (see country record); muslim.uz was unreachable (connection refused) in this run.",
+      "Regional times appear to be Tashkent times shifted by a constant number of minutes per region (a kursiv.media daily table sourced from namoz-vaqti.uz shows Nukus +39 min on every prayer vs Toshkent); if the Board's taqvim uses fixed regional offsets rather than per-city calculation, the owner must decide whether to reproduce that. Not quoted here.",
+      "Nukus is in the Republic of Karakalpakstan (autonomous); no separate Karakalpak religious authority timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "UZ/jizzakh",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+      "source_type": "primary",
+      "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+      "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+      "quote_language": "uz",
+      "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namoz-vaqti.uz/",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+      "quote": "Jizzax shahri",
+      "quote_language": "uz",
+      "quote_gloss_en": "Location option 'Jizzax shahri' in the namoz-vaqti.uz prayer-times selector.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Covered by the Muslim Board of Uzbekistan's national taqvim (relayed per city by namoz-vaqti.uz); no regional authority, time-zone or community difference found.",
+     "doubts": [
+      "Muslim Board of Uzbekistan publishes no calculation parameters (see country record); muslim.uz was unreachable (connection refused) in this run.",
+      "Regional times appear to be Tashkent times shifted by a constant number of minutes per region (a kursiv.media daily table sourced from namoz-vaqti.uz shows Nukus +39 min on every prayer vs Toshkent); if the Board's taqvim uses fixed regional offsets rather than per-city calculation, the owner must decide whether to reproduce that. Not quoted here."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "UZ/samarqand",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+      "source_type": "primary",
+      "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+      "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+      "quote_language": "uz",
+      "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namoz-vaqti.uz/",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+      "quote": "Samarqand shahri",
+      "quote_language": "uz",
+      "quote_gloss_en": "Location option 'Samarqand shahri' in the namoz-vaqti.uz prayer-times selector.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Covered by the Muslim Board of Uzbekistan's national taqvim (relayed per city by namoz-vaqti.uz); no regional authority, time-zone or community difference found.",
+     "doubts": [
+      "Muslim Board of Uzbekistan publishes no calculation parameters (see country record); muslim.uz was unreachable (connection refused) in this run.",
+      "Regional times appear to be Tashkent times shifted by a constant number of minutes per region (a kursiv.media daily table sourced from namoz-vaqti.uz shows Nukus +39 min on every prayer vs Toshkent); if the Board's taqvim uses fixed regional offsets rather than per-city calculation, the owner must decide whether to reproduce that. Not quoted here."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "UZ/shahrisabz",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+      "source_type": "primary",
+      "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+      "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+      "quote_language": "uz",
+      "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namoz-vaqti.uz/",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+      "quote": "Shahrisabz shahri",
+      "quote_language": "uz",
+      "quote_gloss_en": "Location option 'Shahrisabz shahri' in the namoz-vaqti.uz prayer-times selector.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Covered by the Muslim Board of Uzbekistan's national taqvim (relayed per city by namoz-vaqti.uz); no regional authority, time-zone or community difference found.",
+     "doubts": [
+      "Muslim Board of Uzbekistan publishes no calculation parameters (see country record); muslim.uz was unreachable (connection refused) in this run.",
+      "Regional times appear to be Tashkent times shifted by a constant number of minutes per region (a kursiv.media daily table sourced from namoz-vaqti.uz shows Nukus +39 min on every prayer vs Toshkent); if the Board's taqvim uses fixed regional offsets rather than per-city calculation, the owner must decide whether to reproduce that. Not quoted here."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "UZ/qarshi",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "regional_authority"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+      "source_type": "primary",
+      "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+      "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+      "quote_language": "uz",
+      "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namoz-vaqti.uz/",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+      "quote": "Qarshi shahri",
+      "quote_language": "uz",
+      "quote_gloss_en": "Location option 'Qarshi shahri' in the namoz-vaqti.uz prayer-times selector.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://nasafziyo.uz/index.php?do=static&page=maszhid-namoz-vatlari",
+      "source_type": "primary",
+      "publisher": "Qashqadaryo regional representation of the Muslim Board of Uzbekistan (nasafziyo.uz)",
+      "quote": "Масжид намоз вақтлари",
+      "quote_language": "uz",
+      "quote_gloss_en": "Mosque prayer times (page heading on the official site of the Board's Qashqadaryo regional representation; its widget shows times for Qarshi).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Qarshi follows the Muslim Board of Uzbekistan; its Qashqadaryo regional representation (part of the same Board) shows Qarshi times on its own site, with no sign of different parameters.",
+     "doubts": [
+      "Muslim Board of Uzbekistan publishes no calculation parameters (see country record); muslim.uz was unreachable (connection refused) in this run.",
+      "Regional times appear to be Tashkent times shifted by a constant number of minutes per region (a kursiv.media daily table sourced from namoz-vaqti.uz shows Nukus +39 min on every prayer vs Toshkent); if the Board's taqvim uses fixed regional offsets rather than per-city calculation, the owner must decide whether to reproduce that. Not quoted here.",
+      "nasafziyo.uz is the Board's own regional office, not a separate authority; its page does not say whether its 'Masjid namoz vaqtlari' are congregation (jamaat) times or calculated start times, nor whether they differ from the national taqvim."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "UZ/toshkent-tashkent",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+      "source_type": "primary",
+      "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+      "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+      "quote_language": "uz",
+      "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namoz-vaqti.uz/",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+      "quote": "Toshkent shahri",
+      "quote_language": "uz",
+      "quote_gloss_en": "Location option 'Toshkent shahri' in the namoz-vaqti.uz prayer-times selector.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Tashkent is the Board's reference city (muslim.uz header shows Toshkent shahri times per the country record); no difference.",
+     "doubts": [
+      "Muslim Board of Uzbekistan publishes no calculation parameters (see country record); muslim.uz was unreachable (connection refused) in this run.",
+      "Regional times appear to be Tashkent times shifted by a constant number of minutes per region (a kursiv.media daily table sourced from namoz-vaqti.uz shows Nukus +39 min on every prayer vs Toshkent); if the Board's taqvim uses fixed regional offsets rather than per-city calculation, the owner must decide whether to reproduce that. Not quoted here."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "UZ/namangan",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+      "source_type": "primary",
+      "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+      "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+      "quote_language": "uz",
+      "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namoz-vaqti.uz/",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+      "quote": "Namangan shahri",
+      "quote_language": "uz",
+      "quote_gloss_en": "Location option 'Namangan shahri' in the namoz-vaqti.uz prayer-times selector.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Covered by the Muslim Board of Uzbekistan's national taqvim (relayed per city by namoz-vaqti.uz); no regional authority, time-zone or community difference found.",
+     "doubts": [
+      "Muslim Board of Uzbekistan publishes no calculation parameters (see country record); muslim.uz was unreachable (connection refused) in this run.",
+      "Regional times appear to be Tashkent times shifted by a constant number of minutes per region (a kursiv.media daily table sourced from namoz-vaqti.uz shows Nukus +39 min on every prayer vs Toshkent); if the Board's taqvim uses fixed regional offsets rather than per-city calculation, the owner must decide whether to reproduce that. Not quoted here."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "UZ/andijon",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+      "source_type": "primary",
+      "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+      "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+      "quote_language": "uz",
+      "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz",
+      "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namoz-vaqti.uz/",
+      "source_type": "secondary",
+      "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+      "quote": "Andijon shahri",
+      "quote_language": "uz",
+      "quote_gloss_en": "Location option 'Andijon shahri' in the namoz-vaqti.uz prayer-times selector.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Covered by the Muslim Board of Uzbekistan's national taqvim (relayed per city by namoz-vaqti.uz); no regional authority, time-zone or community difference found.",
+     "doubts": [
+      "Muslim Board of Uzbekistan publishes no calculation parameters (see country record); muslim.uz was unreachable (connection refused) in this run.",
+      "Regional times appear to be Tashkent times shifted by a constant number of minutes per region (a kursiv.media daily table sourced from namoz-vaqti.uz shows Nukus +39 min on every prayer vs Toshkent); if the Board's taqvim uses fixed regional offsets rather than per-city calculation, the owner must decide whether to reproduce that. Not quoted here."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

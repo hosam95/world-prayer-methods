@@ -1,0 +1,65 @@
+{
+ "group_id": "MV.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T08:56:45Z"
+ },
+ "city_ids": [
+  "MV/male"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "MV/male",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://apps.apple.com/us/app/-/id673543869",
+      "source_type": "secondary",
+      "publisher": "Namaadhu app (App Store listing)",
+      "quote": "The prayer times this app gives you are the prayer times you'll find on your islamic calendar publish by the authorities. They will be accurate to the minute! And that's not all, this app also lists prayer times for all (well, almost all) islands of Maldives.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://github.com/WovenCoast/mv-prayertimes",
+      "source_type": "secondary",
+      "publisher": "WovenCoast/mv-prayertimes (GitHub)",
+      "quote": "This package uses a JSON replicate of the database used in the salatmv app.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Malé is the capital and follows the authorities' published island timetable; apps reproduce these per-island tables, but no ministry page could be read.",
+     "doubts": [
+      "islamicaffairs.gov.mv returns HTTP 403 to plain HTTP; no primary ministry timetable or method found.",
+      "Maldives times appear to be published per island (tabulated, not a single formula); Malé's row in the salatmv database could serve as reference."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

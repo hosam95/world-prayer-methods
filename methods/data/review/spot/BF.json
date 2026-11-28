@@ -1,0 +1,43 @@
+{
+  "iso2": "BF",
+  "reviewed_by": "claude-subagent",
+  "batch": "s08",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "FAIB is the national umbrella federation; evidence only from secondary press. Its site faib.bf reported hijacked and the Facebook timetable is login-walled. The Mouvement sunnite (own Eid slots in Bobo-Dioulasso) is noted in doubts."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 5,
+      "note": "lefaso.net quotes (Ramadan start, Facebook calendar by region) are used correctly. The wakatsera 'horaires des prieres' quote is about Tabaski (Eid) prayer venues in 2024, not daily times. The timesprayers.com MWL claim was rejected (quote not in page), though the page does say Ligue Islamique Mondiale in other words; it is an app default anyway."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 (no Fajr/Isha parameters) follows."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 10,
+      "note": "All 10 inherit FAIB with medium confidence; copy-paste reasoning but consistent. The Sunni Movement split in Bobo-Dioulasso is in doubts but raises no flag."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "https://www.wakatsera.com/tabaski-les-horaires-des-prieres-au-niveau-des-grands-espaces-a-ouagadougou/",
+      "description": "Quote is about Eid prayer times and places (Tabaski 2024) and is stored as a usage claim for the daily timetable."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "BF/bobo-dioulasso",
+      "description": "Sunni Movement holds separate Eid slots there; no sectarian-split flag raised by the script."
+    }
+  ],
+  "owner_points": [
+    "FAIB publishes no readable method (Facebook only). Owner must decide the method with no primary source, and whether the Mouvement sunnite split matters for Bobo-Dioulasso."
+  ]
+}

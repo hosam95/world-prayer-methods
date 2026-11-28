@@ -1,0 +1,339 @@
+{
+ "iso2": "ME",
+ "country": "Montenegro",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "ME",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Community in Montenegro",
+      "name_original": "Islamska zajednica u Crnoj Gori",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://www.monteislam.com/vaktija"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.danas.rs/vesti/drustvo/zukorlic-nema-sta-da-trazi-ovde/",
+      "source_type": "secondary",
+      "publisher": "Danas (daily, Belgrade)",
+      "quote": "Islamska zajednica u Crnoj Gori na čelu sa reisom Rifatom Fejzićem, uživa puni legitimitet na čitavoj teritoriji Crne Gore, a država štiti njen pravni status, saopštila je Mešovita komisija crnogorske vlade i te verske zajednice u CG.",
+      "quote_language": "sr",
+      "quote_gloss_en": "The Islamic Community in Montenegro led by reis Rifat Fejzić enjoys full legitimacy on the whole territory of Montenegro, and the state protects its legal status, said the Mixed Commission of the Montenegrin government and that religious community.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.monteislam.com/vaktija",
+      "source_type": "primary",
+      "publisher": "monteislam.com (portal of the Islamic Community in Montenegro)",
+      "quote": "Namaska vremena za Crnu Goru — dnevni pregled i mjesečni takvim.",
+      "quote_language": "sr",
+      "quote_gloss_en": "Prayer times for Montenegro: daily overview and monthly calendar (12 towns incl. Podgorica).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Islamic Community in Montenegro is recognised by the state as the Muslim body for all of Montenegro, and monteislam.com publishes a vaktija for Montenegrin towns.",
+     "doubts": [
+      "monteislam.com calls itself the official portal of the Islamic Community only in its meta description (not in the plain page text); its status is therefore only partly verifiable.",
+      "Cetinje is not in the vaktija's list of towns (Podgorica is)."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No stated parameters found. Own back-calculation from the Podgorica October 2026 table (not evidence): Fajr ~19.4 deg, Isha ~17.7 deg, sunrise ~-8 min, Dhuhr ~+1, standard Asr ~0, Maghrib ~+8 min. All 12 towns share Podgorica's times shifted by whole minutes."
+     },
+     "official_timetable_url": "https://www.monteislam.com/vaktija",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.monteislam.com/vaktija",
+       "source_type": "primary",
+       "publisher": "monteislam.com (portal of the Islamic Community in Montenegro)",
+       "quote": "Namaska vremena za Crnu Goru — dnevni pregled i mjesečni takvim.",
+       "quote_language": "sr",
+       "quote_gloss_en": "Prayer times for Montenegro: daily overview and monthly calendar.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "A vaktija is published but no page states its angles, Asr school or ihtiyat minutes.",
+      "doubts": [
+       "Fajr/Isha angles not stated.",
+       "Asr school and offsets not stated.",
+       "Whether it follows the Bosnian (Rijaset IZ BiH) vaktija model, which the town-shift pattern suggests, is not evidenced."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "ME/podgorica",
+     "place_name": "Podgorica",
+     "rows": [
+      {
+       "date": "2026-10-01",
+       "fajr": "04:59",
+       "sunrise": "06:32",
+       "dhuhr": "12:34",
+       "asr": "15:49",
+       "maghrib": "18:33",
+       "isha": "19:57"
+      },
+      {
+       "date": "2026-10-06",
+       "fajr": "05:05",
+       "sunrise": "06:37",
+       "dhuhr": "12:32",
+       "asr": "15:43",
+       "maghrib": "18:24",
+       "isha": "19:49"
+      },
+      {
+       "date": "2026-10-11",
+       "fajr": "05:10",
+       "sunrise": "06:43",
+       "dhuhr": "12:31",
+       "asr": "15:37",
+       "maghrib": "18:16",
+       "isha": "19:40"
+      },
+      {
+       "date": "2026-10-16",
+       "fajr": "05:16",
+       "sunrise": "06:49",
+       "dhuhr": "12:30",
+       "asr": "15:30",
+       "maghrib": "18:08",
+       "isha": "19:32"
+      },
+      {
+       "date": "2026-10-21",
+       "fajr": "05:22",
+       "sunrise": "06:55",
+       "dhuhr": "12:29",
+       "asr": "15:24",
+       "maghrib": "18:00",
+       "isha": "19:25"
+      },
+      {
+       "date": "2026-10-26",
+       "fajr": "04:27",
+       "sunrise": "06:01",
+       "dhuhr": "11:28",
+       "asr": "14:19",
+       "maghrib": "16:53",
+       "isha": "18:18"
+      },
+      {
+       "date": "2026-10-31",
+       "fajr": "04:33",
+       "sunrise": "06:07",
+       "dhuhr": "11:28",
+       "asr": "14:13",
+       "maghrib": "16:46",
+       "isha": "18:12"
+      }
+     ],
+     "column_notes": "Columns: fajr=Zora, sunrise=Izlazak, dhuhr=Podne, asr=Ikindija, maghrib=Akšam, isha=Jacija.",
+     "notes": "Table 'Namaska vremena za Podgorica, oktobar 2026.' Page says times are computed for Podgorica (19.5° Fajr, 17.5° Isha, standard Asr) and aligned with the official takvim of the Islamic Community. DST change from 25 Oct."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "ME",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Community in Montenegro",
+    "name_original": "Islamska zajednica u Crnoj Gori",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.monteislam.com/vaktija",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No stated parameters found. Own back-calculation from the Podgorica October 2026 table (not evidence): Fajr ~19.4 deg, Isha ~17.7 deg, sunrise ~-8 min, Dhuhr ~+1, standard Asr ~0, Maghrib ~+8 min. All 12 towns share Podgorica's times shifted by whole minutes."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.danas.rs/vesti/drustvo/zukorlic-nema-sta-da-trazi-ovde/",
+    "source_type": "secondary",
+    "publisher": "Danas (daily, Belgrade)",
+    "quote": "Islamska zajednica u Crnoj Gori na čelu sa reisom Rifatom Fejzićem, uživa puni legitimitet na čitavoj teritoriji Crne Gore, a država štiti njen pravni status, saopštila je Mešovita komisija crnogorske vlade i te verske zajednice u CG.",
+    "quote_language": "sr",
+    "quote_gloss_en": "The Islamic Community in Montenegro led by reis Rifat Fejzić enjoys full legitimacy on the whole territory of Montenegro, and the state protects its legal status, said the Mixed Commission of the Montenegrin government and that religious community.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.monteislam.com/vaktija",
+    "source_type": "primary",
+    "publisher": "monteislam.com (portal of the Islamic Community in Montenegro)",
+    "quote": "Namaska vremena za Crnu Goru — dnevni pregled i mjesečni takvim.",
+    "quote_language": "sr",
+    "quote_gloss_en": "Prayer times for Montenegro: daily overview and monthly calendar (12 towns incl. Podgorica).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.monteislam.com/vaktija",
+    "source_type": "primary",
+    "publisher": "monteislam.com (portal of the Islamic Community in Montenegro)",
+    "quote": "Namaska vremena za Crnu Goru — dnevni pregled i mjesečni takvim.",
+    "quote_language": "sr",
+    "quote_gloss_en": "Prayer times for Montenegro: daily overview and monthly calendar.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Islamic Community in Montenegro is recognised by the state as the Muslim body for all of Montenegro, and monteislam.com publishes a vaktija for Montenegrin towns. | a1: A vaktija is published but no page states its angles, Asr school or ihtiyat minutes.",
+   "doubts": [
+    "monteislam.com calls itself the official portal of the Islamic Community only in its meta description (not in the plain page text); its status is therefore only partly verifiable.",
+    "Cetinje is not in the vaktija's list of towns (Podgorica is).",
+    "Fajr/Isha angles not stated.",
+    "Asr school and offsets not stated.",
+    "Whether it follows the Bosnian (Rijaset IZ BiH) vaktija model, which the town-shift pattern suggests, is not evidenced."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://www.danas.rs/vesti/drustvo/zukorlic-nema-sta-da-trazi-ovde/",
+    "domain": "danas.rs",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

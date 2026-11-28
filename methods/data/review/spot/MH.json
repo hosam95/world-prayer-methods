@@ -1,0 +1,37 @@
+{
+  "iso2": "MH",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "No country authority; the city file lists the Ahmadiyya Baet-Ul-Ahad mosque in Majuro as c1, fair since it is the only mosque."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Wikipedia quote (mosque opened 2012, only mosque in the country) supports c1 as the only mosque; no method claimed."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: no authority found or no parameters on file."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Majuro fits. Edge case tagged diaspora although it is a sectarian (Ahmadiyya) congregation in its own country."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "MH/majro-majuro",
+      "description": "Edge case diaspora does not fit; the real caveat is that the only mosque is Ahmadiyya (sect-specific)."
+    }
+  ],
+  "owner_points": [
+    "Whether an Ahmadiyya-only congregation is a basis for any method; no timetable on file."
+  ]
+}

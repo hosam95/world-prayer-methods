@@ -1,0 +1,110 @@
+{
+ "city_id": "MO/macau-zhuhai",
+ "city": "Macau - Zhuhai",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MO/macau-zhuhai",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Islamic Association of Macau (Macau Mosque)",
+   "name_original": "澳門伊斯蘭會 / Associação Islâmica de Macau",
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "MO/macau-zhuhai"
+   ],
+   "community": "local Muslim community",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No published timetable or calculation method found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Macau",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Islamic Association of Macau (IAM; Chinese: 澳門伊斯蘭會; Portuguese: Associação Islâmica de Macau) is an Islamic organization in Macau founded in 1935.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The Islamic Association of Macau runs the territory's only mosque (Macau Mosque, Ramal dos Mouros); no timetable or method published by it was found.",
+   "doubts": [
+    "Wikipedia says the Islamic Union of Hong Kong funds the IAM; whether Macau follows Hong Kong (Islamic Union) timetables is unverified.",
+    "Zhuhai (mainland China) side not researched separately; the China Islamic Association applies there if a mainland authority is found.",
+    "Calculator sites (IslamicFinder, pray.zone, gtaf, esalah, etc.) use differing default methods (MWL, Karachi, ISNA); none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "c1",
+  "authority_name": "Islamic Association of Macau (Macau Mosque)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published timetable or calculation method found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Macau",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

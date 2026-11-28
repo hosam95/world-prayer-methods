@@ -1,0 +1,64 @@
+{
+ "city_id": "IQ/al-mushahidah",
+ "applies": "community_split",
+ "authority_id": "a2",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "sectarian_split"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://imam-us.org/prayer-time-apps",
+   "source_type": "secondary",
+   "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+   "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://imam-us.org/prayer-time-apps",
+   "source_type": "secondary",
+   "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
+   "quote": "The standard utilized by the Office in Najaf al-Ashraf determines the onset of dawn based on the widely accepted astronomical calculation of an 18-degree angle. Because establishing the exact entry of prayer time remains the personal responsibility of each individual believer (mukallaf), those who wish to practice religious precaution (ihtiyat) may choose to delay their Fajr prayer by approximately 15 minutes. This adjustment corresponds to a 16-degree angle, which is the calculation method adopted by certain other Islamic astronomical centers.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "offsets_min": {
+     "fajr": 15
+    }
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://apps.apple.com/us/app/id1497907678",
+   "source_type": "secondary",
+   "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
+   "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+   "quote_language": "ar",
+   "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Small town north of Baghdad in a mainly Sunni rural belt (not verified from a source): Sunni mosques would follow the Sunni Endowment, whose parameters were not found; Shia residents a1.",
+  "doubts": [
+   "Sectarian make-up of Al Mushahidah (believed mainly Sunni) was not confirmed by a source; which side's timetable local mosques use is unknown.",
+   "a1 parameters beyond Fajr 18 deg (+15 min optional precaution) are unverified: Isha, Maghrib (sunset and Maghrib listed separately), Asr; nojumi.org is JavaScript-rendered.",
+   "Sunni side: a2 (Dar al-Ifta) has no timetable; the Sunni Endowment (Diwan al-Waqf al-Sunni) is reported to publish a timetable, but no static page with its parameters was found (doaj.org abstract blocked by Cloudflare)."
+  ],
+  "contested": false
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "iso2": "ES",
+ "reviewed_by": "claude-subagent",
+ "batch": "s13",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "CIE is the real legal representative body of Spanish Muslims, but nothing shows it publishes prayer times; it is listed only as the nearest national body. UCIDE, Junta Islamica and Mawaqit mosques are not listed."
+  },
+  "claims": {
+   "result": "ok",
+   "note": "Both claims quote the same Wikipedia sentence and only support that the CIE exists and represents Muslims in Spain; supports is empty, so no parameter rests on them. The 'usage' label is not backed by the quote.",
+   "checked": 2
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no parameters, no national authority."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "All 7 cities (Barcelona, Bilbao, Madrid, Malaga, Seville, Valencia, Zaragoza) inherit a1 with no flags; identical answers, none city-specific. No latitude or time-zone issue (Canary Islands not sampled).",
+   "checked": 7
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://en.wikipedia.org/wiki/Islamic_Commission_of_Spain",
+   "description": "The second claim is tagged 'usage' but repeats the authority_scope sentence, which says nothing about prayer times or method."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "ES",
+   "description": "From recollection (unverified): UCIDE (Union de Comunidades Islamicas de Espana) and the Junta Islamica de Espana are other Spanish bodies; the Junta Islamica has published prayer calendars. Not checked here."
+  }
+ ],
+ "owner_points": [
+  "Spain has no sourced method at all (T4). Decide the fallback and whether a UCIDE/Junta Islamica search is wanted. Rests on data/countries/ES.json (qwen_judgment doubts)."
+ ]
+}

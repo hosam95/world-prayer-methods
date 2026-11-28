@@ -1,0 +1,45 @@
+{
+ "city_id": "LU/luxembourg-ville",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": ["high_latitude"],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://shoura.lu/en/harmonisation-of-prayer-times-in-the-grand-duchy-of-luxembourg/",
+   "source_type": "primary",
+   "publisher": "Shoura - Assembly of the Muslim Community of the Grand Duchy of Luxembourg",
+   "quote": "took the decision to unify the prayer times for all associations affiliated to the Shoura, taking into account the following opinions: Opinion of the European Fatwa Council symposium, held in Istanbul on 26 and 27 September 2020 after 4 years of research in the field of astrology and Islamic sciences;",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://shoura.lu/en/harmonisation-of-prayer-times-in-the-grand-duchy-of-luxembourg/",
+   "source_type": "primary",
+   "publisher": "Shoura - Assembly of the Muslim Community of the Grand Duchy of Luxembourg",
+   "quote": "This decision is documented in writing, based on the research findings of the European Fatwa Council which took 4 years to develop and was taken on the basis of the opinion of the majority of Imams employed in Luxembourg.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "No separate city authority: the Shoura (a1) unified prayer times for all its affiliated associations in the Grand Duchy (Feb 2023), basing them on the European Council for Fatwa and Research timetable work from its Istanbul symposium of 26-27 September 2020. Luxembourg-Ville therefore follows the national Shoura timetable; its high-latitude handling is whatever the ECFR 2020 timetable does.",
+  "doubts": [
+   "The Shoura page does not state angles, offsets or the high-latitude rule; it refers to the ECFR decision, which 'can be consulted on request at the Shoura'.",
+   "The 2026 Shoura timetable PDF (https://shoura.lu/wp-content/uploads/2026/09/Prayer-Timetable-2026-EN.pdf) is a Canva export; no text could be extracted here (pypdf not installed, WebFetch saw no text), so rows and any footnote were not read.",
+   "Whether all Luxembourg mosques (e.g. Turkish Diyanet-affiliated ones) follow the Shoura timetable was not checked."
+  ],
+  "contested": false
+ }
+}

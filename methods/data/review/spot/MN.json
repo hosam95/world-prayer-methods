@@ -1,0 +1,37 @@
+{
+  "iso2": "MN",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Muftiat is called the primary state-recognized religious association by Wikipedia (secondary); typed community, so no national authority is a labelling matter."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 1,
+      "note": "The single Wikipedia quote supports the Muftiat's status; no method claimed."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 right: no parameters."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Ulaanbaatar fits. Its latitude (47.9 N) is under the 48.5 flag; the Qwen note on the 48.6 N limit for 18 deg is its own calculation."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "wrong_authority",
+      "record": "MN",
+      "description": "a1 typed scope=community although described as the state-recognised primary body."
+    }
+  ],
+  "owner_points": [
+    "Mostly Kazakh Muslims (Bayan-Olgii): whether Kazakhstan (QMDB) timetables should be used is an owner decision; nothing on file. Possible Fajr/Isha issue near the June solstice at 47.9 N."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "city_id": "MX/saltillo",
+ "city": "Saltillo",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MX/saltillo",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No mosque or Islamic centre in Saltillo with published times or a method was found. Mexico has no national prayer-time authority.",
+   "doubts": [
+    "Nearest communities found in searches are in Torreón (Suraya Mosque, mostly Shia attendees per Wikipedia) and Monterrey (Centro Islámico del Norte); neither had a timetable or method found, and neither is evidence for Saltillo.",
+    "Time zone America/Monterrey equals central Mexico time (UTC-6, no DST since 2022); no method implication.",
+    "AlAdhan's ISNA default for Mexico is not evidence; Mexico has no national prayer-time authority (country research found none)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

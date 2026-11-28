@@ -1,0 +1,454 @@
+{
+ "iso2": "AF",
+ "country": "Afghanistan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 257,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "AF",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Guidance, Hajj and Religious Affairs (Islamic Emirate of Afghanistan)",
+      "name_original": "وزارت ارشاد، حج و اوقاف",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [
+       "AF/kabul-kabul"
+      ],
+      "community": null,
+      "official_timetable_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://mohia.gov.af/",
+      "source_type": "primary",
+      "publisher": "Ministry of Guidance, Hajj and Religious Affairs (mohia.gov.af)",
+      "quote": "وزارت ارشاد، حج و اوقاف عالی ترین نهاد دینی در سطح کشور بوده و متعهد به ارائه خدمات دینی برای هموطنان عزیز می باشد",
+      "quote_language": "fa",
+      "quote_gloss_en": "The Ministry of Guidance, Hajj and Religious Affairs is the highest religious body at the national level and is committed to providing religious services to our dear compatriots.",
+      "supports": {},
+      "retrieved_at": "2026-02-11"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+      "source_type": "primary",
+      "publisher": "Ministry of Guidance, Hajj and Religious Affairs (mohia.gov.af)",
+      "quote": "اوقات نماز های پنجگانه شهر کابل",
+      "quote_language": "fa",
+      "quote_gloss_en": "Prayer times of the five daily prayers of Kabul city (page title, linking to the official PDF table اوقات نماز دری.pdf).",
+      "supports": {},
+      "retrieved_at": "2026-02-11"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "AF",
+      "source_url": "https://mohia.gov.af/sites/default/files/2025-02/%D8%A7%D9%88%D9%82%D8%A7%D8%AA%20%D9%86%D9%85%D8%A7%D8%B2%20%D9%88%D8%B2%D8%A7%D8%B1%D8%AA%20%D8%AD%D8%AC%20%D9%88%20%D8%A7%D9%88%D9%82%D8%A7%D9%81%201.pdf",
+      "quote": "جدول دايمى اوقات نماز هاي پنجگانه شهر کابل و نواحي آن",
+      "quote_language": "fa",
+      "why": "Shows the ministry's official timetable is a permanent table for Kabul city and its surroundings, so its documented coverage is at least Kabul, not yet confirmed nationwide."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "A primary source (the ministry's own site) shows the Ministry of Guidance, Hajj and Religious Affairs describes itself as the highest religious body in the country and publishes an official Kabul prayer-time table, but no timetable pages for the other provinces/cities were found on the site.",
+     "doubts": [
+      "Whether the ministry publishes official timetables for all provinces (Herat, Kandahar, Balkh, etc.) could not be verified; only the Kabul table was found.",
+      "The official PDF table is a PDF and could not be read directly, so its city coverage beyond Kabul is based on a search snippet only.",
+      "It is unclear how widely the ministry's timetable is actually used across Afghanistan versus community or app-based times."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 641,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 18,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "hanafi",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No methodology statement is published on mohia.gov.af; the official timetable is a 1-page scanned PDF with no text layer, so no primary quote of the angles could be obtained. Secondary sources (afghanistan.af, PrayTimes) agree on University of Islamic Sciences, Karachi method for Afghanistan: Fajr 18 deg, Isha 18 deg, Maghrib at sunset, Asr shadow 2x (Hanafi, described as مستحب/mustahab). A Shia portal also lists the Tehran method (Fajr 16, Isha 14) for Ja'fari communities in Afghanistan. No fixed minute offsets, ihtiyat or high-latitude rule found (max city latitude 36.7 deg, so high-latitude handling is likely irrelevant in practice)."
+     },
+     "official_timetable_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+       "source_type": "primary",
+       "publisher": "Ministry of Guidance, Hajj and Religious Affairs (mohia.gov.af)",
+       "quote": "https://mohia.gov.af/sites/default/files/2025-02/%D8%A7%D9%88%D9%82%D8%A7%D8%AA%20%D9%86%D9%85%D8%A7%D8%B2%20%D8%AF%D8%B1%DB%8C.pdf",
+       "quote_language": "fa",
+       "quote_gloss_en": "URL of the official permanent prayer-times table PDF ('اوقات نماز دری') linked from the ministry's Kabul five-prayer timetable page",
+       "supports": {},
+       "retrieved_at": "2026-07-02"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://afghanistan.af/pages/namaz/",
+       "source_type": "secondary",
+       "publisher": "afghanistan.af (Afghan national portal)",
+       "quote": "روش: دانشگاه علوم اسلامی کراچی · فجر ۱۸° · عشا ۱۸°",
+       "quote_language": "fa",
+       "quote_gloss_en": "Method: University of Islamic Sciences, Karachi - Fajr 18 degrees - Isha 18 degrees (listed under the Hanafi section for Afghanistan)",
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-07-02"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://afghanistan.af/pages/namaz/",
+       "source_type": "secondary",
+       "publisher": "afghanistan.af (Afghan national portal)",
+       "quote": "وقت عصر: سایه شاخص = ۲ برابر طول + سایه ظهر (مستحب)",
+       "quote_language": "fa",
+       "quote_gloss_en": "Asr time: indicator shadow = 2 times (the object's) length + noon shadow (mustahab) - i.e. Hanafi 2x shadow",
+       "supports": {
+        "asr_school": "hanafi"
+       },
+       "retrieved_at": "2026-07-02"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://praytimes.org/docs/methods",
+       "source_type": "secondary",
+       "publisher": "PrayTimes.org",
+       "quote": "Pakistan, Afghanistan, Bangladesh, India",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-07-02"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://praytimes.org/docs/methods",
+       "source_type": "secondary",
+       "publisher": "PrayTimes.org",
+       "quote": "Karachi 18° 18° = Sensetmid Sunset to Sunrise",
+       "quote_language": "en",
+       "quote_gloss_en": "Karachi method row of the parameter table: Fajr angle 18 degrees, Isha angle 18 degrees, Maghrib at sunset (cells flattened)",
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-07-02"
+      }
+     ],
+     "findings": [
+      {
+       "category": "official_timetable",
+       "country": "AF",
+       "source_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+       "quote": "لینک جدول",
+       "quote_language": "fa",
+       "why": "The ministry's only published Kabul prayer-times table is a 1-page scanned PDF with no text layer, so its parameters cannot be machine-verified."
+      },
+      {
+       "category": "other",
+       "country": "AF",
+       "source_url": "https://afghanistan.af/pages/namaz/",
+       "quote": "روش: انستیتوی ژئوفیزیک دانشگاه تهران · فجر ۱۶° · عشا ۱۴°",
+       "quote_language": "fa",
+       "why": "Shows Afghanistan's Shia (Ja'fari) communities use a second method (Tehran 16/14, Maghrib 4 min after sunset), so a city-level package may need to support both Hanafi and Ja'fari tables for AF."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Two independent secondary sources agree on the Karachi method (Fajr 18, Isha 18, Maghrib sunset, Hanafi Asr) for Afghanistan, matching the unsourced hints, but no primary statement from mohia.gov.af could be read because the official timetable is a scanned single-page PDF with no text layer.",
+      "doubts": [
+       "The ministry's official PDF could not be read (scan, no text layer), so the angles are not confirmed by a primary source.",
+       "No information found on precaution (ihtiyat) minute offsets in the ministry's table.",
+       "No high-latitude rule published; likely moot since the highest major-city latitude is 36.7 deg.",
+       "It is unverified whether the ministry's single table follows the Hanafi or a mixed method, given Shia communities in Afghanistan use the Tehran method."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "AF",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Guidance, Hajj and Religious Affairs (Islamic Emirate of Afghanistan)",
+    "name_original": "وزارت ارشاد، حج و اوقاف",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [
+     "AF/kabul-kabul"
+    ],
+    "community": null,
+    "official_timetable_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No methodology statement is published on mohia.gov.af; the official timetable is a 1-page scanned PDF with no text layer, so no primary quote of the angles could be obtained. Secondary sources (afghanistan.af, PrayTimes) agree on University of Islamic Sciences, Karachi method for Afghanistan: Fajr 18 deg, Isha 18 deg, Maghrib at sunset, Asr shadow 2x (Hanafi, described as مستحب/mustahab). A Shia portal also lists the Tehran method (Fajr 16, Isha 14) for Ja'fari communities in Afghanistan. No fixed minute offsets, ihtiyat or high-latitude rule found (max city latitude 36.7 deg, so high-latitude handling is likely irrelevant in practice)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://mohia.gov.af/",
+    "source_type": "primary",
+    "publisher": "Ministry of Guidance, Hajj and Religious Affairs (mohia.gov.af)",
+    "quote": "وزارت ارشاد، حج و اوقاف عالی ترین نهاد دینی در سطح کشور بوده و متعهد به ارائه خدمات دینی برای هموطنان عزیز می باشد",
+    "quote_language": "fa",
+    "quote_gloss_en": "The Ministry of Guidance, Hajj and Religious Affairs is the highest religious body at the national level and is committed to providing religious services to our dear compatriots.",
+    "supports": {},
+    "retrieved_at": "2026-02-11"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+    "source_type": "primary",
+    "publisher": "Ministry of Guidance, Hajj and Religious Affairs (mohia.gov.af)",
+    "quote": "اوقات نماز های پنجگانه شهر کابل",
+    "quote_language": "fa",
+    "quote_gloss_en": "Prayer times of the five daily prayers of Kabul city (page title, linking to the official PDF table اوقات نماز دری.pdf).",
+    "supports": {},
+    "retrieved_at": "2026-02-11"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+    "source_type": "primary",
+    "publisher": "Ministry of Guidance, Hajj and Religious Affairs (mohia.gov.af)",
+    "quote": "https://mohia.gov.af/sites/default/files/2025-02/%D8%A7%D9%88%D9%82%D8%A7%D8%AA%20%D9%86%D9%85%D8%A7%D8%B2%20%D8%AF%D8%B1%DB%8C.pdf",
+    "quote_language": "fa",
+    "quote_gloss_en": "URL of the official permanent prayer-times table PDF ('اوقات نماز دری') linked from the ministry's Kabul five-prayer timetable page",
+    "supports": {},
+    "retrieved_at": "2026-07-02"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://afghanistan.af/pages/namaz/",
+    "source_type": "secondary",
+    "publisher": "afghanistan.af (Afghan national portal)",
+    "quote": "روش: دانشگاه علوم اسلامی کراچی · فجر ۱۸° · عشا ۱۸°",
+    "quote_language": "fa",
+    "quote_gloss_en": "Method: University of Islamic Sciences, Karachi - Fajr 18 degrees - Isha 18 degrees (listed under the Hanafi section for Afghanistan)",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-07-02"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://afghanistan.af/pages/namaz/",
+    "source_type": "secondary",
+    "publisher": "afghanistan.af (Afghan national portal)",
+    "quote": "وقت عصر: سایه شاخص = ۲ برابر طول + سایه ظهر (مستحب)",
+    "quote_language": "fa",
+    "quote_gloss_en": "Asr time: indicator shadow = 2 times (the object's) length + noon shadow (mustahab) - i.e. Hanafi 2x shadow",
+    "supports": {
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-07-02"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://praytimes.org/docs/methods",
+    "source_type": "secondary",
+    "publisher": "PrayTimes.org",
+    "quote": "Pakistan, Afghanistan, Bangladesh, India",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-02"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://praytimes.org/docs/methods",
+    "source_type": "secondary",
+    "publisher": "PrayTimes.org",
+    "quote": "Karachi 18° 18° = Sensetmid Sunset to Sunrise",
+    "quote_language": "en",
+    "quote_gloss_en": "Karachi method row of the parameter table: Fajr angle 18 degrees, Isha angle 18 degrees, Maghrib at sunset (cells flattened)",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-07-02"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "AF",
+    "source_url": "https://mohia.gov.af/sites/default/files/2025-02/%D8%A7%D9%88%D9%82%D8%A7%D8%AA%20%D9%86%D9%85%D8%A7%D8%B2%20%D9%88%D8%B2%D8%A7%D8%B1%D8%AA%20%D8%AD%D8%AC%20%D9%88%20%D8%A7%D9%88%D9%82%D8%A7%D9%81%201.pdf",
+    "quote": "جدول دايمى اوقات نماز هاي پنجگانه شهر کابل و نواحي آن",
+    "quote_language": "fa",
+    "why": "Shows the ministry's official timetable is a permanent table for Kabul city and its surroundings, so its documented coverage is at least Kabul, not yet confirmed nationwide."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: A primary source (the ministry's own site) shows the Ministry of Guidance, Hajj and Religious Affairs describes itself as the highest religious body in the country and publishes an official Kabul prayer-time table, but no timetable pages for the other provinces/cities were found on the site. | a1: Two independent secondary sources agree on the Karachi method (Fajr 18, Isha 18, Maghrib sunset, Hanafi Asr) for Afghanistan, matching the unsourced hints, but no primary statement from mohia.gov.af could be read because the official timetable is a scanned single-page PDF with no text layer.",
+   "doubts": [
+    "Whether the ministry publishes official timetables for all provinces (Herat, Kandahar, Balkh, etc.) could not be verified; only the Kabul table was found.",
+    "The official PDF table is a PDF and could not be read directly, so its city coverage beyond Kabul is based on a search snippet only.",
+    "It is unclear how widely the ministry's timetable is actually used across Afghanistan versus community or app-based times.",
+    "The ministry's official PDF could not be read (scan, no text layer), so the angles are not confirmed by a primary source.",
+    "No information found on precaution (ihtiyat) minute offsets in the ministry's table.",
+    "No high-latitude rule published; likely moot since the highest major-city latitude is 36.7 deg.",
+    "It is unverified whether the ministry's single table follows the Hanafi or a mixed method, given Shia communities in Afghanistan use the Tehran method."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://mohia.gov.af/",
+    "domain": "mohia.gov.af",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+    "domain": "mohia.gov.af",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mohia.gov.af/dr/%D8%A7%D9%88%D9%82%D8%A7%D8%AA-%D9%86%D9%85%D8%A7%D8%B2-%D9%87%D8%A7%DB%8C-%D9%BE%D9%86%D8%AC%DA%AF%D8%A7%D9%86%D9%87-%D8%B4%D9%87%D8%B1-%DA%A9%D8%A7%D8%A8%D9%84",
+    "domain": "mohia.gov.af",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ]
+   },
+   {
+    "source_url": "https://afghanistan.af/pages/namaz/",
+    "domain": "afghanistan.af",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://afghanistan.af/pages/namaz/",
+    "domain": "afghanistan.af",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://praytimes.org/docs/methods",
+    "domain": "praytimes.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://praytimes.org/docs/methods",
+    "domain": "praytimes.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

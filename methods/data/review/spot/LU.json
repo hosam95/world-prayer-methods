@@ -1,0 +1,43 @@
+{
+  "iso2": "LU",
+  "reviewed_by": "claude-subagent",
+  "batch": "s20",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Shoura is a real national body (public-law convention with the State, 2015) with a primary source at shoura.lu."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 4,
+      "note": "Country claims are primary but only show the timetable PDFs exist (link labels). City claims from the harmonisation page are accurate: it says Shoura unified times following the European Fatwa Council Istanbul 2020 opinion; no angle is stated."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 is correct: no Fajr/Isha value stated anywhere; the PDF was unreadable (Canva export)."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Luxembourg-Ville fits (national a1). The city answer found the harmonisation page that the country answer lacks."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "LU",
+      "description": "Country file says the method is unknown and the PDF unread; the harmonisation page (12 Feb 2023, ECFR 2020 Istanbul decision) found at city level is not among the country claims. Parameters stay null; the parameters claim states no number."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "LU/luxembourg-ville",
+      "description": "49.6 N flag is real; the Shoura page states no high-latitude rule."
+    }
+  ],
+  "owner_points": [
+    "The angles come from the ECFR 2020 revision for Western Europe, not stated on the Shoura page (available on request at the Shoura). The owner or a params job should obtain it from ECFR or Shoura, and read the 2026 PDF (needs OCR). Luxembourg needs a high-latitude rule."
+  ]
+}

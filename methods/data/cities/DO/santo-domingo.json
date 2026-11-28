@@ -1,0 +1,63 @@
+{
+ "city_id": "DO/santo-domingo",
+ "city": "Santo Domingo",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:16Z"
+ },
+ "group": "DO.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "DO/santo-domingo",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The Islamic Circle (a1) runs the Al-Noor Mosque in Santo Domingo; no regional difference was found, but a1 publishes no method or timetable.",
+   "doubts": [
+    "a1's calculation parameters are unknown; only aggregator listings of Al-Noor times were found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:30Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Circle of the Dominican Republic",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official or community timetable found.; authorities: A Centro Islámico de Santiago (Mezquita Nur Al Din) appears in app directories only; not evidenced as a separate timetable publisher.)"
+  ]
+ }
+}

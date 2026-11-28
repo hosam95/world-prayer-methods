@@ -1,0 +1,29 @@
+{
+  "city_id": "GB/sheffield",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": ["high_latitude"],
+  "claims": [
+    {"authority_id": "a1", "about": "authority_scope",
+     "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained", "source_type": "primary", "publisher": "East London Mosque",
+     "quote": "You should follow your nearest mosque. However, if it’s more than 20 miles to your nearest mosque, then it might be better to get a timetable calculated for your location. Visit moonsighting.com for further information.",
+     "quote_language": "en", "quote_gloss_en": "Answer to people living outside the London timetable's area: no UK-wide timetable applies.", "supports": {}, "retrieved_at": "2026-11-23"},
+    {"authority_id": null, "about": "usage",
+     "source_url": "https://www.sheffield.ac.uk/chaplaincy/muslim/mosques", "source_type": "secondary", "publisher": "University of Sheffield Chaplaincy",
+     "quote": "Friday Prayer: Most staff and students go to either Muslim Welfare House or Risala Mosque. Prayer times are on their websites.",
+     "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-11-23"}
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No Sheffield city authority or unified timetable was found; mosques publish their own times, so Sheffield is in the same UK community split as the country (Hizbul Ulama, moonsighting.com, Moon Sighting UK and other tables).",
+    "doubts": [
+      "Wifaqul Ulama (which publishes tables for Manchester, Nottingham and Newcastle) lists no Sheffield table, per a WebFetch reading of its salahtimes page.",
+      "The methods behind individual Sheffield mosque timetables (e.g. Madina Masjid, Muslim Welfare House) were not found stated anywhere.",
+      "High-latitude handling in summer (53.4 N) depends on whichever table a mosque follows."
+    ],
+    "contested": true
+  }
+}

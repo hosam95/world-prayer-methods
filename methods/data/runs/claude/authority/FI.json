@@ -1,0 +1,108 @@
+{
+  "iso2": "FI",
+  "authorities": [
+    {
+      "id": "a1",
+      "name": "Ahmadiyya Muslim Jamaat Finland",
+      "name_original": "Ahmadiyya Muslim Jamaat Finland",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Ahmadiyya",
+      "official_timetable_url": "https://ansar.fi/prayer-times/"
+    },
+    {
+      "id": "a2",
+      "name": "Finnish-Islamic Congregation (Tatar)",
+      "name_original": "Suomen Islam-seurakunta",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Hanafi), Tatar",
+      "official_timetable_url": null
+    },
+    {
+      "id": "a3",
+      "name": "Islamic Society of Finland",
+      "name_original": "Suomen Islamilainen Yhdyskunta",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+    }
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://ansar.fi/?p=19467",
+      "source_type": "primary",
+      "publisher": "Majlis Ansarullah Finland (Ahmadiyya)",
+      "quote": "Daily Sahr, Iftar & Prayer Timings for each city are available at the following link: https://ansar.fi/prayer-times/",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Finnish-Islamic_Congregation",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "It was founded in 1925 as the first Islamic congregation in Finland.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islamic_Society_of_Finland",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "It is located in downtown Helsinki, where it has a mosque.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://yle.fi/a/3-9595777",
+      "source_type": "secondary",
+      "publisher": "Yle",
+      "quote": "Rykoushuoneet ovat itsenäisten yhdistysten ja uskonnollisten yhdyskuntien ylläpitämiä, joten koottua tietoa ei ole, kuten esimerkiksi Kirkkohallituksella on Suomen kirkoista.",
+      "quote_language": "fi",
+      "quote_gloss_en": "Prayer rooms are run by independent associations and religious communities, so there is no compiled information as the Church Council has for Finland's churches.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    }
+  ],
+  "city_exceptions": [],
+  "findings": [
+    {
+      "category": "high_latitude_ruling",
+      "country": null,
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "why": "Diyanet/DITIB common high-latitude calendar for Europe (from 2023): Isha and Imsak capped at one third of the shar'i night; may apply to Diyanet-linked mosques across Europe."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No state or national Islamic authority publishing timetables was found; only the Ahmadiyya community publishes per-city timings. Muslim prayer rooms are run by independent associations.",
+    "doubts": [
+      "No timetable found from the Tatar congregation (tatar.fi), rabita.fi or the Islamic Council of Finland (SINE; sine.fi returns 410).",
+      "High-latitude rule of any Finnish body not found; Diyanet's Europe-wide 1/3-night cap may apply to Turkish mosques (not verified for Finland)."
+    ],
+    "contested": true
+  }
+}

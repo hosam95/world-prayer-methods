@@ -1,0 +1,89 @@
+{
+ "city_id": "PW/ngerulmud",
+ "city": "Ngerulmud",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PW/ngerulmud",
+  "applies": "unknown",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "diaspora"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Palau",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Palau has only two mosques.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-27"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Palau's small Muslim community (Bangladeshi migrant workers) has mosques in Koror, not Ngerulmud; no mosque or body publishing prayer times or a method was found.",
+   "doubts": [
+    "No timetable or method from the Bangladesh Islam Association (Palau) or the Koror mosques (e.g. 'Palau Central Jame Masjid') was found.",
+    "Only calculator/aggregator sites (IslamicFinder, esalah, app2mob, ihadis, etc.) were found; they use differing default methods and none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "a1",
+  "authority_name": "Bangladesh Islam Association (Palau)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Palau",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No timetable or method found; Bangladeshi practice (Karachi, Hanafi) would be an inference only.; authorities: Sunni affiliation of the association is assumed from its Bangladeshi membership, not sourced.; authorities: AlAdhan's Kemenag default is not evidence.)"
+  ]
+ }
+}

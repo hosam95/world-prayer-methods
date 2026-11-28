@@ -1,0 +1,43 @@
+{
+ "iso2": "RW",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "RMC (Rwanda Muslim Community) is a real body; scope is 'community' but Qwen's reasoning calls it 'the national Muslim body'. The tier reason 'no national authority' depends on that label."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "The two 'usage' claims quote a population statement (ecoi.net) and a Ramadan greeting by the Mufti (New Times); both are in the pages and support who the RMC is, but neither shows prayer-time use. The ecoi.net quote is used for both authority_scope and usage."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 either way (no parameters), so the label does not change the tier."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Kigali fits; no timetable."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "https://www.newtimes.co.rw/article/119879/News/holy-month-of-ramadhan-begins/amp",
+   "description": "Ramadan greeting quote tagged 'usage' for the authority; unrelated to prayer-time calculation."
+  },
+  {
+   "severity": "low",
+   "kind": "wrong_authority",
+   "record": "RW/a1",
+   "description": "Scope 'community' vs 'national body' wording inconsistent."
+  }
+ ],
+ "owner_points": [
+  "Is the RMC to be treated as a national authority (affects only the tier reason text)?"
+ ]
+}

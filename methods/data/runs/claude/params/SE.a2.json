@@ -1,0 +1,93 @@
+{
+  "authority_id": "a2",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 16,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": "Congress scheme: Fajr/Isha estimated from the most recent day their sign was visible, and also estimated when they would fall after one third of the night; summer fixing period cancelled in 2022",
+    "offsets_min": null,
+    "notes": "Isha changed from 17 to 16 degrees at the 2022 follow-up meeting (Istanbul); implementation from 2023. Fajr 18 and the one-third-of-night rule (minimum day and night 5 hours) come from the 2021 Congress final declaration (Diyanet), which Islamiska Förbundet's 'Bönetiders källa' page points to."
+  },
+  "official_timetable_url": "https://www.islamiskaforbundet.se/bonetider/",
+  "claims": [
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://www.islamiskaforbundet.se/bonetiders-kalla",
+      "source_type": "primary",
+      "publisher": "Islamiska Förbundet i Sverige",
+      "quote": "وأهـم مـا جـرى فيـه التعديـل تنزيـل درجـة العشـاء مـن 17 درجـة إلـى 16 درجـة، لأنـه يحقق مقصد التيسير ورفـع الحـرج علـى نحـو أفضـل، وهـو موافـق لقـول عـدد مـن الفلكيين والرصـاد المتقدمين والمتأخرين مـن أن غيبوبـة الشـفق الأحمـر يتحقـق لمـا نزلـت الشـمس تحـت الأفـق 16 درجـة، كمـا تـم إلغـاء فتـرة التثبيـت للأوقـات صيفـاً",
+      "quote_language": "ar",
+      "quote_gloss_en": "The main amendment was lowering the Isha angle from 17 to 16 degrees, ... since the red twilight disappears when the sun is 16 degrees below the horizon; the summer fixing period of the times was also cancelled.",
+      "supports": {
+        "isha_angle": 16
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+      "source_type": "secondary",
+      "publisher": "Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu",
+      "quote": "Fajr time - as was agreed at the Strasbourg meeting - starts with a white streak of light across the eastern horizon – which becomes visible when the Sun approaches to 18 degrees below the horizon.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+      "source_type": "secondary",
+      "publisher": "Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu",
+      "quote": "The time of Fajr and the time of ‘Isha should be estimated in approximate terms when there is no sign on the horizon to indicate the time, and this estimation should be based on the most recent day when such a sign was visible.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "high_latitude_rule": "estimate from most recent day with a visible sign"
+      },
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+      "source_type": "secondary",
+      "publisher": "Diyanet İşleri Başkanlığı, Din İşleri Yüksek Kurulu",
+      "quote": "The time of Fajr and the time of ‘Isha should also be estimated in approximate terms even when there is a sign on the horizon to indicate the time if adhering to the right time were to lead to exceptional hardship such as when the time of ‘Isha or Fajr commences after one third of the night has passed.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "high_latitude_rule": "estimate when Isha/Fajr would fall after one third of the night"
+      },
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [
+    {
+      "category": "high_latitude_ruling",
+      "country": null,
+      "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+      "quote": "The conference agreed to follow up on the implementation of the scheme in latitudes above 60 degrees, and to monitor and assess the problems resulting from its implementation and to modify the scheme accordingly.",
+      "quote_language": "en",
+      "why": "The Congress scheme is explicitly under review above 60 N, which covers Oslo, Bergen, Trondheim, Tromsø, Umeå, Reykjavík, Nuuk and Tórshavn."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Islamiska Förbundet's own page reproduces the Congress follow-up statement giving Isha 16 degrees; Fajr 18 and the high-latitude rule come from the Diyanet-hosted Congress declaration.",
+    "doubts": [
+      "No Swedish-language sentence by Islamiska Förbundet explicitly saying it adopts the scheme; adoption inferred from the 'Bönetiders källa' link on its timetable page.",
+      "Exact estimation algorithm (definition of the one-third shar'i night) not given in full on these pages.",
+      "Asr school not stated."
+    ],
+    "contested": false
+  }
+}

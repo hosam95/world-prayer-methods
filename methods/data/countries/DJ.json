@@ -1,0 +1,263 @@
+{
+ "iso2": "DJ",
+ "country": "Djibouti",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 193,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "DJ",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Islamic Affairs and Waqfs (Djibouti)",
+      "name_original": null,
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/djibouti/",
+      "source_type": "secondary",
+      "publisher": "U.S. Department of State, 2023 Report on International Religious Freedom: Djibouti",
+      "quote": "The Ministry of Islamic Affairs and Waqfs (a form of charitable trust or endowment) has authority over all Islamic matters and institutions, including mosques, religious events, and private Islamic schools. Imams are civil service employees of the ministry; the government owns mosque properties and other assets. The ministry's High Islamic Council vets all Friday prayer service sermons.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/djibouti/",
+      "source_type": "secondary",
+      "publisher": "U.S. Department of State, 2023 Report on International Religious Freedom: Djibouti",
+      "quote": "The Ministry of Islamic Affairs and Waqfs continued to oversee all Islamic matters, including providing imams with their Friday sermons; imams were not permitted to stray from their approved scripts.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "DJ",
+      "source_url": "https://heure-de-priere.com/djibouti/djibouti",
+      "quote": "Méthode utilisée pour calculer l'heure du namaz pour aujourd'hui (09 Novembre 2025) à Djibouti, en Djibouti: Ligue islamique mondiale | Angle de prière Fajr – 18°, Angle de prière Isha – 17°.",
+      "quote_language": "fr",
+      "why": "Third-party site (search snippet) uses the Muslim World League method for Djibouti, conflicting with AlAdhan's Umm Al-Qura default for these cities — a candidate discrepancy for the parameter job, not proof of any authority."
+     },
+     {
+      "category": "other",
+      "country": "DJ",
+      "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/djibouti/",
+      "quote": "The government continued to mandate a civic and moral education course based on Islam for all students in public schools as well as in private schools run by non-Muslim religious organizations.",
+      "quote_language": "en",
+      "why": "Confirms the Djibouti state tightly controls Islamic institutions, consistent with a single national authority rather than community-level timetable publishers."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "A single national authority (Ministry of Islamic Affairs and Waqfs) is documented via a secondary US State Department report, but no primary source or official prayer-timetable page for Djibouti was found, so its role specifically in publishing timetables is unverified.",
+     "doubts": [
+      "No official Djiboutian ministry website or prayer-timetable page could be located in English or French.",
+      "The State Department report does not state that the Ministry publishes prayer times.",
+      "The High Islamic Council's role is described only for Friday sermons, not timetables.",
+      "Whether the Ministry of Islamic Affairs (named in the demography section) and the Ministry of Islamic Affairs and Waqfs are the same body is not explicitly confirmed."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No ministry timetable, website or method statement found in French or Arabic searches; results were only IslamicFinder locality pages (MWL default, generic). The ministry exists (Minister Dr. Moumin Hassan Barri per a Sept 2026 Qatari news report, raya.com, which blocks plain HTTP)."
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Nothing published by the Djiboutian Ministry of Islamic Affairs and Waqfs about prayer times was found online.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school (Shafi'i expected), Maghrib rule and offsets all unknown.",
+       "Official timetable may exist only in print, on social media, or via mosque announcements; not located."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "DJ",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Islamic Affairs and Waqfs (Djibouti)",
+    "name_original": null,
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No ministry timetable, website or method statement found in French or Arabic searches; results were only IslamicFinder locality pages (MWL default, generic). The ministry exists (Minister Dr. Moumin Hassan Barri per a Sept 2026 Qatari news report, raya.com, which blocks plain HTTP)."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/djibouti/",
+    "source_type": "secondary",
+    "publisher": "U.S. Department of State, 2023 Report on International Religious Freedom: Djibouti",
+    "quote": "The Ministry of Islamic Affairs and Waqfs (a form of charitable trust or endowment) has authority over all Islamic matters and institutions, including mosques, religious events, and private Islamic schools. Imams are civil service employees of the ministry; the government owns mosque properties and other assets. The ministry's High Islamic Council vets all Friday prayer service sermons.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/djibouti/",
+    "source_type": "secondary",
+    "publisher": "U.S. Department of State, 2023 Report on International Religious Freedom: Djibouti",
+    "quote": "The Ministry of Islamic Affairs and Waqfs continued to oversee all Islamic matters, including providing imams with their Friday sermons; imams were not permitted to stray from their approved scripts.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "DJ",
+    "source_url": "https://heure-de-priere.com/djibouti/djibouti",
+    "quote": "Méthode utilisée pour calculer l'heure du namaz pour aujourd'hui (09 Novembre 2025) à Djibouti, en Djibouti: Ligue islamique mondiale | Angle de prière Fajr – 18°, Angle de prière Isha – 17°.",
+    "quote_language": "fr",
+    "why": "Third-party site (search snippet) uses the Muslim World League method for Djibouti, conflicting with AlAdhan's Umm Al-Qura default for these cities — a candidate discrepancy for the parameter job, not proof of any authority."
+   },
+   {
+    "category": "other",
+    "country": "DJ",
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/djibouti/",
+    "quote": "The government continued to mandate a civic and moral education course based on Islam for all students in public schools as well as in private schools run by non-Muslim religious organizations.",
+    "quote_language": "en",
+    "why": "Confirms the Djibouti state tightly controls Islamic institutions, consistent with a single national authority rather than community-level timetable publishers."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: A single national authority (Ministry of Islamic Affairs and Waqfs) is documented via a secondary US State Department report, but no primary source or official prayer-timetable page for Djibouti was found, so its role specifically in publishing timetables is unverified. | a1: Nothing published by the Djiboutian Ministry of Islamic Affairs and Waqfs about prayer times was found online.",
+   "doubts": [
+    "No official Djiboutian ministry website or prayer-timetable page could be located in English or French.",
+    "The State Department report does not state that the Ministry publishes prayer times.",
+    "The High Islamic Council's role is described only for Friday sermons, not timetables.",
+    "Whether the Ministry of Islamic Affairs (named in the demography section) and the Ministry of Islamic Affairs and Waqfs are the same body is not explicitly confirmed.",
+    "Fajr/Isha angles, Asr school (Shafi'i expected), Maghrib rule and offsets all unknown.",
+    "Official timetable may exist only in print, on social media, or via mosque announcements; not located."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:14Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "unreadable": 2
+  },
+  "claims": [
+   {
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/djibouti/",
+    "domain": "state.gov",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/djibouti/",
+    "domain": "state.gov",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

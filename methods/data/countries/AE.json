@@ -1,0 +1,723 @@
+{
+ "iso2": "AE",
+ "country": "United Arab Emirates",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 295,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "AE",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+      "name_original": "دائرة الشؤون الإسلامية والعمل الخيري",
+      "type": "ministry",
+      "scope": "region",
+      "regions": [
+       "Dubai"
+      ],
+      "cities": [
+       "AE/dubai",
+       "AE/al-saja-a-industrial"
+      ],
+      "community": null,
+      "official_timetable_url": "https://eservices.iacad.gov.ae/prayer-time"
+     },
+     {
+      "id": "a2",
+      "name": "General Authority of Islamic Affairs, Endowments and Zakat, Abu Dhabi",
+      "name_original": "الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة",
+      "type": "ministry",
+      "scope": "region",
+      "regions": [
+       "Abu Dhabi"
+      ],
+      "cities": [
+       "AE/abu-zabi-abu-dhabi",
+       "AE/al-ain",
+       "AE/al-falah",
+       "AE/khalifa-city",
+       "AE/al-aamerah",
+       "AE/al-dhahir"
+      ],
+      "community": null,
+      "official_timetable_url": "https://www.awqaf.gov.ae/prayer-times"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://play.google.com/store/apps/details?id=com.btelecom.emiratesprayertimes&hl=en-US",
+      "source_type": "secondary",
+      "publisher": "Google Play listing for 'UAE Azan' app by B2TELECOM",
+      "quote": "The official prayer times are identical to the UAE Department of Islamic Affairs and Charitable Activities, without the Internet.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-07"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.emirates247.com/prayer-time",
+      "source_type": "secondary",
+      "publisher": "Emirates 24|7 (UAE news site)",
+      "quote": "Times are sourced from the Islamic Affairs and Charitable Activities Department (IACAD).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-07"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://iacad.gov.ae/ar/prayer-times",
+      "source_type": "primary",
+      "publisher": "IACAD (Dubai)",
+      "quote": "دُلوك DXB: لمواقيت الصلاة هو أول وأدق تطبيق يصدر عن مؤسسة حكومية شرعية موثوقة (دائرة الشؤون الإسلامية والعمل الخيري بدبي) لحساب مواقيت الصلاة بشكل تلقائي لكل بلدان العالم.",
+      "quote_language": "ar",
+      "quote_gloss_en": "Delook DXB: for prayer times, is the first and most accurate app issued by a trusted official religious government institution (Dubai's Department of Islamic Affairs and Charitable Activities) to automatically calculate prayer times for all countries of the world.",
+      "supports": {},
+      "retrieved_at": "2026-10-07"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.ae/prayer-times",
+      "source_type": "primary",
+      "publisher": "Abu Dhabi General Authority of Islamic Affairs, Endowments and Zakat",
+      "quote": "الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "Page title on the authority's official prayer-times page: 'General Authority of Islamic Affairs, Endowments and Zakat'.",
+      "supports": {},
+      "retrieved_at": "2026-10-07"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "There is no single federal UAE religious authority; each emirate has its own body, and the two main ones (Dubai's IACAD and Abu Dhabi's General Authority of Islamic Affairs, Endowments and Zakat) both run official prayer-times services, with secondary evidence that IACAD's times are treated as the nationwide reference.",
+     "doubts": [
+      "Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.",
+      "awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title in search results ('عرض مواقيت الصلاة اليومية في الإمارات العربية المتحدة') indicates daily UAE prayer times.",
+      "Smaller emirates (Ras Al Khaimah, Fujairah, Sharjah, Ajman, Umm Al Quwain) each appear to have their own Islamic-affairs bodies, but their official timetable pages were not verified within budget.",
+      "No primary source was found stating an explicit calculation method or minute offsets for any emirate authority; that is out of scope for this record but unverified."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 526,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "IACAD's official prayer-times page (iacad.gov.ae/en/prayer-times) lists only the daily times; it does not state any calculation angles, offsets, or high-latitude rule. IACAD says its criteria are 'astronomical Sharia-compliant criteria issued by a government institution ... under the supervision of the International Astronomical Center' (Dulook DXB app). A secondary source (dubaiuncover.com) reports that Dubai timetable sites use the AlAdhan 'Gulf Region' method (method ID 8: Fajr 19.5 degrees, Isha 90 minutes after Maghrib, standard Asr), but explicitly warns these 'should not be described as official IACAD or UAE Awqaf timings' and that AlAdhan's Gulf Region calculations 'may differ from Dubai IACAD or UAE Awqaf by approximately one to five minutes'. The Dulook DXB app offers 'alternative prayer times when the Sharia signs disappear' (implies some high-latitude handling) but no rule is specified. No values could be verified against a primary IACAD source."
+     },
+     "official_timetable_url": "https://iacad.gov.ae/en/prayer-times",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://iacad.gov.ae/en/prayer-times",
+       "source_type": "primary",
+       "publisher": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+       "quote": "The first international app using astronomical Sharia-compliant criteria issued by a government institution (Islamic Affairs and Charitable Activities Department in Dubai, under the supervision of the International Astronomical Center).",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-08-17"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://iacad.gov.ae/en/prayer-times",
+       "source_type": "primary",
+       "publisher": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+       "quote": "Prayer times for Dubai on .",
+       "quote_language": "en",
+       "quote_gloss_en": "The official page shows only the five daily prayer times plus sunrise for Dubai, with no stated calculation angles or offsets.",
+       "supports": {},
+       "retrieved_at": "2026-08-17"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://play.google.com/store/apps/details?id=ae.gov.iacad.PrayerTimings&hl=en-US",
+       "source_type": "secondary",
+       "publisher": "Islamic Affairs and Charitable Activities Department in Dubai (Google Play listing of Dulook DXB)",
+       "quote": "The only app that allows users to calculate alternative prayer times when the Sharia signs disappear.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-08-17"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://dubaiuncover.com/prayer-times-dubai/",
+       "source_type": "secondary",
+       "publisher": "dubaiuncover.com",
+       "quote": "The timetable uses the AlAdhan prayer-time API with the Gulf Region calculation method, method ID 8, and the standard Asr setting. The Gulf Region method uses a 19.5-degree Fajr angle and calculates Isha 90 minutes after Maghrib. These are calculated timings and should not be described as official IACAD or UAE Awqaf timings.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-08-17"
+      }
+     ],
+     "findings": [
+      {
+       "category": "data_error",
+       "country": "AE",
+       "source_url": "https://dubaiuncover.com/prayer-times-dubai/",
+       "quote": "AlAdhan states that its Gulf Region calculations may differ from Dubai IACAD or UAE Awqaf by approximately one to five minutes.",
+       "quote_language": "en",
+       "why": "Shows the AlAdhan 'Gulf Region' method (19.5/90 min) commonly used for Dubai is NOT IACAD's own method, so software packages must not treat it as the official Dubai authority's parameters."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "IACAD's official site and app store listing confirm an official criteria exists (supervised by the International Astronomical Center) but state no numerical angles, offsets, or high-latitude rule; the only numbers found (Fajr 19.5, Isha 90 min) belong to the AlAdhan 'Gulf Region' method, which secondary sources explicitly disclaim as IACAD's.",
+      "doubts": [
+       "No primary IACAD document (methodology page, regulation, calendar footnote, or Dulook DXB in-app text) was found stating Fajr or Isha angles.",
+       "Asr school, minute offsets, and high-latitude rule for IACAD are unverified.",
+       "Whether IACAD's own criteria differ from the AlAdhan Gulf Region method by the reported 1-5 minutes is unconfirmed."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 369,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": 19.5,
+      "isha_angle": null,
+      "isha_interval_min": 90,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Values rest on one secondary blog (calculatorvip.com) claiming a 'Gulf Region method' (Fajr 19.5, Isha fixed +90 min after Maghrib, Asr Shafi'i), consistent with the ITL hint; a second secondary source (gulfcalc.com) claims the Saudi Umm al-Qura angles (18.5°) instead. No primary awqaf.gov.ae document (methodology page, calendar footnote, PDF) could be located — the official prayer-times page is a JS app with no static methodology text. No evidence found for high-latitude rules or precaution offsets; Ramadan rule unverified."
+     },
+     "official_timetable_url": "https://www.awqaf.gov.ae/prayer-times",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://calculatorvip.com/blog/prayer-times-uae-guide",
+       "source_type": "secondary",
+       "publisher": "calculatorvip.com (independent prayer-times site)",
+       "quote": "تُحسب مواقيت الصلاة في الإمارات بطريقة الخليج (Gulf Region): زاوية الفجر 19.5 درجة، والعشاء بفاصل ثابت 90 دقيقة بعد المغرب، والمغرب عند غروب الشمس، والعصر على المذهب الشافعي.",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer times in the UAE are calculated with the Gulf Region method: Fajr angle 19.5 degrees, Isha a fixed interval of 90 minutes after Maghrib, Maghrib at sunset, and Asr on the Shafi'i school.",
+       "supports": {
+        "fajr_angle": 19.5,
+        "isha_interval_min": 90,
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-06-30"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://gulfcalc.com/ar/learn/uae-prayer-times-explained/",
+       "source_type": "secondary",
+       "publisher": "gulfcalc.com (independent calculator site, AI-assisted translation)",
+       "quote": "الإمارات تستخدم طريقة هيئة الإفتاء بدبي القائمة على طريقة أم القرى السعودية مع تعديلات محلية.",
+       "quote_language": "ar",
+       "quote_gloss_en": "The UAE uses the method of the Dubai fatwa body based on the Saudi Umm al-Qura method with local modifications.",
+       "supports": {},
+       "retrieved_at": "2026-06-30"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://gulfcalc.com/ar/learn/uae-prayer-times-explained/",
+       "source_type": "secondary",
+       "publisher": "gulfcalc.com (independent calculator site, AI-assisted translation)",
+       "quote": "زاوية الفجر: ١٨٫٥° تحت الأفق.",
+       "quote_language": "ar",
+       "quote_gloss_en": "Fajr angle: 18.5 degrees below the horizon.",
+       "supports": {
+        "fajr_angle": 18.5
+       },
+       "retrieved_at": "2026-06-30"
+      },
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://play.google.com/store/apps/details?id=com.awqafuae.android&hl=ar",
+       "source_type": "secondary",
+       "publisher": "Google Play listing; developer: General Authority Of Islamic Affairs, Endowments & Zakat",
+       "quote": "General Authority Of Islamic Affairs, Endowments & Zakat",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-06-30"
+      }
+     ],
+     "findings": [
+      {
+       "category": "official_timetable",
+       "country": "AE",
+       "source_url": "https://gulfjournal.ae/%D9%85%D8%AD%D9%84%D9%8A/azan-maghrib-abu-dhabi/",
+       "quote": "المصادر الرسمية: الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة (الهيئة العامة – الموقع الرسمي (https://www.awqaf.gov.ae))",
+       "quote_language": "ar",
+       "why": "Names a second Abu Dhabi government timetable source (Sheikh Zayed Grand Mosque Centre, szgmc.gov.ae) that the same article cites for daily times, worth checking for a static methodology."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary source from awqaf.gov.ae states the angles; the only numeric claim comes from one secondary blog that conflicts with another secondary source on the Fajr angle (19.5° vs 18.5°).",
+      "doubts": [
+       "Fajr angle is disputed between secondary sources (19.5° Gulf method vs 18.5° Umm al-Qura).",
+       "Isha is reported as fixed 90 min by one source, but as 18.5° (or 90 min in Ramadan) by another; the Ramadan rule is unverified.",
+       "High-latitude rule, minute offsets, and any Asr ruling could not be verified at all.",
+       "The official awqaf.gov.ae prayer-times page is a JS app; its underlying data or a published calendar PDF may still exist and would settle the dispute."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "AE",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+    "name_original": "دائرة الشؤون الإسلامية والعمل الخيري",
+    "type": "ministry",
+    "scope": "region",
+    "regions": [
+     "Dubai"
+    ],
+    "cities": [
+     "AE/dubai",
+     "AE/al-saja-a-industrial"
+    ],
+    "community": null,
+    "official_timetable_url": "https://eservices.iacad.gov.ae/prayer-time",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "IACAD's official prayer-times page (iacad.gov.ae/en/prayer-times) lists only the daily times; it does not state any calculation angles, offsets, or high-latitude rule. IACAD says its criteria are 'astronomical Sharia-compliant criteria issued by a government institution ... under the supervision of the International Astronomical Center' (Dulook DXB app). A secondary source (dubaiuncover.com) reports that Dubai timetable sites use the AlAdhan 'Gulf Region' method (method ID 8: Fajr 19.5 degrees, Isha 90 minutes after Maghrib, standard Asr), but explicitly warns these 'should not be described as official IACAD or UAE Awqaf timings' and that AlAdhan's Gulf Region calculations 'may differ from Dubai IACAD or UAE Awqaf by approximately one to five minutes'. The Dulook DXB app offers 'alternative prayer times when the Sharia signs disappear' (implies some high-latitude handling) but no rule is specified. No values could be verified against a primary IACAD source."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "General Authority of Islamic Affairs, Endowments and Zakat, Abu Dhabi",
+    "name_original": "الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة",
+    "type": "ministry",
+    "scope": "region",
+    "regions": [
+     "Abu Dhabi"
+    ],
+    "cities": [
+     "AE/abu-zabi-abu-dhabi",
+     "AE/al-ain",
+     "AE/al-falah",
+     "AE/khalifa-city",
+     "AE/al-aamerah",
+     "AE/al-dhahir"
+    ],
+    "community": null,
+    "official_timetable_url": "https://www.awqaf.gov.ae/prayer-times",
+    "parameters": {
+     "fajr_angle": 19.5,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Values rest on one secondary blog (calculatorvip.com) claiming a 'Gulf Region method' (Fajr 19.5, Isha fixed +90 min after Maghrib, Asr Shafi'i), consistent with the ITL hint; a second secondary source (gulfcalc.com) claims the Saudi Umm al-Qura angles (18.5°) instead. No primary awqaf.gov.ae document (methodology page, calendar footnote, PDF) could be located — the official prayer-times page is a JS app with no static methodology text. No evidence found for high-latitude rules or precaution offsets; Ramadan rule unverified."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://play.google.com/store/apps/details?id=com.btelecom.emiratesprayertimes&hl=en-US",
+    "source_type": "secondary",
+    "publisher": "Google Play listing for 'UAE Azan' app by B2TELECOM",
+    "quote": "The official prayer times are identical to the UAE Department of Islamic Affairs and Charitable Activities, without the Internet.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-07"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.emirates247.com/prayer-time",
+    "source_type": "secondary",
+    "publisher": "Emirates 24|7 (UAE news site)",
+    "quote": "Times are sourced from the Islamic Affairs and Charitable Activities Department (IACAD).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-07"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://iacad.gov.ae/ar/prayer-times",
+    "source_type": "primary",
+    "publisher": "IACAD (Dubai)",
+    "quote": "دُلوك DXB: لمواقيت الصلاة هو أول وأدق تطبيق يصدر عن مؤسسة حكومية شرعية موثوقة (دائرة الشؤون الإسلامية والعمل الخيري بدبي) لحساب مواقيت الصلاة بشكل تلقائي لكل بلدان العالم.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Delook DXB: for prayer times, is the first and most accurate app issued by a trusted official religious government institution (Dubai's Department of Islamic Affairs and Charitable Activities) to automatically calculate prayer times for all countries of the world.",
+    "supports": {},
+    "retrieved_at": "2026-10-07"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.awqaf.gov.ae/prayer-times",
+    "source_type": "primary",
+    "publisher": "Abu Dhabi General Authority of Islamic Affairs, Endowments and Zakat",
+    "quote": "الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Page title on the authority's official prayer-times page: 'General Authority of Islamic Affairs, Endowments and Zakat'.",
+    "supports": {},
+    "retrieved_at": "2026-10-07"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://iacad.gov.ae/en/prayer-times",
+    "source_type": "primary",
+    "publisher": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+    "quote": "The first international app using astronomical Sharia-compliant criteria issued by a government institution (Islamic Affairs and Charitable Activities Department in Dubai, under the supervision of the International Astronomical Center).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-08-17"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://iacad.gov.ae/en/prayer-times",
+    "source_type": "primary",
+    "publisher": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+    "quote": "Prayer times for Dubai on .",
+    "quote_language": "en",
+    "quote_gloss_en": "The official page shows only the five daily prayer times plus sunrise for Dubai, with no stated calculation angles or offsets.",
+    "supports": {},
+    "retrieved_at": "2026-08-17"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://play.google.com/store/apps/details?id=ae.gov.iacad.PrayerTimings&hl=en-US",
+    "source_type": "secondary",
+    "publisher": "Islamic Affairs and Charitable Activities Department in Dubai (Google Play listing of Dulook DXB)",
+    "quote": "The only app that allows users to calculate alternative prayer times when the Sharia signs disappear.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-08-17"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://dubaiuncover.com/prayer-times-dubai/",
+    "source_type": "secondary",
+    "publisher": "dubaiuncover.com",
+    "quote": "The timetable uses the AlAdhan prayer-time API with the Gulf Region calculation method, method ID 8, and the standard Asr setting. The Gulf Region method uses a 19.5-degree Fajr angle and calculates Isha 90 minutes after Maghrib. These are calculated timings and should not be described as official IACAD or UAE Awqaf timings.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-08-17"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://calculatorvip.com/blog/prayer-times-uae-guide",
+    "source_type": "secondary",
+    "publisher": "calculatorvip.com (independent prayer-times site)",
+    "quote": "تُحسب مواقيت الصلاة في الإمارات بطريقة الخليج (Gulf Region): زاوية الفجر 19.5 درجة، والعشاء بفاصل ثابت 90 دقيقة بعد المغرب، والمغرب عند غروب الشمس، والعصر على المذهب الشافعي.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times in the UAE are calculated with the Gulf Region method: Fajr angle 19.5 degrees, Isha a fixed interval of 90 minutes after Maghrib, Maghrib at sunset, and Asr on the Shafi'i school.",
+    "supports": {
+     "fajr_angle": 19.5,
+     "isha_interval_min": 90,
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-06-30"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://gulfcalc.com/ar/learn/uae-prayer-times-explained/",
+    "source_type": "secondary",
+    "publisher": "gulfcalc.com (independent calculator site, AI-assisted translation)",
+    "quote": "الإمارات تستخدم طريقة هيئة الإفتاء بدبي القائمة على طريقة أم القرى السعودية مع تعديلات محلية.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The UAE uses the method of the Dubai fatwa body based on the Saudi Umm al-Qura method with local modifications.",
+    "supports": {},
+    "retrieved_at": "2026-06-30"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://gulfcalc.com/ar/learn/uae-prayer-times-explained/",
+    "source_type": "secondary",
+    "publisher": "gulfcalc.com (independent calculator site, AI-assisted translation)",
+    "quote": "زاوية الفجر: ١٨٫٥° تحت الأفق.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Fajr angle: 18.5 degrees below the horizon.",
+    "supports": {
+     "fajr_angle": 18.5
+    },
+    "retrieved_at": "2026-06-30"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://play.google.com/store/apps/details?id=com.awqafuae.android&hl=ar",
+    "source_type": "secondary",
+    "publisher": "Google Play listing; developer: General Authority Of Islamic Affairs, Endowments & Zakat",
+    "quote": "General Authority Of Islamic Affairs, Endowments & Zakat",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-06-30"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: There is no single federal UAE religious authority; each emirate has its own body, and the two main ones (Dubai's IACAD and Abu Dhabi's General Authority of Islamic Affairs, Endowments and Zakat) both run official prayer-times services, with secondary evidence that IACAD's times are treated as the nationwide reference. | a1: IACAD's official site and app store listing confirm an official criteria exists (supervised by the International Astronomical Center) but state no numerical angles, offsets, or high-latitude rule; the only numbers found (Fajr 19.5, Isha 90 min) belong to the AlAdhan 'Gulf Region' method, which secondary sources explicitly disclaim as IACAD's. | a2: No primary source from awqaf.gov.ae states the angles; the only numeric claim comes from one secondary blog that conflicts with another secondary source on the Fajr angle (19.5° vs 18.5°).",
+   "doubts": [
+    "Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.",
+    "awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title in search results ('عرض مواقيت الصلاة اليومية في الإمارات العربية المتحدة') indicates daily UAE prayer times.",
+    "Smaller emirates (Ras Al Khaimah, Fujairah, Sharjah, Ajman, Umm Al Quwain) each appear to have their own Islamic-affairs bodies, but their official timetable pages were not verified within budget.",
+    "No primary source was found stating an explicit calculation method or minute offsets for any emirate authority; that is out of scope for this record but unverified.",
+    "No primary IACAD document (methodology page, regulation, calendar footnote, or Dulook DXB in-app text) was found stating Fajr or Isha angles.",
+    "Asr school, minute offsets, and high-latitude rule for IACAD are unverified.",
+    "Whether IACAD's own criteria differ from the AlAdhan Gulf Region method by the reported 1-5 minutes is unconfirmed.",
+    "Fajr angle is disputed between secondary sources (19.5° Gulf method vs 18.5° Umm al-Qura).",
+    "Isha is reported as fixed 90 min by one source, but as 18.5° (or 90 min in Ramadan) by another; the Ramadan rule is unverified.",
+    "High-latitude rule, minute offsets, and any Asr ruling could not be verified at all.",
+    "The official awqaf.gov.ae prayer-times page is a JS app; its underlying data or a published calendar PDF may still exist and would settle the dispute."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.",
+    "authorities: awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title in search results ('عرض مواقيت الصلاة اليومية في الإمارات العربية المتحدة') indicates daily UAE prayer times.",
+    "authorities: Smaller emirates (Ras Al Khaimah, Fujairah, Sharjah, Ajman, Umm Al Quwain) each appear to have their own Islamic-affairs bodies, but their official timetable pages were not verified within budget.",
+    "authorities: No primary source was found stating an explicit calculation method or minute offsets for any emirate authority; that is out of scope for this record but unverified.",
+    "a2: Fajr angle is disputed between secondary sources (19.5° Gulf method vs 18.5° Umm al-Qura).",
+    "a2: Isha is reported as fixed 90 min by one source, but as 18.5° (or 90 min in Ramadan) by another; the Ramadan rule is unverified.",
+    "a2: High-latitude rule, minute offsets, and any Asr ruling could not be verified at all.",
+    "a2: The official awqaf.gov.ae prayer-times page is a JS app; its underlying data or a published calendar PDF may still exist and would settle the dispute."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "region",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "verified claims disagree on ['fajr_angle']"
+    ],
+    "scope": "region",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 7,
+   "unreadable": 4,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=com.btelecom.emiratesprayertimes&hl=en-US",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.emirates247.com/prayer-time",
+    "domain": "emirates247.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://iacad.gov.ae/ar/prayer-times",
+    "domain": "iacad.gov.ae",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://www.awqaf.gov.ae/prayer-times",
+    "domain": "awqaf.gov.ae",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://iacad.gov.ae/en/prayer-times",
+    "domain": "iacad.gov.ae",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://iacad.gov.ae/en/prayer-times",
+    "domain": "iacad.gov.ae",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=ae.gov.iacad.PrayerTimings&hl=en-US",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://dubaiuncover.com/prayer-times-dubai/",
+    "domain": "dubaiuncover.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://calculatorvip.com/blog/prayer-times-uae-guide",
+    "domain": "calculatorvip.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://gulfcalc.com/ar/learn/uae-prayer-times-explained/",
+    "domain": "gulfcalc.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://gulfcalc.com/ar/learn/uae-prayer-times-explained/",
+    "domain": "gulfcalc.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=com.awqafuae.android&hl=ar",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.; authorities: awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title )"
+  ]
+ }
+}

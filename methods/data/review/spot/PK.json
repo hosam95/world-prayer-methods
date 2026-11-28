@@ -1,0 +1,72 @@
+{
+ "iso2": "PK",
+ "reviewed_by": "claude-subagent",
+ "batch": "s01",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "a1 (MoRA) and a2 (Central Ruet-e-Hilal Committee) are real national bodies but, per the file's own claims (ezanim, mora.gov.pk), they announce the crescent and publish no daily prayer times or parameters. a3 is a method name (University of Islamic Sciences, Karachi), not a publishing authority, with secondary sources only. a4 (Banuri Town, a madrasa, scope city_list) is a genuine primary institutional source but not national. All 31 non-Karachi cities inherit 'MoRA a1', a label without primary backing."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 8,
+   "note": "a4 Darul Ifta fatwa 144707100380 (18 degrees mufti-bih for Fajr/Isha): accurate and in context, but the same question records a 15 degree view (Mufti Rashid Ahmed), so it is Banuri's own position. a4 red-twilight fatwa (Isha 1 h after Maghrib, Fajr 1.5 h before sunrise): accurate. a4 timetable heading: only proves the page exists. a1 iftartimelahore Fajr/Isha/Hanafi quotes: accurate but a private Lahore site; its sentence that the method is 'recognized authority across the Ministry' is an unsupported assertion. a1 mora.gov.pk homepage quote: verified but misused (a moon-sighting news headline). a1/a2 ezanim 'no single national timetable': accurate; ezanim also says its calculation was fitted to Banuri's table, so its agreement is not independent. a3 islamicprayerstimes quotes: accurate, secondary. Rejected: praytimes.org twice, ezanim/india once."
+  },
+  "tier": {
+   "result": "too_low",
+   "note": "Country T4 comes only from a2, which is a moon-sighting body with no parameters by nature. The rule was applied correctly, but the result hides that a1 and a3 are T3 (18/18 Hanafi, secondary) and a4 is T1. Cities inherit T3 (right for secondary-only). Karachi T1 via a4 is sound: 7 rows verified, worst difference 1 min, Hanafi Asr."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 32,
+   "note": "All 32 judgments read; Karachi, Lahore, Mingora opened in full. 31 are grouped national/a1 T3 answers with identical reasoning (same Shia doubt); no wrong matches or time-zone flags. Karachi is a deep check with a4 (T1); one of its claims (the dated 22 Nov row) was rejected, which raises a flag, though T1 rests on the 7 timetable rows. Islamabad and Quetta got only the copy-paste answer."
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "wrong_authority",
+   "record": "PK/a1",
+   "description": "Authority a1 (MoRA) is given parameters 18/18/Hanafi, but the file's own reliable sources say MoRA publishes no prayer times. The parameters come from iftartimelahore.pk (a private site) and PrayTimes; all 31 cities inherit this label."
+  },
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "https://www.mora.gov.pk/",
+   "description": "Verified quote is a news headline about moon sighting, attached to a1 as 'usage'. It says nothing about prayer-time calculation."
+  },
+  {
+   "severity": "medium",
+   "kind": "wrong_tier",
+   "record": "PK",
+   "description": "Country T4 arises only because a2 (moon-sighting committee) has no parameters; it is not a prayer-time authority. Evidence is a secondary-supported 18/18 Hanafi convention (T3) plus one primary institutional table (Karachi T1)."
+  },
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "PK/a3",
+   "description": "ezanim.app, used as corroboration for a3 and a4, states its calculation was fitted to Banuri's table, so it is not independent of a4. The secondary sources for a3 (salaahdaily, islamicprayerstimes, praytimes) largely repeat the same Karachi table."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "PK",
+   "description": "My recollection, unverified: other Karachi seminaries (Jamia Darul Uloom Karachi, Jamia Binoria), Wifaq-ul-Madaris and the Pakistan Meteorological Department may publish timetables; Shia bodies use different Maghrib/Fajr. None checked."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "PK/karachi",
+   "description": "City claim with the dated 22 Nov row was rejected (not found in cached page), yet the answer's reasoning says it was consistent by eye; the T1 timetable file, not that quote, carries the evidence."
+  }
+ ],
+ "owner_points": [
+  "Is the Karachi (UIS) 18/18 convention acceptable for all of Pakistan when no state body publishes times? Basis: ezanim.app/prayer-times/pakistan ('No single national prayer timetable is published') and Banuri fatwa 144707100380.",
+  "Banuri fatwa 144707100380 itself records a 15 degree opinion (Mufti Rashid Ahmed) beside 18 degrees; the owner decides whether it is a rival method.",
+  "Asr: Hanafi for Pakistan is only secondary-sourced (iftartimelahore, islamicprayerstimes); Banuri's table fits Hanafi (timetables/PK.a4.json).",
+  "Banuri fatwa asks for at least 3 minutes precaution (sehri, iftar, adhan) and Dhuhr 5 min after zawal; the printed table has none. Decide whether event times add ihtiyat.",
+  "High latitude: Banuri fatwa 144307100702 gives fixed rules (Isha 1 h after Maghrib, Fajr 1.5 h before sunrise) written for far-north cases; Pakistani cities (max about 35 N) do not need them; matters only if reused elsewhere.",
+  "Shia communities (doubt in every city answer): decide whether a separate Jafari method is wanted for Pakistan."
+ ]
+}

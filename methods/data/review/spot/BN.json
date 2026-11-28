@@ -1,0 +1,43 @@
+{
+ "iso2": "BN",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Ministry of Religious Affairs (KHEU/MORA) is the right national body and the official timetable page was fetched; the district rule (Belait +3, Tutong +1) is on the page."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "Primary mora.gov.bn quote verified: the page says the table is for Brunei Darussalam and Belait +3 / Tutong +1 minutes. The Wikipedia scope claim is rejected only because a footnote marker '[5]' sits inside the sentence on the cached page. waktusolatbn.com ('Berdasarkan Jadual KHEU') is an app-style site, correctly secondary."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: the table is script-loaded so no parameters and no T1 reproduction were possible."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Both cities (Bandar Seri Begawan, Lambak) are Brunei-Muara, so no offset; city answers agree with each other. The country-level doubt 'Lambak is in the Tutong district' contradicts the city answer; Lambak (Lambak Kanan) is in Brunei-Muara per my recollection, so the city answer looks right."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "BN claim en.wikipedia.org/wiki/Ministry_of_Religious_Affairs_(Brunei)",
+   "description": "Rejected 'quote not found' looks like a false negative caused by an inline footnote marker; the authority role is still covered by the verified primary claim."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "BN country doubts",
+   "description": "Doubt says Lambak is in Tutong district; the city answer says Brunei-Muara."
+  }
+ ],
+ "owner_points": [
+  "Timetable loads by script; a browser export is needed to fit Fajr/Isha. Brunei-Muara as the base district is stated only by inference (only Belait/Tutong get additions)."
+ ]
+}

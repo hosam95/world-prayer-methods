@@ -1,0 +1,38 @@
+{
+ "iso2": "CO",
+ "reviewed_by": "claude-subagent",
+ "batch": "s12",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "No authority listed; Qwen found none. Possible local mosques (Bogota, Maicao) are not national bodies."
+  },
+  "claims": {
+   "result": "ok",
+   "note": "No claims on file.",
+   "checked": 0
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 'no authority found' follows from the empty evidence."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "All 9 cities applies=unknown, T4, no claims; consistent with the country answer. Bogota carries a sectarian_split edge case.",
+   "checked": 9
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "CO",
+   "description": "From my recollection (unverified): Colombia has mosque communities with their own calendars, e.g. in Maicao (Guajira) and Bogota (Centro Cultural Islamico). None is a national authority and none was researched for a method."
+  }
+ ],
+ "owner_points": [
+  "Decide which fallback method Colombian cities use when no authority exists (AlAdhan's ISNA default is not evidence, per the Qwen doubts in countries/CO.json).",
+  "Decide whether the Maicao and Bogota mosque communities warrant a targeted search; they are not in the sampled city list."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "iso2": "MW",
+  "reviewed_by": "claude-subagent",
+  "batch": "s17",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "MAM and QMAM exist (ecoi.net, US State Dept report text) as community associations; no national/state authority. Scope 'community' is right."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 2,
+      "note": "Both quotes only prove the associations exist (authority_scope). Each is duplicated in the claim list; no parameters claimed."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 (no national authority, no parameters) follows the rules."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 2,
+      "note": "Blantyre and Lilongwe are both 'applies: national, authority a1 (MAM)' although the country record has no national authority and Qwen says MAM publishes nothing; copy-paste answers."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "MW/blantyre, MW/lilongwe",
+      "description": "Cities assigned MAM as the applying authority with no evidence MAM issues times; 'unknown' would match the country record."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "MW",
+      "description": "Duplicate claim entries (same URL and quote twice)."
+    }
+  ],
+  "owner_points": [
+    "Which Malawi body, if any, should be referenced (MAM, QMAM, or South African bodies for the Indian-origin congregations)?"
+  ]
+}

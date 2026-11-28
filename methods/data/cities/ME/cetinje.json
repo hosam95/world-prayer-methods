@@ -1,0 +1,116 @@
+{
+ "city_id": "ME/cetinje",
+ "city": "Cetinje",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ME/cetinje",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.monteislam.com/vaktija",
+    "source_type": "secondary",
+    "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori)",
+    "quote": "Vremena se računaju za Podgorica (19.5° za zoru, 17.5° za jaciju, standardna ikindija), a ostala mjesta se pomjeraju za utvrđen broj minuta — isto kako je objavljeno u zvaničnom takvimu.",
+    "quote_language": "bs",
+    "quote_gloss_en": "Times are calculated for Podgorica (19.5 degrees for Fajr, 17.5 degrees for Isha, standard Asr), and the other places are shifted by a fixed number of minutes, the same as published in the official takvim.",
+    "supports": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.monteislam.com/vaktija",
+    "source_type": "secondary",
+    "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori)",
+    "quote": "Obračun je usklađen sa zvanično objavljenim vremenima; za konačnu potvrdu mjerodavan je takvim Islamske zajednice u Crnoj Gori.",
+    "quote_language": "bs",
+    "quote_gloss_en": "The calculation is aligned with the officially published times; for final confirmation the takvim of the Islamic Community in Montenegro is authoritative.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Nothing suggests a separate authority for Cetinje; the Islamic Community in Montenegro (a1) takvim applies. Cetinje is not one of the 12 towns listed on the vaktija page (Podgorica, Bar, Ulcinj, Pljevlja, Niksic, Herceg Novi, Bijelo Polje, Berane, Petnjica, Plav, Gusinje, Rozaje), so its minute shift from Podgorica is not published.",
+   "doubts": [
+    "Cetinje's town offset is not listed; own estimate (NOT evidence): Cetinje is about 0.35 deg west of Podgorica, so roughly +1 min, between Podgorica/Bar (+0) and Niksic (+1).",
+    "monteislam.com describes itself as an Islamic web portal and defers to the IZCG takvim; it states the 19.5/17.5 parameters as its own reconstruction aligned with the official times, so it is marked secondary. The stated angles match the earlier back-calculation (Fajr ~19.4, Isha ~17.7).",
+    "Offsets for sunrise/Dhuhr/Maghrib (back-calculated earlier at about -8/+1/+8 min) are not stated on the page."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Community in Montenegro",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No stated parameters found. Own back-calculation from the Podgorica October 2026 table (not evidence): Fajr ~19.4 deg, Isha ~17.7 deg, sunrise ~-8 min, Dhuhr ~+1, standard Asr ~0, Maghrib ~+8 min. All 12 towns share Podgorica's times shifted by whole minutes."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: other"
+  ]
+ }
+}

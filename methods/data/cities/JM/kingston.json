@@ -1,0 +1,57 @@
+{
+ "city_id": "JM/kingston",
+ "city": "Kingston",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "JM/kingston",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No country authority was found for Jamaica, and a short search found no timetable or method published by a Kingston mosque or the Islamic Council of Jamaica (24 Camp Road, Kingston); only aggregators.",
+   "doubts": [
+    "The Islamic Council of Jamaica (Central Masjid, Camp Road, Kingston) is the likely reference body, but no timetable, method, Asr school or offsets of it were found online.",
+    "Aggregators (IslamicFinder, UrduPoint, salahtimes, app2mob) give differing Kingston times; app2mob says its Central Masjid times are city-level estimates pending verification.",
+    "AlAdhan's ISNA (15/15) default for Jamaica is unsupported by any local source found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:36Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

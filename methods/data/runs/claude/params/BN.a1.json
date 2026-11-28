@@ -1,0 +1,40 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "City exception from the official page: the national table is for Brunei-Muara; Belait district adds 3 minutes and Tutong district adds 1 minute to every prayer. The table itself loads by script (columns Imsak, Suboh, Syuruk, Doha, Zohor, Asar, Maghrib, Isyak) and no method statement was found."
+  },
+  "official_timetable_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+      "source_type": "primary",
+      "publisher": "Kementerian Hal Ehwal Ugama (KHEU), Brunei",
+      "quote": "Waktu Sembahyang bagi Daerah Belait hendaklah ditambah 3 minit dan Daerah Tutong hendaklah ditambah 1 minit.",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times for Belait District must be increased by 3 minutes and for Tutong District by 1 minute.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The official timetable page and its district adjustments were found, but no KHEU statement of Fajr/Isha angles, Asr school or ihtiyat minutes.",
+    "doubts": [
+      "Fajr/Isha angles unknown; app sites only say 'JAKIM-aligned' or 'MUIS' without angles, and JAKIM itself changed Subuh from 20 to 18 degrees in 2020 per Malaysian press, so the alignment matters.",
+      "Asr school (Shafi'i expected) and ihtiyat offsets not sourced.",
+      "Table values are script-loaded, so a timetable job needs a browser or another export."
+    ],
+    "contested": false
+  }
+}

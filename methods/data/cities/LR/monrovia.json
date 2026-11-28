@@ -1,0 +1,80 @@
+{
+ "city_id": "LR/monrovia",
+ "city": "Monrovia",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LR/monrovia",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No timetable or calculation method published by the National Muslim Council of Liberia, the Monrovia Central Mosque or another Monrovia mosque was found; only calculator/directory sites.",
+   "doubts": [
+    "Calculator sites (esalah, gtaf, islamicfinder, ihadis, ilmkidunya) disagree (MWL, Karachi etc.); none is primary.",
+    "app2mob mosque pages for Monrovia (e.g. Gilbrata Mosque) state their times follow the city-wide calculation until verified, so they are not mosque timetables."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://frontpageafricaonline.com/liberia-muslims-unite-to-simultaneously-begin-observance-of-holy-month-of-ramadan/",
+   "source_type": "secondary",
+   "publisher": "FrontPageAfrica",
+   "quote": "The meeting brought together stakeholders including the National Muslim Council of Liberia, National Imams Council of Liberia, League of Islamic Scholars, and the Office of the Grand Mufti of Liberia Sheikh Abubakar Sumaworo.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://frontpageafricaonline.com/liberia-muslims-unite-to-simultaneously-begin-observance-of-holy-month-of-ramadan/",
+    "domain": "frontpageafricaonline.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (authorities: No timetable or method from any Liberian Muslim body found.; authorities: Only the NMCL is listed; the National Imams Council, League of Islamic Scholars and Office of the Grand Mufti are other national bodies.; authorities: AlAdhan's Morocco default is not evidence of local practice.; a1: Fajr, Isha, Asr school and offsets all unknown.; a1: Only calculator sites (ihadis, IslamicFinde)"
+  ]
+ }
+}

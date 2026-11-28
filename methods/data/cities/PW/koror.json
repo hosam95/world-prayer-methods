@@ -1,0 +1,82 @@
+{
+ "city_id": "PW/koror",
+ "city": "Koror",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PW/koror",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "diaspora"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://gulfnews.com/world/oceania/palau-muslims-await-detainees-arrival-1.72649",
+    "source_type": "secondary",
+    "publisher": "Gulf News (AP)",
+    "quote": "Most are workers from Bangladesh, who began landing on this remote archipelago over a dozen years ago, seeking better jobs and peace.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-27"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Koror's Muslims are mostly Bangladeshi workers using the country's only (or one of two) mosques, so the a1 community body is the likely reference, but no timetable or method from it was found.",
+   "doubts": [
+    "Bangladeshi communities often use Karachi (18/18) with Hanafi Asr, but nothing documents this for Palau; not assumed.",
+    "Sources on the mosque are dated (2009 news); the community body a1 has no published parameters."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://gulfnews.com/world/oceania/palau-muslims-await-detainees-arrival-1.72649",
+    "domain": "gulfnews.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (authorities: No timetable or method found; Bangladeshi practice (Karachi, Hanafi) would be an inference only.; authorities: Sunni affiliation of the association is assumed from its Bangladeshi membership, not sourced.; authorities: AlAdhan's Kemenag default is not evidence.)"
+  ]
+ }
+}

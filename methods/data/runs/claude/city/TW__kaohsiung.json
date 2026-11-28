@@ -1,0 +1,49 @@
+{
+  "city_id": "TW/kaohsiung",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "city_timetable"
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+      "source_type": "primary",
+      "publisher": "Taipei Grand Mosque",
+      "quote": "台北以外各縣市封齋、開齋時間，請自行加減或洽當地最近清真寺。",
+      "quote_language": "zh",
+      "quote_gloss_en": "For suhoor and iftar times in counties and cities outside Taipei, please add or subtract minutes yourself or consult the nearest local mosque.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+      "source_type": "primary",
+      "publisher": "Taipei Grand Mosque",
+      "quote": "Calculation Standard: The Fajr (Suhoor) time is calculated based on the Muslim World League standard (Fajr 18.0 degrees) and the 2026 Astronomical Almanac issued by the Central Weather Administration.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No Kaohsiung mosque or regional timetable was found; the Taipei Grand Mosque (a1) publishes Taipei times only and tells other cities to adjust them or ask their nearest mosque.",
+    "doubts": [
+      "Whether local Muslims recompute a1's method (MWL 18 deg Fajr, Maghrib +4 min) for their own coordinates or shift Taipei times by a fixed number of minutes is not stated.",
+      "A Kaohsiung university Muslim handbook (osa.kmu.edu.tw Muslim_in_Taiwan_Handbook.pdf, seen only in a search summary; plain HTTP returns 403) reportedly tells students to follow the yearly calendar of the Islamic Association of Taiwan (iat.org.tw, also 403) or Mecca times; not verified.",
+      "Same time zone (Asia/Taipei), no sectarian or territorial difference found."
+    ],
+    "contested": false
+  }
+}

@@ -1,0 +1,58 @@
+{
+ "city_id": "VN/ho-chi-minh-city",
+ "city": "Ho Chi Minh City",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "VN/ho-chi-minh-city",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "A short search found no city-level body or mosque in Viet Nam that publishes prayer times or states a method; the country authority a1 has no known parameters.",
+   "doubts": [
+    "No mosque, Islamic centre or representative board in Viet Nam was found publishing prayer times or a calculation method online (searched Vietnamese and English, 2026-11-27).",
+    "Prayer-time sites for Vietnamese cities (IslamicFinder, UrduPoint, eSalah, app2mob) show computed times with their own default methods (mostly MWL); these are secondary and not evidence of local practice.",
+    "The Representative Board of the Islamic Community of HCMC (a1) and the Musulmane (Jamia Al Musulman) mosque publish no timetable or method found online."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:46Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (authorities: No published Vietnamese Muslim prayer timetable or method found.; authorities: Similar representative boards may exist in other provinces (e.g. An Giang); not researched for timetables.; authorities: Hanoi has a small Muslim community; no body found.)"
+  ]
+ }
+}

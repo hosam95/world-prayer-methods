@@ -1,0 +1,51 @@
+{
+  "iso2": "DE",
+  "reviewed_by": "claude-subagent",
+  "batch": "s06",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "DITIB (via Diyanet), IGMG and VIKZ (Fazilet) are real community bodies, correctly not national. Zentralrat der Muslime, Islamrat and Shia/Arab communities were not researched (stated in doubts). The Islamisches Zentrum Muenchen is a real city-level publisher."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "The Hurriyet quote (Cologne presentation of the common Europe calendar; Isha and Imsak not later than a third of the shar'i night) really says that, for Diyanet/DITIB and other European organisations. The timetable claims are only page labels ('Gebetszeiten', city lists, copyright) that pass the substring check but say nothing about method. IGMG city-page quotes were rejected in cities. The T1 timetable check used Diyanet's Ankara page, not a German city."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "Country T4 (no national authority, no Fajr/Isha parameters) follows the rules. Diyanet's 18/17 are established in the TR record (T1) but not carried to DITIB Germany; unfinished rather than wrong."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 15,
+      "note": "14 cities inherit a1 as community_split (T4), each with a rejected IGMG quote flag. Berlin timetable row verified (Isha 22:57 on 21 June). Hamburg's Shia community is noted. Munich uses city-specific IZM with no parameters. No wrong city matches seen."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "DE/timetables/DE.a1",
+      "description": "T1 timetable check compared Diyanet's Ankara page, not a German city; the Berlin and Cologne pages cited in city claims were not used for a fit."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "DE/a2 IGMG",
+      "description": "IGMG city-page quotes rejected as not in the page; the authority is evidenced only by a city list."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "DE",
+      "description": "From my recollection (unverified): Zentralrat der Muslime and Islamrat publish or link prayer calendars; not checked here."
+    }
+  ],
+  "owner_points": [
+    "Which German community calendar is the reference (DITIB/Diyanet, IGMG, VIKZ, or mosque level such as Munich IZM)? They may differ.",
+    "How is 'one third of the shar'i night' measured (sunset to Fajr or to sunrise)? The hurriyet.com.tr quote states the rule but not the base.",
+    "Does DITIB's Germany calendar use Diyanet's 18/17 outside the cap? Not evidenced in the DE files (see TR)."
+  ]
+}

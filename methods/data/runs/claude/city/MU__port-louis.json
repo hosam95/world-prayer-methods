@@ -1,0 +1,26 @@
+{
+ "city_id": "MU/port-louis",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": ["city_timetable"],
+ "claims": [
+  {"authority_id": "a1", "about": "authority_scope",
+   "source_url": "https://jummahmasjid.org/", "source_type": "primary", "publisher": "Jummah Masjid, Port Louis",
+   "quote": "Port Louis et régions côtières / d'altitude similaire : heure de base, aucun ajustement.",
+   "quote_language": "fr",
+   "quote_gloss_en": "Port Louis and coastal regions / of similar altitude: base time, no adjustment.",
+   "supports": {}, "retrieved_at": "2026-11-23"}
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "high",
+  "reasoning": "The country's timetable publisher (a1, Jummah Masjid) is itself in Port Louis and its base table is the Port Louis time with no adjustment; the inland offsets (Coromandel, Beau Bassin, Curepipe) do not apply here. The 'city_timetable' flag is just that the national reference table is Port Louis's own.",
+  "doubts": [
+   "a1's underlying calculation parameters (angles, Asr school) are not stated on the page; only the printed times are known.",
+   "No separate Shia timetable for Port Louis was looked for; the small Shia community may use its own times."
+  ],
+  "contested": false
+ }
+}

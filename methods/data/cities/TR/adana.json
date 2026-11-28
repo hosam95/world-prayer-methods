@@ -1,0 +1,98 @@
+{
+ "city_id": "TR/adana",
+ "city": "Adana",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\citygroup",
+  "attempts": 1,
+  "secs": 481,
+  "split_at_utc": "2026-10-13T08:33:56Z"
+ },
+ "group": "TR.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TR/adana",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9146/adana-namaz-vakitleri",
+    "source_type": "primary",
+    "publisher": "T.C. Diyanet İşleri Başkanlığı",
+    "quote": "Adana için günlük namaz vakitleri: İmsak 05:17, Güneş 06:36, Öğle 12:30, İkindi 15:42, Akşam 18:14, Yatsı 19:29. Bu vakitler Diyanet İşleri Başkanlığı'nın resmi hesaplamalarına dayanmaktadır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "Daily prayer times for Adana: Imsak 05:17, Sunrise 06:36, Dhuhr 12:30, Asr 15:42, Maghrib 18:14, Isha 19:29. These times are based on the official calculations of the Presidency of Religious Affairs.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "Official Diyanet city page confirmed with times stated as based on Diyanet's official calculations; no local authority or differing parameter found.",
+   "doubts": [
+    "Page body not fully fetched (quote taken from official-domain search snippet); Fajr/Isha angles rely on country-level evidence only."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:44Z",
+  "authority_id": "a1",
+  "authority_name": "Presidency of Religious Affairs (T.C. Diyanet İşleri Başkanlığı)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": -7,
+    "dhuhr": 5,
+    "asr": 4,
+    "maghrib": 7,
+    "isha": 0
+   },
+   "notes": "Diyanet's official temkin page (per 1982 Din İşleri Yüksek Kurulu decision, applied since 1983): 7 min temkin on sunrise (shown 7 min earlier) and sunset (Maghrib shown 7 min after sunset), 4 min for Asr, Dhuhr starts 5 min after zenith; no temkin for imsak/Isha. Official city pages corroborate: e.g. Diyadin 'Astronomik Güneş Doğuş 06:12' vs 'Güneş 06:05', 'Astronomik Güneş Batış 17:32' vs 'Akşam 17:39'. Fajr 18° / Isha 17° values are not stated on any page found on diyanet.gov.tr itself; they are stated by third parties describing the Diyanet method. Fazilet Takvimi (rival, non-official calendar) claims Diyanet lowered imsak from -19° to -18° in 1983 and objects to that. No Ramadan-specific change found."
+  },
+  "tier": "T1",
+  "reasons": [
+   "inherits a1 from the country (T1)"
+  ],
+  "flags": [
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9146/adana-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_strong",
+  "certainty": "high",
+  "needs_human": true,
+  "flags": [
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (a1: No primary Diyanet source found that explicitly states the 18°/17° angles; values rest on third-party descriptions.; a1: No high-latitude rule found (Turkey's max latitude ~41.3° makes this unlikely to be needed).; a1: No Ramadan-specific change found.; a1: Fazilet Takvimi disputes Diyanet's method, advocating -19° for imsak and retained temkin.)"
+  ]
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "iso2": "TH",
+ "country": "Thailand",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "TH",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Office of the Chularajmontri (Sheikhul Islam Office of Thailand)",
+      "name_original": "สำนักจุฬาราชมนตรี",
+      "type": "official_timetable_publisher",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.skthai.org/th/pages/28433"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.skthai.org/th/pages/28433",
+      "source_type": "primary",
+      "publisher": "Office of the Chularajmontri (skthai.org)",
+      "quote": "ข้อมูลเวลาปฏิบัติศาสนกิจทั่วประเทศไทย",
+      "quote_language": "th",
+      "quote_gloss_en": "Religious-observance (prayer) time data for the whole of Thailand (page heading; the page links one timetable spreadsheet per province, 77 provinces, grouped by region, including Bangkok and Chiang Mai).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The Chularajmontri's own site publishes per-province prayer timetables for all 77 provinces (menu 'ข้อมูลเวลาละหมาด'), so it is the national timetable publisher; both listed cities have their own provincial table under it.",
+     "doubts": [
+      "The Central Islamic Committee of Thailand (CICOT) and provincial Islamic committees may also issue timetables; no separate CICOT timetable was found.",
+      "The 77 province tables are spreadsheets (.xlsx); the script cannot check quotes inside them."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The official tables are perpetual per-province spreadsheets (normal year / leap year columns), e.g. Bangkok computed for Nong Khaem district, lat 13-42-00 N, long 100-20-00 E. No method statement found."
+     },
+     "official_timetable_url": "https://www.skthai.org/th/pages/28433",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.skthai.org/th/pages/28433",
+       "source_type": "primary",
+       "publisher": "Office of the Chularajmontri (skthai.org)",
+       "quote": "ข้อมูลเวลาปฏิบัติศาสนกิจทั่วประเทศไทย",
+       "quote_language": "th",
+       "quote_gloss_en": "Religious-observance (prayer) time data for the whole of Thailand (page links one .xlsx timetable per province).",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The official timetable exists but no published statement of its angles, Asr school or offsets was found on skthai.org or elsewhere.",
+      "doubts": [
+       "No quoted Fajr/Isha/Asr/offset values; all parameters left null.",
+       "Not evidence, only an observation for the owner: in the Bangkok sheet (Nong Khaem 13.70N 100.33E) the times match a solar depression of about 19.8-19.9 deg at Subh and about 18.1 deg at Isha on 1 Jan and 15 Jun, Maghrib/Shuruq at about -1.0/-0.65 deg altitude, and Asr at the 1x-shadow altitude; this looks like Fajr 20 / Isha 18 / standard Asr with roughly 1 minute of rounding or precaution, but it must be confirmed by a source.",
+       "Chiang Mai has its own provincial sheet; not analysed."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "TH",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Office of the Chularajmontri (Sheikhul Islam Office of Thailand)",
+    "name_original": "สำนักจุฬาราชมนตรี",
+    "type": "official_timetable_publisher",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.skthai.org/th/pages/28433",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The official tables are perpetual per-province spreadsheets (normal year / leap year columns), e.g. Bangkok computed for Nong Khaem district, lat 13-42-00 N, long 100-20-00 E. No method statement found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.skthai.org/th/pages/28433",
+    "source_type": "primary",
+    "publisher": "Office of the Chularajmontri (skthai.org)",
+    "quote": "ข้อมูลเวลาปฏิบัติศาสนกิจทั่วประเทศไทย",
+    "quote_language": "th",
+    "quote_gloss_en": "Religious-observance (prayer) time data for the whole of Thailand (page heading; the page links one timetable spreadsheet per province, 77 provinces, grouped by region, including Bangkok and Chiang Mai).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.skthai.org/th/pages/28433",
+    "source_type": "primary",
+    "publisher": "Office of the Chularajmontri (skthai.org)",
+    "quote": "ข้อมูลเวลาปฏิบัติศาสนกิจทั่วประเทศไทย",
+    "quote_language": "th",
+    "quote_gloss_en": "Religious-observance (prayer) time data for the whole of Thailand (page links one .xlsx timetable per province).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Chularajmontri's own site publishes per-province prayer timetables for all 77 provinces (menu 'ข้อมูลเวลาละหมาด'), so it is the national timetable publisher; both listed cities have their own provincial table under it. | a1: The official timetable exists but no published statement of its angles, Asr school or offsets was found on skthai.org or elsewhere.",
+   "doubts": [
+    "The Central Islamic Committee of Thailand (CICOT) and provincial Islamic committees may also issue timetables; no separate CICOT timetable was found.",
+    "The 77 province tables are spreadsheets (.xlsx); the script cannot check quotes inside them.",
+    "No quoted Fajr/Isha/Asr/offset values; all parameters left null.",
+    "Not evidence, only an observation for the owner: in the Bangkok sheet (Nong Khaem 13.70N 100.33E) the times match a solar depression of about 19.8-19.9 deg at Subh and about 18.1 deg at Isha on 1 Jan and 15 Jun, Maghrib/Shuruq at about -1.0/-0.65 deg altitude, and Asr at the 1x-shadow altitude; this looks like Fajr 20 / Isha 18 / standard Asr with roughly 1 minute of rounding or precaution, but it must be confirmed by a source.",
+    "Chiang Mai has its own provincial sheet; not analysed."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:23Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 2
+  },
+  "claims": [
+   {
+    "source_url": "https://www.skthai.org/th/pages/28433",
+    "domain": "skthai.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.skthai.org/th/pages/28433",
+    "domain": "skthai.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

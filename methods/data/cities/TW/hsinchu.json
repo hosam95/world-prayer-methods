@@ -1,0 +1,134 @@
+{
+ "city_id": "TW/hsinchu",
+ "city": "Hsinchu",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TW/hsinchu",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+    "source_type": "primary",
+    "publisher": "Taipei Grand Mosque",
+    "quote": "台北以外各縣市封齋、開齋時間，請自行加減或洽當地最近清真寺。",
+    "quote_language": "zh",
+    "quote_gloss_en": "For suhoor and iftar times in counties and cities outside Taipei, please add or subtract minutes yourself or consult the nearest local mosque.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "source_type": "primary",
+    "publisher": "Taipei Grand Mosque",
+    "quote": "Calculation Standard: The Fajr (Suhoor) time is calculated based on the Muslim World League standard (Fajr 18.0 degrees) and the 2026 Astronomical Almanac issued by the Central Weather Administration.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Hsinchu mosque or regional timetable was found; the Taipei Grand Mosque (a1) publishes Taipei times only and tells other cities to adjust them or ask their nearest mosque.",
+   "doubts": [
+    "Whether local Muslims recompute a1's method (MWL 18 deg Fajr, Maghrib +4 min) for their own coordinates or shift Taipei times by a fixed number of minutes is not stated.",
+    "No Hsinchu mosque timetable found; which local mosque Hsinchu Muslims follow was not established.",
+    "Same time zone (Asia/Taipei), no sectarian or territorial difference found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+   "source_type": "primary",
+   "publisher": "Taipei Grand Mosque",
+   "quote": "Regional Adjustments: For Suhoor and Iftar times in cities outside of Taipei, please adjust accordingly or consult your nearest local mosque.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php",
+    "domain": "taipeimosque.org.tw",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "domain": "taipeimosque.org.tw",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.taipeimosque.org.tw/about_ramadan.php?lang=eng",
+    "domain": "taipeimosque.org.tw",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (authorities: No page of the Chinese Muslim Association itself publishing prayer times was found; its link to the times is only that it shares the Taipei Grand Mosque premises.; authorities: Taichung, Kaohsiung, Tainan and Hsinchu have their own mosques (not researched); the Taipei page says times outside Taipei must be adjusted locally.; authorities: The mosque's site also links a mosque-display w)"
+  ]
+ }
+}

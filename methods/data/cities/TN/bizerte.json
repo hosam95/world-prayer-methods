@@ -1,0 +1,84 @@
+{
+ "city_id": "TN/bizerte",
+ "city": "Bizerte",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "TN.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TN/bizerte",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.meteo.tn/fr/heures-prieres",
+    "source_type": "primary",
+    "publisher": "Institut National de la Météorologie (INM), Tunisia",
+    "quote": "Gouvernorat Ariana Béja Ben Arous Bizerte Gabes Gafsa Jendouba Kairouan Kasserine Kébili Le kef Mahdia Manouba Medenine Monastir Nabeul Sfax Sidi Bouzid Siliana Sousse Tataouine Tozeur Tunis Zaghouan Délégation",
+    "quote_language": "fr",
+    "quote_gloss_en": "INM prayer-times page: selector by governorate (all 24 listed) and delegation.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "INM publishes official times per governorate and delegation; Bizerte is in Bizerte governorate, no separate authority found.",
+   "doubts": [
+    "INM does not state its calculation method; Fajr/Isha 18 rests on AlAdhan only (country record)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:44Z",
+  "authority_id": "a1",
+  "authority_name": "National Institute of Meteorology (INM)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 18,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Angles only from AlAdhan's 'Tunisia' method (secondary); INM publishes daily times without stating its method. Sample INM page 2026-10-27 (Tunis): Maghrib 17:30, Isha 18:55."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.meteo.tn/fr/heures-prieres",
+    "domain": "meteo.tn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "city_id": "PG/port-moresby",
+ "city": "Port Moresby",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PG/port-moresby",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No country authority was found for Papua New Guinea, and no timetable or method from the Port Moresby mosque (Hohola) or the Islamic Society of Papua New Guinea was found; only aggregator sites with conflicting methods.",
+   "doubts": [
+    "A search snippet from an aggregator names the Port Moresby Jami Masjid in Hohola and the Islamic Society of Papua New Guinea as the main bodies; not verified from their own pages, and no published prayer times or parameters were found.",
+    "Aggregator sites (MWL, Karachi) give Port Moresby Fajr times differing by several minutes; not evidence.",
+    "Web search hit a rate limit after the first searches; a deeper search could still find a local timetable.",
+    "AlAdhan's Kemenag default is not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

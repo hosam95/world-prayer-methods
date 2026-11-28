@@ -1,0 +1,43 @@
+{
+ "iso2": "GM",
+ "reviewed_by": "claude-subagent",
+ "batch": "s13",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Gambia Supreme Islamic Council is a real national body (scope national); the file correctly says it is known for moon-sighting and holiday dates, not prayer timetables."
+  },
+  "claims": {
+   "result": "issue",
+   "note": "Wikipedia claims support only existence and holiday dates (supports empty). The third claim quotes the ihadis.com template sentence (Karachi 'most widely followed') on a Janjanbureh calculator page: aggregator boilerplate, not local practice, and Janjanbureh is not a sampled city. No parameters were taken from it.",
+   "checked": 3
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no Fajr/Isha parameters) is right."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "Banjul, Barra, Bartukunku, Basse Santa Su, Brikama, Farafenni, Serrekunda: all inherit a1 (T4), no flags; identical text is acceptable since nothing city-specific exists.",
+   "checked": 7
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://ihadis.com/en/countries/gambia-the/prayer-times-janjanbureh",
+   "description": "Generic site template (Karachi) for a city page, labelled 'usage' for the Council; not evidence of Council or national practice."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "GM",
+   "description": "Country notes mention an 'Office of Imam Ratib of Banjul' that was not followed up; it may be a relevant body for Banjul."
+  }
+ ],
+ "owner_points": [
+  "No sourced method for The Gambia; AlAdhan's defaults are unverified. Decide the fallback (data/countries/GM.json notes)."
+ ]
+}

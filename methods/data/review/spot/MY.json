@@ -1,0 +1,50 @@
+{
+ "iso2": "MY",
+ "reviewed_by": "claude-subagent",
+ "batch": "s05",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "JAKIM (national; e-Solat zones for Peninsular Malaysia, Sabah, Sarawak) is the right body; primary quotes verified. State muftis/religious departments are noted as possible local authorities but none found differing."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 5,
+   "note": "Fajr 18 (MKI 2019): takbir.my and Malaysiakini quotes say it (secondary); city records add primary Penang Mufti bulletin and Selangor Mufti journal quotes that match, but those primaries are not on the country record. Isha 18 rests only on the AlAdhan methods JSON snippet, which shows JAKIM Fajr 20 (outdated against 18), so the source is stale on its own Fajr value yet used for Isha. Asr and Maghrib come from a private explainer (takbir.my). The e-solat pageId=47 primary quote describes calculation inputs and states no value (supports empty, correct)."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T3: no primary Isha value and only one domain for Isha. Fajr is well supported, but Isha 18 and the ihtiyati offsets are not. A primary JAKIM document would reach T2."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 11,
+   "note": "All 11 apply JAKIM with plausible e-Solat zones (KTN01, SBH07, SWK08, WLY01, PNG01); Kelantan's pre-2019 19 degrees is noted as superseded. Sabah/Sarawak state-level zones unverified."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "https://api.aladhan.com/v1/methods",
+   "description": "AlAdhan's JAKIM entry (Fajr 20, Isha 18) is the only source for Isha 18 and is outdated for Fajr, so it is weak support for Isha."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "MY",
+   "description": "Primary Fajr 18 quotes (Penang Mufti bulletin, Selangor Mufti journal) occur only in city records, not on the country authority record."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "MY",
+   "description": "Ihtiyati (precaution) minutes are included in official times but their values are not stated in the evidence."
+  }
+ ],
+ "owner_points": [
+  "Decide whether Isha 18 is accepted on current evidence or needs a primary JAKIM source, and whether the ihtiyati offsets must be added.",
+  "Decide whether per-e-Solat-zone times are acceptable for Sabah and Sarawak."
+ ]
+}

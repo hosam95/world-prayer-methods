@@ -1,0 +1,130 @@
+{
+ "city_id": "UA/donetsk",
+ "city": "Donetsk",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "UA/donetsk",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "disputed_territory",
+   "timezone_differs"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.ukrinform.ua/rubric-regions/3138567-okupanti-zakrili-mecet-u-donecku-muftij-ismagilov.html",
+    "source_type": "secondary",
+    "publisher": "Ukrinform (interview with Mufti Said Ismagilov, DUMU 'Umma')",
+    "quote": "Окупанти закрили всі громади, що не підпорядковуються \"МГБ ДНР\", зокрема й мечеть у Донецьку (я там багато років був імамом)",
+    "quote_language": "uk",
+    "quote_gloss_en": "The occupiers closed all communities not subordinate to the 'MGB DPR', including the mosque in Donetsk (where I was imam for many years).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.ukrinform.ua/rubric-regions/3138567-okupanti-zakrili-mecet-u-donecku-muftij-ismagilov.html",
+    "source_type": "secondary",
+    "publisher": "Ukrinform (interview with Mufti Said Ismagilov, DUMU 'Umma')",
+    "quote": "За словами Ісмагілова, на окупованій території створено їхню власну контрольовану структуру, поставлені керманич та імам, які повністю під контролем сепаратистських угрупувань.",
+    "quote_language": "uk",
+    "quote_gloss_en": "According to Ismagilov, the occupiers created their own controlled structure in the occupied territory, with a head and an imam fully controlled by the separatist groups.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Time_in_Ukraine",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "On 26 October 2014, the self-proclaimed proto-states of Donetsk People's Republic and Luhansk People's Republic also switched to Moscow Time.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Donetsk is occupied; DUMU has no branch calendar for it and the Ukrainian muftiates' community mosque was closed, leaving a de-facto controlled Muslim structure whose timetable was not found. Clocks there follow Moscow Time, not Europe/Kyiv.",
+   "doubts": [
+    "No timetable or method of the de-facto Muslim administration in Donetsk found online; its parameters are unknown.",
+    "Clocks in Donetsk follow Moscow Time (UTC+3, no DST) per the cited source, while the city record uses Europe/Kyiv (UTC+2/+3 with DST): local displayed times differ by 1 hour in winter.",
+    "Which authority applies (Ukrainian muftiates in exile vs the de-facto structure, possibly aligned with Russian muftiates) is a political/owner decision, not settled by sources.",
+    "Main mosque 'Akhat-Jami' still used for prayer per Radio Svoboda (2018); no times from it found."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: disputed_territory"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.ukrinform.ua/rubric-regions/3138567-okupanti-zakrili-mecet-u-donecku-muftij-ismagilov.html",
+    "domain": "ukrinform.ua",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ukrinform.ua/rubric-regions/3138567-okupanti-zakrili-mecet-u-donecku-muftij-ismagilov.html",
+    "domain": "ukrinform.ua",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Time_in_Ukraine",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: disputed_territory",
+   "Qwen: contested (No timetable or method of the de-facto Muslim administration in Donetsk found online; its parameters are unknown.; Clocks in Donetsk follow Moscow Time (UTC+3, no DST) per the cited source, while the city record uses Europe/Kyiv (UTC+2/+3 with DST): local displayed times differ by 1 hour in winter.; Which authority applies (Ukrainian muftiates in exile vs the de-facto structure, possibly aligned w)",
+   "Qwen: contested (authorities: Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.; authorities: DUMU calendars are PDFs; method unknown.)"
+  ]
+ }
+}

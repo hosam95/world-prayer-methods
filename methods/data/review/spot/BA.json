@@ -1,0 +1,38 @@
+{
+ "iso2": "BA",
+ "reviewed_by": "claude-subagent",
+ "batch": "s12",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Islamic Community of BiH (Rijaset, Sarajevo) is the real national body and publishes the Takvim exclusively since 1997."
+  },
+  "claims": {
+   "result": "ok",
+   "note": "Checked 5 of 9: Fajr 18 deg, Isha 16 deg, Asr standard, temkin +/-6 min all appear in the Takvim 2025 PDF in the right context (cached text re-read). Q8 about harmonising imsak/Isha with Diyanet is correctly not given a value.",
+   "checked": 5
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T3: Fajr and Isha are stated by a verified primary claim but on one domain only; T2 needs two domains."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "7 cities inherit a1; Banja Luka and Prijedor (Republika Srpska) rest on a note that the Takvim tables are images and city corrections were not read; the assumption is stated.",
+   "checked": 7
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "BA",
+   "description": "Source is the Takvim 2025 edition; the 2026 edition was not found. Isha 16 deg conflicts with the same document's statement that Isha was harmonised with Diyanet (17 deg in Turkey)."
+  }
+ ],
+ "owner_points": [
+  "Decide whether Isha 16 deg (Takvim text) or 17 deg (Diyanet harmonisation) is the practice; a timetable check is needed (countries/BA.json doubts).",
+  "Per-city corrections (Banja Luka, Prijedor, Bijeljina) are in image tables not read; decide whether to hand-check."
+ ]
+}

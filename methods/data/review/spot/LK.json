@@ -1,0 +1,44 @@
+{
+  "iso2": "LK",
+  "reviewed_by": "claude-subagent",
+  "batch": "s14",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "ACJU is a real national religious council incorporated by Act 51 of 2000; publishes 13 zone timetables. Qwen notes the Dept of Muslim Religious and Cultural Affairs was not checked."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 4,
+      "note": "Claim 0 (incorporation) is on acju.lk; claims 1 and 2 are one identical sentence from the Colombo-zone PDF (calculations of M.I. Abdus Samad Makdoomi), correctly states no angles; claim 3 (end Sahr 2 min before Fajr) is a note, not a parameter."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows from the rules (no Fajr/Isha values). Official timetables exist for 13 zones but no data/timetables record exists, so no T1 or fit was attempted; the tier could rise only after that."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 5,
+      "note": "Zone mapping plausible (Colombo 01, Jaffna 02, Kandy 07, Galle/Matara 12); all high confidence, consistent with the country."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "LK",
+      "description": "Official ACJU PDFs exist but no timetable comparison/fit was produced, leaving the tier at T4."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "LK",
+      "description": "From my recollection (unverified): the state Department of Muslim Religious and Cultural Affairs may also publish or endorse times."
+    }
+  ],
+  "owner_points": [
+    "ACJU follows Makdoomi's calculations (no angles stated): approve a fit of the timetable?",
+    "Asr: tables print both Shafi'i and Hanafi columns; which does the app use?"
+  ]
+}

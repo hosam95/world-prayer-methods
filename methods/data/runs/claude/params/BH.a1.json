@@ -1,0 +1,53 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "The official calendar page https://www.almajles.gov.bh/Programs/calendar/ returns HTTP 403 to plain HTTP and to WebFetch, so its method could not be read. Only app pages were reachable, and they name different generic presets (Karachi, Umm al-Qura) without citing the Council."
+  },
+  "official_timetable_url": "https://www.almajles.gov.bh/Programs/calendar/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://ihadis.com/ru/countries/bahrain/prayer-times-manama",
+      "source_type": "secondary",
+      "publisher": "ihadis.com",
+      "quote": "The Bahrain prayer times are calculated using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in Bahrain .",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://gtaf.org/prayer-times/bahrain/madinat-isa/",
+      "source_type": "secondary",
+      "publisher": "GTAF / Sadiq app",
+      "quote": "Prayer times for Madinat `Isa are calculated using the Umm al-Qura, Makkah method with the Shafi Juristic for Asr, and may differ from local mosque announcements by a few minutes.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No statement of the Supreme Council's own method was reachable; the official calendar blocks automated access and app sites use differing generic presets.",
+    "doubts": [
+      "Fajr/Isha angles or Isha interval unknown (ITL hint 19.5 / 90 min is unverified).",
+      "Asr school, Maghrib rule and offsets unknown.",
+      "Bahrain also has a large Ja'fari community whose timetable may differ (Maghrib after sunset); not researched here.",
+      "Some sites say the Ministry of Justice, Islamic Affairs and Endowments announces times; which body issues the timetable is unconfirmed."
+    ],
+    "contested": false
+  }
+}

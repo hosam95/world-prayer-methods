@@ -1,0 +1,87 @@
+{
+ "city_id": "LY/qabilat-alturki",
+ "city": "Qabilat alturki",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "LY.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LY/qabilat-alturki",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://apps.apple.com/app/id574303341",
+    "source_type": "secondary",
+    "publisher": "App Store listing of the third-party app Moaden Libya",
+    "quote": "عند فتح التطبيق لأول مرة ستجد أوقات الصلاة مطابقة للمسجد الذي تصلي فيه مع التحديد التلقائي للمدينة, فلست بحاجة لأي إعدادات.",
+    "quote_language": "ar",
+    "quote_gloss_en": "When you open the app for the first time you will find the prayer times matching the mosque you pray in, with automatic city detection, so you need no settings.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Presumed to follow the Tripoli-based General Authority for Endowments; no regional or city authority found.",
+   "doubts": [
+    "No primary source reachable: awqaf.gov.ly and lawsociety.ly return HTTP 403 (Cloudflare) to plain HTTP; no published method or per-city timetable of the General Authority for Endowments found.",
+    "The only claim is a third-party app saying its times match Libyan mosques per city; it names neither the authority nor the parameters."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": "a1",
+  "authority_name": "General Authority for Endowments and Islamic Affairs, Libya",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary statement of method found on awqaf.gov.ly. Secondary sources conflict: prayertimes.cc attributes Libya to the Egyptian General Survey Authority method (which is 19.5/17.5, but the numbers are NOT stated on the cited page), while timesprayer.com says the Qatari method (18 degrees / Isha 90 min after Maghrib). Angles therefore left null. Highest major-city latitude is 32.9, so a high-latitude rule is likely irrelevant in practice."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://apps.apple.com/app/id574303341",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Fajr angle unverified (Egyptian 19.5 vs Qatari 18 attributed by conflicting secondary sites); a1: Isha definition unverified (17.5 degree vs 90 minutes after Maghrib); a1: No official methodology page, calendar PDF, or footnote found on awqaf.gov.ly; a1: No high-latitude rule or minute offsets published anywhere found)"
+  ]
+ }
+}

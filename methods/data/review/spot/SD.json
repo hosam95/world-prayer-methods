@@ -1,0 +1,43 @@
+{
+  "iso2": "SD",
+  "reviewed_by": "claude-subagent",
+  "batch": "s10",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "a1 is labelled 'candidate; no prayer-timetable publication verified'. The only evidence is a 1996 law in a Qatari archive, so it is a placeholder rather than a verified publisher."
+    },
+    "claims": {
+      "result": "ok",
+      "note": "The four claims are verified but all secondary and none supports a value. The prayertimesglobal quote (Egyptian method, angles in words) is an SEO page, not Sudanese practice; the AlAdhan quote supports nothing.",
+      "checked": 4
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: no Fajr/Isha parameters and no primary source."
+    },
+    "cities": {
+      "result": "ok",
+      "note": "All 10 cities inherit national T4 with identical answers; no city-specific causes claimed. Darfur/Kordofan cities (Al-Fashir, Nyala, Ad-Da'in) carry no war or access flag.",
+      "checked": 10
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "SD/a1",
+      "description": "Authority is a placeholder (law citation only); the real publisher of Sudanese times is unknown."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "SD",
+      "description": "Recollection, unverified: Sudan's Ministry of Guidance and Endowments or a national fatwa council may issue timetables."
+    }
+  ],
+  "owner_points": [
+    "Egyptian 19.5/17.5 (prayertimesglobal.com/ar) versus Umm al-Qura (islamicdates.org) is unresolved; an official source is needed before any value is chosen."
+  ]
+}

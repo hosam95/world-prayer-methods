@@ -1,0 +1,50 @@
+{
+ "iso2": "FI",
+ "reviewed_by": "claude-subagent",
+ "batch": "s13",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "All three bodies are community scope; none is national. Ahmadiyya (ansar.fi) publishes real per-city timetables but is a minority community. The Tatar congregation and Islamic Society of Finland are real but have no timetable. The Islamic Council of Finland (SINE) and Diyanet-linked mosques are not listed."
+  },
+  "claims": {
+   "result": "ok",
+   "note": "Claims only show existence (Wikipedia, Yle sentence that mosques are independent) and that ansar.fi publishes per-city timings. No parameter rests on any quote.",
+   "checked": 4
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4: no Fajr/Isha parameters at any authority."
+  },
+  "cities": {
+   "result": "issue",
+   "note": "Oulu, Tampere, Turku carry verified rows from ansar.fi PDFs (fixed Fajr 03:30, Maghrib 21:30, Isha 23:00 in June, identical for all three); the answer says the rule is not stated. Helsinki, Jyvaskyla and Lahti get authority=none (community_split) with no PDF rows although a1 lists per-city timings.",
+   "checked": 6
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "FI/oulu,tampere,turku",
+   "description": "Verified ansar.fi rows show June Maghrib 21:30 at Oulu (65N), Tampere and Turku where sunset is about 22:50-23:20 by my arithmetic; Dhuhr is also about 15 min after solar noon. Identical fixed times across three cities suggest a community convention, not a calculation. Read from rows only; no stated rule."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "FI/helsinki-helsingfors,jyvaskyla,lahti",
+   "description": "Same community-split answer but a1 not applied; whether ansar.fi covers these cities was not checked."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "FI",
+   "description": "From recollection (unverified): the Islamic Council of Finland (SINE) and Turkish Diyanet-linked associations; sine.fi returned 410."
+  }
+ ],
+ "owner_points": [
+  "Finland spans 60-65N: the Ahmadiyya timetable uses fixed summer times (Maghrib 21:30 in June, before sunset) and clamped winter times. Decide whether to follow it or a sourced high-latitude rule (data/cities/FI/oulu.json).",
+  "Sunni mosques in Finland publish nothing citable; decide the fallback for them."
+ ]
+}

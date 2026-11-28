@@ -1,0 +1,44 @@
+{
+  "iso2": "SY",
+  "reviewed_by": "claude-subagent",
+  "batch": "s10",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Ministry of Awqaf (mow.gov.sy, Masjidak app) is the plausible single national authority; the quotes are verified on its own pages. Post-2024 structure not checkable offline."
+    },
+    "claims": {
+      "result": "issue",
+      "note": "Two PrayTimes quotes (Egyptian attribution, 19.5/17.5) are rejected as not in the page, so the note that PrayTimes lists Syria under Egyptian is unverified. The ITL quote is verified but ITL calls its attributions tentative. The Masjidak 'based on location' usage quote is rejected.",
+      "checked": 6
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: no Fajr/Isha parameters in any verified primary claim."
+    },
+    "cities": {
+      "result": "ok",
+      "note": "10 cities, all national/a1. Disputed-territory flags on Hasakah, Qamishli, Raqqa and Manbij fit the AANES history; the answers cite decision 575 and 2026 directorate activity as the reason the ministry applies.",
+      "checked": 10
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "https://praytimes.org/docs/methods",
+      "description": "Rejected quotes still underlie the note that PrayTimes gives Syria 19.5/17.5; only ITL's 20/18 is verified."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "SY/a1",
+      "description": "Masjidak 'usage' claim rejected; the app's own calculation settings are unknown."
+    }
+  ],
+  "owner_points": [
+    "Choose between Egyptian 19.5/17.5 and 20/18 only after a primary statement from the Ministry is found.",
+    "Decide how to treat former AANES areas (Hasakah, Qamishli, Raqqa) if the ministry timetable does not reach them."
+  ]
+}

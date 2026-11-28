@@ -1,0 +1,570 @@
+{
+ "iso2": "SI",
+ "country": "Slovenia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "SI",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Community in the Republic of Slovenia (Meshihat)",
+      "name_original": "Islamska skupnost v Republiki Sloveniji",
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Hanafi; part of the Islamic Community of Bosnia and Herzegovina, uses the Rijaset takvim)",
+      "official_timetable_url": "https://www.vaktija.si/"
+     },
+     {
+      "id": "a2",
+      "name": "Slovenian Muslim Community",
+      "name_original": "Slovenska muslimanska skupnost",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://www.smskupnost.si/wp-content/uploads/2026/01/Vaktije_2026.pdf"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+      "source_type": "primary",
+      "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+      "quote": "Islamska skupnost v Republiki uporablja takvim Rijaseta Islamske skupnosti v Bosni in Hercegovini.",
+      "quote_language": "sl",
+      "quote_gloss_en": "The Islamic Community in the Republic [of Slovenia] uses the takvim (calendar) of the Riyasat of the Islamic Community in Bosnia and Herzegovina.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "http://web.archive.org/web/20260608114557/https://www.islamska-skupnost.si/2020/04/ramazanski-molitveni-urnik-ramazanska-vaktija/",
+      "source_type": "primary",
+      "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+      "quote": "Islamska skupnost v Republiki Sloveniji obvešča javnost, da se bo v četrtek, 23. aprila 2020, po koledarju Islamske skupnosti v Republiki Sloveniji, s sončnim zahodom, začel mesec ramazan.",
+      "quote_language": "sl",
+      "quote_gloss_en": "The Islamic Community in the Republic of Slovenia informs the public that, according to its calendar, Ramadan begins at sunset on Thursday 23 April 2020.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.smskupnost.si/",
+      "source_type": "primary",
+      "publisher": "Slovenska muslimanska skupnost",
+      "quote": "Na povezavi si lahko prenesete vaktije za leto 2026.",
+      "quote_language": "sl",
+      "quote_gloss_en": "At the link you can download the prayer timetables (vaktije) for 2026.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Slovenia has no state authority; the Islamic Community in the RS (the main body, under the Bosnian Rijaset) publishes its vaktija using the Rijaset takvim, and the separate Slovenian Muslim Community publishes its own Ljubljana vaktija with visibly different Fajr/Isha times.",
+     "doubts": [
+      "islamska-skupnost.si serves a bot-verification page to plain HTTP clients; its pages are cited via Wayback Machine copies.",
+      "vaktija.si (the ISRS timetable app) is JavaScript-only; its page title reads 'Vaktija za Islamsko skupnost v Republiki Sloveniji'.",
+      "The two organisations' timetables differ (e.g. 21 June 2026 SMS: Isha 107 min after Maghrib; ISRS Ramadan 2020: Isha 90 min after Maghrib)."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": 90,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Following a fatwa of Turkey's High Council of Religious Affairs for places above 45° latitude (times by estimation): Isha 1 h 20 min after Maghrib plus 10 min temkin = 1 h 30 min after Maghrib; Imsak = Diyanet imsak plus 15 min temkin, i.e. 105 min before sunrise. Recommended by the Rijaset's Department for Religious Affairs, valid until the Rijaset Fatwa Council decides otherwise.",
+      "offsets_min": null,
+      "notes": "Stated in the 2016 Ramadan explanation; the 2020 Ramadan vaktija for Ljubljana (Imsak 3:30, sunrise 5:15, Maghrib 20:43, Isha 22:13) is consistent with Isha = Maghrib + 90 and Imsak = sunrise - 105. Whether the year-round (non-Ramadan) vaktija uses the same rule was not confirmed. Fajr is defined as an interval before sunrise, not an angle. Regional corrections to the Ljubljana times are listed per city (Koper, Maribor, Jesenice, Celje)."
+     },
+     "official_timetable_url": "https://www.vaktija.si/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+       "source_type": "primary",
+       "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+       "quote": "Vrhovni svet za verska vprašanja Republike Turčije je sprejel fetvo (pravno rešitev), po kateri se za mesta, ki se nahajajo nad 45 stopinj geografske širine, čas molitve obračunava na podlagi ocene. Glede na to da je Zahodna Evropa nad 45 stopinj geografske širine (Ljubljana – 46°,3’25.01” S), po sprejeti fetvi omenjenega sveta nastopi čas jacije (druga večerna molitev) 1 uro in 20 minut po akšamu (prva večerna ali četrta petdnevna molitev).",
+       "quote_language": "sl",
+       "quote_gloss_en": "Turkey's High Council of Religious Affairs adopted a fatwa under which, for places above 45 degrees latitude, prayer time is calculated by estimation. Since Western Europe is above 45 degrees (Ljubljana 46°3'25\"), under that fatwa Isha begins 1 hour 20 minutes after Maghrib.",
+       "supports": {
+        "high_latitude_rule": "above 45° latitude: Isha by estimation, 1 h 20 min after Maghrib (Diyanet fatwa)"
+       },
+       "retrieved_at": "2026-11-22"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+       "source_type": "primary",
+       "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+       "quote": "Predlagamo dodatek desetih minut, glede na to da Diyanetov izračun ne upošteva temkina (čakalno obdobje zaradi previdnosti), tako je čas za jacijo 1 uro in 30 minut po akšamu. Glede imsaka predlagamo, da se k Diyanetovemu izračunu doda 15 minut temkina, tako je obdobje med imsakom in vzhodom sonca dolgo 105 minut.",
+       "quote_language": "sl",
+       "quote_gloss_en": "We propose adding ten minutes, since the Diyanet calculation does not include temkin (precautionary wait), so Isha is 1 hour 30 minutes after Maghrib. For imsak we propose adding 15 minutes of temkin to the Diyanet calculation, so the period between imsak and sunrise is 105 minutes.",
+       "supports": {
+        "high_latitude_rule": "Isha 1 h 30 min after Maghrib; Imsak 105 min before sunrise"
+       },
+       "retrieved_at": "2026-11-22"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+       "source_type": "primary",
+       "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+       "quote": "Zato smo v Islamski skupnosti v Republiki Sloveniji na podlagi odgovorov fetva-emina in Uprave za verske posle Rijaseta Islamske skupnosti v BiH ramazansko vaktijo pripravili v skladu s priporočili, ki smo jih prejeli.",
+       "quote_language": "sl",
+       "quote_gloss_en": "Therefore the Islamic Community in the RS prepared the Ramadan vaktija in line with the recommendations received from the fatwa-emin and the Department for Religious Affairs of the Rijaset of the Islamic Community in BiH.",
+       "supports": {},
+       "retrieved_at": "2026-11-22"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "A primary ISRS page states Isha = 1 h 30 min after Maghrib and Imsak = 105 min before sunrise (Diyanet >45° fatwa plus temkin), and the 2020 Ramadan timetable matches, but it is framed for the Ramadan vaktija and gives no Fajr/Isha angles or Asr school.",
+      "doubts": [
+       "isha_interval_min 90 is written in the quote as '1 uro in 30 minut'.",
+       "The rule is stated for the Ramadan vaktija (2016); not confirmed for the year-round vaktija or for years after 2020.",
+       "Asr school not stated (Bosnian Hanafi tradition is likely but unsourced here).",
+       "The rule was explicitly interim, 'until the Rijaset Fatwa Council decides otherwise'; no later decision was found."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The 2026 Ljubljana vaktija PDF lists Zora, sunrise, Dhuhr, Asr, Maghrib, Isha with city corrections (Celje, Jesenice, Koper, Maribor) but states no method. Sample rows: 1 Jan 2026 5:50 7:38 12:07 14:10 16:33 18:15; 21 Jun 2026 2:50 5:16 13:00 17:05 20:41 22:28."
+     },
+     "official_timetable_url": "https://www.smskupnost.si/wp-content/uploads/2026/01/Vaktije_2026.pdf",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://www.smskupnost.si/",
+       "source_type": "primary",
+       "publisher": "Slovenska muslimanska skupnost",
+       "quote": "Na povezavi si lahko prenesete vaktije za leto 2026.",
+       "quote_language": "sl",
+       "quote_gloss_en": "At the link you can download the prayer timetables (vaktije) for 2026.",
+       "supports": {},
+       "retrieved_at": "2026-11-22"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The organisation publishes a full-year Ljubljana timetable but no stated calculation method was found.",
+      "doubts": [
+       "No Fajr/Isha angle, Asr school or high-latitude rule is stated in the PDF or on the site.",
+       "Its times differ from the ISRS rule (21 June 2026: Isha 107 min after Maghrib, Fajr 146 min before sunrise)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-23T01:55:16Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "SI/ljubljana",
+     "place_name": "VAKTIJA ZA LJUBLJANO*",
+     "rows": [
+      {
+       "date": "2026-07-01",
+       "fajr": "02:19",
+       "sunrise": "05:09",
+       "dhuhr": "13:07",
+       "asr": "17:17",
+       "maghrib": "21:02",
+       "isha": "23:01"
+      },
+      {
+       "date": "2026-07-10",
+       "fajr": "02:35",
+       "sunrise": "05:16",
+       "dhuhr": "13:09",
+       "asr": "17:17",
+       "maghrib": "20:59",
+       "isha": "22:55"
+      },
+      {
+       "date": "2026-07-20",
+       "fajr": "02:57",
+       "sunrise": "05:25",
+       "dhuhr": "13:10",
+       "asr": "17:16",
+       "maghrib": "20:51",
+       "isha": "22:42"
+      },
+      {
+       "date": "2026-07-31",
+       "fajr": "03:23",
+       "sunrise": "05:37",
+       "dhuhr": "13:10",
+       "asr": "17:11",
+       "maghrib": "20:38",
+       "isha": "22:23"
+      },
+      {
+       "date": "2026-08-10",
+       "fajr": "03:45",
+       "sunrise": "05:50",
+       "dhuhr": "13:09",
+       "asr": "17:05",
+       "maghrib": "20:25",
+       "isha": "22:04"
+      },
+      {
+       "date": "2026-08-20",
+       "fajr": "04:06",
+       "sunrise": "06:02",
+       "dhuhr": "13:07",
+       "asr": "16:57",
+       "maghrib": "20:08",
+       "isha": "21:43"
+      },
+      {
+       "date": "2026-08-31",
+       "fajr": "04:26",
+       "sunrise": "06:16",
+       "dhuhr": "13:04",
+       "asr": "16:45",
+       "maghrib": "19:48",
+       "isha": "21:20"
+      }
+     ],
+     "column_notes": "Columns: Zora (Fajr), Sončni vzhod (Sunrise), Opoldne (Dhuhr), Ikindija (Asr), Akšam (Maghrib), Jacija (Isha). Single Fajr column (Zora).",
+     "notes": "Rows from the 'JULIJ 2026' and 'AVGUST 2026' pages. A preceding 30-day page whose month heading is cut off (day 1 = Monday, 15 Zu-l-hidždže 1447, presumably June 2026) was not used. Very early Zora (2:08-2:28) and late Jacija (up to 23:03) around the solstice. Footer gives minute offsets for Celje, Jesenice, Koper, Maribor."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "SI",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Community in the Republic of Slovenia (Meshihat)",
+    "name_original": "Islamska skupnost v Republiki Sloveniji",
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Hanafi; part of the Islamic Community of Bosnia and Herzegovina, uses the Rijaset takvim)",
+    "official_timetable_url": "https://www.vaktija.si/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Following a fatwa of Turkey's High Council of Religious Affairs for places above 45° latitude (times by estimation): Isha 1 h 20 min after Maghrib plus 10 min temkin = 1 h 30 min after Maghrib; Imsak = Diyanet imsak plus 15 min temkin, i.e. 105 min before sunrise. Recommended by the Rijaset's Department for Religious Affairs, valid until the Rijaset Fatwa Council decides otherwise.",
+     "offsets_min": null,
+     "notes": "Stated in the 2016 Ramadan explanation; the 2020 Ramadan vaktija for Ljubljana (Imsak 3:30, sunrise 5:15, Maghrib 20:43, Isha 22:13) is consistent with Isha = Maghrib + 90 and Imsak = sunrise - 105. Whether the year-round (non-Ramadan) vaktija uses the same rule was not confirmed. Fajr is defined as an interval before sunrise, not an angle. Regional corrections to the Ljubljana times are listed per city (Koper, Maribor, Jesenice, Celje)."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Slovenian Muslim Community",
+    "name_original": "Slovenska muslimanska skupnost",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.smskupnost.si/wp-content/uploads/2026/01/Vaktije_2026.pdf",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The 2026 Ljubljana vaktija PDF lists Zora, sunrise, Dhuhr, Asr, Maghrib, Isha with city corrections (Celje, Jesenice, Koper, Maribor) but states no method. Sample rows: 1 Jan 2026 5:50 7:38 12:07 14:10 16:33 18:15; 21 Jun 2026 2:50 5:16 13:00 17:05 20:41 22:28."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+    "source_type": "primary",
+    "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+    "quote": "Islamska skupnost v Republiki uporablja takvim Rijaseta Islamske skupnosti v Bosni in Hercegovini.",
+    "quote_language": "sl",
+    "quote_gloss_en": "The Islamic Community in the Republic [of Slovenia] uses the takvim (calendar) of the Riyasat of the Islamic Community in Bosnia and Herzegovina.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "http://web.archive.org/web/20260608114557/https://www.islamska-skupnost.si/2020/04/ramazanski-molitveni-urnik-ramazanska-vaktija/",
+    "source_type": "primary",
+    "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+    "quote": "Islamska skupnost v Republiki Sloveniji obvešča javnost, da se bo v četrtek, 23. aprila 2020, po koledarju Islamske skupnosti v Republiki Sloveniji, s sončnim zahodom, začel mesec ramazan.",
+    "quote_language": "sl",
+    "quote_gloss_en": "The Islamic Community in the Republic of Slovenia informs the public that, according to its calendar, Ramadan begins at sunset on Thursday 23 April 2020.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.smskupnost.si/",
+    "source_type": "primary",
+    "publisher": "Slovenska muslimanska skupnost",
+    "quote": "Na povezavi si lahko prenesete vaktije za leto 2026.",
+    "quote_language": "sl",
+    "quote_gloss_en": "At the link you can download the prayer timetables (vaktije) for 2026.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+    "source_type": "primary",
+    "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+    "quote": "Vrhovni svet za verska vprašanja Republike Turčije je sprejel fetvo (pravno rešitev), po kateri se za mesta, ki se nahajajo nad 45 stopinj geografske širine, čas molitve obračunava na podlagi ocene. Glede na to da je Zahodna Evropa nad 45 stopinj geografske širine (Ljubljana – 46°,3’25.01” S), po sprejeti fetvi omenjenega sveta nastopi čas jacije (druga večerna molitev) 1 uro in 20 minut po akšamu (prva večerna ali četrta petdnevna molitev).",
+    "quote_language": "sl",
+    "quote_gloss_en": "Turkey's High Council of Religious Affairs adopted a fatwa under which, for places above 45 degrees latitude, prayer time is calculated by estimation. Since Western Europe is above 45 degrees (Ljubljana 46°3'25\"), under that fatwa Isha begins 1 hour 20 minutes after Maghrib.",
+    "supports": {
+     "high_latitude_rule": "above 45° latitude: Isha by estimation, 1 h 20 min after Maghrib (Diyanet fatwa)"
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+    "source_type": "primary",
+    "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+    "quote": "Predlagamo dodatek desetih minut, glede na to da Diyanetov izračun ne upošteva temkina (čakalno obdobje zaradi previdnosti), tako je čas za jacijo 1 uro in 30 minut po akšamu. Glede imsaka predlagamo, da se k Diyanetovemu izračunu doda 15 minut temkina, tako je obdobje med imsakom in vzhodom sonca dolgo 105 minut.",
+    "quote_language": "sl",
+    "quote_gloss_en": "We propose adding ten minutes, since the Diyanet calculation does not include temkin (precautionary wait), so Isha is 1 hour 30 minutes after Maghrib. For imsak we propose adding 15 minutes of temkin to the Diyanet calculation, so the period between imsak and sunrise is 105 minutes.",
+    "supports": {
+     "high_latitude_rule": "Isha 1 h 30 min after Maghrib; Imsak 105 min before sunrise"
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+    "source_type": "primary",
+    "publisher": "Islamska skupnost v Republiki Sloveniji (Wayback Machine copy)",
+    "quote": "Zato smo v Islamski skupnosti v Republiki Sloveniji na podlagi odgovorov fetva-emina in Uprave za verske posle Rijaseta Islamske skupnosti v BiH ramazansko vaktijo pripravili v skladu s priporočili, ki smo jih prejeli.",
+    "quote_language": "sl",
+    "quote_gloss_en": "Therefore the Islamic Community in the RS prepared the Ramadan vaktija in line with the recommendations received from the fatwa-emin and the Department for Religious Affairs of the Rijaset of the Islamic Community in BiH.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.smskupnost.si/",
+    "source_type": "primary",
+    "publisher": "Slovenska muslimanska skupnost",
+    "quote": "Na povezavi si lahko prenesete vaktije za leto 2026.",
+    "quote_language": "sl",
+    "quote_gloss_en": "At the link you can download the prayer timetables (vaktije) for 2026.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Slovenia has no state authority; the Islamic Community in the RS (the main body, under the Bosnian Rijaset) publishes its vaktija using the Rijaset takvim, and the separate Slovenian Muslim Community publishes its own Ljubljana vaktija with visibly different Fajr/Isha times. | a1: A primary ISRS page states Isha = 1 h 30 min after Maghrib and Imsak = 105 min before sunrise (Diyanet >45° fatwa plus temkin), and the 2020 Ramadan timetable matches, but it is framed for the Ramadan vaktija and gives no Fajr/Isha angles or Asr school. | a2: The organisation publishes a full-year Ljubljana timetable but no stated calculation method was found.",
+   "doubts": [
+    "islamska-skupnost.si serves a bot-verification page to plain HTTP clients; its pages are cited via Wayback Machine copies.",
+    "vaktija.si (the ISRS timetable app) is JavaScript-only; its page title reads 'Vaktija za Islamsko skupnost v Republiki Sloveniji'.",
+    "The two organisations' timetables differ (e.g. 21 June 2026 SMS: Isha 107 min after Maghrib; ISRS Ramadan 2020: Isha 90 min after Maghrib).",
+    "isha_interval_min 90 is written in the quote as '1 uro in 30 minut'.",
+    "The rule is stated for the Ramadan vaktija (2016); not confirmed for the year-round vaktija or for years after 2020.",
+    "Asr school not stated (Bosnian Hanafi tradition is likely but unsourced here).",
+    "The rule was explicitly interim, 'until the Rijaset Fatwa Council decides otherwise'; no later decision was found.",
+    "No Fajr/Isha angle, Asr school or high-latitude rule is stated in the PDF or on the site.",
+    "Its times differ from the ISRS rule (21 June 2026: Isha 107 min after Maghrib, Fajr 146 min before sunrise)."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: islamska-skupnost.si serves a bot-verification page to plain HTTP clients; its pages are cited via Wayback Machine copies.",
+    "authorities: vaktija.si (the ISRS timetable app) is JavaScript-only; its page title reads 'Vaktija za Islamsko skupnost v Republiki Sloveniji'.",
+    "authorities: The two organisations' timetables differ (e.g. 21 June 2026 SMS: Isha 107 min after Maghrib; ISRS Ramadan 2020: Isha 90 min after Maghrib)."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:23Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['isha_interval_min']",
+     "only one domain states ['isha_interval_min']"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 7
+  },
+  "claims": [
+   {
+    "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://web.archive.org/web/20260608114557/https://www.islamska-skupnost.si/2020/04/ramazanski-molitveni-urnik-ramazanska-vaktija/",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.smskupnost.si/",
+    "domain": "smskupnost.si",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://web.archive.org/web/20260712213519/https://www.islamska-skupnost.si/2016/05/ramazanska-vaktija-2016/",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.smskupnost.si/",
+    "domain": "smskupnost.si",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: islamska-skupnost.si serves a bot-verification page to plain HTTP clients; its pages are cited via Wayback Machine copies.; authorities: vaktija.si (the ISRS timetable app) is JavaScript-only; its page title reads 'Vaktija za Islamsko skupnost v Republiki Sloveniji'.; authorities: The two organisations' timetables differ (e.g. 21 June 2026 SMS: Isha 107 min after Maghrib; ISRS Ramadan)"
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "iso2": "CD",
+  "reviewed_by": "claude-subagent",
+  "batch": "s06",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "COMICO is a real Muslim community body, but the Qwen judgment calls it 'national' while its scope is community. The two rival leaderships (Dibondo vs Mangala) are noted but not modelled. No timetable publisher found."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 3,
+      "note": "All three quotes are in their pages, but none states a prayer time, a method, or that COMICO publishes timetables. The ACP quote (appeal for 30 Muslims sentenced) is used twice, as authority_scope and as usage; the Le360 quote only shows a leadership dispute. They establish the body's existence only."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 (no national authority, no parameters) is right."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 15,
+      "note": "All 15 are identical copy-paste answers (applies national a1, low). 'Kasai-Oriental' is a province name, not a city. No answer discusses local Muslim presence or other sources; the time-zone remark appears once."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "CD/a1 usage",
+      "description": "Quotes do not support 'usage' of any timetable; the ACP quote is duplicated for scope and usage."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "CD/kasai-oriental",
+      "description": "City name is a province; check the sampling record."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "CD",
+      "description": "Qwen text says 'national Muslim body' but the authority scope is community."
+    }
+  ],
+  "owner_points": [
+    "No source for any DRC method: decide the fallback. COMICO leadership split (Dibondo vs Mangala, le360.ma) may mean no single reference."
+  ]
+}

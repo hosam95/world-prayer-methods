@@ -1,0 +1,63 @@
+{
+ "city_id": "DO/santiago-de-los-caballeros",
+ "city": "Santiago de los Caballeros",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:16Z"
+ },
+ "group": "DO.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "DO/santiago-de-los-caballeros",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No local authority or timetable for Santiago was found; the country community authority a1 is the only candidate.",
+   "doubts": [
+    "No mosque or timetable in Santiago was found; a1's parameters are unknown."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:30Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Circle of the Dominican Republic",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official or community timetable found.; authorities: A Centro Islámico de Santiago (Mezquita Nur Al Din) appears in app directories only; not evidenced as a separate timetable publisher.)"
+  ]
+ }
+}

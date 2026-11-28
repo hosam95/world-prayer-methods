@@ -1,0 +1,201 @@
+{
+ "iso2": "NC",
+ "country": "New Caledonia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "NC",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Association des Musulmans de Nouvelle-Caledonie (Centre Islamique de Noumea)",
+      "name_original": "Association des Musulmans de Nouvelle Calédonie",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://mawaqit.net/fr/m/mosquee-de-noumea-noumea-98800-new-caledonia"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://mawaqit.net/fr/m/mosquee-de-noumea-noumea-98800-new-caledonia",
+      "source_type": "secondary",
+      "publisher": "Mawaqit",
+      "quote": "Centre Islamique de Nouméa | Mawaqit - Horaire de prière, Mosquée",
+      "quote_language": "fr",
+      "quote_gloss_en": "Islamic Centre of Noumea | Mawaqit - Prayer times, Mosque",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No state authority; the Centre Islamique de Noumea (AMNC, amnc.org) publishes its mosque timetable on Mawaqit, the only community timetable found.",
+     "doubts": [
+      "The Mawaqit page names the association (Association des Musulmans de Nouvelle Caledonie) and site amnc.org only in its page source, not in visible text.",
+      "amnc.org refused plain HTTP access ('Access denied').",
+      "A second mosque exists at Bourail (Nessadiou); no separate timetable found.",
+      "AlAdhan's Indonesia default is not evidence."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": "https://mawaqit.net/fr/m/mosquee-de-noumea-noumea-98800-new-caledonia",
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only the mosque's Mawaqit timetable was found; it states no parameters.",
+      "doubts": [
+       "No stated method found; the Mawaqit page gives times only.",
+       "Observation, not evidence: in the Mawaqit calendar Fajr sits at about 18 degrees solar depression year-round (1 Jan 03:47, 1 Jul 05:14), Maghrib about 4 minutes after sunset, Asr at shadow factor 1, while Dhuhr (12:30/12:15) and Isha (19:45 most of the year, 20:15 on 1 Jan) are fixed congregational times, not astronomical ones.",
+       "amnc.org was not reachable by plain HTTP."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "NC",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Association des Musulmans de Nouvelle-Caledonie (Centre Islamique de Noumea)",
+    "name_original": "Association des Musulmans de Nouvelle Calédonie",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://mawaqit.net/fr/m/mosquee-de-noumea-noumea-98800-new-caledonia",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://mawaqit.net/fr/m/mosquee-de-noumea-noumea-98800-new-caledonia",
+    "source_type": "secondary",
+    "publisher": "Mawaqit",
+    "quote": "Centre Islamique de Nouméa | Mawaqit - Horaire de prière, Mosquée",
+    "quote_language": "fr",
+    "quote_gloss_en": "Islamic Centre of Noumea | Mawaqit - Prayer times, Mosque",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No state authority; the Centre Islamique de Noumea (AMNC, amnc.org) publishes its mosque timetable on Mawaqit, the only community timetable found. | a1: Only the mosque's Mawaqit timetable was found; it states no parameters.",
+   "doubts": [
+    "The Mawaqit page names the association (Association des Musulmans de Nouvelle Caledonie) and site amnc.org only in its page source, not in visible text.",
+    "amnc.org refused plain HTTP access ('Access denied').",
+    "A second mosque exists at Bourail (Nessadiou); no separate timetable found.",
+    "AlAdhan's Indonesia default is not evidence.",
+    "No stated method found; the Mawaqit page gives times only.",
+    "Observation, not evidence: in the Mawaqit calendar Fajr sits at about 18 degrees solar depression year-round (1 Jan 03:47, 1 Jul 05:14), Maghrib about 4 minutes after sunset, Asr at shadow factor 1, while Dhuhr (12:30/12:15) and Isha (19:45 most of the year, 20:15 on 1 Jan) are fixed congregational times, not astronomical ones.",
+    "amnc.org was not reachable by plain HTTP."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: The Mawaqit page names the association (Association des Musulmans de Nouvelle Caledonie) and site amnc.org only in its page source, not in visible text.",
+    "authorities: amnc.org refused plain HTTP access ('Access denied').",
+    "authorities: A second mosque exists at Bourail (Nessadiou); no separate timetable found.",
+    "authorities: AlAdhan's Indonesia default is not evidence."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://mawaqit.net/fr/m/mosquee-de-noumea-noumea-98800-new-caledonia",
+    "domain": "mawaqit.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The Mawaqit page names the association (Association des Musulmans de Nouvelle Caledonie) and site amnc.org only in its page source, not in visible text.; authorities: amnc.org refused plain HTTP access ('Access denied').; authorities: A second mosque exists at Bourail (Nessadiou); no separate timetable found.; authorities: AlAdhan's Indonesia default is not evidence.)"
+  ]
+ }
+}

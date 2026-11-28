@@ -1,0 +1,20 @@
+{
+ "cities": [
+  {
+   "city_id": "IE/dublin",
+   "applies": "community_split",
+   "authority_id": "a2",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": ["high_latitude", "city_timetable"],
+   "claims": [
+    {"authority_id": "a2", "about": "timetable", "source_url": "https://islamicfoundation.ie/site/assets/files/1621/dublin_ramadan_timetable_2026.pdf", "source_type": "primary", "publisher": "Islamic Foundation of Ireland",
+     "quote": "Ramadan Timetable for DUBLIN (1447 H. - 2026 A.D.)", "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-11-22"},
+    {"authority_id": "a2", "about": "timetable", "source_url": "https://islamicfoundation.ie/site/assets/files/1621/dublin_ramadan_timetable_2026.pdf", "source_type": "primary", "publisher": "Islamic Foundation of Ireland",
+     "quote": "THU 1 19 Feb 05:53 07:34 12:41 15:11 17:44 19:19", "quote_language": "en", "quote_gloss_en": "Ramadan day 1, 19 Feb 2026: Fajr 05:53, sunrise 07:34, Dhuhr 12:41, Asr 15:11, Maghrib 17:44, Isha 19:19.", "supports": {}, "retrieved_at": "2026-11-22"}
+   ],
+   "qwen_judgment": {"confidence": "low", "reasoning": "Dublin's two main mosques both publish times: the ICCI (a1, Clonskeagh) computes MWL 18/17 with a TwilightAngle rule and a 22:45 Isha cap, while the Islamic Foundation of Ireland (a2, South Circular Road) publishes its own Dublin timetables whose method is not stated, so practice splits by mosque.", "doubts": ["The IFI's calculation method and summer (high-latitude) rule are not stated; only a Feb-Mar 2026 Ramadan table for Dublin was read. A third-party note claims IFI Isha is about 1.5 h after Maghrib, but that was not found in an IFI Dublin document.", "Whether the two mosques' summer Fajr/Isha differ materially was not compared (could be done from the IFI tables).", "Dublin at 53.3 N: 18 deg twilight is not reached around midsummer; a1's rule is from the country research, a2's is unknown."], "contested": true}
+  }
+ ],
+ "findings": []
+}

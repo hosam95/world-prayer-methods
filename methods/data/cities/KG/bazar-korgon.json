@@ -1,0 +1,89 @@
+{
+ "city_id": "KG/bazar-korgon",
+ "city": "Bazar-Korgon",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "KG.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "KG/bazar-korgon",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://muftiyat.kg/ru/api/v1/calendar/41/",
+    "source_type": "primary",
+    "publisher": "Spiritual Administration of Muslims of Kyrgyzstan (muftiyat.kg prayer-time API)",
+    "quote": "{\"id\":41,\"title\":\"Бaзaр-Кoргoн\",\"region\":{\"id\":8,\"title\":\"Жалал-Абадская область\"}",
+    "quote_language": "ru",
+    "quote_gloss_en": "DUMK prayer-time API entry for this city (JSON header: id, city title, region); the record carries DUMK's daily fajr/sunrise/dhuhr/asr/sunset/maghrib/isha times for this place.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "DUMK (a1) publishes its own daily times for Bazar-Korgon (Jalal-Abad region).",
+   "doubts": [
+    "DUMK publishes no methodology; parameters (18/16, Hanafi Asr, Maghrib = sunset + 7 min) are inferred in the country record from its API times.",
+    "The API returns only the current day's times, so later fetches show different times; the quoted city/region header is stable."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:37Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of Kyrgyzstan (DUMK, the Muftiyat)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 16,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "hanafi",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "DUMK publishes no methodology page; angles/Asr come from the secondary site time-namaz.com, whose computed table for Bishkek matches the official DUMK API times (muftiyat.kg/ru/api/v1/calendar/1/) exactly for early October 2026, which supports 18/16, Hanafi Asr and maghrib=sunset+7. From the official API data itself: Maghrib is consistently displayed 7 minutes after the astronomical sunset (e.g. 01-10-2026 sunset 18:44, maghrib 18:51; 02-10-2026 18:42/18:49; 05-10-2026 18:37/18:44) - treat as a +7 min precaution on Maghrib if the owner adopts offsets. No Ramadan-specific rule or other offsets found. Highest latitude in scope ~42.9, so no high-latitude rule needed/published."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [
+   "AlAdhan default differs on ['isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://muftiyat.kg/ru/api/v1/calendar/41/",
+    "domain": "muftiyat.kg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

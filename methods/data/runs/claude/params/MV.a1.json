@@ -1,0 +1,40 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No ministry methodology found. Maldivian apps (salatmv, Namaadhu) ship a per-island table database (island ids, atoll + island names) rather than computing from angles, which suggests the ministry publishes island-specific times; the open repo https://github.com/WovenCoast/mv-prayertimes contains salat.db/salat.json that could be compared against angles. The ministry's 2025 adhan-to-iqamah intervals (Fajr 15, Dhuhr 12, Asr 12, Maghrib 8, Isha 10 min, per Edition.mv) concern iqamah, not prayer start times."
+  },
+  "official_timetable_url": null,
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://github.com/WovenCoast/mv-prayertimes",
+      "source_type": "secondary",
+      "publisher": "WovenCoast (GitHub)",
+      "quote": "This package uses a JSON replicate of the database used in the salatmv app.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No primary or secondary statement of the Ministry of Islamic Affairs' angles was found; only aggregator sites with self-contradicting defaults (MWL vs Karachi).",
+    "doubts": [
+      "Fajr/Isha angles, Asr school, Maghrib rule and offsets unknown.",
+      "Official timetable URL not found (islamicaffairs.gov.mv not located in results).",
+      "Times appear to be published per island; a per-island table dataset may be the practical source."
+    ],
+    "contested": false
+  }
+}

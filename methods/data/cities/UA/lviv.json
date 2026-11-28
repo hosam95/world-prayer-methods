@@ -1,0 +1,139 @@
+{
+ "city_id": "UA/lviv",
+ "city": "Lviv",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "UA/lviv",
+  "applies": "national",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://muslims.in.ua/ua/print/4572",
+    "source_type": "secondary",
+    "publisher": "Congress of Muslims of Ukraine (muslims.in.ua)",
+    "quote": "Зазначимо, що проект втілено в життя завдяки спільним зусиллям Духовного управління мусульман України «Умма», Всеукраїнської асоціації громадських організацій «Альраід», а також місцевої релігійної громади «Ен-Небрас».",
+    "quote_language": "uk",
+    "quote_gloss_en": "Note that the project [the Lviv Islamic Cultural Center named after Muhammad Asad] was realised through the joint efforts of the Spiritual Administration of Muslims of Ukraine 'Umma', the All-Ukrainian association 'Alraid', and the local religious community 'En-Nebras'.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://mawaqit.net/en/lviv-islamic-cultural-center-lviv-79000-ukraine",
+    "source_type": "secondary",
+    "publisher": "Mawaqit (page configured by the mosque)",
+    "quote": "Lviv Islamic Cultural Center - LVIV",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Lviv's Islamic Cultural Center was opened by DUMU 'Umma' (a2) and publishes its times on Mawaqit; no separate regional authority was found. Neither Umma nor the mosque states its method or high-latitude rule in text.",
+   "doubts": [
+    "Derived (my calculation from the Mawaqit page's embedded 2026 calendar, not a quote): Fajr and Isha sit at about 15.0 deg below the horizon from autumn to spring (e.g. 1 Jan 06:43/18:12, 21 Mar 04:55/20:07), Asr matches the Shafi'i shadow, sunrise/maghrib at about -0.8 deg (no offsets). In June-July Fajr/Isha fall to about 12.4-13.4 deg, exactly 1/4 of the night after Maghrib/before sunrise, i.e. an angle-based (15/60 of night) high-latitude rule; e.g. 21 Jun Maghrib 21:36, Isha 23:31, Fajr 03:21, sunrise 05:15.",
+    "Not confirmed that the Mawaqit 'Lviv Islamic Cultural Center' is the Umma centre at Lincoln St 29a (Mawaqit coordinates 49.867N 24.036E are plausible); the page also names 'Council of Ukrainian Muslims'.",
+    "Derived: at 49.8N the Sun's lowest depression in late June is about 16.7 deg, so 18 deg (or 17) is not reached for weeks; 15 deg still is."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+   "source_type": "primary",
+   "publisher": "DUMU (islam.ua)",
+   "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
+   "quote_language": "uk",
+   "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "a2",
+  "authority_name": "Spiritual Administration of Muslims of Ukraine 'Umma'",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 49.8 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://muslims.in.ua/ua/print/4572",
+    "domain": "in.ua",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mawaqit.net/en/lviv-islamic-cultural-center-lviv-79000-ukraine",
+    "domain": "mawaqit.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 49.8 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.; authorities: DUMU calendars are PDFs; method unknown.)"
+  ]
+ }
+}

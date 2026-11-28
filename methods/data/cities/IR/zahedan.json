@@ -1,0 +1,141 @@
+{
+ "city_id": "IR/zahedan",
+ "city": "Zahedan",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IR/zahedan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://markazesh.com/time/prayer/",
+    "source_type": "secondary",
+    "publisher": "markazesh.com",
+    "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+    "quote_language": "fa",
+    "quote_gloss_en": "In this tool the exact times of the dawn, noon and Maghrib adhan of Tehran and other cities are set according to the University of Tehran (the official body for determining prayer times).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.hawzahnews.com/news/896560/",
+    "source_type": "secondary",
+    "publisher": "Hawzah News",
+    "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+    "quote_language": "fa",
+    "quote_gloss_en": "We arrived at 17.7. The Fajr and dawn adhan time now announced is based on this 17.7 degree solar depression, which the Institute of Geophysics announces.",
+    "supports": {
+     "fajr_angle": 17.7
+    },
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Official Iranian times (Institute of Geophysics, a1) cover Zahedan; no regional authority found. Zahedan has a large Sunni Hanafi community centred on the Makki Mosque / Darul Uloom Zahedan, but no Sunni timetable was found.",
+   "doubts": [
+    "Makki Mosque is described (Wikipedia) as the largest Sunni Friday mosque in Iran; whether Sunni mosques there use different times (e.g. Maghrib at sunset instead of the 4.5-degree Maghrib, Hanafi Asr) is unverified.",
+    "No primary Darul Uloom Zahedan timetable located in 3 searches."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+   "source_type": "primary",
+   "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+   "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+   "quote_language": "fa",
+   "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:36Z",
+  "authority_id": "a1",
+  "authority_name": "Institute of Geophysics, University of Tehran (Calendar Center / Markaz-e Taqvim)",
+  "parameters": {
+   "fajr_angle": 17.7,
+   "isha_angle": 14,
+   "isha_interval_min": null,
+   "maghrib_angle": 4.5,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one)."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle', 'isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://markazesh.com/time/prayer/",
+    "domain": "markazesh.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hawzahnews.com/news/896560/",
+    "domain": "hawzahnews.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+    "domain": "ut.ac.ir",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "agree_weak",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split",
+   "Qwen: contested (authorities: geophysics.ut.ac.ir and calendar.ut.ac.ir pages returned only a JS 'transferring...' redirect stub to my fetcher, so the checker may not find the primary quote on the page as served.; authorities: No verified URL or quote for the Supreme Leader's office annual prayer-timetable booklet (khamenei.ir) was found within the search budget.; authorities: Astan Quds Razavi (Mashhad shrine tru)"
+  ]
+ }
+}

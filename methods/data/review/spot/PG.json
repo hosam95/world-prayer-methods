@@ -1,0 +1,37 @@
+{
+ "iso2": "PG",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "No authority; Islamic Society of Papua New Guinea and the Port Moresby mosque (Hohola) named only in doubts, from an aggregator snippet."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 0,
+   "note": "No claims on file."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4, no authority found: follows from the rules (no national authority means T4); evidence on file is consistent with it."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Answer fits, but the city answer admits the web search hit a rate limit after the first searches, so the search was shallow."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "PG/port-moresby",
+   "description": "City answer says a deeper search could still find a local timetable (rate limit hit); a retry may change the result."
+  }
+ ],
+ "owner_points": [
+  "Retry PG when search capacity allows, or accept T4."
+ ]
+}

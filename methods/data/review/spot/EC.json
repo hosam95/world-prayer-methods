@@ -1,0 +1,37 @@
+{
+ "iso2": "EC",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Centro Islamico del Ecuador (Quito) and Centro Islamico Al Hijra (Guayaquil) are real and match Wikipedia; both community scope, neither publishes a timetable."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 4,
+   "note": "Both a1 claims quote 'founded on October 15, 1994, was the first Muslim religious organization recognized by the government', which omits the organisation's name (the page sentence begins 'The Centro Islamico del Ecuador,'); the quote does not identify a1 by itself. The a2 quote names Al Hijra correctly."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no parameters)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Guayaquil (applies a2) and Quito (applies a1) fit the country answer; the Quito answer notes Al-Salam and Khaled ibn al-Walid mosques may be separate bodies. Both 'applies unknown', flagged 'other'; sensible."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "EC a1 claims (en.wikipedia.org/wiki/Islam_in_Ecuador)",
+   "description": "Quote starts after the organisation's name, so it cannot show which body is meant without the surrounding sentence."
+  }
+ ],
+ "owner_points": [
+  "Several Quito bodies (Comunidad Islamica/Al-Salam, Khaled ibn al-Walid); no timetable from any of them."
+ ]
+}

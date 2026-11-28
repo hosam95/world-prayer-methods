@@ -1,0 +1,37 @@
+{
+ "iso2": "JE",
+ "reviewed_by": "claude-subagent",
+ "batch": "s19",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Country has none; the city adds a city-level authority c1 (the only mosque). Reasonable as a lead, not a source of method."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "Three city claims, all Jersey Evening Post (secondary). The authority_scope quote speaks of a handful of Muslims meeting in the former Aquila Road Methodist Church; it does not name the 'Jersey Islamic Centre' used as the authority's name."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no Fajr/Isha parameters, city-specific authority) follows the rules."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Saint Helier (49.2 N): high-latitude flag justified."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "JE/saint-helier",
+   "description": "Authority c1 is named 'Jersey Islamic Centre' but the scope quote does not contain that name or say it is an authority for prayer times; it only shows a congregation in the former church."
+  }
+ ],
+ "owner_points": [
+  "Jersey (49.2 N): no timetable or method; the owner decides the rule and fallback. Confirm the mosque's real name before using it."
+ ]
+}

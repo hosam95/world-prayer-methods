@@ -1,0 +1,330 @@
+{
+ "iso2": "SD",
+ "country": "Sudan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 304,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "SD",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Endowments Authority of Sudan (candidate; no prayer-timetable publication verified)",
+      "name_original": "هيئة الأوقاف الإسلامية",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://kshaf.awqaf.gov.qa/handle/1234/15868",
+      "source_type": "secondary",
+      "publisher": "kshaf.awqaf.gov.qa (Endowments Authority of Qatar, law catalog, publisher listed as رئاسة الجمهورية)",
+      "quote": "قانون هيئة الأوقاف الإسلامية لسنة 1996م - السودان",
+      "quote_language": "ar",
+      "quote_gloss_en": "Law of the Islamic Endowments Authority, year 1996 - Sudan",
+      "supports": {},
+      "retrieved_at": "2026-10-12"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other_country_authority",
+      "country": "QA",
+      "source_url": "https://timesprayer.com/en/prayer-times-in-doha.html",
+      "quote": "The official method issued by the Ministry of Awqaf and Islamic Affairs in the State of Qatar.",
+      "quote_language": "en",
+      "why": "Shows that timesprayer.com attributes per-country official methods to national ministries, so the absence of any such attribution for Sudan in its list of methods is notable."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No official Sudanese body (awqaf ministry, fatwa council, or timetable publisher) could be found online as the publisher of prayer times; the only verifiable lead is a 1996 law establishing an Islamic Endowments Authority, with no evidence it publishes timetables.",
+     "doubts": [
+      "Sudan's government web presence may be limited or down due to the 2023-onwards conflict, so an official site may exist but be unreachable.",
+      "No official Sudanese prayer-timetable page was found; AlAdhan's Umm Al-Qura default for all 10 cities is unverified against any local authority.",
+      "The Islamic Endowments Authority (هيئة الأوقاف الإسلامية) is evidenced only by a 1996 law citation in a Qatari archive, not by any activity or website of its own.",
+      "No national Muslim organisation with an official Sudan timetable was found either, so no community-level authority could be named."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 277,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No official timetable or methodology page for the Sudan Islamic Endowments Authority (هيئة الأوقاف الإسلامية / وزارة الإرشاد والأوقاف) could be found. Secondary SEO sites disagree on what Sudan uses: prayertimesglobal.com/ar and muslimprayertimes.net state the Egyptian General Authority of Survey method (فجر عند غروب الشمس تسعة عشر درجة ونصف تحت الأفق، عشاء عند زاوية سبعة عشر درجة ونصف — i.e. 19.5/17.5, spelled out in words, no digits on page), while islamicdates.org says Sudan is computed وفق أم القرى (Umm al-Qura). AlAdhan's calculation-method list has no Sudan entry. All values therefore unverified; any parameter must be decided by the owner."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://prayertimesglobal.com/ar/prayer-times/khartoum/",
+       "source_type": "secondary",
+       "publisher": "prayertimesglobal.com (third-party SEO prayer-times site)",
+       "quote": "طريقة الحساب: الهيئة المصرية العامة للمساحة",
+       "quote_language": "ar",
+       "quote_gloss_en": "Calculation method: Egyptian General Authority of Survey",
+       "supports": {},
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://prayertimesglobal.com/ar/prayer-times/khartoum/",
+       "source_type": "secondary",
+       "publisher": "prayertimesglobal.com (third-party SEO prayer-times site)",
+       "quote": "يتحدد وقت الفجر في الخرطوم عند غروب الشمس تسعة عشر درجة ونصف تحت الأفق، بينما يبدأ وقت العشاء في الخرطوم عند زاوية سبعة عشر درجة ونصف، وهما الرقمان اللذان تعتمدهما الهيئة المصرية العامة للمساحة والمستخدمان في هذه الصفحة بوصفهما المعيار المحسوب المعتمد في السودان.",
+       "quote_language": "ar",
+       "quote_gloss_en": "Fajr in Khartoum is set when the sun is 19.5 degrees below the horizon, while Isha begins at an angle of 17.5 degrees — the two figures adopted by the Egyptian General Authority of Survey, used on this page as the calculation standard adopted in Sudan. (Numbers are spelled out in words in the original, so not machine-verifiable as digits.)",
+       "supports": {},
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://aladhan.com/calculation-methods",
+       "source_type": "secondary",
+       "publisher": "AlAdhan",
+       "quote": "The AlAdhan App and API both now support the following calculation methods:",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-07-09"
+      }
+     ],
+     "findings": [
+      {
+       "category": "other",
+       "country": "SD",
+       "source_url": "https://islamicdates.org/prayer-times/sudan/",
+       "quote": "الحساب وفق أم القرى (مكة المكرمة).",
+       "quote_language": "ar",
+       "why": "Another third-party site computes Sudan with Umm al-Qura instead of the Egyptian method, showing secondary sources conflict on Sudan's method — no single de-facto standard can be assumed."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary publication (timetable, methodology page, regulation, or PDF calendar) from the Sudan Islamic Endowments Authority could be located; only conflicting secondary SEO sites make claims, and their angles are stated only in Arabic words, not digits.",
+      "doubts": [
+       "The authority's official website could not be found or verified (Ministry of Religious Guidance and Awqaf).",
+       "Fajr/Isha angles are unverified; two secondary sites disagree (Egyptian 19.5/17.5 vs Umm al-Qura).",
+       "Asr school, high-latitude rule, and offsets are completely unverified.",
+       "Sudan's current war situation may have disrupted any official publication, or it may exist offline only."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "SD",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Endowments Authority of Sudan (candidate; no prayer-timetable publication verified)",
+    "name_original": "هيئة الأوقاف الإسلامية",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No official timetable or methodology page for the Sudan Islamic Endowments Authority (هيئة الأوقاف الإسلامية / وزارة الإرشاد والأوقاف) could be found. Secondary SEO sites disagree on what Sudan uses: prayertimesglobal.com/ar and muslimprayertimes.net state the Egyptian General Authority of Survey method (فجر عند غروب الشمس تسعة عشر درجة ونصف تحت الأفق، عشاء عند زاوية سبعة عشر درجة ونصف — i.e. 19.5/17.5, spelled out in words, no digits on page), while islamicdates.org says Sudan is computed وفق أم القرى (Umm al-Qura). AlAdhan's calculation-method list has no Sudan entry. All values therefore unverified; any parameter must be decided by the owner."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://kshaf.awqaf.gov.qa/handle/1234/15868",
+    "source_type": "secondary",
+    "publisher": "kshaf.awqaf.gov.qa (Endowments Authority of Qatar, law catalog, publisher listed as رئاسة الجمهورية)",
+    "quote": "قانون هيئة الأوقاف الإسلامية لسنة 1996م - السودان",
+    "quote_language": "ar",
+    "quote_gloss_en": "Law of the Islamic Endowments Authority, year 1996 - Sudan",
+    "supports": {},
+    "retrieved_at": "2026-10-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://prayertimesglobal.com/ar/prayer-times/khartoum/",
+    "source_type": "secondary",
+    "publisher": "prayertimesglobal.com (third-party SEO prayer-times site)",
+    "quote": "طريقة الحساب: الهيئة المصرية العامة للمساحة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Calculation method: Egyptian General Authority of Survey",
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://prayertimesglobal.com/ar/prayer-times/khartoum/",
+    "source_type": "secondary",
+    "publisher": "prayertimesglobal.com (third-party SEO prayer-times site)",
+    "quote": "يتحدد وقت الفجر في الخرطوم عند غروب الشمس تسعة عشر درجة ونصف تحت الأفق، بينما يبدأ وقت العشاء في الخرطوم عند زاوية سبعة عشر درجة ونصف، وهما الرقمان اللذان تعتمدهما الهيئة المصرية العامة للمساحة والمستخدمان في هذه الصفحة بوصفهما المعيار المحسوب المعتمد في السودان.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Fajr in Khartoum is set when the sun is 19.5 degrees below the horizon, while Isha begins at an angle of 17.5 degrees — the two figures adopted by the Egyptian General Authority of Survey, used on this page as the calculation standard adopted in Sudan. (Numbers are spelled out in words in the original, so not machine-verifiable as digits.)",
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://aladhan.com/calculation-methods",
+    "source_type": "secondary",
+    "publisher": "AlAdhan",
+    "quote": "The AlAdhan App and API both now support the following calculation methods:",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other_country_authority",
+    "country": "QA",
+    "source_url": "https://timesprayer.com/en/prayer-times-in-doha.html",
+    "quote": "The official method issued by the Ministry of Awqaf and Islamic Affairs in the State of Qatar.",
+    "quote_language": "en",
+    "why": "Shows that timesprayer.com attributes per-country official methods to national ministries, so the absence of any such attribution for Sudan in its list of methods is notable."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No official Sudanese body (awqaf ministry, fatwa council, or timetable publisher) could be found online as the publisher of prayer times; the only verifiable lead is a 1996 law establishing an Islamic Endowments Authority, with no evidence it publishes timetables. | a1: No primary publication (timetable, methodology page, regulation, or PDF calendar) from the Sudan Islamic Endowments Authority could be located; only conflicting secondary SEO sites make claims, and their angles are stated only in Arabic words, not digits.",
+   "doubts": [
+    "Sudan's government web presence may be limited or down due to the 2023-onwards conflict, so an official site may exist but be unreachable.",
+    "No official Sudanese prayer-timetable page was found; AlAdhan's Umm Al-Qura default for all 10 cities is unverified against any local authority.",
+    "The Islamic Endowments Authority (هيئة الأوقاف الإسلامية) is evidenced only by a 1996 law citation in a Qatari archive, not by any activity or website of its own.",
+    "No national Muslim organisation with an official Sudan timetable was found either, so no community-level authority could be named.",
+    "The authority's official website could not be found or verified (Ministry of Religious Guidance and Awqaf).",
+    "Fajr/Isha angles are unverified; two secondary sites disagree (Egyptian 19.5/17.5 vs Umm al-Qura).",
+    "Asr school, high-latitude rule, and offsets are completely unverified.",
+    "Sudan's current war situation may have disrupted any official publication, or it may exist offline only."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: The authority's official website could not be found or verified (Ministry of Religious Guidance and Awqaf).",
+    "a1: Fajr/Isha angles are unverified; two secondary sites disagree (Egyptian 19.5/17.5 vs Umm al-Qura).",
+    "a1: Asr school, high-latitude rule, and offsets are completely unverified.",
+    "a1: Sudan's current war situation may have disrupted any official publication, or it may exist offline only."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://kshaf.awqaf.gov.qa/handle/1234/15868",
+    "domain": "awqaf.gov.qa",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://prayertimesglobal.com/ar/prayer-times/khartoum/",
+    "domain": "prayertimesglobal.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://prayertimesglobal.com/ar/prayer-times/khartoum/",
+    "domain": "prayertimesglobal.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://aladhan.com/calculation-methods",
+    "domain": "aladhan.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: The authority's official website could not be found or verified (Ministry of Religious Guidance and Awqaf).; a1: Fajr/Isha angles are unverified; two secondary sites disagree (Egyptian 19.5/17.5 vs Umm al-Qura).; a1: Asr school, high-latitude rule, and offsets are completely unverified.; a1: Sudan's current war situation may have disrupted any official publication, or it may exist offline only)"
+  ]
+ }
+}

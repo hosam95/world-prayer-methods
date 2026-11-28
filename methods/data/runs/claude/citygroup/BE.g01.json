@@ -1,0 +1,144 @@
+{
+ "cities": [
+  {
+   "city_id": "BE/antwerp",
+   "applies": "community_split",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude",
+    "other"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://www.bladi.net/horaires-priere/belgique/anvers/calendrier-2026-10.pdf",
+     "source_type": "secondary",
+     "publisher": "Bladi.net (Antwerp calendar, October 2026)",
+     "quote": "Méthode : Belgique — MWL 18° / 17° (Fajr 18°, Isha 17°)",
+     "quote_language": "fr",
+     "quote_gloss_en": "Method: Belgium - MWL 18/17 (Fajr 18 deg, Isha 17 deg)",
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 17
+     },
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://www.bladi.net/horaires-priere/belgique/anvers/calendrier-2026-10.pdf",
+     "source_type": "secondary",
+     "publisher": "Bladi.net (Antwerp calendar, October 2026)",
+     "quote": "Un écart de quelques minutes peut exister selon la mosquée ou l’autorité locale.",
+     "quote_language": "fr",
+     "quote_gloss_en": "A difference of a few minutes may exist depending on the mosque or the local authority.",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a2",
+     "about": "authority_scope",
+     "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+     "source_type": "primary",
+     "publisher": "Diyanet İşleri Başkanlığı",
+     "quote": "Prayer times for Bruksel are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a2",
+     "about": "parameters",
+     "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+     "source_type": "secondary",
+     "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+     "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+     "quote_language": "tr",
+     "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+     "supports": {
+      "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+     },
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No Antwerp-specific authority found; national EMB attribution (secondary MWL 18/17) and the Diyanet calendar for the Turkish community both apply, with a high-latitude gap.",
+    "doubts": [
+     "MWL 18 deg Fajr is not reached at about 51 N from late May to mid July; no EMB high-latitude rule was found (only Diyanet's one-third-of-night rule, from a newspaper report).",
+     "EMB's own timetable or method page was not found; the MWL 18/17 attribution is from secondary sites only.",
+     "Diyanet's page cited is for Brussels; an Antwerp Diyanet page was not checked."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "BE/bruxelles-brussels",
+   "applies": "community_split",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "high_latitude",
+    "other"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+     "source_type": "secondary",
+     "publisher": "FivePrayer (app website)",
+     "quote": "The Grand Mosque of Brussels and the Executive of Muslims of Belgium (EMB) use the Muslim World League (MWL) method with Fajr at 18 degrees and Isha at 17 degrees.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 17
+     },
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a2",
+     "about": "timetable",
+     "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+     "source_type": "primary",
+     "publisher": "Diyanet İşleri Başkanlığı",
+     "quote": "Prayer times for Bruksel are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a2",
+     "about": "parameters",
+     "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+     "source_type": "secondary",
+     "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+     "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+     "quote_language": "tr",
+     "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+     "supports": {
+      "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+     },
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Brussels follows the national picture: EMB/Grand Mosque attributed MWL 18/17 (secondary) and Diyanet's own Brussels calendar for the Turkish community; summer twilight rule unsourced for EMB.",
+    "doubts": [
+     "MWL 18 deg Fajr is not reached at about 51 N from late May to mid July; no EMB high-latitude rule was found (only Diyanet's one-third-of-night rule, from a newspaper report).",
+     "EMB's own timetable or method page was not found; the MWL 18/17 attribution is from secondary sites only."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

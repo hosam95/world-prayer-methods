@@ -1,0 +1,43 @@
+{
+ "iso2": "RS",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Two real rival bodies: Islamska zajednica Srbije (Belgrade, the officially registered one) and the Meshihat in Novi Pazar. Quotes support this split. No vaktija from either."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 5,
+   "note": "RFE/RL (Slobodna Evropa) quotes are in the page and support the registration dispute (Belgrade body officially registered; 2007 split). Two claims are re-tagged 'usage' with the same quotes; they say nothing about prayer-time use."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no Fajr/Isha parameters, rival bodies) is correct."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Belgrade is covered by a1 per the country answer. Sandzak (Novi Pazar), where a2 applies, is not among the cities."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "RS (claims typed 'usage')",
+   "description": "Registration-dispute quotes re-used as 'usage' evidence; they say nothing about timetables."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "RS",
+   "description": "From my recollection (unverified): the Sandzak Meshihat is tied to the Islamic Community of Bosnia and Herzegovina, whose Rijaset publishes a vaktija; the file lists this only as a doubt."
+  }
+ ],
+ "owner_points": [
+  "Which body counts for Serbia given the unification charter and the state register naming only the Belgrade community? Is the IZ BiH vaktija relevant for Sandzak?"
+ ]
+}

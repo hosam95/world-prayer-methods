@@ -1,0 +1,37 @@
+{
+ "iso2": "GR",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Muftis of Thrace are the only state-recognised Muslim officials (region scope Western Thrace). The Athens committee of the Votanikos mosque is a real state body and is added as a city-specific authority. Neither listed city is in Thrace."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 3,
+   "note": "iefimerida quote shows three locum muftis of Thrace at an official iftar; the Wikipedia quote is about the Mufti's powers on personal status; neither shows any prayer-time role (supports empty). The 'state-appointed' label is not in the quotes."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no national authority, no parameters; Thessaloniki has none)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Athens gets c1 (protothema quotes: mosque hours and an annual prayer schedule per regulation) and Thessaloniki 'unknown' with a 'no authority applies' flag; both sensible. Coordinates fit."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "GR/athina-athens c1",
+   "description": "The quotes show opening hours and that a yearly prayer schedule exists, not who sets or computes it; the committee's role for times is an assumption."
+  }
+ ],
+ "owner_points": [
+  "Greece has no national prayer-time body; do Athens and Thessaloniki follow Diyanet or the Votanikos schedule? No source."
+ ]
+}

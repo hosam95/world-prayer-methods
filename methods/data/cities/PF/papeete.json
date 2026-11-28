@@ -1,0 +1,101 @@
+{
+ "city_id": "PF/papeete",
+ "city": "Papeete",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PF/papeete",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": null,
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_French_Polynesia",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The establishment of the mosque was initiated by its imam, Hicham el-Berkani.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": null,
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_French_Polynesia",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Protesters, numbering in the hundreds and comprising French Polynesians practising Christianity, took to the streets of the capital, Papeete, leading to the mosque being compelled to close due to security concerns.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Papeete has the only mosque in French Polynesia (Islam Center of Tahiti, imam Hicham el-Berkani, opened 2013 and soon closed), but no timetable or method published by it was found.",
+   "doubts": [
+    "No current website or timetable of the Islam Center / Association islamique de Tahiti found; status of the mosque after its 2013 closure is unclear.",
+    "Only aggregator calculator pages (ihadis, gtaf, priere.oumma.com, muslimandquran) exist, using differing methods (Karachi, MWL, UOIF-style); none primary.",
+    "The community is linked to France; it may follow French practice (e.g. UOIF 12 degrees or Grande Mosquee de Paris), but no source was found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_French_Polynesia",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": null,
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_French_Polynesia",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": null,
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

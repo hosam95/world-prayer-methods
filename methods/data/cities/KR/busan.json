@@ -1,0 +1,113 @@
+{
+ "city_id": "KR/busan",
+ "city": "Busan",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "group": "KR.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "KR/busan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "source_type": "primary",
+    "publisher": "Korea Muslim Federation",
+    "quote": "예배시간표(세계무슬림연맹/위도37.6/경도127/예배방향 서북서285.8도)",
+    "quote_language": "ko",
+    "quote_gloss_en": "Prayer timetable (Muslim World League / latitude 37.6 / longitude 127 / qibla west-northwest 285.8 degrees)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "source_type": "primary",
+    "publisher": "Korea Muslim Federation",
+    "quote": "대한민국의 다른 지역에서의 예배시간은 위도와 경도에 따라 1분에서 수분까지 차이가 날 수 있으며 이에 대한 정확한 정보는 계신 곳에서 가장 가까운 성원에 문의하시기 바랍니다.",
+    "quote_language": "ko",
+    "quote_gloss_en": "Prayer times in other regions of Korea may differ by one to several minutes depending on latitude and longitude; for exact information please ask the nearest mosque.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No regional authority exists; KMF's MWL method applies, with times shifted for the city's own coordinates as KMF itself notes.",
+   "doubts": [
+    "KMF publishes only a Seoul (37.6N, 127E) table and refers other regions to the nearest mosque; no local mosque timetable for this city was found, so the MWL method recomputed for the city's coordinates is assumed, not quoted.",
+    "MWL angles (18/17) are not stated on the KMF page; only the method name.",
+    "Asr school not stated."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:37Z",
+  "authority_id": "a1",
+  "authority_name": "Korea Muslim Federation (KMF)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "KMF states it uses the Muslim World League method 'without arbitrary corrections' (임의보정 없음), computed for Seoul (lat 37.6, lon 127). The page does not state the MWL angles themselves (commonly cited as Fajr 18 / Isha 17, but not in a KMF source). 'No arbitrary correction' suggests zero offsets, but no number is quoted. Asr school not stated."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "domain": "koreaislam.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "domain": "koreaislam.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The timetable is computed for Seoul (37.6N, 127E) only; other cities are told to ask their nearest mosque.; authorities: Other mosques or groups in Korea may publish their own times; none were found within budget.)"
+  ]
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "city_id": "PE/lima",
+ "city": "Lima",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "group": "PE.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PE/lima",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No regional authority found for Lima; the Islamic Association of Peru (Lima) is the only identified authority.",
+   "doubts": [
+    "Islamic Association of Peru's parameters unknown."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Association of Peru",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official or community timetable with a stated method found.; authorities: Only Lima has a documented community; other listed cities have no evidence.)"
+  ]
+ }
+}

@@ -1,0 +1,407 @@
+{
+ "iso2": "RS",
+ "country": "Serbia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "RS",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Community of Serbia (Belgrade; Riyasat)",
+      "name_original": "Islamska zajednica Srbije",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Meshihat of the Islamic Community in Serbia (Novi Pazar; linked to the Islamic Community of Bosnia and Herzegovina)",
+      "name_original": "Mešihat Islamske zajednice u Srbiji",
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (mainly Sandžak)",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+      "source_type": "secondary",
+      "publisher": "Radio Slobodna Evropa",
+      "quote": "Nakon što su se dvije islamske zajednice u Srbiji ujedinile te sredinom augusta dogovorile da im sjedište bude u Novom Pazaru, institucije Srbije danas, kao jedinu zvanično registriranu, priznaju Islamsku zajednicu Srbije u Beogradu.",
+      "quote_language": "bs",
+      "quote_gloss_en": "After the two Islamic communities in Serbia united and agreed in mid-August on Novi Pazar as their seat, Serbian institutions today recognise the Islamic Community of Serbia in Belgrade as the only officially registered one.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+      "source_type": "secondary",
+      "publisher": "Radio Slobodna Evropa",
+      "quote": "Islamska zajednica u Srbiji podijeljena je 2007. godine, kada je dio imama formirao Rijaset Islamske zajednice Srbije.",
+      "quote_language": "bs",
+      "quote_gloss_en": "The Islamic Community in Serbia was split in 2007, when some imams formed the Riyasat of the Islamic Community of Serbia.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+      "source_type": "secondary",
+      "publisher": "Radio Slobodna Evropa",
+      "quote": "Zbog dopisa Ministarstva pravde i evidencije u zvaničnom registru reagirao je Mevlud Dudić, predsjednik Mešihata Islamske zajednice u Srbiji u Novom Pazaru, navodeći da se radi o \"pravnom skandalu\".",
+      "quote_language": "bs",
+      "quote_gloss_en": "Mevlud Dudić, president of the Meshihat of the Islamic Community in Serbia in Novi Pazar, reacted to the Ministry of Justice letter and the official register entry, calling it a 'legal scandal'.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Two rival Islamic communities exist (Belgrade-based Islamska zajednica Srbije, the only one officially registered, and the Novi Pazar Meshihat); a later unification charter (seat in Novi Pazar) is disputed. Neither was seen publishing a prayer timetable.",
+     "doubts": [
+      "No official vaktija page from either community was found.",
+      "The status after the unification charter (seat in Novi Pazar) versus the state register (Belgrade) is unsettled.",
+      "Which vaktija Belgrade mosques (Bajrakli) follow is not evidenced."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+       "source_type": "secondary",
+       "publisher": "Radio Slobodna Evropa",
+       "quote": "Nakon što su se dvije islamske zajednice u Srbiji ujedinile te sredinom augusta dogovorile da im sjedište bude u Novom Pazaru, institucije Srbije danas, kao jedinu zvanično registriranu, priznaju Islamsku zajednicu Srbije u Beogradu.",
+       "quote_language": "bs",
+       "quote_gloss_en": "After the two Islamic communities in Serbia united and agreed in mid-August on Novi Pazar as their seat, Serbian institutions today recognise the Islamic Community of Serbia in Belgrade as the only officially registered one.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or calculation statement from this community was found.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school and offsets all unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+       "source_type": "secondary",
+       "publisher": "Radio Slobodna Evropa",
+       "quote": "Zbog dopisa Ministarstva pravde i evidencije u zvaničnom registru reagirao je Mevlud Dudić, predsjednik Mešihata Islamske zajednice u Srbiji u Novom Pazaru, navodeći da se radi o \"pravnom skandalu\".",
+       "quote_language": "bs",
+       "quote_gloss_en": "Mevlud Dudić, president of the Meshihat of the Islamic Community in Serbia in Novi Pazar, reacted to the Ministry of Justice letter and the official register entry, calling it a 'legal scandal'.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or calculation statement from this community was found.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school and offsets all unknown.",
+       "As part of the Islamic Community of Bosnia and Herzegovina, it may use the Rijaset's vaktija; not evidenced."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "RS",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Community of Serbia (Belgrade; Riyasat)",
+    "name_original": "Islamska zajednica Srbije",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Meshihat of the Islamic Community in Serbia (Novi Pazar; linked to the Islamic Community of Bosnia and Herzegovina)",
+    "name_original": "Mešihat Islamske zajednice u Srbiji",
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (mainly Sandžak)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "source_type": "secondary",
+    "publisher": "Radio Slobodna Evropa",
+    "quote": "Nakon što su se dvije islamske zajednice u Srbiji ujedinile te sredinom augusta dogovorile da im sjedište bude u Novom Pazaru, institucije Srbije danas, kao jedinu zvanično registriranu, priznaju Islamsku zajednicu Srbije u Beogradu.",
+    "quote_language": "bs",
+    "quote_gloss_en": "After the two Islamic communities in Serbia united and agreed in mid-August on Novi Pazar as their seat, Serbian institutions today recognise the Islamic Community of Serbia in Belgrade as the only officially registered one.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "source_type": "secondary",
+    "publisher": "Radio Slobodna Evropa",
+    "quote": "Islamska zajednica u Srbiji podijeljena je 2007. godine, kada je dio imama formirao Rijaset Islamske zajednice Srbije.",
+    "quote_language": "bs",
+    "quote_gloss_en": "The Islamic Community in Serbia was split in 2007, when some imams formed the Riyasat of the Islamic Community of Serbia.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "source_type": "secondary",
+    "publisher": "Radio Slobodna Evropa",
+    "quote": "Zbog dopisa Ministarstva pravde i evidencije u zvaničnom registru reagirao je Mevlud Dudić, predsjednik Mešihata Islamske zajednice u Srbiji u Novom Pazaru, navodeći da se radi o \"pravnom skandalu\".",
+    "quote_language": "bs",
+    "quote_gloss_en": "Mevlud Dudić, president of the Meshihat of the Islamic Community in Serbia in Novi Pazar, reacted to the Ministry of Justice letter and the official register entry, calling it a 'legal scandal'.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "source_type": "secondary",
+    "publisher": "Radio Slobodna Evropa",
+    "quote": "Nakon što su se dvije islamske zajednice u Srbiji ujedinile te sredinom augusta dogovorile da im sjedište bude u Novom Pazaru, institucije Srbije danas, kao jedinu zvanično registriranu, priznaju Islamsku zajednicu Srbije u Beogradu.",
+    "quote_language": "bs",
+    "quote_gloss_en": "After the two Islamic communities in Serbia united and agreed in mid-August on Novi Pazar as their seat, Serbian institutions today recognise the Islamic Community of Serbia in Belgrade as the only officially registered one.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "source_type": "secondary",
+    "publisher": "Radio Slobodna Evropa",
+    "quote": "Zbog dopisa Ministarstva pravde i evidencije u zvaničnom registru reagirao je Mevlud Dudić, predsjednik Mešihata Islamske zajednice u Srbiji u Novom Pazaru, navodeći da se radi o \"pravnom skandalu\".",
+    "quote_language": "bs",
+    "quote_gloss_en": "Mevlud Dudić, president of the Meshihat of the Islamic Community in Serbia in Novi Pazar, reacted to the Ministry of Justice letter and the official register entry, calling it a 'legal scandal'.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Two rival Islamic communities exist (Belgrade-based Islamska zajednica Srbije, the only one officially registered, and the Novi Pazar Meshihat); a later unification charter (seat in Novi Pazar) is disputed. Neither was seen publishing a prayer timetable. | a1: No timetable or calculation statement from this community was found. | a2: No timetable or calculation statement from this community was found.",
+   "doubts": [
+    "No official vaktija page from either community was found.",
+    "The status after the unification charter (seat in Novi Pazar) versus the state register (Belgrade) is unsettled.",
+    "Which vaktija Belgrade mosques (Bajrakli) follow is not evidenced.",
+    "Fajr/Isha angles, Asr school and offsets all unknown.",
+    "Fajr/Isha angles, Asr school and offsets all unknown.",
+    "As part of the Islamic Community of Bosnia and Herzegovina, it may use the Rijaset's vaktija; not evidenced."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No official vaktija page from either community was found.",
+    "authorities: The status after the unification charter (seat in Novi Pazar) versus the state register (Belgrade) is unsettled.",
+    "authorities: Which vaktija Belgrade mosques (Bajrakli) follow is not evidenced."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 5
+  },
+  "claims": [
+   {
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "domain": "slobodnaevropa.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "domain": "slobodnaevropa.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "domain": "slobodnaevropa.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "domain": "slobodnaevropa.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.slobodnaevropa.org/a/ismalmska-zajednica-srbija-registar-povelja-ujedinjenje/33851175.html",
+    "domain": "slobodnaevropa.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official vaktija page from either community was found.; authorities: The status after the unification charter (seat in Novi Pazar) versus the state register (Belgrade) is unsettled.; authorities: Which vaktija Belgrade mosques (Bajrakli) follow is not evidenced.)"
+  ]
+ }
+}

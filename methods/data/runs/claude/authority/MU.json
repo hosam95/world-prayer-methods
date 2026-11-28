@@ -1,0 +1,62 @@
+{
+  "iso2": "MU",
+  "authorities": [
+    {
+      "id": "a1",
+      "name": "Jummah Masjid, Port Louis",
+      "name_original": "Jummah Masjid de Port Louis",
+      "type": "official_timetable_publisher",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://namaztimes.jummahmasjid.org/"
+    }
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+      "source_type": "primary",
+      "publisher": "Jummah Masjid, Port Louis",
+      "quote": "Official namaz (prayer) times for Mauritius, provided by Jummah Masjid, Port Louis.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://jummahmasjid.org/",
+      "source_type": "primary",
+      "publisher": "Jummah Masjid, Port Louis",
+      "quote": "Port Louis et régions côtières / d'altitude similaire : heure de base, aucun ajustement.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Port Louis and coastal regions / regions of similar altitude: base time, no adjustment.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "city_exceptions": [],
+  "findings": [
+    {
+      "category": "edge_case",
+      "country": "MU",
+      "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+      "quote": "Curepipe, Vacoas, Phoenix, Forest Side, Moka, Quartier Militaire, Nouvelle France, Bois Chéri (+4 min Iftar/Maghrib, −4 min Sehri)",
+      "quote_language": "en",
+      "why": "Mauritius applies altitude-based regional offsets (2-4 min) to Maghrib and Sehri relative to the Port Louis base table."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The Jummah Masjid of Port Louis publishes a daily namaz table and a web app it calls the official namaz times for Mauritius, with regional adjustments; there is no state Islamic authority.",
+    "doubts": [
+      "Other Mauritian bodies (e.g. Jamiat-ul-Ulama, other mosques) may publish their own timetables; none was found within the budget.",
+      "The 'official' wording is the mosque's self-description, not a government designation."
+    ],
+    "contested": true
+  }
+}

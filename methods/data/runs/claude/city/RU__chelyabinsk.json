@@ -1,0 +1,48 @@
+{
+ "city_id": "RU/chelyabinsk",
+ "applies": "city_specific",
+ "authority_id": "a3",
+ "new_authority": null,
+ "differs_from_country": true,
+ "edge_cases": [
+  "high_latitude",
+  "regional_authority",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "authority_scope",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM",
+   "quote": "Ростов-на-Дону 2026 Салехард 2026 Самара 2026 Ульяновск 2026 Хабаровск 2026 Чебоксары 2026 Челябинск 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "TsDUM 2026 timetables incl. Chelyabinsk.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/Chelyabinsk/Chelyabinsk2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM",
+   "quote": "21 Вс. 2:11 4:12 12:58 18:45 21:41 23:30",
+   "quote_language": "ru",
+   "quote_gloss_en": "21 Jun (Sun): Fajr 2:11, sunrise 4:12, Dhuhr 12:58, Asr 18:45, Maghrib 21:41, Isha 23:30 (TsDUM Chelyabinsk 2026).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "TsDUM (a3) publishes a full 2026 Chelyabinsk timetable with finite Fajr/Isha all summer; no Chelyabinsk regional muftiate timetable or method was found.",
+  "doubts": [
+   "TsDUM states no angles, Asr school or high-latitude rule; at 55.2 N 18/17 deg twilight does not end in June, yet the table gives Fajr 2:11 / Isha 23:30 on 21 June (rule unknown).",
+   "Chelyabinsk also has muftiates affiliated with DUM RF (a1); which body the main mosques follow was not established (web search found only news and aggregators)."
+  ],
+  "contested": true
+ }
+}

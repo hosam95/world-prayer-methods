@@ -1,0 +1,50 @@
+{
+  "iso2": "ER",
+  "reviewed_by": "claude-subagent",
+  "batch": "s08",
+  "verdict": "problems",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "The listed body (Office/Department of Religious Affairs, Ministry of Internal Affairs) is a state regulator of religious groups, not shown to publish prayer times. The doubts mention a Mufti of Eritrea but he is not listed. The state.gov claims are unreadable; only Wikipedia verifies the regulator role."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 5,
+      "note": "The only parameter evidence is salahtimes.com, a third-party app default (MWL, Shafi Asr, no high-lat rule). The one quote stating 18 17 was rejected; the verified quote says Muslim World League with no numbers. So 18/17 has no verified claim stating the numbers."
+    },
+    "tier": {
+      "result": "too_high",
+      "note": "T3 is mechanically right (secondary only), but the authority is not shown to issue prayer times at all and the numbers come from an app default with a rejected supporting quote. T4 (no national authority for prayer times) looks closer."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "All 10 inherit a1 with low confidence and one identical app-default claim each; 'presumed to follow national Sunni leadership' is not evidence. Assab (Afar coast) is far from Asmara; no separate check."
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "wrong_tier",
+      "record": "ER",
+      "description": "T3 country tier and agree_weak rest on an app default (salahtimes.com) and a regulator not shown to publish times; Fajr 18 / Isha 17 are in the parameters but the quote with those numbers was rejected."
+    },
+    {
+      "severity": "medium",
+      "kind": "wrong_authority",
+      "record": "ER/a1",
+      "description": "Office of Religious Affairs regulates religious groups; it is not a prayer-time authority."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "ER",
+      "description": "My recollection, unverified: the Eritrean Sunni community is led by a Mufti (Grand Mufti of Eritrea) who may be the real reference; the file mentions him only in doubts."
+    }
+  ],
+  "owner_points": [
+    "Decide whether Eritrea is treated as no-authority (T4) and which method applies then.",
+    "Should the Mufti of Eritrea's office be researched as the reference body?"
+  ]
+}

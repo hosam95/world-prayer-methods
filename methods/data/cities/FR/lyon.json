@@ -1,0 +1,203 @@
+{
+ "city_id": "FR/lyon",
+ "city": "Lyon",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "FR/lyon",
+  "applies": "city_specific",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Grande Mosquée de Lyon (Mawaqit timetable)",
+   "name_original": "Grande Mosquée de Lyon",
+   "type": "official_timetable_publisher",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "FR/lyon"
+   ],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No method is stated. Own back-calculation from the 2026 calendar embedded in the mosque's Mawaqit page (NOT evidence): Fajr at the sun about 14.3-14.8 deg below the horizon and Isha at about 13.5-13.8 deg all year (1 Jan, 20 Mar, 21 Jun, 15 Aug, 21 Dec), sunrise as computed, Maghrib about 2 min after sunset. This fits e.g. 15/13 deg with a few minutes of precaution, matching neither a1 (18/18) nor a2 (12/12). Lyon (45.75 N) reaches these angles all year."
+   },
+   "official_timetable_url": "https://mosquee-lyon.org/horaires-de-priere/"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://mosquee-lyon.org/horaires-de-priere/",
+    "source_type": "primary",
+    "publisher": "Grande Mosquée de Lyon",
+    "quote": "Horaires de prière, à Lyon",
+    "quote_language": "fr",
+    "quote_gloss_en": "Prayer times, in Lyon (the page embeds the mosque's Mawaqit widget).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://mosquee-lyon.org/",
+    "source_type": "primary",
+    "publisher": "Grande Mosquée de Lyon",
+    "quote": "faisant désormais référence dans toute la France",
+    "quote_language": "fr",
+    "quote_gloss_en": "(the Grande Mosquée de Lyon has become a moral authority) now a reference throughout France.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://mawaqit.net/fr/grande-mosquee-de-lyon-lyon-69008-france",
+    "source_type": "secondary",
+    "publisher": "Mawaqit (page managed for Grande mosquée de Lyon)",
+    "quote": "\"21\":[\"03:56\",\"05:50\",\"13:48\",\"17:54\",\"21:36\",\"23:19\"]",
+    "quote_language": "en",
+    "quote_gloss_en": "June 21 row of the embedded calendar (Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha): Fajr at about 14.4 deg, Isha at about 13.5 deg below the horizon.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The Grande Mosquée de Lyon publishes its own Lyon timetable (via Mawaqit) whose Fajr/Isha fall at about 14.5/13.6 deg, different from both a1 (18) and a2 (12).",
+   "doubts": [
+    "The mosque states no method; the angles are my own back-calculation from its calendar and could be angles plus fixed precaution minutes.",
+    "Other Lyon mosques may follow a1 or a2."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://mosquee-lyon.org/horaires-de-priere/",
+   "source_type": "primary",
+   "publisher": "Grande Mosquée de Lyon",
+   "quote": "Horaires de prière - Grande Mosquée de Lyon",
+   "quote_language": "fr",
+   "quote_gloss_en": "Prayer times - Grande Mosquée de Lyon",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://www.lyoncapitale.fr/?p=126811",
+   "source_type": "secondary",
+   "publisher": "Lyon Capitale (2018)",
+   "quote": "Bien sûr, nous nous renseignons parfois sur ce type de site, mais nous vérifions toujours les horaires de prière auprès de la Grande Mosquée de Lyon.",
+   "quote_language": "fr",
+   "quote_gloss_en": "Of course we sometimes look at such sites, but we always check the prayer times with the Grande Mosquée de Lyon.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": "c1",
+  "authority_name": "Grande Mosquée de Lyon (Mawaqit timetable)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No method is stated. Own back-calculation from the 2026 calendar embedded in the mosque's Mawaqit page (NOT evidence): Fajr at the sun about 14.3-14.8 deg below the horizon and Isha at about 13.5-13.8 deg all year (1 Jan, 20 Mar, 21 Jun, 15 Aug, 21 Dec), sunrise as computed, Maghrib about 2 min after sunset. This fits e.g. 15/13 deg with a few minutes of precaution, matching neither a1 (18/18) nor a2 (12/12). Lyon (45.75 N) reaches these angles all year."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://mosquee-lyon.org/horaires-de-priere/",
+    "domain": "mosquee-lyon.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mosquee-lyon.org/",
+    "domain": "mosquee-lyon.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mawaqit.net/fr/grande-mosquee-de-lyon-lyon-69008-france",
+    "domain": "mawaqit.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ]
+   },
+   {
+    "source_url": "https://mosquee-lyon.org/horaires-de-priere/",
+    "domain": "mosquee-lyon.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.lyoncapitale.fr/?p=126811",
+    "domain": "lyoncapitale.fr",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: The GMP timetable page is a Wix page showing images; no method statement on the GMP site was found.; authorities: No primary Musulmans de France timetable or method page found; musulmansdefrance.fr now shows a casino page.; authorities: Other bodies (CFCM, other mosque federations, Al-Kanz with 18°/15°, Mawaqit mosques) were not researched as separate authorities.; a1: Isha 18° rests )"
+  ]
+ }
+}

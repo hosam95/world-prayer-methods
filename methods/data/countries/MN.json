@@ -1,0 +1,199 @@
+{
+ "iso2": "MN",
+ "country": "Mongolia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "MN",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Mongolian Islamic Religious Association Muftiat",
+      "name_original": null,
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (mostly Kazakh)",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Mongolia",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "There was also a Mongolian Muslim Society established by Khoton Muslims in 1990, but the Muftiat is the primary state-recognized religious association.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No body publishing prayer times for Mongolia was found in English, Mongolian or Kazakh searches; the Muftiat is named (secondary source) as the primary state-recognised Muslim association, so it is listed as the candidate.",
+     "doubts": [
+      "No timetable or website of the Muftiat, the Mongolian Muslim Association or the Mongolian Muslim Society was found.",
+      "Only third-party calculators were found (ihadis: Karachi; islamicprayerstimes: MWL; AlAdhan default: Russia 16/15), and they disagree.",
+      "Most Mongolian Muslims are Kazakhs in Bayan-Olgii; use of Kazakhstan (QMDB) timetables is plausible but unproven.",
+      "Ulaanbaatar is at 47.9N, so a high-latitude rule matters in summer; none was found."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No publication of the Muftiat stating angles, Asr school, offsets or a high-latitude rule was found.",
+      "doubts": [
+       "All parameters unknown; third-party calculators use different methods (Karachi, MWL, Russia) and are not evidence.",
+       "No high-latitude rule found for Ulaanbaatar (47.9N)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "MN",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Mongolian Islamic Religious Association Muftiat",
+    "name_original": null,
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (mostly Kazakh)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Mongolia",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "There was also a Mongolian Muslim Society established by Khoton Muslims in 1990, but the Muftiat is the primary state-recognized religious association.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No body publishing prayer times for Mongolia was found in English, Mongolian or Kazakh searches; the Muftiat is named (secondary source) as the primary state-recognised Muslim association, so it is listed as the candidate. | a1: No publication of the Muftiat stating angles, Asr school, offsets or a high-latitude rule was found.",
+   "doubts": [
+    "No timetable or website of the Muftiat, the Mongolian Muslim Association or the Mongolian Muslim Society was found.",
+    "Only third-party calculators were found (ihadis: Karachi; islamicprayerstimes: MWL; AlAdhan default: Russia 16/15), and they disagree.",
+    "Most Mongolian Muslims are Kazakhs in Bayan-Olgii; use of Kazakhstan (QMDB) timetables is plausible but unproven.",
+    "Ulaanbaatar is at 47.9N, so a high-latitude rule matters in summer; none was found.",
+    "All parameters unknown; third-party calculators use different methods (Karachi, MWL, Russia) and are not evidence.",
+    "No high-latitude rule found for Ulaanbaatar (47.9N)."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No timetable or website of the Muftiat, the Mongolian Muslim Association or the Mongolian Muslim Society was found.",
+    "authorities: Only third-party calculators were found (ihadis: Karachi; islamicprayerstimes: MWL; AlAdhan default: Russia 16/15), and they disagree.",
+    "authorities: Most Mongolian Muslims are Kazakhs in Bayan-Olgii; use of Kazakhstan (QMDB) timetables is plausible but unproven.",
+    "authorities: Ulaanbaatar is at 47.9N, so a high-latitude rule matters in summer; none was found."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Mongolia",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No timetable or website of the Muftiat, the Mongolian Muslim Association or the Mongolian Muslim Society was found.; authorities: Only third-party calculators were found (ihadis: Karachi; islamicprayerstimes: MWL; AlAdhan default: Russia 16/15), and they disagree.; authorities: Most Mongolian Muslims are Kazakhs in Bayan-Olgii; use of Kazakhstan (QMDB) timetables is plausible but unpr)"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "iso2": "ML",
+  "reviewed_by": "claude-subagent",
+  "batch": "s09",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "HCIM (Haut Conseil Islamique) and the Ministry of Religious Affairs are real bodies, but nothing shows either publishes prayer times; the evidence is news articles about a rally and a minister's presence. Both are 'national' by assumption."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "Parameter claims come from heure-priere.org (an app page showing 'Angles Fajr 18, Isha 17' next to a list of methods), a site default, not an HCIM statement. 'Asr (Hanbali, Maliki, Shafi)' on heure-de-priere.com is a column label next to a separate Hanafi time. One news quote fails the substring check in one run."
+    },
+    "tier": {
+      "result": "too_high",
+      "note": "a1 is T3 (secondary only) though no source ties HCIM to any method. The country is T4 via a2, but all 10 cities inherit a1's T3 and 'agree_weak' while the country record is contested/T4."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "All 10 cities are identical copies ('national, no regional authority found'). Timbuktu, Gao and Sevare are noted for armed-group presence only in a doubt; no flag raised."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "wrong_tier",
+      "record": "ML/*",
+      "description": "Cities inherit T3 from a1 while the country is T4; the HCIM-as-publisher link has no source, so 18/17 is only a website default."
+    },
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "ML",
+      "description": "'Asr (Hanbali, Maliki, Shafi)' only labels a column and heure-priere.org 'Fajr 18/Isha 17' is a site setting; neither is evidence about a Mali authority."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "ML/timbuktu",
+      "description": "Timbuktu, Gao, Sevare not flagged despite the security situation noted in the doubts."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "ML",
+      "description": "From my recollection, unverified: AMUPI (Association Malienne pour l'Unite et le Progres de l'Islam) may be a community body that announces times."
+    }
+  ],
+  "owner_points": [
+    "Does Mali have any official prayer-time publisher at all (HCIM, ministry, AMUPI)? The files show none.",
+    "Accept MWL 18/17 + standard Asr as a plain default for Mali (secondary only)?"
+  ]
+}

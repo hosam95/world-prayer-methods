@@ -1,0 +1,57 @@
+{
+ "iso2": "GB",
+ "reviewed_by": "claude-subagent",
+ "batch": "s07",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "a1 London Unified Prayer Timetable, a2 Hizbul Ulama, a3 Moonsighting Committee Worldwide and a4 Moon Sighting UK (ICOUK) are real community bodies; none is national. Wifaqul Ulama (Britain) is used as city authority c1 in Birmingham, Manchester, Glasgow, Leeds, Leicester, Liverpool, Newcastle, Nottingham but is absent from the country authority list. London Central Mosque / ICC timetable is named only in doubts."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 8,
+   "note": "a1 offsets (sunrise -3, Dhuhr +5, Maghrib +3), a3 18/18, 1/7 at 55-60 deg, Dhuhr +5 and a4 summer rules match their quotes. Misuse: claim 6 (a4 'usage') quotes an islamqa fatwa conclusion that any adopted view is correct, unrelated to Moon Sighting UK; claim 3 (a3 usage) is only the ELM advice to visit moonsighting.com; the a3 maghrib quote also contains the Shia 17 minutes. a3 18/18 is a bound, not the actual Fajr/Isha rule (seasonal function), as the notes say."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "Country T4 (no national authority) follows. a3 T3 is right (moonsighting.com is on the secondary-domain list, one domain). The a1 timetable test failed for lack of Fajr/Isha parameters, as it should."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 12,
+   "note": "All 12 read, 7 opened. Eight city files add a Wifaqul Ulama c1 authority with 18/15 deg on one domain; tier shows T4 with reasons that read like T3 ('only one domain') because community_split forces T4 without saying so in the reasons. Manchester, Newcastle and Nottingham each have a rejected claim (wifaqululama.co.uk answered 403 to the pipeline). Edinburgh c1 has no angles. Bristol and Sheffield: no authority. London answer fits the country a1."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "possible_missed_authority",
+   "record": "GB (country record)",
+   "description": "Wifaqul Ulama (Britain) publishes 18/15 deg tables for many cities and is a city-level authority in 8 files, but is missing from the country authority list; country and city levels are inconsistent."
+  },
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "GB claim islamqa.org/hanafi/daruliftaa-birmingham/19679 (a4 usage)",
+   "description": "Quote says any adopted view is correct; it says nothing about Moon Sighting UK being used."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "GB/birmingham, glasgow, leeds, leicester, liverpool, manchester, newcastle-upon-tyne, nottingham",
+   "description": "Tier T4 comes from the community_split rule but the displayed reasons are 'city-specific authority; only one domain', which would be T3. Reasons should name the rule."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "GB/manchester, newcastle-upon-tyne, nottingham",
+   "description": "One Wifaqul Ulama quote each rejected (site returned 403 to the fetcher), so a real quote may be missing, not wrong."
+  }
+ ],
+ "owner_points": [
+  "London: accept the London Unified Prayer Timetable (HMNAO times, Hizbul Ulama observation tables for daybreak and Isha, offsets -3/+5/+3) as London's basis? Source: eastlondonmosque.org.uk prayer-times-and-calendar-explained.",
+  "Outside London there is no single UK practice: Hizbul Ulama (observation), Wifaqul Ulama (18/15, Nisful-Layl), moonsighting.com (seasonal function), ICOUK (18/15, Aqrab Ayyam/1/7). Which does the owner choose per city or as default?",
+  "ICOUK states two angles for Fajr and Isha (18 vs 15); the owner must choose (moonsighting.org.uk/prayer/definitons.html)."
+ ]
+}

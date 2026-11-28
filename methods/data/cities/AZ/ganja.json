@@ -1,0 +1,106 @@
+{
+ "city_id": "AZ/ganja",
+ "city": "Ganja",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "AZ.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AZ/ganja",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=123",
+    "source_type": "primary",
+    "publisher": "Qafqaz Müsəlmanları İdarəsi (qafqazislam.com)",
+    "quote": "Gədəbəy Gəncə Goranboy",
+    "quote_language": "az",
+    "quote_gloss_en": "City selector of the QMİ prayer timetable (NAMAZ TƏQVİMİ) listing this city among the cities with their own timetable.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=124",
+    "source_type": "primary",
+    "publisher": "Qafqaz Müsəlmanları İdarəsi (qafqazislam.com)",
+    "quote": "Qeyd: Mübarək Ramazan ayının xüsusi təqvimi Bakı və Abşeron şəri vaxt ölçüsünə uyğun tərtib edilmişdir. Digər bölgələr Mübarək Ramazan ayının təqvimini qafqazislam.com saytında yerləşdirilən ənənəvi namaz vaxtları ilə tənzimləsinlər.",
+    "quote_language": "az",
+    "quote_gloss_en": "Note: the special Ramadan calendar is compiled according to the Baku and Absheron sharia time standard. Other regions should adjust using the regular prayer times published on qafqazislam.com.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "QMİ (a1) publishes its own prayer timetable for this city/district; no regional authority, separate time zone or differing community timetable found.",
+   "doubts": [
+    "QMİ calculation parameters are not published (see country record).",
+    "İslam Evi (a2) publishes alternative times for all districts for its community."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Caucasus Muslims Board (Qafqaz Müsəlmanları İdarəsi, QMİ)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "QMİ's own site (qafqazislam.com, sections 123/124) publishes the daily and Ramadan timetables but contains no statement of the calculation method (no angles, offsets or high-latitude rule found). Observations from two secondary sites that explicitly mirror the QMİ calendar (metbuat.az/namaz: 'vaxtlar QMİ rəsmi namaz təqvimi əsasındadır'; namaz.minber.az/baki): published QMİ times are consistently ≈12 min LATER than 18°-based imsak (fajr), ≈12 min LATER than sunset (maghrib), and İşa is exactly 61 min after the published Məğrib on every day checked (e.g. Bakı 13.10.2026: Məğrib 18:17, İşa 19:18; Gəncə: 18:31, 19:32), while Əsr is ≈45 min later than standard 1x-shadow asr (Bakı 16:20 vs 15:35 standard), consistent with a Hanafi 2x-shadow choice. These patterns are unconfirmed by any primary QMİ source. Ramadan special calendar is compiled for Baku/Abşeron time only (primary quote in claims). No Ramadan change to Isha interval observed (61-min gap holds in Oct; Ramadan page not fetchable). No high-latitude rule needed/published (max |latitude| 41.2)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=123",
+    "domain": "qafqazislam.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qafqazislam.com/index.php?lang=az&sectionid=124",
+    "domain": "qafqazislam.com",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

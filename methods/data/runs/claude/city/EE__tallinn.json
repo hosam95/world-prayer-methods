@@ -1,0 +1,52 @@
+{
+  "city_id": "EE/tallinn",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "high_latitude"
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Estonia",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "The number of practicing Muslims is small and, in the absence of a mosque, the Estonian Islamic Centre serves as a center of worship.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [
+    {
+      "category": "official_timetable",
+      "country": "EE",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/12785/prayer-time-for-tallinn",
+      "quote": "Prayer times for Tallinn are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence. Today (14 Cemaziyelahir 1448), the Fajr time for Tallinn is 06:02, sunrise is at 08:27, Dhuhr is at 12:12, Asr is at 13:28, Maghrib is at 15:48, and Isha is at 17:56.",
+      "quote_language": "en",
+      "why": "Diyanet (Türkiye) publishes its own daily timetable for Tallinn; Turkish-community mosques likely follow it, a candidate community authority not in the country list."
+    },
+    {
+      "category": "high_latitude_ruling",
+      "country": "EE",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "why": "Diyanet's common Europe high-latitude calendar (from 2023) caps Isha and Imsak at one third of the shar'i night; would govern Diyanet's timetable for this city if its Europe-wide scope is confirmed."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Tallinn hosts the Estonian Islamic Centre (a1), the country's only identified authority, so the national answer applies; nothing city-specific. No timetable or high-latitude rule (59.4°N) from the centre could be found.",
+    "doubts": [
+      "No timetable, angles, Asr school or summer rule from the Estonian Islamic Centre found.",
+      "Diyanet publishes a Tallinn timetable (finding only; Diyanet is not in the Estonia authority list).",
+      "Observation only: Diyanet Tallinn page 23 Nov 2026 shows astronomical sunrise 08:34 vs shown 08:27, astronomical sunset 15:41 vs Maghrib 15:48 (7-minute shifts); Fajr 06:02 equals Helsinki and Jyväskylä the same day, suggesting a capped Fajr, not verified."
+    ],
+    "contested": false
+  }
+}

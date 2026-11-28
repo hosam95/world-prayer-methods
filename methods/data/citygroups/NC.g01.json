@@ -1,0 +1,51 @@
+{
+ "group_id": "NC.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "city_ids": [
+  "NC/noumea"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "NC/noumea",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://mawaqit.net/fr/m/mosquee-de-noumea-noumea-98800-new-caledonia",
+      "source_type": "secondary",
+      "publisher": "Mawaqit (Centre Islamique de Noumea mosque page)",
+      "quote": "Mawaqit vous offre les heures de prière exactes de : Centre Islamique de Nouméa",
+      "quote_language": "fr",
+      "quote_gloss_en": "Mawaqit gives you the exact prayer times of: Centre Islamique de Noumea",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Centre Islamique de Noumea (country authority a1) publishes its own mosque timetable on Mawaqit; no other Noumea authority found.",
+     "doubts": [
+      "The Mawaqit page's prayer times are loaded by JavaScript; the calculation parameters (angles, offsets) are not visible in the plain-HTTP text.",
+      "AlAdhan's Indonesia (Kemenag) default is not evidence."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

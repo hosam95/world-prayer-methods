@@ -1,0 +1,40 @@
+{
+  "authority_id": "a2",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "The UMF 'Horaire des prières' page does not compute times itself: it embeds an iframe of https://www.al-kanz.org/horaire-de-priere/ (a private French site; search snippets say it offers 18° and 15° angles and refuses 12°). al-kanz.org returns HTTP 403 to plain fetches, so its method text could not be quoted. Nothing Mayotte-specific on the UMF page."
+  },
+  "official_timetable_url": "https://umfrance.fr/horaire-des-prieres/",
+  "claims": [
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://umfrance.fr/horaire-des-prieres/",
+      "source_type": "primary",
+      "publisher": "Union des Mosquées de France (UMF)",
+      "quote": "L'heure de priere aujourd'hui en France",
+      "quote_language": "fr",
+      "quote_gloss_en": "Today's prayer time in France (page heading; the times are an embedded al-kanz.org widget).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "UMF only embeds a third-party (al-kanz.org) prayer-time widget and states no parameters of its own.",
+    "doubts": [
+      "UMF's times come from al-kanz.org, whose angle choice (18° or 15°) could not be verified because the site blocks plain HTTP fetches.",
+      "No evidence that UMF's widget is used in Mayotte; local Mayotte institutions may set the times.",
+      "Fajr, Isha, Asr school and offsets unknown."
+    ],
+    "contested": false
+  }
+}

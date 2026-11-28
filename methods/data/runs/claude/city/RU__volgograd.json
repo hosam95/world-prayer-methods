@@ -1,0 +1,60 @@
+{
+ "city_id": "RU/volgograd",
+ "applies": "community_split",
+ "authority_id": "a3",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "authority_scope",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
+   "quote": "Екатеринбург 2026 Ижевск 2026 Йошкар-Ола 2026 Волгоград 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "Yekaterinburg 2026, Izhevsk 2026, Yoshkar-Ola 2026, Volgograd 2026 (TsDUM timetable city list)",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4/Volgograd.php",
+   "source_type": "primary",
+   "publisher": "TsDUM",
+   "quote": "21 Вс. 1:33* 3:57 12:06 17:37 20:10 23:16",
+   "quote_language": "ru",
+   "quote_gloss_en": "21 June (Sun): Fajr 1:33 (asterisked), sunrise 3:57, Dhuhr 12:06, Asr 17:37, Maghrib 20:10, Isha 23:16",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/%D0%92%D0%BE%D0%BB%D0%B3%D0%BE%D0%B3%D1%80%D0%B0%D0%B4/Volgograd.php",
+   "source_type": "primary",
+   "publisher": "TsDUM",
+   "quote": "15 Пн. 1:33* 3:57 12:04 17:35 20:08 23:11",
+   "quote_language": "ru",
+   "quote_gloss_en": "15 June (Mon): Fajr 1:33 (asterisked), sunrise 3:57, Dhuhr 12:04, Asr 17:35, Maghrib 20:08, Isha 23:11 (Fajr is held at about 1:33-1:34 with an asterisk through mid/late June while Isha keeps moving)",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "TsDUM (a3) publishes a 2026 Volgograd timetable (no stated method); nothing from the national DUM RF (a1) for Volgograd was found, so the community may follow either body (community split).",
+  "doubts": [
+   "TsDUM's Volgograd page states no angles, Asr school or high-latitude rule. Derived only (not stated): Asr 17:37 on 21 June matches the Hanafi (shadow ratio 2) Asr at 48.74 N; Isha 23:16 corresponds to about 17 degrees depression; Fajr is held at about 1:33-1:34 with an unexplained asterisk around the solstice, when the sun never reaches 18 degrees below the horizon (minimum depression about 17.8 degrees).",
+   "No Volgograd regional muftiate timetable was found, and which central body (DUM RF or TsDUM) the regional administration belongs to was not established. DUM RF (a1) method unknown.",
+   "cdum.ru was unreachable by plain HTTP from this network during the check; the rows were read via a fetch tool and match the grouped check's reading."
+  ],
+  "contested": false
+ }
+}

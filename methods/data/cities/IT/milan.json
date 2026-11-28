@@ -1,0 +1,64 @@
+{
+ "city_id": "IT/milan",
+ "city": "Milan",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "group": "IT.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IT/milan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional or city authority found; the country authority (a1, UCOII) is assumed, but its method is unknown.",
+   "doubts": [
+    "No UCOII timetable or method statement found in plain HTML (ucoii.org returned almost no text); a1's parameters are unknown.",
+    "Italian mosques largely publish their own times (often via apps such as Mawaqit); third-party sites default to MWL, which is not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:36Z",
+  "authority_id": "a1",
+  "authority_name": "Union of Islamic Communities of Italy (UCOII)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Grande Moschea di Roma (Centro Islamico Culturale d'Italia), COREIS and Confederazione Islamica Italiana sites did not respond; not assessed.; authorities: Diyanet's Europe calendar covers Italian cities but no Italian body was shown to adopt it.)"
+  ]
+ }
+}

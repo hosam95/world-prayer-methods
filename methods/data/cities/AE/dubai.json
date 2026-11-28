@@ -1,0 +1,134 @@
+{
+ "city_id": "AE/dubai",
+ "city": "Dubai",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AE/dubai",
+  "applies": "regional",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://emirates247.com/prayer-time",
+    "source_type": "secondary",
+    "publisher": "Emirates 24|7",
+    "quote": "Data sourced from the Islamic Affairs and Charitable Activities Department (IACAD), Dubai.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "Dubai is the seat of IACAD (a1), the emirate's own authority; this is the regional authority already recorded, nothing city-specific differs.",
+   "doubts": [
+    "IACAD's angles are still unpublished; AlAdhan's 18.2/18.2 'Dubai' method is an unofficial research approximation per AlAdhan itself."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.emaratalyoum.com/hotline/others/2024-07-08-1.1866556",
+   "source_type": "secondary",
+   "publisher": "Emarat Al Youm (news)",
+   "quote": "أطلقت دائرة الشؤون الإسلامية والعمل الخيري في دبي التقويم الهجري الإلكتروني الجديد 1446هـ، عبر تطبيق «دلوك».",
+   "quote_language": "ar",
+   "quote_gloss_en": "The Islamic Affairs and Charitable Activities Department in Dubai launched the new 1446 AH electronic Hijri calendar via the 'Dulook' app.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://www.albayan.ae/news/uae/1142357",
+   "source_type": "secondary",
+   "publisher": "Al Bayan (news, reporting the federal Awqaf announcement)",
+   "quote": "أعلنت الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة عن مواقيت صلاة عيد الفطر المبارك لعام 1447 هجرية الموافق 2026 ميلادية، في كافة إمارات ومناطق الدولة.",
+   "quote_language": "ar",
+   "quote_gloss_en": "The General Authority of Islamic Affairs, Endowments and Zakat announced the Eid al-Fitr 1447/2026 prayer times in all emirates and regions of the country.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "IACAD's official prayer-times page (iacad.gov.ae/en/prayer-times) lists only the daily times; it does not state any calculation angles, offsets, or high-latitude rule. IACAD says its criteria are 'astronomical Sharia-compliant criteria issued by a government institution ... under the supervision of the International Astronomical Center' (Dulook DXB app). A secondary source (dubaiuncover.com) reports that Dubai timetable sites use the AlAdhan 'Gulf Region' method (method ID 8: Fajr 19.5 degrees, Isha 90 minutes after Maghrib, standard Asr), but explicitly warns these 'should not be described as official IACAD or UAE Awqaf timings' and that AlAdhan's Gulf Region calculations 'may differ from Dubai IACAD or UAE Awqaf by approximately one to five minutes'. The Dulook DXB app offers 'alternative prayer times when the Sharia signs disappear' (implies some high-latitude handling) but no rule is specified. No values could be verified against a primary IACAD source."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://emirates247.com/prayer-time",
+    "domain": "emirates247.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.emaratalyoum.com/hotline/others/2024-07-08-1.1866556",
+    "domain": "emaratalyoum.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.albayan.ae/news/uae/1142357",
+    "domain": "albayan.ae",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (authorities: Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.; authorities: awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title )"
+  ]
+ }
+}

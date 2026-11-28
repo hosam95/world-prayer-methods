@@ -1,0 +1,43 @@
+{
+ "iso2": "MU",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Jummah Masjid, Port Louis is a real mosque with a daily table; scope community; Qwen notes 'official' is self-description. Other Mauritian bodies not searched."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 4,
+   "note": "llms.txt says 'Official namaz (prayer) times for Mauritius, provided by Jummah Masjid' and the home page says Port Louis is the base time with regional adjustments: both in the pages and used correctly as timetable claims. They are self-description; two claims are duplicates (same URL and quote)."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: community scope, no stated Fajr/Isha parameters. Not too low under the rules."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Port Louis matches (base reference). The city_timetable flag comes from Qwen's edge case, which Qwen itself says is only that the table is Port Louis's own."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "other",
+   "record": "MU",
+   "description": "An official timetable URL (namaztimes.jummahmasjid.org) with Fajr/Isha times exists, yet no timetable/fit job and no data/timetables file exist for MU, so a fitted angle was never produced."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "MU/port-louis",
+   "description": "city_timetable flag raised though the city is just the base table."
+  }
+ ],
+ "owner_points": [
+  "Should the Jummah Masjid table be accepted as Mauritius's de facto authority (no state body)? Qwen's own one-day check suggests Fajr 18, Isha 18, Hanafi Asr, Maghrib +2 min; unverified."
+ ]
+}

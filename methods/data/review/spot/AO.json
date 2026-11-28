@@ -1,0 +1,44 @@
+{
+  "iso2": "AO",
+  "reviewed_by": "claude-subagent",
+  "batch": "s08",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "COIA and CISA are community bodies, not recognised by the state (ecoi/US State Dept 2020); scope 'community' is right. Both are rendered 'Islamic Community of Angola', so the two names are hard to tell apart in the file."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 5,
+      "note": "All 5 are secondary quotes from one page. Only the recognition-pending quote supports authority_scope; the 'usage' claims do not show anyone using these bodies for prayer times."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 (no national authority, no Fajr/Isha parameters) follows from the evidence."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 10,
+      "note": "All 10 inherit a1 with low confidence and contested flags; consistent with the country. a1 is picked only as the first of two candidates."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "https://www.ecoi.net/en/document/2051503.html",
+      "description": "Claims tagged usage reuse the recognition-pending quote (twice) and '69 unregistered mosques'; none says the bodies publish or are followed for prayer times."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "AO",
+      "description": "Country doubts mention an Angolan Islamic Council (Consia); page was blocked (403). My recollection, unverified: there may be a Conselho Islamico de Angola; relation to COIA/CISA unknown."
+    }
+  ],
+  "owner_points": [
+    "Angola has no recognised Islamic body and no published method: keep T4 and choose a method by owner decision (no source to cite).",
+    "Decide whether COIA or CISA (or neither) is named as the reference body."
+  ]
+}

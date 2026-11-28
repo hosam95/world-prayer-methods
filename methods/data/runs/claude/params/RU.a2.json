@@ -1,0 +1,106 @@
+{
+  "authority_id": "a2",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": "hanafi",
+    "high_latitude_rule": "Summer (twilight persists): Isha = sunset + 1 h 30 min; end of sahur/Fajr = sunrise - 2 h. Otherwise twilight-based (angle not stated).",
+    "offsets_min": null,
+    "notes": "Maghrib at complete sunset. Mosques have a separate congregational Fajr column. A 2014 DUM RT plenum moved from the Soviet-era fixed 1.5 h Isha to astronomical calculation; the current page keeps 1.5 h only in summer."
+  },
+  "official_timetable_url": "https://dumrt.ru/help-info/prayertime/",
+  "claims": [
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "quote": "Җәйге вакытларда безнең җирлектә шәфәкъ кызыллыгы бетмәү сәбәпле, ястү намазының вакыты шәфәкъ кызыллыгына карап түгел, ә исәпләү ярдәмендә билгеләнә, ягъни кояш батканнан соң, 1 сәгать 30 минут калдырып укыла.",
+      "quote_language": "tt",
+      "quote_gloss_en": "In summer, because the red twilight does not disappear in our region, the Isha time is set by calculation rather than by the twilight: it is prayed 1 hour 30 minutes after sunset.",
+      "supports": {
+        "high_latitude_rule": "summer: Isha = sunset + 1 h 30 min"
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "quote": "Җәйге вакытларда безнең җирлектә шәфәкъ белән таң кушылу сәбәпле, сәхәр вакыты таң беленү белән түгел, ә исәпләү ярдәмендә билгеләнә, ягъни кояш чыкканчы 2 сәгать алдан тәмамлана.",
+      "quote_language": "tt",
+      "quote_gloss_en": "In summer, because dusk and dawn merge in our region, the end of sahur is set by calculation rather than by dawn: it ends 2 hours before sunrise.",
+      "supports": {
+        "high_latitude_rule": "summer: Fajr/sahur end = sunrise - 2 h"
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "quote": "Хәнәфи мәзһәбе буенча икенде намазының вакыты һәр нәрсәнең шәүләсе зәвәл вакытындагы шәүләсеннән тыш үз озынлыгына караганда ике тапкыр озынрак булу белән керә.",
+      "quote_language": "tt",
+      "quote_gloss_en": "According to the Hanafi school, Asr begins when every object's shadow, beyond its noon shadow, is twice its length.",
+      "supports": {
+        "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "quote": "Ахшам намазы кояш тулысынча батып бетү белән керә.",
+      "quote_language": "tt",
+      "quote_gloss_en": "Maghrib begins when the sun has fully set.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "parameters",
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "quote": "Ястү намазының вакыты горизонтта шәфәкъ кызыллыгы югалу белән керә.",
+      "quote_language": "tt",
+      "quote_gloss_en": "Isha begins when the red twilight disappears from the horizon (outside summer).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://www.business-gazeta.ru/article/97951",
+      "source_type": "secondary",
+      "publisher": "BUSINESS Online (article by DUM RT first deputy mufti Rustam Batyr, 2014)",
+      "quote": "Ведь новое/классическое расписание намазов уже исключает привычный полуторачасовой интервал для ночной молитвы и вместо него содержит результаты астрономических вычислений.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The new/classical timetable no longer uses the customary 1.5-hour interval for the night prayer and instead contains astronomical calculations.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "DUM RT's own page states Hanafi Asr, sunset Maghrib and the summer fallbacks (Isha 1h30 after sunset, sahur ends 2h before sunrise), but no depression angles.",
+    "doubts": [
+      "Fajr and Isha depression angles used outside summer not stated.",
+      "Exact dates when the summer rule switches on/off not stated (a news report mentions changes in May and August).",
+      "Rule is stated for Tatarstan ('our region') only."
+    ],
+    "contested": false
+  }
+}

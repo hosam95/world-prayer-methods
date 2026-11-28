@@ -1,0 +1,131 @@
+{
+  "city_id": "GB/newcastle-upon-tyne",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": {
+    "id": "c1",
+    "name": "Wifaqul Ulama (UK)",
+    "name_original": null,
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [
+      "GB/newcastle-upon-tyne"
+    ],
+    "community": "Sunni (Deobandi)",
+    "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": "Fajr: Aqrabul-Ayyam and Nisful-Layl when 18 deg is not reached. Isha: the highlat page lists several options (e.g. capped at 65 min after sunset on the longest day; lower of 15 deg and 1/7 of the night); which one the its Newcastle table use is not stated.",
+      "offsets_min": {
+        "dhuhr": 4,
+        "maghrib": 5
+      },
+      "notes": "Publishes a Newcastle timetable (2026 and 2027). Both Asr times are given."
+    },
+    "official_timetable_url": "https://www.wifaqululama.co.uk/salahtimes/"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+    "high_latitude",
+    "city_timetable"
+  ],
+  "claims": [
+    {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn). During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama",
+      "quote": "15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "isha_angle": 15
+      },
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/highlat/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama",
+      "quote": "Ishāʾ times at each latitude should be calculated at 15° degrees and at 1/7th of night and the lower value adopted.",
+      "quote_language": "en",
+      "quote_gloss_en": "Listed as one of several options for persistent twilight.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "c1",
+      "about": "parameters",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama",
+      "quote": "Zuhr: 4 minutes have been added to Istiwāʾ time to determine the start.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "offsets_min": {
+          "dhuhr": 4
+        }
+      },
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama",
+      "quote": "Newcastle",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "quote": "You should follow your nearest mosque. However, if it’s more than 20 miles to your nearest mosque, then it might be better to get a timetable calculated for your location. Visit moonsighting.com for further information.",
+      "quote_language": "en",
+      "quote_gloss_en": "Answer to people living outside the London timetable's area: no UK-wide timetable applies.",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No city-wide Newcastle authority or unified timetable was found; Wifaqul Ulama publishes a Newcastle timetable (18/15 deg with high-latitude rules), while other communities follow other UK tables (Hizbul Ulama, moonsighting.com) or their own mosque's table.",
+    "doubts": [
+      "wifaqululama.co.uk answered HTTP 403 to the pipeline's plain user agent in a test fetch; its quotes (read via WebFetch) may come back unverifiable.",
+      "Hizbul Ulama, moonsighting.com and other community tables are also used in Newcastle; no source says which is most used.",
+      "The Wifaqul Ulama high-latitude page lists several Isha options for persistent twilight; which one its Newcastle timetables apply was not confirmed.",
+      "Newcastle (54.99 N) is just below 55 N, where moonsighting.com (a3) switches to a 1/7-of-the-night comparison; Fajr/Isha by any angle method are unavailable or extreme for weeks around the June solstice."
+    ],
+    "contested": true
+  }
+}

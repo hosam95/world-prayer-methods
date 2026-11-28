@@ -1,0 +1,142 @@
+{
+ "city_id": "PS/jerusalem",
+ "city": "Jerusalem",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:47Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "PS/jerusalem",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Ministry of Awqaf, Islamic Affairs and Holy Places (Jordan)",
+   "name_original": "وزارة الأوقاف والشؤون والمقدسات الإسلامية",
+   "type": "ministry",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Scope: Al-Quds (PS/jerusalem, PS/al-quds-east-jerusalem); cities list left empty because the city-answer validator accepts no city ids there. Lists Al-Quds among the cities of its official prayer-times page; the method is not stated on the page. Its tables are printed in Jordan time (Asia/Amman, UTC+3 all year); whether the Al-Quds table is in Jordan or local time was not checked."
+   },
+   "official_timetable_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "disputed_territory",
+   "city_timetable",
+   "timezone_differs"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places (Jordan)",
+    "quote": "الظليل والهاشمية الرويشد القدس",
+    "quote_language": "ar",
+    "quote_gloss_en": "(City picker on the Jordanian ministry's prayer-times page:) ... Dhulail and Hashemiyya, Ruwaished, Al-Quds (Jerusalem).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Jordan's Ministry of Awqaf lists Al-Quds on its official prayer-times page, besides the Palestinian Ministry of Awqaf (a1), whose site shows times; two authorities publish for the city and neither states its method, so which applies is left to the owner.",
+   "doubts": [
+    "The Palestinian ministry site (palwakf.ps) was unreachable this time; the Jordanian Al-Quds table itself (times, time zone) was not retrieved, only the city list.",
+    "Mawaqit's Al-Aqsa page (secondary) uses tz Asia/Hebron and shows today's Maghrib at 16:48, about 10 min after an MWL sunset-based 16:38 (halaltrip, 18 Nov); possibly a Maghrib precaution, unverified.",
+    "Jerusalem is under Israeli administration (Asia/Jerusalem DST rules) while the record uses Asia/Hebron; DST change dates can differ by days. Political status is not decided here."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+   "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+   "quote_language": "ar",
+   "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:41Z",
+  "authority_id": "c1",
+  "authority_name": "Ministry of Awqaf, Islamic Affairs and Holy Places (Jordan)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Scope: Al-Quds (PS/jerusalem, PS/al-quds-east-jerusalem); cities list left empty because the city-answer validator accepts no city ids there. Lists Al-Quds among the cities of its official prayer-times page; the method is not stated on the page. Its tables are printed in Jordan time (Asia/Amman, UTC+3 all year); whether the Al-Quds table is in Jordan or local time was not checked."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+    "domain": "awqaf.gov.jo",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+    "domain": "awqaf.gov.jo",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (The Palestinian ministry site (palwakf.ps) was unreachable this time; the Jordanian Al-Quds table itself (times, time zone) was not retrieved, only the city list.; Mawaqit's Al-Aqsa page (secondary) uses tz Asia/Hebron and shows today's Maghrib at 16:48, about 10 min after an MWL sunset-based 16:38 (halaltrip, 18 Nov); possibly a Maghrib precaution, unverified.; Jerusalem is under Israeli administ)",
+   "Qwen: contested (authorities: The ministry's e-services page points to an Android app (khotaba.apk) for prayer times; no web timetable URL per city could be verified on pal-wakf.ps or khotaba.palwakf.ps.; authorities: No official website or timetable page of the Gaza (post-2007) Ministry of Awqaf was found; its role rests on secondary press reporting of its circulars.; authorities: AlAdhan's default of the Jordani)"
+  ]
+ }
+}

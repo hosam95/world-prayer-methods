@@ -1,0 +1,116 @@
+{
+ "city_id": "ID/slawi",
+ "city": "Slawi",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "ID.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ID/slawi",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.cnnindonesia.com/edukasi/20260121114311-561-1319246/cara-cek-jadwal-imsakiyah-ramadhan-2026",
+    "source_type": "secondary",
+    "publisher": "CNN Indonesia",
+    "quote": "Ditjen Bimas Islam Kemenag telah menyediakan jadwal Imsakiyah untuk seluruh kabupaten/kota se-Indonesia.",
+    "quote_language": "id",
+    "quote_gloss_en": "The Directorate General of Bimas Islam (Ministry of Religious Affairs) has provided the Imsakiyah timetable for all regencies/cities throughout Indonesia.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://nu.or.id/nasional/kemenag-kriteria-waktu-subuh-20-derajat-benar-secara-fiqih-dan-sains-fDnQZ",
+    "source_type": "secondary",
+    "publisher": "NU Online (reporting the Ministry of Religious Affairs)",
+    "quote": "Kementerian Agama melalui Tim Falakiyah menyepakati bahwa kriteria waktu Subuh pada posisi matahari -20 (minus dua puluh) yang digunakan dalam pembuatan jadwal salat Kementerian Agama sudah benar sesuai fikih dan sains,",
+    "quote_language": "id",
+    "quote_gloss_en": "The Ministry of Religious Affairs, through its Falakiyah Team, agreed that the Subuh criterion of the sun at -20 (minus twenty) used in making the Ministry's prayer timetables is correct by fiqh and science,",
+    "supports": {
+     "fajr_angle": 20
+    },
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "Kemenag (Bimas Islam) publishes the official timetable for every kabupaten/kota in Indonesia; no regional authority with different parameters was found.",
+   "doubts": [
+    "Muhammadiyah (large community organisation) uses Subuh -18 deg in its own timetables (see findings); Kemenag -20 deg remains the official national timetable."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:33Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Religious Affairs of the Republic of Indonesia (Directorate General for Islamic Affairs / Bimas Islam)",
+  "parameters": {
+   "fajr_angle": 20,
+   "isha_angle": 18,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "fajr": 2,
+    "sunrise": -2,
+    "dhuhr": 2,
+    "asr": 2,
+    "maghrib": 2,
+    "isha": 2
+   },
+   "notes": "All times carry a 2-minute ihtiyat (precaution): added (+, shown later) to Subuh, Zuhur, Ashar, Maghrib, Isya; sunrise (Syuruq) is 'dikurangi ihtiyati 2 menit' i.e. shown 2 minutes EARLIER (-2). Imsak is set 10 minutes before Subuh. An elevation correction table (0-250 m: 0 min, +1 min per 250-500 m band up to 2000-2500 m: 6 min) is applied to Maghrib (+) and sunrise (-). Maghrib is defined at sunset (no interval). Fajr -20 deg was reaffirmed by the Bimas Islam Director-General in Dec 2020."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.cnnindonesia.com/edukasi/20260121114311-561-1319246/cara-cek-jadwal-imsakiyah-ramadhan-2026",
+    "domain": "cnnindonesia.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://nu.or.id/nasional/kemenag-kriteria-waktu-subuh-20-derajat-benar-secara-fiqih-dan-sains-fDnQZ",
+    "domain": "nu.or.id",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: No primary kemenag.go.id page stating the Isha 18° angle could be loaded (bimasislam page is a JS app; kalteng.kemenag.go.id news page fetch failed twice).; a1: The exact ±2 minute ihtiyat values come from a regional BHRD reprint of the criteria, not a nationally published regulation; individual BHRs may apply the elevation correction table differently.; a1: No high-latitude rule found or need)"
+  ]
+ }
+}

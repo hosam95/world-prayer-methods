@@ -1,0 +1,161 @@
+{
+ "city_id": "SO/borama",
+ "city": "Borama",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:47Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SO/borama",
+  "applies": "regional",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "disputed_territory",
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Endowment_and_Religious_Affairs_(Somaliland)",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "is the Somaliland branch of government charged with religious affairs and endowments",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Borama",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Borama (Somali: Boorama, Arabic: بورما) is the largest city of the northwestern Awdal region of Somaliland",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The city is under de facto Somaliland administration, whose Ministry of Endowment and Religious Affairs (a2) handles religious affairs there; no parameters from either ministry were found, so the practical difference from a1 is unknown.",
+   "doubts": [
+    "Neither the Somaliland ministry (a2) nor the federal ministry (a1) publishes a calculation method; a2's site mora.govsomaliland.org timed out (Cloudflare 522) and its timetables appear only on Facebook, which was not checked.",
+    "Which authority's times residents and mosques actually follow was not documented by any source found; the evidence only shows the city is administered by Somaliland, while internationally it is part of Somalia.",
+    "Borama is in Awdal region (not Togdheer as the record note says). Elevation about 1,454 m per Wikipedia's climate box."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+   "source_type": "secondary",
+   "publisher": "Qaran News",
+   "quote": "Wasaaradda Diinta iyo Awqaafta JSL, ayaa caawa soo saartay Jadwalka waqtiyada Salaadda Ciidul Fidriga laga tukanayo Gobolada Jamhuuriyadda Somaliland.",
+   "quote_language": "so",
+   "quote_gloss_en": "The Ministry of Religion and Endowments of the Republic of Somaliland tonight issued the schedule of Eid al-Fitr prayer times to be held in the regions of the Republic of Somaliland.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+   "source_type": "secondary",
+   "publisher": "Qaran News",
+   "quote": "Awdal – 8:10 Subaxnimo",
+   "quote_language": "so",
+   "quote_gloss_en": "Awdal: (Eid prayer) at the stated morning time.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:43Z",
+  "authority_id": "a2",
+  "authority_name": "Ministry of Endowment and Religious Affairs of Somaliland",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No methodology (angles, intervals, Asr school, offsets) is published by the Somaliland Ministry of Endowment and Religious Affairs on any findable page. The ministry has no official website; it publishes timetables (e.g., per-region Eid prayer times) via its Facebook page, as reported by local Somali-language news. Since Somaliland's highest latitude is ~9.9N, high-latitude rules are irrelevant for its cities. Values should be determined by a human owner comparing the ministry's actual published timetables against astronomical times."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Endowment_and_Religious_Affairs_(Somaliland)",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Borama",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+    "domain": "qarannews.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+    "domain": "qarannews.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory",
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (Neither the Somaliland ministry (a2) nor the federal ministry (a1) publishes a calculation method; a2's site mora.govsomaliland.org timed out (Cloudflare 522) and its timetables appear only on Facebook, which was not checked.; Which authority's times residents and mosques actually follow was not documented by any source found; the evidence only shows the city is administered by Somaliland, while i)",
+   "Qwen: contested (authorities: No official daily prayer-timetable URL found for either the federal ministry (mesa.gov.so) or Somaliland's ministry (their published channel appears to be the Facebook page facebook.com/wasaaradadiintajsl).; authorities: The Somaliland timetable evidence covers only the one-off Eid prayer schedule by region, not a standing daily schedule.; authorities: Puntland also has its own religi)"
+  ]
+ }
+}

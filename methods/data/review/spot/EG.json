@@ -1,0 +1,50 @@
+{
+ "iso2": "EG",
+ "reviewed_by": "claude-subagent",
+ "batch": "s05",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Egyptian General Authority of Survey (national, computes the times; primary esa.gov.eg quote verified) is right. Dar al-Ifta is a real national fatwa body but is recorded with scope 'city_list' and 17 cities, which looks like a data artefact. Ministry of Awqaf (also named by calculatorvip.com) was not examined."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 6,
+   "note": "Fajr 19.5 for Dar al-Ifta is reported from fatwa 4021 (elwatannews, elbalad, forum mirror), correctly used. The Dar al-Ifta 'usage' primary quote (non-profit governmental body, independent at regional level) says nothing about prayer times and is a meta description. 'Follow the Survey almanac' is a secondary news report. 19.5/17.5 for the Survey Authority rest on calculatorvip.com and yemen-press.net (secondary); Asr school on timesprayer.com and calculatorvip (secondary). No primary page states any parameter."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T3 is right: secondary-only angles; the ESA page states none. T1 not reached because only 1 row (Cairo, 2026-10-13) verified; that row matches 19.5/17.5 within 1 minute (Asr -1), encouraging but too few rows."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 21,
+   "note": "All 21 apply national ESA authority; Banha, Dairut, Mit Ghamr, Shibin al-Kom correctly noted as not on the ESA city list (medium confidence). Cities carry 'high' confidence while the country is medium/T3, mildly optimistic; overall judgments still send them to the owner."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "https://www.dar-alifta.org/ar/prayer",
+   "description": "Primary 'usage' claim for Dar al-Ifta is a generic organisation description and does not show that it publishes or computes prayer times."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "EG/a2",
+   "description": "Dar al-Ifta has scope city_list with 17 cities; it is a national fatwa body, so scope and city list look wrong (country tier unaffected)."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "EG",
+   "description": "Ministry of Awqaf may publish or use its own timetable (my recollection, unverified)."
+  }
+ ],
+ "owner_points": [
+  "Decide whether the Survey Authority 19.5/17.5 (secondary only) is accepted, or whether a primary page or the printed almanac is required for T2.",
+  "Decide whether Dar al-Ifta fatwa 4021 (Fajr 19.5) is a sufficient anchor for Fajr."
+ ]
+}

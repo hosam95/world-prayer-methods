@@ -1,0 +1,43 @@
+{
+ "iso2": "MV",
+ "reviewed_by": "claude-subagent",
+ "batch": "s21",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Ministry of Islamic Affairs is the real national body; Wikipedia lists maintaining prayer times among its tasks. No official timetable URL found."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 3,
+   "note": "Ministry claim (adhan-iqama interval) is tagged 'usage' but says nothing about prayer times; page was HTTP 403 so it is unreadable and not counted (right). Wikipedia quote 'Maintaining the prayer times followed in Maldives' is in the page and supports scope. GitHub quote only shows a repo uses the salatmv database."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4, no Fajr/Isha parameters: correct."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Male fits. The city_timetable flag is Qwen's edge case with no real difference found."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "https://islamicaffairs.gov.mv/english_new/standardized-time-set-between-adhan-and-iqama-in-mosques-nationwide",
+   "description": "Quote is about the adhan-to-iqama interval, filed as 'usage' for the authority; it does not show the ministry publishes prayer start times. Unreadable, so no tier effect."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "MV/male",
+   "description": "city_timetable flag without a real cause."
+  }
+ ],
+ "owner_points": [
+  "Maldives times are per island (salatmv database, mv-prayertimes repo). Fit angles from that secondary database, or contact the ministry?"
+ ]
+}

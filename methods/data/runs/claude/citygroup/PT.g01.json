@@ -1,0 +1,82 @@
+{
+ "cities": [
+  {
+   "city_id": "PT/porto",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/porto_2026.pdf",
+     "source_type": "primary",
+     "publisher": "Comunidade Islâmica de Lisboa (CIL)",
+     "quote": "(2) Magrib (Iftar) - calculado com base no horário do ocaso arredondado para Porto e arredores.",
+     "quote_language": "pt",
+     "quote_gloss_en": "(2) Maghrib (Iftar) - calculated from the rounded sunset time for Porto and surroundings.",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/porto_2026.pdf",
+     "source_type": "primary",
+     "publisher": "Comunidade Islâmica de Lisboa (CIL)",
+     "quote": "(12º + 3 min) (01:20)",
+     "quote_language": "pt",
+     "quote_gloss_en": "Isha column headers: (12 degrees + 3 min) and (1:20).",
+     "supports": {
+      "isha_angle": 12,
+      "offsets_min": {
+       "isha": 3
+      }
+     },
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "CIL publishes a Porto-specific monthly timetable with the same columns as Lisbon.",
+    "doubts": [
+     "No separate Porto mosque timetable was looked for; Fajr angle and Asr school are not stated in text (country record)."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PT/lisboa-lisbon",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://irp.cdn-website.com/cce0f1db/files/uploaded/lisboa_2026.pdf",
+     "source_type": "primary",
+     "publisher": "Comunidade Islâmica de Lisboa (CIL) / Mesquita Central de Lisboa",
+     "quote": "(2) Magrib (Iftar) - calculado com base no horário do ocaso arredondado para Lisboa e arredores.",
+     "quote_language": "pt",
+     "quote_gloss_en": "(2) Maghrib (Iftar) - calculated from the rounded sunset time for Lisbon and surroundings.",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "Lisbon is the CIL's home city and has its own CIL timetable.",
+    "doubts": [
+     "Fajr angle and Asr school not stated in text (country record)."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

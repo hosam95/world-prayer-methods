@@ -1,0 +1,685 @@
+"""Pure checks for the layer-1 method validation (no network, no disk).
+
+Qwen proposes, these rules judge. Every answer is schema-checked here, every claim's quote is looked up
+in the cached source page, and tiers and the overall judgment come from fixed rules, so the result does not
+depend on how confident the model sounded. Nothing here decides a religious question: the output only
+sorts countries and cities into "evidence is solid" and "the owner must look".
+"""
+import re
+import unicodedata
+
+# ---------------------------------------------------------------- vocabulary
+
+CONFIDENCE = ("high", "medium", "low")
+SOURCE_TYPES = ("primary", "secondary")
+AUTHORITY_TYPES = ("ministry", "fatwa_body", "official_timetable_publisher", "religious_council",
+                   "community_org", "other")
+SCOPES = ("national", "region", "city_list", "community")
+CLAIM_ABOUT = ("parameters", "authority_scope", "usage", "timetable")
+CITY_APPLIES = ("national", "regional", "city_specific", "community_split", "unknown")
+EDGE_CASES = ("high_latitude", "polar", "timezone_differs", "sectarian_split", "city_timetable",
+              "regional_authority", "disputed_territory", "diaspora", "other")
+ASR_SCHOOLS = ("standard", "hanafi")
+FINDING_CATEGORIES = ("official_timetable", "high_latitude_ruling", "other_country_authority", "edge_case",
+                      "data_error", "other")
+MAX_FINDINGS = 3
+PRAYER_KEYS = ("imsak", "fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha")
+# Numeric method parameters. A claim's "supports" may only use these keys.
+PARAM_NUMBERS = ("fajr_angle", "isha_angle", "isha_interval_min", "maghrib_angle", "maghrib_interval_min")
+PARAM_KEYS = PARAM_NUMBERS + ("asr_school", "high_latitude_rule", "offsets_min")
+
+ANGLE_TOLERANCE = 0.05          # degrees; 18 and 18.0 agree, 18 and 18.2 do not
+HIGH_LATITUDE = 48.5            # |lat| from which Isha/Fajr angles can fail in summer (PrayTimes, ITL "nearestLat")
+POLAR = 66.5                    # |lat| with polar day/night
+MIN_READABLE_CHARS = 400        # extracted page text shorter than this is "unreadable", not evidence against a quote
+
+# Domains that publish method tables for everyone. Their claims are always secondary, and two of them never
+# count as independent of each other (they copy one another; see README "Secondary sources").
+SECONDARY_DOMAINS = {
+    "aladhan.com", "praytimes.org", "praytime.info", "github.com", "githubusercontent.com", "salahtimes.com",
+    "islamicfinder.org", "muslimpro.com", "mawaqit.net", "wikipedia.org", "moonsighting.com",
+    "prayertimes.org", "islamicprayerstimes.com", "salaahdaily.com", "pub.dev", "npmjs.com", "pypi.org",
+    "docs.rs", "nuget.org", "time.now", "timeanddate.com", "muslimandquran.com", "prayer-times.info",
+}
+# Second-level labels under a country code that are not registrable on their own (bbc.co.uk, diyanet.gov.tr).
+_SLD = {"co", "com", "gov", "go", "org", "net", "ac", "edu", "or", "mil", "gob", "gouv", "govt", "nic", "info"}
+_GOV_HINT = re.compile(r"(^|\.)(gov|go|gob|gouv|govt|mil)\.[a-z]{2}$|\.gov$|\.gc\.ca$|\.gv\.at$|\.admin\.ch$")
+
+
+# ---------------------------------------------------------------- text
+
+_ARABIC_MARKS = re.compile("[ؐ-ًؚ-ٰٟۖ-ۭـ]")   # harakat, Quranic marks, tatweel
+_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+_PUNCT = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"', "«": '"', "»": '"',
+                        "–": "-", "—": "-", "−": "-", "٫": ".", "٬": ",", "،": ",",
+                        "º": "°", "˚": "°"})
+
+
+_EDGE_PUNCT = " .,;:!?…\"'()[]-؟؛"
+
+
+def normalize_text(s):
+    """Fold a page or quote for comparison: NFKC, Arabic marks and tatweel removed, Eastern digits to ASCII,
+    typographic quotes and dashes to ASCII, Arabic alef/yeh/teh-marbuta variants unified, case folded,
+    whitespace collapsed."""
+    s = unicodedata.normalize("NFKC", s or "")
+    s = _ARABIC_MARKS.sub("", s).translate(_DIGITS).translate(_PUNCT)
+    s = re.sub("[أإآٱ]", "ا", s).replace("ى", "ي").replace("ة", "ه")
+    return re.sub(r"\s+", " ", s.casefold()).strip()
+
+
+def quote_in_text(quote, page_text):
+    """True when the normalised quote occurs in the normalised page. Pages often break a sentence across
+    markup, so a quote also passes when every one of its fragments (split on . ; : and line breaks) occurs
+    in the page in order. Punctuation at either end of the quote is ignored, and an ellipsis (... or …)
+    inside it marks an omission."""
+    q, p = normalize_text(quote).strip(_EDGE_PUNCT), normalize_text(page_text)
+    if not q:
+        return False
+    if q in p:
+        return True
+    parts = [x.strip().strip(_EDGE_PUNCT) for x in re.split(r"\.\.\.|…|[.;:\n]| - ", q)]
+    parts = [x for x in parts if x]
+    if len(parts) < 2:
+        return False
+    pos = 0
+    for part in parts:
+        i = p.find(part, pos)
+        if i < 0:
+            return False
+        pos = i + len(part)
+    return True
+
+
+def numbers_in(text):
+    """All numbers in a text as floats ('18,5' and '18.5' both give 18.5; Eastern digits accepted)."""
+    t = normalize_text(text)
+    return [float(x.replace(",", ".")) for x in re.findall(r"\d+(?:[.,]\d+)?", t)]
+
+
+def same_number(a, b):
+    return a is not None and b is not None and abs(float(a) - float(b)) <= ANGLE_TOLERANCE
+
+
+# ---------------------------------------------------------------- domains
+
+def host_of(url):
+    m = re.match(r"^[a-z][a-z0-9+.-]*://([^/?#:]+)", (url or "").strip(), re.I)
+    return m.group(1).lower().rstrip(".") if m else ""
+
+
+def registrable_domain(url):
+    """Approximate eTLD+1: 'https://www.diyanet.gov.tr/x' -> 'diyanet.gov.tr', 'https://a.b.org' -> 'b.org'."""
+    labels = [x for x in host_of(url).split(".") if x]
+    if labels and labels[0] == "www":
+        labels = labels[1:]
+    if len(labels) >= 3 and len(labels[-1]) == 2 and labels[-2] in _SLD:
+        return ".".join(labels[-3:])
+    return ".".join(labels[-2:])
+
+
+def is_secondary_domain(url):
+    d = registrable_domain(url)
+    return d in SECONDARY_DOMAINS or any(d.endswith("." + s) for s in SECONDARY_DOMAINS)
+
+
+def looks_governmental(url):
+    return bool(_GOV_HINT.search(host_of(url)))
+
+
+# ---------------------------------------------------------------- schema
+
+def _err(errors, path, msg):
+    errors.append(f"{path}: {msg}")
+
+
+def _check_enum(errors, path, value, allowed, nullable=False):
+    if value is None and nullable:
+        return
+    if value not in allowed:
+        _err(errors, path, f"{value!r} not in {list(allowed)}")
+
+
+def _check_str(errors, path, value, nullable=False):
+    if value is None and nullable:
+        return
+    if not isinstance(value, str) or not value.strip():
+        _err(errors, path, "must be a non-empty string")
+
+
+def _check_number(errors, path, value, lo, hi):
+    if value is None:
+        return
+    if isinstance(value, bool) or not isinstance(value, (int, float)) or not lo <= value <= hi:
+        _err(errors, path, f"{value!r} must be a number in [{lo}, {hi}] or null")
+
+
+def check_parameters(errors, path, p):
+    if not isinstance(p, dict):
+        _err(errors, path, "must be an object")
+        return
+    unknown = set(p) - set(PARAM_KEYS) - {"notes"}
+    if unknown:
+        _err(errors, path, f"unknown keys {sorted(unknown)}")
+    _check_number(errors, f"{path}.fajr_angle", p.get("fajr_angle"), 5, 25)
+    _check_number(errors, f"{path}.isha_angle", p.get("isha_angle"), 5, 25)
+    _check_number(errors, f"{path}.isha_interval_min", p.get("isha_interval_min"), 30, 180)
+    _check_number(errors, f"{path}.maghrib_angle", p.get("maghrib_angle"), 0, 10)
+    _check_number(errors, f"{path}.maghrib_interval_min", p.get("maghrib_interval_min"), 0, 30)
+    if p.get("isha_angle") is not None and p.get("isha_interval_min") is not None:
+        _err(errors, path, "isha_angle and isha_interval_min are exclusive")
+    _check_enum(errors, f"{path}.asr_school", p.get("asr_school"), ASR_SCHOOLS, nullable=True)
+    _check_str(errors, f"{path}.high_latitude_rule", p.get("high_latitude_rule"), nullable=True)
+    offs = p.get("offsets_min")
+    if offs is not None:
+        if not isinstance(offs, dict) or set(offs) - set(PRAYER_KEYS):
+            _err(errors, f"{path}.offsets_min", f"must map {list(PRAYER_KEYS)} to minutes")
+        else:
+            for k, v in offs.items():
+                _check_number(errors, f"{path}.offsets_min.{k}", v, -30, 30)
+
+
+_FLAT_OFFSET = re.compile(r"^(imsak|fajr|sunrise|dhuhr|asr|maghrib|isha)_offset(?:_min)?$")
+
+
+def normalize_answer(d):
+    """Fix harmless shape slips in place before validation: flat offset keys in `supports` or `parameters`
+    ("sunrise_offset_min": -7) become offsets_min {"sunrise": -7}. Values are never changed. Walks nested
+    answers (country, params, city, grouped city). Returns d."""
+    def fix(obj):
+        if not isinstance(obj, dict):
+            return
+        flat = {k: v for k, v in obj.items() if _FLAT_OFFSET.match(k)}
+        if flat:
+            offs = dict(obj.get("offsets_min") or {})
+            for k, v in flat.items():
+                offs.setdefault(_FLAT_OFFSET.match(k).group(1), v)
+                del obj[k]
+            obj["offsets_min"] = offs
+
+    def walk(o):
+        if isinstance(o, dict):
+            for key in ("supports", "parameters"):
+                fix(o.get(key))
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(d)
+    return d
+
+
+def check_claim(errors, path, c, authority_ids):
+    if not isinstance(c, dict):
+        _err(errors, path, "must be an object")
+        return
+    if c.get("authority_id") is not None and c.get("authority_id") not in authority_ids:
+        _err(errors, f"{path}.authority_id", f"{c.get('authority_id')!r} is not an authority id")
+    _check_enum(errors, f"{path}.about", c.get("about"), CLAIM_ABOUT)
+    url = c.get("source_url")
+    if not isinstance(url, str) or not re.match(r"^https?://", url or ""):
+        _err(errors, f"{path}.source_url", "must be an http(s) URL")
+    _check_enum(errors, f"{path}.source_type", c.get("source_type"), SOURCE_TYPES)
+    _check_str(errors, f"{path}.publisher", c.get("publisher"))
+    _check_str(errors, f"{path}.quote", c.get("quote"))
+    if isinstance(c.get("quote"), str) and len(c["quote"]) > 1200:
+        _err(errors, f"{path}.quote", "longer than 1200 characters; quote only the relevant sentences")
+    _check_str(errors, f"{path}.quote_language", c.get("quote_language"))
+    _check_str(errors, f"{path}.quote_gloss_en", c.get("quote_gloss_en"), nullable=True)
+    sup = c.get("supports")
+    if sup is not None:
+        if not isinstance(sup, dict) or set(sup) - set(PARAM_KEYS):
+            _err(errors, f"{path}.supports", f"keys must be among {list(PARAM_KEYS)}")
+
+
+def check_judgment(errors, path, j):
+    if not isinstance(j, dict):
+        _err(errors, path, "missing")
+        return
+    _check_enum(errors, f"{path}.confidence", j.get("confidence"), CONFIDENCE)
+    _check_str(errors, f"{path}.reasoning", j.get("reasoning"))
+    if not isinstance(j.get("doubts", []), list):
+        _err(errors, f"{path}.doubts", "must be a list")
+    if not isinstance(j.get("contested", False), bool):
+        _err(errors, f"{path}.contested", "must be true or false")
+
+
+def check_authority(errors, path, a, city_ids, require_params=True):
+    if not isinstance(a, dict):
+        _err(errors, path, "must be an object")
+        return
+    _check_str(errors, f"{path}.id", a.get("id"))
+    _check_str(errors, f"{path}.name", a.get("name"))
+    _check_enum(errors, f"{path}.type", a.get("type"), AUTHORITY_TYPES)
+    _check_enum(errors, f"{path}.scope", a.get("scope"), SCOPES)
+    for cid in a.get("cities") or []:
+        if cid not in city_ids:
+            _err(errors, f"{path}.cities", f"{cid!r} is not one of this country's city ids")
+    if require_params or a.get("parameters") is not None:
+        check_parameters(errors, f"{path}.parameters", a.get("parameters"))
+
+
+def validate_country_answer(d, iso2, city_ids, require_params=True):
+    """Schema check of a country answer: the merged one (authorities with parameters), or with
+    require_params=False Qwen's authority-stage answer. Returns a list of error strings (empty = valid)."""
+    errors = []
+    if not isinstance(d, dict):
+        return ["answer is not a JSON object"]
+    if d.get("iso2") != iso2:
+        _err(errors, "iso2", f"{d.get('iso2')!r} != {iso2!r}")
+    auths = d.get("authorities")
+    if not isinstance(auths, list):
+        _err(errors, "authorities", "must be a list (empty when no authority was found)")
+        auths = []
+    ids = [a.get("id") for a in auths if isinstance(a, dict)]
+    if len(ids) != len(set(ids)):
+        _err(errors, "authorities", "ids are not unique")
+    for i, a in enumerate(auths):
+        check_authority(errors, f"authorities[{i}]", a, set(city_ids), require_params)
+    claims = d.get("claims")
+    if not isinstance(claims, list):
+        _err(errors, "claims", "must be a list")
+        claims = []
+    for i, c in enumerate(claims):
+        check_claim(errors, f"claims[{i}]", c, set(ids))
+    for i, x in enumerate(d.get("city_exceptions") or []):
+        if not isinstance(x, dict) or x.get("city_id") not in city_ids:
+            _err(errors, f"city_exceptions[{i}]", "city_id must be one of this country's city ids")
+    check_judgment(errors, "qwen_judgment", d.get("qwen_judgment"))
+    return errors
+
+
+def check_findings(findings):
+    """Side findings Qwen came across (it never searches for them). They never change the record's answer
+    or tier; invalid ones are dropped, not fatal. Returns (valid findings, error strings)."""
+    if findings is None:
+        return [], []
+    if not isinstance(findings, list):
+        return [], ["findings: must be a list"]
+    valid, errors = [], []
+    if len(findings) > MAX_FINDINGS:
+        errors.append(f"findings: {len(findings)} given, only the first {MAX_FINDINGS} kept")
+    for i, f in enumerate(findings[:MAX_FINDINGS]):
+        e = []
+        if not isinstance(f, dict):
+            errors.append(f"findings[{i}]: must be an object")
+            continue
+        _check_enum(e, f"findings[{i}].category", f.get("category"), FINDING_CATEGORIES)
+        if not re.match(r"^https?://", str(f.get("source_url") or "")):
+            _err(e, f"findings[{i}].source_url", "must be an http(s) URL")
+        _check_str(e, f"findings[{i}].quote", f.get("quote"))
+        _check_str(e, f"findings[{i}].why", f.get("why"))
+        if isinstance(f.get("quote"), str) and len(f["quote"]) > 1200:
+            _err(e, f"findings[{i}].quote", "longer than 1200 characters")
+        if f.get("country") is not None and not re.match(r"^[A-Z]{2}$", str(f["country"])):
+            _err(e, f"findings[{i}].country", "must be an ISO2 code or null")
+        if e:
+            errors += e
+        else:
+            valid.append(f)
+    return valid, errors
+
+
+def validate_params_answer(d, authority_id):
+    """Schema check of Qwen's parameter-stage answer for one authority. Returns a list of error strings."""
+    errors = []
+    if not isinstance(d, dict):
+        return ["answer is not a JSON object"]
+    if d.get("authority_id") != authority_id:
+        _err(errors, "authority_id", f"{d.get('authority_id')!r} != {authority_id!r}")
+    check_parameters(errors, "parameters", d.get("parameters"))
+    _check_str(errors, "official_timetable_url", d.get("official_timetable_url"), nullable=True)
+    claims = d.get("claims")
+    if not isinstance(claims, list):
+        _err(errors, "claims", "must be a list")
+        claims = []
+    for i, c in enumerate(claims):
+        check_claim(errors, f"claims[{i}]", c, {authority_id})
+    check_judgment(errors, "qwen_judgment", d.get("qwen_judgment"))
+    return errors
+
+
+def merge_country(authority_answer, params_answers):
+    """Merged country answer from the authority stage and one parameter-stage answer per authority.
+
+    params_answers: {authority_id: answer}. The country confidence is the lowest of the authority stage and
+    the parameter stages of the national authorities (all authorities when none is national); contested if any
+    part says so. Returns None while an authority has no parameter answer yet.
+    """
+    auths = authority_answer.get("authorities") or []
+    if any(a["id"] not in params_answers for a in auths):
+        return None
+    merged = dict(authority_answer)
+    merged["authorities"] = []
+    claims = list(authority_answer.get("claims") or [])
+    judgments = [("authorities", authority_answer["qwen_judgment"])]
+    for a in auths:
+        pa = params_answers[a["id"]]
+        a = dict(a, parameters=pa["parameters"])
+        if pa.get("official_timetable_url") and not a.get("official_timetable_url"):
+            a["official_timetable_url"] = pa["official_timetable_url"]
+        merged["authorities"].append(a)
+        claims += pa.get("claims") or []
+        judgments.append((a["id"], pa["qwen_judgment"]))
+    merged["claims"] = claims
+    national = {a["id"] for a in auths if a.get("scope") == "national"} or {a["id"] for a in auths}
+    counted = [j for k, j in judgments if k == "authorities" or k in national]
+    merged["qwen_judgment"] = {
+        "confidence": max((j["confidence"] for j in counted), key=CONFIDENCE.index),
+        "reasoning": " | ".join(f"{k}: {j['reasoning']}" for k, j in judgments),
+        "doubts": [d for _, j in judgments for d in (j.get("doubts") or [])],
+        "contested": any(j.get("contested") for _, j in judgments),
+        "contested_doubts": [f"{k}: {d}" for k, j in judgments if j.get("contested") for d in (j.get("doubts") or [])],
+    }
+    return merged
+
+
+def validate_city_answer(d, city_id, authority_ids, city_ids=None):
+    """Schema check of Qwen's city answer. Returns a list of error strings (empty = valid)."""
+    errors = []
+    if not isinstance(d, dict):
+        return ["answer is not a JSON object"]
+    if d.get("city_id") != city_id:
+        _err(errors, "city_id", f"{d.get('city_id')!r} != {city_id!r}")
+    _check_enum(errors, "applies", d.get("applies"), CITY_APPLIES)
+    aid = d.get("authority_id")
+    if aid is not None and aid not in authority_ids:
+        _err(errors, "authority_id", f"{aid!r} is not an authority of the country")
+    new = d.get("new_authority")
+    if new is not None:
+        check_authority(errors, "new_authority", new, set(city_ids or []) or {city_id})
+    if aid is None and new is None and d.get("applies") not in ("unknown", "community_split"):
+        _err(errors, "authority_id", "null without new_authority requires applies = unknown or community_split")
+    if not isinstance(d.get("differs_from_country"), bool):
+        _err(errors, "differs_from_country", "must be true or false")
+    for i, e in enumerate(d.get("edge_cases") or []):
+        _check_enum(errors, f"edge_cases[{i}]", e, EDGE_CASES)
+    claim_ids = set(authority_ids) | ({new.get("id")} if isinstance(new, dict) else set())
+    for i, c in enumerate(d.get("claims") or []):
+        check_claim(errors, f"claims[{i}]", c, claim_ids)
+    check_judgment(errors, "qwen_judgment", d.get("qwen_judgment"))
+    return errors
+
+
+# ---------------------------------------------------------------- runs
+
+def claim_key(c):
+    return (c.get("source_url", "").strip(), normalize_text(c.get("quote") or ""))
+
+
+def carry_claims(old, new_answer):
+    """Claims of earlier runs of the same record that the new answer does not repeat. Runs vary (a primary
+    source found once may be missed the next time), so earlier claims are kept and judged like new ones;
+    the parameters always come from the latest answer."""
+    pool = list((old or {}).get("earlier_claims") or [])
+    if old and not old.get("schema_errors") and old.get("qwen"):
+        pool += old["qwen"].get("claims") or []
+    seen = {claim_key(c) for c in new_answer.get("claims") or []}
+    out = []
+    for c in pool:
+        if claim_key(c) not in seen:
+            seen.add(claim_key(c))
+            out.append(c)
+    return out
+
+
+
+# ---------------------------------------------------------------- claim verification
+
+def verify_claim(claim, page):
+    """Status of one claim against its cached page.
+
+    page: None (not fetched yet) or {"ok": bool, "text": str, "error": str|None}.
+    Returns {"status", "reasons", "secondary_forced", "numbers_missing"} where status is
+      verified    quote found in the page (and every number in `supports` appears in the quote)
+      rejected    page readable but the quote is not in it, or a supported number is not in the quote
+      unreadable  page could not be fetched or yielded too little text (scanned PDF, script-only page):
+                  kept for manual review, never counted as evidence
+      pending     page not fetched yet
+    """
+    reasons = []
+    secondary_forced = claim.get("source_type") == "primary" and is_secondary_domain(claim.get("source_url"))
+    if secondary_forced:
+        reasons.append(f"{registrable_domain(claim.get('source_url'))} is a secondary domain")
+    missing = []
+    qnums = numbers_in(claim.get("quote") or "")
+    for k, v in (claim.get("supports") or {}).items():
+        if k in PARAM_NUMBERS and v is not None and not any(same_number(v, n) for n in qnums):
+            missing.append(k)
+    if page is None:
+        status = "pending"
+    elif not page.get("ok") or len(page.get("text") or "") < MIN_READABLE_CHARS:
+        status = "unreadable"
+        reasons.append(page.get("error") or "too little text extracted")
+    elif not quote_in_text(claim.get("quote") or "", page["text"]) and not (
+            page.get("raw") and quote_in_text(claim.get("quote") or "", page["raw"])):
+        status = "rejected"
+        reasons.append("quote not found in page")
+    elif missing:
+        status = "rejected"
+        reasons.append(f"supported values not in the quote: {missing}")
+    else:
+        status = "verified"
+        if not quote_in_text(claim.get("quote") or "", page["text"]):
+            reasons.append("found in the page source (script or attribute), not in the visible text")
+    return {"status": status, "reasons": reasons, "secondary_forced": secondary_forced, "numbers_missing": missing}
+
+
+def effective_source_type(claim, verification):
+    return "secondary" if verification.get("secondary_forced") else claim.get("source_type")
+
+
+# ---------------------------------------------------------------- parameters and tiers
+
+def param_conflicts(authority_params, claims):
+    """Numeric parameters on which a verified claim disagrees with the authority (or with another claim).
+    claims: [(claim, verification)]. Returns sorted list of parameter names."""
+    seen, conflicts = {}, set()
+    for k in PARAM_NUMBERS:
+        if authority_params.get(k) is not None:
+            seen[k] = [authority_params[k]]
+    for c, v in claims:
+        if v["status"] != "verified":
+            continue
+        for k, val in (c.get("supports") or {}).items():
+            if k not in PARAM_NUMBERS or val is None:
+                continue
+            if any(not same_number(val, x) for x in seen.get(k, [])):
+                conflicts.add(k)
+            seen.setdefault(k, []).append(val)
+    return sorted(conflicts)
+
+
+def authority_tier(authority, claims, timetable_check=None):
+    """Tier of one authority's method, from checkable evidence only.
+
+    claims: [(claim, verification)] for this authority only.
+    timetable_check: None or {"passed": bool, ...} from the official-timetable comparison.
+      T1  a verified primary claim and the official timetable reproduced with the parameters
+      T2  every Fajr/Isha value stated by a verified primary claim and by claims on two domains
+      T3  anything weaker (secondary only, unverified, AlAdhan default)
+      T4  verified claims disagree on a value, or no Fajr/Isha parameters at all
+    Qwen's own "contested" opinion does not change the tier; it raises a needs-human flag instead
+    (see qwen_flags), so a rival calendar's objection is shown to the owner without hiding the evidence.
+    Returns (tier, reasons).
+    """
+    reasons = []
+    params = authority.get("parameters") or {}
+    conflicts = param_conflicts(params, claims)
+    has_params = any(params.get(k) is not None for k in ("fajr_angle", "isha_angle", "isha_interval_min"))
+    if conflicts:
+        reasons.append(f"verified claims disagree on {conflicts}")
+    if not has_params:
+        reasons.append("no Fajr/Isha parameters")
+    if conflicts or not has_params:
+        return "T4", reasons
+    verified = [(c, v) for c, v in claims if v["status"] == "verified"]
+    primary = [(c, v) for c, v in verified if effective_source_type(c, v) == "primary"]
+    if primary and timetable_check and timetable_check.get("passed"):
+        return "T1", ["official timetable reproduced"] + reasons
+    # T2 is about the method itself: every Fajr/Isha value the authority has must be stated by a verified
+    # primary claim and by claims on at least two domains (offsets or Asr school alone do not qualify).
+    core = [k for k in ("fajr_angle", "isha_angle", "isha_interval_min") if params.get(k) is not None]
+    missing_primary, single_domain = [], []
+    for k in core:
+        backing = [(c, v) for c, v in verified if same_number((c.get("supports") or {}).get(k), params[k])]
+        if not any(effective_source_type(c, v) == "primary" for c, v in backing):
+            missing_primary.append(k)
+        if len({registrable_domain(c["source_url"]) for c, _ in backing}) < 2:
+            single_domain.append(k)
+    if not missing_primary and not single_domain:
+        return "T2", [f"{', '.join(core)} each stated by a verified primary claim and on two domains"] + reasons
+    if not verified:
+        reasons.append("no verified claim")
+    elif not primary:
+        reasons.append("no verified primary claim")
+    if missing_primary:
+        reasons.append(f"no verified primary claim states {missing_primary}")
+    if single_domain:
+        reasons.append(f"only one domain states {single_domain}")
+    return "T3", reasons
+
+
+TIER_STRONG = {"T1", "T2"}
+
+
+def qwen_flags(judgment):
+    """Needs-human flags from Qwen's own judgment (its opinion, not evidence)."""
+    if not judgment.get("contested"):
+        return []
+    doubts = judgment.get("contested_doubts") or judgment.get("doubts") or []
+    return ["Qwen: contested (" + "; ".join(doubts)[:400] + ")"]
+
+
+def overall_judgment(qwen_confidence, tier, needs_human_flags=()):
+    """Combine Qwen's confidence and the script tier.
+
+    agree_strong  Qwen high/medium and tier T1/T2
+    agree_weak    Qwen low and tier T3            (uncertain, but nobody claims otherwise)
+    disagree      Qwen high/medium with T3, or Qwen low with T1/T2
+    contested     tier T4
+    certainty: high (T1 + agree_strong), medium (T2 + agree_strong), low otherwise.
+    needs_human: anything but agree_strong, or any flag passed in (e.g. unresolved edge cases).
+    """
+    if tier == "T4":
+        agreement = "contested"
+    elif tier in TIER_STRONG:
+        agreement = "agree_strong" if qwen_confidence in ("high", "medium") else "disagree"
+    else:
+        agreement = "agree_weak" if qwen_confidence == "low" else "disagree"
+    certainty = {"T1": "high", "T2": "medium"}.get(tier, "low") if agreement == "agree_strong" else "low"
+    flags = list(needs_human_flags)
+    return {"agreement": agreement, "certainty": certainty,
+            "needs_human": agreement != "agree_strong" or bool(flags), "flags": flags}
+
+
+# ---------------------------------------------------------------- official timetable (T1)
+
+T1_PRAYERS = ("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha")
+T1_TOLERANCE = 2          # minutes; covers rounding, coordinates of the official place, AlAdhan-style Asr noise
+T1_MIN_ROWS = 5
+_HHMM = re.compile(r"^([01]\d|2[0-3]):[0-5]\d$")
+_DATE = re.compile(r"^20\d\d-(0[1-9]|1[0-2])-(0[1-9]|[12]\d|3[01])$")
+
+
+def validate_timetable_answer(d, city_ids):
+    """Schema check of Qwen's timetable extraction. Returns a list of error strings."""
+    errors = []
+    if not isinstance(d, dict):
+        return ["answer is not a JSON object"]
+    if d.get("city_id") is not None and d["city_id"] not in city_ids:
+        _err(errors, "city_id", f"{d['city_id']!r} is not one of this country's city ids")
+    rows = d.get("rows")
+    if not isinstance(rows, list):
+        return errors + ["rows: must be a list"]
+    if len(rows) > 10:
+        _err(errors, "rows", "more than 10 rows")
+    for i, r in enumerate(rows):
+        if not isinstance(r, dict):
+            _err(errors, f"rows[{i}]", "must be an object")
+            continue
+        if not _DATE.match(str(r.get("date") or "")):
+            _err(errors, f"rows[{i}].date", f"{r.get('date')!r} is not YYYY-MM-DD")
+        for k in T1_PRAYERS:
+            if not _HHMM.match(str(r.get(k) or "")):
+                _err(errors, f"rows[{i}].{k}", f"{r.get(k)!r} is not HH:MM")
+    return errors
+
+
+def _time_pattern(hhmm):
+    """'17:05' -> regex matching 17:05, 17.05 and the 12-hour 5:05 / 05:05; '05:31' also matches 5:31."""
+    h, m = int(hhmm[:2]), hhmm[3:5]
+    hours = {f"{h:02d}", str(h)} | ({f"{h - 12:02d}", str(h - 12)} if h > 12 else set())
+    return r"(?<!\d)(?:" + "|".join(sorted(hours, key=len, reverse=True)) + r")[:.]" + m + r"(?!\d)"
+
+
+def row_in_text(row, page_text, max_gap=80):
+    """True when the row's six times occur in the page in prayer order, each within max_gap characters of
+    the previous one (a printed row of the table). Eastern digits are normalised; 'HH.MM', unpadded hours and
+    12-hour clocks are accepted."""
+    t = normalize_text(page_text)
+    pattern = (".{0,%d}?" % max_gap).join(_time_pattern(row[k]) for k in T1_PRAYERS)
+    return re.search(pattern, t, re.S) is not None
+
+
+def t1_summary(diffs, rows_verified, school_stated, school_best):
+    """Pass/fail of the official-timetable comparison.
+
+    diffs: {prayer: [official - computed minutes, ...]} for the verified rows, computed with the authority's
+    parameters (and its Asr school, or the better-fitting one when none is stated).
+    passed needs T1_MIN_ROWS verified rows, every difference within T1_TOLERANCE, and a stated Asr school that
+    is the one the timetable follows. Systematic differences are reported as suggested offsets: they point
+    at a missing or wrongly signed offset, for the owner to look at.
+    """
+    reasons, worst, suggested = [], {}, {}
+    for k in T1_PRAYERS:
+        v = diffs.get(k) or []
+        if v:
+            worst[k] = max(v, key=abs)
+            med = sorted(v)[len(v) // 2]
+            if abs(med) >= T1_TOLERANCE:
+                suggested[k] = med
+    if rows_verified < T1_MIN_ROWS:
+        reasons.append(f"only {rows_verified} timetable rows verified in the page (need {T1_MIN_ROWS})")
+    off = {k: w for k, w in worst.items() if abs(w) > T1_TOLERANCE}
+    if off:
+        reasons.append(f"differences beyond {T1_TOLERANCE} min: {off}")
+    if school_stated is None:
+        reasons.append(f"Asr school not stated; the timetable fits {school_best}")
+    elif school_stated != school_best:
+        reasons.append(f"stated Asr school {school_stated} but the timetable fits {school_best}")
+    return {"passed": not reasons, "reasons": reasons, "worst_diff": worst, "suggested_offsets": suggested,
+            "rows_verified": rows_verified, "asr_school_fit": school_best}
+
+
+# ---------------------------------------------------------------- city rules
+
+def city_flags(city, authority_params, aladhan_params, edge_cases):
+    """Script-side edge cases for one city, independent of what Qwen reported.
+
+    city: {"lat", "tz", ...}; authority_params: parameters of the authority that applies (or None);
+    aladhan_params: {"Fajr": .., "Isha": ..} AlAdhan's default for the city; edge_cases: Qwen's list.
+    Returns (flags_needing_human, notes).
+    """
+    flags, notes = [], []
+    lat = abs(city["lat"])
+    p = authority_params or {}
+    if lat >= HIGH_LATITUDE and not p.get("high_latitude_rule"):
+        flags.append(f"|lat| {lat:.1f} >= {HIGH_LATITUDE} and the authority states no high-latitude rule")
+    if lat >= POLAR:
+        flags.append("polar latitude")
+    if authority_params is None:
+        flags.append("no authority applies")
+    elif aladhan_params:
+        diff = [k for k, ak in (("fajr_angle", "Fajr"), ("isha_angle", "Isha"))
+                if p.get(k) is not None and isinstance(aladhan_params.get(ak), (int, float))
+                and not same_number(p[k], aladhan_params[ak])]
+        if p.get("isha_interval_min") is not None and isinstance(aladhan_params.get("Isha"), (int, float)):
+            diff.append("isha (interval vs angle)")
+        if diff:
+            notes.append(f"AlAdhan default differs on {diff}")
+    for e in edge_cases or []:
+        if e in ("sectarian_split", "disputed_territory", "city_timetable", "regional_authority", "polar", "other"):
+            flags.append(f"Qwen edge case: {e}")
+    return flags, notes

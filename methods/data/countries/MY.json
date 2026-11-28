@@ -1,0 +1,557 @@
+{
+ "iso2": "MY",
+ "country": "Malaysia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 122,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "MY",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Jabatan Kemajuan Islam Malaysia (JAKIM) - Department of Islamic Development Malaysia",
+      "name_original": "Jabatan Kemajuan Islam Malaysia (JAKIM)",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.e-solat.gov.my/index.php?siteId=24&pageId=24"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.islam.gov.my/en/prayer-mosque/malaysia-prayer-time",
+      "source_type": "primary",
+      "publisher": "JAKIM (Jabatan Kemajuan Islam Malaysia)",
+      "quote": "The e-Solat portal and mySolat are the main gateways for information related to prayer, which is equipped with various functions such as prayer calendar, nearest mosque, articles, important dates in Islam, prayer collection, infographics and calculators to change the date of miladi to hijri.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-09"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.e-solat.gov.my/",
+      "source_type": "primary",
+      "publisher": "Portal e-Solat (JAKIM)",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+      "supports": {},
+      "retrieved_at": "2026-07-09"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "data_error",
+      "country": "MY",
+      "source_url": "https://www.e-solat.gov.my/",
+      "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+      "quote_language": "ms",
+      "why": "JAKIM publishes one national set of prayer times for all 11 cities (incl. Sabah/Sarawak), so AlAdhan's split of 3 cities to the Singapore method contradicts the single national authority."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Primary sources (JAKIM's official portal islam.gov.my and its e-Solat timetable site e-solat.gov.my) show JAKIM publishes national prayer timetables for all of Malaysia (Peninsular Malaysia, Sabah, Sarawak) with per-district zones covering every listed city.",
+     "doubts": [
+      "State religious authorities in Sabah and Sarawak (e.g., JAIM, JMS) may issue local calendars, but no evidence was found of them differing from JAKIM's e-Solat timetable.",
+      "The e-solat.gov.my page links the timetable at /index.php?siteId=24&pageId=24 but the timetable itself was not fetched to verify city-by-city content."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 1037,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 18,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Fajr angle set to 18° by Jawatankuasa Muzakarah MKI (116th meeting, 20-21 Nov 2019), effective 29 Nov 2019, delaying Subuh about 8 minutes nationwide. Official e-Solat timetables already include 'tempoh ihtiyati' (precaution minutes) but per-prayer offset values are not published on accessible pages. Imsak is shown ~10 minutes before Subuh. Isha 18° comes only from secondary sources (AlAdhan JAKIM method, Malaysian apps/blogs); no primary JAKIM methodology document was retrievable. AlAdhan's JAKIM Fajr=20 contradicts the 2019 decision and appears stale."
+     },
+     "official_timetable_url": "https://www.e-solat.gov.my/index.php?siteId=24&pageId=24",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+       "source_type": "secondary",
+       "publisher": "takbir.my (Malaysian prayer-times site)",
+       "quote": "Pada 2019, Muzakarah Majlis Kebangsaan Bagi Hal Ehwal Islam memutuskan permulaan waktu Subuh di Malaysia menggunakan altitud matahari 18 darjah di bawah ufuk.",
+       "quote_language": "ms",
+       "quote_gloss_en": "In 2019, the Muzakarah of the National Council for Islamic Religious Affairs decided that the start of Fajr time in Malaysia uses a solar altitude of 18 degrees below the horizon.",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.malaysiakini.com/news/501814",
+       "source_type": "secondary",
+       "publisher": "Malaysiakini",
+       "quote": "Menurut kenyataan itu, mesyuarat MKI yang bersidang pada 20 dan 21 Nov lalu bersetuju untuk menggunakan parameter altitud matahari pada 18 darjah di bawah ufuk, seperti yang diguna pakai Selangor.",
+       "quote_language": "ms",
+       "quote_gloss_en": "According to the statement, the MKI meeting sitting on 20 and 21 November last agreed to use the parameter of solar altitude at 18 degrees below the horizon, as used by Selangor.",
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+       "source_type": "secondary",
+       "publisher": "takbir.my (Malaysian prayer-times site)",
+       "quote": "Asar: apabila panjang bayang sesuatu objek menyamai panjang objek itu, dicampur bayang ketika Zohor.",
+       "quote_language": "ms",
+       "quote_gloss_en": "Asr: when the length of an object's shadow equals the length of the object, plus the noon (Zohor) shadow. (standard, not hanafi)",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+       "source_type": "secondary",
+       "publisher": "takbir.my (Malaysian prayer-times site)",
+       "quote": "Maghrib: matahari terbenam sepenuhnya di ufuk barat.",
+       "quote_language": "ms",
+       "quote_gloss_en": "Maghrib: when the sun has fully set at the western horizon. (no angle or minutes after sunset)",
+       "supports": {},
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://api.aladhan.com/v1/methods",
+       "source_type": "secondary",
+       "publisher": "AlAdhan (Batoul Apps) API",
+       "quote": "\"JAKIM\":{\"id\":17,\"name\":\"Jabatan Kemajuan Islam Malaysia (JAKIM)\",\"params\":{\"Fajr\":20,\"Isha\":18}",
+       "quote_language": "en",
+       "quote_gloss_en": "AlAdhan's JAKIM method entry: Fajr 20°, Isha 18°. (Note: the Fajr value here conflicts with the 2019 national decision of 18° reported by Malaysian press.)",
+       "supports": {
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.e-solat.gov.my/index.php?siteId=24&pageId=47",
+       "source_type": "primary",
+       "publisher": "Jabatan Kemajuan Islam Malaysia (JAKIM), Portal e-Solat",
+       "quote": "Maklumat utama perlu tahu supaya proses hitungan dapat dijalankan ialah koordinat kawasan kiraan waktu solat (latitud & longitud), nilai deklinasi matahari serta nilai jarak zenith matahari. Walaupun hitungan dijalankan namun asas utama rujukan untuk penentuan waktu solat ialah menerusi kaedah atau tafsiran fiqh.",
+       "quote_language": "ms",
+       "quote_gloss_en": "Key inputs for the calculation are the coordinates (latitude and longitude), the solar declination and the solar zenith distance. Although calculations are performed, the main reference for determining prayer times is through fiqh method or interpretation. (JAKIM's own FAQ; no angles are stated on this page.)",
+       "supports": {},
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+       "source_type": "secondary",
+       "publisher": "takbir.my (Malaysian prayer-times site)",
+       "quote": "Waktu yang tersiar dalam takwim rasmi sudah dimasukkan tempoh ihtiyati, iaitu sedikit selang waktu sebagai langkah berjaga-jaga.",
+       "quote_language": "ms",
+       "quote_gloss_en": "Times published in the official calendar already include the 'ihtiyati' (precaution) time, i.e. a small time interval as a precaution. (No per-prayer minute values are given.)",
+       "supports": {},
+       "retrieved_at": "2026-07-09"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://waktusolatmalaysia.org/en/",
+       "source_type": "secondary",
+       "publisher": "waktusolatmalaysia.org",
+       "quote": "All schedules use official JAKIM e-Solat data for 59 prayer zones across Malaysia.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-07-09"
+      }
+     ],
+     "findings": [
+      {
+       "category": "data_error",
+       "country": "MY",
+       "source_url": "https://api.aladhan.com/v1/methods",
+       "quote": "\"JAKIM\":{\"id\":17,\"name\":\"Jabatan Kemajuan Islam Malaysia (JAKIM)\",\"params\":{\"Fajr\":20,\"Isha\":18}",
+       "quote_language": "en",
+       "why": "AlAdhan's JAKIM method lists Fajr 20°, contradicting the 2019 MKI Muzakarah decision (18°) reported by Malaysian press; software using AlAdhan's default JAKIM method would produce wrong Fajr times for Malaysia."
+      },
+      {
+       "category": "official_timetable",
+       "country": "MY",
+       "source_url": "https://www.muftiselangor.gov.my/wp-content/uploads/2024/11/zon1-tahun2025.pdf",
+       "quote": "JADUAL WAKTU SOLAT NEGERI SELANGOR TAHUN 2025 · ZON 1: DAERAH HULU SELANGOR, GOMBAK, PETALING, HULU LANGAT DAN SEPANG",
+       "quote_language": "ms",
+       "why": "Official Selangor Mufti state prayer-timetable PDF (2025), a useful official cross-check source for per-zone JAKIM-style times in Malaysia."
+      },
+      {
+       "category": "other",
+       "country": "MY",
+       "source_url": "https://www.islamicfinder.org/world/malaysia/12625525/denai-alam-prayer-times/?language=ms",
+       "quote": "Subuh 18.0 Darjah, Isyak 18.0 Darjah, Hanbali, Maliki, Shafi.",
+       "quote_language": "ms",
+       "why": "IslamicFinder assigns 18°/18° angles to Selangor, corroborating Fajr 18° and Isha 18° as the angles used for Malaysian official-style times."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Fajr 18° is strongly supported by the 2019 MKI Muzakarah decision as reported by multiple Malaysian outlets and the Mufti WP, but no primary JAKIM methodology page or PDF stating the angles was retrievable; Isha 18° rests only on secondary sources (AlAdhan, IslamicFinder, local apps).",
+      "doubts": [
+       "Isha angle (18°) has no primary JAKIM confirmation; historical hints (17.5°, Egyptian method) remain possible for older timetables.",
+       "AlAdhan's JAKIM method (Fajr 20°) conflicts with the 2019 decision; unclear whether AlAdhan data was ever updated.",
+       "Per-prayer ihtiyat (precaution) minute values in official timetables could not be extracted; only their existence is documented.",
+       "The exact JAKIM methodology document (PDF/regulation) stating all angles was not found within budget."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "MY",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Jabatan Kemajuan Islam Malaysia (JAKIM) - Department of Islamic Development Malaysia",
+    "name_original": "Jabatan Kemajuan Islam Malaysia (JAKIM)",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.e-solat.gov.my/index.php?siteId=24&pageId=24",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Fajr angle set to 18° by Jawatankuasa Muzakarah MKI (116th meeting, 20-21 Nov 2019), effective 29 Nov 2019, delaying Subuh about 8 minutes nationwide. Official e-Solat timetables already include 'tempoh ihtiyati' (precaution minutes) but per-prayer offset values are not published on accessible pages. Imsak is shown ~10 minutes before Subuh. Isha 18° comes only from secondary sources (AlAdhan JAKIM method, Malaysian apps/blogs); no primary JAKIM methodology document was retrievable. AlAdhan's JAKIM Fajr=20 contradicts the 2019 decision and appears stale."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.islam.gov.my/en/prayer-mosque/malaysia-prayer-time",
+    "source_type": "primary",
+    "publisher": "JAKIM (Jabatan Kemajuan Islam Malaysia)",
+    "quote": "The e-Solat portal and mySolat are the main gateways for information related to prayer, which is equipped with various functions such as prayer calendar, nearest mosque, articles, important dates in Islam, prayer collection, infographics and calculators to change the date of miladi to hijri.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.e-solat.gov.my/",
+    "source_type": "primary",
+    "publisher": "Portal e-Solat (JAKIM)",
+    "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+    "quote_language": "ms",
+    "quote_gloss_en": "Prayer times only for Peninsular Malaysia, Sabah and Sarawak",
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+    "source_type": "secondary",
+    "publisher": "takbir.my (Malaysian prayer-times site)",
+    "quote": "Pada 2019, Muzakarah Majlis Kebangsaan Bagi Hal Ehwal Islam memutuskan permulaan waktu Subuh di Malaysia menggunakan altitud matahari 18 darjah di bawah ufuk.",
+    "quote_language": "ms",
+    "quote_gloss_en": "In 2019, the Muzakarah of the National Council for Islamic Religious Affairs decided that the start of Fajr time in Malaysia uses a solar altitude of 18 degrees below the horizon.",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.malaysiakini.com/news/501814",
+    "source_type": "secondary",
+    "publisher": "Malaysiakini",
+    "quote": "Menurut kenyataan itu, mesyuarat MKI yang bersidang pada 20 dan 21 Nov lalu bersetuju untuk menggunakan parameter altitud matahari pada 18 darjah di bawah ufuk, seperti yang diguna pakai Selangor.",
+    "quote_language": "ms",
+    "quote_gloss_en": "According to the statement, the MKI meeting sitting on 20 and 21 November last agreed to use the parameter of solar altitude at 18 degrees below the horizon, as used by Selangor.",
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+    "source_type": "secondary",
+    "publisher": "takbir.my (Malaysian prayer-times site)",
+    "quote": "Asar: apabila panjang bayang sesuatu objek menyamai panjang objek itu, dicampur bayang ketika Zohor.",
+    "quote_language": "ms",
+    "quote_gloss_en": "Asr: when the length of an object's shadow equals the length of the object, plus the noon (Zohor) shadow. (standard, not hanafi)",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+    "source_type": "secondary",
+    "publisher": "takbir.my (Malaysian prayer-times site)",
+    "quote": "Maghrib: matahari terbenam sepenuhnya di ufuk barat.",
+    "quote_language": "ms",
+    "quote_gloss_en": "Maghrib: when the sun has fully set at the western horizon. (no angle or minutes after sunset)",
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://api.aladhan.com/v1/methods",
+    "source_type": "secondary",
+    "publisher": "AlAdhan (Batoul Apps) API",
+    "quote": "\"JAKIM\":{\"id\":17,\"name\":\"Jabatan Kemajuan Islam Malaysia (JAKIM)\",\"params\":{\"Fajr\":20,\"Isha\":18}",
+    "quote_language": "en",
+    "quote_gloss_en": "AlAdhan's JAKIM method entry: Fajr 20°, Isha 18°. (Note: the Fajr value here conflicts with the 2019 national decision of 18° reported by Malaysian press.)",
+    "supports": {
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.e-solat.gov.my/index.php?siteId=24&pageId=47",
+    "source_type": "primary",
+    "publisher": "Jabatan Kemajuan Islam Malaysia (JAKIM), Portal e-Solat",
+    "quote": "Maklumat utama perlu tahu supaya proses hitungan dapat dijalankan ialah koordinat kawasan kiraan waktu solat (latitud & longitud), nilai deklinasi matahari serta nilai jarak zenith matahari. Walaupun hitungan dijalankan namun asas utama rujukan untuk penentuan waktu solat ialah menerusi kaedah atau tafsiran fiqh.",
+    "quote_language": "ms",
+    "quote_gloss_en": "Key inputs for the calculation are the coordinates (latitude and longitude), the solar declination and the solar zenith distance. Although calculations are performed, the main reference for determining prayer times is through fiqh method or interpretation. (JAKIM's own FAQ; no angles are stated on this page.)",
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+    "source_type": "secondary",
+    "publisher": "takbir.my (Malaysian prayer-times site)",
+    "quote": "Waktu yang tersiar dalam takwim rasmi sudah dimasukkan tempoh ihtiyati, iaitu sedikit selang waktu sebagai langkah berjaga-jaga.",
+    "quote_language": "ms",
+    "quote_gloss_en": "Times published in the official calendar already include the 'ihtiyati' (precaution) time, i.e. a small time interval as a precaution. (No per-prayer minute values are given.)",
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://waktusolatmalaysia.org/en/",
+    "source_type": "secondary",
+    "publisher": "waktusolatmalaysia.org",
+    "quote": "All schedules use official JAKIM e-Solat data for 59 prayer zones across Malaysia.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-09"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "MY",
+    "source_url": "https://www.e-solat.gov.my/",
+    "quote": "* Waktu Solat hanya bagi Semenanjung Malaysia, Sabah dan Sarawak",
+    "quote_language": "ms",
+    "why": "JAKIM publishes one national set of prayer times for all 11 cities (incl. Sabah/Sarawak), so AlAdhan's split of 3 cities to the Singapore method contradicts the single national authority."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: Primary sources (JAKIM's official portal islam.gov.my and its e-Solat timetable site e-solat.gov.my) show JAKIM publishes national prayer timetables for all of Malaysia (Peninsular Malaysia, Sabah, Sarawak) with per-district zones covering every listed city. | a1: Fajr 18° is strongly supported by the 2019 MKI Muzakarah decision as reported by multiple Malaysian outlets and the Mufti WP, but no primary JAKIM methodology page or PDF stating the angles was retrievable; Isha 18° rests only on secondary sources (AlAdhan, IslamicFinder, local apps).",
+   "doubts": [
+    "State religious authorities in Sabah and Sarawak (e.g., JAIM, JMS) may issue local calendars, but no evidence was found of them differing from JAKIM's e-Solat timetable.",
+    "The e-solat.gov.my page links the timetable at /index.php?siteId=24&pageId=24 but the timetable itself was not fetched to verify city-by-city content.",
+    "Isha angle (18°) has no primary JAKIM confirmation; historical hints (17.5°, Egyptian method) remain possible for older timetables.",
+    "AlAdhan's JAKIM method (Fajr 20°) conflicts with the 2019 decision; unclear whether AlAdhan data was ever updated.",
+    "Per-prayer ihtiyat (precaution) minute values in official timetables could not be extracted; only their existence is documented.",
+    "The exact JAKIM methodology document (PDF/regulation) stating all angles was not found within budget."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: Isha angle (18°) has no primary JAKIM confirmation; historical hints (17.5°, Egyptian method) remain possible for older timetables.",
+    "a1: AlAdhan's JAKIM method (Fajr 20°) conflicts with the 2019 decision; unclear whether AlAdhan data was ever updated.",
+    "a1: Per-prayer ihtiyat (precaution) minute values in official timetables could not be extracted; only their existence is documented.",
+    "a1: The exact JAKIM methodology document (PDF/regulation) stating all angles was not found within budget."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 10
+  },
+  "claims": [
+   {
+    "source_url": "https://www.islam.gov.my/en/prayer-mosque/malaysia-prayer-time",
+    "domain": "islam.gov.my",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.e-solat.gov.my/",
+    "domain": "e-solat.gov.my",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+    "domain": "takbir.my",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.malaysiakini.com/news/501814",
+    "domain": "malaysiakini.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+    "domain": "takbir.my",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+    "domain": "takbir.my",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://api.aladhan.com/v1/methods",
+    "domain": "aladhan.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.e-solat.gov.my/index.php?siteId=24&pageId=47",
+    "domain": "e-solat.gov.my",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://takbir.my/panduan/cara-jakim-kira/",
+    "domain": "takbir.my",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://waktusolatmalaysia.org/en/",
+    "domain": "waktusolatmalaysia.org",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Isha angle (18°) has no primary JAKIM confirmation; historical hints (17.5°, Egyptian method) remain possible for older timetables.; a1: AlAdhan's JAKIM method (Fajr 20°) conflicts with the 2019 decision; unclear whether AlAdhan data was ever updated.; a1: Per-prayer ihtiyat (precaution) minute values in official timetables could not be extracted; only their existence is documented.; a1: The e)"
+  ]
+ }
+}

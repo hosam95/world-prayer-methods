@@ -1,0 +1,43 @@
+{
+ "iso2": "UG",
+ "reviewed_by": "claude-subagent",
+ "batch": "s22",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Uganda Muslim Supreme Council is the real national body (seat Old Kampala); scope national is right. Kibuli faction noted."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 2,
+   "note": "Claim 1 (kfm.co.ug, UMSC designates Salatul-Istisqa at 1:40pm nationwide) shows national direction of one prayer, not daily timing. Claim 2 (ecoi.net, UMSC says Muslims are ~35%) is a population statistic used as authority_scope; it says nothing about prayer times or the council's role."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no Fajr/Isha parameters."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Kampala: national a1, medium confidence; equatorial, no issues. City claims from umsc.or.ug only show address and welcome banner."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "https://www.ecoi.net/en/document/2111977.html",
+   "description": "Demographic statement used as authority_scope for UMSC."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://www.kfm.co.ug/muslims-to-hold-special-prayers-for-prolonged-dry-spell/",
+   "description": "Istisqa prayer announcement used as 'usage'; not daily prayer-time practice."
+  }
+ ],
+ "owner_points": [
+  "Uganda: UMSC has no published method; decide fallback."
+ ]
+}

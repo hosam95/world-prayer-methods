@@ -1,0 +1,100 @@
+{
+  "iso2": "BE",
+  "authorities": [
+    {
+      "id": "a1",
+      "name": "Executive of the Muslims of Belgium (EMB)",
+      "name_original": "Exécutif des Musulmans de Belgique / Executief van de Moslims van België",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+    },
+    {
+      "id": "a2",
+      "name": "Belgian Diyanet Foundation - Diyanet timetable",
+      "name_original": "Belçika Diyanet Vakfı",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Turkish, Hanafi)",
+      "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times"
+    }
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app website)",
+      "quote": "The Executive of Muslims of Belgium (EMB, or Executief van de Moslims van Belgie in Dutch) is the official representative body for Muslims in Belgium, recognized by the federal government.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.fiveprayer.app/prayer-times/brussels",
+      "source_type": "secondary",
+      "publisher": "FivePrayer (app website)",
+      "quote": "The EMB publishes a national prayer timetable each year and works with mosques across the country to standardize the MWL calculation.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.bladi.net/couvre-feu-ramadan-belgique,81233.html",
+      "source_type": "secondary",
+      "publisher": "Bladi.net",
+      "quote": "Exécutif des Musulmans de Belgique (EMB), via un communiqué, exhorte tous les responsables de mosquées et citoyens de confession musulmane à prendre les mesures ci-après dès ce dimanche.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The EMB, by communiqué, urges all mosque leaders and Muslim citizens to take the following measures (2021 curfew guidance on combining Maghrib and Isha).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.diyanet.be/",
+      "source_type": "primary",
+      "publisher": "Belçika Diyanet Vakfı",
+      "quote": "2026 Ramazan İmsakiyeleri",
+      "quote_language": "tr",
+      "quote_gloss_en": "2026 Ramadan timetables (Belgian Diyanet Foundation homepage).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı",
+      "quote": "Prayer times for Bruksel are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The EMB is the state-recognised Muslim representative body, but its own site (embnet.be) blocks plain HTTP (Cloudflare 403) and its timetable role is only claimed by an app site; Turkish mosques follow the Diyanet timetable.",
+    "doubts": [
+      "EMB's own timetable or methodology could not be retrieved (embnet.be returns 403).",
+      "Moroccan mosque practice (largest community) not established."
+    ],
+    "contested": true
+  }
+}

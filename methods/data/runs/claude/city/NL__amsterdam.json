@@ -1,0 +1,51 @@
+{
+ "city_id": "NL/amsterdam",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude",
+  "diaspora"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/13976/amsterdam-prayer-times",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı",
+   "quote": "Prayer times for Amsterdam are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, on the common Europe calendar)",
+   "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+   "supports": {
+    "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+   },
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No Amsterdam authority; Diyanet (a1) publishes an Amsterdam timetable for the Turkish community, while Moroccan-community mosques on Mawaqit (Al Fajr, Badr, Assalam) share a different timetable, so the city is split by community.",
+  "doubts": [
+   "Observation 23 Nov 2026: Diyanet Amsterdam Fajr 06:13, sunrise 08:08, Dhuhr 12:32, Maghrib 16:46, Isha 18:27; Mawaqit Moskee Al Fajr, Moskee Badr and Moskee Salaam (Amsterdam) all Fajr 06:25, sunrise 08:14, Dhuhr 12:28, Maghrib 16:41, Isha 18:24. My calculation (astronomical sunrise ~08:15, sunset ~16:39) puts the Mawaqit set near Fajr ~16 deg and Isha ~15.5 deg, not MWL 18/17; their summer high-latitude rule is unknown.",
+   "Hürriyet's report of the Diyanet one-third-of-night rule concerns the common Europe calendar presented to DITIB (Germany); that the Dutch ISN/Diyanet timetable uses it is inferred, not stated for the Netherlands.",
+   "No Dutch national body (CMO) or Moroccan-Dutch federation (UMMON etc.) publishing a method was found; app sites claim MWL 18/17 with a one-seventh-night summer rule, unsourced.",
+   "Mawaqit times were read from the embedded JSON of plain-HTTP pages (not visible page text), so they are observations, not quotable claims."
+  ],
+  "contested": true
+ }
+}

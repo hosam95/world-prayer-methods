@@ -1,0 +1,250 @@
+{
+ "city_id": "DE/munich",
+ "city": "Munich",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "DE/munich",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Islamic Centre Munich (Islamisches Zentrum München)",
+   "name_original": "Islamisches Zentrum München / المركز الإسلامي في ميونخ",
+   "type": "official_timetable_publisher",
+   "scope": "city_list",
+   "regions": [],
+   "cities": [
+    "DE/munich"
+   ],
+   "community": "Sunni (Arab-led mosque, founding member of the Zentralrat der Muslime)",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Publishes monthly PDF timetables 'for the city of Munich and surroundings'; no method stated. Agent's own estimate from one row (26 Nov 2026), NOT stated by the source: Fajr ~18 deg, Isha ~16 deg, sunrise about 6 min early and Maghrib about 6 min after astronomical sunset, Dhuhr ~5 min after noon, Asr shadow factor ~1 (Shafi'i)."
+   },
+   "official_timetable_url": "https://www.islamisches-zentrum-muenchen.de/links-downloads/"
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://www.islamisches-zentrum-muenchen.de/wp-content/uploads/2026/01/11-November-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Islamisches Zentrum München",
+    "quote": "Gebetszeiten für die Stadt München für den Monat November 2026",
+    "quote_language": "de",
+    "quote_gloss_en": "Prayer times for the city of Munich for the month of November 2026",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://www.islamisches-zentrum-muenchen.de/wp-content/uploads/2026/01/11-November-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Islamisches Zentrum München",
+    "quote": "Do 26 15 05:45 07:30 12:06 14:10 16:32 18:04",
+    "quote_language": "de",
+    "quote_gloss_en": "Thursday 26 (15 Jumada II): Fajr 05:45, sunrise 07:30, Dhuhr 12:06, Asr 14:10, Maghrib 16:32, Isha 18:04",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Munich has a city timetable from the Islamisches Zentrum München (also mirrored on its Mawaqit page), alongside the Turkish community bodies (DITIB a1, IGMG a2, VIKZ a3) that publish their own calendars; no single city authority.",
+   "doubts": [
+    "IZM does not state its calculation method; the angles in notes are the agent's estimate from one day and need checking against more rows.",
+    "Did not check whether DITIB/IGMG/VIKZ Munich mosques use different times from IZM."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11022/gebetszeit-fur-munchen",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+   "quote": "Heutige Gebetszeiten für Munchen",
+   "quote_language": "de",
+   "quote_gloss_en": "Today's prayer times for Munchen (Diyanet publishes a separate timetable for this city).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+   "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+   "quote_language": "tr",
+   "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+   "source_type": "secondary",
+   "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+   "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+   "supports": {
+    "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.igmg.org/gebetskalender/",
+   "source_type": "primary",
+   "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+   "quote": "Gebetszeiten und Gebetskalender",
+   "quote_language": "de",
+   "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+   "source_type": "primary",
+   "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+   "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+   "quote_language": "de",
+   "quote_gloss_en": "You can display the daily prayer times by city.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:30Z",
+  "authority_id": "c1",
+  "authority_name": "Islamic Centre Munich (Islamisches Zentrum München)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Publishes monthly PDF timetables 'for the city of Munich and surroundings'; no method stated. Agent's own estimate from one row (26 Nov 2026), NOT stated by the source: Fajr ~18 deg, Isha ~16 deg, sunrise about 6 min early and Maghrib about 6 min after astronomical sunset, Dhuhr ~5 min after noon, Asr shadow factor ~1 (Shafi'i)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.islamisches-zentrum-muenchen.de/wp-content/uploads/2026/01/11-November-2026.pdf",
+    "domain": "islamisches-zentrum-muenchen.de",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islamisches-zentrum-muenchen.de/wp-content/uploads/2026/01/11-November-2026.pdf",
+    "domain": "islamisches-zentrum-muenchen.de",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11022/gebetszeit-fur-munchen",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.igmg.org/gebetskalender/",
+    "domain": "igmg.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "domain": "vikz.de",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (IZM does not state its calculation method; the angles in notes are the agent's estimate from one day and need checking against more rows.; Did not check whether DITIB/IGMG/VIKZ Munich mosques use different times from IZM.)",
+   "Qwen: contested (authorities: Zentralrat der Muslime and Arab/Bosnian/Moroccan communities not researched.; authorities: Which body most German Muslims follow is not established.)"
+  ]
+ }
+}

@@ -1,0 +1,66 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Angles only from AlAdhan's 'Tunisia' method (secondary); INM publishes daily times without stating its method. Sample INM page 2026-10-27 (Tunis): Maghrib 17:30, Isha 18:55."
+  },
+  "official_timetable_url": "https://www.meteo.tn/fr/heures-prieres",
+  "claims": [
+    {
+      "about": "timetable",
+      "source_url": "https://www.meteo.tn/fr/heures-prieres",
+      "source_type": "primary",
+      "publisher": "Institut National de la Météorologie (INM), Tunisia",
+      "quote": "Les heures de prières | Institut National de la Météorologie",
+      "quote_language": "fr",
+      "quote_gloss_en": "Prayer times | National Institute of Meteorology",
+      "supports": {},
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a1"
+    },
+    {
+      "about": "usage",
+      "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
+      "source_type": "secondary",
+      "publisher": "Kapitalis",
+      "quote": "حسب الحساب الفلكي الذي أعلن عنه المعهد الوطني للرصد الجوي على موقعه الرسمي، مواعيد الافطار و السحور في تونس حسب الولايات خلال شهر رمضان لسنة 2022 م – 1443 هـ ستكون كالآتي",
+      "quote_language": "ar",
+      "quote_gloss_en": "According to the astronomical calculation announced by the National Institute of Meteorology on its official site, iftar and suhoor times in Tunisia by governorate for Ramadan 2022 / 1443 AH will be as follows",
+      "supports": {},
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a1"
+    },
+    {
+      "about": "parameters",
+      "source_url": "https://api.aladhan.com/v1/methods",
+      "source_type": "secondary",
+      "publisher": "AlAdhan API",
+      "quote": "\"name\":\"Tunisia\",\"params\":{\"Fajr\":18,\"Isha\":18}",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+      },
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a1"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "INM publishes the official daily times but no methodology was found; Fajr 18 / Isha 18 comes only from AlAdhan's method list.",
+    "doubts": [
+      "No primary statement of Fajr/Isha angles, Asr school, offsets or rounding.",
+      "Ministry site affaires-religieuses.tn returned HTTP 503."
+    ],
+    "contested": false
+  }
+}

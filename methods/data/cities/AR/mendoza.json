@@ -1,0 +1,107 @@
+{
+ "city_id": "AR/mendoza",
+ "city": "Mendoza",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "AR.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AR/mendoza",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "http://www.islam.com.ar/mezquita/",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de la República Argentina",
+    "quote": "Descargá los horarios del Salat en Buenos Aires.",
+    "quote_language": "es",
+    "quote_gloss_en": "Download the Salat times in Buenos Aires.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "http://islam.com.ar/wp-content/uploads/2020/11/noviembre-2020.pdf",
+    "source_type": "primary",
+    "publisher": "Centro Islámico de la República Argentina",
+    "quote": "Centro Islámico de la República Argentina",
+    "quote_language": "es",
+    "quote_gloss_en": "Islamic Center of the Argentine Republic (header of its November 2020 Buenos Aires timetable)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No local authority found; the only Argentine body publishing times is CIRA (Buenos Aires).",
+   "doubts": [
+    "CIRA's published timetable is for Buenos Aires only; no timetable, adjustment table or regional authority found for this city."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Center of the Argentine Republic (CIRA)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Researcher's rough check (own solar calculation against the published table, NOT evidence): Buenos Aires Nov 2020 PDF gives sun about -17.6..-17.7° at Fajr, -18.0..-18.1° at Isha, Maghrib about 3-5 min after sunset, sunrise shown 1-2 min early, Asr shadow factor about 1.0 (standard)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "http://www.islam.com.ar/mezquita/",
+    "domain": "islam.com.ar",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://islam.com.ar/wp-content/uploads/2020/11/noviembre-2020.pdf",
+    "domain": "islam.com.ar",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Only Buenos Aires timetables found, the latest from 2020.; authorities: The King Fahd Islamic Cultural Center (Buenos Aires) site did not resolve; it was not researched further.; authorities: No high-latitude rule found for the southern cities (Río Gallegos, Ushuaia, Rio Grande).; a1: All parameters unknown from text sources.; a1: No high-latitude rule for Patagonia.; a1: Timetable PD)"
+  ]
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "city_id": "FR/bordeaux",
+ "applies": "community_split",
+ "authority_id": null,
+ "new_authority": {
+  "id": "c1",
+  "name": "Gironde Muslim Federation",
+  "name_original": "Fédération Musulmane de Gironde (FMG)",
+  "type": "community_org",
+  "scope": "city_list",
+  "regions": [],
+  "cities": [
+   "FR/bordeaux"
+  ],
+  "community": "Sunni",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Manages the Mosquée de Bordeaux (6 rue Gerbier) and three other Gironde mosques; publishes the mosque's times on Mawaqit (ID 28246). Its own website embeds a Muslim Pro widget for Bordeaux. No angles or method stated in any source found."
+  },
+  "official_timetable_url": "https://mawaqit.net/fr/la-grande-mosquee-de-bordeaux-bordeaux-33800-france"
+ },
+ "differs_from_country": true,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://fmg33.fr",
+   "source_type": "primary",
+   "publisher": "Fédération Musulmane de Gironde",
+   "quote": "La Fédération Musulmane de Gironde est gestionnaire de 3 mosquées :",
+   "quote_language": "fr",
+   "quote_gloss_en": "The Gironde Muslim Federation manages 3 mosques: (list follows: Bordeaux 6 rue Gerbier, Cenon, Bègles, and also Ambarès).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://mawaqit.net/fr/la-grande-mosquee-de-bordeaux-bordeaux-33800-france",
+   "source_type": "primary",
+   "publisher": "Mawaqit page of the Mosquée de Bordeaux (managed by FMG)",
+   "quote": "Fédération Musulmane de Gironde",
+   "quote_language": "fr",
+   "quote_gloss_en": "Gironde Muslim Federation (named as the association on the Mosquée de Bordeaux Mawaqit timetable page).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Bordeaux's main mosque is run by the Fédération Musulmane de Gironde, which publishes its own Mawaqit timetable; its parameters are not stated, so it is unclear whether it follows the GMP (a1, 18°) or Musulmans de France (a2, 12°) convention.",
+  "doubts": [
+   "No angle or method stated by FMG; the Mawaqit calendar (script data only) shows Fajr about 75-90 minutes before sunrise, suggesting an angle-based method, but the degree is not quotable.",
+   "FMG's own website shows times via an embedded Muslim Pro widget (cityid 3031582), whose method is that app's default, not a stated FMG choice.",
+   "A search summary mentioned an FMG notice of combined Maghrib and Isha in its mosques from 15 May to 31 July (beta.mawaqit.net); not verified in page text.",
+   "Other Bordeaux mosques (Bordeaux Nord, Bastide, Annour Al Mohammadi) have their own Mawaqit pages and may use different settings."
+  ],
+  "contested": true
+ }
+}

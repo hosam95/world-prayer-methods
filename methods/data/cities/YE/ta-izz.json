@@ -1,0 +1,220 @@
+{
+ "city_id": "YE/ta-izz",
+ "city": "Ta'izz",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "YE/ta-izz",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "disputed_territory"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+    "quote": "اختر المحافظة / المدينة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Select governorate / city (selector of the awqaf.ye timetable; entries include Sanaa, Aden, Taiz, Ibb - city, Hodeidah - city, Dhamar)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+    "quote": "صنعاء، التحرير، شارع القيادة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Sanaa, Al-Tahrir, Al-Qiyadah Street (address of the awqaf.ye body)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+    "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م",
+    "quote_language": "ar",
+    "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 (the Aden ministry's selector offers only Aden, Mukalla, Seiyun, Marib, Al-Ghaydah, Al-Hawtah)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+    "quote": "وزارة الأوقاف تعمم على الخطباء تخصيص خطبة الجمعة القادمة للتوعية بمعاناة أبناء مدينة تعز جراء حصار المليشيات الخـ.وثية الإرهابية المدعومة إيرانيًا، ووجوب نصرتهم ورفع الحصار عنهم",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Ministry of Awqaf instructs preachers to devote next Friday's sermon to the suffering of the people of Taiz city under the siege by the Houthi militias, and the duty to support them and lift the siege",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+    "quote": "أوقاف تعز ينظم لقاءً موسعاً للعلماء والدعاة والخطباء لمواجهة المليشيات الحوثية الإرهابية المدعومة إيرانياً",
+    "quote_language": "ar",
+    "quote_gloss_en": "Awqaf Taiz (the ministry's Taiz office) organises a broad meeting of scholars, preachers and khatibs to confront the Houthi militias",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "awqaf.ye (a2, Sanaa) lists 'تعز' in its selector; the Aden ministry (a1), which describes Taiz city as besieged by the Houthis and has a Taiz office, publishes no Taiz timetable (Aden is its nearest).",
+   "doubts": [
+    "Taiz city is government-held under Houthi siege per a1's own news; whether its mosques use a2's Taiz table, a1's Aden table, or a local table was not found.",
+    "No timetable from the government's Taiz awqaf office was found (two searches).",
+    "Neither awqaf.ye (a2) nor yemenawqaf.org (a1) states its calculation parameters; the two publish separate timetables with different values.",
+    "awqaf.ye returned HTTP 503/403 on 2026-11-22; its governorate list is quoted from the project's cached copy of 2026-10-13.",
+    "Territorial control is general knowledge, not quoted; the owner decides which timetable to use, never the legitimacy question."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://awqaf.ye/Home/payertimespage",
+   "source_type": "primary",
+   "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+   "quote": "قائمة مواقيت الصلاة يرجى تحديد موقعك للتحقق من مواقيت الصلاة: اختر السنة اختر شهرا اختر المحافظة / المدينة",
+   "quote_language": "ar",
+   "quote_gloss_en": "Prayer times list - please specify your location to check prayer times: select year, select month, select governorate / city",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://yemenawqaf.org/prayer-times",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+   "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م - إعداد: الأستاذ / سالم الجعيدي",
+   "quote_language": "ar",
+   "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 - prepared by Mr. Salem Al-Juaidi",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:46Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: disputed_territory",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: disputed_territory",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (Taiz city is government-held under Houthi siege per a1's own news; whether its mosques use a2's Taiz table, a1's Aden table, or a local table was not found.; No timetable from the government's Taiz awqaf office was found (two searches).; Neither awqaf.ye (a2) nor yemenawqaf.org (a1) states its calculation parameters; the two publish separate timetables with different values.; awqaf.ye returned HTT)"
+  ]
+ }
+}

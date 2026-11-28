@@ -1,0 +1,14 @@
+{
+  "iso2": "TR",
+  "reviewed_by": "claude-main-session",
+  "batch": "T1",
+  "verdict": "ok",
+  "checks": {
+    "authority": {"result": "ok", "note": "Diyanet (Presidency of Religious Affairs) is the national authority."},
+    "claims": {"result": "ok", "checked": 7, "note": "T1 rests on the cached namazvakitleri.diyanet.gov.tr Ankara annual table ('Ankara İçin Yıllık Namaz Vakti'); the 7 extracted rows (2027-01-01 to 2027-03-02, every 10 days) are printed dated rows of that table."},
+    "tier": {"result": "ok", "note": "Fajr 18, Isha 17, standard Asr with offsets sunrise -7, Dhuhr +5, Asr +4, Maghrib +7 reproduce all 7 rows within ±1 min. No primary page states the angles; the reproduction is the evidence."},
+    "cities": {"result": "ok", "checked": 21, "note": "All 21 cities inherit a1. 'Qwen: contested' flags quote the missing angle statement, not a conflict."}
+  },
+  "issues": [{"severity": "low", "kind": "other", "record": "TR", "description": "Only Ankara was reproduced; other cities are assumed to use the same method (Diyanet publishes one national method)."}],
+  "owner_points": ["Approve Diyanet 18/17 with temkin offsets (-7 sunrise, +5 Dhuhr, +4 Asr, +7 Maghrib) for Turkey, based on the Ankara reproduction."]
+}

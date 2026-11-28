@@ -1,0 +1,206 @@
+{
+ "city_id": "TM/balkanabat",
+ "city": "Balkanabat",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "TM/balkanabat",
+  "applies": "regional",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Per-velayat Oraza (Ramadan) timetables of Turkmenistan, published by Turkmenportal (issuer not named)",
+   "name_original": "Расписание сухуров и ифтаров в пост Рамадан 2023 года",
+   "type": "other",
+   "scope": "region",
+   "regions": [
+    "Balkan velayat"
+   ],
+   "cities": [],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Five velayat tables (Ashgabat+Ahal, Balkan, Mary, Dashoguz, Lebap) for Ramadan 2023 only, as images (Turkmen title '2023-nji ýylyň Oraza aýynda ... welaýaty boýunça agyz beklenýän we açylýan wagtlar'); no issuing body is named, only Turkmenportal branding. Unsourced back-calculation from the images (not evidence): Ertir (Fajr) = sunrise - 70 min and imsak = sunrise - 110 min on every row; Öyle (Dhuhr) is a fixed clock time (13:30 Ashgabat/Ahal and Dashoguz, 13:40 Balkan); Agzaçar/agşam (Maghrib) about 13 min after computed sunset; Ýassy (Isha) = Maghrib + 80 min; Ikindi (Asr) later than Hanafi Asr. This looks like fixed intervals around sunrise/sunset plus fixed congregational Dhuhr, not an angle method."
+   },
+   "official_timetable_url": "https://turkmenportal.com/ru/articles/1552"
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "city_timetable",
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "timetable",
+    "source_url": "https://turkmenportal.com/ru/articles/1552",
+    "source_type": "secondary",
+    "publisher": "Turkmenportal (page of velayat Ramadan timetables, 2023)",
+    "quote": "Расписание сухуров и ифтаров в пост Рамадан 2023 года (для Балканского велаята)",
+    "quote_language": "ru",
+    "quote_gloss_en": "Schedule of suhoor and iftar in the Ramadan fast of 2023 (for Balkan velayat).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı (namazvakitleri.diyanet.gov.tr)",
+    "quote": "BALKANABAT Namaz Vakitleri",
+    "quote_language": "tr",
+    "quote_gloss_en": "BALKANABAT prayer times (city option in Diyanet's Turkmenistan list).",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Balkanabat is the capital of Balkan velayat, which has its own Turkmen Ramadan table (Dhuhr fixed at 13:40 instead of 13:30); no issuing authority or method is stated. Diyanet lists BALKANABAT separately (and NEBIT DAG, its former name).",
+   "doubts": [
+    "No Turkmen religious body (Muftiate / Gengesh / Kaziat) was found publishing a timetable or method; the velayat tables carry no issuer and cover Ramadan 2023 only.",
+    "Diyanet (a3) publishes Turkmenistan cities for a Turkish audience; its times (e.g. Askabat 22 Nov 2026: Imsak 06:22, Ogle 12:57, Aksam 17:58, Yatsi 19:18) follow Diyanet's own method, not a Turkmen authority.",
+    "The velayat tables' method (fixed intervals: Fajr = sunrise-70, Isha = Maghrib+80, fixed Dhuhr) is my unsourced back-calculation from images, which the quote checker cannot verify."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "Turkmenistan's Muslim Religious Board, together with that of Uzbekistan, constitutes the Muslim Religious Board of Mavarannahr.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a4",
+   "about": "usage",
+   "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=tk",
+   "source_type": "secondary",
+   "publisher": "Google Play listing of Namaz wagty (celocity)",
+   "quote": "Türkmenistanda tassyklanan Namaz wagtlary. Namaz wagty programmasy Size Türkmenistanyñ islendik ýerinde tassyklanan namaz wagtlary",
+   "quote_language": "tk",
+   "quote_gloss_en": "Approved prayer times in Turkmenistan. The Namaz wagty program offers you approved prayer times anywhere in Turkmenistan",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı (namazvakitleri.diyanet.gov.tr)",
+   "quote": "BALKANABAT",
+   "quote_language": "tr",
+   "quote_gloss_en": "City option 'BALKANABAT' under TURKMENISTAN in Diyanet's prayer-times selector (Diyanet publishes its own times for this city).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:43Z",
+  "authority_id": "c1",
+  "authority_name": "Per-velayat Oraza (Ramadan) timetables of Turkmenistan, published by Turkmenportal (issuer not named)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Five velayat tables (Ashgabat+Ahal, Balkan, Mary, Dashoguz, Lebap) for Ramadan 2023 only, as images (Turkmen title '2023-nji ýylyň Oraza aýynda ... welaýaty boýunça agyz beklenýän we açylýan wagtlar'); no issuing body is named, only Turkmenportal branding. Unsourced back-calculation from the images (not evidence): Ertir (Fajr) = sunrise - 70 min and imsak = sunrise - 110 min on every row; Öyle (Dhuhr) is a fixed clock time (13:30 Ashgabat/Ahal and Dashoguz, 13:40 Balkan); Agzaçar/agşam (Maghrib) about 13 min after computed sunset; Ýassy (Isha) = Maghrib + 80 min; Ikindi (Asr) later than Hanafi Asr. This looks like fixed intervals around sunrise/sunset plus fixed congregational Dhuhr, not an angle method."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://turkmenportal.com/ru/articles/1552",
+    "domain": "turkmenportal.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=com.akyolnm&hl=tk",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (No Turkmen religious body (Muftiate / Gengesh / Kaziat) was found publishing a timetable or method; the velayat tables carry no issuer and cover Ramadan 2023 only.; Diyanet (a3) publishes Turkmenistan cities for a Turkish audience; its times (e.g. Askabat 22 Nov 2026: Imsak 06:22, Ogle 12:57, Aksam 17:58, Yatsi 19:18) follow Diyanet's own method, not a Turkmen authority.; The velayat tables' metho)",
+   "Qwen: contested (authorities: No official Turkmen authority page publishing prayer times was found; the Kaziat and the Council of Religious Affairs may publish times via channels (Telegram, mosque notices, print) not indexed in search.; authorities: The Mawarannahr Board's exact role and whether it endorses any published timetable could not be verified from a primary source.; authorities: The 'Namaz wagty' app's c)"
+  ]
+ }
+}

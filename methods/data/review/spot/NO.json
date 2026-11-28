@@ -1,0 +1,44 @@
+{
+  "iso2": "NO",
+  "reviewed_by": "claude-subagent",
+  "batch": "s14",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Islamic Council Norway (IRN) is a real umbrella (85 member organisations) running the joint bonnetid project; correctly community scope. Other possible publishers (Diyanet and Ahmadiyya mosques, ICC, Rabita) are noted by Qwen."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 7,
+      "note": "Claims 0,1 fine (irn.no page). Claims 2 and 3 are labelled 'parameters' but describe 1990s (night in 7 parts) and 2000s (nearest normal place) practice, not current rules. The Tromso Almosleh fatwa claim ('Others said: ... Mecca and Madina') is one opinion among several, not the adopted rule."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 (community scope, no Fajr/Isha parameters) follows; the current bonnetid.no is a JS app and unreadable."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 5,
+      "note": "Oslo, Bergen, Lagunen, Trondheim inherit IRN with a correct high_latitude flag. Tromso is marked applies=national yet carries a regional_authority edge case (2008 northern agreement, Alnor follows IRN) and BBC 2019 says a local+Mecca hybrid was official; the two are not reconciled."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "NO",
+      "description": "Historical quotes (claims 2,3) and the 'Others said' Almosleh passage are labelled 'parameters' though they state no current value; no parameter was derived from them."
+    },
+    {
+      "severity": "medium",
+      "kind": "city_mismatch",
+      "record": "NO/troms",
+      "description": "applies=national while the city's own evidence names a northern regional system and a polar rule; BBC (2019) and Alnor/IRN statements disagree on which governs."
+    }
+  ],
+  "owner_points": [
+    "Tromso polar rule: Almosleh options (Mecca/Medina, 12/12, nearest normal place) vs IRN common base; which is current?",
+    "High-latitude summer rule for Oslo, Bergen, Trondheim: IRN's current rule is not published in readable text; ask IRN or decide."
+  ]
+}

@@ -1,0 +1,162 @@
+{
+ "city_id": "US/washington-d-c",
+ "city": "Washington, D.C.",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-23T01:55:17Z"
+ },
+ "group": "US.g04",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "US/washington-d-c",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 15,
+     "isha_angle": 15
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "This is not a requirement, only a recommendation.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://moonsighting.com/how-we.html",
+    "source_type": "primary",
+    "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+    "quote": "These observations show that no fixed degrees can be used for Fajr & Isha.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://moonsighting.com/how-we.html",
+    "source_type": "primary",
+    "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+    "quote": "Moonsighting.com collected observations for Subh Sadiq and disappearance of Shafaq from many places in the world [e.g., Riyadh (Saudi Arabia), Karachi and Tando Adam (Pakistan), Durban (South Africa), Auckland (New Zealand), Sydney NSW (Australia), Miami FL (USA), Washington DC (USA), Toronto (Canada), High Wycombe (UK), Dewsbury (UK), and Blackburn (UK)].",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "FCNA's USA-wide 15/15 deg suggestion (a1) applies; no city or regional authority with other parameters was found.",
+   "doubts": [
+    "Moonsighting.com cites Washington DC among its twilight observation sites for its seasonal method (a2); DC-area masjids may follow either a1 or a2.",
+    "No federal or state religious authority exists; FCNA (a1) is a community-level recommendation and individual masjids may follow the Moonsighting Committee (a2), 18 deg (MWL-like) or Hanafi Asr; no city shura council timetable with different parameters was found for this city.",
+    "FCNA gives no fixed precaution minutes; masjid timetables often add their own Dhuhr/Maghrib minutes (not verified for this city)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "a1",
+  "authority_name": "Fiqh Council of North America (ISNA-affiliated; its suggested angles are the 'ISNA' app method)",
+  "parameters": {
+   "fajr_angle": 15,
+   "isha_angle": 15,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "FCNA General Body Meeting Oct 27-29, 2017: 15° for both Fajr and Isha in the USA, throughout the year. FCNA also recommends (not requires) delaying Fajr/Isha and hastening the start of fasting by a few minutes where observation allows; no fixed minutes given. Earlier positions: 18/18 (2010, per ICOP) and 17.5/15 or moonsighting.com functions (2011, per ICOP)."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ]
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.; authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).)"
+  ]
+ }
+}

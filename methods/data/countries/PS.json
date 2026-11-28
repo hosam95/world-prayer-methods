@@ -1,0 +1,543 @@
+{
+ "iso2": "PS",
+ "country": "State of Palestine",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 287,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "PS",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Awqaf and Religious Affairs (State of Palestine)",
+      "name_original": "وزارة الأوقاف والشؤون الدينية",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": null,
+      "community": null,
+      "official_timetable_url": "https://www.palwakf.ps/ar/eservices"
+     },
+     {
+      "id": "a2",
+      "name": "Ministry of Awqaf and Religious Affairs (Gaza Strip)",
+      "name_original": "وزارة الأوقاف والشؤون الدينية في غزة",
+      "type": "ministry",
+      "scope": "region",
+      "regions": [
+       "Gaza Strip"
+      ],
+      "cities": null,
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://nosok.pal-wakf.ps/",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Religious Affairs (State of Palestine)",
+      "quote": "واستمر الحال على ذلك حتى قدوم السلطة الوطنية الفلسطينية سنة 1994م حيث أُنشئت وزارة الأوقاف والشئون الدينية في كافة محافظات فلسطين، وأصبحت أحد مظاهر الهوية الإسلامية في المجتمع الفلسطيني.",
+      "quote_language": "ar",
+      "quote_gloss_en": "This situation continued until the arrival of the Palestinian National Authority in 1994, when the Ministry of Awqaf and Religious Affairs was established in all governorates of Palestine, and became one of the manifestations of Islamic identity in Palestinian society.",
+      "supports": {},
+      "retrieved_at": "2026-09-25"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.palwakf.ps/ar/eservices",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Religious Affairs (State of Palestine)",
+      "quote": "تطبيق الخطباء والوعاظ لعرض جداول الخطابة والدروس الدعوية مع امكانية البحث المتقدم عن المساجد, بالاضافة الى مواقيت الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "The khatib and preachers app to display sermon and da'wa-lesson schedules with advanced mosque search, in addition to prayer times.",
+      "supports": {},
+      "retrieved_at": "2026-09-25"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://www.motqdmon.com/2023/03/582.html",
+      "source_type": "secondary",
+      "publisher": "Al-Motaqaddemon (Gaza news site)",
+      "quote": "أصدرت وزارة الأوقاف والشؤون الدينية في غزة، اليوم الاثنين 20 مارس 2023م، قراراً يقضي برفع الأذان الأول للفجر قبل 60 دقيقة من الأذان الرسمي خلال شهر رمضان 2023.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Ministry of Awqaf and Religious Affairs in Gaza issued today, Monday 20 March 2023, a decision to raise the first Fajr adhan 60 minutes before the official adhan during Ramadan 2023.",
+      "supports": {},
+      "retrieved_at": "2026-09-25"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "PS",
+      "source_url": "https://www.motqdmon.com/2023/03/582.html",
+      "quote": "وفي فلسطين دعا المفتي العام للقدس والديار الفلسطينية، رئيس مجلس الإفتاء الأعلى الشيخ محمد حسين المواطنين إلى تحري هلال شهر رمضان المبارك",
+      "quote_language": "ar",
+      "quote_gloss_en": null,
+      "why": "Identifies the Grand Mufti / Supreme Fatwa Council (Sheikh Muhammad Hussein) as the Palestinian religious fatwa authority, relevant if the package later needs moon-sighting or fiqh-level references."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The PA Ministry of Awqaf and Religious Affairs (pal-wakf.ps) is clearly the state ministry established across all governorates and offers prayer times as an official service, but a parallel Gaza Ministry of Awqaf demonstrably controls the official Fajr adhan in Gaza, so there is no single authority and no verified official timetable page per region.",
+     "doubts": [
+      "The ministry's e-services page points to an Android app (khotaba.apk) for prayer times; no web timetable URL per city could be verified on pal-wakf.ps or khotaba.palwakf.ps.",
+      "No official website or timetable page of the Gaza (post-2007) Ministry of Awqaf was found; its role rests on secondary press reporting of its circulars.",
+      "AlAdhan's default of the Jordanian Ministry for all 11 cities (incl. East Jerusalem) could not be corroborated by a primary source; Jerusalem's effective authority may differ (Jordanian Awqaf for the Haram), but this is unverified here.",
+      "Whether the PA ministry's prayer times are actually used/recognized in Gaza since 2007 is unclear."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 535,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary source found stating the ministry's calculation method. The official site (www.palwakf.ps) displays live prayer times (e.g. footer widget: الفجر 5:16, الظهر 12:29, العصر 3:45, المغرب 6:16, العشاء 7:32) but publishes no angles, minute offsets, Asr school, or high-latitude rule. Secondary sites use different methods for Palestinian cities (timesprayer.today: Umm al-Qura/Makkah with Asr shafi'i for Jerusalem; gotopray.com: Jordan Awqaf method; timesprayer.com: Kuwait method for Gaza), so none can be attributed to the ministry."
+     },
+     "official_timetable_url": "https://www.palwakf.ps/ar/eservices",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.palwakf.ps/ar/eservices",
+       "source_type": "primary",
+       "publisher": "وزارة الأوقاف والشؤون الدينية (State of Palestine)",
+       "quote": "تطبيق الخطباء والوعاظ لعرض جداول الخطابة والدروس الدعوية مع امكانية البحث المتقدم عن المساجد, بالاضافة الى مواقيت الصلاة",
+       "quote_language": "ar",
+       "quote_gloss_en": "The Khotbah preachers app for displaying khutbah and sermon schedules with advanced mosque search, in addition to prayer times.",
+       "supports": {},
+       "retrieved_at": "2026-07-18"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The ministry's own site was fetched but contains only live times and app links, with no stated calculation method, angles, or offsets; all numeric parameters therefore remain null.",
+      "doubts": [
+       "Fajr angle not found in any primary source",
+       "Isha angle/interval not found in any primary source",
+       "Asr school not stated by the authority",
+       "No high-latitude rule or minute offsets published",
+       "Secondary aggregators disagree on which method Palestinian cities follow (Umm al-Qura, Jordan Awqaf, Kuwait)"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 374,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary source found for the Gaza ministry's calculation method. Secondary aggregators conflict: timesprayer.com claims the Makkah-Umm al-Qura method (18.5 deg Fajr, Isha 90 min after Maghrib; its displayed times are consistent with a 90-minute Isha interval), while al-adkar.com claims the Muslim World League method (18/17). Asr 'standard' (shadow = 1x) is asserted only by the secondary timesprayer.com page, not by the authority itself. Gaza's latitude (~31.5) makes a high-latitude rule irrelevant in practice. The ministry's official site (palwakf.ps) was checked but no timetable or methodology page was found on it."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://timesprayer.com/prayer-times-in-gaza.html",
+       "source_type": "secondary",
+       "publisher": "timesprayer.com (aggregator)",
+       "quote": "تم حساب هذه المواقيت وفق طريقة مكه - ام القرى. وتم تحديد وقت صلاة العصر وفق طريقة شافعي، حنبلي، مالكي.",
+       "quote_language": "ar",
+       "quote_gloss_en": "These times were calculated using the Makkah - Umm al-Qura method. The Asr time was determined using the Shafi'i, Hanbali, Maliki method (standard Asr).",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://www.al-adkar.com/salat/gaza",
+       "source_type": "secondary",
+       "publisher": "al-adkar.com (aggregator)",
+       "quote": "تُحسب مواقيت الصلاة باستخدام طريقة رابطة العالم الإسلامي (Muslim World League)، وهي إحدى أكثر طرق الحساب شيوعاً واعتدالاً في العالم الإسلامي.",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer times are calculated using the Muslim World League method, one of the most common and moderate calculation methods in the Muslim world.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://www.palwakf.ps/ar/index.php",
+       "source_type": "primary",
+       "publisher": "Ministry of Awqaf and Religious Affairs (Palwakf), site covering the Gaza Strip",
+       "quote": "575\n\n###### مسجدًا في قطاع غزة",
+       "quote_language": "ar",
+       "quote_gloss_en": "575 mosques in the Gaza Strip (stated by the ministry site itself, confirming the site covers Gaza; no prayer timetable or calculation-method page was found on the pages fetched).",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [
+      {
+       "category": "data_error",
+       "country": "PS",
+       "source_url": "https://www.al-adkar.com/salat/gaza",
+       "quote": "04:30 11:27 14:35 17:01 18:17",
+       "quote_language": "ar",
+       "why": "The aggregator's Gaza table for 24/10 (13 Jumada I) shows all times ~45 minutes earlier than 23/10 (19:19 Isha -> 18:17), an impossible daily jump, so its published Gaza timetables cannot be trusted for minute-level offsets."
+      },
+      {
+       "category": "other_country_authority",
+       "country": "PS",
+       "source_url": "https://www.palwakf.ps/ar/index.php",
+       "quote": "575\n\n###### مسجدًا في قطاع غزة",
+       "quote_language": "ar",
+       "why": "palwakf.ps appears to be the official ministry site that also covers the Gaza Strip (relevant for the sibling authority a1, national scope)."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No primary publication of the Gaza ministry's calculation method (methodology page, regulation, or official timetable footnote) could be found; only two secondary aggregators speak, and they name different methods (Umm al-Qura vs Muslim World League).",
+      "doubts": [
+       "Fajr angle unverified: secondary sources imply 18.5 (Umm al-Qura) or 18 (MWL) but no primary source states it.",
+       "Isha rule unverified: 90-minute interval vs 17-degree angle, conflicting secondary claims.",
+       "Asr school stated only by a secondary aggregator, not by the authority.",
+       "No official timetable URL located for the Gaza ministry; the ministry site (palwakf.ps) showed no timetable page in fetched content.",
+       "No high-latitude rule or fixed precaution offsets found."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "PS",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Awqaf and Religious Affairs (State of Palestine)",
+    "name_original": "وزارة الأوقاف والشؤون الدينية",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": null,
+    "community": null,
+    "official_timetable_url": "https://www.palwakf.ps/ar/eservices",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary source found stating the ministry's calculation method. The official site (www.palwakf.ps) displays live prayer times (e.g. footer widget: الفجر 5:16, الظهر 12:29, العصر 3:45, المغرب 6:16, العشاء 7:32) but publishes no angles, minute offsets, Asr school, or high-latitude rule. Secondary sites use different methods for Palestinian cities (timesprayer.today: Umm al-Qura/Makkah with Asr shafi'i for Jerusalem; gotopray.com: Jordan Awqaf method; timesprayer.com: Kuwait method for Gaza), so none can be attributed to the ministry."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Ministry of Awqaf and Religious Affairs (Gaza Strip)",
+    "name_original": "وزارة الأوقاف والشؤون الدينية في غزة",
+    "type": "ministry",
+    "scope": "region",
+    "regions": [
+     "Gaza Strip"
+    ],
+    "cities": null,
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary source found for the Gaza ministry's calculation method. Secondary aggregators conflict: timesprayer.com claims the Makkah-Umm al-Qura method (18.5 deg Fajr, Isha 90 min after Maghrib; its displayed times are consistent with a 90-minute Isha interval), while al-adkar.com claims the Muslim World League method (18/17). Asr 'standard' (shadow = 1x) is asserted only by the secondary timesprayer.com page, not by the authority itself. Gaza's latitude (~31.5) makes a high-latitude rule irrelevant in practice. The ministry's official site (palwakf.ps) was checked but no timetable or methodology page was found on it."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://nosok.pal-wakf.ps/",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Religious Affairs (State of Palestine)",
+    "quote": "واستمر الحال على ذلك حتى قدوم السلطة الوطنية الفلسطينية سنة 1994م حيث أُنشئت وزارة الأوقاف والشئون الدينية في كافة محافظات فلسطين، وأصبحت أحد مظاهر الهوية الإسلامية في المجتمع الفلسطيني.",
+    "quote_language": "ar",
+    "quote_gloss_en": "This situation continued until the arrival of the Palestinian National Authority in 1994, when the Ministry of Awqaf and Religious Affairs was established in all governorates of Palestine, and became one of the manifestations of Islamic identity in Palestinian society.",
+    "supports": {},
+    "retrieved_at": "2026-09-25"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.palwakf.ps/ar/eservices",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Religious Affairs (State of Palestine)",
+    "quote": "تطبيق الخطباء والوعاظ لعرض جداول الخطابة والدروس الدعوية مع امكانية البحث المتقدم عن المساجد, بالاضافة الى مواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "The khatib and preachers app to display sermon and da'wa-lesson schedules with advanced mosque search, in addition to prayer times.",
+    "supports": {},
+    "retrieved_at": "2026-09-25"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.motqdmon.com/2023/03/582.html",
+    "source_type": "secondary",
+    "publisher": "Al-Motaqaddemon (Gaza news site)",
+    "quote": "أصدرت وزارة الأوقاف والشؤون الدينية في غزة، اليوم الاثنين 20 مارس 2023م، قراراً يقضي برفع الأذان الأول للفجر قبل 60 دقيقة من الأذان الرسمي خلال شهر رمضان 2023.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Ministry of Awqaf and Religious Affairs in Gaza issued today, Monday 20 March 2023, a decision to raise the first Fajr adhan 60 minutes before the official adhan during Ramadan 2023.",
+    "supports": {},
+    "retrieved_at": "2026-09-25"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.palwakf.ps/ar/eservices",
+    "source_type": "primary",
+    "publisher": "وزارة الأوقاف والشؤون الدينية (State of Palestine)",
+    "quote": "تطبيق الخطباء والوعاظ لعرض جداول الخطابة والدروس الدعوية مع امكانية البحث المتقدم عن المساجد, بالاضافة الى مواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Khotbah preachers app for displaying khutbah and sermon schedules with advanced mosque search, in addition to prayer times.",
+    "supports": {},
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://timesprayer.com/prayer-times-in-gaza.html",
+    "source_type": "secondary",
+    "publisher": "timesprayer.com (aggregator)",
+    "quote": "تم حساب هذه المواقيت وفق طريقة مكه - ام القرى. وتم تحديد وقت صلاة العصر وفق طريقة شافعي، حنبلي، مالكي.",
+    "quote_language": "ar",
+    "quote_gloss_en": "These times were calculated using the Makkah - Umm al-Qura method. The Asr time was determined using the Shafi'i, Hanbali, Maliki method (standard Asr).",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.al-adkar.com/salat/gaza",
+    "source_type": "secondary",
+    "publisher": "al-adkar.com (aggregator)",
+    "quote": "تُحسب مواقيت الصلاة باستخدام طريقة رابطة العالم الإسلامي (Muslim World League)، وهي إحدى أكثر طرق الحساب شيوعاً واعتدالاً في العالم الإسلامي.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times are calculated using the Muslim World League method, one of the most common and moderate calculation methods in the Muslim world.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.palwakf.ps/ar/index.php",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Religious Affairs (Palwakf), site covering the Gaza Strip",
+    "quote": "575\n\n###### مسجدًا في قطاع غزة",
+    "quote_language": "ar",
+    "quote_gloss_en": "575 mosques in the Gaza Strip (stated by the ministry site itself, confirming the site covers Gaza; no prayer timetable or calculation-method page was found on the pages fetched).",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "PS",
+    "source_url": "https://www.motqdmon.com/2023/03/582.html",
+    "quote": "وفي فلسطين دعا المفتي العام للقدس والديار الفلسطينية، رئيس مجلس الإفتاء الأعلى الشيخ محمد حسين المواطنين إلى تحري هلال شهر رمضان المبارك",
+    "quote_language": "ar",
+    "quote_gloss_en": null,
+    "why": "Identifies the Grand Mufti / Supreme Fatwa Council (Sheikh Muhammad Hussein) as the Palestinian religious fatwa authority, relevant if the package later needs moon-sighting or fiqh-level references."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The PA Ministry of Awqaf and Religious Affairs (pal-wakf.ps) is clearly the state ministry established across all governorates and offers prayer times as an official service, but a parallel Gaza Ministry of Awqaf demonstrably controls the official Fajr adhan in Gaza, so there is no single authority and no verified official timetable page per region. | a1: The ministry's own site was fetched but contains only live times and app links, with no stated calculation method, angles, or offsets; all numeric parameters therefore remain null. | a2: No primary publication of the Gaza ministry's calculation method (methodology page, regulation, or official timetable footnote) could be found; only two secondary aggregators speak, and they name different methods (Umm al-Qura vs Muslim World League).",
+   "doubts": [
+    "The ministry's e-services page points to an Android app (khotaba.apk) for prayer times; no web timetable URL per city could be verified on pal-wakf.ps or khotaba.palwakf.ps.",
+    "No official website or timetable page of the Gaza (post-2007) Ministry of Awqaf was found; its role rests on secondary press reporting of its circulars.",
+    "AlAdhan's default of the Jordanian Ministry for all 11 cities (incl. East Jerusalem) could not be corroborated by a primary source; Jerusalem's effective authority may differ (Jordanian Awqaf for the Haram), but this is unverified here.",
+    "Whether the PA ministry's prayer times are actually used/recognized in Gaza since 2007 is unclear.",
+    "Fajr angle not found in any primary source",
+    "Isha angle/interval not found in any primary source",
+    "Asr school not stated by the authority",
+    "No high-latitude rule or minute offsets published",
+    "Secondary aggregators disagree on which method Palestinian cities follow (Umm al-Qura, Jordan Awqaf, Kuwait)",
+    "Fajr angle unverified: secondary sources imply 18.5 (Umm al-Qura) or 18 (MWL) but no primary source states it.",
+    "Isha rule unverified: 90-minute interval vs 17-degree angle, conflicting secondary claims.",
+    "Asr school stated only by a secondary aggregator, not by the authority.",
+    "No official timetable URL located for the Gaza ministry; the ministry site (palwakf.ps) showed no timetable page in fetched content.",
+    "No high-latitude rule or fixed precaution offsets found."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: The ministry's e-services page points to an Android app (khotaba.apk) for prayer times; no web timetable URL per city could be verified on pal-wakf.ps or khotaba.palwakf.ps.",
+    "authorities: No official website or timetable page of the Gaza (post-2007) Ministry of Awqaf was found; its role rests on secondary press reporting of its circulars.",
+    "authorities: AlAdhan's default of the Jordanian Ministry for all 11 cities (incl. East Jerusalem) could not be corroborated by a primary source; Jerusalem's effective authority may differ (Jordanian Awqaf for the Haram), but this is unverified here.",
+    "authorities: Whether the PA ministry's prayer times are actually used/recognized in Gaza since 2007 is unclear.",
+    "a2: Fajr angle unverified: secondary sources imply 18.5 (Umm al-Qura) or 18 (MWL) but no primary source states it.",
+    "a2: Isha rule unverified: 90-minute interval vs 17-degree angle, conflicting secondary claims.",
+    "a2: Asr school stated only by a secondary aggregator, not by the authority.",
+    "a2: No official timetable URL located for the Gaza ministry; the ministry site (palwakf.ps) showed no timetable page in fetched content.",
+    "a2: No high-latitude rule or fixed precaution offsets found."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "region",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://nosok.pal-wakf.ps/",
+    "domain": "pal-wakf.ps",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.palwakf.ps/ar/eservices",
+    "domain": "palwakf.ps",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.motqdmon.com/2023/03/582.html",
+    "domain": "motqdmon.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.palwakf.ps/ar/eservices",
+    "domain": "palwakf.ps",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://timesprayer.com/prayer-times-in-gaza.html",
+    "domain": "timesprayer.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.al-adkar.com/salat/gaza",
+    "domain": "al-adkar.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.palwakf.ps/ar/index.php",
+    "domain": "palwakf.ps",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: The ministry's e-services page points to an Android app (khotaba.apk) for prayer times; no web timetable URL per city could be verified on pal-wakf.ps or khotaba.palwakf.ps.; authorities: No official website or timetable page of the Gaza (post-2007) Ministry of Awqaf was found; its role rests on secondary press reporting of its circulars.; authorities: AlAdhan's default of the Jordani)"
+  ]
+ }
+}

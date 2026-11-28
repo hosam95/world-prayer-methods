@@ -1,0 +1,44 @@
+{
+  "iso2": "KR",
+  "reviewed_by": "claude-subagent",
+  "batch": "s09",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Korea Muslim Federation (Seoul Central Mosque) is a real community body; no state authority exists. Scope 'community' is correctly stated."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 3,
+      "note": "All 3 claims (and the city claims) are unreadable (HTTP 403 on koreaislam.org); the quote text was never matched against the page. The parameters claim says 'Muslim World League, no arbitrary correction' but gives no angles, so supports is correctly empty."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: community scope only (no national authority) and no Fajr/Isha values."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 10,
+      "note": "All 10 cities inherit a1; answers say the Seoul table (37.6N,127E) is applied and KMF itself refers other regions to the nearest mosque. No wrong matches seen."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "KR",
+      "description": "Every KR claim is unreadable (HTTP 403); the quotes cannot be checked against the page, so the MWL and Seoul-only statements are unverified."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "KR",
+      "description": "Seoul-only publication means the other 9 cities are computed by assumption; the city answers are the same text for every city."
+    }
+  ],
+  "owner_points": [
+    "Is the Korea Muslim Federation to count as the national authority for Korea? It is a community body, so the script makes the country T4 'no national authority'. Rests on the koreaislam.org timetable page, unreadable to the fetcher.",
+    "The MWL angles (18/17) and the Asr school are not on the KMF page; decide whether the MWL name is enough."
+  ]
+}

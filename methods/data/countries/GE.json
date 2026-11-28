@@ -1,0 +1,374 @@
+{
+ "iso2": "GE",
+ "country": "Georgia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "GE",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Administration of Muslims of All Georgia",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni and Shia (joint leadership)",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Caucasus Muslim Board (Baku), Tbilisi office",
+      "name_original": "Qafqaz Müsəlmanları İdarəsi",
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "mainly Shia (ethnic Azerbaijanis)",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+      "source_type": "secondary",
+      "publisher": "EurasiaNet",
+      "quote": "But in mid-May, an All-Georgia Muslim Administration appeared on the scene, promising to fulfill a similar function. Members elected a trio of men to run the organization -- Sheikh Vagip Akapilov, a Shi’ite Muslim; Mufti Jemal Parkhadze, a Sunni Muslim; and Tbilisi Juma Mosque Imam Iasin Aliyev.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+      "source_type": "secondary",
+      "publisher": "EurasiaNet",
+      "quote": "Since 1996, the Caucasus Muslim Board, a body set up in 1937 with semi-official links to the Azerbaijani government, has operated an office in Tbilisi, ostensibly to advocate the interests of Muslims in Georgia.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Two bodies claim to represent Georgia's Muslims: the Administration of Muslims of All Georgia (founded 2011, Sunni and Shia leaders) and the Baku-based Caucasus Muslim Board's Tbilisi office. Neither was seen publishing a prayer timetable.",
+     "doubts": [
+      "No official prayer timetable found for Georgia or Tbilisi.",
+      "Sunni and Shia Muslims (who differ on Maghrib/Isha practice) share the Tbilisi Juma mosque; one timetable may not serve both.",
+      "The EurasiaNet source dates from 2011; current roles may have changed."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+       "source_type": "secondary",
+       "publisher": "EurasiaNet",
+       "quote": "But in mid-May, an All-Georgia Muslim Administration appeared on the scene, promising to fulfill a similar function. Members elected a trio of men to run the organization -- Sheikh Vagip Akapilov, a Shi’ite Muslim; Mufti Jemal Parkhadze, a Sunni Muslim; and Tbilisi Juma Mosque Imam Iasin Aliyev.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or calculation statement from this body was found.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school and offsets all unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+       "source_type": "secondary",
+       "publisher": "EurasiaNet",
+       "quote": "Since 1996, the Caucasus Muslim Board, a body set up in 1937 with semi-official links to the Azerbaijani government, has operated an office in Tbilisi, ostensibly to advocate the interests of Muslims in Georgia.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or calculation statement from this body was found.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school and offsets all unknown.",
+       "The Caucasus Muslim Board publishes Azerbaijan's timetable; whether its Tbilisi office uses the same method for Georgia is not evidenced."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "GE",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Administration of Muslims of All Georgia",
+    "name_original": null,
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni and Shia (joint leadership)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Caucasus Muslim Board (Baku), Tbilisi office",
+    "name_original": "Qafqaz Müsəlmanları İdarəsi",
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "mainly Shia (ethnic Azerbaijanis)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+    "source_type": "secondary",
+    "publisher": "EurasiaNet",
+    "quote": "But in mid-May, an All-Georgia Muslim Administration appeared on the scene, promising to fulfill a similar function. Members elected a trio of men to run the organization -- Sheikh Vagip Akapilov, a Shi’ite Muslim; Mufti Jemal Parkhadze, a Sunni Muslim; and Tbilisi Juma Mosque Imam Iasin Aliyev.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+    "source_type": "secondary",
+    "publisher": "EurasiaNet",
+    "quote": "Since 1996, the Caucasus Muslim Board, a body set up in 1937 with semi-official links to the Azerbaijani government, has operated an office in Tbilisi, ostensibly to advocate the interests of Muslims in Georgia.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+    "source_type": "secondary",
+    "publisher": "EurasiaNet",
+    "quote": "But in mid-May, an All-Georgia Muslim Administration appeared on the scene, promising to fulfill a similar function. Members elected a trio of men to run the organization -- Sheikh Vagip Akapilov, a Shi’ite Muslim; Mufti Jemal Parkhadze, a Sunni Muslim; and Tbilisi Juma Mosque Imam Iasin Aliyev.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+    "source_type": "secondary",
+    "publisher": "EurasiaNet",
+    "quote": "Since 1996, the Caucasus Muslim Board, a body set up in 1937 with semi-official links to the Azerbaijani government, has operated an office in Tbilisi, ostensibly to advocate the interests of Muslims in Georgia.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Two bodies claim to represent Georgia's Muslims: the Administration of Muslims of All Georgia (founded 2011, Sunni and Shia leaders) and the Baku-based Caucasus Muslim Board's Tbilisi office. Neither was seen publishing a prayer timetable. | a1: No timetable or calculation statement from this body was found. | a2: No timetable or calculation statement from this body was found.",
+   "doubts": [
+    "No official prayer timetable found for Georgia or Tbilisi.",
+    "Sunni and Shia Muslims (who differ on Maghrib/Isha practice) share the Tbilisi Juma mosque; one timetable may not serve both.",
+    "The EurasiaNet source dates from 2011; current roles may have changed.",
+    "Fajr/Isha angles, Asr school and offsets all unknown.",
+    "Fajr/Isha angles, Asr school and offsets all unknown.",
+    "The Caucasus Muslim Board publishes Azerbaijan's timetable; whether its Tbilisi office uses the same method for Georgia is not evidenced."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No official prayer timetable found for Georgia or Tbilisi.",
+    "authorities: Sunni and Shia Muslims (who differ on Maghrib/Isha practice) share the Tbilisi Juma mosque; one timetable may not serve both.",
+    "authorities: The EurasiaNet source dates from 2011; current roles may have changed."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+    "domain": "eurasianet.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+    "domain": "eurasianet.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+    "domain": "eurasianet.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://eurasianet.org/azerbaijan-and-georgia-rival-groups-seek-to-speak-for-georgias-muslims",
+    "domain": "eurasianet.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official prayer timetable found for Georgia or Tbilisi.; authorities: Sunni and Shia Muslims (who differ on Maghrib/Isha practice) share the Tbilisi Juma mosque; one timetable may not serve both.; authorities: The EurasiaNet source dates from 2011; current roles may have changed.)"
+  ]
+ }
+}

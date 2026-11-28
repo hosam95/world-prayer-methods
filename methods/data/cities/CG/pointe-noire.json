@@ -1,0 +1,108 @@
+{
+ "city_id": "CG/pointe-noire",
+ "city": "Pointe-Noire",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "CG.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CG/pointe-noire",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://fr.allafrica.com/stories/202608250562.html",
+    "source_type": "secondary",
+    "publisher": "AllAfrica (Les Dépêches de Brazzaville)",
+    "quote": "Les travaux de la troisième assemblée générale ordinaire élective du bureau exécutif interdépartemental Pointe-Noire /Kouilou du Conseil supérieur islamique du Congo se sont déroulés, du 13 au 25 août, à la grande mosquée de la ville, sous les auspices du président national de ce Conseil, Cheik Youssouf Eddy Serge Ngolo.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The third elective general assembly of the Pointe-Noire/Kouilou executive bureau of the Higher Islamic Council of Congo took place from 13 to 25 August at the city's grand mosque under the national president of the Council, Sheikh Youssouf Eddy Serge Ngolo.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.ecoi.net/de/dokument/2051693.html",
+    "source_type": "secondary",
+    "publisher": "US State Dept. 2020 International Religious Freedom Report (via ecoi.net)",
+    "quote": "The High Islamic Council of Congo estimates the Muslim proportion of the population to be approximately 14 percent, a figure that includes non-Congolese.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The CSIC has a Pointe-Noire/Kouilou branch based at the city's grand mosque; no separate parameters or timetable found.",
+   "doubts": [
+    "CSIC publishes no prayer-time parameters or timetable that could be found online; the method is unknown.",
+    "Whether the Pointe-Noire branch or grand mosque issues its own timetable is unknown."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "Higher Islamic Council of Congo (CSIC)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://fr.allafrica.com/stories/202608250562.html",
+    "domain": "allafrica.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ecoi.net/de/dokument/2051693.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No CSIC website or timetable found.; authorities: AlAdhan's Umm al-Qura default is not evidence of local practice.; a1: Fajr, Isha, Asr school and offsets all unknown.; a1: Only calculator sites (ihadis, IslamicFinder; MWL/Karachi defaults) list times for this country; they are not evidence.)"
+  ]
+ }
+}

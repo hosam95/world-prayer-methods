@@ -1,0 +1,360 @@
+{
+ "group_id": "TJ.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:18Z"
+ },
+ "city_ids": [
+  "TJ/khujand",
+  "TJ/ghafurov",
+  "TJ/proletar",
+  "TJ/dushanbe",
+  "TJ/vahdat",
+  "TJ/hisor",
+  "TJ/kulob",
+  "TJ/bokhtar"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "TJ/khujand",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Cities and districts that are ahead in time relative to the city of Dushanbe: Istaravshan 5 min, Kulob 5 min, Khujand 7 min, Rosh 7 min, Kani Badam 9 min, Ishkashim 9 min, Asht 9 min, Khorog 12 min, Murgab 20 min.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The national Dushanbe calendar applies with the official footnote correction: Khujand is 7 minutes ahead (times 7 min earlier).",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TJ/ghafurov",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Cities and districts that are ahead in time relative to the city of Dushanbe: Istaravshan 5 min, Kulob 5 min, Khujand 7 min, Rosh 7 min, Kani Badam 9 min, Ishkashim 9 min, Asht 9 min, Khorog 12 min, Murgab 20 min.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "National Dushanbe calendar; Ghafurov is not listed in the footnote but adjoins Khujand (listed 7 minutes ahead).",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift.",
+      "Whether the Khujand correction is meant for Ghafurov is not stated."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TJ/proletar",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Cities and districts that are ahead in time relative to the city of Dushanbe: Istaravshan 5 min, Kulob 5 min, Khujand 7 min, Rosh 7 min, Kani Badam 9 min, Ishkashim 9 min, Asht 9 min, Khorog 12 min, Murgab 20 min.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "National Dushanbe calendar; Proletar (Jabbor Rasulov district) is not listed in the footnote but lies near Khujand (listed 7 minutes ahead).",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift.",
+      "Whether the Khujand correction is meant for Proletar is not stated."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TJ/dushanbe",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "Islamic Center of the Republic of Tajikistan (Shuroi Ulamo)",
+      "quote": "Вторник 13.10.2026 02.05.1448 05:03 - 06:29 12:40 - 16:05 16:06 - 17:39 17:40 - 17:59 18:00 - 18:40 19:30 - 05:02",
+      "quote_language": "ru",
+      "quote_gloss_en": "Official timetable row for Tue 13.10.2026, Dushanbe: Fajr 05:03–06:29, Dhuhr 12:40–16:05, Asr 16:06–17:39, sunset window 17:40–17:59, Maghrib 18:00–18:40, Isha 19:30–05:02 (Isha is exactly 90 minutes after Maghrib; this pattern holds for the whole month).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The national calendar is the Dushanbe calendar itself.",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TJ/vahdat",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "National Dushanbe calendar; Vahdat is next to Dushanbe and not listed among cities needing a correction.",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TJ/hisor",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "National Dushanbe calendar; Hisor is next to Dushanbe and not listed among cities needing a correction.",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TJ/kulob",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Города и районы, которые по времени вперёд от времени города Душанбе: Истаравшан - 5 минут, Куляб - 5 минут, Худжанд - 7 минут, Рашт - 7 минут, Канибадам - 9 минут, Исфара - 9 минут, Ашт - 9 минут, Харог - 12 минут, Мургаб - 20 минут.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Cities and districts that are ahead in time relative to the city of Dushanbe: Istaravshan 5 min, Kulob 5 min, Khujand 7 min, Rosh 7 min, Kani Badam 9 min, Ishkashim 9 min, Asht 9 min, Khorog 12 min, Murgab 20 min.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The national Dushanbe calendar applies with the official footnote correction: Kulob is 5 minutes ahead (times 5 min earlier).",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TJ/bokhtar",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Города и районы, которые по времени отстают от времени города Душанбе: Кургантюбе - 4 минуты, Пенджекент - 5 минут, Шахритус - 5 минут, Айни - 5 минут.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Cities and districts that are behind Dushanbe in time: Kurgan-Tyube 4 minutes, Panjakent 5 minutes, Shahritus 5 minutes, Ayni 5 minutes.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The national Dushanbe calendar applies with the official footnote correction: Kurgan-Tyube (renamed Bokhtar) is 4 minutes behind (times 4 min later).",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift.",
+      "Footnote uses the old name Кургантюбе for Bokhtar."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

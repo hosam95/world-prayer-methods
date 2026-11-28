@@ -1,0 +1,535 @@
+{
+ "iso2": "ZA",
+ "country": "South Africa",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "ZA",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Jamiatul Ulama KwaZulu-Natal (Council of Muslim Theologians, Durban)",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Hanafi and Shafi'i columns)",
+      "official_timetable_url": "https://jamiat.org.za/salaah-times.php?ref=pst"
+     },
+     {
+      "id": "a2",
+      "name": "Muslim Judicial Council (SA), Cape Town",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+       "ZA/cape-town"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://mjc.org.za/salaah-times/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://jamiat.org.za/",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama KZN",
+      "quote": "Perpetual Salaah & Ramadan Timetables for 400+ Southern African Cities",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama KZN",
+      "quote": "Perpetual Salaah Times for Durban",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://mjc.org.za/salaah-times/",
+      "source_type": "primary",
+      "publisher": "Muslim Judicial Council (SA)",
+      "quote": "Daily and monthly prayer times for Cape Town.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://mjc.org.za/salaah-times/",
+      "source_type": "primary",
+      "publisher": "Muslim Judicial Council (SA)",
+      "quote": "Calculated for Cape Town (SAST). Please confirm congregational times with your local Masjid.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [
+     {
+      "city_id": "ZA/cape-town",
+      "reason": "The Muslim Judicial Council publishes its own Cape Town timetable, which differs from the Jamiatul Ulama KZN perpetual timetables."
+     }
+    ],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No state authority; two major ulama bodies publish timetables on their own sites (Jamiatul Ulama KZN for 400+ southern African cities, MJC for Cape Town).",
+     "doubts": [
+      "Jamiatul Ulama South Africa (Gauteng) was not researched; it may publish its own Gauteng timetable.",
+      "Neither body states its angles on the pages found; a linked Darul Ihsan 'Salaah Times Guide' PDF on jamiat.org.za returns 404."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Timetable columns: Suhoor Ends, Fajr, Sunrise, Zawaal, Zuhr, Asr (S), Asr (H), Sunset, Maghrib, Isha (S), Isha (H). Method not stated. Unverified fit by me (Durban, 1 Oct 2026, one day only): Fajr = 18 deg, Suhoor ends 5 min earlier; Isha (S) ~15 deg, Isha (H) ~18 deg; Zuhr = Zawaal + 10 min; Maghrib = listed Sunset + 6 min."
+     },
+     "official_timetable_url": "https://jamiat.org.za/salaah-times.php?ref=pst",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+       "source_type": "primary",
+       "publisher": "Jamiatul Ulama KZN",
+       "quote": "Perpetual Salaah Times for Durban",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The official timetables are published, but no page found states the angles or minute offsets.",
+      "doubts": [
+       "Fajr/Isha angles, offsets not stated; the method guide PDF (Darul Ihsan) link is dead (404).",
+       "The one-day fit in notes is my own inference, not evidence; the owner can fit the full perpetual tables."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Method not stated on the MJC page. Unverified fit by me (Cape Town, 13 Oct 2026, one day only): Fajr 04:41 matches 18 deg, Isha 20:19 matches 17 deg (MWL-like), sunrise/Dhuhr/Maghrib with no offsets."
+     },
+     "official_timetable_url": "https://mjc.org.za/salaah-times/",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://mjc.org.za/salaah-times/",
+       "source_type": "primary",
+       "publisher": "Muslim Judicial Council (SA)",
+       "quote": "Calculated for Cape Town (SAST). Please confirm congregational times with your local Masjid.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The MJC publishes a calculated Cape Town timetable but states no parameters.",
+      "doubts": [
+       "Angles, Asr school and offsets not stated; app sites claim MWL 18/17 (secondary, unverified).",
+       "The one-day fit in notes is my own inference, not evidence."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": null,
+     "place_name": "Cape Town",
+     "rows": [
+      {
+       "date": "2026-10-01",
+       "fajr": "04:59",
+       "sunrise": "06:23",
+       "dhuhr": "12:36",
+       "asr": "16:07",
+       "maghrib": "18:49",
+       "isha": "20:08"
+      },
+      {
+       "date": "2026-10-06",
+       "fajr": "04:52",
+       "sunrise": "06:17",
+       "dhuhr": "12:34",
+       "asr": "16:08",
+       "maghrib": "18:53",
+       "isha": "20:13"
+      },
+      {
+       "date": "2026-10-11",
+       "fajr": "04:44",
+       "sunrise": "06:10",
+       "dhuhr": "12:33",
+       "asr": "16:08",
+       "maghrib": "18:57",
+       "isha": "20:17"
+      },
+      {
+       "date": "2026-10-16",
+       "fajr": "04:37",
+       "sunrise": "06:04",
+       "dhuhr": "12:32",
+       "asr": "16:09",
+       "maghrib": "19:01",
+       "isha": "20:22"
+      },
+      {
+       "date": "2026-10-21",
+       "fajr": "04:29",
+       "sunrise": "05:58",
+       "dhuhr": "12:31",
+       "asr": "16:10",
+       "maghrib": "19:05",
+       "isha": "20:28"
+      },
+      {
+       "date": "2026-10-26",
+       "fajr": "04:22",
+       "sunrise": "05:52",
+       "dhuhr": "12:30",
+       "asr": "16:10",
+       "maghrib": "19:09",
+       "isha": "20:33"
+      },
+      {
+       "date": "2026-10-31",
+       "fajr": "04:16",
+       "sunrise": "05:47",
+       "dhuhr": "12:30",
+       "asr": "16:11",
+       "maghrib": "19:13",
+       "isha": "20:39"
+      }
+     ],
+     "column_notes": "Columns: Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha.",
+     "notes": "Timetable is 'Cape Town — October 2026'; Cape Town is not in the city list (only Johannesburg), so city_id is null."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "ZA",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Jamiatul Ulama KwaZulu-Natal (Council of Muslim Theologians, Durban)",
+    "name_original": null,
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Hanafi and Shafi'i columns)",
+    "official_timetable_url": "https://jamiat.org.za/salaah-times.php?ref=pst",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Timetable columns: Suhoor Ends, Fajr, Sunrise, Zawaal, Zuhr, Asr (S), Asr (H), Sunset, Maghrib, Isha (S), Isha (H). Method not stated. Unverified fit by me (Durban, 1 Oct 2026, one day only): Fajr = 18 deg, Suhoor ends 5 min earlier; Isha (S) ~15 deg, Isha (H) ~18 deg; Zuhr = Zawaal + 10 min; Maghrib = listed Sunset + 6 min."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Muslim Judicial Council (SA), Cape Town",
+    "name_original": null,
+    "type": "religious_council",
+    "scope": "city_list",
+    "regions": [],
+    "cities": [
+     "ZA/cape-town"
+    ],
+    "community": "Sunni",
+    "official_timetable_url": "https://mjc.org.za/salaah-times/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Method not stated on the MJC page. Unverified fit by me (Cape Town, 13 Oct 2026, one day only): Fajr 04:41 matches 18 deg, Isha 20:19 matches 17 deg (MWL-like), sunrise/Dhuhr/Maghrib with no offsets."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://jamiat.org.za/",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama KZN",
+    "quote": "Perpetual Salaah & Ramadan Timetables for 400+ Southern African Cities",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama KZN",
+    "quote": "Perpetual Salaah Times for Durban",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "source_type": "primary",
+    "publisher": "Muslim Judicial Council (SA)",
+    "quote": "Daily and monthly prayer times for Cape Town.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "source_type": "primary",
+    "publisher": "Muslim Judicial Council (SA)",
+    "quote": "Calculated for Cape Town (SAST). Please confirm congregational times with your local Masjid.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama KZN",
+    "quote": "Perpetual Salaah Times for Durban",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "source_type": "primary",
+    "publisher": "Muslim Judicial Council (SA)",
+    "quote": "Calculated for Cape Town (SAST). Please confirm congregational times with your local Masjid.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [
+   {
+    "city_id": "ZA/cape-town",
+    "reason": "The Muslim Judicial Council publishes its own Cape Town timetable, which differs from the Jamiatul Ulama KZN perpetual timetables."
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No state authority; two major ulama bodies publish timetables on their own sites (Jamiatul Ulama KZN for 400+ southern African cities, MJC for Cape Town). | a1: The official timetables are published, but no page found states the angles or minute offsets. | a2: The MJC publishes a calculated Cape Town timetable but states no parameters.",
+   "doubts": [
+    "Jamiatul Ulama South Africa (Gauteng) was not researched; it may publish its own Gauteng timetable.",
+    "Neither body states its angles on the pages found; a linked Darul Ihsan 'Salaah Times Guide' PDF on jamiat.org.za returns 404.",
+    "Fajr/Isha angles, offsets not stated; the method guide PDF (Darul Ihsan) link is dead (404).",
+    "The one-day fit in notes is my own inference, not evidence; the owner can fit the full perpetual tables.",
+    "Angles, Asr school and offsets not stated; app sites claim MWL 18/17 (secondary, unverified).",
+    "The one-day fit in notes is my own inference, not evidence."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: Jamiatul Ulama South Africa (Gauteng) was not researched; it may publish its own Gauteng timetable.",
+    "authorities: Neither body states its angles on the pages found; a linked Darul Ihsan 'Salaah Times Guide' PDF on jamiat.org.za returns 404."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:25Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "city_list",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://jamiat.org.za/",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "domain": "mjc.org.za",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "domain": "mjc.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "domain": "mjc.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: Jamiatul Ulama South Africa (Gauteng) was not researched; it may publish its own Gauteng timetable.; authorities: Neither body states its angles on the pages found; a linked Darul Ihsan 'Salaah Times Guide' PDF on jamiat.org.za returns 404.)"
+  ]
+ }
+}

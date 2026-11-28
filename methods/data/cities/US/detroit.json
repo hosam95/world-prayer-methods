@@ -1,0 +1,185 @@
+{
+ "city_id": "US/detroit",
+ "city": "Detroit",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "US/detroit",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 15,
+     "isha_angle": 15
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.fiveprayer.app/prayer-times/dearborn",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app marketing page)",
+    "quote": "Dearborn's masjids are not uniform in their calculation method, reflecting the city's diverse Arab Muslim community, which includes Lebanese, Yemeni, Iraqi, and Palestinian communities alongside South Asian and African American Muslims. The ISNA method (15 degrees for Fajr and Isha) is widely used, particularly by larger institutions.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 15,
+     "isha_angle": 15
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://moonsighting.com/how-we.html",
+    "source_type": "primary",
+    "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+    "quote": "For Sunni's, actual sunset is 3 minutes after theoretical sunset; for Shi'aas it is 17 minutes after theoretical sunset.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "offsets_min": {
+      "maghrib": 3
+     }
+    },
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Metro Detroit (Dearborn) has a large Shia community besides Sunni masjids; methods differ between masjids (ISNA common, Egyptian 19.5/17.5 also reported by a secondary app page) and Shia practice delays Maghrib.",
+   "doubts": [
+    "The USA has no state or federal religious authority; each masjid chooses FCNA/ISNA 15/15 (a1), moonsighting.com (a2) or another method.",
+    "Islamic Center of America (Dearborn, Shia) publishes its own daily times (icofa.com/prayer-times, loaded by script, no method stated). Its static fallback showed Fajr 6:08, Zuhr 12:29, Maghrib 5:32, Isha 6:28; for 2026-11-23 my own computation gives sunset ~17:05 and noon ~12:19, which would mean Maghrib ~27 min after sunset (Shia-style delay), but the date of those values is unknown. Not quotable; needs a Shia (Ja'fari/marja') source.",
+    "No Shia institution's stated parameters (e.g. Ja'fari 16/14/4°) were found for Detroit; FivePrayer's Egyptian-method claim is an unverified app marketing page."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+   "source_type": "secondary",
+   "publisher": "International Astronomical Center (ICOP)",
+   "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+   "source_type": "secondary",
+   "publisher": "International Astronomical Center (ICOP)",
+   "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/dearborn",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ]
+   },
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split",
+   "Qwen: contested (The USA has no state or federal religious authority; each masjid chooses FCNA/ISNA 15/15 (a1), moonsighting.com (a2) or another method.; Islamic Center of America (Dearborn, Shia) publishes its own daily times (icofa.com/prayer-times, loaded by script, no method stated). Its static fallback showed Fajr 6:08, Zuhr 12:29, Maghrib 5:32, Isha 6:28; for 2026-11-23 my own computation gives sunset ~17:05)",
+   "Qwen: contested (authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.; authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).)"
+  ]
+ }
+}

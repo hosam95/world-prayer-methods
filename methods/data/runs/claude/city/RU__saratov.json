@@ -1,0 +1,105 @@
+{
+ "city_id": "RU/saratov",
+ "applies": "regional",
+ "authority_id": null,
+ "new_authority": {
+  "id": "c1",
+  "name": "Spiritual Administration of Muslims of Saratov Oblast (DUMSO)",
+  "name_original": "Духовное управление мусульман Саратовской области",
+  "type": "religious_council",
+  "scope": "region",
+  "regions": [
+   "Saratov Oblast"
+  ],
+  "cities": [
+   "RU/saratov"
+  ],
+  "community": "Sunni",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "dhuhr": 5
+   },
+   "notes": "Monthly Saratov timetable on dumso.ru/raspisanie. Dhuhr = solar noon (midpoint of sunrise and sunset) + 5 min; the page says the times include 5 added minutes (whether for all prayers is unclear). Congregational Dhuhr at the mosque 13:15. Nov 2026 table: Isha exactly 100 min after Maghrib every day (own arithmetic, not stated)."
+  },
+  "official_timetable_url": "https://dumso.ru/raspisanie"
+ },
+ "differs_from_country": true,
+ "edge_cases": [
+  "high_latitude",
+  "regional_authority",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://dumso.ru/raspisanie",
+   "source_type": "primary",
+   "publisher": "DUMSO (dumso.ru)",
+   "quote": "Официальный сайт Централизованной религиозной организации «Духовное управление мусульман Саратовской области»",
+   "quote_language": "ru",
+   "quote_gloss_en": "Official site of the centralised religious organisation 'Spiritual Administration of Muslims of Saratov Oblast'.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://dumso.ru/raspisanie",
+   "source_type": "primary",
+   "publisher": "DUMSO (dumso.ru)",
+   "quote": "Расписание намазов Фаджр 6.48 Шурук 8.27 Зухр 12.50 » Аср 15.14 Магриб 17.02 Иша 18.42 (г. Саратов)",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer timetable (Saratov city), 23 Nov 2026: Fajr 6.48, sunrise 8.27, Dhuhr 12.50, Asr 15.14, Maghrib 17.02, Isha 18.42.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "parameters",
+   "source_url": "https://dumso.ru/raspisanie",
+   "source_type": "primary",
+   "publisher": "DUMSO (dumso.ru)",
+   "quote": "Полдень (зенит)= 4.51+7.51=12.42 Зухр-уля -намаз=12.42+5=12.47 Время намазов указано с учетом добавленных 5 минут",
+   "quote_language": "ru",
+   "quote_gloss_en": "Noon (zenith) = 4:51 + 7:51 = 12:42; Dhuhr = 12:42 + 5 = 12:47. The prayer times are given including 5 added minutes.",
+   "supports": {
+    "offsets_min": {
+     "dhuhr": 5
+    }
+   },
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://dumso.ru/raspisanie",
+   "source_type": "primary",
+   "publisher": "DUMSO (dumso.ru)",
+   "quote": "В мечети Зухр намаз совершается в 13.15",
+   "quote_language": "ru",
+   "quote_gloss_en": "In the mosque the Dhuhr prayer is held at 13.15 (congregational time, not the start time).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "The Saratov regional DUM publishes its own monthly Saratov timetable with a stated +5 min Dhuhr rule; the national DUM RF (a1) has no Saratov table found, and Saratov is not in TsDUM's list.",
+  "doubts": [
+   "Fajr/Isha method not stated; in Nov 2026 Isha is always Maghrib + 100 min and Fajr 95-101 min before sunrise (own arithmetic), which may be a fixed interval rather than an angle.",
+   "Asr appears Hanafi (my own solar computation for 23 Nov puts Hanafi Asr ~15:13 vs table 15.14), not stated on the page.",
+   "Whether the '5 added minutes' apply to every prayer or only Dhuhr is unclear; the summer (June) table and any white-night rule were not seen (only the current month is shown).",
+   "DUMSO's affiliation (DUM RF or other) is not stated on the page."
+  ],
+  "contested": false
+ }
+}

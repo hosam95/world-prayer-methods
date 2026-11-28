@@ -1,0 +1,857 @@
+{
+ "iso2": "EG",
+ "country": "Egypt",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 306,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "EG",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Egyptian General Authority of Survey",
+      "name_original": "الهيئة المصرية العامة للمساحة",
+      "type": "official_timetable_publisher",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.esa.gov.eg/praytimes.aspx"
+     },
+     {
+      "id": "a2",
+      "name": "Egyptian Dar al-Ifta (Egyptian Fatwa Authority)",
+      "name_original": "دار الإفتاء المصرية",
+      "type": "fatwa_body",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+       "EG/al-qahirah-cairo",
+       "EG/alexandria",
+       "EG/luxor",
+       "EG/el-mansura",
+       "EG/al-zaqaziq",
+       "EG/asyut",
+       "EG/el-mahalla-el-kubra",
+       "EG/suhaj",
+       "EG/tanta",
+       "EG/port-said",
+       "EG/faiyum",
+       "EG/damietta",
+       "EG/beni-suef",
+       "EG/al-ismailiya",
+       "EG/damanhur",
+       "EG/suez",
+       "EG/al-minya"
+      ],
+      "community": null,
+      "official_timetable_url": "https://www.dar-alifta.org/ar/prayer"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+      "source_type": "primary",
+      "publisher": "الهيئة المصرية العامة للمساحة (Egyptian General Authority of Survey)",
+      "quote": "وتتحمل الإدارة العامة للجيودسيا والحساب بالهيئة المصرية العامة مسئولية حساب مواقيت الصلاة الخمس يومياً بالإضافة إلى صلاة العيدين وصلاة الضحى.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The General Administration of Geodesy and Calculation of the Egyptian General Authority of Survey is responsible for calculating the times of the five daily prayers each day, in addition to the two Eid prayers and the Dhuha prayer.",
+      "supports": {},
+      "retrieved_at": "2026-07-18"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.elwatannews.com/news/details/7208182",
+      "source_type": "secondary",
+      "publisher": "El Watan (الوطن)",
+      "quote": "أتاحت الهيئة المصرية العامة للمساحة، خدمة معرفة إمساكية شهر رمضان ومعرفة مواقيت الصلاة في كل محافظات الجمهورية من خلال موقعها الرسمي على الإنترنت، مؤكدة أن الإدارة العامة للجيودسيا والحساب بالهيئة هي التي تتحمل مسئولية حساب مواقيت الصلاة الخمس يومياً بالإضافة إلى صلاة العيدين وصلاة الضحى.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Egyptian General Authority of Survey made available, via its official website, a service to look up the Ramadan imsakiya and the prayer times in every governorate of the republic, confirming that its General Administration of Geodesy and Calculation is responsible for calculating the five daily prayer times plus the Eid and Dhuha prayers.",
+      "supports": {},
+      "retrieved_at": "2026-07-18"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://www.dar-alifta.org/ar/prayer",
+      "source_type": "primary",
+      "publisher": "دار الإفتاء المصرية (Egyptian Dar al-Ifta)",
+      "quote": "دار الإفتاء المصرية هي منظمة حكومية غير ربحية تعمل بشكل مستقل على المستوى الإقليمي، وتقدم إرشادات عملية ذات صلة للمسلمين لمساعدتهم على ممارسة شعائرهم",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Egyptian Dar al-Ifta is a non-profit governmental body that operates independently at the regional level and provides practical relevant guidance to Muslims to help them practice their rituals.",
+      "supports": {},
+      "retrieved_at": "2026-07-18"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "EG",
+      "source_url": "https://www.elwatannews.com/news/details/7208182",
+      "quote": "لمعرفة إمساكية شهر رمضان كاملة من خلال موقع الهيئة، يتم الدخول على موقع الهيئة من هنا (https://www.esa.gov.eg/Emskaya.aspx).",
+      "quote_language": "ar",
+      "why": "Gives a second official ESA timetable endpoint (imsakiya by governorate and city) beyond praytimes.aspx."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Egyptian General Authority of Survey is documented as the state body responsible for computing and publishing prayer times for all governorates (primary page quote plus press confirmation), and the state Dar al-Ifta also publishes a nationwide city-list timetable; the AlAdhan/ITL method name 'Egyptian General Authority of Survey' matches the official publisher. Confidence is medium rather than high because the ESA page is JavaScript-heavy, so the primary quote was verified only via a search snippet, not a full page render.",
+     "doubts": [
+      "The ESA praytimes.aspx page returned almost no extractable text on direct fetch; its primary quote rests on the search-engine snippet of that URL.",
+      "Whether Dar al-Ifta's per-city times are identical to ESA's was not verified (parameters are out of scope).",
+      "The Ministry of Awqaf (وزارة الأوقاف) also has an official platform (awkafonline.gov.eg) but I found no direct evidence on it of who computes/publishes the prayer times.",
+      "The Dar al-Ifta role quote appears to come from the page's meta/description text, which may not render as body text."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 361,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 19.5,
+      "isha_angle": 17.5,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Official timetable page (esa.gov.eg/praytimes.aspx) gives daily times per city but publishes no calculation angles or offsets; the angles 19.5/17.5 come from secondary sources describing the authority's official method (consistent across multiple sites and with the ITL hint). Maghrib appears to be plain sunset; no high-latitude rule or precaution offsets found (Egypt's max |latitude| ~31.4° makes one unlikely to be needed)."
+     },
+     "official_timetable_url": "https://www.esa.gov.eg/praytimes.aspx",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+       "source_type": "primary",
+       "publisher": "Egyptian General Authority of Survey",
+       "quote": "وتتحمل الإدارة العامة للجيودسيا والحساب بالهيئة المصرية العامة مسئولية حساب مواقيت الصلاة الخمس يومياً بالإضافة إلى صلاة العيدين وصلاة الضحى.",
+       "quote_language": "ar",
+       "quote_gloss_en": "The General Administration of Geodesy and Computation at the Egyptian General Authority of Survey bears the responsibility of calculating the times of the five daily prayers daily, in addition to the Eid prayers and the Dhuha prayer.",
+       "supports": {},
+       "retrieved_at": "2026-07-08"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://calculatorvip.com/prayer-times/egypt/cairo",
+       "source_type": "secondary",
+       "publisher": "calculatorvip.com",
+       "quote": "تُحسب مواقيت الصلاة فيها بطريقة الهيئة المصرية العامة للمساحة المعتمدة رسمياً في مصر (زاوية فجر 19.5° وزاوية عشاء 17.5°)، وفق مذهب الجمهور في حساب العصر.",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer times there are computed by the method of the Egyptian General Authority of Survey officially adopted in Egypt (Fajr angle 19.5° and Isha angle 17.5°), following the majority madhab in computing Asr.",
+       "supports": {
+        "fajr_angle": 19.5,
+        "isha_angle": 17.5,
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-07-08"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://yemen-press.net/news190461.html",
+       "source_type": "secondary",
+       "publisher": "yemen-press.net",
+       "quote": "تكشف الهيئة المصرية العامة للمساحة أن السر يكمن في زاويتين محددتين: 19.5° تحت الأفق لصلاة الفجر، و17.5° لصلاة العشاء.",
+       "quote_language": "ar",
+       "quote_gloss_en": "The Egyptian General Authority of Survey reveals that the secret lies in two specific angles: 19.5° below the horizon for Fajr prayer, and 17.5° for Isha prayer.",
+       "supports": {
+        "fajr_angle": 19.5,
+        "isha_angle": 17.5
+       },
+       "retrieved_at": "2026-07-08"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://timesprayer.com/prayer-times-cities-egypt.html",
+       "source_type": "secondary",
+       "publisher": "timesprayer.com",
+       "quote": "طريقة حساب العصر: شافعي، حنبلي، مالكي",
+       "quote_language": "ar",
+       "quote_gloss_en": "Asr calculation method: Shafi'i, Hanbali, Maliki (i.e. standard, shadow = 1x object, not hanafi)",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-07-08"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Multiple independent secondary sources consistently state Fajr 19.5° and Isha 17.5° for the Egyptian General Authority of Survey's officially adopted method, and the official page confirms the authority as the national timetable publisher, but no primary document (page, regulation or calendar) stating the angles was found.",
+      "doubts": [
+       "The official esa.gov.eg page states no angles, no offsets and no high-latitude rule, so 19.5/17.5 rest on secondary sources only.",
+       "No evidence found for fixed minute offsets per prayer or a Ramadan change in Isha.",
+       "Asr school is inferred as standard from 'المذاهب: شافعي، حنبلي، مالكي / مذهب الجمهور' in secondaries, not from a primary source.",
+       "High-latitude rule not documented (Egypt's max |latitude| ~31.4° likely makes it moot)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 609,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": 19.5,
+      "isha_angle": 17.5,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Dar al-Ifta's timetables are produced in coordination with, and its fatwa (4021, Sh. Shawki Allam) mandates following, the Egyptian General Authority of Survey (a1) almanac, so a2 inherits a1's method: Fajr 19.5°, Isha 17.5°, Maghrib at sunset, Asr shadow = 1x object (Shafi'i/Maliki/Hanbali). Dar al-Ifta's site (dar-alifta.org) blocked all automated fetches; the fatwa text was verified via a verbatim mirror and news quotes. No fixed minute offsets, no Ramadan change, and no high-latitude rule were found (max |latitude| of listed cities is 31.4°). A 2018 letter from the National Institute of Astronomical and Geophysical Researches proposed changing Fajr to 14.7°, which Dar al-Ifta rejected."
+     },
+     "official_timetable_url": "https://www.dar-alifta.org/ar/prayer",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://www.elbalad.news/5849777",
+       "source_type": "secondary",
+       "publisher": "Elbalad News, quoting دار الإفتاء المصرية",
+       "quote": "وذكرت أن توقيت الفجر الصادق المعمول به حاليًّا في مصر (وهو عند زاوية انخفاض الشمس تحت الأفق الشرقي بمقدار 19.5°) هو التوقيت الصحيح قطعًا، ولا اعتبار بغير ذلك.",
+       "quote_language": "ar",
+       "quote_gloss_en": "It stated that the true Fajr time currently in force in Egypt (which is at an angle of 19.5° of the sun's depression below the eastern horizon) is the correct time with certainty, and no regard is had to anything else.",
+       "supports": {
+        "fajr_angle": 19.5
+       },
+       "retrieved_at": "2026-02-26"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://www.elwatannews.com/news/details/3421165",
+       "source_type": "secondary",
+       "publisher": "El-Watan News, quoting دار الإفتاء المصرية",
+       "quote": "من جانبها، أكدت دار الإفتاء أن توقيت الفجر المعمول به حالياً فى مصر عند زاوية انخفاض الشمس تحت الأفق الشرقى بمقدار 19.5 درجة.",
+       "quote_language": "ar",
+       "quote_gloss_en": "For its part, Dar al-Ifta affirmed that the Fajr time currently in use in Egypt is at an angle of 19.5 degrees of the sun's depression below the eastern horizon.",
+       "supports": {
+        "fajr_angle": 19.5
+       },
+       "retrieved_at": "2026-02-26"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://almomenoon1.0wn0.com/t14024-%D8%B7%D9%84%D8%A8-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%88%D9%82%D8%AA-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D8%AC%D8%B1",
+       "source_type": "secondary",
+       "publisher": "Forum post reproducing full text of دار الإفتاء المصرية fatwa No. 4021 (fatwa/details/13816 on dar-alifta.org)",
+       "quote": "الحق الذي يجب المصير إليه والعمل عليه، ولا يجوز العدول عنه: هو أن توقيت الفجر المعمول به حاليًّا في مصر (وهو عند زاوية انخفاض الشمس تحت الأفق الشرقي بمقدار 19.5°) هو التوقيت الصحيح قطعًا",
+       "quote_language": "ar",
+       "quote_gloss_en": "The right that must be adhered to, with no deviation permitted: the Fajr time currently in force in Egypt (at an angle of 19.5° of the sun's depression below the eastern horizon) is the correct time with certainty.",
+       "supports": {
+        "fajr_angle": 19.5
+       },
+       "retrieved_at": "2026-02-26"
+      },
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://www.elbalad.news/5849777",
+       "source_type": "secondary",
+       "publisher": "Elbalad News, quoting دار الإفتاء المصرية",
+       "quote": "وأجابت دار الإفتاء ، على السؤال، بأنه يجب اتباع التقويم الذي تصدره هيئة المساحة المصرية في تحديد أوقات الصلوات؛ لأنه تقويم صحيح ثابِتٌ بإقرارِ المُتخصِّصين.",
+       "quote_language": "ar",
+       "quote_gloss_en": "Dar al-Ifta answered that it is obligatory to follow the almanac issued by the Egyptian General Authority of Survey in determining prayer times, because it is a correct almanac confirmed by the specialists.",
+       "supports": {},
+       "retrieved_at": "2026-02-26"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://calculatorvip.com/prayer-times/egypt",
+       "source_type": "secondary",
+       "publisher": "calculatorvip.com (prayer-time calculator site)",
+       "quote": "تعتمد مصر طريقة \"الهيئة المصرية العامة للمساحة\" الرسمية، بزاوية فجر 19.5° وحساب عشاء 17.5°. هذه الطريقة هي المتبعة في مساجد الدولة وعلى الإذاعة والتلفزيون الرسميين.",
+       "quote_language": "ar",
+       "quote_gloss_en": "Egypt adopts the official method of the Egyptian General Authority of Survey, with a Fajr angle of 19.5° and an Isha calculation of 17.5°. This is the method used in the country's mosques and on official radio and television.",
+       "supports": {
+        "fajr_angle": 19.5,
+        "isha_angle": 17.5
+       },
+       "retrieved_at": "2026-02-26"
+      },
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://calculatorvip.com/prayer-times/egypt",
+       "source_type": "secondary",
+       "publisher": "calculatorvip.com (prayer-time calculator site)",
+       "quote": "الهيئة المصرية العامة للمساحة + وزارة الأوقاف + دار الإفتاء",
+       "quote_language": "ar",
+       "quote_gloss_en": "The Egyptian General Authority of Survey + Ministry of Awqaf + Dar al-Ifta (listed as Egypt's official reference for prayer times).",
+       "supports": {},
+       "retrieved_at": "2026-02-26"
+      },
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://calculatorvip.com/prayer-times/egypt",
+       "source_type": "secondary",
+       "publisher": "calculatorvip.com (prayer-time calculator site)",
+       "quote": "المذهب المعتمد رسمياً هو مذهب الشافعي والمالكي والحنبلي. هذا يعني أن وقت العصر يبدأ عندما يصبح ظل الشيء مساوياً لطوله بعد ظل الزوال (الطريقة القياسية).",
+       "quote_language": "ar",
+       "quote_gloss_en": "The officially adopted school is the Shafi'i, Maliki and Hanbali school. This means Asr time begins when an object's shadow equals its length after the transit shadow (the standard method).",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-02-26"
+      }
+     ],
+     "findings": [
+      {
+       "category": "official_timetable",
+       "country": "EG",
+       "source_url": "https://www.elwatannews.com/news/details/3421165",
+       "quote": "يتم دراسة أى أبحاث قادمة من معهد البحوث الفلكية، ويجرى إعداد التوقيتات الخاصة بالصلاة، وإرسالها إلى مؤسسة الأزهر ودار الإفتاء وهيئة الأوقاف، لاعتمادها والموافقة عليها بما يراعى الشأن العام للمسلمين",
+       "quote_language": "ar",
+       "why": "Confirms for a1 (Egyptian General Authority of Survey) that it computes the prayer times for all of Egypt and sends them to al-Azhar, Dar al-Ifta and the Awqaf Authority for approval — the workflow a2's timetables depend on."
+      },
+      {
+       "category": "data_error",
+       "country": "EG",
+       "source_url": "https://www.elwatannews.com/news/details/3421165",
+       "quote": "وكان توقيت أذان الفجر أثار جدلاً كبيرًا خلال الأيام الماضية، خاصة على مواقع التواصل الاجتماعى، بدعوى أن الأذان الخاص بموعد صلاة الفجر فى مكة المكرمة فى بعض الأوقات يحين بعد القاهرة.",
+       "quote_language": "ar",
+       "why": "Documents the 2018 Fajr-angle controversy (19.5° vs the institute's proposed 14.7°) that caused a2 to reaffirm 19.5°, relevant to judging contested values for Egyptian/Eastern timetables in app databases."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Fajr 19.5° is stated in Dar al-Ifta's own fatwa (4021) and reaffirmed in its official statements, but dar-alifta.org blocked automated retrieval, so quotes were verified via a verbatim mirror and news; Isha 17.5° comes only from secondary sources describing the Survey Authority method that Dar al-Ifta mandates.",
+      "doubts": [
+       "dar-alifta.org could not be fetched directly (all fetches failed), so no primary-source quote is on file",
+       "Isha 17.5° has no Dar al-Ifta or Survey Authority statement of its own; only secondary calculator sources (consistent with the ITL hint)",
+       "No source found for Maghrib definition beyond sunset, minute offsets, Ramadan rules, or any high-latitude rule for Egypt",
+       "Asr 'standard' school is inferred from the same secondary calculator site, not from an Egyptian authority statement"
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "EG/al-qahirah-cairo",
+     "place_name": "القاهرة",
+     "rows": [
+      {
+       "date": "2026-10-13",
+       "fajr": "05:29",
+       "sunrise": "06:55",
+       "dhuhr": "12:41",
+       "asr": "15:58",
+       "maghrib": "18:27",
+       "isha": "19:44"
+      }
+     ],
+     "column_notes": "Columns: فجر, شروق, ظهر, عصر, مغرب, عشاء.",
+     "notes": "Page shows one day (2026-10-13) for many cities; only Cairo row copied. 12-hour times with ص/م converted to 24-hour; minutes printed unpadded on some rows (e.g. 7:1)."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "EG",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Egyptian General Authority of Survey",
+    "name_original": "الهيئة المصرية العامة للمساحة",
+    "type": "official_timetable_publisher",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "parameters": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Official timetable page (esa.gov.eg/praytimes.aspx) gives daily times per city but publishes no calculation angles or offsets; the angles 19.5/17.5 come from secondary sources describing the authority's official method (consistent across multiple sites and with the ITL hint). Maghrib appears to be plain sunset; no high-latitude rule or precaution offsets found (Egypt's max |latitude| ~31.4° makes one unlikely to be needed)."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Egyptian Dar al-Ifta (Egyptian Fatwa Authority)",
+    "name_original": "دار الإفتاء المصرية",
+    "type": "fatwa_body",
+    "scope": "city_list",
+    "regions": [],
+    "cities": [
+     "EG/al-qahirah-cairo",
+     "EG/alexandria",
+     "EG/luxor",
+     "EG/el-mansura",
+     "EG/al-zaqaziq",
+     "EG/asyut",
+     "EG/el-mahalla-el-kubra",
+     "EG/suhaj",
+     "EG/tanta",
+     "EG/port-said",
+     "EG/faiyum",
+     "EG/damietta",
+     "EG/beni-suef",
+     "EG/al-ismailiya",
+     "EG/damanhur",
+     "EG/suez",
+     "EG/al-minya"
+    ],
+    "community": null,
+    "official_timetable_url": "https://www.dar-alifta.org/ar/prayer",
+    "parameters": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Dar al-Ifta's timetables are produced in coordination with, and its fatwa (4021, Sh. Shawki Allam) mandates following, the Egyptian General Authority of Survey (a1) almanac, so a2 inherits a1's method: Fajr 19.5°, Isha 17.5°, Maghrib at sunset, Asr shadow = 1x object (Shafi'i/Maliki/Hanbali). Dar al-Ifta's site (dar-alifta.org) blocked all automated fetches; the fatwa text was verified via a verbatim mirror and news quotes. No fixed minute offsets, no Ramadan change, and no high-latitude rule were found (max |latitude| of listed cities is 31.4°). A 2018 letter from the National Institute of Astronomical and Geophysical Researches proposed changing Fajr to 14.7°, which Dar al-Ifta rejected."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "source_type": "primary",
+    "publisher": "الهيئة المصرية العامة للمساحة (Egyptian General Authority of Survey)",
+    "quote": "وتتحمل الإدارة العامة للجيودسيا والحساب بالهيئة المصرية العامة مسئولية حساب مواقيت الصلاة الخمس يومياً بالإضافة إلى صلاة العيدين وصلاة الضحى.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The General Administration of Geodesy and Calculation of the Egyptian General Authority of Survey is responsible for calculating the times of the five daily prayers each day, in addition to the two Eid prayers and the Dhuha prayer.",
+    "supports": {},
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.elwatannews.com/news/details/7208182",
+    "source_type": "secondary",
+    "publisher": "El Watan (الوطن)",
+    "quote": "أتاحت الهيئة المصرية العامة للمساحة، خدمة معرفة إمساكية شهر رمضان ومعرفة مواقيت الصلاة في كل محافظات الجمهورية من خلال موقعها الرسمي على الإنترنت، مؤكدة أن الإدارة العامة للجيودسيا والحساب بالهيئة هي التي تتحمل مسئولية حساب مواقيت الصلاة الخمس يومياً بالإضافة إلى صلاة العيدين وصلاة الضحى.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Egyptian General Authority of Survey made available, via its official website, a service to look up the Ramadan imsakiya and the prayer times in every governorate of the republic, confirming that its General Administration of Geodesy and Calculation is responsible for calculating the five daily prayer times plus the Eid and Dhuha prayers.",
+    "supports": {},
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.dar-alifta.org/ar/prayer",
+    "source_type": "primary",
+    "publisher": "دار الإفتاء المصرية (Egyptian Dar al-Ifta)",
+    "quote": "دار الإفتاء المصرية هي منظمة حكومية غير ربحية تعمل بشكل مستقل على المستوى الإقليمي، وتقدم إرشادات عملية ذات صلة للمسلمين لمساعدتهم على ممارسة شعائرهم",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Egyptian Dar al-Ifta is a non-profit governmental body that operates independently at the regional level and provides practical relevant guidance to Muslims to help them practice their rituals.",
+    "supports": {},
+    "retrieved_at": "2026-07-18"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "source_type": "primary",
+    "publisher": "Egyptian General Authority of Survey",
+    "quote": "وتتحمل الإدارة العامة للجيودسيا والحساب بالهيئة المصرية العامة مسئولية حساب مواقيت الصلاة الخمس يومياً بالإضافة إلى صلاة العيدين وصلاة الضحى.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The General Administration of Geodesy and Computation at the Egyptian General Authority of Survey bears the responsibility of calculating the times of the five daily prayers daily, in addition to the Eid prayers and the Dhuha prayer.",
+    "supports": {},
+    "retrieved_at": "2026-07-08"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://calculatorvip.com/prayer-times/egypt/cairo",
+    "source_type": "secondary",
+    "publisher": "calculatorvip.com",
+    "quote": "تُحسب مواقيت الصلاة فيها بطريقة الهيئة المصرية العامة للمساحة المعتمدة رسمياً في مصر (زاوية فجر 19.5° وزاوية عشاء 17.5°)، وفق مذهب الجمهور في حساب العصر.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times there are computed by the method of the Egyptian General Authority of Survey officially adopted in Egypt (Fajr angle 19.5° and Isha angle 17.5°), following the majority madhab in computing Asr.",
+    "supports": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5,
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-07-08"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://yemen-press.net/news190461.html",
+    "source_type": "secondary",
+    "publisher": "yemen-press.net",
+    "quote": "تكشف الهيئة المصرية العامة للمساحة أن السر يكمن في زاويتين محددتين: 19.5° تحت الأفق لصلاة الفجر، و17.5° لصلاة العشاء.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Egyptian General Authority of Survey reveals that the secret lies in two specific angles: 19.5° below the horizon for Fajr prayer, and 17.5° for Isha prayer.",
+    "supports": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5
+    },
+    "retrieved_at": "2026-07-08"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://timesprayer.com/prayer-times-cities-egypt.html",
+    "source_type": "secondary",
+    "publisher": "timesprayer.com",
+    "quote": "طريقة حساب العصر: شافعي، حنبلي، مالكي",
+    "quote_language": "ar",
+    "quote_gloss_en": "Asr calculation method: Shafi'i, Hanbali, Maliki (i.e. standard, shadow = 1x object, not hanafi)",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-07-08"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.elbalad.news/5849777",
+    "source_type": "secondary",
+    "publisher": "Elbalad News, quoting دار الإفتاء المصرية",
+    "quote": "وذكرت أن توقيت الفجر الصادق المعمول به حاليًّا في مصر (وهو عند زاوية انخفاض الشمس تحت الأفق الشرقي بمقدار 19.5°) هو التوقيت الصحيح قطعًا، ولا اعتبار بغير ذلك.",
+    "quote_language": "ar",
+    "quote_gloss_en": "It stated that the true Fajr time currently in force in Egypt (which is at an angle of 19.5° of the sun's depression below the eastern horizon) is the correct time with certainty, and no regard is had to anything else.",
+    "supports": {
+     "fajr_angle": 19.5
+    },
+    "retrieved_at": "2026-02-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.elwatannews.com/news/details/3421165",
+    "source_type": "secondary",
+    "publisher": "El-Watan News, quoting دار الإفتاء المصرية",
+    "quote": "من جانبها، أكدت دار الإفتاء أن توقيت الفجر المعمول به حالياً فى مصر عند زاوية انخفاض الشمس تحت الأفق الشرقى بمقدار 19.5 درجة.",
+    "quote_language": "ar",
+    "quote_gloss_en": "For its part, Dar al-Ifta affirmed that the Fajr time currently in use in Egypt is at an angle of 19.5 degrees of the sun's depression below the eastern horizon.",
+    "supports": {
+     "fajr_angle": 19.5
+    },
+    "retrieved_at": "2026-02-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://almomenoon1.0wn0.com/t14024-%D8%B7%D9%84%D8%A8-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%88%D9%82%D8%AA-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D8%AC%D8%B1",
+    "source_type": "secondary",
+    "publisher": "Forum post reproducing full text of دار الإفتاء المصرية fatwa No. 4021 (fatwa/details/13816 on dar-alifta.org)",
+    "quote": "الحق الذي يجب المصير إليه والعمل عليه، ولا يجوز العدول عنه: هو أن توقيت الفجر المعمول به حاليًّا في مصر (وهو عند زاوية انخفاض الشمس تحت الأفق الشرقي بمقدار 19.5°) هو التوقيت الصحيح قطعًا",
+    "quote_language": "ar",
+    "quote_gloss_en": "The right that must be adhered to, with no deviation permitted: the Fajr time currently in force in Egypt (at an angle of 19.5° of the sun's depression below the eastern horizon) is the correct time with certainty.",
+    "supports": {
+     "fajr_angle": 19.5
+    },
+    "retrieved_at": "2026-02-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.elbalad.news/5849777",
+    "source_type": "secondary",
+    "publisher": "Elbalad News, quoting دار الإفتاء المصرية",
+    "quote": "وأجابت دار الإفتاء ، على السؤال، بأنه يجب اتباع التقويم الذي تصدره هيئة المساحة المصرية في تحديد أوقات الصلوات؛ لأنه تقويم صحيح ثابِتٌ بإقرارِ المُتخصِّصين.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Dar al-Ifta answered that it is obligatory to follow the almanac issued by the Egyptian General Authority of Survey in determining prayer times, because it is a correct almanac confirmed by the specialists.",
+    "supports": {},
+    "retrieved_at": "2026-02-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://calculatorvip.com/prayer-times/egypt",
+    "source_type": "secondary",
+    "publisher": "calculatorvip.com (prayer-time calculator site)",
+    "quote": "تعتمد مصر طريقة \"الهيئة المصرية العامة للمساحة\" الرسمية، بزاوية فجر 19.5° وحساب عشاء 17.5°. هذه الطريقة هي المتبعة في مساجد الدولة وعلى الإذاعة والتلفزيون الرسميين.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Egypt adopts the official method of the Egyptian General Authority of Survey, with a Fajr angle of 19.5° and an Isha calculation of 17.5°. This is the method used in the country's mosques and on official radio and television.",
+    "supports": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5
+    },
+    "retrieved_at": "2026-02-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://calculatorvip.com/prayer-times/egypt",
+    "source_type": "secondary",
+    "publisher": "calculatorvip.com (prayer-time calculator site)",
+    "quote": "الهيئة المصرية العامة للمساحة + وزارة الأوقاف + دار الإفتاء",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Egyptian General Authority of Survey + Ministry of Awqaf + Dar al-Ifta (listed as Egypt's official reference for prayer times).",
+    "supports": {},
+    "retrieved_at": "2026-02-26"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://calculatorvip.com/prayer-times/egypt",
+    "source_type": "secondary",
+    "publisher": "calculatorvip.com (prayer-time calculator site)",
+    "quote": "المذهب المعتمد رسمياً هو مذهب الشافعي والمالكي والحنبلي. هذا يعني أن وقت العصر يبدأ عندما يصبح ظل الشيء مساوياً لطوله بعد ظل الزوال (الطريقة القياسية).",
+    "quote_language": "ar",
+    "quote_gloss_en": "The officially adopted school is the Shafi'i, Maliki and Hanbali school. This means Asr time begins when an object's shadow equals its length after the transit shadow (the standard method).",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-02-26"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "EG",
+    "source_url": "https://www.elwatannews.com/news/details/7208182",
+    "quote": "لمعرفة إمساكية شهر رمضان كاملة من خلال موقع الهيئة، يتم الدخول على موقع الهيئة من هنا (https://www.esa.gov.eg/Emskaya.aspx).",
+    "quote_language": "ar",
+    "why": "Gives a second official ESA timetable endpoint (imsakiya by governorate and city) beyond praytimes.aspx."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: The Egyptian General Authority of Survey is documented as the state body responsible for computing and publishing prayer times for all governorates (primary page quote plus press confirmation), and the state Dar al-Ifta also publishes a nationwide city-list timetable; the AlAdhan/ITL method name 'Egyptian General Authority of Survey' matches the official publisher. Confidence is medium rather than high because the ESA page is JavaScript-heavy, so the primary quote was verified only via a search snippet, not a full page render. | a1: Multiple independent secondary sources consistently state Fajr 19.5° and Isha 17.5° for the Egyptian General Authority of Survey's officially adopted method, and the official page confirms the authority as the national timetable publisher, but no primary document (page, regulation or calendar) stating the angles was found. | a2: Fajr 19.5° is stated in Dar al-Ifta's own fatwa (4021) and reaffirmed in its official statements, but dar-alifta.org blocked automated retrieval, so quotes were verified via a verbatim mirror and news; Isha 17.5° comes only from secondary sources describing the Survey Authority method that Dar al-Ifta mandates.",
+   "doubts": [
+    "The ESA praytimes.aspx page returned almost no extractable text on direct fetch; its primary quote rests on the search-engine snippet of that URL.",
+    "Whether Dar al-Ifta's per-city times are identical to ESA's was not verified (parameters are out of scope).",
+    "The Ministry of Awqaf (وزارة الأوقاف) also has an official platform (awkafonline.gov.eg) but I found no direct evidence on it of who computes/publishes the prayer times.",
+    "The Dar al-Ifta role quote appears to come from the page's meta/description text, which may not render as body text.",
+    "The official esa.gov.eg page states no angles, no offsets and no high-latitude rule, so 19.5/17.5 rest on secondary sources only.",
+    "No evidence found for fixed minute offsets per prayer or a Ramadan change in Isha.",
+    "Asr school is inferred as standard from 'المذاهب: شافعي، حنبلي، مالكي / مذهب الجمهور' in secondaries, not from a primary source.",
+    "High-latitude rule not documented (Egypt's max |latitude| ~31.4° likely makes it moot).",
+    "dar-alifta.org could not be fetched directly (all fetches failed), so no primary-source quote is on file",
+    "Isha 17.5° has no Dar al-Ifta or Survey Authority statement of its own; only secondary calculator sources (consistent with the ITL hint)",
+    "No source found for Maghrib definition beyond sunset, minute offsets, Ramadan rules, or any high-latitude rule for Egypt",
+    "Asr 'standard' school is inferred from the same secondary calculator site, not from an Egyptian authority statement"
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a2: dar-alifta.org could not be fetched directly (all fetches failed), so no primary-source quote is on file",
+    "a2: Isha 17.5° has no Dar al-Ifta or Survey Authority statement of its own; only secondary calculator sources (consistent with the ITL hint)",
+    "a2: No source found for Maghrib definition beyond sunset, minute offsets, Ramadan rules, or any high-latitude rule for Egypt",
+    "a2: Asr 'standard' school is inferred from the same secondary calculator site, not from an Egyptian authority statement"
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:15Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['isha_angle']"
+    ],
+    "scope": "city_list",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 14
+  },
+  "claims": [
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.elwatannews.com/news/details/7208182",
+    "domain": "elwatannews.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.dar-alifta.org/ar/prayer",
+    "domain": "dar-alifta.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://calculatorvip.com/prayer-times/egypt/cairo",
+    "domain": "calculatorvip.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://yemen-press.net/news190461.html",
+    "domain": "yemen-press.net",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://timesprayer.com/prayer-times-cities-egypt.html",
+    "domain": "timesprayer.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.elbalad.news/5849777",
+    "domain": "elbalad.news",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.elwatannews.com/news/details/3421165",
+    "domain": "elwatannews.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://almomenoon1.0wn0.com/t14024-%D8%B7%D9%84%D8%A8-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%88%D9%82%D8%AA-%D8%B5%D9%84%D8%A7%D8%A9-%D8%A7%D9%84%D9%81%D8%AC%D8%B1",
+    "domain": "0wn0.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.elbalad.news/5849777",
+    "domain": "elbalad.news",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://calculatorvip.com/prayer-times/egypt",
+    "domain": "calculatorvip.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://calculatorvip.com/prayer-times/egypt",
+    "domain": "calculatorvip.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://calculatorvip.com/prayer-times/egypt",
+    "domain": "calculatorvip.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a2: dar-alifta.org could not be fetched directly (all fetches failed), so no primary-source quote is on file; a2: Isha 17.5° has no Dar al-Ifta or Survey Authority statement of its own; only secondary calculator sources (consistent with the ITL hint); a2: No source found for Maghrib definition beyond sunset, minute offsets, Ramadan rules, or any high-latitude rule for Egypt; a2: Asr 'standard' sch)"
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "city_id": "BF/koudougou",
+ "city": "Koudougou",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BF/koudougou",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No regional or city authority publishing its own daily timetable was found in Burkina Faso; FAIB (a1) acts nationally (it even issued the Eid programme for both Ouagadougou and Bobo-Dioulasso). Low latitude, single time zone.",
+   "doubts": [
+    "FAIB daily-timetable parameters remain unknown (Facebook-only publication).",
+    "Eid-prayer schedules show the Sunni Movement (Mouvement sunnite) holding its own earlier Eid slots in Bobo-Dioulasso; no evidence it publishes different daily prayer times."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://lefaso.net/spip.php?article144516",
+   "source_type": "secondary",
+   "publisher": "Lefaso.net",
+   "quote": "Aussi la FAIB met-elle à la disposition des fidèles musulmans via sa page Facebook, un calendrier de début et de rupture du jeûne par région.",
+   "quote_language": "fr",
+   "quote_gloss_en": "FAIB also provides the Muslim faithful, via its Facebook page, a calendar of the start and breaking of the fast by region.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": "a1",
+  "authority_name": "Federation of Islamic Associations of Burkina (FAIB)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No calculation parameters found for FAIB. The faib.bf domain appears hijacked (homepage now serves casino/spam links; /la-priere/ returns 404). FAIB publishes timetables via its Facebook page (FAIBofficielle), which is login-walled and could not be fetched. A Burkina app page claims Ouagadougou uses the World Islamic League method, but this is an app default, not an FAIB publication. Burkina Faso's max major-city latitude is ~13.6°, so no high-latitude rule would be triggered in practice."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://lefaso.net/spip.php?article144516",
+    "domain": "lefaso.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

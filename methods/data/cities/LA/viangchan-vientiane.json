@@ -1,0 +1,136 @@
+{
+ "city_id": "LA/viangchan-vientiane",
+ "city": "Viangchan (Vientiane)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "LA/viangchan-vientiane",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Azahar Mosque (Cham, Shafi'i) and Vientiane Jamia Mosque (South Asian, Hanafi)",
+   "name_original": null,
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "LA/viangchan-vientiane"
+   ],
+   "community": "local Muslim community",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Two congregations with different madhhabs (Asr school could differ); no published timetable or method found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Azahar_Mosque",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "also called the Cambodia Mosque, Masjid Cambodia, or the Cham Mosque, is a Sunni Islamic mosque that worships in the Shafi'i school tradition, located in an obscure part of the Chanthabuly district of Vientiane, Laos.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "c1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/Vientiane_Jamia_Mosque",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "is a Sunni Islamic mosque that worships in the Hanafi school tradition, located in a lane near the Nam Phu Fountain, in Vientiane, Laos.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Vientiane's two mosques follow different madhhabs (Shafi'i Azahar, Hanafi Jamia), which may mean different Asr times, but neither publishes a timetable or method found online.",
+   "doubts": [
+    "No timetable from either mosque; madhhab difference is only an inference about Asr, not a confirmed timetable difference.",
+    "Calculator sites (IslamicFinder, ihadis, app2mob, etc.) use different defaults (MWL, Karachi, ISNA); none is primary."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:38Z",
+  "authority_id": "c1",
+  "authority_name": "Azahar Mosque (Cham, Shafi'i) and Vientiane Jamia Mosque (South Asian, Hanafi)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Two congregations with different madhhabs (Asr school could differ); no published timetable or method found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Azahar_Mosque",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Vientiane_Jamia_Mosque",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ]
+ }
+}

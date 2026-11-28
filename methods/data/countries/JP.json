@@ -1,0 +1,456 @@
+{
+ "iso2": "JP",
+ "country": "Japan",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "JP",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Tokyo Camii and Diyanet Turkish Culture Center",
+      "name_original": "東京ジャーミイ・ディヤーナト トルコ文化センター",
+      "type": "community_org",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+       "JP/tokyo-tokyo"
+      ],
+      "community": "Sunni (Turkish Diyanet-affiliated mosque)",
+      "official_timetable_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp"
+     },
+     {
+      "id": "a2",
+      "name": "Japan Muslim Association",
+      "name_original": "日本ムスリム協会",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+      "source_type": "primary",
+      "publisher": "Tokyo Camii",
+      "quote": "1. Fajr prayer: 45 minutes before sunrise. 2. Zuhr prayer starts at 12:00.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+      "source_type": "primary",
+      "publisher": "Tokyo Camii",
+      "quote": "Welcome to Tokyo Camii Tokyo Camii and Diyanet Turkish Culture Center.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "http://www.muslim.or.jp/",
+      "source_type": "primary",
+      "publisher": "Japan Muslim Association",
+      "quote": "日本ムスリム協会は、日本における最初のムスリム（イスラーム教徒）団体です。",
+      "quote_language": "ja",
+      "quote_gloss_en": "The Japan Muslim Association is the first Muslim (Islam-believer) organisation in Japan.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [
+     {
+      "city_id": "JP/tokyo-tokyo",
+      "reason": "Tokyo Camii publishes its own monthly Tokyo prayer schedule (Diyanet-affiliated)."
+     }
+    ],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Japan has no state Islamic authority; Tokyo Camii (Diyanet) publishes monthly Tokyo timetables, and the Japan Muslim Association is the oldest Muslim body but no timetable from it was found.",
+     "doubts": [
+      "No timetable for cities outside Tokyo found.",
+      "Other bodies (Islamic Center Japan, local masjids) not researched for timetables."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Tokyo Camii monthly PDF timetables give Fajr as the congregation time 45 minutes before sunrise and Zuhr at a fixed 12:00 (Friday 12:30), so those columns are congregation times, not astronomical start times. No method is stated; the Diyanet (Turkey) affiliation suggests, unproven, the Diyanet method."
+     },
+     "official_timetable_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+       "source_type": "primary",
+       "publisher": "Tokyo Camii",
+       "quote": "1. Fajr prayer: 45 minutes before sunrise. 2. Zuhr prayer starts at 12:00.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+       "source_type": "primary",
+       "publisher": "Tokyo Camii",
+       "quote": "Welcome to Tokyo Camii Tokyo Camii and Diyanet Turkish Culture Center.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The Tokyo Camii timetable states congregation rules but not calculation angles; values left null.",
+      "doubts": [
+       "Isha angle, Maghrib rule and Asr school not stated; could be inferred by comparing PDF times with astronomy (not done).",
+       "Whether the Diyanet method with its temkin offsets is used is unconfirmed."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "usage",
+       "source_url": "https://ihadis.com/en/countries/japan",
+       "source_type": "secondary",
+       "publisher": "iHadis (prayer-time website)",
+       "quote": "The Islamic Prayer Times for Japan are calculated based on Tokyo , using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in the region.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No timetable or parameters from the Japan Muslim Association found; only a secondary template sentence asserting Karachi.",
+      "doubts": [
+       "All parameters unknown.",
+       "The iHadis Karachi sentence is template text repeated identically for every country page (China, Japan, Philippines, Myanmar, Viet Nam); it is not evidence of local practice."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "JP",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Tokyo Camii and Diyanet Turkish Culture Center",
+    "name_original": "東京ジャーミイ・ディヤーナト トルコ文化センター",
+    "type": "community_org",
+    "scope": "city_list",
+    "regions": [],
+    "cities": [
+     "JP/tokyo-tokyo"
+    ],
+    "community": "Sunni (Turkish Diyanet-affiliated mosque)",
+    "official_timetable_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Tokyo Camii monthly PDF timetables give Fajr as the congregation time 45 minutes before sunrise and Zuhr at a fixed 12:00 (Friday 12:30), so those columns are congregation times, not astronomical start times. No method is stated; the Diyanet (Turkey) affiliation suggests, unproven, the Diyanet method."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Japan Muslim Association",
+    "name_original": "日本ムスリム協会",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+    "source_type": "primary",
+    "publisher": "Tokyo Camii",
+    "quote": "1. Fajr prayer: 45 minutes before sunrise. 2. Zuhr prayer starts at 12:00.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+    "source_type": "primary",
+    "publisher": "Tokyo Camii",
+    "quote": "Welcome to Tokyo Camii Tokyo Camii and Diyanet Turkish Culture Center.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "http://www.muslim.or.jp/",
+    "source_type": "primary",
+    "publisher": "Japan Muslim Association",
+    "quote": "日本ムスリム協会は、日本における最初のムスリム（イスラーム教徒）団体です。",
+    "quote_language": "ja",
+    "quote_gloss_en": "The Japan Muslim Association is the first Muslim (Islam-believer) organisation in Japan.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+    "source_type": "primary",
+    "publisher": "Tokyo Camii",
+    "quote": "1. Fajr prayer: 45 minutes before sunrise. 2. Zuhr prayer starts at 12:00.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+    "source_type": "primary",
+    "publisher": "Tokyo Camii",
+    "quote": "Welcome to Tokyo Camii Tokyo Camii and Diyanet Turkish Culture Center.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://ihadis.com/en/countries/japan",
+    "source_type": "secondary",
+    "publisher": "iHadis (prayer-time website)",
+    "quote": "The Islamic Prayer Times for Japan are calculated based on Tokyo , using the University of Islamic Sciences, Karachi method, which is the most widely followed calculation method in the region.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [
+   {
+    "city_id": "JP/tokyo-tokyo",
+    "reason": "Tokyo Camii publishes its own monthly Tokyo prayer schedule (Diyanet-affiliated)."
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Japan has no state Islamic authority; Tokyo Camii (Diyanet) publishes monthly Tokyo timetables, and the Japan Muslim Association is the oldest Muslim body but no timetable from it was found. | a1: The Tokyo Camii timetable states congregation rules but not calculation angles; values left null. | a2: No timetable or parameters from the Japan Muslim Association found; only a secondary template sentence asserting Karachi.",
+   "doubts": [
+    "No timetable for cities outside Tokyo found.",
+    "Other bodies (Islamic Center Japan, local masjids) not researched for timetables.",
+    "Isha angle, Maghrib rule and Asr school not stated; could be inferred by comparing PDF times with astronomy (not done).",
+    "Whether the Diyanet method with its temkin offsets is used is unconfirmed.",
+    "All parameters unknown.",
+    "The iHadis Karachi sentence is template text repeated identically for every country page (China, Japan, Philippines, Myanmar, Viet Nam); it is not evidence of local practice."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No timetable for cities outside Tokyo found.",
+    "authorities: Other bodies (Islamic Center Japan, local masjids) not researched for timetables."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "city_list",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 5,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+    "domain": "tokyocamii.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+    "domain": "tokyocamii.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://www.muslim.or.jp/",
+    "domain": "muslim.or.jp",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://tokyocamii.org/wp-content/uploads/2025/02/202502_Salat_Timetable_February.pdf",
+    "domain": "tokyocamii.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+    "domain": "tokyocamii.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://ihadis.com/en/countries/japan",
+    "domain": "ihadis.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No timetable for cities outside Tokyo found.; authorities: Other bodies (Islamic Center Japan, local masjids) not researched for timetables.)"
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "city_id": "BI/gitega",
+ "city": "Gitega",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "BI.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BI/gitega",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.iwacu-burundi.org/englishnews/?p=12589",
+    "source_type": "secondary",
+    "publisher": "Iwacu (English news)",
+    "quote": "The Burundi Muslim Community (COMIBU) calls for political tolerance for the 2020 elections to be free, peaceful, transparent and inclusive.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "COMIBU is the national Muslim body; no regional or city authority with its own timetable was found.",
+   "doubts": [
+    "COMIBU publishes no prayer timetable or parameters that could be found; only calculator sites (IslamicFinder etc.) list times for Burundi, which are not evidence.",
+    "AlAdhan default (Umm al-Qura) has no Burundi source."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Community of Burundi (COMIBU)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.iwacu-burundi.org/englishnews/?p=12589",
+    "domain": "iwacu-burundi.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No COMIBU website or timetable found.; authorities: The cited page only shows COMIBU as the Muslim community's representative, not a timetable role.; authorities: AlAdhan's Umm al-Qura default is not evidence of local practice.; a1: Fajr, Isha, Asr school and offsets all unknown.; a1: Only calculator sites (ihadis, IslamicFinder; MWL/Karachi defaults) list times for this country; they)"
+  ]
+ }
+}

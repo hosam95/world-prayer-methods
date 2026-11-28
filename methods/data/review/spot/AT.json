@@ -1,0 +1,38 @@
+{
+  "iso2": "AT",
+  "reviewed_by": "claude-subagent",
+  "batch": "s17",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "IGGO is the legally recognised Islamic religious society (quote from derislam.at, its own site). Shia/Alevi bodies noted as not researched."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 14,
+      "note": "Page text checked: Fajr 18, Isha 16, standard Asr, Dhuhr +5, Maghrib +7, sunrise -7 (table '+7', row says prayer ends 7 min before sunrise), Asr +4, 44.5 N, 20 min transition, 21 June reference, 5 h minimum are all present and correctly attributed."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T3 follows the README rule (all parameters on one domain, derislam.at). T1 failed because the timetable page prints no place name. Evidence is complete and primary; the tier is rule-bound."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 1,
+      "note": "Wien: 48 N inside IGGO's estimation zone; fits."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "AT",
+      "description": "Fajr takdir 'night-third ratio plus 2 degrees' is only loosely specified on the page (Qwen notes it); 'also used by Diyanet' in the notes is not in the page text (page cites the Istanbul 2021 congress)."
+    }
+  ],
+  "owner_points": [
+    "IGGO's high-latitude rule (Takdir north of 44.5 deg, 1/3 night, 5 h minimum) is stated by the authority; owner confirms it as the Austrian rule. A T1 rerun needs a timetable with a printed place.",
+    "Is a second-domain source needed for T2 when the authority's own methodology page is complete?"
+  ]
+}

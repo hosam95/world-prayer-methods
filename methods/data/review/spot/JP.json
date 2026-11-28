@@ -1,0 +1,51 @@
+{
+ "iso2": "JP",
+ "reviewed_by": "claude-subagent",
+ "batch": "s07",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Tokyo Camii (Diyanet-affiliated mosque, city_list) and Japan Muslim Association (community) are real bodies; neither is a national prayer-time authority. a2 is listed as community scope but all 13 non-Tokyo cities are answered 'applies=national, a2'."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 5,
+   "note": "Verified quotes are genuine but weak: the 'authority_scope'/'usage' quotes for a1 are a welcome line (Tokyo Camii and Diyanet Turkish Culture Center) and for a2 a 'first Muslim organisation in Japan' sentence; neither says the body publishes or sets prayer times. The Fajr '45 min before sunrise' quote is a congregation time, as the notes say. The iHadis Karachi quote is correctly rejected."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no Fajr/Isha parameters anywhere and no national authority."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 14,
+   "note": "All 14 city files read. Thirteen identical copy-paste answers (a2 national, same JMA scope quote reused as 'usage'). Tokyo is city_specific a1, which fits. The Tokyo answer records that JMA's site embeds an IslamicFinder widget (shafi, 18/17), but that finding is not a claim and does not reach the country record or other cities."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "JP (a1/a2 usage claims)",
+   "description": "Quotes used as 'usage' only identify the organisations (a welcome line; 'first Muslim organisation in Japan'). They do not show these bodies set or publish prayer times."
+  },
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "JP/(13 non-Tokyo cities)",
+   "description": "Cities answered 'national' with a2, but a2 is scope=community and the country tier says no national authority exists; the applies value is inconsistent with the country record."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "JP/tokyo-tokyo",
+   "description": "JMA widget evidence (IslamicFinder shafi 18.0/17.0) appears only in the Tokyo doubts and is not a claim; the country record does not mention it. Tokyo timetable PDF was unreadable, so no T1/fit attempt was possible."
+  }
+ ],
+ "owner_points": [
+  "Is Tokyo Camii's timetable (Fajr = congregation time 45 min before sunrise, Zuhr fixed 12:00) a start-time source at all? Basis: tokyocamii.org Feb 2026 PDF quote in countries/JP.json claim 0.",
+  "Does the owner accept JMA's IslamicFinder widget default (Shafi Asr, 18/17, in the HTML of muslim.or.jp) as a hint? Source: cities/JP/tokyo-tokyo.json doubts; not stated by JMA itself.",
+  "Japan has no national authority: choose a policy for all 14 cities (country is T4)."
+ ]
+}

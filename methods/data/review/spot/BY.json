@@ -1,0 +1,49 @@
+{
+ "iso2": "BY",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "islam.by is a community website of the Spiritual Administration (Mufti Ali Voronovich), typed 'community'; the only primary evidence of the link is a page listing 'Ali Voronovich, Mufti' among its authors. The second muftiate (a2) has no timetable. Whether islam.by or a2 is 'official' is not shown."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 4,
+   "note": "a1 claims are verified but weak: 'Vremya namazov v Minske' is a page heading and the 'ob-obshine' quote is a name tag. a2 claims 2-5 are Wikipedia: the 1994-2005 quote is about Ismail Alieksandrovic, the former leader, not Shabanovich (the current a2 mufti), so the 'usage' claim for a2 is misused."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no stated method). The T1 attempt failed correctly ('no Fajr/Isha parameters'); the fit (Fajr 15.7, Isha 15.1, sunrise -1, Dhuhr +1, Maghrib +3) is evidence only."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Minsk and Homel read in full. The Homel page on islam.by is headed Gomel but its rows match Minsk, which the Homel answer notes, so Homel times would be off by 10-15 min if used. The city answers apply a1 nationally and flag high latitude and city_timetable correctly."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "BY a2 usage claim (en.wikipedia.org/wiki/Islam_in_Belarus)",
+   "description": "Quote 'leader ... from its founding in 1994 until 2005' names Ismail Alieksandrovic (former head), not the current a2 mufti; it cannot support a2's present role."
+  },
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "BY a1",
+   "description": "A community site is entered as the authority with an official_timetable_url; its standing versus the MRO is unproven (the owner doubt already notes it)."
+  },
+  {
+   "severity": "medium",
+   "kind": "data_error",
+   "record": "BY/homel",
+   "description": "islam.by's Homel timetable duplicates Minsk's rows; using it as Homel evidence is wrong."
+  }
+ ],
+ "owner_points": [
+  "Which Belarus muftiate (islam.by/DUM or MRO) counts? No primary page decides. Minsk 53.9N and Homel 52.4N need a summer high-latitude rule: none found (data/cities/BY/minsk.json doubts)."
+ ]
+}

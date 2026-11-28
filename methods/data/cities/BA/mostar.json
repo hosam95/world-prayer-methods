@@ -1,0 +1,114 @@
+{
+ "city_id": "BA/mostar",
+ "city": "Mostar",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "group": "BA.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BA/mostar",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "Vaktija za pojedina mjesta u Bosni i Hercegovini dobija se ako vaktiji za Sarajevo, koja je u Takvimu data tabelama za svaki mjesec, dodamo vremensku popravku koju nazivamo mjesna vremenska razlika.",
+    "quote_language": "bs",
+    "quote_gloss_en": "The prayer timetable for individual places in Bosnia and Herzegovina is obtained by adding to the Sarajevo timetable, given in monthly tables in the Takvim, a time correction called the local time difference.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "Mjesna vremenska razlika može biti pozitivna (+) ili nega tivna (-) i ima različite vrijednosti za pojedine vaktove.",
+    "quote_language": "bs",
+    "quote_gloss_en": "The local time difference can be positive (+) or negative (-) and has different values for individual prayer times.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "Islamic Community Takvim covers all BiH municipalities via local time differences from Sarajevo; no separate authority found for Mostar.",
+   "doubts": [
+    "The per-municipality difference tables in the Takvim PDF are images (no extractable text), so this city's exact corrections (which vary by month and prayer) were not read."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Community of Bosnia and Herzegovina (Rijaset of the Islamic Community, Sarajevo)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 16,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": -6,
+    "dhuhr": 0,
+    "asr": 0,
+    "maghrib": 6,
+    "isha": 0
+   },
+   "notes": "Official Takvim 2025 introduction (text fixed by the Council of Muftis): Fajr/Imsak 18°, Isha 16°, Asr at shadow = 1x (excluding zenith shadow), sunset defined for upper limb with 34' refraction plus 6 min temkin (for relative altitude 920 m), sunrise minus 6 min temkin. Zeval (Dhuhr) said to occur 1-2 min after the sun's culmination; no fixed Dhuhr offset stated. Times are computed for Sarajevo (43°52' N, 18°26' E) with longitude/latitude corrections for other places. Same footnote says imsak and Isha times were harmonised with the Turkish Diyanet calculation (Diyanet is commonly cited as Isha 17°), which may conflict with the stated 16°. Bayram prayer 45 min after sunrise. A Takvim_2026.pdf at the same path was not found."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [
+   "AlAdhan default differs on ['isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

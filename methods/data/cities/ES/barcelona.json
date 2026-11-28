@@ -1,0 +1,63 @@
+{
+ "city_id": "ES/barcelona",
+ "city": "Barcelona",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "ES.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "ES/barcelona",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional Islamic authority or city-specific method found; CIE (a1) is the national representative body.",
+   "doubts": [
+    "No CIE prayer timetable or parameters found; mosques publish individual Mawaqit timetables with varied methods."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Commission of Spain (CIE)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No Spanish body publishing an official timetable or method was found.; authorities: The CIE and UCIDE home pages show no prayer-time section.; a1: All parameters unknown.)"
+  ]
+ }
+}

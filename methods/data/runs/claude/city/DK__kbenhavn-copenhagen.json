@@ -1,0 +1,65 @@
+{
+  "city_id": "DK/kbenhavn-copenhagen",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "high_latitude"
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.wakf.com/salahtider/",
+      "source_type": "primary",
+      "publisher": "Det Islamiske Trossamfund (DIT)",
+      "quote": "Salah Tider Valg en by København Odense Århus Aalborg",
+      "quote_language": "da",
+      "quote_gloss_en": "Prayer times. Choose a city: Copenhagen, Odense, Aarhus, Aalborg",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://hbkcc.dk/",
+      "source_type": "primary",
+      "publisher": "Hamad Bin Khalifa Civilisation Center",
+      "quote": "Salah tider",
+      "quote_language": "da",
+      "quote_gloss_en": "Prayer times",
+      "supports": {},
+      "retrieved_at": "2026-11-23"
+    }
+  ],
+  "findings": [
+    {
+      "category": "official_timetable",
+      "country": "DK",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/12618/prayer-time-for-kopenhag",
+      "quote": "Prayer times for Kopenhag are updated daily by the Presidency of Religious Affairs (Diyanet) based on astronomical calculations and Islamic jurisprudence. Today (14 Cemaziyelahir 1448), the Fajr time for Kopenhag is 05:46, sunrise is at 07:53, Dhuhr is at 12:01, Asr is at 13:37, Maghrib is at 15:59, and Isha is at 17:51.",
+      "quote_language": "en",
+      "why": "Diyanet (Türkiye) publishes its own daily timetable for Kopenhag; Turkish-community mosques likely follow it, a candidate community authority not in the country list."
+    },
+    {
+      "category": "high_latitude_ruling",
+      "country": "DK",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "why": "Diyanet's common Europe high-latitude calendar (from 2023) caps Isha and Imsak at one third of the shar'i night; would govern Diyanet's timetable for this city if its Europe-wide scope is confirmed."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Copenhagen is Denmark's main Muslim centre; DIT (a1) lists København in its city timetables and HBKCC (a2) has its own prayer-times section, so the national community split applies; no separate city authority found.",
+    "doubts": [
+      "Neither DIT nor HBKCC states angles, Asr school or a summer high-latitude rule (55.7°N) in fetchable text; DIT city times load by JavaScript.",
+      "Diyanet (Turkish community) is not in the Denmark authority list; its Kopenhag timetable and Europe-wide 1/3-night cap are reported as findings only.",
+      "Observation only: Diyanet Kopenhag page 23 Nov 2026 shows astronomical sunrise 08:00 vs shown 07:53, astronomical sunset 15:52 vs Maghrib 15:59 (same 7-minute shifts as in Germany).",
+      "A secondary aggregator claims a Danish national body uses MWL 18/17; not traced to a primary source."
+    ],
+    "contested": true
+  }
+}

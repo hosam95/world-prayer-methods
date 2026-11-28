@@ -1,0 +1,39 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": null
+  },
+  "official_timetable_url": "https://fids.ch/gebetszeiten/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://fids.ch/gebetszeiten/",
+      "source_type": "primary",
+      "publisher": "FIDS",
+      "quote": "Gebetszeiten Basel Bern Bürglen Cham Chur Dietikon Genf Glarus Liestal Lugano Luzern Oberuzwil Olten Sion Solothurn Wetzikon Winterthur Wohlen Zürich",
+      "quote_language": "de",
+      "quote_gloss_en": "FIDS per-city prayer-times list.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "FIDS lists per-city timetables but the city pages were broken (HTTP 500) and no methodology was found.",
+    "doubts": [
+      "All parameters unknown.",
+      "Third-party sites (Bladi) label a 'Suisse - MWL 18/17' method; not attributable to FIDS."
+    ],
+    "contested": false
+  }
+}

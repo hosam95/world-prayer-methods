@@ -1,0 +1,135 @@
+{
+ "city_id": "MU/port-louis",
+ "city": "Port Louis",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MU/port-louis",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://jummahmasjid.org/",
+    "source_type": "primary",
+    "publisher": "Jummah Masjid, Port Louis",
+    "quote": "Port Louis et régions côtières / d'altitude similaire : heure de base, aucun ajustement.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Port Louis and coastal regions / of similar altitude: base time, no adjustment.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "The country's timetable publisher (a1, Jummah Masjid) is itself in Port Louis and its base table is the Port Louis time with no adjustment; the inland offsets (Coromandel, Beau Bassin, Curepipe) do not apply here. The 'city_timetable' flag is just that the national reference table is Port Louis's own.",
+   "doubts": [
+    "a1's underlying calculation parameters (angles, Asr school) are not stated on the page; only the printed times are known.",
+    "No separate Shia timetable for Port Louis was looked for; the small Shia community may use its own times."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+   "source_type": "primary",
+   "publisher": "Jummah Masjid, Port Louis",
+   "quote": "Port Louis (base reference)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+   "source_type": "primary",
+   "publisher": "Jummah Masjid, Port Louis",
+   "quote": "Official namaz (prayer) times for Mauritius, provided by Jummah Masjid, Port Louis.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "a1",
+  "authority_name": "Jummah Masjid, Port Louis",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Base table is for Port Louis and coastal areas; inland regions add +2/+3/+4 min to Iftar/Maghrib and subtract the same from Sehri. The home page lists, per prayer, start (Debut), Azaan and Jamaat times, plus a separate Sehri limit (Soubh Sadiq)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://jummahmasjid.org/",
+    "domain": "jummahmasjid.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+    "domain": "jummahmasjid.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+    "domain": "jummahmasjid.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: Other Mauritian bodies (e.g. Jamiat-ul-Ulama, other mosques) may publish their own timetables; none was found within the budget.; authorities: The 'official' wording is the mosque's self-description, not a government designation.)"
+  ]
+ }
+}

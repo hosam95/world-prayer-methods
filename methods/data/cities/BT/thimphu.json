@@ -1,0 +1,61 @@
+{
+ "city_id": "BT/thimphu",
+ "city": "Thimphu",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:54Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BT/thimphu",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Bhutan has no publicly recognised mosque and no registered Muslim organisation, so no body publishes prayer times for Thimphu; Muslims reportedly pray in private homes.",
+   "doubts": [
+    "Wikipedia (Islam in Bhutan) says there is no publicly recognised mosque and no Muslim organisation is registered with the Commission for Religious Organisations; not cited as a claim because no authority id applies.",
+    "Bhutanese Muslims may follow Indian (e.g. nearby West Bengal/Jaigaon) or Bangladeshi practice, but no source says so.",
+    "AlAdhan default (Karachi 18/18) is not evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ]
+ }
+}

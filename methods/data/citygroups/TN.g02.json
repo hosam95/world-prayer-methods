@@ -1,0 +1,81 @@
+{
+ "group_id": "TN.g02",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T08:56:45Z"
+ },
+ "city_ids": [
+  "TN/gafsa",
+  "TN/gabes"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "TN/gafsa",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.meteo.tn/fr/heures-prieres",
+      "source_type": "primary",
+      "publisher": "Institut National de la Météorologie (INM), Tunisia",
+      "quote": "Gouvernorat Ariana Béja Ben Arous Bizerte Gabes Gafsa Jendouba Kairouan Kasserine Kébili Le kef Mahdia Manouba Medenine Monastir Nabeul Sfax Sidi Bouzid Siliana Sousse Tataouine Tozeur Tunis Zaghouan Délégation",
+      "quote_language": "fr",
+      "quote_gloss_en": "INM prayer-times page: selector by governorate (all 24 listed) and delegation.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "INM publishes official times per governorate and delegation; Gafsa is in Gafsa governorate, no separate authority found.",
+     "doubts": [
+      "INM does not state its calculation method; Fajr/Isha 18 rests on AlAdhan only (country record)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TN/gabes",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.meteo.tn/fr/heures-prieres",
+      "source_type": "primary",
+      "publisher": "Institut National de la Météorologie (INM), Tunisia",
+      "quote": "Gouvernorat Ariana Béja Ben Arous Bizerte Gabes Gafsa Jendouba Kairouan Kasserine Kébili Le kef Mahdia Manouba Medenine Monastir Nabeul Sfax Sidi Bouzid Siliana Sousse Tataouine Tozeur Tunis Zaghouan Délégation",
+      "quote_language": "fr",
+      "quote_gloss_en": "INM prayer-times page: selector by governorate (all 24 listed) and delegation.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "INM publishes official times per governorate and delegation; Gabes is in Gabes governorate, no separate authority found.",
+     "doubts": [
+      "INM does not state its calculation method; Fajr/Isha 18 rests on AlAdhan only (country record)."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

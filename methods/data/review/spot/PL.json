@@ -1,0 +1,44 @@
+{
+  "iso2": "PL",
+  "reviewed_by": "claude-subagent",
+  "batch": "s14",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "MZR (Tatar) and the Muslim League (registered 2004 per its page) are real bodies; both community scope, no national state authority. I know of no missed national body."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 6,
+      "note": "Claim 1 (MZR) is a news item about the clock change moving Friday prayer, not a timetable, so 'usage' is weak. Claims 2 and 5 are a page title only. Claim 3 (registration) valid for scope."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: community authorities with image-only timetables and no parameters."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 5,
+      "note": "Krakow, Lodz, Wroclaw use the League Ramadan sheets; Katowice has none (unknown). Warsaw gets a city authority c1 whose Qwen back-calculated angles (about 16.5/15.8) differ from the other League sheets (about 12/12); both back-calculations are marked not evidence. The latitude arithmetic (max depression about 16.5 at 50.1N) is right."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "PL",
+      "description": "Claims 1,2,5 pass the substring check but are a news headline and a page title, not statements about timetables or methods."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "PL/warszawa-warsaw",
+      "description": "City-specific authority c1 rests on an image-only sheet and a back-calculation; the printed +30/+20/+15/+10/+10 figures are unexplained."
+    }
+  ],
+  "owner_points": [
+    "Warsaw vs Krakow/Lodz/Wroclaw back-calculated angles differ (about 16/15 vs 12/12); which, if either, represents the League? (data/cities/PL/warszawa-warsaw.json notes)",
+    "Summer high-latitude rule for Polish cities: none found."
+  ]
+}

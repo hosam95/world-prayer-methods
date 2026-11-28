@@ -1,0 +1,465 @@
+{
+ "iso2": "EH",
+ "country": "Western Sahara",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 243,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "EH",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Endowments and Islamic Affairs (Morocco)",
+      "name_original": "وزارة الأوقاف والشؤون الإسلامية",
+      "type": "ministry",
+      "scope": "city_list",
+      "regions": [
+       "Laayoune-Boujdour-Sakia El Hamra",
+       "Oued Ed-Dahab-Lagouira",
+       "Guelmim-Semara"
+      ],
+      "cities": [
+       "EH/laayoune-el-aaiun",
+       "EH/dakhla",
+       "EH/boujdour",
+       "EH/smara"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://habous.gov.ma/prieres/horaire-des-communes.html"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+      "source_type": "primary",
+      "publisher": "Moroccan Ministry of Endowments and Islamic Affairs (habous.gov.ma)",
+      "quote": "مواقيت الصلاة حسب وزارة الاوقاف والشؤون الاسلامية بالمغرب",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer times according to the Moroccan Ministry of Endowments and Islamic Affairs",
+      "supports": {},
+      "retrieved_at": "2026-09-15"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+      "source_type": "primary",
+      "publisher": "Moroccan Ministry of Endowments and Islamic Affairs (habous.gov.ma)",
+      "quote": "العيون (http://laayoune.habous.net/)",
+      "quote_language": "ar",
+      "quote_gloss_en": "El-Aaiun (link to its official prayer-times subpage)",
+      "supports": {},
+      "retrieved_at": "2026-09-15"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://e-services.ma/ar/infos-pratiques/horaires-priere-maroc/",
+      "source_type": "secondary",
+      "publisher": "e-services.ma",
+      "quote": "مواقيت وزارة الأوقاف والشؤون الإسلامية. للتحقق من توقيت منشور رسمياً في المغرب، استخدم خدمة مواقيت الصلاة التابعة لوزارة الأوقاف والشؤون الإسلامية.",
+      "quote_language": "ar",
+      "quote_gloss_en": "Timetables of the Ministry of Endowments and Islamic Affairs. To verify an officially published time in Morocco, use the prayer-times service of the Ministry of Endowments and Islamic Affairs.",
+      "supports": {},
+      "retrieved_at": "2026-09-15"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "MA",
+      "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+      "quote": "جهة العيون - بوجدور - الساقية الحمراء (http://laayoune.habous.net/)",
+      "quote_language": "ar",
+      "why": "The Moroccan ministry's per-region prayer-time index routes the whole Laayoune-Boujdour-Sakia El Hamra region (EH cities) to a single official subdomain, useful for the MA/EH parameter job."
+     },
+     {
+      "category": "official_timetable",
+      "country": "MA",
+      "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+      "quote": "الداخلة (http://lagouira.habous.net/)",
+      "quote_language": "ar",
+      "why": "Shows the ministry's dedicated Dakhla (Lagouira) prayer-times subdomain for an EH city, distinct from the Laayoune subdomain."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The Moroccan Ministry of Endowments and Islamic Affairs (habous.gov.ma), a primary source, explicitly publishes prayer timetables titled 'according to the Ministry' and lists El-Aaiun and Dakhla as cities and the Boujdour and Smara regions in its official per-commune prayer-time index.",
+     "doubts": [
+      "Western Sahara is a disputed territory; no timetable publisher of the Sahrawi Arab Democratic Republic (SADR) was found, but none is needed for these four Moroccan-administered cities.",
+      "Boujdour and Smara are covered via their region pages (laayoune.habous.net, guelmim.habous.net); city-level pages were not fetched (laayoune.habous.net fetch failed).",
+      "The ministry's page shows a single default column; per-city pages may carry city-specific times, to be verified in the parameter job."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 19,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": {
+       "fajr": 0,
+       "sunrise": -3,
+       "dhuhr": 5,
+       "asr": 0,
+       "maghrib": 5,
+       "isha": 0
+      },
+      "notes": "Values from secondary sources only (bladi.net says its Morocco default is calibrated on Habous publications). The Ministry portal is in maintenance; its home page shows the official timetable with a monthly JSON file (data/horaires-YYYY-MM.json, 190 places) that includes Laayoune (العيون), Smara, Boujdour, Tarfaya, Dakhla, Lagouira, Aousserd, Bir Gandouz, Bir Anzarane, Tifariti, Boukraa, Guelta Zemmour, Amgala, Akhfennir. The old URL habous.gov.ma/prieres/horaire-des-communes.html now returns 404. No methodology text from the Ministry found."
+     },
+     "official_timetable_url": "https://www.habous.gov.ma/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.bladi.net/horaires-priere/maroc/rabat.html",
+       "source_type": "secondary",
+       "publisher": "bladi.net",
+       "quote": "Méthode par défaut : Maroc — Ministère des Habous. Fajr est fixé à 19° sous l’horizon et Isha à 17°, Asr standard (ombre simple). Ajustements appliqués : Chourouq −3 min, Dhuhr +5 min, Maghrib +5 min.",
+       "quote_language": "fr",
+       "quote_gloss_en": "Default method: Morocco — Ministry of Habous. Fajr is set at 19° below the horizon and Isha at 17°, standard Asr (single shadow). Adjustments applied: sunrise -3 min, Dhuhr +5 min, Maghrib +5 min.",
+       "supports": {
+        "fajr_angle": 19,
+        "isha_angle": 17,
+        "asr_school": "standard",
+        "offsets_min": {
+         "sunrise": -3,
+         "dhuhr": 5,
+         "maghrib": 5
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://forums.alkafeel.net/node/940002",
+       "source_type": "secondary",
+       "publisher": "forums.alkafeel.net",
+       "quote": "وتعتمد رابطة العالم الإسلامي وكثير من الدول الإسلامية الزاوية 18، في حين تعتمد مصر الزاوية 19.5 وتعتمد المغرب الزاوية 19.",
+       "quote_language": "ar",
+       "quote_gloss_en": "The Muslim World League and many Muslim countries adopt angle 18, while Egypt adopts 19.5 and Morocco adopts 19.",
+       "supports": {
+        "fajr_angle": 19
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.habous.gov.ma/",
+       "source_type": "primary",
+       "publisher": "وزارة الأوقاف والشؤون الإسلامية",
+       "quote": "مواقيت الصلاة حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer times according to the official time of the Kingdom of Morocco (GMT).",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [
+      {
+       "category": "official_timetable",
+       "country": "MA",
+       "source_url": "https://www.habous.gov.ma/",
+       "quote": "مواقيت الصلاة حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+       "quote_language": "ar",
+       "why": "The Habous portal is in maintenance; official Moroccan times are now served from www.habous.gov.ma with a monthly JSON file (data/horaires-2026-10.json), and the old horaire-des-communes.html URL is 404."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Two secondary sources agree on Fajr 19°, and one gives Isha 17°, standard Asr and the offsets; no Ministry methodology text was found.",
+      "doubts": [
+       "No primary Ministry statement of angles or offsets; values should be checked against the official JSON timetable for Laayoune/Dakhla.",
+       "Offsets (sunrise -3, Dhuhr +5, Maghrib +5) come from one secondary site.",
+       "Political status of Western Sahara aside, the Ministry timetable covers the listed cities directly."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "EH",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Endowments and Islamic Affairs (Morocco)",
+    "name_original": "وزارة الأوقاف والشؤون الإسلامية",
+    "type": "ministry",
+    "scope": "city_list",
+    "regions": [
+     "Laayoune-Boujdour-Sakia El Hamra",
+     "Oued Ed-Dahab-Lagouira",
+     "Guelmim-Semara"
+    ],
+    "cities": [
+     "EH/laayoune-el-aaiun",
+     "EH/dakhla",
+     "EH/boujdour",
+     "EH/smara"
+    ],
+    "community": "Sunni",
+    "official_timetable_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+    "parameters": {
+     "fajr_angle": 19,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -3,
+      "dhuhr": 5,
+      "asr": 0,
+      "maghrib": 5,
+      "isha": 0
+     },
+     "notes": "Values from secondary sources only (bladi.net says its Morocco default is calibrated on Habous publications). The Ministry portal is in maintenance; its home page shows the official timetable with a monthly JSON file (data/horaires-YYYY-MM.json, 190 places) that includes Laayoune (العيون), Smara, Boujdour, Tarfaya, Dakhla, Lagouira, Aousserd, Bir Gandouz, Bir Anzarane, Tifariti, Boukraa, Guelta Zemmour, Amgala, Akhfennir. The old URL habous.gov.ma/prieres/horaire-des-communes.html now returns 404. No methodology text from the Ministry found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+    "source_type": "primary",
+    "publisher": "Moroccan Ministry of Endowments and Islamic Affairs (habous.gov.ma)",
+    "quote": "مواقيت الصلاة حسب وزارة الاوقاف والشؤون الاسلامية بالمغرب",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times according to the Moroccan Ministry of Endowments and Islamic Affairs",
+    "supports": {},
+    "retrieved_at": "2026-09-15"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+    "source_type": "primary",
+    "publisher": "Moroccan Ministry of Endowments and Islamic Affairs (habous.gov.ma)",
+    "quote": "العيون (http://laayoune.habous.net/)",
+    "quote_language": "ar",
+    "quote_gloss_en": "El-Aaiun (link to its official prayer-times subpage)",
+    "supports": {},
+    "retrieved_at": "2026-09-15"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://e-services.ma/ar/infos-pratiques/horaires-priere-maroc/",
+    "source_type": "secondary",
+    "publisher": "e-services.ma",
+    "quote": "مواقيت وزارة الأوقاف والشؤون الإسلامية. للتحقق من توقيت منشور رسمياً في المغرب، استخدم خدمة مواقيت الصلاة التابعة لوزارة الأوقاف والشؤون الإسلامية.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Timetables of the Ministry of Endowments and Islamic Affairs. To verify an officially published time in Morocco, use the prayer-times service of the Ministry of Endowments and Islamic Affairs.",
+    "supports": {},
+    "retrieved_at": "2026-09-15"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.bladi.net/horaires-priere/maroc/rabat.html",
+    "source_type": "secondary",
+    "publisher": "bladi.net",
+    "quote": "Méthode par défaut : Maroc — Ministère des Habous. Fajr est fixé à 19° sous l’horizon et Isha à 17°, Asr standard (ombre simple). Ajustements appliqués : Chourouq −3 min, Dhuhr +5 min, Maghrib +5 min.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Default method: Morocco — Ministry of Habous. Fajr is set at 19° below the horizon and Isha at 17°, standard Asr (single shadow). Adjustments applied: sunrise -3 min, Dhuhr +5 min, Maghrib +5 min.",
+    "supports": {
+     "fajr_angle": 19,
+     "isha_angle": 17,
+     "asr_school": "standard",
+     "offsets_min": {
+      "sunrise": -3,
+      "dhuhr": 5,
+      "maghrib": 5
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://forums.alkafeel.net/node/940002",
+    "source_type": "secondary",
+    "publisher": "forums.alkafeel.net",
+    "quote": "وتعتمد رابطة العالم الإسلامي وكثير من الدول الإسلامية الزاوية 18، في حين تعتمد مصر الزاوية 19.5 وتعتمد المغرب الزاوية 19.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Muslim World League and many Muslim countries adopt angle 18, while Egypt adopts 19.5 and Morocco adopts 19.",
+    "supports": {
+     "fajr_angle": 19
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.habous.gov.ma/",
+    "source_type": "primary",
+    "publisher": "وزارة الأوقاف والشؤون الإسلامية",
+    "quote": "مواقيت الصلاة حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times according to the official time of the Kingdom of Morocco (GMT).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "MA",
+    "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+    "quote": "جهة العيون - بوجدور - الساقية الحمراء (http://laayoune.habous.net/)",
+    "quote_language": "ar",
+    "why": "The Moroccan ministry's per-region prayer-time index routes the whole Laayoune-Boujdour-Sakia El Hamra region (EH cities) to a single official subdomain, useful for the MA/EH parameter job."
+   },
+   {
+    "category": "official_timetable",
+    "country": "MA",
+    "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+    "quote": "الداخلة (http://lagouira.habous.net/)",
+    "quote_language": "ar",
+    "why": "Shows the ministry's dedicated Dakhla (Lagouira) prayer-times subdomain for an EH city, distinct from the Laayoune subdomain."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: The Moroccan Ministry of Endowments and Islamic Affairs (habous.gov.ma), a primary source, explicitly publishes prayer timetables titled 'according to the Ministry' and lists El-Aaiun and Dakhla as cities and the Boujdour and Smara regions in its official per-commune prayer-time index. | a1: Two secondary sources agree on Fajr 19°, and one gives Isha 17°, standard Asr and the offsets; no Ministry methodology text was found.",
+   "doubts": [
+    "Western Sahara is a disputed territory; no timetable publisher of the Sahrawi Arab Democratic Republic (SADR) was found, but none is needed for these four Moroccan-administered cities.",
+    "Boujdour and Smara are covered via their region pages (laayoune.habous.net, guelmim.habous.net); city-level pages were not fetched (laayoune.habous.net fetch failed).",
+    "The ministry's page shows a single default column; per-city pages may carry city-specific times, to be verified in the parameter job.",
+    "No primary Ministry statement of angles or offsets; values should be checked against the official JSON timetable for Laayoune/Dakhla.",
+    "Offsets (sunrise -3, Dhuhr +5, Maghrib +5) come from one secondary site.",
+    "Political status of Western Sahara aside, the Ministry timetable covers the listed cities directly."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:15Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['isha_angle']"
+    ],
+    "scope": "city_list",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "unreadable": 2,
+   "verified": 3,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ]
+   },
+   {
+    "source_url": "https://habous.gov.ma/prieres/horaire-des-communes.html",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ]
+   },
+   {
+    "source_url": "https://e-services.ma/ar/infos-pratiques/horaires-priere-maroc/",
+    "domain": "e-services.ma",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.bladi.net/horaires-priere/maroc/rabat.html",
+    "domain": "bladi.net",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://forums.alkafeel.net/node/940002",
+    "domain": "alkafeel.net",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

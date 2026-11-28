@@ -1,0 +1,43 @@
+{
+  "iso2": "DZ",
+  "reviewed_by": "claude-subagent",
+  "batch": "s08",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "Ministry of Religious Affairs and Wakfs (marw.gov.dz) is the right national authority; its page lists three city-group timetables (Alger, Djelfa, Adrar). No missed authority seen."
+    },
+    "claims": {
+      "result": "ok",
+      "checked": 5,
+      "note": "The IslamicFinder Arabic page does show 'Ministry ... Fajr 18.0, Isha 17.0, Maliki/Hanbali/Shafii' as its setting for Algiers; the salam-muslim quote states the ministry publishes calendars by wilaya group. The primary MARW quote is only the page title. The Algerie360 'methode algerienne' quote names no angles."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T3: angles on one secondary domain only (IslamicFinder). Correct under the README."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "All 10 inherit a1 (T3) and carry a city_timetable edge case that raises a flag, though the doubts say it is the same ministry's per-city table, not a different authority. Which group table (Alger/Djelfa/Adrar) each city uses was not checked; Annaba (AlAdhan uses Tunisia method) was not examined separately."
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "DZ cities",
+      "description": "The city_timetable flag is on every city and does not tell the owner which need a look; group tables may carry minute corrections."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "DZ",
+      "description": "Angles rest on a single app page (IslamicFinder); ministry PDFs could not be read (HTTP 400)."
+    }
+  ],
+  "owner_points": [
+    "Read the ministry calendar PDFs (footnotes, minute corrections per wilaya) before accepting 18/17."
+  ]
+}

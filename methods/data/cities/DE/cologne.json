@@ -1,0 +1,227 @@
+{
+ "city_id": "DE/cologne",
+ "city": "Cologne",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "DE/cologne",
+  "applies": "community_split",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11019/gebetszeit-fur-koln",
+    "source_type": "primary",
+    "publisher": "Diyanet İşleri Başkanlığı (Presidency of Religious Affairs, Türkiye)",
+    "quote": "Die Gebetszeiten für Koln werden täglich vom Präsidium für religiöse Angelegenheiten (Diyanet) auf Grundlage astronomischer Berechnungen und islamischer Rechtsgrundsätze aktualisiert.",
+    "quote_language": "de",
+    "quote_gloss_en": "The prayer times for Cologne are updated daily by the Presidency of Religious Affairs (Diyanet) on the basis of astronomical calculations and Islamic legal principles.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne)",
+    "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+    "quote_language": "tr",
+    "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak the same measure as for Isha was taken into account.",
+    "supports": {
+     "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet",
+    "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+    "quote_language": "tr",
+    "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "source_type": "secondary",
+    "publisher": "Hürriyet",
+    "quote": "Essen, Düsseldorf ve Köln bölgesi din görevlilerinin katıldığı bilgilendirme toplantısında astronom Doç. Dr. Ümit Ertem ve yazılım uzmanı Kamil Kırdı da ‘Uluslararası namaz vakitleri, namaz vakileri siteleri ve dini sorular’ konularında sunum yaptı.",
+    "quote_language": "tr",
+    "quote_gloss_en": "At the information meeting attended by DITIB religious officials of the Essen, Düsseldorf and Cologne region, astronomer Assoc. Prof. Ümit Ertem and software specialist Kamil Kırdı presented on international prayer times, prayer-time websites and religious questions.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Nothing city-specific: Cologne falls under the same Germany-wide community split (DITIB/Diyanet, IGMG, VIKZ). Diyanet publishes a dedicated Cologne timetable and its 2023 common Europe calendar caps Isha/Imsak at one third of the shar'i night, which covers the summer high-latitude case at about 51°N.",
+   "doubts": [
+    "No regional/city authority found for this city; Germany has no state-level Islamic authority, and the main communities (DITIB a1, IGMG a2, VIKZ a3) each publish their own per-city calendar.",
+    "Cologne is the seat of DITIB (Zentralmoschee) and VIKZ headquarters, but that makes no difference to the method for the city: both publish the same per-city calendars as elsewhere in Germany.",
+    "IGMG and VIKZ city calendars load via JavaScript; their values for this city were not checked or compared with Diyanet.",
+    "Diyanet's Fajr/Isha angles and Asr school are still not quoted from a primary source; how 'one third of the shar'i night' is measured is not stated.",
+    "Observation only, not quoted as a rule: the Diyanet page for 23 Nov 2026 shows astronomical sunrise 08:01 vs shown 07:54; astronomical sunset 16:36 vs Maghrib 16:43, i.e. a consistent 7-minute shift (sunrise earlier, Maghrib later); owner to confirm with a source.",
+    "Arab, Bosnian and other mosques may use other methods (e.g. via Mawaqit); no city-wide reference found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11019/gebetszeit-fur-koln",
+   "source_type": "primary",
+   "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+   "quote": "Heutige Gebetszeiten für Koln",
+   "quote_language": "de",
+   "quote_gloss_en": "Today's prayer times for Koln (Diyanet publishes a separate timetable for this city).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.igmg.org/gebetskalender/",
+   "source_type": "primary",
+   "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+   "quote": "Gebetszeiten und Gebetskalender",
+   "quote_language": "de",
+   "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+   "source_type": "primary",
+   "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+   "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+   "quote_language": "de",
+   "quote_gloss_en": "You can display the daily prayer times by city.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:29Z",
+  "authority_id": "a1",
+  "authority_name": "DITIB (Turkish-Islamic Union for Religious Affairs) - Diyanet timetable",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": "Diyanet/DITIB common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak uses the same measure.",
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11019/gebetszeit-fur-koln",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+    "domain": "hurriyet.com.tr",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11019/gebetszeit-fur-koln",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.igmg.org/gebetskalender/",
+    "domain": "igmg.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+    "domain": "vikz.de",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (authorities: Zentralrat der Muslime and Arab/Bosnian/Moroccan communities not researched.; authorities: Which body most German Muslims follow is not established.)"
+  ]
+ }
+}

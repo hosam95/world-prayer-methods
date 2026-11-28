@@ -1,0 +1,527 @@
+{
+ "iso2": "SA",
+ "country": "Saudi Arabia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 214,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "SA",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Umm Al-Qura Calendar (Official Saudi Calendar)",
+      "name_original": "تقويم أم القرى",
+      "type": "official_timetable_publisher",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.ummulqura.org.sa/en/prayer-times"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://ummulqura.org.sa/en",
+      "source_type": "primary",
+      "publisher": "Umm Al-Qura Calendar (ummulqura.org.sa)",
+      "quote": "Umm Al-Qura Calendar is the official calendar of Saudi Arabia, used for the Hijri calendar, prayer times, and date conversion.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.ummulqura.org.sa/en/prayer-times",
+      "source_type": "primary",
+      "publisher": "Umm Al-Qura Calendar (ummulqura.org.sa)",
+      "quote": "Select a city in Saudi Arabia, use your current location, or enter the coordinates and time zone of the desired location, with daily, weekly, monthly, and yearly prayer time views.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.ummulqura.org.sa/ar/prayer-times",
+      "source_type": "primary",
+      "publisher": "تقويم أم القرى (ummulqura.org.sa)",
+      "quote": "استعرض مواقيت الصلاة اليومية والأسبوعية والشهرية والسنوية لمدن المملكة أو حسب موقعك الجغرافي باستخدام الموقع الحالي أو الإحداثيات والمنطقة الزمنية.",
+      "quote_language": "ar",
+      "quote_gloss_en": "Browse daily, weekly, monthly and yearly prayer times for the cities of the Kingdom, or by your geographic location using current location or coordinates and time zone.",
+      "supports": {},
+      "retrieved_at": "2026-07-14"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "SA",
+      "source_url": "https://www.wikidata.org/wiki/Q21452391",
+      "quote": "official Hijri lunar calendar of Saudi Arabia",
+      "quote_language": "en",
+      "why": "Independently corroborates that Umm Al-Qura is Saudi Arabia's official Hijri calendar (inception 1927), supporting the authority identification."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The official Saudi calendar site (ummulqura.org.sa) states in its own description that it is the official calendar of Saudi Arabia used for prayer times, and it publishes per-city prayer timetables for the whole Kingdom in Arabic and English.",
+     "doubts": [
+      "ummulqura.org.sa is a JavaScript app; page fetch returned only the title, so quotes were verified via search-engine snippets of the site's own pages (likely meta descriptions present in the HTML).",
+      "Could not confirm whether a Saudi ministry (e.g., Ministry of Islamic Affairs, Dawah and Guidance) also officially publishes adhan times; no such evidence was found, but absence of evidence is not proof.",
+      "The operating body behind the Umm Al-Qura Calendar platform was not identified from the pages fetched."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 467,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18.5,
+      "isha_angle": null,
+      "isha_interval_min": 90,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Isha computed as 90 minutes after Maghrib on normal days; the PrayTimes table for the Makkah/Umm al-Qura row also shows '120 min during Ramadan' (secondary source, not quoted as a claim). PrayTimes historical note: Fajr angle was 19 degrees before Muharram 1430H (December 2008). Asr 'standard' rests on a single search-snippet source (prayertimeshub.com), not a fetched page. No source found for minute offsets (ihtiyat) or a high-latitude rule; Saudi cities all lie below ~28.4N so no published rule is expected. The official ummulqura.org.sa pages are client-side rendered and contain no methodology text, so no primary quote of the angles exists."
+     },
+     "official_timetable_url": "https://www.ummulqura.org.sa/en/prayer-times",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://prayersa.com/calculation-method",
+       "source_type": "secondary",
+       "publisher": "prayersa.com (independent Saudi prayer-times site)",
+       "quote": "في حساب وقت الفجر وفق طريقة جامعة أم القرى، يُستخدم عادة معيار زاوية الشمس عندما تكون تحت الأفق بنحو 18.5 درجة.",
+       "quote_language": "ar",
+       "quote_gloss_en": "In the Fajr calculation according to the Umm Al-Qura University method, the criterion usually used is the sun's angle about 18.5 degrees below the horizon.",
+       "supports": {
+        "fajr_angle": 18.5
+       },
+       "retrieved_at": "2026-09-12"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://prayersa.com/calculation-method",
+       "source_type": "secondary",
+       "publisher": "prayersa.com (independent Saudi prayer-times site)",
+       "quote": "أما وقت العشاء، فيُحسب في هذه الطريقة غالبًا بعد 90 دقيقة من وقت الغروب في الأيام المعتادة.",
+       "quote_language": "ar",
+       "quote_gloss_en": "As for Isha, in this method it is generally computed 90 minutes after sunset on ordinary days.",
+       "supports": {
+        "isha_interval_min": 90
+       },
+       "retrieved_at": "2026-09-12"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://praytimes.org/docs/methods",
+       "source_type": "secondary",
+       "publisher": "PrayTimes.org documentation",
+       "quote": "Makkah 18.5° 90 min after Maghrib",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18.5,
+        "isha_interval_min": 90
+       },
+       "retrieved_at": "2026-09-12"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://praytimes.org/docs/methods",
+       "source_type": "secondary",
+       "publisher": "PrayTimes.org documentation",
+       "quote": "Fajr angle was 19 degrees in Umm al-Qura method before Muharram 1430 Hijri (December 2008).",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-09-12"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://prayertimeshub.com/city/prayer-time-kerala/",
+       "source_type": "secondary",
+       "publisher": "PrayerTimesHub",
+       "quote": "The Asr prayer time follows the Standard method (Shafi, Hanbali, Maliki) Makkah – Umm al-Qura Method is the official method used in Saudi Arabia",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-09-12"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.ummulqura.org.sa/en/prayer-times",
+       "source_type": "primary",
+       "publisher": "Umm Al-Qura Calendar (official Saudi calendar)",
+       "quote": "تقويم أم القرى الرسمي",
+       "quote_language": "ar",
+       "quote_gloss_en": "The official Umm Al-Qura Calendar.",
+       "supports": {},
+       "retrieved_at": "2026-09-12"
+      }
+     ],
+     "findings": [
+      {
+       "category": "edge_case",
+       "country": "SA",
+       "source_url": "https://www.islamicfinder.org/ar/prayer-times/",
+       "quote": "90 دقيقة بعد صلاة المغرب 120 دقيقة (فقط في رمضان)",
+       "quote_language": "ar",
+       "why": "A second independent source stating the Ramadan variant of Isha (120 min after Maghrib), matching the PrayTimes table row."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "Two independent secondary sources agree on Fajr 18.5° and Isha 90 min after Maghrib for the Umm Al-Qura method, but the official ummulqura.org.sa pages are JS-rendered and expose no primary methodology text, so no primary quote exists.",
+      "doubts": [
+       "No primary (official) source could be cited for any parameter value.",
+       "The Ramadan Isha 120-minute rule is only attested in the PrayTimes table row and an unverified search snippet, not in a quoted claim.",
+       "Asr school (standard) is backed only by a single search snippet from prayertimeshub.com.",
+       "ITL's method-info lists Fajr 18° for Umm al-Qura, which conflicts with the 18.5° found here.",
+       "No high-latitude rule or per-prayer minute offsets found in any source."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "SA",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Umm Al-Qura Calendar (Official Saudi Calendar)",
+    "name_original": "تقويم أم القرى",
+    "type": "official_timetable_publisher",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://www.ummulqura.org.sa/en/prayer-times",
+    "parameters": {
+     "fajr_angle": 18.5,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Isha computed as 90 minutes after Maghrib on normal days; the PrayTimes table for the Makkah/Umm al-Qura row also shows '120 min during Ramadan' (secondary source, not quoted as a claim). PrayTimes historical note: Fajr angle was 19 degrees before Muharram 1430H (December 2008). Asr 'standard' rests on a single search-snippet source (prayertimeshub.com), not a fetched page. No source found for minute offsets (ihtiyat) or a high-latitude rule; Saudi cities all lie below ~28.4N so no published rule is expected. The official ummulqura.org.sa pages are client-side rendered and contain no methodology text, so no primary quote of the angles exists."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://ummulqura.org.sa/en",
+    "source_type": "primary",
+    "publisher": "Umm Al-Qura Calendar (ummulqura.org.sa)",
+    "quote": "Umm Al-Qura Calendar is the official calendar of Saudi Arabia, used for the Hijri calendar, prayer times, and date conversion.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.ummulqura.org.sa/en/prayer-times",
+    "source_type": "primary",
+    "publisher": "Umm Al-Qura Calendar (ummulqura.org.sa)",
+    "quote": "Select a city in Saudi Arabia, use your current location, or enter the coordinates and time zone of the desired location, with daily, weekly, monthly, and yearly prayer time views.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.ummulqura.org.sa/ar/prayer-times",
+    "source_type": "primary",
+    "publisher": "تقويم أم القرى (ummulqura.org.sa)",
+    "quote": "استعرض مواقيت الصلاة اليومية والأسبوعية والشهرية والسنوية لمدن المملكة أو حسب موقعك الجغرافي باستخدام الموقع الحالي أو الإحداثيات والمنطقة الزمنية.",
+    "quote_language": "ar",
+    "quote_gloss_en": "Browse daily, weekly, monthly and yearly prayer times for the cities of the Kingdom, or by your geographic location using current location or coordinates and time zone.",
+    "supports": {},
+    "retrieved_at": "2026-07-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://prayersa.com/calculation-method",
+    "source_type": "secondary",
+    "publisher": "prayersa.com (independent Saudi prayer-times site)",
+    "quote": "في حساب وقت الفجر وفق طريقة جامعة أم القرى، يُستخدم عادة معيار زاوية الشمس عندما تكون تحت الأفق بنحو 18.5 درجة.",
+    "quote_language": "ar",
+    "quote_gloss_en": "In the Fajr calculation according to the Umm Al-Qura University method, the criterion usually used is the sun's angle about 18.5 degrees below the horizon.",
+    "supports": {
+     "fajr_angle": 18.5
+    },
+    "retrieved_at": "2026-09-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://prayersa.com/calculation-method",
+    "source_type": "secondary",
+    "publisher": "prayersa.com (independent Saudi prayer-times site)",
+    "quote": "أما وقت العشاء، فيُحسب في هذه الطريقة غالبًا بعد 90 دقيقة من وقت الغروب في الأيام المعتادة.",
+    "quote_language": "ar",
+    "quote_gloss_en": "As for Isha, in this method it is generally computed 90 minutes after sunset on ordinary days.",
+    "supports": {
+     "isha_interval_min": 90
+    },
+    "retrieved_at": "2026-09-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://praytimes.org/docs/methods",
+    "source_type": "secondary",
+    "publisher": "PrayTimes.org documentation",
+    "quote": "Makkah 18.5° 90 min after Maghrib",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18.5,
+     "isha_interval_min": 90
+    },
+    "retrieved_at": "2026-09-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://praytimes.org/docs/methods",
+    "source_type": "secondary",
+    "publisher": "PrayTimes.org documentation",
+    "quote": "Fajr angle was 19 degrees in Umm al-Qura method before Muharram 1430 Hijri (December 2008).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-09-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://prayertimeshub.com/city/prayer-time-kerala/",
+    "source_type": "secondary",
+    "publisher": "PrayerTimesHub",
+    "quote": "The Asr prayer time follows the Standard method (Shafi, Hanbali, Maliki) Makkah – Umm al-Qura Method is the official method used in Saudi Arabia",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-09-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.ummulqura.org.sa/en/prayer-times",
+    "source_type": "primary",
+    "publisher": "Umm Al-Qura Calendar (official Saudi calendar)",
+    "quote": "تقويم أم القرى الرسمي",
+    "quote_language": "ar",
+    "quote_gloss_en": "The official Umm Al-Qura Calendar.",
+    "supports": {},
+    "retrieved_at": "2026-09-12"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "SA",
+    "source_url": "https://www.wikidata.org/wiki/Q21452391",
+    "quote": "official Hijri lunar calendar of Saudi Arabia",
+    "quote_language": "en",
+    "why": "Independently corroborates that Umm Al-Qura is Saudi Arabia's official Hijri calendar (inception 1927), supporting the authority identification."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "authorities: The official Saudi calendar site (ummulqura.org.sa) states in its own description that it is the official calendar of Saudi Arabia used for prayer times, and it publishes per-city prayer timetables for the whole Kingdom in Arabic and English. | a1: Two independent secondary sources agree on Fajr 18.5° and Isha 90 min after Maghrib for the Umm Al-Qura method, but the official ummulqura.org.sa pages are JS-rendered and expose no primary methodology text, so no primary quote exists.",
+   "doubts": [
+    "ummulqura.org.sa is a JavaScript app; page fetch returned only the title, so quotes were verified via search-engine snippets of the site's own pages (likely meta descriptions present in the HTML).",
+    "Could not confirm whether a Saudi ministry (e.g., Ministry of Islamic Affairs, Dawah and Guidance) also officially publishes adhan times; no such evidence was found, but absence of evidence is not proof.",
+    "The operating body behind the Umm Al-Qura Calendar platform was not identified from the pages fetched.",
+    "No primary (official) source could be cited for any parameter value.",
+    "The Ramadan Isha 120-minute rule is only attested in the PrayTimes table row and an unverified search snippet, not in a quoted claim.",
+    "Asr school (standard) is backed only by a single search snippet from prayertimeshub.com.",
+    "ITL's method-info lists Fajr 18° for Umm al-Qura, which conflicts with the 18.5° found here.",
+    "No high-latitude rule or per-prayer minute offsets found in any source."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "a1: No primary (official) source could be cited for any parameter value.",
+    "a1: The Ramadan Isha 120-minute rule is only attested in the PrayTimes table row and an unverified search snippet, not in a quoted claim.",
+    "a1: Asr school (standard) is backed only by a single search snippet from prayertimeshub.com.",
+    "a1: ITL's method-info lists Fajr 18° for Umm al-Qura, which conflicts with the 18.5° found here.",
+    "a1: No high-latitude rule or per-prayer minute offsets found in any source."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_interval_min']"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "unreadable": 4,
+   "verified": 4,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://ummulqura.org.sa/en",
+    "domain": "ummulqura.org.sa",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://www.ummulqura.org.sa/en/prayer-times",
+    "domain": "ummulqura.org.sa",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://www.ummulqura.org.sa/ar/prayer-times",
+    "domain": "ummulqura.org.sa",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://prayersa.com/calculation-method",
+    "domain": "prayersa.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://prayersa.com/calculation-method",
+    "domain": "prayersa.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://praytimes.org/docs/methods",
+    "domain": "praytimes.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://praytimes.org/docs/methods",
+    "domain": "praytimes.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://prayertimeshub.com/city/prayer-time-kerala/",
+    "domain": "prayertimeshub.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://www.ummulqura.org.sa/en/prayer-times",
+    "domain": "ummulqura.org.sa",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: No primary (official) source could be cited for any parameter value.; a1: The Ramadan Isha 120-minute rule is only attested in the PrayTimes table row and an unverified search snippet, not in a quoted claim.; a1: Asr school (standard) is backed only by a single search snippet from prayertimeshub.com.; a1: ITL's method-info lists Fajr 18° for Umm al-Qura, which conflicts with the 18.5° found he)"
+  ]
+ }
+}

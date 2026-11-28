@@ -1,0 +1,49 @@
+{
+ "city_id": "RU/ufa",
+ "applies": "city_specific",
+ "authority_id": "a3",
+ "new_authority": null,
+ "differs_from_country": true,
+ "edge_cases": [
+  "high_latitude",
+  "regional_authority",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia",
+   "quote": "Уфа -2026 Москва 2026 Санкт-Петербург 2026 Казань 2026 Астрахань 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "TsDUM timetables for 2026: Ufa, Moscow, Saint Petersburg, Kazan, Astrakhan (the Ufa 2026 table is published on this page as twelve monthly JPG images, one per Hijri month).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "authority_scope",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia",
+   "quote": "Центральное Духовное Управление Мусульман России",
+   "quote_language": "ru",
+   "quote_gloss_en": "Central Spiritual Administration of Muslims of Russia (publisher of the Ufa table; TsDUM is seated in Ufa).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "TsDUM (a3), seated in Ufa, publishes its own 2026 Ufa timetable, so Ufa has a city-specific table distinct from DUM RF (a1); no method text accompanies it.",
+  "doubts": [
+   "TsDUM states no parameters in text. My own reading of its Ufa image tables (not a quote): Isha is printed exactly 1 h 30 min after Maghrib and Fajr exactly 1 h 40 min before sunrise all year (e.g. 16 Jun: Fajr 2:58, sunrise 4:38, Maghrib 22:00, Isha 23:30; 10 Nov: 6:57, 8:37, 17:27, 18:57), and Dhuhr is a fixed 13:30. This looks like fixed intervals rather than angles, i.e. no separate high-latitude rule is needed; it is image-only and cannot be quote-verified.",
+   "The earlier grouped check inferred Fajr ~18 / Isha ~17 degrees from TsDUM tables; that is inconsistent with the fixed 1:30/1:40 intervals seen in the 2026 Ufa images and should be rechecked by the owner.",
+   "The DUM of the Republic of Bashkortostan (DUM RB, dumrb.ru) also serves Ufa, but its TLS certificate is expired and the site was not read, so whether it publishes different Ufa times is unknown; DUM RF (a1) is also active nationwide."
+  ],
+  "contested": true
+ }
+}

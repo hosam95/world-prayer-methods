@@ -1,0 +1,45 @@
+{
+ "iso2": "CN",
+ "reviewed_by": "claude-subagent",
+ "batch": "s01",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "China Islamic Association is a real national body; its about-page quote states exactly that scope. It publishes no timetable or method. The record admits regional associations (Xinjiang, Ningxia, Gansu) and big mosques were not found."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Only 2 claims. The CIA scope quote is verified and correctly used (supports nothing numeric). The iHadis 'most widely followed' sentence was rejected by the script: the cached page only shows 'Calculation Method Karachi' as an app setting, so the rejection is right and it is not evidence of local practice."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows the README rule (no Fajr/Isha parameters). Nothing in the files supports a higher tier."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 203,
+   "note": "All 203 city judgment fields read: all T4/contested, applies=national/a1, no coordinate or match errors seen. 194 grouped answers are copy-paste but honestly say nothing is known. 9 deep checks (Hohhot, Kashgar, Kunming, Lanzhou, Tianshui, Urumqi, Xining, Yinchuan, Yingxia) flag regional_authority; Urumqi/Kashgar/Yingxia also timezone_differs, a real cause (Asia/Urumqi UTC+6 vs Beijing time; the Wikipedia Xinjiang Time quotes fit). Qiqihar/Hegang at 47.3 N are below the 48.5 flag threshold, as designed."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "CN",
+   "description": "My recollection, unverified: regional Islamic associations (Xinjiang, Ningxia, Gansu) and large mosques such as Niujie Mosque in Beijing may post prayer timetables, usually via WeChat or printed sheets that web search does not index. Not checked here."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "CN",
+   "description": "194 of 203 cities carry identical answers (national a1, same doubts). Fine as inheritance, but they add no independent evidence; the whole country is effectively one unknown."
+  }
+ ],
+ "owner_points": [
+  "China has no sourced method at all (T4, no parameters). Decide the fallback for all 203 cities; nothing in the files supports any value, and the AlAdhan/iHadis Karachi default is an app setting, not evidence.",
+  "Xinjiang (Urumqi, Kashgar, Yingxia): decide which clock event times use, Beijing time (UTC+8) or Xinjiang time (UTC+6). Basis: CN/urumqi quotes from en.wikipedia.org/wiki/Xinjiang_Time that use is split along ethnic lines.",
+  "Whether a manual search of regional Islamic associations or mosques (WeChat sources) is worth commissioning."
+ ]
+}

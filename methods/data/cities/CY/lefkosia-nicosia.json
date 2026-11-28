@@ -1,0 +1,177 @@
+{
+ "city_id": "CY/lefkosia-nicosia",
+ "city": "Lefkosia (Nicosia)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CY/lefkosia-nicosia",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "disputed_territory"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "source_type": "primary",
+    "publisher": "KKTC Din İşleri Başkanlığı",
+    "quote": "Aylık namaz vakitleri listesi",
+    "quote_language": "tr",
+    "quote_gloss_en": "Monthly prayer times list (single timetable on the page; the page header names Lefkoşa as the location).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "source_type": "primary",
+    "publisher": "KKTC Din İşleri Başkanlığı",
+    "quote": "Din İşleri Başkanlığı Kuzey Kıbrıs Türk Cumhuriyeti",
+    "quote_language": "tr",
+    "quote_gloss_en": "Directorate of Religious Affairs, Turkish Republic of Northern Cyprus",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/%C3%96meriye_Mosque",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "Today, it is mostly used by the diverse Muslim community living in Nicosia's old town, including Arabs and Africans.",
+    "quote_language": "en",
+    "quote_gloss_en": "About the Ömeriye Mosque in the Republic-of-Cyprus-administered south of Nicosia; no separate timetable or authority is named.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://en.wikipedia.org/wiki/%C3%96meriye_Mosque",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "On 3 June 2014, the Turkish Cypriot Director of Religious Affairs, Talip Atalay, visited the Ömeriye mosque",
+    "quote_language": "en",
+    "quote_gloss_en": "The KKTC Religious Affairs head visited the main mosque of south Nicosia (a contact, not proof that it follows the KKTC timetable).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The KKTC Directorate of Religious Affairs publishes one monthly timetable referenced to Lefkoşa, covering the north of the divided city; no other authority or timetable was found for the south, where the main mosque (Ömeriye) serves a mixed migrant and Turkish Cypriot congregation.",
+   "doubts": [
+    "No timetable from a southern (Republic of Cyprus) body or from the Ömeriye mosque itself was found; aggregators only show calculated times. Whether south-Nicosia mosques follow the KKTC table is unverified.",
+    "The KKTC timetable states no method; own back-calculation in the country record (Fajr ~17.6, Isha ~17.5, Diyanet-style offsets) is not evidence. Whether it is identical to Turkey's Diyanet Lefkoşa table was not checked.",
+    "Same instant-in-time zone for both halves (Asia/Nicosia vs Asia/Famagusta differ only in some past years), so no time-zone difference affects this city now."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+   "source_type": "primary",
+   "publisher": "KKTC Din İşleri Başkanlığı",
+   "quote": "Lefkoşa",
+   "quote_language": "tr",
+   "quote_gloss_en": "Lefkoşa (Nicosia): the city shown in the page header next to today's date; the single timetable on the page is for Lefkoşa.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:29Z",
+  "authority_id": "a1",
+  "authority_name": "Directorate of Religious Affairs of the Turkish Republic of Northern Cyprus",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No stated parameters found. Own back-calculation from the Lefkoşa October 2026 table (not evidence): Fajr ~17.6 deg, Isha ~17.5 deg, sunrise ~-5 min, Dhuhr ~+7, standard Asr ~+6, Maghrib ~+10 min."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: disputed_territory"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "domain": "kktcdinisleri.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "domain": "kktcdinisleri.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/%C3%96meriye_Mosque",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/%C3%96meriye_Mosque",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.kktcdinisleri.com/namaz-vakitleri",
+    "domain": "kktcdinisleri.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: disputed_territory"
+  ]
+ }
+}

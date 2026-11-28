@@ -1,0 +1,49 @@
+{
+ "iso2": "KM",
+ "reviewed_by": "claude-subagent",
+ "batch": "s16",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Dar al-Ifta/Conseil du Fatwa (national) is plausible and named in the press as setting the Friday prayer time; the Ministry of Islamic Affairs (a2) is listed national on the strength of one sentence saying it petitioned the Council, which shows no role in prayer times."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 6,
+   "note": "The a1 Facebook scope claim is rejected and correctly kept out. The Gazette claims tagged 'timetable' (the Council rules officially on the Friday time) and 'usage' ('programme precis pour l'ensemble des mosquees') concern only the Friday prayer, not daily times. The 'Prieres aux heures officielles' table (Oct 2025) names no issuer, yet is filed under a1; it passes the substring check but the attribution to the Dar al-Ifta is unsupported."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no parameters; the back-calculation Fajr ~18, Isha ~19.5 or 18+6, Dhuhr +5, Maghrib sunset+3 is inference only)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 2,
+   "note": "Moroni and Fomboni inherit a1 with the same table; Fomboni (Moheli) quotes the Friday-prayer dispute from the same PDF; coordinates fit (Fomboni about 2 min east of Moroni); the 'other' flag is fair."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "KM a1 claims (lagazettedescomores.com Friday article)",
+   "description": "Friday-prayer quotes are used as 'timetable' and 'usage' evidence for the daily-times authority; the country reasoning says the Council 'officially sets prayer times for all mosques', which the quotes do not say."
+  },
+  {
+   "severity": "medium",
+   "kind": "wrong_authority",
+   "record": "KM a1 timetable claim (lagazette-4971.pdf)",
+   "description": "The newspaper's official-hours table does not say who computes it (Dar al-Ifta or Ministry)."
+  },
+  {
+   "severity": "low",
+   "kind": "wrong_authority",
+   "record": "KM a2",
+   "description": "Ministry role rests on a sentence that it asked the Council for an opinion on Friday timing."
+  }
+ ],
+ "owner_points": [
+  "Who issues the Comoros official daily times: Muftorat or Ministry of Islamic Affairs? The Gazette table (6-10 Oct 2025, Fajr 04:35, Isha 19:20) fits roughly Fajr 18 and Isha 19.5, inference only."
+ ]
+}

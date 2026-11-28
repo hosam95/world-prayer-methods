@@ -1,0 +1,47 @@
+{
+ "city_id": "CA/calgary",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://www.moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+   "quote": "Above 48.5degrees (e.g., Vancouver, Canada), the sun does not go 18degrees below horizon on the longest day of the year. Above 51.5degrees (e.g., Cambridge, UK), the sun does not go 15degrees below horizon on the longest day of the year.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://www.moonsighting.com/how-we.html",
+   "source_type": "primary",
+   "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+   "quote": "From equator to 55degrees, the 18degrees depression angle calculations are compared with the values given by the functions of latitude and seasons and most favorable values are used, which means; For Fajr, the later of the two and for Isha the earlier of the two.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "No Calgary or Alberta authority with its own method was found; Calgary (51.05 N, below 55) falls in moonsighting.com's (a2) function-of-latitude range, and FCNA's (a1) 13 deg is reached all year there (own calculation: sun minimum about -15.5 deg on 21 June), so neither recorded method needs a high-latitude fallback in Calgary.",
+  "doubts": [
+   "18 deg (and 15 deg for most of the summer near 51 N) is never reached around midsummer, so any local mosque using MWL/18 or ISNA-15 would need an unstated fallback; no Calgary mosque timetable with a stated method was found (Akram Jomaa Islamic Center embeds a JavaScript app, the-masjid-app.vercel.app/129172/prayers).",
+   "The FCNA 2017 13 deg decision was not re-quoted here (no primary page found in this check); it rests on the country record.",
+   "Aggregator sites list ISNA 15/15 as Calgary's default; that is not evidence of local practice."
+  ],
+  "contested": false
+ }
+}

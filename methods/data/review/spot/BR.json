@@ -1,0 +1,44 @@
+{
+ "iso2": "BR",
+ "reviewed_by": "claude-subagent",
+ "batch": "s05",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "FAMBRAS (national federation of Muslim associations) and Instituto Islamico Brasileiro are real community bodies, correctly scoped as community, not national/official. Brazil has no state prayer-time authority, so T4 'no national authority' follows. Mesquita Brasil/CDIAL named as unexamined."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 4,
+   "note": "All 4 quotes are in the cached pages. The a2 MWL quote ('metodo Muslim World League') is used for the method name only (supports is empty). The a1 'usage' quote (Fajr at least 15 minutes before sunrise) is a generic description of the prayer, not a calculation method; the a1 'authority_scope' quote only gives FAMBRAS's founding. Neither supports a parameter. Page text lists 25 selector cities plus GPS location for any coordinate."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 because no source states Fajr/Isha angles; matches the README rule. The timetable fit (7 verified Sao Paulo rows) gives Fajr 17.8, Isha 16.9, standard Asr, offsets about 0, consistent with MWL 18/17, but is evidence only."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 35,
+   "note": "All 35 inherit a2/T4. Cities outside the 25-city selector (Feira de Santana, Teresina, Sao Luis etc.) are correctly noted as covered only by the GPS calculation. Sao Paulo and Curitiba rely on a secondary app2mob directory entry for a Shia mosque and flag sectarian_split; no Ja'fari timetable found. Answers are copy-paste but fit the country."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://www.fambras.org.br/en/prayer-pime",
+   "description": "FAMBRAS 'usage' quote on Fajr 15 minutes before sunrise is a general description of the prayer, not a calculation rule; it is repeated in city answers as if relevant."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "BR/sao-paulo",
+   "description": "City-level MWL evidence is a secondary directory listing of one Shia mosque (app2mob); weak support, and Shia communities may follow Ja'fari times."
+  }
+ ],
+ "owner_points": [
+  "Brazil has no official authority: decide whether the Instituto Islamico Brasileiro (page says times use the Muslim World League method) is accepted as the reference; its angles and Asr school are not stated (table fit about 17.8/16.9, standard Asr).",
+  "Decide how to treat the Shia (Ja'fari) communities flagged for Sao Paulo and Curitiba."
+ ]
+}

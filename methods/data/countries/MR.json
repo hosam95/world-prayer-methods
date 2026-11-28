@@ -1,0 +1,324 @@
+{
+ "iso2": "MR",
+ "country": "Mauritania",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 192,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "MR",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Islamic Affairs and Indigenous Education (Mauritania)",
+      "name_original": "وزارة الشؤون الاسلامية والتعليم الأصلي",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://affairesislamiques.mr/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://affairesislamiques.mr/",
+      "source_type": "primary",
+      "publisher": "وزارة الشؤون الاسلامية والتعليم الأصلي (Ministry of Islamic Affairs and Indigenous Education)",
+      "quote": "مواقيت الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer times — heading of the daily prayer-timetable panel displayed on the Ministry's official homepage (shows Fajr/Sunrise/Dhuhr/Asr/Maghrib/Isha for the city of Nouakchott)",
+      "supports": {},
+      "retrieved_at": "2026-07-24"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://affairesislamiques.mr/",
+      "source_type": "primary",
+      "publisher": "وزارة الشؤون الاسلامية والتعليم الأصلي (Ministry of Islamic Affairs and Indigenous Education)",
+      "quote": "كما سيقوم القطاع بمراقبة جميع البرامج الدينية، التي تقدمها وسائل الإعلام الوطنية والدولية، والتأكد من مطابقتها للمنهج العلمي الصحيح، وأداء الشعائر الدينية في ظروف جيدة، وفي هذا المجال عد القطاع خططا وبرامجا منها: تخصيص مقر دائم للجنة مراقبة الاهلية، نظرا لما تحظى به المواقيت من الأهمية في الدين الحنيف، ولما يترتب عليها من مناسك، وعبادة، كالحج والصيام ونحو ذلك.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The ministry (sector) will also oversee all religious programmes broadcast by national and international media... and in this field the sector has plans, including: designating a permanent headquarters for the oversight committee, given the importance that prayer times (al-mawaqit) hold in the religion, and the rituals and acts of worship that depend on them, such as hajj and fasting.",
+      "supports": {},
+      "retrieved_at": "2026-07-24"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "MA",
+      "source_url": "https://rabat.communesmaroc.com/services-prayer-times",
+      "quote": "Horaires de prière selon le Ministère des Habous et des affaires islamiques",
+      "quote_language": "fr",
+      "why": "Indicates Morocco (AlAdhan's default source for these cities) publishes its official prayer times under its Ministry of Habous, relevant since all 10 MR cities currently fall back to the Morocco method."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The Mauritanian state's religious ministry (وزارة الشؤون الاسلامية والتعليم الأصلي) is clearly the state authority, and its official site affairesislamiques.mr displays a daily prayer-times panel and a ministerial statement on a committee for overseeing prayer times (المواقيت), which shows the authority's role from a primary source.",
+     "doubts": [
+      "The homepage prayer-times panel only shows Nouakchott; I found no per-city timetable pages for the other 9 cities on the ministry site.",
+      "The widget's exact times are date-dependent, so I cited only stable text (the heading and the minister's statement), not the numeric times.",
+      "The committee name appears as 'لجنة مراقبة الاهلية' on the page, likely a site typo for a prayer-times oversight committee; quoted verbatim as shown.",
+      "No secondary confirmation found that the ministry's timetables are used for the whole country vs. Nouakchott only."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 492,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The ministry's official site publishes per-city daily times via a widget on the homepage (sample: Nواكشوط, ربيع الثاني 1448: الفجْر 5:05 ص, الشروق 6:34 ص, الظُّهْر 1:09 م, العصر 4:30 م, المَغرب 7:44 م, العِشاء 09:03 م). No methodology page, angle specifications, offsets, or high-latitude rule were found on the site (tried ?q=calendar, ?q=mawaqit, ?q=mawagit, sitemap.xml; all 404). Descriptive observation, NOT a sourced claim: on that sample date the published Maghrib–Isha interval is 79 minutes and Fajr–Sunrise is 89 minutes. The minister's letter references a 'لجنة مراقبة الاهلية' (crescent committee) that oversees timings."
+     },
+     "official_timetable_url": "https://affairesislamiques.mr/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://affairesislamiques.mr/",
+       "source_type": "primary",
+       "publisher": "وزارة الشؤون الاسلامية والتعليم الأصلي (Mauritania)",
+       "quote": "مواقيت الصلاة ربيع الثاني 1448 هجرية الفجْر 5:05 ص الشروق 6:34 ص الظُّهْر 1:09م العصر 4:30م المَغرب 7:44 م العِشاء 09:03م المدينة نواكشوط",
+       "quote_language": "ar",
+       "quote_gloss_en": "Prayer times, Rabi al-Thani 1448: Fajr 5:05 AM, Sunrise 6:34 AM, Dhuhr 1:09 PM, Asr 4:30 PM, Maghrib 7:44 PM, Isha 9:03 PM; city: Nouakchott",
+       "supports": {},
+       "retrieved_at": "2026-12-01"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://affairesislamiques.mr/",
+       "source_type": "primary",
+       "publisher": "وزارة الشؤون الاسلامية والتعليم الأصلي (Mauritania)",
+       "quote": "سيقوم القطاع بمراقبة جميع البرامج الدينية، التي تقدمها وسائل الإعلام الوطنية والدولية، والتأكد من مطابقتها للمنهج العلمي الصحيح، وأداء الشعائر الدينية في ظروف جيدة، وفي هذا المجال عد القطاع خططا ومشاريع منها تخصيص مقر دائم للجنة مراقبة الاهلية، نظرا لما تحظى به المواقيت من الأهمية في الدين الحنيف، ولما يترتب عليها من مناسك، وعبادة، كالحج والصيام ونحو ذلك.",
+       "quote_language": "ar",
+       "quote_gloss_en": "The ministry will monitor religious programs on national and international media and verify they follow the correct scholarly method... The ministry has plans including a permanent seat for the crescent-monitoring committee, given the importance of prayer times in Islam.",
+       "supports": {},
+       "retrieved_at": "2026-12-01"
+      }
+     ],
+     "findings": [
+      {
+       "category": "other",
+       "country": "MR",
+       "source_url": "https://fatwamadhalim.mr/",
+       "quote": "أصدر المجلس الأعلى للفتوى والمظالم نشرية علمية جديدة تتناول جملة من…",
+       "quote_language": "ar",
+       "why": "The Mauritanian Supreme Council for Fatwa and Grievances (a separate religious body from the ministry) publishes periodic scientific bulletins; it is the most likely place to find official rulings on prayer-time calculation in Mauritania."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only the ministry's published times could be verified from a primary source; no primary or secondary source stating the Fajr/Isha angles, Asr school, or offsets was found, so all parameter values are left null rather than guessed.",
+      "doubts": [
+       "No methodology page found on affairesislamiques.mr; the calculation method may be documented in a PDF calendar, a gazette decree, or a fatwa bulletin (e.g., fatwamadhalim.mr) that was not located within budget.",
+       "The observed 79-minute Maghrib–Isha interval on the sample date is consistent with several common 17°–18° methods but is not citable proof of any specific angle.",
+       "Asr school, offsets, and any high-latitude rule are entirely unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "MR",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Islamic Affairs and Indigenous Education (Mauritania)",
+    "name_original": "وزارة الشؤون الاسلامية والتعليم الأصلي",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://affairesislamiques.mr/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The ministry's official site publishes per-city daily times via a widget on the homepage (sample: Nواكشوط, ربيع الثاني 1448: الفجْر 5:05 ص, الشروق 6:34 ص, الظُّهْر 1:09 م, العصر 4:30 م, المَغرب 7:44 م, العِشاء 09:03 م). No methodology page, angle specifications, offsets, or high-latitude rule were found on the site (tried ?q=calendar, ?q=mawaqit, ?q=mawagit, sitemap.xml; all 404). Descriptive observation, NOT a sourced claim: on that sample date the published Maghrib–Isha interval is 79 minutes and Fajr–Sunrise is 89 minutes. The minister's letter references a 'لجنة مراقبة الاهلية' (crescent committee) that oversees timings."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://affairesislamiques.mr/",
+    "source_type": "primary",
+    "publisher": "وزارة الشؤون الاسلامية والتعليم الأصلي (Ministry of Islamic Affairs and Indigenous Education)",
+    "quote": "مواقيت الصلاة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times — heading of the daily prayer-timetable panel displayed on the Ministry's official homepage (shows Fajr/Sunrise/Dhuhr/Asr/Maghrib/Isha for the city of Nouakchott)",
+    "supports": {},
+    "retrieved_at": "2026-07-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://affairesislamiques.mr/",
+    "source_type": "primary",
+    "publisher": "وزارة الشؤون الاسلامية والتعليم الأصلي (Ministry of Islamic Affairs and Indigenous Education)",
+    "quote": "كما سيقوم القطاع بمراقبة جميع البرامج الدينية، التي تقدمها وسائل الإعلام الوطنية والدولية، والتأكد من مطابقتها للمنهج العلمي الصحيح، وأداء الشعائر الدينية في ظروف جيدة، وفي هذا المجال عد القطاع خططا وبرامجا منها: تخصيص مقر دائم للجنة مراقبة الاهلية، نظرا لما تحظى به المواقيت من الأهمية في الدين الحنيف، ولما يترتب عليها من مناسك، وعبادة، كالحج والصيام ونحو ذلك.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The ministry (sector) will also oversee all religious programmes broadcast by national and international media... and in this field the sector has plans, including: designating a permanent headquarters for the oversight committee, given the importance that prayer times (al-mawaqit) hold in the religion, and the rituals and acts of worship that depend on them, such as hajj and fasting.",
+    "supports": {},
+    "retrieved_at": "2026-07-24"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://affairesislamiques.mr/",
+    "source_type": "primary",
+    "publisher": "وزارة الشؤون الاسلامية والتعليم الأصلي (Mauritania)",
+    "quote": "مواقيت الصلاة ربيع الثاني 1448 هجرية الفجْر 5:05 ص الشروق 6:34 ص الظُّهْر 1:09م العصر 4:30م المَغرب 7:44 م العِشاء 09:03م المدينة نواكشوط",
+    "quote_language": "ar",
+    "quote_gloss_en": "Prayer times, Rabi al-Thani 1448: Fajr 5:05 AM, Sunrise 6:34 AM, Dhuhr 1:09 PM, Asr 4:30 PM, Maghrib 7:44 PM, Isha 9:03 PM; city: Nouakchott",
+    "supports": {},
+    "retrieved_at": "2026-12-01"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://affairesislamiques.mr/",
+    "source_type": "primary",
+    "publisher": "وزارة الشؤون الاسلامية والتعليم الأصلي (Mauritania)",
+    "quote": "سيقوم القطاع بمراقبة جميع البرامج الدينية، التي تقدمها وسائل الإعلام الوطنية والدولية، والتأكد من مطابقتها للمنهج العلمي الصحيح، وأداء الشعائر الدينية في ظروف جيدة، وفي هذا المجال عد القطاع خططا ومشاريع منها تخصيص مقر دائم للجنة مراقبة الاهلية، نظرا لما تحظى به المواقيت من الأهمية في الدين الحنيف، ولما يترتب عليها من مناسك، وعبادة، كالحج والصيام ونحو ذلك.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The ministry will monitor religious programs on national and international media and verify they follow the correct scholarly method... The ministry has plans including a permanent seat for the crescent-monitoring committee, given the importance of prayer times in Islam.",
+    "supports": {},
+    "retrieved_at": "2026-12-01"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "MA",
+    "source_url": "https://rabat.communesmaroc.com/services-prayer-times",
+    "quote": "Horaires de prière selon le Ministère des Habous et des affaires islamiques",
+    "quote_language": "fr",
+    "why": "Indicates Morocco (AlAdhan's default source for these cities) publishes its official prayer times under its Ministry of Habous, relevant since all 10 MR cities currently fall back to the Morocco method."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Mauritanian state's religious ministry (وزارة الشؤون الاسلامية والتعليم الأصلي) is clearly the state authority, and its official site affairesislamiques.mr displays a daily prayer-times panel and a ministerial statement on a committee for overseeing prayer times (المواقيت), which shows the authority's role from a primary source. | a1: Only the ministry's published times could be verified from a primary source; no primary or secondary source stating the Fajr/Isha angles, Asr school, or offsets was found, so all parameter values are left null rather than guessed.",
+   "doubts": [
+    "The homepage prayer-times panel only shows Nouakchott; I found no per-city timetable pages for the other 9 cities on the ministry site.",
+    "The widget's exact times are date-dependent, so I cited only stable text (the heading and the minister's statement), not the numeric times.",
+    "The committee name appears as 'لجنة مراقبة الاهلية' on the page, likely a site typo for a prayer-times oversight committee; quoted verbatim as shown.",
+    "No secondary confirmation found that the ministry's timetables are used for the whole country vs. Nouakchott only.",
+    "No methodology page found on affairesislamiques.mr; the calculation method may be documented in a PDF calendar, a gazette decree, or a fatwa bulletin (e.g., fatwamadhalim.mr) that was not located within budget.",
+    "The observed 79-minute Maghrib–Isha interval on the sample date is consistent with several common 17°–18° methods but is not citable proof of any specific angle.",
+    "Asr school, offsets, and any high-latitude rule are entirely unknown."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3,
+   "rejected": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://affairesislamiques.mr/",
+    "domain": "affairesislamiques.mr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://affairesislamiques.mr/",
+    "domain": "affairesislamiques.mr",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://affairesislamiques.mr/",
+    "domain": "affairesislamiques.mr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://affairesislamiques.mr/",
+    "domain": "affairesislamiques.mr",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

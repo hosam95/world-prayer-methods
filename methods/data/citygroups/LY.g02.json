@@ -1,0 +1,89 @@
+{
+ "group_id": "LY.g02",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "city_ids": [
+  "LY/tubruq",
+  "LY/sabha"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "LY/tubruq",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "disputed_territory"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/app/id574303341",
+      "source_type": "secondary",
+      "publisher": "App Store listing of the third-party app Moaden Libya",
+      "quote": "عند فتح التطبيق لأول مرة ستجد أوقات الصلاة مطابقة للمسجد الذي تصلي فيه مع التحديد التلقائي للمدينة, فلست بحاجة لأي إعدادات.",
+      "quote_language": "ar",
+      "quote_gloss_en": "When you open the app for the first time you will find the prayer times matching the mosque you pray in, with automatic city detection, so you need no settings.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Presumed to follow the national endowments authority, but the east is under a rival administration and no source confirms which timetable applies.",
+     "doubts": [
+      "No primary source reachable: awqaf.gov.ly and lawsociety.ly return HTTP 403 (Cloudflare) to plain HTTP; no published method or per-city timetable of the General Authority for Endowments found.",
+      "The only claim is a third-party app saying its times match Libyan mosques per city; it names neither the authority nor the parameters.",
+      "City lies in eastern Libya, administered by the rival House of Representatives-backed government, which has run a parallel endowments administration; whether it issues its own prayer timetable was not found (not verified)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "LY/sabha",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "disputed_territory"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://apps.apple.com/app/id574303341",
+      "source_type": "secondary",
+      "publisher": "App Store listing of the third-party app Moaden Libya",
+      "quote": "عند فتح التطبيق لأول مرة ستجد أوقات الصلاة مطابقة للمسجد الذي تصلي فيه مع التحديد التلقائي للمدينة, فلست بحاجة لأي إعدادات.",
+      "quote_language": "ar",
+      "quote_gloss_en": "When you open the app for the first time you will find the prayer times matching the mosque you pray in, with automatic city detection, so you need no settings.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Presumed national; no regional authority found for the Fezzan.",
+     "doubts": [
+      "No primary source reachable: awqaf.gov.ly and lawsociety.ly return HTTP 403 (Cloudflare) to plain HTTP; no published method or per-city timetable of the General Authority for Endowments found.",
+      "The only claim is a third-party app saying its times match Libyan mosques per city; it names neither the authority nor the parameters.",
+      "Sabha has been under shifting control (eastern-aligned forces since 2019); which administration's endowments body applies was not found."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

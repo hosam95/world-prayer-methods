@@ -1,0 +1,457 @@
+{
+ "iso2": "BR",
+ "country": "Brazil",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-13T08:27:22Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "BR",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Federation of Muslim Associations of Brazil (FAMBRAS)",
+      "name_original": "Federação das Associações Muçulmanas do Brasil",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (national federation)",
+      "official_timetable_url": "https://www.fambras.org.br/en/prayer-pime"
+     },
+     {
+      "id": "a2",
+      "name": "Brazilian Islamic Institute",
+      "name_original": "Instituto Islâmico Brasileiro",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://institutoislamico.org.br/horarios-salat"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.fambras.org.br/en/prayer-pime",
+      "source_type": "primary",
+      "publisher": "FAMBRAS",
+      "quote": "A Federação das Associações Muçulmanas do Brasil – FAMBRAS, foi fundada em 1979 pelo visionário Hajj Hussein Mohamed El Zoghbi. À época, os mais importantes representantes de associações islâmicas do país se reuniram em Brasília.",
+      "quote_language": "pt",
+      "quote_gloss_en": "FAMBRAS, the Federation of Muslim Associations of Brazil, was founded in 1979; the most important representatives of the country's Islamic associations met in Brasília.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://institutoislamico.org.br/horarios-salat",
+      "source_type": "primary",
+      "publisher": "Instituto Islâmico Brasileiro",
+      "quote": "Os horários são calculados pelo método Muslim World League (MWL), amplamente utilizado no Brasil e adotado pela maioria das comunidades islâmicas brasileiras.",
+      "quote_language": "pt",
+      "quote_gloss_en": "The times are calculated with the Muslim World League (MWL) method, widely used in Brazil and adopted by most Brazilian Islamic communities.",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Brazil has no state Islamic authority; FAMBRAS is the main national federation but its prayer-time page gives no table or method, while the Instituto Islâmico Brasileiro publishes daily times for Brazilian cities and states it uses MWL.",
+     "doubts": [
+      "No FAMBRAS timetable or calculation method found.",
+      "The Instituto Islâmico Brasileiro claims MWL is used by most Brazilian communities; not confirmed by any other body.",
+      "Large mosques (Mesquita Brasil, São Paulo; CDIAL) were not found to publish a method."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "FAMBRAS's prayer page only describes the prayers (Fajr 'at least 15 minutes before sunrise'); it states no angles."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://www.fambras.org.br/en/prayer-pime",
+       "source_type": "primary",
+       "publisher": "FAMBRAS",
+       "quote": "It should be done at dawn, at least 15 minutes before sunrise.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "FAMBRAS publishes no calculation parameters that could be found.",
+      "doubts": [
+       "Fajr, Isha, Asr, Maghrib and high-latitude rule all unknown for FAMBRAS."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-13T08:27:23Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Method named MWL, but the page gives no angles. Researcher's rough check (own solar calculation against the published table, NOT evidence): São Paulo 13/10/2026 row (04:18 / 05:35 / 15:21 / 18:10 / 19:23) gives sun about -18.1° at Fajr, -17.0° at Isha, Asr shadow factor about 1.0, Maghrib at sunset."
+     },
+     "official_timetable_url": "https://institutoislamico.org.br/horarios-salat",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "parameters",
+       "source_url": "https://institutoislamico.org.br/horarios-salat",
+       "source_type": "primary",
+       "publisher": "Instituto Islâmico Brasileiro",
+       "quote": "Os horários são calculados pelo método Muslim World League (MWL), amplamente utilizado no Brasil e adotado pela maioria das comunidades islâmicas brasileiras.",
+       "quote_language": "pt",
+       "quote_gloss_en": "The times are calculated with the Muslim World League (MWL) method, widely used in Brazil and adopted by most Brazilian Islamic communities.",
+       "supports": {},
+       "retrieved_at": "2026-10-13"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "The institute's own page names MWL as its method, but no page states the angles or Asr school.",
+      "doubts": [
+       "Angles not stated in any quote; MWL is commonly 18°/17° but that is not cited here.",
+       "Asr school not stated."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "BR/sao-paulo",
+     "place_name": "Sao Paulo, Brazil",
+     "rows": [
+      {
+       "date": "2026-10-01",
+       "fajr": "04:31",
+       "sunrise": "05:47",
+       "dhuhr": "11:57",
+       "asr": "15:24",
+       "maghrib": "18:06",
+       "isha": "19:17"
+      },
+      {
+       "date": "2026-10-06",
+       "fajr": "04:26",
+       "sunrise": "05:42",
+       "dhuhr": "11:56",
+       "asr": "15:22",
+       "maghrib": "18:08",
+       "isha": "19:19"
+      },
+      {
+       "date": "2026-10-11",
+       "fajr": "04:21",
+       "sunrise": "05:37",
+       "dhuhr": "11:54",
+       "asr": "15:21",
+       "maghrib": "18:10",
+       "isha": "19:22"
+      },
+      {
+       "date": "2026-10-16",
+       "fajr": "04:15",
+       "sunrise": "05:33",
+       "dhuhr": "11:53",
+       "asr": "15:20",
+       "maghrib": "18:12",
+       "isha": "19:25"
+      },
+      {
+       "date": "2026-10-21",
+       "fajr": "04:10",
+       "sunrise": "05:28",
+       "dhuhr": "11:52",
+       "asr": "15:19",
+       "maghrib": "18:14",
+       "isha": "19:28"
+      },
+      {
+       "date": "2026-10-26",
+       "fajr": "04:06",
+       "sunrise": "05:25",
+       "dhuhr": "11:51",
+       "asr": "15:18",
+       "maghrib": "18:17",
+       "isha": "19:31"
+      },
+      {
+       "date": "2026-11-05",
+       "fajr": "03:57",
+       "sunrise": "05:18",
+       "dhuhr": "11:51",
+       "asr": "15:16",
+       "maghrib": "18:22",
+       "isha": "19:39"
+      }
+     ],
+     "column_notes": "Columns: Fajr (aurora), Shuruq (nascer do sol), Dhuhr, Asr, Maghrib, Isha.",
+     "notes": "Rows print day/month and weekday but no Gregorian year; 2026 inferred from the weekdays (1/10 = Quinta) and the Hijri months (Rabi II / Jumada I 1448). Page states times are calculated with the Muslim World League method, updated daily."
+    }
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "BR",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Federation of Muslim Associations of Brazil (FAMBRAS)",
+    "name_original": "Federação das Associações Muçulmanas do Brasil",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (national federation)",
+    "official_timetable_url": "https://www.fambras.org.br/en/prayer-pime",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "FAMBRAS's prayer page only describes the prayers (Fajr 'at least 15 minutes before sunrise'); it states no angles."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Brazilian Islamic Institute",
+    "name_original": "Instituto Islâmico Brasileiro",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://institutoislamico.org.br/horarios-salat",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Method named MWL, but the page gives no angles. Researcher's rough check (own solar calculation against the published table, NOT evidence): São Paulo 13/10/2026 row (04:18 / 05:35 / 15:21 / 18:10 / 19:23) gives sun about -18.1° at Fajr, -17.0° at Isha, Asr shadow factor about 1.0, Maghrib at sunset."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.fambras.org.br/en/prayer-pime",
+    "source_type": "primary",
+    "publisher": "FAMBRAS",
+    "quote": "A Federação das Associações Muçulmanas do Brasil – FAMBRAS, foi fundada em 1979 pelo visionário Hajj Hussein Mohamed El Zoghbi. À época, os mais importantes representantes de associações islâmicas do país se reuniram em Brasília.",
+    "quote_language": "pt",
+    "quote_gloss_en": "FAMBRAS, the Federation of Muslim Associations of Brazil, was founded in 1979; the most important representatives of the country's Islamic associations met in Brasília.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://institutoislamico.org.br/horarios-salat",
+    "source_type": "primary",
+    "publisher": "Instituto Islâmico Brasileiro",
+    "quote": "Os horários são calculados pelo método Muslim World League (MWL), amplamente utilizado no Brasil e adotado pela maioria das comunidades islâmicas brasileiras.",
+    "quote_language": "pt",
+    "quote_gloss_en": "The times are calculated with the Muslim World League (MWL) method, widely used in Brazil and adopted by most Brazilian Islamic communities.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.fambras.org.br/en/prayer-pime",
+    "source_type": "primary",
+    "publisher": "FAMBRAS",
+    "quote": "It should be done at dawn, at least 15 minutes before sunrise.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://institutoislamico.org.br/horarios-salat",
+    "source_type": "primary",
+    "publisher": "Instituto Islâmico Brasileiro",
+    "quote": "Os horários são calculados pelo método Muslim World League (MWL), amplamente utilizado no Brasil e adotado pela maioria das comunidades islâmicas brasileiras.",
+    "quote_language": "pt",
+    "quote_gloss_en": "The times are calculated with the Muslim World League (MWL) method, widely used in Brazil and adopted by most Brazilian Islamic communities.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Brazil has no state Islamic authority; FAMBRAS is the main national federation but its prayer-time page gives no table or method, while the Instituto Islâmico Brasileiro publishes daily times for Brazilian cities and states it uses MWL. | a1: FAMBRAS publishes no calculation parameters that could be found. | a2: The institute's own page names MWL as its method, but no page states the angles or Asr school.",
+   "doubts": [
+    "No FAMBRAS timetable or calculation method found.",
+    "The Instituto Islâmico Brasileiro claims MWL is used by most Brazilian communities; not confirmed by any other body.",
+    "Large mosques (Mesquita Brasil, São Paulo; CDIAL) were not found to publish a method.",
+    "Fajr, Isha, Asr, Maghrib and high-latitude rule all unknown for FAMBRAS.",
+    "Angles not stated in any quote; MWL is commonly 18°/17° but that is not cited here.",
+    "Asr school not stated."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No FAMBRAS timetable or calculation method found.",
+    "authorities: The Instituto Islâmico Brasileiro claims MWL is used by most Brazilian communities; not confirmed by any other body.",
+    "authorities: Large mosques (Mesquita Brasil, São Paulo; CDIAL) were not found to publish a method.",
+    "a1: Fajr, Isha, Asr, Maghrib and high-latitude rule all unknown for FAMBRAS."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:13Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://www.fambras.org.br/en/prayer-pime",
+    "domain": "fambras.org.br",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://institutoislamico.org.br/horarios-salat",
+    "domain": "institutoislamico.org.br",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fambras.org.br/en/prayer-pime",
+    "domain": "fambras.org.br",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://institutoislamico.org.br/horarios-salat",
+    "domain": "institutoislamico.org.br",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No FAMBRAS timetable or calculation method found.; authorities: The Instituto Islâmico Brasileiro claims MWL is used by most Brazilian communities; not confirmed by any other body.; authorities: Large mosques (Mesquita Brasil, São Paulo; CDIAL) were not found to publish a method.; a1: Fajr, Isha, Asr, Maghrib and high-latitude rule all unknown for FAMBRAS.)"
+  ]
+ }
+}

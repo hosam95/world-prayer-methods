@@ -1,0 +1,123 @@
+{
+ "city_id": "AR/ushuaia",
+ "city": "Ushuaia",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AR/ushuaia",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [],
+  "findings": [
+   {
+    "category": "data_error",
+    "country": "AR",
+    "source_url": "https://gtaf.org/prayer-times/argentina/ushuaia/",
+    "quote": "Prayer times for Ushuaia are calculated using the Muslim World League method with the Shafi Juristic for Asr, and may differ from local mosque announcements by a few minutes.",
+    "quote_language": "en",
+    "why": "A calculator site shows MWL times for Ushuaia although MWL 18/17 angles are not reached in December there and it states no high-latitude rule (its page also labels the city America/Punta_Arenas)."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No mosque, Islamic centre or local timetable found for this Patagonian city; the national community body CIRA (a1) is assumed to apply. At this latitude an 18-degree Fajr/Isha is not reached around the December solstice, so a high-latitude rule is needed, and no source states which one CIRA or local Muslims use.",
+   "doubts": [
+    "Own solar calculation (NOT evidence): at the December solstice the sun only sinks to about 11.8 degrees below the horizon here, so Fajr/Isha at ~18 degrees (the CIRA Buenos Aires table back-calculation) do not occur for weeks around December; the high-latitude rule is unknown.",
+    "Searches (Spanish) found no Muslim community, musalla or prayer timetable in this city or province; only calculator sites (gtaf.org, pray.zone, muslimandquran) that use MWL/ISNA defaults.",
+    "CIRA publishes no method or high-latitude page that was found; its parameters (a1) are themselves only a back-calculation."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "http://www.islam.com.ar/mezquita/",
+   "source_type": "primary",
+   "publisher": "Centro Islámico de la República Argentina",
+   "quote": "Descargá los horarios del Salat en Buenos Aires.",
+   "quote_language": "es",
+   "quote_gloss_en": "Download the Salat times in Buenos Aires.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "http://islam.com.ar/wp-content/uploads/2020/11/noviembre-2020.pdf",
+   "source_type": "primary",
+   "publisher": "Centro Islámico de la República Argentina",
+   "quote": "Centro Islámico de la República Argentina",
+   "quote_language": "es",
+   "quote_gloss_en": "Islamic Center of the Argentine Republic (header of its November 2020 Buenos Aires timetable)",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Center of the Argentine Republic (CIRA)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Researcher's rough check (own solar calculation against the published table, NOT evidence): Buenos Aires Nov 2020 PDF gives sun about -17.6..-17.7° at Fajr, -18.0..-18.1° at Isha, Maghrib about 3-5 min after sunset, sunrise shown 1-2 min early, Asr shadow factor about 1.0 (standard)."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 54.8 >= 48.5 and the authority states no high-latitude rule"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "http://www.islam.com.ar/mezquita/",
+    "domain": "islam.com.ar",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "http://islam.com.ar/wp-content/uploads/2020/11/noviembre-2020.pdf",
+    "domain": "islam.com.ar",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 54.8 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen: contested (authorities: Only Buenos Aires timetables found, the latest from 2020.; authorities: The King Fahd Islamic Cultural Center (Buenos Aires) site did not resolve; it was not researched further.; authorities: No high-latitude rule found for the southern cities (Río Gallegos, Ushuaia, Rio Grande).; a1: All parameters unknown from text sources.; a1: No high-latitude rule for Patagonia.; a1: Timetable PD)"
+  ]
+ }
+}

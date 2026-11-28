@@ -1,0 +1,284 @@
+{
+ "iso2": "LU",
+ "country": "Luxembourg",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "LU",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Shoura - Assembly of the Muslim Community of the Grand Duchy of Luxembourg",
+      "name_original": "Shoura (Assemblée de la Communauté Musulmane du Grand-Duché de Luxembourg)",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://shoura.lu/en/downloads/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shoura.lu/en/home/",
+      "source_type": "primary",
+      "publisher": "Shoura",
+      "quote": "The Shoura represents the Muslim community in the Grand Duchy of Luxembourg. It is a legal entity under public law which has adopted a convention with the Luxembourgish State in 2015.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://shoura.lu/en/downloads/",
+      "source_type": "primary",
+      "publisher": "Shoura",
+      "quote": "Horaire des prières 2026 - FR",
+      "quote_language": "fr",
+      "quote_gloss_en": "Prayer timetable 2026 (French PDF) on the Shoura downloads page; English and Bosnian versions also listed.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://shoura.lu/en/downloads/",
+      "source_type": "primary",
+      "publisher": "Shoura",
+      "quote": "Prayer Timetable 2026 - EN",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The Shoura is a public-law body with a 2015 convention with the State and publishes the annual national prayer timetable (PDF) on its own site.",
+     "doubts": [
+      "Timetable is PDF only (https://shoura.lu/wp-content/uploads/2026/09/Prayer-Timetable-2026-EN.pdf); not read because PDF extraction is unavailable."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Annual timetable PDFs: https://shoura.lu/wp-content/uploads/2026/09/Prayer-Timetable-2026-EN.pdf (not read; no PDF extraction available). Possibly states the method in a footnote."
+     },
+     "official_timetable_url": "https://shoura.lu/en/downloads/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://shoura.lu/en/downloads/",
+       "source_type": "primary",
+       "publisher": "Shoura",
+       "quote": "Prayer Timetable 2026 - EN",
+       "quote_language": "en",
+       "quote_gloss_en": "Shoura annual prayer timetable (PDF).",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Shoura publishes the timetable only as PDF; no HTML methodology found.",
+      "doubts": [
+       "All parameters unknown; read the 2026 PDF to find the method and high-latitude rule."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "LU",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Shoura - Assembly of the Muslim Community of the Grand Duchy of Luxembourg",
+    "name_original": "Shoura (Assemblée de la Communauté Musulmane du Grand-Duché de Luxembourg)",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": "https://shoura.lu/en/downloads/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Annual timetable PDFs: https://shoura.lu/wp-content/uploads/2026/09/Prayer-Timetable-2026-EN.pdf (not read; no PDF extraction available). Possibly states the method in a footnote."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://shoura.lu/en/home/",
+    "source_type": "primary",
+    "publisher": "Shoura",
+    "quote": "The Shoura represents the Muslim community in the Grand Duchy of Luxembourg. It is a legal entity under public law which has adopted a convention with the Luxembourgish State in 2015.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://shoura.lu/en/downloads/",
+    "source_type": "primary",
+    "publisher": "Shoura",
+    "quote": "Horaire des prières 2026 - FR",
+    "quote_language": "fr",
+    "quote_gloss_en": "Prayer timetable 2026 (French PDF) on the Shoura downloads page; English and Bosnian versions also listed.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://shoura.lu/en/downloads/",
+    "source_type": "primary",
+    "publisher": "Shoura",
+    "quote": "Prayer Timetable 2026 - EN",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://shoura.lu/en/downloads/",
+    "source_type": "primary",
+    "publisher": "Shoura",
+    "quote": "Prayer Timetable 2026 - EN",
+    "quote_language": "en",
+    "quote_gloss_en": "Shoura annual prayer timetable (PDF).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The Shoura is a public-law body with a 2015 convention with the State and publishes the annual national prayer timetable (PDF) on its own site. | a1: Shoura publishes the timetable only as PDF; no HTML methodology found.",
+   "doubts": [
+    "Timetable is PDF only (https://shoura.lu/wp-content/uploads/2026/09/Prayer-Timetable-2026-EN.pdf); not read because PDF extraction is unavailable.",
+    "All parameters unknown; read the 2026 PDF to find the method and high-latitude rule."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://shoura.lu/en/home/",
+    "domain": "shoura.lu",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://shoura.lu/en/downloads/",
+    "domain": "shoura.lu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://shoura.lu/en/downloads/",
+    "domain": "shoura.lu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://shoura.lu/en/downloads/",
+    "domain": "shoura.lu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}

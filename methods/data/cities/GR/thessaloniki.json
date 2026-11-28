@@ -1,0 +1,62 @@
+{
+ "city_id": "GR/thessaloniki",
+ "city": "Thessaloniki",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "GR/thessaloniki",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": true,
+  "edge_cases": [
+   "other"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Thessaloniki (Central Macedonia) is outside the jurisdiction of the Thrace muftis (a1) and no official mosque, Muslim body or prayer timetable for the city was found, so the applicable authority is unknown.",
+   "doubts": [
+    "No source found; the city has no official mosque that could be documented.",
+    "Diyanet (Turkey) or the Thrace muftis may be followed by Turkish-speaking Muslims there; not evidenced.",
+    "differs_from_country is true only in the sense that a1's documented scope (Western Thrace) does not include this city."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:32Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen edge case: other",
+   "Qwen: contested (authorities: No official prayer timetable found for Greece; neither listed city (Athens, Thessaloniki) is in the muftis' region.; authorities: News reports describe rival elected muftis alongside the state-appointed ones in Komotini and Xanthi; their timetables, if any, were not found.; authorities: Diyanet (Turkey) lists Greek towns on namazvakitleri.diyanet.gov.tr; whether Greek Muslims or the m)"
+  ]
+ }
+}

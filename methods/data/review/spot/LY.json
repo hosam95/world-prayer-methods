@@ -1,0 +1,50 @@
+{
+  "iso2": "LY",
+  "reviewed_by": "claude-subagent",
+  "batch": "s09",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "General Authority for Endowments and Islamic Affairs (awqaf.gov.ly) is a real state body; its homepage widget lists 8 of 10 cities. Parallel eastern bodies since 2014 are known only from secondary press."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "Timetable claims quote only the heading 'مواقيت الصلاة' (verified; proves a widget exists, not a method). prayertimes.cc says Egyptian General Survey and Shafi'i Asr (confirmed in cached text); timesprayer.com says Qatar. The two conflict, so angles stay null, correctly."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4: no Fajr/Isha parameters. Follows the rules."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 10,
+      "note": "Eastern cities are handled inconsistently on the same evidence: Benghazi and Bayda 'national', Marj, Tubruq and Sabha 'unknown'. Sayyad and Qabilat alturki (not in the awqaf list) are set to national on an App Store page that names no authority."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "city_mismatch",
+      "record": "LY/benghazi",
+      "description": "Benghazi and Bayda are answered 'national' with disputed_territory, while Marj, Tubruq, Sabha with the same evidence are 'unknown'. Same east-west Awqaf question, different answers."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "LY/sayyad",
+      "description": "The App Store quote ('times match the mosque you pray in') is used for authority scope; it names no authority. Same for LY/qabilat-alturki."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "LY",
+      "description": "From my recollection, unverified: Dar al-Ifta of Libya and a rival eastern General Authority for Awqaf may publish their own times."
+    }
+  ],
+  "owner_points": [
+    "Which Libyan Awqaf body applies to the eastern cities (Benghazi, Bayda, Marj, Tubruq) and to Sabha? Sources: menas.co.uk and shafaq.com (secondary press), no primary.",
+    "Method for Libya: Egyptian (prayertimes.cc) vs Qatari (timesprayer.com); both secondary. The awqaf.gov.ly widget times could be fitted to a method if the owner wants."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+ "city_id": "FR/toulouse",
+ "city": "Toulouse",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "FR/toulouse",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://mawaqit.net/fr/mosquee-al-fath-toulouse-31200-france",
+    "source_type": "secondary",
+    "publisher": "Mawaqit (page managed for Mosquée Al Fath - Les Izards, Toulouse)",
+    "quote": "\"21\":[\"04:22\",\"06:13\",\"13:57\",\"18:03\",\"21:44\",\"23:30\"]",
+    "quote_language": "en",
+    "quote_gloss_en": "June 21 row (Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha) of a Toulouse mosque: Fajr and Isha at about 15 deg below the horizon (winter Isha is a fixed-looking 19:20).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No regional authority or city-wide reference timetable was found for Toulouse (the Grande Mosquée de Toulouse timetable could not be located); the one mosque timetable found uses about 15/15 deg, so the national a1/a2 split (with local variants) applies.",
+   "doubts": [
+    "The 15-deg values are my own back-calculation (NOT evidence); the claim's authority_id a1 only marks the nearest national option, the timetable matches neither a1 (18) nor a2 (12) exactly.",
+    "Grande Mosquée de Toulouse (Empalot) timetable not found; Mosquée du Mirail PDF link returned 404."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://mawaqit.net/fr/mosquee-al-fath-toulouse-31200-france",
+    "domain": "mawaqit.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (The 15-deg values are my own back-calculation (NOT evidence); the claim's authority_id a1 only marks the nearest national option, the timetable matches neither a1 (18) nor a2 (12) exactly.; Grande Mosquée de Toulouse (Empalot) timetable not found; Mosquée du Mirail PDF link returned 404.)",
+   "Qwen: contested (authorities: The GMP timetable page is a Wix page showing images; no method statement on the GMP site was found.; authorities: No primary Musulmans de France timetable or method page found; musulmansdefrance.fr now shows a casino page.; authorities: Other bodies (CFCM, other mosque federations, Al-Kanz with 18°/15°, Mawaqit mosques) were not researched as separate authorities.; a1: Isha 18° rests )"
+  ]
+ }
+}

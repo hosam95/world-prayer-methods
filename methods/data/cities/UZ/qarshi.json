@@ -1,0 +1,202 @@
+{
+ "city_id": "UZ/qarshi",
+ "city": "Qarshi",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "UZ/qarshi",
+  "applies": "regional",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "regional_authority",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://nasafziyo.uz/",
+    "source_type": "primary",
+    "publisher": "Muslim Board of Uzbekistan, Qashqadaryo regional representation (nasafziyo.uz)",
+    "quote": "© Ўзбекистон мусулмонлари идораси Қашқадарё вилоят вакилиги расмий сайти",
+    "quote_language": "uz",
+    "quote_gloss_en": "© Official site of the Qashqadaryo regional representation of the Muslim Board of Uzbekistan",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://nasafziyo.uz/",
+    "source_type": "primary",
+    "publisher": "Muslim Board of Uzbekistan, Qashqadaryo regional representation (nasafziyo.uz)",
+    "quote": "Намоз вақти: Қарши",
+    "quote_language": "uz",
+    "quote_gloss_en": "Prayer time: Qarshi (heading of the daily six-time widget on the regional representation's home page)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://nasafziyo.uz/index.php?do=static&page=maszhid-namoz-vatlari",
+    "source_type": "primary",
+    "publisher": "Muslim Board of Uzbekistan, Qashqadaryo regional representation (nasafziyo.uz)",
+    "quote": "Масжид намоз вақтлари",
+    "quote_language": "uz",
+    "quote_gloss_en": "Mosque prayer times (separate congregation-time table: Bomdod 07:10, Peshin 13:00, Asr 15:45, Shom 17:25, Xufton 18:55 on 2026-11-22)",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The Board's own Qashqadaryo representation publishes daily Qarshi times; same authority as the national one (a1), but its values differ by several minutes from the Board's taqvim as relayed by namoz-vaqti.uz.",
+   "doubts": [
+    "2026-11-22 nasafziyo.uz Qarshi: 06:08, 07:27, 12:23, 15:39, 17:19, 18:37; namoz-vaqti.uz Qarshi same day: Quyosh 07:33, Peshin 12:23, Asr 15:31, Shom 17:17, Xufton 18:36 (= Toshkent + 14 min on every prayer).",
+    "Unsourced back-calculation (not evidence): nasafziyo values match Qarshi astronomy (sunrise 07:27, noon 12:23, Hanafi Asr 15:39, sunset 17:19, Fajr/Isha near 15 deg), i.e. per-city calculation, while namoz-vaqti.uz applies a constant Tashkent shift; neither states which is the Board's official Qarshi taqvim.",
+    "The nasafziyo widget also offers other Uzbek cities with no parameters stated; muslim.uz (the Board's own taqvim-informer) was unreachable in this run.",
+    "Mosque congregation times (second table) are fixed jamaat times, not prayer start times."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+   "source_type": "primary",
+   "publisher": "Muslim Board of Uzbekistan (muslim.uz)",
+   "quote": "Markaziy Osiyo shaharlari uchun O‘zbekiston musulmonlari idorasi tomonidan tayyorlangan namoz vaqtlarini ko‘rsatib turuvchi onlayn taqvim xizmati, ya’ni taqvim-informer ishga tushdi!",
+   "quote_language": "uz",
+   "quote_gloss_en": "An online calendar service (taqvim-informer) showing prayer times prepared by the Muslim Board of Uzbekistan for Central Asian cities has been launched!",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+   "source_type": "secondary",
+   "publisher": "namoz-vaqti.uz",
+   "quote": "The response states that prayer times are determined on the basis of the Hijri calendar approved annually by the Muslim Board of Uzbekistan.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://namoz-vaqti.uz/",
+   "source_type": "secondary",
+   "publisher": "namoz-vaqti.uz (relays Muslim Board times)",
+   "quote": "Qarshi shahri",
+   "quote_language": "uz",
+   "quote_gloss_en": "Location option 'Qarshi shahri' in the namoz-vaqti.uz prayer-times selector.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:46Z",
+  "authority_id": "a1",
+  "authority_name": "Muslim Board of Uzbekistan (Uzbekistan Muslims Board)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "hanafi",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "The Board publishes daily official times on the muslim.uz header (Toshkent shahri) and an online taqvim-informer for Central Asian cities; no published angles found. Unsourced back-calculation (not evidence): muslim.uz Tashkent 2026-10-27 showed Bomdod 05:29, Quyosh 06:48, Peshin 12:12, Asr 15:43, Shom 17:28, Xufton 18:42, i.e. sun about 15.5 deg below horizon at Fajr and about 15.0 deg at Isha, Asr matches 2x shadow, Dhuhr about 5 min after solar noon, Maghrib about 2-3 min after sunset. A hobby app README (github.com/shokrirov1013/Nomoz-Vaqtlarim) also reports muslim.uz differs from its own calculation by Bomdod -3, Shom +4, Xufton +3 min."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://nasafziyo.uz/",
+    "domain": "nasafziyo.uz",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://nasafziyo.uz/",
+    "domain": "nasafziyo.uz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://nasafziyo.uz/index.php?do=static&page=maszhid-namoz-vatlari",
+    "domain": "nasafziyo.uz",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.muslim.uz/uz/e/post/37154-o-zbekiston-musulmonlari-idorasi-portalining-taqvim-informeri-ishga-tushdi",
+    "domain": "muslim.uz",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namoz-vaqti.uz/din_ishlari_xulosa.php?lang=en",
+    "domain": "namoz-vaqti.uz",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://namoz-vaqti.uz/",
+    "domain": "namoz-vaqti.uz",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable"
+  ]
+ }
+}

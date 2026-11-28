@@ -1,0 +1,105 @@
+{
+ "city_id": "EG/suhaj",
+ "city": "Suhaj",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "EG.g03",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "EG/suhaj",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "source_type": "primary",
+    "publisher": "Egyptian General Authority of Survey (الهيئة المصرية العامة للمساحة)",
+    "quote": "وتتحمل الإدارة العامة للجيودسيا والحساب بالهيئة المصرية العامة مسئولية حساب مواقيت الصلاة الخمس يومياً بالإضافة إلى صلاة العيدين وصلاة الضحى",
+    "quote_language": "ar",
+    "quote_gloss_en": "The General Directorate of Geodesy and Computation at the Egyptian General Authority [of Survey] is responsible for computing the five daily prayer times, plus the two Eid prayers and Duha.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "source_type": "primary",
+    "publisher": "Egyptian General Authority of Survey (الهيئة المصرية العامة للمساحة)",
+    "quote": "كل المدن القاهرة الأسكندرية طنطا المنصورة الزقازيق أسيوط سوهاج بنى سويف المنيا",
+    "quote_language": "ar",
+    "quote_gloss_en": "City list of the official prayer-time page, which includes Sohag.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "Sohag has its own daily timetable on the national survey authority's official page; no regional authority or other difference found.",
+   "doubts": [],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": "a1",
+  "authority_name": "Egyptian General Authority of Survey",
+  "parameters": {
+   "fajr_angle": 19.5,
+   "isha_angle": 17.5,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Official timetable page (esa.gov.eg/praytimes.aspx) gives daily times per city but publishes no calculation angles or offsets; the angles 19.5/17.5 come from secondary sources describing the authority's official method (consistent across multiple sites and with the ITL hint). Maghrib appears to be plain sunset; no high-latitude rule or precaution offsets found (Egypt's max |latitude| ~31.4° makes one unlikely to be needed)."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a2: dar-alifta.org could not be fetched directly (all fetches failed), so no primary-source quote is on file; a2: Isha 17.5° has no Dar al-Ifta or Survey Authority statement of its own; only secondary calculator sources (consistent with the ITL hint); a2: No source found for Maghrib definition beyond sunset, minute offsets, Ramadan rules, or any high-latitude rule for Egypt; a2: Asr 'standard' sch)"
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "iso2": "TT",
+ "reviewed_by": "claude-subagent",
+ "batch": "s22",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "ASJA is the largest Muslim organisation (Wikipedia); community scope, role as timetable publisher unproven, as the answer itself says. Trinidad Muslim League and TIA were not checked as authorities."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Single claim, Wikipedia: 'ASJA is the largest Muslim organisation of Trinidad and Tobago'; supports existence/size only."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Port of Spain: applies='national' for a community-scope authority, a minor mismatch of terms; no regional issue."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "TT/port-of-spain",
+   "description": "City says applies=national while a1 is community scope; ASJA's role as timetable publisher is unproven."
+  }
+ ],
+ "owner_points": [
+  "Trinidad and Tobago: ASJA is Hanafi per Wikipedia (Asr question) but publishes no method; decide fallback."
+ ]
+}

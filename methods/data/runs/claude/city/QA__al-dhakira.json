@@ -1,0 +1,59 @@
+{
+ "city_id": "QA/al-dhakira",
+ "applies": "national",
+ "authority_id": "a2",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+   "source_type": "primary",
+   "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+   "quote": "فقد انتهينا إلــى اعتماد مواقيت الصلاة لمدينة الدوحة مرجعًا",
+   "quote_language": "ar",
+   "quote_gloss_en": "We have adopted the prayer times of Doha as the reference.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+   "source_type": "primary",
+   "publisher": "Qatar Calendar House (Dar al-Taqwim al-Qatari)",
+   "quote": "يشمل هــذا الًاعتماد مــدن الساحل الشـرقي ابــتــداءً من مدينة الخور شمالًاً وحتى مدينة الوكرة جنوبًا؛ حيث تتطابق مواقيت هذه المدن بشكل كامل مع مواقيت مدينة الدوحة",
+   "quote_language": "ar",
+   "quote_gloss_en": "This adoption covers the east-coast cities from Al Khor in the north to Al Wakrah in the south, whose times match Doha's completely.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "http://www.qatarch.com/cal",
+   "source_type": "primary",
+   "publisher": "Qatar Calendar House (qatarch.com prayer-times page)",
+   "quote": "الدوحة الشمال مسيعيد دخان أبوسمرة حالول",
+   "quote_language": "ar",
+   "quote_gloss_en": "Doha, Al Shamal, Mesaieed, Dukhan, Abu Samra, Halul (the Qatari locations offered by the official prayer-time page).",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Al Dhakira (25.72 N, 51.53 E) is on the east coast about 4 km north of Al Khor, the named northern end of the range whose times the official calendar says match Doha exactly; it has the same longitude as Doha, so Doha times very probably apply.",
+  "doubts": [
+   "Al Dhakira itself is not named in the calendar note; it lies just beyond Al Khor town, so the Doha reference is an inference from the stated Al Khor-Al Wakrah range.",
+   "If the owner prefers the nearest listed northern location instead, Al Shamal differs from Doha by only 0-2 min. Unquoted observation (not evidence): the qatarch.com/cal page embeds per-location times in a script; on the cached day (2026-10-13 fetch) Doha (id 3) 04:14/05:31/11:21/14:41/17:11/18:41, Al Shamal (id 6) 04:16/05:32/11:22/14:41/17:11/18:41, Dukhan (id 14) 04:18/05:33/11:23/14:44/17:13/18:43, Abu Samra (id 15) 04:17/05:33/11:23/14:43/17:13/18:43, Mesaieed (id 13) 04:15/05:30/11:20/14:41/17:10/18:40, i.e. Al Shamal is Doha +2/+1/+1/0/0/0 and Dukhan +4/+2/+2/+3/+2/+2 minutes.",
+   "The monthly calendar PDF prints six '+N' minute values per day (e.g. 1 Rabi II 1448 / 12 Sep 2026: 5+ 2+ 4+ 2+ 2+ 1+), but their labels are vector graphics, so the text does not show which place or prayer each value belongs to."
+  ],
+  "contested": false
+ }
+}

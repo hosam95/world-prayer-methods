@@ -1,0 +1,68 @@
+{
+ "iso2": "FR",
+ "reviewed_by": "claude-subagent",
+ "batch": "s13",
+ "verdict": "problems",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Grande Mosquee de Paris and Musulmans de France (ex-UOIF) are real, both community scope. CFCM (Conseil francais du culte musulman), a national representative body, is not listed. Lyon, Lille and Bordeaux get new city-level authorities from Mawaqit or mosque pages."
+  },
+  "claims": {
+   "result": "issue",
+   "note": "Saphirnews (2012) supports GMP 18 and UOIF 12 and the quotes fit. The Al-Kanz quote ('semble-t-il' GMP uses 15 in summer, from a Ramadan 2012 report) is called a denied rumor by the Saphirnews article, yet it triggered the a1 disagreement. The a2 'usage' claim is a mosque-association blog. Isha 18 rests on a sentence covering both icha and sobh.",
+   "checked": 6
+  },
+  "tier": {
+   "result": "ok",
+   "note": "Country T4 follows from 'no national authority'; a2 T3 (secondary only) is right; city T4s are reasonable. The questionable one is a1's T4, see issues."
+  },
+  "cities": {
+   "result": "issue",
+   "note": "Paris, Lille, Lyon, Bordeaux, Marseille, Toulouse. Paris inherits a1 (18/18) although the answer's own back-calculation of the GMP November table gives about 15-16 deg. Marseille and Toulouse mosque timetables are tagged to a1/a2 though they match neither (Air-Bel, Al-Fath about 15 deg). Lille and Lyon claim quotes are page titles or self-descriptions.",
+   "checked": 6
+  }
+ },
+ "issues": [
+  {
+   "severity": "high",
+   "kind": "wrong_tier",
+   "record": "FR/a1",
+   "description": "a1 is T4 'verified claims disagree on fajr_angle' because of the Al-Kanz 15 degree sentence, which Saphirnews (also on file) reports as a rumor the GMP denied. The T4 rests on a hedged, contradicted quote; review whether it is a real disagreement or a seasonal rule."
+  },
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "FR/marseille",
+   "description": "Mosque timetables back-calculating to about 15 deg (Air-Bel) are attached to a1 (18) and En Nour (12) to a2; authority ids only mark the 'nearest option', which makes authority linkage misleading."
+  },
+  {
+   "severity": "medium",
+   "kind": "city_mismatch",
+   "record": "FR/toulouse",
+   "description": "Al-Fath timetable (about 15/15 deg) attached to a1 (18/18) as 'nearest'."
+  },
+  {
+   "severity": "medium",
+   "kind": "data_error",
+   "record": "FR/paris",
+   "description": "Paris inherits a1 18/18 but the answer's back-calculation of the GMP table (about 16/15 deg) fits neither; a1's parameters may be outdated or fixed offsets apply."
+  },
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "FR/lille",
+   "description": "City claim quote is only the Mawaqit page title; the real evidence (calendar JSON, back-calculation) is the answer's own and flagged NOT evidence."
+  },
+  {
+   "severity": "low",
+   "kind": "possible_missed_authority",
+   "record": "FR",
+   "description": "From recollection (unverified): CFCM and its regional councils (CRCM); not researched."
+  }
+ ],
+ "owner_points": [
+  "France: two sourced conventions (GMP 18/18 vs UOIF/Musulmans de France 12/12, both from 2012 press) plus mosques at about 15/15 or 14.5/13.6 (Lyon). The owner must decide nationally or per city (data/countries/FR.json claims).",
+  "GMP's summer rule (18 deg is not reached at Paris near the June solstice) is undocumented; needs a sourced high-latitude decision."
+ ]
+}

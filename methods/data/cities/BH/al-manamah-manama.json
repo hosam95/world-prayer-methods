@@ -1,0 +1,157 @@
+{
+ "city_id": "BH/al-manamah-manama",
+ "city": "Al-Manāmah (Manama)",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T06:00:43Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BH/al-manamah-manama",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://newsofbahrain.com/bahrain/74342.html",
+    "source_type": "secondary",
+    "publisher": "The Daily Tribune (newsofbahrain.com), 2021",
+    "quote": "the real entry time for the Isha prayer occurs when the sun is at 18 degrees below the horizon",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://newsofbahrain.com/bahrain/74342.html",
+    "source_type": "secondary",
+    "publisher": "The Daily Tribune (newsofbahrain.com), 2021",
+    "quote": "accurately determines prayer times, religious occasions and other events,” said Shaikh Abdul Rahman bin Mohammed bin Rashid Al Khalifa, the Chairman of the Supreme Council for Islamic Affairs",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://newsofbahrain.com/bahrain/74342.html",
+    "source_type": "secondary",
+    "publisher": "The Daily Tribune (newsofbahrain.com), 2021",
+    "quote": "calculated the entry time for prayers astronomically instead of the conventional method, which adds 90 minutes to the time of the Maghrib prayer throughout the year.",
+    "quote_language": "en",
+    "quote_gloss_en": "The Zubarah and Bahrain Calendar replaced the old Isha = Maghrib + 90 minutes rule with an astronomical one.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "The Supreme Council for Islamic Affairs' 'Zubarah and Bahrain Calendar' is reported as the national prayer-time reference (Isha at 18 degrees since 1443 AH); no separate Ja'fari timetable for Manama was found.",
+   "doubts": [
+    "Ja'fari (Shia) mosques in Manama may follow their own references (e.g. Maghrib after the eastern redness); no Ja'fari Endowments or Ja'fari Scholarly Council timetable was found online, so a community split is neither confirmed nor ruled out.",
+    "The Council's calendar page (almajles.gov.bh/Programs/calendar/) still returns HTTP 403; Fajr angle and offsets are unknown. Source for Isha 18 is a newspaper report quoting the Council chairman (secondary)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://www.athkarapp.com/prayer-times/bahrain/manama/",
+   "source_type": "secondary",
+   "publisher": "Athkar app site",
+   "quote": "Prayer times in Manama are shown according to the locally adopted timing.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": "a1",
+  "authority_name": "Supreme Council for Islamic Affairs (Bahrain)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "The official calendar page https://www.almajles.gov.bh/Programs/calendar/ returns HTTP 403 to plain HTTP and to WebFetch, so its method could not be read. Only app pages were reachable, and they name different generic presets (Karachi, Umm al-Qura) without citing the Council."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://newsofbahrain.com/bahrain/74342.html",
+    "domain": "newsofbahrain.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://newsofbahrain.com/bahrain/74342.html",
+    "domain": "newsofbahrain.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://newsofbahrain.com/bahrain/74342.html",
+    "domain": "newsofbahrain.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.athkarapp.com/prayer-times/bahrain/manama/",
+    "domain": "athkarapp.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ]
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "group_id": "MN.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:28Z"
+ },
+ "city_ids": [
+  "MN/ulaanbaatar"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "MN/ulaanbaatar",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Islam_in_Mongolia",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "There was also a Mongolian Muslim Society established by Khoton Muslims in 1990, but the Muftiat is the primary state-recognized religious association.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The Muftiat is the only recognised Muslim body and nothing indicates a different authority for Ulaanbaatar, but no timetable or method from it could be found.",
+     "doubts": [
+      "No official prayer timetable or calculation method for Ulaanbaatar was found; third-party sites disagree widely (MWL vs Karachi, Fajr times hours apart).",
+      "Ulaanbaatar (47.93 N) is just below the latitude where an 18 deg Fajr/Isha angle stops being reached at the June solstice (about 48.6 N); with angles above about 18.6 deg a high-latitude rule would be needed in midsummer.",
+      "The Muftiat's community is mostly Kazakh (Bayan-Ölgii); whether Ulaanbaatar mosques follow a Kazakhstan-style timetable is unknown."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

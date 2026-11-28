@@ -1,0 +1,118 @@
+{
+ "city_id": "IN/thrissur",
+ "applies": "regional",
+ "authority_id": null,
+ "new_authority": {
+  "id": "c1",
+  "name": "Samastha Kerala Jamiyyathul Ulama (timetable by Dr. Musthafa Darimi Karipur, approved by the Samastha Kerala Islam Matha Vidyabhyasa Board)",
+  "name_original": "സമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമ",
+  "type": "religious_council",
+  "scope": "region",
+  "regions": [
+   "Kerala"
+  ],
+  "cities": [],
+  "community": "Sunni Shafi'i (Samastha)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "asr_school from the quoted Shafi'i school, not a stated parameter. Per-town perpetual table (location 707 = Thrissur). Unsourced back-calculation from this table (NOT evidence): Fajr at about 19.6-20.0 deg depression, Isha about 18.4-18.7 deg, Maghrib about 3-4 min after sunset, Dhuhr about 4 min after transit, Asr shadow factor about 1.0; i.e. possibly 18/18 (or 19/18) plus precaution minutes."
+  },
+  "official_timetable_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/707.json"
+ },
+ "differs_from_country": true,
+ "edge_cases": [
+  "regional_authority"
+ ],
+ "claims": [
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://samastha.info/about",
+   "source_type": "primary",
+   "publisher": "Samastha Kerala Jamiyyathul Ulama",
+   "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://www.musthafadarimikaripur.com",
+   "source_type": "primary",
+   "publisher": "Al-Minhaj / Musthafa Darimi Karipur (timetable author)",
+   "quote": "Keralathile sunni vibhagangal upayogikkunna niskara samayangal krityamayi ariyanulla Malayalam calendar",
+   "quote_language": "ml",
+   "quote_gloss_en": "A Malayalam calendar to know exactly the prayer times used by the Sunni groups of Kerala.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://www.musthafadarimikaripur.com",
+   "source_type": "primary",
+   "publisher": "Al-Minhaj / Musthafa Darimi Karipur (timetable author)",
+   "quote": "സമസ്ത, സുപ്രഭാതം കലണ്ടറുകൾ പ്രകാരം",
+   "quote_language": "ml",
+   "quote_gloss_en": "According to the Samastha and Suprabhaatham calendars.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+   "source_type": "secondary",
+   "publisher": "KERALA-AZAN-DATA (GitHub Pages digitisation)",
+   "quote": "Prepared with the approval of the Samastha Kerala Islam Matha Vidyabhyasa Board",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+   "source_type": "secondary",
+   "publisher": "KERALA-AZAN-DATA (GitHub Pages digitisation)",
+   "quote": "These timings are intended for use in all Masjids for Baang (Azaan) and Prayer",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "c1",
+   "about": "timetable",
+   "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/707.json",
+   "source_type": "secondary",
+   "publisher": "KERALA-AZAN-DATA (digitised Samastha-approved table)",
+   "quote": "\"date\": \"01-01\", \"fajr\": \"5:20\", \"sunrise\": \"6:43\", \"dhuhr\": \"12:32\", \"asr\": \"3:49\", \"maghrib\": \"6:18\", \"isha\": \"7:32\"",
+   "quote_language": "en",
+   "quote_gloss_en": "Thrissur, 1 January: Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (12-hour clock, no AM/PM).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Kerala Sunni mosques follow Samastha (Shafi'i), not the Hanafi a1/a2; a Samastha-approved per-town perpetual table by Dr. Musthafa Darimi Karipur exists and lists Thrissur explicitly.",
+  "doubts": [
+   "The Samastha approval is stated by the timetable author's site and a third-party GitHub digitisation, not on a samastha.info page; the original PDF tables were not fetched (author site text is in legacy ASCII-font Malayalam).",
+   "No stated Fajr/Isha angles, Maghrib/Dhuhr precaution minutes or Asr rule from Samastha; values in notes are back-calculated only.",
+   "Kerala also has the rival Samastha (AP/Kanthapuram) faction and Mujahid (KNM, Salafi) and Jamaat-e-Islami communities whose timetables were not compared."
+  ],
+  "contested": false
+ }
+}

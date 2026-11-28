@@ -1,0 +1,105 @@
+{
+ "city_id": "IQ/basra",
+ "applies": "community_split",
+ "authority_id": "a1",
+ "new_authority": {
+  "id": "c2",
+  "name": "Sunni Endowment Office (Diwan al-Waqf al-Sunni)",
+  "name_original": "ديوان الوقف السني",
+  "type": "ministry",
+  "scope": "community",
+  "regions": [],
+  "cities": [],
+  "community": "Sunni",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Administers Sunni mosques in federal Iraq (one of the endowment offices that replaced the Ministry of Awqaf in 2003). Apps offer an 'Iraq — Sunni Endowment' method, but no primary timetable or parameters were found."
+  },
+  "official_timetable_url": null
+ },
+ "differs_from_country": false,
+ "edge_cases": [
+  "sectarian_split"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://apps.apple.com/us/app/id1497907678",
+   "source_type": "secondary",
+   "publisher": "App Store listing 'مواقيت البصرة' (Hakimiyya Mosque, Basra)",
+   "quote": "كما أن المتعارف تحقق الفجر عندما تكون الزاوية التي تحققها الشمس مع الأُفق بدرجة (18) درجة وهو ما لوحظ في حسابات هذا الجدول.",
+   "quote_language": "ar",
+   "quote_gloss_en": "It is customary that dawn occurs when the sun is at 18 degrees to the horizon, and this is what was used in this table's calculations.",
+   "supports": {
+    "fajr_angle": 18
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://apps.apple.com/us/app/id1497907678",
+   "source_type": "secondary",
+   "publisher": "App Store listing 'مواقيت البصرة' (Hakimiyya Mosque, Basra)",
+   "quote": "(مواقيت البصرة) من إعداد جامع الحكيمية في البصرة بإشراف الشيخ محمد سامي البصري ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
+   "quote_language": "ar",
+   "quote_gloss_en": "'Basra Times', prepared by the Hakimiyya Mosque in Basra, gives the prayer times of Basra and its suburbs based on the 'Table of prayer times of Najaf and other Iraqi cities' from the Islamic Astronomical Calendar CD produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference set by the table.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://apps.apple.com/us/app/id1497907678",
+   "source_type": "secondary",
+   "publisher": "App Store listing 'مواقيت البصرة' (Hakimiyya Mosque, Basra)",
+   "quote": "ومقتضى الاحتياط الإمساك للصيام قبل الوقت المحدد في الجدول بـ (8) دقائق، وتأخير أداء صلاة الفجر عنه بـ (18) دقيقة.",
+   "quote_language": "ar",
+   "quote_gloss_en": "Precaution requires starting the fast 8 minutes before the time in the table, and delaying the Fajr prayer 18 minutes after it.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://rudaw.net/english/middleeast/iraq/28032024",
+   "source_type": "secondary",
+   "publisher": "Rudaw",
+   "quote": "Maghrib prayer is scheduled for around 06:13 pm at the Great Khanaqin Mosque, and 06:27 pm at the Great Husayniyya Mosque.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c2",
+   "about": "authority_scope",
+   "source_url": "https://en.wikipedia.org/wiki/Sunni_Endowment_Office",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "Its function is the administration of mosques and other endowments of Sunnis in Iraq.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Shia-majority city: a Basra mosque app states its times are the Najaf/Sistani-office table shifted by the Basra-Najaf difference, computed at Fajr 18 degrees; the Sunni minority falls under the Sunni Endowment.",
+  "doubts": [
+   "No Sunni Endowment (c2) timetable or parameters found; country authority a2 (Dar al-Ifta) was reportedly abolished in 1976, so c2 is likely the operative Sunni body.",
+   "a1 parameters beyond Fajr 18 (Isha, Maghrib delay) remain unverified; the Hakimiyya app gives an 8-min imsak / 18-min Fajr precaution, which differs from the country record's +15 Fajr note."
+  ],
+  "contested": false
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "city_id": "BY/minsk",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://islam.by/2026-noyabr-minsk",
+   "source_type": "primary",
+   "publisher": "islam.by",
+   "quote": "Время намазов в Минске",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer times in Minsk (heading of islam.by's monthly table)",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://islam.by/2026-noyabr-minsk",
+   "source_type": "primary",
+   "publisher": "islam.by",
+   "quote": "1 Вс 6:24 8:08 12:54 15:09 17:39 19:16",
+   "quote_language": "ru",
+   "quote_gloss_en": "1 Nov, Sunday: Fajr 6:24, sunrise 8:08, Dhuhr 12:54, Asr 15:09, Maghrib 17:39, Isha 19:16",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Minsk is the city of islam.by's (a1) published table; nothing city-specific differs from the country record. The open question is only the summer (high-latitude) rule.",
+  "doubts": [
+   "No high-latitude rule found: islam.by shows only Nov-Feb tables, and its June/July 2026 and 2025 URLs serve the same winter table. At 53.9 N the sun reaches only about -12.7 deg on 21 June, so the ~16/15 deg twilight implied by the winter table is not reached from about late May to mid-July.",
+   "Angles remain own back-calculation (1 Nov row: Fajr about -15.9 deg, Isha about -15.1 deg), not a stated method.",
+   "Web search budget ran out (rate limit) before searching muftiate statements on summer Isha/Fajr."
+  ],
+  "contested": false
+ }
+}

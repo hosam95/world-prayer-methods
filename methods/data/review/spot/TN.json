@@ -1,0 +1,44 @@
+{
+ "iso2": "TN",
+ "reviewed_by": "claude-subagent",
+ "batch": "s11",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "INM (meteo.tn) publishes the national governorate grid (primary page verified); the Ministry of Religious Affairs is plausible but unproven as a timetable authority. Mufti of the Republic not listed (minor)."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 8,
+   "note": "meteo.tn quotes are the page title and a governorate list only. 18/18 comes solely from api.aladhan.com/v1/methods (AlAdhan 'Tunisia'), copied to a2 though the Ministry stated nothing. The salam-muslim.com a1 quote was marked rejected, but the sentence is in the cached page (broken only by an inline strong tag): a false rejection. The kapitalis 2022 Ramadan quote only shows INM publishes times."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T3 correct: only AlAdhan states 18/18, no primary claim."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 10,
+   "note": "All 10 national a1, consistent; the Tunis claim is just the governorate list on meteo.tn, thin but not wrong."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "data_error",
+   "record": "TN/a2",
+   "description": "a2 (Ministry) is given parameters 18/18 although no Ministry publication was found; they are AlAdhan defaults duplicated from a1."
+  },
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "https://salam-muslim.com/horaires-priere/tunis/",
+   "description": "Quote rejected because the page text has an HTML tag inside the sentence; the sentence is present (INM grid is the national reference). The same page says the INM grid puts Dhuhr about +7 and Maghrib about +2 min over astronomical (secondary hint)."
+  }
+ ],
+ "owner_points": [
+  "INM publishes no method; Fajr/Isha 18/18 rests on AlAdhan alone. The meteo.tn grid is JavaScript-rendered, so no T1 timetable was extracted: decide whether to obtain INM rows another way.",
+  "Is the Ministry of Religious Affairs a separate authority or only INM's client (record a2)?"
+ ]
+}

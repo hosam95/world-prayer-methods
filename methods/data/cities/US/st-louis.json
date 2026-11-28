@@ -1,0 +1,105 @@
+{
+ "city_id": "US/st-louis",
+ "city": "St. Louis",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "US/st-louis",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "diaspora"
+  ],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No St. Louis authority or mosque publishing a stated method was found; as nationally, mosques choose between FCNA/ISNA 15/15 and other methods. A large Bosnian community (about half the area's Muslims) runs mosques of the Islamic Community of North American Bosniaks, which follow the Bosnian Islamic Community's takvim for religious dates; whether their daily prayer times also follow the Bosnian method is not evidenced.",
+   "doubts": [
+    "St. Louis Public Radio (https://www.stlpr.org/post/fully-half-areas-muslims-are-bosnians): 'Mehnaz Afridi was astonished to learn that half of this area’s Muslims are Bosnians.' Not a claim because it names no authority.",
+    "St. Louis Islamic Center (https://stlic.org/, Bosnian, member of ICNAB) cites 'takvimu Islamske zajednice u Bosni i Hercegovini' only for religious dates, and states Sabah congregation is held one hour before sunrise (iqamah, not the start time); no daily prayer method is stated.",
+    "The Islamic Foundation of Greater St. Louis (ifstl.org) returns HTTP 406 to plain requests and shows no method; aggregator sites disagree (ISNA vs Karachi) and are not evidence."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+   "source_type": "secondary",
+   "publisher": "International Astronomical Center (ICOP)",
+   "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+   "source_type": "secondary",
+   "publisher": "International Astronomical Center (ICOP)",
+   "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = community_split"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (St. Louis Public Radio (https://www.stlpr.org/post/fully-half-areas-muslims-are-bosnians): 'Mehnaz Afridi was astonished to learn that half of this area’s Muslims are Bosnians.' Not a claim because it names no authority.; St. Louis Islamic Center (https://stlic.org/, Bosnian, member of ICNAB) cites 'takvimu Islamske zajednice u Bosni i Hercegovini' only for religious dates, and states Sabah congre)",
+   "Qwen: contested (authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.; authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).)"
+  ]
+ }
+}

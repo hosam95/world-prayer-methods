@@ -1,0 +1,84 @@
+{
+ "city_id": "RU/khabarovsk",
+ "applies": "city_specific",
+ "authority_id": "a3",
+ "new_authority": null,
+ "differs_from_country": true,
+ "edge_cases": [
+  "regional_authority",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/khabarovsk/Habarovsk2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia (cdum.ru)",
+   "quote": "Хабаровск Январь Дата Фаджр Восход Зухр Аср Магриб Иша 1 Чт. 6:55 8:50 13:05 15:32 17:17 19:05",
+   "quote_language": "ru",
+   "quote_gloss_en": "Khabarovsk, January: date, Fajr, sunrise, Zuhr, Asr, Maghrib, Isha; 1 Thu: 6:55 8:50 13:05 15:32 17:17 19:05.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/khabarovsk/Habarovsk2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia (cdum.ru)",
+   "quote": "21 Вс. 1:15 4:56 13:03 18:34 21:07 0:08",
+   "quote_language": "ru",
+   "quote_gloss_en": "(June) 21 Sun: Fajr 1:15, sunrise 4:56, Zuhr 13:03, Asr 18:34, Maghrib 21:07, Isha 0:08 (after midnight).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+   "source_type": "primary",
+   "publisher": "TsDUM of Russia",
+   "quote": "Ростов-на-Дону 2026 Салехард 2026 Самара 2026 Ульяновск 2026 Хабаровск 2026 Чебоксары 2026 Челябинск 2026",
+   "quote_language": "ru",
+   "quote_gloss_en": "TsDUM timetables for 2026: Rostov-on-Don, Salekhard, Samara, Ulyanovsk, Khabarovsk, Cheboksary, Chelyabinsk.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://muslim.ru/en/articles/138/42792/",
+   "source_type": "primary",
+   "publisher": "muslim.ru (DUM RF / Council of Muftis site), news from the Religious Board of Muslims of Primorsky Krai",
+   "quote": "The Religious Board of Muslims of Primorsky Krai participated in the development of a unified methodology for calculating the time of namaz, covering the entire territory of the Far East",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://muslim.ru/en/articles/138/42792/",
+   "source_type": "primary",
+   "publisher": "muslim.ru (DUM RF / Council of Muftis site)",
+   "quote": "The joint work resulted in a harmonised methodology that has been endorsed by the Imams of the various Spiritual Directorates.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "TsDUM (a3) publishes a full 2026 Khabarovsk table on cdum.ru; DUM RF-side Far East boards endorsed a separate unified IslamApp methodology, so which table local mosques follow is open.",
+  "doubts": [
+   "TsDUM states no parameters. My own solar computation from its table (not a quote): 1 Jan Fajr -18.3 deg, Isha -17.3 deg, Asr altitude 11.2 deg (Hanafi shadow ratio 2); 21 Jun Fajr -18.0 deg, Isha -17.1 deg, so at 48.5 N the angles are just reached and no high-latitude fallback is visible (Isha 0:08, Fajr 1:15).",
+   "The Far East unified methodology (IslamApp) parameters are not stated and may differ from TsDUM's table; no Khabarovsk regional board site or timetable was found (a 'DUM of the Far East' based in Khabarovsk exists per a wiki search result, page not fetchable).",
+   "Zuhr in TsDUM's table is about 1-2 min after solar noon."
+  ],
+  "contested": false
+ }
+}

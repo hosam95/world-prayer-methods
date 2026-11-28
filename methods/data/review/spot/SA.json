@@ -1,0 +1,57 @@
+{
+  "iso2": "SA",
+  "reviewed_by": "claude-subagent",
+  "batch": "s10",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "ummulqura.org.sa is the official Saudi calendar site, but the operating body is not named; the cities cite Ministry of Islamic Affairs circulars binding mosques to Umm al-Qura times, which is not listed as an authority."
+    },
+    "claims": {
+      "result": "issue",
+      "note": "Fajr 18.5 and Isha 90 are verified only on secondary pages (prayersa.com, praytimes.org). The Asr claim cites a prayertimeshub Kerala city page for Saudi practice and is rejected, yet asr_school='standard' stays in the parameters.",
+      "checked": 4
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T3 follows: no verified primary claim states Fajr/Isha; two secondary domains agree."
+    },
+    "cities": {
+      "result": "issue",
+      "note": "Mecca/Medina answers surface the Ministry of Islamic Affairs 2-hour Maghrib-Isha rule in Ramadan (al-madina.com quote verified) but the country parameters keep only 90 min and no Ramadan rule. Dammam and Al-Ahsa get T4 although their reason says 'inherits a1 (T3)'. Medina's almowaten quote (Mecca vs Medina Maghrib times) supports no parameter.",
+      "checked": 10
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "SA",
+      "description": "Ramadan Isha = 120 min (verified secondary quote in the Mecca/Medina answers) is missing from the country parameters."
+    },
+    {
+      "severity": "medium",
+      "kind": "possible_missed_authority",
+      "record": "SA",
+      "description": "Ministry of Islamic Affairs, Dawah and Guidance (mosque adhan circulars) is not an authority record. Recollection, unverified: the Umm al-Qura calendar is produced by KACST."
+    },
+    {
+      "severity": "low",
+      "kind": "misused_quote",
+      "record": "https://prayertimeshub.com/city/prayer-time-kerala/",
+      "description": "Kerala city page used for the Asr school of Saudi Arabia; rejected, but asr_school stays set."
+    },
+    {
+      "severity": "low",
+      "kind": "other",
+      "record": "SA/dammam",
+      "description": "Tier T4 with reason 'inherits a1 (T3)' is inconsistent; the T4 comes from the sectarian-split flag."
+    }
+  ],
+  "owner_points": [
+    "Should the Ramadan 120-minute Isha rule be a parameter? Source: al-madina.com/ampArticle/727314 (2021 ministry circular).",
+    "Shia practice in the Eastern Province (Dammam, Al-Ahsa): the Sistani quote ties Maghrib to loss of the eastern redness; owner decides whether a community split is wanted.",
+    "A primary statement of the Umm al-Qura angles is still missing (ITL says 18, others 18.5)."
+  ]
+}

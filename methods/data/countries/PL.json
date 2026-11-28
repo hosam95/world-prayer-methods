@@ -1,0 +1,438 @@
+{
+ "iso2": "PL",
+ "country": "Poland",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "PL",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Muslim Religious Union in the Republic of Poland (MZR, Tatar community)",
+      "name_original": "Muzułmański Związek Religijny w Rzeczypospolitej Polskiej",
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Polish Tatar)",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Muslim League in the Republic of Poland",
+      "name_original": "Liga Muzułmańska w RP",
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://mzr.pl/",
+      "source_type": "primary",
+      "publisher": "MZR",
+      "quote": "Oficjalna strona Muzułmańskiego Związku Religijnego w Rzeczypospolitej Polskiej",
+      "quote_language": "pl",
+      "quote_gloss_en": "Official site of the Muslim Religious Union in the Republic of Poland.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://mzr.pl/",
+      "source_type": "primary",
+      "publisher": "MZR",
+      "quote": "W ostatni weekend nastąpiła zmiana czasu z letniego na zimowy, wpłynie to na czas poszczególnych modlitw.",
+      "quote_language": "pl",
+      "quote_gloss_en": "Last weekend the clocks changed from summer to winter time; this will affect the times of the individual prayers (MZR notice; it only announces the Friday prayer time).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+      "source_type": "primary",
+      "publisher": "Liga Muzułmańska w RP",
+      "quote": "Czasy modlitw Ramadan 2026/1447",
+      "quote_language": "pl",
+      "quote_gloss_en": "Prayer times Ramadan 2026/1447 (page of per-city timetable images: Warszawa, Wrocław, Poznań, ...).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+      "source_type": "primary",
+      "publisher": "Liga Muzułmańska w RP",
+      "quote": "Liga została oficjalnie zarejestrowana 6 stycznia 2004 r. w Departamencie Wyznań i Mniejszości Narodowych przy Ministerstwie Spraw Wewnętrznych i Administracji oraz wpisana do Rejestru kościołów i innych związków wyznaniowych.",
+      "quote_language": "pl",
+      "quote_gloss_en": "The League was officially registered on 6 January 2004 with the Department of Religions and National Minorities of the Interior Ministry and entered in the Register of churches and other religious associations.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Two recognised Muslim bodies: the historic Tatar MZR (no published daily timetable found) and the Muslim League, which publishes per-city Ramadan timetables as images.",
+     "doubts": [
+      "MZR daily timetable and method not found (muzulmanie.pl is 'in modernisation').",
+      "Liga timetables are images only (no text to quote); year-round timetable not found.",
+      "Turkish/Diyanet usage in Poland not researched."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://mzr.pl/",
+       "source_type": "primary",
+       "publisher": "MZR",
+       "quote": "W ostatni weekend nastąpiła zmiana czasu z letniego na zimowy, wpłynie to na czas poszczególnych modlitw.",
+       "quote_language": "pl",
+       "quote_gloss_en": "MZR notice: the clock change affects individual prayer times.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No MZR methodology or timetable found.",
+      "doubts": [
+       "All parameters unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+       "source_type": "primary",
+       "publisher": "Liga Muzułmańska w RP",
+       "quote": "Czasy modlitw Ramadan 2026/1447",
+       "quote_language": "pl",
+       "quote_gloss_en": "Ramadan 2026 prayer-time images per city.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The League's timetables are images without stated method.",
+      "doubts": [
+       "All parameters unknown; the image footnotes were not read."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "PL",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Muslim Religious Union in the Republic of Poland (MZR, Tatar community)",
+    "name_original": "Muzułmański Związek Religijny w Rzeczypospolitej Polskiej",
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Polish Tatar)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Muslim League in the Republic of Poland",
+    "name_original": "Liga Muzułmańska w RP",
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://mzr.pl/",
+    "source_type": "primary",
+    "publisher": "MZR",
+    "quote": "Oficjalna strona Muzułmańskiego Związku Religijnego w Rzeczypospolitej Polskiej",
+    "quote_language": "pl",
+    "quote_gloss_en": "Official site of the Muslim Religious Union in the Republic of Poland.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://mzr.pl/",
+    "source_type": "primary",
+    "publisher": "MZR",
+    "quote": "W ostatni weekend nastąpiła zmiana czasu z letniego na zimowy, wpłynie to na czas poszczególnych modlitw.",
+    "quote_language": "pl",
+    "quote_gloss_en": "Last weekend the clocks changed from summer to winter time; this will affect the times of the individual prayers (MZR notice; it only announces the Friday prayer time).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+    "source_type": "primary",
+    "publisher": "Liga Muzułmańska w RP",
+    "quote": "Czasy modlitw Ramadan 2026/1447",
+    "quote_language": "pl",
+    "quote_gloss_en": "Prayer times Ramadan 2026/1447 (page of per-city timetable images: Warszawa, Wrocław, Poznań, ...).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+    "source_type": "primary",
+    "publisher": "Liga Muzułmańska w RP",
+    "quote": "Liga została oficjalnie zarejestrowana 6 stycznia 2004 r. w Departamencie Wyznań i Mniejszości Narodowych przy Ministerstwie Spraw Wewnętrznych i Administracji oraz wpisana do Rejestru kościołów i innych związków wyznaniowych.",
+    "quote_language": "pl",
+    "quote_gloss_en": "The League was officially registered on 6 January 2004 with the Department of Religions and National Minorities of the Interior Ministry and entered in the Register of churches and other religious associations.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://mzr.pl/",
+    "source_type": "primary",
+    "publisher": "MZR",
+    "quote": "W ostatni weekend nastąpiła zmiana czasu z letniego na zimowy, wpłynie to na czas poszczególnych modlitw.",
+    "quote_language": "pl",
+    "quote_gloss_en": "MZR notice: the clock change affects individual prayer times.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+    "source_type": "primary",
+    "publisher": "Liga Muzułmańska w RP",
+    "quote": "Czasy modlitw Ramadan 2026/1447",
+    "quote_language": "pl",
+    "quote_gloss_en": "Ramadan 2026 prayer-time images per city.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Two recognised Muslim bodies: the historic Tatar MZR (no published daily timetable found) and the Muslim League, which publishes per-city Ramadan timetables as images. | a1: No MZR methodology or timetable found. | a2: The League's timetables are images without stated method.",
+   "doubts": [
+    "MZR daily timetable and method not found (muzulmanie.pl is 'in modernisation').",
+    "Liga timetables are images only (no text to quote); year-round timetable not found.",
+    "Turkish/Diyanet usage in Poland not researched.",
+    "All parameters unknown.",
+    "All parameters unknown; the image footnotes were not read."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: MZR daily timetable and method not found (muzulmanie.pl is 'in modernisation').",
+    "authorities: Liga timetables are images only (no text to quote); year-round timetable not found.",
+    "authorities: Turkish/Diyanet usage in Poland not researched."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 6
+  },
+  "claims": [
+   {
+    "source_url": "https://mzr.pl/",
+    "domain": "mzr.pl",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mzr.pl/",
+    "domain": "mzr.pl",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+    "domain": "islam.info.pl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+    "domain": "islam.info.pl",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://mzr.pl/",
+    "domain": "mzr.pl",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islam.info.pl/uncategorized/czasy-modlitw-ramadan-2026-1447/",
+    "domain": "islam.info.pl",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: MZR daily timetable and method not found (muzulmanie.pl is 'in modernisation').; authorities: Liga timetables are images only (no text to quote); year-round timetable not found.; authorities: Turkish/Diyanet usage in Poland not researched.)"
+  ]
+ }
+}

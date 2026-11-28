@@ -1,0 +1,36 @@
+{
+ "city_id": "UA/kharkiv",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude",
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+   "source_type": "primary",
+   "publisher": "DUMU (islam.ua)",
+   "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
+   "quote_language": "uk",
+   "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "DUMU (a1) lists a Kharkiv branch calendar; no regional or sectarian authority with different times was found.",
+  "doubts": [
+   "The Kharkiv calendar PDF could not be fetched (islam.ua returned HTTP 429/403), so its rows and any note were not checked.",
+   "No method or high-latitude rule stated by DUMU. If the Kharkiv calendar follows the Kyiv one (not verified), Fajr = sunrise - 100 min year-round and Isha = Maghrib + 90 min (Jun-early Sep: + 100 min), i.e. fixed intervals; at 49.99N an 18 deg twilight does not end around mid-June.",
+   "Kharkiv is near the front line; the local Muslim community may also follow DUMU 'Umma' (a2), which publishes no times that were found."
+  ],
+  "contested": false
+ }
+}

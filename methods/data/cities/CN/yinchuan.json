@@ -1,0 +1,93 @@
+{
+ "city_id": "CN/yinchuan",
+ "city": "Yinchuan",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CN/yinchuan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "regional_authority"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+    "source_type": "primary",
+    "publisher": "China Islamic Association",
+    "quote": "中国伊斯兰教协会，英文名称为“China Islamic Association”，简称为中国伊协，它是中国各民族穆斯林的爱国宗教团体和伊斯兰教教务组织。",
+    "quote_language": "zh",
+    "quote_gloss_en": "The China Islamic Association is the patriotic religious organisation and Islamic religious-affairs body of Muslims of all ethnic groups in China.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "Three targeted Chinese searches (Ningxia Islamic Association, Nanguan Grand Mosque, China Islamic Association method) found no regional or mosque timetable for Yinchuan, so only the national body can be named.",
+   "doubts": [
+    "No timetable or method from the Ningxia Hui Autonomous Region Islamic Association or Yinchuan's main mosques (e.g. Nanguan Grand Mosque) was found; searches returned only tourist pages and third-party calculators, which disagree with each other (e.g. different Fajr/Isha for the same city).",
+    "The China Islamic Association publishes no findable prayer-time method, so angles, Asr school and offsets remain unknown.",
+    "Chinese mosque timetables are typically posted on WeChat or printed sheets that web search does not index; a regional difference is not ruled out."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "China Islamic Association",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+    "domain": "chinaislam.net.cn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen: contested (authorities: No page of chinaislam.net.cn (incl. its Islamic calendar page /web/calendar/list.shtml) shows prayer times or a method.; authorities: Regional bodies (e.g. Xinjiang, Ningxia, Gansu Islamic associations) and large mosques may publish their own timetables; none found, so regional variation is unknown, not ruled out.; authorities: Xinjiang cities (Urumqi, Kashgar, Yingxia) officially use)"
+  ]
+ }
+}

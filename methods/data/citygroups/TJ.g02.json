@@ -1,0 +1,113 @@
+{
+ "group_id": "TJ.g02",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:18Z"
+ },
+ "city_ids": [
+  "TJ/unnamed-67c28c49",
+  "TJ/qubodiyon"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "TJ/unnamed-67c28c49",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Города и районы, которые по времени отстают от времени города Душанбе: Кургантюбе - 4 минуты, Пенджекент - 5 минут, Шахритус - 5 минут, Айни - 5 минут.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Cities and districts that are behind Dushanbe in time: Kurgan-Tyube 4 minutes, Panjakent 5 minutes, Shahritus 5 minutes, Ayni 5 minutes.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "National Dushanbe calendar; Kirov (Khatlon, near Bokhtar) is not listed in the footnote, nearby Kurgan-Tyube is 4 minutes behind.",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift.",
+      "Which footnote correction (if any) applies to this locality is not stated."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TJ/qubodiyon",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Календарь соответствует по времени Душанбе.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The calendar corresponds to the time of Dushanbe.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://shuroiulamo.tj/ru/namaz",
+      "source_type": "primary",
+      "publisher": "shuroiulamo.tj (Islamic Center of the Republic of Tajikistan)",
+      "quote": "Города и районы, которые по времени отстают от времени города Душанбе: Кургантюбе - 4 минуты, Пенджекент - 5 минут, Шахритус - 5 минут, Айни - 5 минут.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Cities and districts that are behind Dushanbe in time: Kurgan-Tyube 4 minutes, Panjakent 5 minutes, Shahritus 5 minutes, Ayni 5 minutes.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "National Dushanbe calendar; Qubodiyon is not listed in the footnote, neighbouring Shahritus is 5 minutes behind.",
+     "doubts": [
+      "Council of Scholars parameters are not published (see country record).",
+      "The footnote corrections shift the whole Dushanbe calendar; computing at the city's own coordinates may differ slightly from the published shift.",
+      "Which footnote correction (if any) applies to Qubodiyon is not stated."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

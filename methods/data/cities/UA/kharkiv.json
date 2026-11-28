@@ -1,0 +1,96 @@
+{
+ "city_id": "UA/kharkiv",
+ "city": "Kharkiv",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "UA/kharkiv",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
+    "quote_language": "uk",
+    "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "DUMU (a1) lists a Kharkiv branch calendar; no regional or sectarian authority with different times was found.",
+   "doubts": [
+    "The Kharkiv calendar PDF could not be fetched (islam.ua returned HTTP 429/403), so its rows and any note were not checked.",
+    "No method or high-latitude rule stated by DUMU. If the Kharkiv calendar follows the Kyiv one (not verified), Fajr = sunrise - 100 min year-round and Isha = Maghrib + 90 min (Jun-early Sep: + 100 min), i.e. fixed intervals; at 49.99N an 18 deg twilight does not end around mid-June.",
+    "Kharkiv is near the front line; the local Muslim community may also follow DUMU 'Umma' (a2), which publishes no times that were found."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:45Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of Ukraine (DUMU, Mufti Akhmed Tamim)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 50.0 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 50.0 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.; authorities: DUMU calendars are PDFs; method unknown.)"
+  ]
+ }
+}

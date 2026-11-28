@@ -1,0 +1,37 @@
+{
+ "iso2": "TG",
+ "reviewed_by": "claude-subagent",
+ "batch": "s22",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Muslim Union of Togo (UMT) is a real national umbrella body, but file scope is 'community' so the country says 'no national authority'; consistent."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Both claims quote koaci.com on the UMT announcing Eid al-Fitr nationwide; used as authority_scope and 'usage', but it concerns moon-sighting dates, not daily prayer times. Qwen's doubts admit this."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 (no Fajr/Isha parameters) correct."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Lome applies national a1; consistent but inherits an authority with no timetable."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "TG claims (koaci.com 2025 Eid article)",
+   "description": "Eid date announcement is labelled 'usage' for the authority; it shows no prayer-time role."
+  }
+ ],
+ "owner_points": [
+  "Togo: UMT announces Eid only; decide fallback for daily times."
+ ]
+}

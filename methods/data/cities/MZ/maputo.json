@@ -1,0 +1,58 @@
+{
+ "city_id": "MZ/maputo",
+ "city": "Maputo",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "MZ/maputo",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No timetable or method statement from CISLAMO, the Comunidade Mahometana or any Maputo mosque was found in a short search.",
+   "doubts": [
+    "Searches in Portuguese and English for CISLAMO / Maputo mosque prayer timetables returned no primary page.",
+    "Only calculator/aggregator sites (IslamicFinder, UrduPoint, iHadis, eSalah, muslimandquran) came up; they disagree on method (MWL, Karachi, Umm al-Qura defaults) and none is primary.",
+    "Grouped check said community_split (Sunni bodies such as CISLAMO and others); which method each Maputo community uses is unknown."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies",
+   "Qwen: contested (authorities: Older IRF reports also name the Islamic Congress and the Mohammedan Community as principal Muslim bodies; their timetables were not found.; authorities: No state authority for prayer times; AlAdhan's Umm al-Qura default is not evidence.)"
+  ]
+ }
+}

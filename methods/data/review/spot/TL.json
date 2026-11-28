@@ -1,0 +1,43 @@
+{
+ "iso2": "TL",
+ "reviewed_by": "claude-subagent",
+ "batch": "s22",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "issue",
+   "note": "Country lists no authority, but the Dili city file adds CENCISTIL (Islamic Community Center of Timor-Leste) as community authority c1."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Only claim is a Wikipedia sentence: 'Among the largest and most famous is the An-Nur Mosque in Dili, ... where the Arab minority lives'. It does not name CENCISTIL or say who manages the mosque; it is substring-verified but does not support the authority claim."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows (no parameters)."
+  },
+  "cities": {
+   "result": "issue",
+   "checked": 1,
+   "note": "Dili: authority c1 asserted without a supporting quote; the city flags list is empty although 'city-specific authority' appears in the tier reasons."
+  }
+ },
+ "issues": [
+  {
+   "severity": "medium",
+   "kind": "misused_quote",
+   "record": "https://en.wikipedia.org/wiki/Islam_in_East_Timor",
+   "description": "Quote about An-Nur Mosque and the Arab minority is used as authority_scope for CENCISTIL, which it never mentions."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "TL/dili",
+   "description": "Country record has no authority while the city invents one; tier unaffected (T4)."
+  }
+ ],
+ "owner_points": [
+  "Timor-Leste: no sourced method; Indonesian ties make Kemenag plausible but unsourced. Decide fallback."
+ ]
+}

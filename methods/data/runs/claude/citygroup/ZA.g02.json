@@ -1,0 +1,121 @@
+{
+ "cities": [
+  {
+   "city_id": "ZA/gqeberha",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a0c80a4c16b36e8e04878464768e2e6b735056e0",
+     "source_type": "primary",
+     "publisher": "Jamiatul Ulama KwaZulu-Natal",
+     "quote": "Port Elizabeth - 33°58'S, 25°33'E - Time Zone: +2.0",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a0c80a4c16b36e8e04878464768e2e6b735056e0",
+     "source_type": "primary",
+     "publisher": "Jamiatul Ulama KwaZulu-Natal",
+     "quote": "Zuhr Asr (S) Asr (H) Sunset Maghrib Isha (S) Isha (H)",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Jamiatul Ulama KZN (a1) publishes a perpetual timetable for this city or its nearest listed town; no other regional authority found.",
+    "doubts": [
+     "Jamiat KZN has no listing named for this city; nearest listing used: Port Elizabeth (the city's former name).",
+     "No Eastern Cape authority timetable found; the MJC (a2) timetable is for Cape Town only.",
+     "Jamiat KZN timetables give both Asr (S)/(H) and Isha (S)/(H) columns; which a masjid uses (Gauteng and KZN communities are largely Hanafi, Cape Town largely Shafi'i) is a community choice not stated per city.",
+     "Jamiat KZN states no angles (its guide PDF link is dead); no separate Jamiatul Ulama South Africa (Gauteng) timetable found online; app sites claim MWL 18/17 deg for Johannesburg (not evidence)."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "ZA/cape-town",
+   "applies": "city_specific",
+   "authority_id": "a2",
+   "new_authority": null,
+   "differs_from_country": true,
+   "edge_cases": [
+    "city_timetable",
+    "regional_authority"
+   ],
+   "claims": [
+    {
+     "authority_id": "a2",
+     "about": "timetable",
+     "source_url": "https://mjc.org.za/salaah-times/",
+     "source_type": "primary",
+     "publisher": "Muslim Judicial Council (SA)",
+     "quote": "Calculated for Cape Town (SAST). Please confirm congregational times with your local Masjid.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a2",
+     "about": "authority_scope",
+     "source_url": "https://mjc.org.za/salaah-times/",
+     "source_type": "primary",
+     "publisher": "Muslim Judicial Council (SA)",
+     "quote": "Daily and monthly prayer times for Cape Town.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a8e12c9f28bf220e8243849cd2231fd9fb427566",
+     "source_type": "primary",
+     "publisher": "Jamiatul Ulama KwaZulu-Natal",
+     "quote": "Cape Town - 33°56'S, 18°28'E - Time Zone: +2.0",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a8e12c9f28bf220e8243849cd2231fd9fb427566",
+     "source_type": "primary",
+     "publisher": "Jamiatul Ulama KwaZulu-Natal",
+     "quote": "Zuhr Asr (S) Asr (H) Sunset Maghrib Isha (S) Isha (H)",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-23"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The MJC (a2) publishes a Cape Town timetable that differs from Jamiat KZN's (a1) Cape Town listing; both exist, the owner chooses.",
+    "doubts": [
+     "Derived (my calculation, not evidence), 1 Nov 2026: MJC Fajr 04:14 (=18 deg), Dhuhr 12:30 (no offset), Asr 16:11 (shadow 1, Shafi'i), Maghrib 19:14 (= standard sunset), Isha 20:40 (=17 deg). Jamiat KZN Cape Town same day: Fajr 04:14, Zuhr 12:35, Asr (S) 16:12 / (H) 17:17, Sunset 19:11, Maghrib 19:17, Isha (S) 20:28 (15 deg) / (H) 20:45 (18 deg).",
+     "MJC states no method; the parameters above are inferred from one day only.",
+     "Cape Town's community is largely Shafi'i (MJC gives a single Shafi'i-type Asr); Hanafi residents may use Jamiat KZN's Asr (H)."
+    ],
+    "contested": true
+   }
+  }
+ ],
+ "findings": []
+}

@@ -1,0 +1,59 @@
+{
+ "city_id": "NO/trondheim",
+ "applies": "national",
+ "authority_id": "a1",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "high_latitude"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+   "source_type": "primary",
+   "publisher": "Islamsk Råd Norge",
+   "quote": "Dette vil resultere i at det etableres en felles base med bønnetider for alle byer og lokasjoner i Norge.",
+   "quote_language": "no",
+   "quote_gloss_en": "This will result in a common database of prayer times for all cities and locations in Norway.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://irn.no/prosjekter/felles-bonnetid/",
+   "source_type": "primary",
+   "publisher": "Islamsk Råd Norge",
+   "quote": "Moskeene i nord-områdene prøver å samarbeide om å lage bønnetider, basert på nærmeste «normalt sted» og «normal dato».",
+   "quote_language": "no",
+   "quote_gloss_en": "(2000s) The mosques in the northern areas try to cooperate on making prayer times, based on the nearest 'normal place' and 'normal date'.",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://apps.apple.com/il/app/aziza-prayer-times/id6458982872",
+   "source_type": "secondary",
+   "publisher": "Aziza Bonnetider (App Store listing)",
+   "quote": "In Norway, times follow the guidelines of the Islamic Council of Norway (IRN); anywhere else in the world, they are calculated for your location.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "No regional authority or separate Trondheim timetable was found; IRN's common prayer-time base (bonnetid.no) covers all Norwegian cities, so the national body a1 applies. Trondheim (63.4 N) has no astronomical night around midsummer, and IRN's current rule for that period is not published in server-rendered text.",
+  "doubts": [
+   "IRN's current high-latitude rule for Fajr/Isha when twilight persists (May-July at 63.4 N) is not stated in fetchable text; the IRN history mentions 1/7 of the night (late 1990s) and nearest 'normal place/date' for northern mosques (2000s).",
+   "A search found no own timetable for Det Muslimske Samfunnet i Trondheim; only calculator sites (gtaf.org, dawateislami, ilmkidunya) whose summer Fajr times disagree by hours.",
+   "Own solar check (NOT evidence): at 63.4 N the sun stays above about -3 deg at the June solstice, so no angle-based Fajr/Isha exists for weeks."
+  ],
+  "contested": false
+ }
+}

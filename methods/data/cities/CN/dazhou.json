@@ -1,0 +1,87 @@
+{
+ "city_id": "CN/dazhou",
+ "city": "Dazhou",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "CN.g15",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CN/dazhou",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+    "source_type": "primary",
+    "publisher": "China Islamic Association",
+    "quote": "中国伊斯兰教协会，英文名称为“China Islamic Association”，简称为中国伊协，它是中国各民族穆斯林的爱国宗教团体和伊斯兰教教务组织。",
+    "quote_language": "zh",
+    "quote_gloss_en": "The China Islamic Association is the patriotic religious organisation and Islamic religious-affairs body of Muslims of all ethnic groups in China.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "The national China Islamic Association is the only authority found; no regional or city timetable with different parameters was found for this city.",
+   "doubts": [
+    "The China Islamic Association publishes no prayer timetable or calculation method that could be found (fajr/isha angles, Asr school, offsets unknown), so 'national' only names the body, not parameters.",
+    "No provincial/municipal Islamic association or main-mosque timetable for this city was found; web search indexes Chinese mosque/WeChat timetables poorly, so local variation is unknown, not ruled out."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "China Islamic Association",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "http://www.chinaislam.net.cn/web/abouts/a/list.shtml",
+    "domain": "chinaislam.net.cn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No page of chinaislam.net.cn (incl. its Islamic calendar page /web/calendar/list.shtml) shows prayer times or a method.; authorities: Regional bodies (e.g. Xinjiang, Ningxia, Gansu Islamic associations) and large mosques may publish their own timetables; none found, so regional variation is unknown, not ruled out.; authorities: Xinjiang cities (Urumqi, Kashgar, Yingxia) officially use)"
+  ]
+ }
+}

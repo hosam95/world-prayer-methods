@@ -1,0 +1,111 @@
+{
+ "city_id": "OM/dahariz-park",
+ "city": "Dahariz park",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "OM.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "OM/dahariz-park",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.mara.gov.om/arabic/calendar.html",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Religious Affairs, Oman (mara.gov.om)",
+    "quote": "عرض مناطق الصلاة لجميع مناطق السلطنة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Show the prayer regions for all regions of the Sultanate (the ministry's per-region timetable).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Religious Affairs, Oman (mara.gov.om)",
+    "quote": "صرفيت ... صلالة ... صور",
+    "quote_language": "ar",
+    "quote_gloss_en": "Rows of the ministry's all-regions table: Sarfait, Salalah, Sur (Dahariz is a district of Salalah).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Dahariz is inside Salalah; the ministry's Salalah row applies; no Dhofar-specific authority found.",
+   "doubts": [
+    "Country record says Isha = 90 min after Maghrib, but the ministry's own table for 27 Oct 2026 shows Muscat Fajr 04:54, Maghrib 05:37, Isha 06:48 (71 min); my solar computation puts both Fajr and Isha at ~18° depression, Maghrib ~5 min after sunset, Asr shadow factor ~1. This conflicts with the 90-min claim; the owner should review the country parameters.",
+    "The ministry's 'major regions' page (calendar_page3.asp) prints times under wrong region names (its 'صلالة' row has Muscat-like times); use the all-regions page (calendar_page4.asp).",
+    "Dahariz park is matched to Salalah by location (17.06, 54.16)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:40Z",
+  "authority_id": "a1",
+  "authority_name": "Ministry of Endowments and Religious Affairs (Oman)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": 90,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No primary (ministry) statement of angles found; the official timetable page is only a table index. Secondary sources agree Isha = 90 min after Maghrib, but disagree on Fajr: omancalc.com claims 'Umm al-Qura' (Fajr 18.5 deg) for Oman, while the closest AlAdhan method ('Gulf Region', which AlAdhan offers without any Oman-specific method) uses Fajr 19.5 deg. ITL hint (Fajr 19.5, Isha 90 min, self-described tentative) was not used as evidence. Asr 'standard' rests only on the weak secondary omancalc claim (Shafi'i shadow factor 1). No high-latitude rule or precaution offsets found; Oman max |lat| ~24.4 deg, so a high-latitude rule is likely irrelevant in practice."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar.html",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (a1: Official MARA site was unreachable (fetch failures / Wayback rate limits), so a methodology page or PDF calendar could not be checked.; a1: Fajr angle is contested between secondary sources (18.5 deg vs 19.5 deg) and unconfirmed by any primary source.; a1: Asr school, Maghrib handling, and any precaution offsets are unverified.; a1: Whether Oman follows 'Gulf Region' (19.5/90) or a local varia)"
+  ]
+ }
+}

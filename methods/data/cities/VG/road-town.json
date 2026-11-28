@@ -1,0 +1,57 @@
+{
+ "city_id": "VG/road-town",
+ "city": "Road Town",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-27T08:01:55Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "VG/road-town",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No Islamic authority, mosque or published timetable was found for the British Virgin Islands; only generic calculator sites list Road Town.",
+   "doubts": [
+    "No mosque on Tortola was found; the nearest known mosque is Masjid Nur in Charlotte Amalie (US Virgin Islands), which publishes no method online.",
+    "Calculator sites (pray.zone, salahtimes, IslamicFinder) disagree slightly on Fajr/Isha; they are secondary and not evidence of local usage.",
+    "America/Tortola is UTC-4 without DST, matching local civil time; no timezone issue."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:46Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
+  "tier": "T4",
+  "reasons": [
+   "applies = unknown"
+  ],
+  "flags": [
+   "no authority applies"
+  ],
+  "notes": [],
+  "claims": []
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "no authority applies"
+  ]
+ }
+}

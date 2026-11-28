@@ -1,0 +1,106 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": "Not angle-based: Fajr (daybreak) and Isha are taken from the Hizbul Ulama observation timetable, including the summer months.",
+    "offsets_min": {
+      "fajr": 0,
+      "sunrise": -3,
+      "dhuhr": 5,
+      "asr": 0,
+      "maghrib": 3,
+      "isha": 0
+    },
+    "notes": "Sunrise, Zuhr, Asr and sunset from HMNAO; sunrise -3 and sunset +3 to cover the whole M25 region; Zuhr +5. Both Asr times (Mithl 1 and Mithl 2) are published, so asr_school is null."
+  },
+  "official_timetable_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "quote": "The daybreak time is based on the work of Hizbul Ulama . The sunrise time is taken from His Majesty's Nautical Almanac Office (HMNAO) , with 3 minutes taken off for safety to allow coverage of the whole M25 region.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "offsets_min": {
+          "sunrise": -3
+        }
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "quote": "The time is taken from HMNAO, with 5 minutes added to ensure the sun has cleared its zenith.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "offsets_min": {
+          "dhuhr": 5
+        }
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "quote": "The sunset time is taken from HMNAO, with 3 minutes added for safety to allow coverage of the whole M25 region.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "offsets_min": {
+          "maghrib": 3
+        }
+      },
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "quote": "This begins after dusk. The time is based on the work of Hizbul Ulama.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "quote": "‘Asr is calculated with either one shadow length (non-Hanafi), or two shadow lengths (Hanafi) – known as Mithl 1 and Mithl 2 respectively.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The mosque's own page states the sources and precaution minutes, but Fajr and Isha come from an observation table, not an angle.",
+    "doubts": [
+      "Fajr/Isha cannot be reproduced from an angle; the Hizbul Ulama table itself is needed.",
+      "The precaution minutes are tuned for the M25 area, i.e. London only."
+    ],
+    "contested": false
+  }
+}

@@ -1,0 +1,44 @@
+{
+ "iso2": "AL",
+ "reviewed_by": "claude-subagent",
+ "batch": "s12",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "KMSH is the real national Muslim community; official calendar and namaz.kmsh.al exist."
+  },
+  "claims": {
+   "result": "ok",
+   "note": "4 claims checked; they state that the timetable exists and its Tirana-reference shifts, which the quotes do support. The Wikipedia claim is secondary and only for scope.",
+   "checked": 4
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 'no Fajr/Isha parameters' matches the evidence; the KMSH PDF and web timetable exist but state no angles."
+  },
+  "cities": {
+   "result": "ok",
+   "note": "8 cities, all inherit a1; Korce -5 and Durres +2 shifts are correctly quoted; Fier and Bodrishte have no listed shift (stated in the answer). The Bodrishte location (south, near Gjirokaster) is Qwen's recollection, not quoted.",
+   "checked": 8
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "AL/bodrishte",
+   "description": "City location 'near Gjirokaster' is not sourced; check the sampled coordinates match."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "AL",
+   "description": "No timetable job (T1 / fit) was run although KMSH publishes a full Tirana table (PDF) with city shifts; a fit could give the owner Fajr/Isha evidence."
+  }
+ ],
+ "owner_points": [
+  "KMSH calendar gives no angles or Asr school; decide whether to approve a back-fitted method from its timetable (needs a fit, not on file).",
+  "namaz.kmsh.al also serves Kosovo and North Macedonia, with shifts that differ from the BIK takvim (see XK); decide which publisher governs Kosovo cities."
+ ]
+}

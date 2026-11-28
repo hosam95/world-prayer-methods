@@ -1,0 +1,40 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "The official tables are perpetual per-province spreadsheets (normal year / leap year columns), e.g. Bangkok computed for Nong Khaem district, lat 13-42-00 N, long 100-20-00 E. No method statement found."
+  },
+  "official_timetable_url": "https://www.skthai.org/th/pages/28433",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.skthai.org/th/pages/28433",
+      "source_type": "primary",
+      "publisher": "Office of the Chularajmontri (skthai.org)",
+      "quote": "ข้อมูลเวลาปฏิบัติศาสนกิจทั่วประเทศไทย",
+      "quote_language": "th",
+      "quote_gloss_en": "Religious-observance (prayer) time data for the whole of Thailand (page links one .xlsx timetable per province).",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The official timetable exists but no published statement of its angles, Asr school or offsets was found on skthai.org or elsewhere.",
+    "doubts": [
+      "No quoted Fajr/Isha/Asr/offset values; all parameters left null.",
+      "Not evidence, only an observation for the owner: in the Bangkok sheet (Nong Khaem 13.70N 100.33E) the times match a solar depression of about 19.8-19.9 deg at Subh and about 18.1 deg at Isha on 1 Jan and 15 Jun, Maghrib/Shuruq at about -1.0/-0.65 deg altitude, and Asr at the 1x-shadow altitude; this looks like Fajr 20 / Isha 18 / standard Asr with roughly 1 minute of rounding or precaution, but it must be confirmed by a source.",
+      "Chiang Mai has its own provincial sheet; not analysed."
+    ],
+    "contested": false
+  }
+}

@@ -1,0 +1,206 @@
+{
+ "city_id": "AE/al-saja-a-industrial",
+ "city": "Al Saja'a Industrial",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T05:47:46Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "AE/al-saja-a-industrial",
+  "applies": "regional",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Department of Islamic Affairs, Sharjah",
+   "name_original": "دائرة الشؤون الإسلامية بالشارقة",
+   "type": "ministry",
+   "scope": "region",
+   "regions": [
+    "Sharjah"
+   ],
+   "cities": [],
+   "community": null,
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Publishes the official annual Hijri calendar for the Emirate of Sharjah, which sets the five daily prayer times, prepared by a specialised committee; no angles or offsets stated in the source found."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "regional_authority",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://sharjah24.ae/ar/Articles/2026/02/09/Department-of-Islamic-Affairs-organises-seminar-on-prayer-times",
+    "source_type": "secondary",
+    "publisher": "Sharjah24 (Sharjah Government Media Bureau news)",
+    "quote": "وأشار رئيس الدائرة إلى أن الدائرة تتولى إعداد التقويم الهجري الرسمي المعتمد لإمارة الشارقة من خلال لجنة مختصة، حيث يُصدر سنوياً لضبط مواقيت الصلوات الخمس، وتحديد بدايات الشهور القمرية، وتنظيم المناسبات الدينية، وذلك وفق الضوابط الشرعية المعتبرة، وبالاستفادة المنضبطة من المعطيات الفلكية الدقيقة، دون تعارض مع النص الشرعي أو مقاصده.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The head of the Department said it prepares the official approved Hijri calendar for the Emirate of Sharjah through a specialised committee, issued yearly to set the five daily prayer times and the start of lunar months, according to recognised sharia criteria and disciplined use of precise astronomical data.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://emirates247.com/prayer-time",
+    "source_type": "secondary",
+    "publisher": "Emirates 24|7",
+    "quote": "Timings are based on Dubai (IACAD) with official adjustments applied for each city.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Al Saja'a Industrial (25.32N 55.63E) lies in the Emirate of Sharjah, whose Department of Islamic Affairs issues its own official calendar of the five prayer times; neither Dubai's IACAD (a1) nor Abu Dhabi Awqaf (a2) is the local authority.",
+   "doubts": [
+    "No Sharjah methodology (angles, offsets) found; parameters unknown.",
+    "Secondary sites show Sharjah city times identical to Dubai IACAD, so in practice the times may match a1 within a minute or two.",
+    "Location in Sharjah is from coordinates, not quoted.",
+    "A 2016-era Khaleej Times report says Fajr/Imsak timings are set by the federal Awqaf authority, which may mean Sharjah aligns with the federal timetable."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://sharjah24.ae/ar/Articles/2024/07/06/al0322",
+   "source_type": "secondary",
+   "publisher": "Sharjah24 (Sharjah government news)",
+   "quote": "أعلنت دائرة الشؤون الاسلامية بالشارقة عن منافذ توزيع الإصدار الجديد من التقويم الهجري للعام 1446 حسب مواقيت إمارة الشارقة وضواحيها",
+   "quote_language": "ar",
+   "quote_gloss_en": "The Islamic Affairs Department in Sharjah announced the distribution points for the new 1446 AH Hijri calendar according to the prayer times of Sharjah emirate and its suburbs.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://sharjah24.ae/ar/Articles/2024/07/06/al0322",
+   "source_type": "secondary",
+   "publisher": "Sharjah24 (Sharjah government news)",
+   "quote": "كما توفر الدائرة خاصية الحصول على التحديث اليومي لمواقيت الصلاة في إمارة الشارقة من خلال خدمة الواتساب",
+   "quote_language": "ar",
+   "quote_gloss_en": "The Department also provides daily updates of the prayer times in Sharjah emirate through a WhatsApp service.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a2",
+   "about": "authority_scope",
+   "source_url": "https://www.albayan.ae/news/uae/1142357",
+   "source_type": "secondary",
+   "publisher": "Al Bayan (news, reporting the federal Awqaf announcement)",
+   "quote": "أعلنت الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة عن مواقيت صلاة عيد الفطر المبارك لعام 1447 هجرية الموافق 2026 ميلادية، في كافة إمارات ومناطق الدولة.",
+   "quote_language": "ar",
+   "quote_gloss_en": "The General Authority of Islamic Affairs, Endowments and Zakat announced the Eid al-Fitr 1447/2026 prayer times in all emirates and regions of the country.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:26Z",
+  "authority_id": "c1",
+  "authority_name": "Department of Islamic Affairs, Sharjah",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Publishes the official annual Hijri calendar for the Emirate of Sharjah, which sets the five daily prayer times, prepared by a specialised committee; no angles or offsets stated in the source found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "city-specific authority",
+   "no Fajr/Isha parameters"
+  ],
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://sharjah24.ae/ar/Articles/2026/02/09/Department-of-Islamic-Affairs-organises-seminar-on-prayer-times",
+    "domain": "sharjah24.ae",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://emirates247.com/prayer-time",
+    "domain": "emirates247.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://sharjah24.ae/ar/Articles/2024/07/06/al0322",
+    "domain": "sharjah24.ae",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://sharjah24.ae/ar/Articles/2024/07/06/al0322",
+    "domain": "sharjah24.ae",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.albayan.ae/news/uae/1142357",
+    "domain": "albayan.ae",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (authorities: Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.; authorities: awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title )"
+  ]
+ }
+}

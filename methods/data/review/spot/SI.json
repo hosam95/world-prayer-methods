@@ -1,0 +1,43 @@
+{
+ "iso2": "SI",
+ "reviewed_by": "claude-subagent",
+ "batch": "s22",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "ISRS (Islamic Community in Slovenia, under the Bosnian Rijaset) and the Slovenian Muslim Community are real community bodies; no state authority, so 'no national authority' is right."
+  },
+  "claims": {
+   "result": "ok",
+   "checked": 4,
+   "note": "Checked 4: usage quote (uses Rijaset takvim) fits; 1h20 quote states the Diyanet >45 degrees estimation rule; the 10-minute temkin quote gives Isha 1h30 and Imsak 105 min, matching isha_interval_min 90; SMS homepage quote only says timetables can be downloaded. Quotes come from the 2016 Ramadan vaktija page, so the year-round rule is unconfirmed."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "a1 T3 (one domain, Wayback copies) and a2 T4 (no parameters); country T4 by 'no national authority' is consistent."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Ljubljana: applies community_split, a1; consistent. Note the 21 Jun 2026 row differs between the country note and the city claim."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "data_error",
+   "record": "SI/a2",
+   "description": "Country a2 note gives 21 Jun 2026 row 2:50 5:16 13:00 17:05 20:41 22:28, but the city claim quotes 21 Ne 6 2:09 5:06 13:05 17:15 21:02 23:03 from the same PDF; the note's row looks wrong."
+  },
+  {
+   "severity": "low",
+   "kind": "other",
+   "record": "SI/a1",
+   "description": "Parameters rest on an interim 2016 Ramadan recommendation 'until the Rijaset Fatwa Council decides otherwise'; the T1 fit for a2 gives Isha about 105 min after Maghrib and Fajr 19.7 (worst 12 min), unlike a1's 90 min."
+  }
+ ],
+ "owner_points": [
+  "Slovenia: ISRS (Isha 90 min after Maghrib, Imsak 105 before sunrise, 2016 Ramadan note) and SMS (no stated method; timetable fits ~105 min) differ; decide which community applies."
+ ]
+}

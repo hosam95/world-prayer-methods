@@ -1,0 +1,702 @@
+{
+ "group_id": "DE.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "DE/hamburg",
+  "DE/berlin",
+  "DE/hanover",
+  "DE/dortmund",
+  "DE/essen",
+  "DE/leipzig",
+  "DE/wuppertal",
+  "DE/dusseldorf"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "DE/hamburg",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude",
+     "sectarian_split"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11012/gebetszeit-fur-hamburg",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+      "quote": "Heutige Gebetszeiten für Hamburg",
+      "quote_language": "de",
+      "quote_gloss_en": "Today's prayer times for Hamburg (Diyanet publishes a separate timetable for this city).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+      "supports": {
+       "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+      "quote": "Gebetszeiten und Gebetskalender",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The country's community calendars (DITIB/Diyanet, IGMG, VIKZ) all cover this city with their own per-city timetables; nothing city-specific found.",
+     "doubts": [
+      "Germany has no single national authority: DITIB (Diyanet timetable), IGMG and VIKZ (Fazilet) each publish per-city calendars; Arab, Bosnian and Shia mosques often use other calendars (e.g. via Mawaqit). Whether IGMG and VIKZ follow the 2023 common Europe calendar is not evidenced.",
+      "Fajr/Isha angles and offsets of all three calendars are not published (see country authorities); only the DITIB/Diyanet high-latitude cap is quoted, and only from a secondary news source.",
+      "No regional (Land-level) or city authority with its own timetable was found.",
+      "Hamburg was the centre of Shia Islam in Germany (Islamisches Zentrum Hamburg / Imam Ali mosque, banned by the Federal Interior Ministry in July 2024); Shia communities there likely use a different calendar (e.g. Leva/Tehran method). Not checked with a citable source."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "DE/berlin",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11002/gebetszeit-fur-berlin",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+      "quote": "Heutige Gebetszeiten für Berlin",
+      "quote_language": "de",
+      "quote_gloss_en": "Today's prayer times for Berlin (Diyanet publishes a separate timetable for this city).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+      "supports": {
+       "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+      "quote": "Gebetszeiten und Gebetskalender",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The country's community calendars (DITIB/Diyanet, IGMG, VIKZ) all cover this city with their own per-city timetables; nothing city-specific found.",
+     "doubts": [
+      "Germany has no single national authority: DITIB (Diyanet timetable), IGMG and VIKZ (Fazilet) each publish per-city calendars; Arab, Bosnian and Shia mosques often use other calendars (e.g. via Mawaqit). Whether IGMG and VIKZ follow the 2023 common Europe calendar is not evidenced.",
+      "Fajr/Isha angles and offsets of all three calendars are not published (see country authorities); only the DITIB/Diyanet high-latitude cap is quoted, and only from a secondary news source.",
+      "No regional (Land-level) or city authority with its own timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "DE/hanover",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11013/gebetszeit-fur-hannover",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+      "quote": "Heutige Gebetszeiten für Hannover",
+      "quote_language": "de",
+      "quote_gloss_en": "Today's prayer times for Hannover (Diyanet publishes a separate timetable for this city).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+      "supports": {
+       "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+      "quote": "Gebetszeiten und Gebetskalender",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The country's community calendars (DITIB/Diyanet, IGMG, VIKZ) all cover this city with their own per-city timetables; nothing city-specific found.",
+     "doubts": [
+      "Germany has no single national authority: DITIB (Diyanet timetable), IGMG and VIKZ (Fazilet) each publish per-city calendars; Arab, Bosnian and Shia mosques often use other calendars (e.g. via Mawaqit). Whether IGMG and VIKZ follow the 2023 common Europe calendar is not evidenced.",
+      "Fajr/Isha angles and offsets of all three calendars are not published (see country authorities); only the DITIB/Diyanet high-latitude cap is quoted, and only from a secondary news source.",
+      "No regional (Land-level) or city authority with its own timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "DE/dortmund",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11006/gebetszeit-fur-dortmund",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+      "quote": "Heutige Gebetszeiten für Dortmund",
+      "quote_language": "de",
+      "quote_gloss_en": "Today's prayer times for Dortmund (Diyanet publishes a separate timetable for this city).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+      "supports": {
+       "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+      "quote": "Gebetszeiten und Gebetskalender",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The country's community calendars (DITIB/Diyanet, IGMG, VIKZ) all cover this city with their own per-city timetables; nothing city-specific found.",
+     "doubts": [
+      "Germany has no single national authority: DITIB (Diyanet timetable), IGMG and VIKZ (Fazilet) each publish per-city calendars; Arab, Bosnian and Shia mosques often use other calendars (e.g. via Mawaqit). Whether IGMG and VIKZ follow the 2023 common Europe calendar is not evidenced.",
+      "Fajr/Isha angles and offsets of all three calendars are not published (see country authorities); only the DITIB/Diyanet high-latitude cap is quoted, and only from a secondary news source.",
+      "No regional (Land-level) or city authority with its own timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "DE/essen",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11009/gebetszeit-fur-essen",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+      "quote": "Heutige Gebetszeiten für Essen",
+      "quote_language": "de",
+      "quote_gloss_en": "Today's prayer times for Essen (Diyanet publishes a separate timetable for this city).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+      "supports": {
+       "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+      "quote": "Gebetszeiten und Gebetskalender",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The country's community calendars (DITIB/Diyanet, IGMG, VIKZ) all cover this city with their own per-city timetables; nothing city-specific found.",
+     "doubts": [
+      "Germany has no single national authority: DITIB (Diyanet timetable), IGMG and VIKZ (Fazilet) each publish per-city calendars; Arab, Bosnian and Shia mosques often use other calendars (e.g. via Mawaqit). Whether IGMG and VIKZ follow the 2023 common Europe calendar is not evidenced.",
+      "Fajr/Isha angles and offsets of all three calendars are not published (see country authorities); only the DITIB/Diyanet high-latitude cap is quoted, and only from a secondary news source.",
+      "No regional (Land-level) or city authority with its own timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "DE/leipzig",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11100/gebetszeit-fur-leipzig",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+      "quote": "Heutige Gebetszeiten für Leipzig",
+      "quote_language": "de",
+      "quote_gloss_en": "Today's prayer times for Leipzig (Diyanet publishes a separate timetable for this city).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+      "supports": {
+       "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+      "quote": "Gebetszeiten und Gebetskalender",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The country's community calendars (DITIB/Diyanet, IGMG, VIKZ) all cover this city with their own per-city timetables; nothing city-specific found.",
+     "doubts": [
+      "Germany has no single national authority: DITIB (Diyanet timetable), IGMG and VIKZ (Fazilet) each publish per-city calendars; Arab, Bosnian and Shia mosques often use other calendars (e.g. via Mawaqit). Whether IGMG and VIKZ follow the 2023 common Europe calendar is not evidenced.",
+      "Fajr/Isha angles and offsets of all three calendars are not published (see country authorities); only the DITIB/Diyanet high-latitude cap is quoted, and only from a secondary news source.",
+      "No regional (Land-level) or city authority with its own timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "DE/wuppertal",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11031/gebetszeit-fur-wuppertal",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+      "quote": "Heutige Gebetszeiten für Wuppertal",
+      "quote_language": "de",
+      "quote_gloss_en": "Today's prayer times for Wuppertal (Diyanet publishes a separate timetable for this city).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+      "supports": {
+       "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+      "quote": "Gebetszeiten und Gebetskalender",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The country's community calendars (DITIB/Diyanet, IGMG, VIKZ) all cover this city with their own per-city timetables; nothing city-specific found.",
+     "doubts": [
+      "Germany has no single national authority: DITIB (Diyanet timetable), IGMG and VIKZ (Fazilet) each publish per-city calendars; Arab, Bosnian and Shia mosques often use other calendars (e.g. via Mawaqit). Whether IGMG and VIKZ follow the 2023 common Europe calendar is not evidenced.",
+      "Fajr/Isha angles and offsets of all three calendars are not published (see country authorities); only the DITIB/Diyanet high-latitude cap is quoted, and only from a secondary news source.",
+      "No regional (Land-level) or city authority with its own timetable was found.",
+      "Diyanet lists both WUPPERTAL and BARMEN(Wuppertal) as separate locations; the plain Wuppertal page is cited."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "DE/dusseldorf",
+    "applies": "community_split",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "high_latitude"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/de-DE/11008/gebetszeit-fur-dusseldorf",
+      "source_type": "primary",
+      "publisher": "Diyanet İşleri Başkanlığı (Präsidium für Religionsangelegenheiten), timetable used by DITIB",
+      "quote": "Heutige Gebetszeiten für Dusseldorf",
+      "quote_language": "de",
+      "quote_gloss_en": "Today's prayer times for Dusseldorf (Diyanet publishes a separate timetable for this city).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin, Avrupa’daki faaliyet gösteren farklı sivil toplum örgütlerinin geniş katılımı ve muvafakatıyla hazırlandığına vurgu yapan Prof. Dr. Abdurrahman Haçkalı",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prof. Dr. Abdurrahman Haçkalı stressed that the common calendar to be applied at high latitudes in Europe from 2023 was prepared with the broad participation and consent of various civil-society organisations active in Europe.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122",
+      "source_type": "secondary",
+      "publisher": "Hürriyet (quoting Diyanet High Council head Abdurrahman Haçkalı at DITIB Cologne, 2022)",
+      "quote": "Yatsı vakti ile ilgili meşakkatin ölçüsünde namaz vaktinin şer’î gecenin üçte birinden sonraya kalmaması esas alınmıştır. İmsak vakti ile ilgili meşakkatin belirlenmesinde de yatsıdaki ölçü dikkate alınmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "For hardship regarding Isha, the basis adopted is that the prayer time must not fall later than one third of the shar'i night. For Imsak (Fajr) the same measure as for Isha was taken into account.",
+      "supports": {
+       "high_latitude_rule": "Isha and Imsak not later than one third of the shar'i night"
+      },
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.igmg.org/gebetskalender/",
+      "source_type": "primary",
+      "publisher": "Islamische Gemeinschaft Millî Görüş (IGMG)",
+      "quote": "Gebetszeiten und Gebetskalender",
+      "quote_language": "de",
+      "quote_gloss_en": "Prayer times and prayer calendar (IGMG per-city calendar page).",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://www.vikz.de/de/gebetszeiten.html",
+      "source_type": "primary",
+      "publisher": "VIKZ - Verband der Islamischen Kulturzentren e. V.",
+      "quote": "Sie können die täglichen Gebetszeiten nach Städten anzeigen lassen.",
+      "quote_language": "de",
+      "quote_gloss_en": "You can display the daily prayer times by city.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The country's community calendars (DITIB/Diyanet, IGMG, VIKZ) all cover this city with their own per-city timetables; nothing city-specific found.",
+     "doubts": [
+      "Germany has no single national authority: DITIB (Diyanet timetable), IGMG and VIKZ (Fazilet) each publish per-city calendars; Arab, Bosnian and Shia mosques often use other calendars (e.g. via Mawaqit). Whether IGMG and VIKZ follow the 2023 common Europe calendar is not evidenced.",
+      "Fajr/Isha angles and offsets of all three calendars are not published (see country authorities); only the DITIB/Diyanet high-latitude cap is quoted, and only from a secondary news source.",
+      "No regional (Land-level) or city authority with its own timetable was found."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

@@ -1,0 +1,161 @@
+{
+ "city_id": "FI/tampere",
+ "city": "Tampere",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "FI/tampere",
+  "applies": "community_split",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf",
+    "source_type": "primary",
+    "publisher": "Ahmadiyya Muslim Jamaat Finland, Department of Tarbiyyat (via Majlis Ansarullah Finland site ansar.fi)",
+    "quote": "Prayer Timings - AMJ Finland",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf",
+    "source_type": "primary",
+    "publisher": "Ahmadiyya Muslim Jamaat Finland, Department of Tarbiyyat",
+    "quote": "01.06.2026 03:30 13:38 18:04 21:30 23:00",
+    "quote_language": "en",
+    "quote_gloss_en": "Row for 1 June 2026 (Date Fajar Zuhur Asr Maghrib Isha): Fajr 03:30, Zuhr 13:38, Asr 18:04, Maghrib 21:30, Isha 23:00; Fajr 03:30, Maghrib 21:30 and Isha 23:00 stay fixed through June.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf",
+    "source_type": "primary",
+    "publisher": "Ahmadiyya Muslim Jamaat Finland, Department of Tarbiyyat",
+    "quote": "01.01.2026 08:00 12:44 13:13 15:30 17:00",
+    "quote_language": "en",
+    "quote_gloss_en": "Row for 1 January 2026 (Date Fajar Zuhur Asr Maghrib Isha).",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf",
+    "source_type": "primary",
+    "publisher": "Ahmadiyya Muslim Jamaat Finland, Department of Tarbiyyat",
+    "quote": "01.10.2026 06:00 13:30 15:57 19:00 20:30",
+    "quote_language": "en",
+    "quote_gloss_en": "Row for 1 October 2026 (Date Fajar Zuhur Asr Maghrib Isha); Isha is 90 minutes after Maghrib on this row.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No regional or city authority found; as nationally, Finnish Muslim bodies are separate communities. The Ahmadiyya community (a1) publishes its own Tampere timetable PDF for 2026, which uses fixed summer times (Fajr 03:30, Maghrib 21:30, Isha 23:00 through June) and clamped winter times, i.e. a community high-latitude practice rather than angles.",
+   "doubts": [
+    "The rule behind a1's fixed/clamped times is not stated in the PDF; pattern is read from the rows only (outside the fixed periods Isha appears to be Maghrib + 90 min, not verified as a stated rule).",
+    "By my own estimate the June Maghrib of 21:30 is before astronomical sunset at this latitude; this needs the owner's review, it is not a quoted rule.",
+    "No timetable or high-latitude rule found for the Sunni bodies a2/a3 or for local mosques; local mosques listed on Mawaqit may use their own calendars.",
+    "The PDF covers January to October 2026 only (10 pages)."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:31Z",
+  "authority_id": "a1",
+  "authority_name": "Ahmadiyya Muslim Jamaat Finland",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 61.5 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf",
+    "domain": "ansar.fi",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf",
+    "domain": "ansar.fi",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf",
+    "domain": "ansar.fi",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf",
+    "domain": "ansar.fi",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 61.5 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen edge case: city_timetable",
+   "Qwen: contested (The rule behind a1's fixed/clamped times is not stated in the PDF; pattern is read from the rows only (outside the fixed periods Isha appears to be Maghrib + 90 min, not verified as a stated rule).; By my own estimate the June Maghrib of 21:30 is before astronomical sunset at this latitude; this needs the owner's review, it is not a quoted rule.; No timetable or high-latitude rule found for the Su)",
+   "Qwen: contested (authorities: No timetable found from the Tatar congregation (tatar.fi), rabita.fi or the Islamic Council of Finland (SINE; sine.fi returns 410).; authorities: High-latitude rule of any Finnish body not found; Diyanet's Europe-wide 1/3-night cap may apply to Turkish mosques (not verified for Finland).)"
+  ]
+ }
+}

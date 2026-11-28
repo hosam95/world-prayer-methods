@@ -1,0 +1,37 @@
+{
+ "iso2": "BM",
+ "reviewed_by": "claude-subagent",
+ "batch": "s18",
+ "verdict": "minor_issues",
+ "checks": {
+  "authority": {
+   "result": "ok",
+   "note": "Masjid Muhammad is a community mosque, scope community, correctly not treated as national."
+  },
+  "claims": {
+   "result": "issue",
+   "checked": 2,
+   "note": "gov.bm quote only names the imam of Masjid Muhammad thanking the Premier; it does not say the mosque is Bermuda's main body. The stored quote also contains a U+FFFD replacement character (page encoding). eSalah claim is secondary."
+  },
+  "tier": {
+   "result": "ok",
+   "note": "T4 follows: no authority found, or no Fajr/Isha parameters (README rule)."
+  },
+  "cities": {
+   "result": "ok",
+   "checked": 1,
+   "note": "Hamilton inherits a1, flags match."
+  }
+ },
+ "issues": [
+  {
+   "severity": "low",
+   "kind": "misused_quote",
+   "record": "https://www.gov.bm/news/premier-burt-eid-observances",
+   "description": "Quote supports the existence and name of Masjid Muhammad and its imam only, not 'main mosque' or any authority over times."
+  }
+ ],
+ "owner_points": [
+  "Bermuda: only a community mosque found, no method published. Owner default needed."
+ ]
+}

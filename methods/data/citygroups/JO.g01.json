@@ -1,0 +1,282 @@
+{
+ "group_id": "JO.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "city_ids": [
+  "JO/ar-ramtha",
+  "JO/irbid",
+  "JO/der-abi-saeed",
+  "JO/al-mafraq",
+  "JO/ajloun",
+  "JO/jerash",
+  "JO/al-salt",
+  "JO/amman-amman"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "JO/ar-ramtha",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+      "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+      "quote_language": "ar",
+      "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The national Ministry of Awqaf publishes the official timetable for this city under the zone 'اربد (Irbid)'; no other authority found.",
+     "doubts": [
+      "The official timetable for this city is the zone table 'اربد (Irbid)', shared with Irbid (Ar Ramtha lies in Irbid Governorate; mapping to the Irbid table is assumed); whether the zone table is computed for the zone's main city (local times possibly a minute or two off) is not stated.",
+      "The Ministry page gives times only; national parameters (Fajr/Isha angle, +5 min Maghrib) remain unverified at the source."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "JO/irbid",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+      "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+      "quote_language": "ar",
+      "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The national Ministry of Awqaf publishes the official timetable for this city under the zone 'اربد (Irbid)'; no other authority found.",
+     "doubts": [
+      "The Ministry page gives times only; national parameters (Fajr/Isha angle, +5 min Maghrib) remain unverified at the source."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "JO/der-abi-saeed",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+      "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+      "quote_language": "ar",
+      "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The national Ministry of Awqaf publishes the official timetable for this city under the zone 'اربد (Irbid)'; no other authority found.",
+     "doubts": [
+      "The official timetable for this city is the zone table 'اربد (Irbid)', shared with Irbid (Deir Abi Said lies in Irbid Governorate near the Jordan Valley; whether the Irbid or the Northern Jordan Valley table applies is assumed, not stated); whether the zone table is computed for the zone's main city (local times possibly a minute or two off) is not stated.",
+      "The Ministry page gives times only; national parameters (Fajr/Isha angle, +5 min Maghrib) remain unverified at the source."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "JO/al-mafraq",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+      "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+      "quote_language": "ar",
+      "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The national Ministry of Awqaf publishes the official timetable for this city under the zone 'المفرق (Mafraq)'; no other authority found.",
+     "doubts": [
+      "The Ministry page gives times only; national parameters (Fajr/Isha angle, +5 min Maghrib) remain unverified at the source."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "JO/ajloun",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+      "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+      "quote_language": "ar",
+      "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The national Ministry of Awqaf publishes the official timetable for this city under the zone 'جرش وعجلون (Jerash and Ajloun)'; no other authority found.",
+     "doubts": [
+      "The official timetable for this city is the zone table 'جرش وعجلون (Jerash and Ajloun)', shared with Jerash; whether the zone table is computed for the zone's main city (local times possibly a minute or two off) is not stated.",
+      "The Ministry page gives times only; national parameters (Fajr/Isha angle, +5 min Maghrib) remain unverified at the source."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "JO/jerash",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+      "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+      "quote_language": "ar",
+      "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The national Ministry of Awqaf publishes the official timetable for this city under the zone 'جرش وعجلون (Jerash and Ajloun)'; no other authority found.",
+     "doubts": [
+      "The official timetable for this city is the zone table 'جرش وعجلون (Jerash and Ajloun)', shared with Ajloun; whether the zone table is computed for the zone's main city (local times possibly a minute or two off) is not stated.",
+      "The Ministry page gives times only; national parameters (Fajr/Isha angle, +5 min Maghrib) remain unverified at the source."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "JO/al-salt",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "city_timetable"
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+      "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+      "quote_language": "ar",
+      "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "The national Ministry of Awqaf publishes the official timetable for this city under the zone 'عمان، البلقاء، الزرقاء، مادبا (Amman, Balqa, Zarqa, Madaba)'; no other authority found.",
+     "doubts": [
+      "The official timetable for this city is the zone table 'عمان، البلقاء، الزرقاء، مادبا (Amman, Balqa, Zarqa, Madaba)', shared with Amman, Zarqa and Madaba (Al Salt is the capital of Balqa); whether the zone table is computed for the zone's main city (local times possibly a minute or two off) is not stated.",
+      "The Ministry page gives times only; national parameters (Fajr/Isha angle, +5 min Maghrib) remain unverified at the source."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "JO/amman-amman",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan (وزارة الأوقاف والشؤون والمقدسات الإسلامية)",
+      "quote": "الرجاء الاختيار عمان، البلقاء، الزرقاء، مادبا اربد الكرك الطفيلة معان العقبة الأغوار الشمالية جرش وعجلون المفرق ذيبان الأزرق الأغوار الوسطى الشوبك والبتراء الظليل والهاشمية الرويشد القدس",
+      "quote_language": "ar",
+      "quote_gloss_en": "City selector of the Ministry's official prayer-time page: Amman, Balqa, Zarqa, Madaba [one table]; Irbid; Karak; Tafila; Ma'an; Aqaba; Northern Jordan Valley; Jerash and Ajloun; Mafraq; Dhiban; Azraq; Central Jordan Valley; Shobak and Petra; Dhulail and Hashimiyya; Ruwaished; Jerusalem.",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "The national Ministry of Awqaf publishes the official timetable for this city under the zone 'عمان، البلقاء، الزرقاء، مادبا (Amman, Balqa, Zarqa, Madaba)'; no other authority found.",
+     "doubts": [
+      "The Ministry page gives times only; national parameters (Fajr/Isha angle, +5 min Maghrib) remain unverified at the source."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

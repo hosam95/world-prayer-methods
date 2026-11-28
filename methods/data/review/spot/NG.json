@@ -1,0 +1,62 @@
+{
+  "iso2": "NG",
+  "reviewed_by": "claude-subagent",
+  "batch": "s04",
+  "verdict": "problems",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "prayertimesnigeria.com is a private website/app listed as the national authority; no scholarly body is named. The agent's own doubts mention NSCIA, JNI, Sultanate of Sokoto, but none is listed as an authority."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "4 of 6 claims are unreadable (site not fetchable; quotes from search snippets). Only verified claim is a Play Store listing ('Maliki standard method'). 'Accurate prayer times for all 774 LGAs' and 'validated by Islamic scholars' are marketing text and show neither authority status nor any parameter. 'Maliki standard method' supports asr_school=standard only by inference, which the agent admits."
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 'no Fajr/Isha parameters' follows from the evidence. The ceiling is right; the weak point is that the 'national authority' is a private site."
+    },
+    "cities": {
+      "result": "issue",
+      "checked": 6,
+      "note": "All 38 cities are national/a1, T4, with identical text (Kano, Lagos, Ogale, Maiduguri, Madalla identical). North/south and Sokoto-emirate differences are acknowledged as unverified but not flagged on any city. City claims are the same two unreadable quotes."
+    }
+  },
+  "issues": [
+    {
+      "severity": "high",
+      "kind": "wrong_authority",
+      "record": "NG/a1",
+      "description": "A private timetable site is recorded as a national authority with primary claims; no religious body is identified for Nigeria."
+    },
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "https://play.google.com/store/apps/details?id=com.prayertimesnigeria.app",
+      "description": "App-store marketing line is used to support asr_school 'standard' by inference from 'Maliki standard method'."
+    },
+    {
+      "severity": "medium",
+      "kind": "other",
+      "record": "NG",
+      "description": "4 of 6 claims unreadable; the site's own pages were never verified."
+    },
+    {
+      "severity": "medium",
+      "kind": "possible_missed_authority",
+      "record": "NG",
+      "description": "Recollection, unverified: Nigerian Supreme Council for Islamic Affairs (NSCIA) and Jama'atu Nasril Islam may act as national bodies; not listed as authorities."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "NG (38 cities)",
+      "description": "Identical copy answers for all cities, with no flag for north/south or Sokoto Sultanate practice."
+    }
+  ],
+  "owner_points": [
+    "Is any Nigerian body (NSCIA, JNI, Sultanate of Sokoto) to be recognised as authority, or is Nigeria a no-authority country? Basis: qwen_judgment doubts in data/countries/NG.json.",
+    "Is prayertimesnigeria.com acceptable as a source at all (private, 'Maliki standard method', no angles)?"
+  ]
+}

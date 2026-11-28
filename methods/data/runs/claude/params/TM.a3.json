@@ -1,0 +1,112 @@
+{
+ "authority_id": "a3",
+ "parameters": {
+  "fajr_angle": 18,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": {
+   "fajr": 0,
+   "sunrise": -7,
+   "dhuhr": 5,
+   "asr": 4,
+   "maghrib": 7,
+   "isha": 0
+  },
+  "notes": "Diyanet itself publishes Turkmenistan cities on namazvakitleri.diyanet.gov.tr (country id 159, e.g. Askabat 16408, also Atamyrat, Balkanabat, Bayramaly, Charjew ...), so the aggregator namazvakitleri.com.tr is not needed. Unsourced back-calculation (not evidence): Diyanet Askabat 2026-10-27 showed Imsak 05:58, Gunes 07:19 (astronomical 07:26), Ogle 12:55, Ikindi 15:53, Aksam 18:21 (astronomical sunset 18:14), Yatsi 19:37 = sun -18.1 deg at Imsak, -17.0 deg at Yatsi, Asr = 1x shadow +4 min, Dhuhr = solar noon +5 min. Isha 17 deg and standard Asr are widely attributed to Diyanet but no quotable page was found in this run."
+ },
+ "official_timetable_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+   "source_type": "primary",
+   "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+   "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+   "quote_language": "tr",
+   "quote_gloss_en": "Accordingly a 7-minute precaution is applied at sunrise/sunset: 7 minutes before sunrise is the end of the morning prayer and 7 minutes after sunset the start of Maghrib.",
+   "supports": {
+    "offsets_min": {
+     "sunrise": -7,
+     "maghrib": 7
+    }
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+   "source_type": "primary",
+   "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+   "quote": "ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "For Asr a 4-minute precaution is deemed sufficient; for Dhuhr, because of both precaution and the makruh time, Dhuhr begins 5 minutes after the sun is exactly at its zenith.",
+   "supports": {
+    "offsets_min": {
+     "asr": 4,
+     "dhuhr": 5
+    }
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+   "source_type": "primary",
+   "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+   "quote": "İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+   "quote_language": "tr",
+   "quote_gloss_en": "No precaution at all is applied to the imsak and Isha times.",
+   "supports": {
+    "offsets_min": {
+     "fajr": 0,
+     "isha": 0
+    }
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://www.takvim.com.tr/Guncel/2013/07/17/diyanetten-imsak-vakti-aciklamasi-1374068706",
+   "source_type": "secondary",
+   "publisher": "Takvim (newspaper) quoting a Diyanet statement",
+   "quote": "Ancak Başkanlığımız, 1982 yılında imsak vaktinden temkini kaldırdığı sırada İslamın kolaylaştırma ilkesi doğrultusunda 19º yerine bilimsel bir kriter olan 18º'yi benimsemiştir.",
+   "quote_language": "tr",
+   "quote_gloss_en": "However, our Presidency, when it removed the precaution from the imsak time in 1982, adopted 18 degrees, a scientific criterion, instead of 19 degrees, in line with the Islamic principle of making things easy.",
+   "supports": {
+    "fajr_angle": 18
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a3",
+   "about": "timetable",
+   "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+   "source_type": "primary",
+   "publisher": "T.C. Diyanet İşleri Başkanlığı - Namaz Vakitleri",
+   "quote": "Askabat için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır.",
+   "quote_language": "tr",
+   "quote_gloss_en": "Prayer times for Ashgabat are calculated daily by the Presidency of Religious Affairs according to astronomical calculations and jurisprudential principles.",
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Diyanet's own temkin page gives all offsets and Diyanet publishes Ashgabat and other Turkmen cities itself; Fajr 18 deg comes from a newspaper quoting Diyanet, Isha angle and Asr school were not found in a quotable source.",
+  "doubts": [
+   "Isha 17 deg not stated in a fetched source (back-calculation gives 17.0)",
+   "Asr school not stated (back-calculation matches 1x shadow)",
+   "Diyanet scope in Turkmenistan is only the Turkish-speaking community; not the local authority"
+  ],
+  "contested": false
+ }
+}

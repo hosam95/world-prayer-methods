@@ -1,0 +1,164 @@
+{
+ "group_id": "TR.g03",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\citygroup",
+  "attempts": 1,
+  "secs": 222,
+  "split_at_utc": "2026-10-13T08:34:31Z"
+ },
+ "city_ids": [
+  "TR/antalya",
+  "TR/mersin",
+  "TR/hatay"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "TR/antalya",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9225/antalya-namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Antalya için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır. Bugün (2 Cemaziyelevvel 1448) Antalya için imsak vakti 05:37, güneşin doğuş saati 06:56, öğle vakti 12:49, ikindi vakti 16:00, akşam ezanı 18:32 ve yatsı vakti 19:46 olarak belirlenmiştir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prayer times for Antalya are calculated daily by the Presidency of Religious Affairs based on astronomical calculations and fiqh principles. Today Antalya's imsak is 05:37, sunrise 06:56, dhuhr 12:49, asr 16:00, maghrib 18:32 and isha 19:46.",
+      "supports": {},
+      "retrieved_at": "2026-02-11"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9225/antalya-namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Güneş 06:56 ... Astronomik Güneş Doğuş 07:03 ... Astronomik Güneş Batış 18:25 ... Akşam 18:32",
+      "quote_language": "tr",
+      "quote_gloss_en": "Sunrise shown 06:56 vs astronomical sunrise 07:03 (7 min earlier); maghrib shown 18:32 vs astronomical sunset 18:25 (7 min later) — consistent with the national temkin offsets.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-02-11"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Official Diyanet city page exists for Antalya and its displayed times match the national temkin offsets exactly; no regional, sectarian or high-latitude difference found.",
+     "doubts": [
+      "Fajr/Isha angles (18°/17°) are not stated on the city page itself; they rest on the country-level a1 evidence (third-party statements)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/mersin",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9737/mersin-namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Mersin için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır. Bugün (2 Cemaziyelevvel 1448) Mersin için imsak vakti 05:21, güneşin doğuş saati 06:40, öğle vakti 12:33, ikindi vakti 15:44, akşam ezanı 18:16 ve yatsı vakti 19:30 olarak belirlenmiştir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prayer times for Mersin are calculated daily by the Presidency of Religious Affairs based on astronomical calculations and fiqh principles. Today Mersin's imsak is 05:21, sunrise 06:40, dhuhr 12:33, asr 15:44, maghrib 18:16 and isha 19:30.",
+      "supports": {},
+      "retrieved_at": "2026-02-11"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9737/mersin-namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Güneş 06:40 ... Astronomik Güneş Doğuş 06:47 ... Astronomik Güneş Batış 18:09 ... Akşam 18:16",
+      "quote_language": "tr",
+      "quote_gloss_en": "Sunrise shown 06:40 vs astronomical sunrise 06:47 (7 min earlier); maghrib shown 18:16 vs astronomical sunset 18:09 (7 min later) — consistent with the national temkin offsets.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-02-11"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Official Diyanet city page exists for Mersin with times matching the national temkin offsets; no regional, sectarian or high-latitude difference found.",
+     "doubts": [
+      "Fajr/Isha angles (18°/17°) are not stated on the city page itself; they rest on the country-level a1 evidence (third-party statements)."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "TR/hatay",
+    "applies": "national",
+    "authority_id": "a1",
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/20089/hatay-namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Hatay için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır. Bugün (2 Cemaziyelevvel 1448) Hatay için imsak vakti 05:15, güneşin doğuş saati 06:33, öğle vakti 12:27, ikindi vakti 15:39, akşam ezanı 18:10 ve yatsı vakti 19:24 olarak belirlenmiştir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prayer times for Hatay are calculated daily by the Presidency of Religious Affairs based on astronomical calculations and fiqh principles. Today Hatay's imsak is 05:15, sunrise 06:33, dhuhr 12:27, asr 15:39, maghrib 18:10 and isha 19:24.",
+      "supports": {},
+      "retrieved_at": "2026-02-11"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/20089/hatay-namaz-vakitleri",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı",
+      "quote": "Güneş 06:33 ... Astronomik Güneş Doğuş 06:40 ... Astronomik Güneş Batış 18:03 ... Akşam 18:10",
+      "quote_language": "tr",
+      "quote_gloss_en": "Sunrise shown 06:33 vs astronomical sunrise 06:40 (7 min earlier); maghrib shown 18:10 vs astronomical sunset 18:03 (7 min later) — consistent with the national temkin offsets.",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "retrieved_at": "2026-02-11"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "high",
+     "reasoning": "Official Diyanet city page exists for Hatay with times matching the national temkin offsets; Hatay is under standard Turkish administration and the AlAdhan 'Jordan' default is only an unverified default, not evidence of a different authority.",
+     "doubts": [
+      "Fajr/Isha angles (18°/17°) are not stated on the city page itself; they rest on the country-level a1 evidence (third-party statements).",
+      "AlAdhan's default maps Hatay to the Jordanian Ministry of Awqaf method (18/18); no primary source was found supporting any authority other than Diyanet for Hatay, but this was not exhaustively ruled out."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

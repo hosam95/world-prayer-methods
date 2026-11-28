@@ -1,0 +1,98 @@
+{
+ "city_id": "RU/vorkuta",
+ "city": "Vorkuta",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/vorkuta",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "polar"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://dumrf.ru/",
+    "source_type": "primary",
+    "publisher": "DUM RF (dumrf.ru home page)",
+    "quote": "Время намазов на сегодня",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times for today (the DUM RF home page widget shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03). No other city and no method is given.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No authority, regional muftiate or local mosque timetable for Vorkuta was found; the national DUM RF (a1) is assumed by default, and no polar rule is documented.",
+   "doubts": [
+    "DUM RF (a1) publishes no calculation method, angles or high-latitude rule that could be found; its site shows a Moscow-only daily line. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source.",
+    "Vorkuta (67.5 N) has polar day (roughly late May to mid-July) and polar night (roughly mid-December to early January): Fajr/Isha and even sunrise/sunset need a rule, and none from any Russian authority was found for this city.",
+    "The nearest analogue found by the grouped check is TsDUM's (a3) Salekhard timetable, which prints a constant, non-local schedule in midsummer (see RU/salekhard); it is not shown to apply to Vorkuta (Komi Republic).",
+    "Aggregator tables for Vorkuta (pray.zone, athkarapp) give contradictory or degenerate times (Fajr equal to Isha), so they are not usable as evidence."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 67.5 >= 48.5 and the authority states no high-latitude rule",
+   "polar latitude",
+   "Qwen edge case: polar"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 67.5 >= 48.5 and the authority states no high-latitude rule",
+   "polar latitude",
+   "Qwen edge case: polar",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

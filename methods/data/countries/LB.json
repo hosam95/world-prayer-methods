@@ -1,0 +1,299 @@
+{
+ "iso2": "LB",
+ "country": "Lebanon",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 423,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "LB",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Dar al-Fatwa of the Lebanese Republic (Grand Mufti's office)",
+      "name_original": "دار الفتوى في الجمهورية اللبنانية",
+      "type": "fatwa_body",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://waqtazan.com/en/prayer-times/lebanon",
+      "source_type": "secondary",
+      "publisher": "waqtazan.com (independent prayer-times site)",
+      "quote": "Times are calculated astronomically for the city's exact coordinates using the Dar al-Fatwa (Lebanon) method, with the standard Asr and the minute adjustments of the national timetable.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.darelfatwa.gov.lb/",
+      "source_type": "primary",
+      "publisher": "Dar al-Fatwa of the Lebanese Republic",
+      "quote": "دار الفتوى في الجمهورية اللبنانية – الصفحة الرسمية",
+      "quote_language": "ar",
+      "quote_gloss_en": "Dar al-Fatwa of the Lebanese Republic – the official page",
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [
+     {
+      "category": "other_country_authority",
+      "country": "EG",
+      "source_url": "https://waqtazan.com/en/methodology",
+      "quote": "Egypt (/en/prayer-times/egypt)The Egyptian General Authority of SurveyShafi'i / majoritynoneEgyptian General Authority of Survey methodOfficial table",
+      "quote_language": "en",
+      "why": "Secondary table attributing Egypt's official timetable to the Egyptian General Authority of Survey; relevant because one hint wrongly applied that method to Lebanon."
+     },
+     {
+      "category": "other_country_authority",
+      "country": "JO",
+      "source_url": "https://waqtazan.com/en/methodology",
+      "quote": "Jordan (/en/prayer-times/jordan)The Muslim World League methodShafi'i / majoritySunrise −6 · Asr +1 · Maghrib +6 · Isha +6General Iftaa Department (aliftaa.jo)Official table",
+      "quote_language": "en",
+      "why": "Secondary table attributes Jordan's official timetable to the General Iftaa Department (aliftaa.jo), not to the Jordanian Ministry of Awqaf that AlAdhan's default for Lebanon cites."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "A secondary source consistently attributes Lebanon's national timetable and its own 'Dar al-Fatwa (Lebanon) method' to the Dar al-Fatwa (darelfatwa.gov.lb), and the primary homepage confirms that institution's official status, but no primary timetable page on the Dar al-Fatwa site itself was located within budget.",
+     "doubts": [
+      "No daily prayer-timetable page was found on darelfatwa.gov.lb; official_timetable_url left null rather than guessed.",
+      "No evidence found for a Lebanese Shia (Jafari) timetable publisher, although a secondary page (al-adkar.com) suggests Shia azan times differ from the Sunni ones.",
+      "AlAdhan's default (Jordan Ministry of Awqaf, Fajr/Isha 18°) and both hints (Egyptian GAs 19.5/17.5 and 20/18) all conflict with the Dar al-Fatwa attribution; which method actually applies is a parameters job, not decided here."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T12:00:17Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No Dar al-Fatwa methodology or timetable page found; darfatwa.gov.lb did not resolve (DNS failure) on 2026-10-27."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+       "source_type": "secondary",
+       "publisher": "islamicprayerstimes.com (redirects to islamicprayerstimes.online)",
+       "quote": "Lebanon's Dar al-Fatwa, the country's highest Sunni religious authority, publishes prayer times for the Sunni community, while Shia mosques may use slightly different calculation parameters.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only a third-party statement that Dar al-Fatwa publishes Sunni prayer times was found; no parameters from Dar al-Fatwa itself.",
+      "doubts": [
+       "Fajr/Isha angles, Asr school and offsets all unknown.",
+       "Global tables disagree (PrayTimes lists Egyptian 19.5/17.5 for Lebanon, ITL 20/18, aggregators default to MWL 18/17); none cites Dar al-Fatwa.",
+       "Official site darfatwa.gov.lb unreachable (DNS)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "LB",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Dar al-Fatwa of the Lebanese Republic (Grand Mufti's office)",
+    "name_original": "دار الفتوى في الجمهورية اللبنانية",
+    "type": "fatwa_body",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No Dar al-Fatwa methodology or timetable page found; darfatwa.gov.lb did not resolve (DNS failure) on 2026-10-27."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://waqtazan.com/en/prayer-times/lebanon",
+    "source_type": "secondary",
+    "publisher": "waqtazan.com (independent prayer-times site)",
+    "quote": "Times are calculated astronomically for the city's exact coordinates using the Dar al-Fatwa (Lebanon) method, with the standard Asr and the minute adjustments of the national timetable.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.darelfatwa.gov.lb/",
+    "source_type": "primary",
+    "publisher": "Dar al-Fatwa of the Lebanese Republic",
+    "quote": "دار الفتوى في الجمهورية اللبنانية – الصفحة الرسمية",
+    "quote_language": "ar",
+    "quote_gloss_en": "Dar al-Fatwa of the Lebanese Republic – the official page",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+    "source_type": "secondary",
+    "publisher": "islamicprayerstimes.com (redirects to islamicprayerstimes.online)",
+    "quote": "Lebanon's Dar al-Fatwa, the country's highest Sunni religious authority, publishes prayer times for the Sunni community, while Shia mosques may use slightly different calculation parameters.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [
+   {
+    "category": "other_country_authority",
+    "country": "EG",
+    "source_url": "https://waqtazan.com/en/methodology",
+    "quote": "Egypt (/en/prayer-times/egypt)The Egyptian General Authority of SurveyShafi'i / majoritynoneEgyptian General Authority of Survey methodOfficial table",
+    "quote_language": "en",
+    "why": "Secondary table attributing Egypt's official timetable to the Egyptian General Authority of Survey; relevant because one hint wrongly applied that method to Lebanon."
+   },
+   {
+    "category": "other_country_authority",
+    "country": "JO",
+    "source_url": "https://waqtazan.com/en/methodology",
+    "quote": "Jordan (/en/prayer-times/jordan)The Muslim World League methodShafi'i / majoritySunrise −6 · Asr +1 · Maghrib +6 · Isha +6General Iftaa Department (aliftaa.jo)Official table",
+    "quote_language": "en",
+    "why": "Secondary table attributes Jordan's official timetable to the General Iftaa Department (aliftaa.jo), not to the Jordanian Ministry of Awqaf that AlAdhan's default for Lebanon cites."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: A secondary source consistently attributes Lebanon's national timetable and its own 'Dar al-Fatwa (Lebanon) method' to the Dar al-Fatwa (darelfatwa.gov.lb), and the primary homepage confirms that institution's official status, but no primary timetable page on the Dar al-Fatwa site itself was located within budget. | a1: Only a third-party statement that Dar al-Fatwa publishes Sunni prayer times was found; no parameters from Dar al-Fatwa itself.",
+   "doubts": [
+    "No daily prayer-timetable page was found on darelfatwa.gov.lb; official_timetable_url left null rather than guessed.",
+    "No evidence found for a Lebanese Shia (Jafari) timetable publisher, although a secondary page (al-adkar.com) suggests Shia azan times differ from the Sunni ones.",
+    "AlAdhan's default (Jordan Ministry of Awqaf, Fajr/Isha 18°) and both hints (Egyptian GAs 19.5/17.5 and 20/18) all conflict with the Dar al-Fatwa attribution; which method actually applies is a parameters job, not decided here.",
+    "Fajr/Isha angles, Asr school and offsets all unknown.",
+    "Global tables disagree (PrayTimes lists Egyptian 19.5/17.5 for Lebanon, ITL 20/18, aggregators default to MWL 18/17); none cites Dar al-Fatwa.",
+    "Official site darfatwa.gov.lb unreachable (DNS)."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No daily prayer-timetable page was found on darelfatwa.gov.lb; official_timetable_url left null rather than guessed.",
+    "authorities: No evidence found for a Lebanese Shia (Jafari) timetable publisher, although a secondary page (al-adkar.com) suggests Shia azan times differ from the Sunni ones.",
+    "authorities: AlAdhan's default (Jordan Ministry of Awqaf, Fajr/Isha 18°) and both hints (Egyptian GAs 19.5/17.5 and 20/18) all conflict with the Dar al-Fatwa attribution; which method actually applies is a parameters job, not decided here."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 3
+  },
+  "claims": [
+   {
+    "source_url": "https://waqtazan.com/en/prayer-times/lebanon",
+    "domain": "waqtazan.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.darelfatwa.gov.lb/",
+    "domain": "darelfatwa.gov.lb",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/lebanon/276781/beirut",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No daily prayer-timetable page was found on darelfatwa.gov.lb; official_timetable_url left null rather than guessed.; authorities: No evidence found for a Lebanese Shia (Jafari) timetable publisher, although a secondary page (al-adkar.com) suggests Shia azan times differ from the Sunni ones.; authorities: AlAdhan's default (Jordan Ministry of Awqaf, Fajr/Isha 18°) and both hints (Egyp)"
+  ]
+ }
+}

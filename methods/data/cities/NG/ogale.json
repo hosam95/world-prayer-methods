@@ -1,0 +1,112 @@
+{
+ "city_id": "NG/ogale",
+ "city": "Ogale",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "NG.g05",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "NG/ogale",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://prayertimesnigeria.com/",
+    "source_type": "primary",
+    "publisher": "Prayer Times Nigeria",
+    "quote": "Accurate prayer times for all 774 LGAs across Nigeria.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://prayertimesnigeria.com/about",
+    "source_type": "primary",
+    "publisher": "Prayer Times Nigeria",
+    "quote": "It is designed around Nigeria's commonly used Maliki practice, with a focus on accuracy, reliability, and everyday ease of use.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Single time zone, low latitude, and no regional or city authority with its own timetable was found, so the national authority applies as researched.",
+   "doubts": [
+    "No regional, state, emirate or city authority publishing its own prayer timetable was found (searched Sultanate of Sokoto/NSCIA, JNI, Kano Hisbah, MUSWEN for the south-west); absence of evidence, not proof.",
+    "The country authority a1 is a community timetable publisher, not an official body; whether northern emirates (Sultanate of Sokoto) and southern Muslim bodies use different times is unverified."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:39Z",
+  "authority_id": "a1",
+  "authority_name": "Prayer Times Nigeria (prayertimesnigeria.com), national community prayer-timetable publisher",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Site/app describe the method only as the 'Maliki standard method' / 'Maliki practice', 'validated by Islamic scholars in Nigeria'. No Fajr/Isha angles, no Ramadan change, no high-latitude rule and no fixed minute offsets are published anywhere on prayertimesnigeria.com or the official Play Store listing. App supports manual time adjustments. 'standard' for Asr is an inference from 'Maliki standard method' (Maliki school uses shadow = 1x object); the quote does not explicitly name the Asr shadow rule."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://prayertimesnigeria.com/",
+    "domain": "prayertimesnigeria.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "ConnectTimeout: HTTPSConnectionPool(host='prayertimesnigeria.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='prayertimesnigeria.com', port=443) at 0x16394f02990>, 'Connection to prayertimesnigeria.com timed out. (connect timeout=20)'))"
+    ]
+   },
+   {
+    "source_url": "https://prayertimesnigeria.com/about",
+    "domain": "prayertimesnigeria.com",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "ConnectTimeout: HTTPSConnectionPool(host='prayertimesnigeria.com', port=443): Max retries exceeded with url: /about (Caused by ConnectTimeoutError(<HTTPSConnection(host='prayertimesnigeria.com', port=443) at 0x16394f02d50>, 'Connection to prayertimesnigeria.com timed out. (connect timeout=20)'))"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: prayertimesnigeria.com fetch failed 3 times; quotes are from search-engine snippets, so verbatim verification is unconfirmed; authorities: Could not verify whether the Muslim Supreme Council of Nigeria or any of the 12 sharia-implementing states (e.g. Kano) publishes an official timetable; authorities: No evidence found for which calculation method Nigerian authorities actually prescr)"
+  ]
+ }
+}

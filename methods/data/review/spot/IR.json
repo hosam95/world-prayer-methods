@@ -1,0 +1,57 @@
+{
+  "iso2": "IR",
+  "reviewed_by": "claude-subagent",
+  "batch": "s06",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "ok",
+      "note": "a1 University of Tehran Institute of Geophysics (Calendar Center) is the right national body. a2 Office of the Supreme Leader is weakly supported: only a 403 entity-directory page, no timetable or parameters. Astan Quds (Mashhad) and Sunni communities (Zahedan, Kurdistan) appear only as doubts."
+    },
+    "claims": {
+      "result": "issue",
+      "checked": 6,
+      "note": "The hawzahnews quote (Calendar Council member: Fajr 17.7 is what the Institute announces) is genuine and strong. Its Maghrib 4.5 quote is in the page but was rejected because the number is written in words, a false rejection. Maghrib 4.5 and Isha 14 therefore rest on pishkhanak.com (a tool site) and PrayTimes, whose own quote says Isha is not explicitly specified for Tehran. The asr_school=standard claim (pishkhanak, shared Dhuhr/Asr time, virtue time at shadow = object) does not state a school. The primary ut.ac.ir page returns only a JS redirect stub (unreadable)."
+    },
+    "tier": {
+      "result": "too_low",
+      "note": "a1 T3 is right (no verified primary claim). Country T4 comes only from a2, which has no verified claim and no parameters; without a2 the country would be T3. A weak authority drags the country down."
+    },
+    "cities": {
+      "result": "ok",
+      "checked": 16,
+      "note": "All 16 are national a1, T3, near-identical wording, Qwen confidence high although the country is low. Zahedan is flagged sectarian_split (good). Mashhad (Astan Quds) and other Sunni areas are not flagged despite the doubts. No coordinate or time-zone problems seen."
+    }
+  },
+  "issues": [
+    {
+      "severity": "medium",
+      "kind": "misused_quote",
+      "record": "IR/a1 asr_school",
+      "description": "The pishkhanak quote on shared Dhuhr/Asr time does not state an Asr school; 'standard' is not evidenced."
+    },
+    {
+      "severity": "medium",
+      "kind": "data_error",
+      "record": "https://www.hawzahnews.com/news/896560/",
+      "description": "Maghrib 4.5 claim rejected only because the number is spelled in words; the page does say it, so the best evidence is lost."
+    },
+    {
+      "severity": "medium",
+      "kind": "wrong_tier",
+      "record": "IR",
+      "description": "Country T4 is caused solely by a2 (Office of the Supreme Leader), which has no evidence of publishing parameters or a timetable."
+    },
+    {
+      "severity": "low",
+      "kind": "city_mismatch",
+      "record": "IR/mashhad",
+      "description": "No Astan Quds Razavi check although the country doubts name it; all cities carry the same 'high' answer."
+    }
+  ],
+  "owner_points": [
+    "Is the Institute of Geophysics (Fajr 17.7, Maghrib 4.5, Isha 14) the only reference for Iran, or does the Supreme Leader's office use other values? (country doubts)",
+    "Isha 14 is supported only by pishkhanak.com and PrayTimes; the Asr school is unsourced.",
+    "Sunni areas (Zahedan, Kurdistan, Hormozgan) may follow other timetables."
+  ]
+}

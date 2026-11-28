@@ -1,0 +1,372 @@
+{
+ "iso2": "KE",
+ "country": "Kenya",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "KE",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Supreme Council of Kenya Muslims (SUPKEM)",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Muslim (umbrella body)",
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Office of the Chief Kadhi (Kadhi courts)",
+      "name_original": null,
+      "type": "other",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Muslim",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.supkem.org/",
+      "source_type": "primary",
+      "publisher": "Supreme Council of Kenya Muslims (SUPKEM)",
+      "quote": "Streamlining registration, certification, and community empowerment through digital excellence.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://www.ecoi.net/en/document/2111896.html",
+      "source_type": "secondary",
+      "publisher": "ecoi.net (US Department of State, International Religious Freedom Report: Kenya 2023)",
+      "quote": "The constitution further provides for special qadi courts to adjudicate certain types of civil cases based on Islamic law.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Kenya has no state body that publishes prayer times; SUPKEM is the Muslim umbrella body and the constitution's qadi courts handle Muslim personal-status law, but neither was found to publish a prayer timetable or method.",
+     "doubts": [
+      "No timetable or calculation method found from SUPKEM or the Chief Kadhi's office.",
+      "Third-party sites disagree (MWL vs Karachi) on the method used in Kenya; none cites a Kenyan authority.",
+      "Kadhi courts are judicial (personal-status law); press reports show the Chief Kadhi announcing Ramadan dates, but no prayer-time role was found."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No published parameters found."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "authority_scope",
+       "source_url": "https://www.supkem.org/",
+       "source_type": "primary",
+       "publisher": "Supreme Council of Kenya Muslims (SUPKEM)",
+       "quote": "Streamlining registration, certification, and community empowerment through digital excellence.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "SUPKEM's site lists registration, halal and Hajj services but no prayer timetable or method.",
+      "doubts": [
+       "Fajr, Isha, Asr school and offsets all unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No published parameters found."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "authority_scope",
+       "source_url": "https://www.ecoi.net/en/document/2111896.html",
+       "source_type": "secondary",
+       "publisher": "ecoi.net (US Department of State, International Religious Freedom Report: Kenya 2023)",
+       "quote": "The constitution further provides for special qadi courts to adjudicate certain types of civil cases based on Islamic law.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only the courts' judicial role was documented, not daily prayer-time parameters.",
+      "doubts": [
+       "Fajr, Isha, Asr school and offsets all unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "KE",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Supreme Council of Kenya Muslims (SUPKEM)",
+    "name_original": null,
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Muslim (umbrella body)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No published parameters found."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Office of the Chief Kadhi (Kadhi courts)",
+    "name_original": null,
+    "type": "other",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Muslim",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No published parameters found."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.supkem.org/",
+    "source_type": "primary",
+    "publisher": "Supreme Council of Kenya Muslims (SUPKEM)",
+    "quote": "Streamlining registration, certification, and community empowerment through digital excellence.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.ecoi.net/en/document/2111896.html",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, International Religious Freedom Report: Kenya 2023)",
+    "quote": "The constitution further provides for special qadi courts to adjudicate certain types of civil cases based on Islamic law.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.supkem.org/",
+    "source_type": "primary",
+    "publisher": "Supreme Council of Kenya Muslims (SUPKEM)",
+    "quote": "Streamlining registration, certification, and community empowerment through digital excellence.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.ecoi.net/en/document/2111896.html",
+    "source_type": "secondary",
+    "publisher": "ecoi.net (US Department of State, International Religious Freedom Report: Kenya 2023)",
+    "quote": "The constitution further provides for special qadi courts to adjudicate certain types of civil cases based on Islamic law.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Kenya has no state body that publishes prayer times; SUPKEM is the Muslim umbrella body and the constitution's qadi courts handle Muslim personal-status law, but neither was found to publish a prayer timetable or method. | a1: SUPKEM's site lists registration, halal and Hajj services but no prayer timetable or method. | a2: Only the courts' judicial role was documented, not daily prayer-time parameters.",
+   "doubts": [
+    "No timetable or calculation method found from SUPKEM or the Chief Kadhi's office.",
+    "Third-party sites disagree (MWL vs Karachi) on the method used in Kenya; none cites a Kenyan authority.",
+    "Kadhi courts are judicial (personal-status law); press reports show the Chief Kadhi announcing Ramadan dates, but no prayer-time role was found.",
+    "Fajr, Isha, Asr school and offsets all unknown.",
+    "Fajr, Isha, Asr school and offsets all unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No timetable or calculation method found from SUPKEM or the Chief Kadhi's office.",
+    "authorities: Third-party sites disagree (MWL vs Karachi) on the method used in Kenya; none cites a Kenyan authority.",
+    "authorities: Kadhi courts are judicial (personal-status law); press reports show the Chief Kadhi announcing Ramadan dates, but no prayer-time role was found."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://www.supkem.org/",
+    "domain": "supkem.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ecoi.net/en/document/2111896.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.supkem.org/",
+    "domain": "supkem.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.ecoi.net/en/document/2111896.html",
+    "domain": "ecoi.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No timetable or calculation method found from SUPKEM or the Chief Kadhi's office.; authorities: Third-party sites disagree (MWL vs Karachi) on the method used in Kenya; none cites a Kenyan authority.; authorities: Kadhi courts are judicial (personal-status law); press reports show the Chief Kadhi announcing Ramadan dates, but no prayer-time role was found.)"
+  ]
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "city_id": "PK/karachi",
+ "applies": "city_specific",
+ "authority_id": "a4",
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "city_timetable"
+ ],
+ "claims": [
+  {
+   "authority_id": "a4",
+   "about": "authority_scope",
+   "source_url": "https://www.banuri.edu.pk/namaz-times",
+   "source_type": "primary",
+   "publisher": "Jamia Uloom-ul-Islamia, Banuri Town",
+   "quote": "دائمی نقشہ اوقات نماز، سحر و افطار برائے کراچی",
+   "quote_language": "ur",
+   "quote_gloss_en": "Perpetual chart of prayer, sehri and iftar times for Karachi.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a4",
+   "about": "timetable",
+   "source_url": "https://www.banuri.edu.pk/namaz-times",
+   "source_type": "primary",
+   "publisher": "Jamia Uloom-ul-Islamia, Banuri Town",
+   "quote": "22 نومبر 05:33 06:53 12:18 16:07 17:43 19:02",
+   "quote_language": "ur",
+   "quote_gloss_en": "22 November: Fajr 05:33, sunrise 06:53, zawal 12:18, Asr 16:07, sunset 17:43, Isha 19:02.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "Banuri Town publishes its own perpetual Karachi timetable (already authority a4); the 22 Nov row looks consistent with 18/18 and Hanafi Asr, the same parameters as the national convention a3, so no parameter difference was found.",
+  "doubts": [
+   "It is an institutional (madrasa) timetable, not a state one; no state timetable for Karachi was found.",
+   "The table prints zawal, not Dhuhr; its fatwa puts Dhuhr 5 min after zawal and asks for at least 3 min precaution, while a3 secondary pages use Dhuhr +1 min. Consistency with 18/18 was judged by eye, not computed."
+  ],
+  "contested": false
+ }
+}

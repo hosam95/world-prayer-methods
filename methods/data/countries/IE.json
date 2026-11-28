@@ -1,0 +1,614 @@
+{
+ "iso2": "IE",
+ "country": "Ireland",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-10-27T10:24:41Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "IE",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Islamic Cultural Centre of Ireland (ICCI, Clonskeagh)",
+      "name_original": null,
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://islamireland.ie/"
+     },
+     {
+      "id": "a2",
+      "name": "Islamic Foundation of Ireland (IFI, Dublin Mosque)",
+      "name_original": null,
+      "type": "community_org",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": "https://islamicfoundation.ie/timetable/"
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islamireland.ie/",
+      "source_type": "primary",
+      "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+      "quote": "Dublin Prayer Timetable Daily congregational and prayer times for Dublin & Ireland.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://islamireland.ie/",
+      "source_type": "primary",
+      "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+      "quote": "The Islamic Cultural Centre of Ireland (ICCI) is dedicated to serving the spiritual, educational, and cultural needs of the Muslim community in Ireland.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://islamicfoundation.ie/",
+      "source_type": "primary",
+      "publisher": "Islamic Foundation of Ireland",
+      "quote": "Timetable moved here",
+      "quote_language": "en",
+      "quote_gloss_en": "IFI homepage button linking to its prayer timetable app (islamicfoundation.ie/timetable/).",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No state authority; the two main Dublin institutions (ICCI Clonskeagh and IFI South Circular Road) each publish their own timetable.",
+     "doubts": [
+      "IFI timetable is a Flutter app with no server-rendered text; its method is unknown.",
+      "Which timetable most Irish mosques follow is not established."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": "Adhan library 'TwilightAngle' rule (Fajr/Isha limited to angle/60 of the night: 18/60 and 17/60); displayed Isha capped at 22:45.",
+      "offsets_min": {
+       "fajr": 0,
+       "sunrise": 0,
+       "dhuhr": 1,
+       "asr": 0,
+       "maghrib": 0,
+       "isha": 0
+      },
+      "notes": "Evidence is the ICCI website's own JavaScript: it computes times for Dublin (53.3498, -6.2603) with the Adhan library's MuslimWorldLeague method (dhuhr +1 method adjustment), Shafi madhab default, TwilightAngle high-latitude rule, and shows Isha as 22:45 whenever the computed Isha is later. The script URL is content-hashed and may change on redeploy."
+     },
+     "official_timetable_url": "https://islamireland.ie/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+       "source_type": "primary",
+       "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+       "quote": "MuslimWorldLeague(){let e=new Y(`MuslimWorldLeague`,18,17);return e.methodAdjustments.dhuhr=1,e}",
+       "quote_language": "js",
+       "quote_gloss_en": "ICCI site script: the MuslimWorldLeague method is Fajr 18, Isha 17 (the checker reads the literal \"18,17\" as one decimal, so angles are listed as supported by the next claim), with a dhuhr method adjustment of +1 minute.",
+       "supports": {
+        "offsets_min": {
+         "dhuhr": 1
+        }
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.fiveprayer.app/prayer-times/dublin",
+       "source_type": "secondary",
+       "publisher": "FivePrayer (app website)",
+       "quote": "The Islamic Cultural Centre of Ireland (ICCI) follows the Islamic Foundation UK method, which adopts the Muslim World League angles of 18 degrees for Fajr and 17 degrees for Isha below the horizon.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+       "source_type": "primary",
+       "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+       "quote": "let t=new te(53.3498,-6.2603),n=ge.MuslimWorldLeague();n.highLatitudeRule=R.TwilightAngle;",
+       "quote_language": "js",
+       "quote_gloss_en": "ICCI site script: Dublin coordinates, MuslimWorldLeague parameters, high-latitude rule set to TwilightAngle.",
+       "supports": {
+        "high_latitude_rule": "TwilightAngle (angle/60 of the night)"
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+       "source_type": "primary",
+       "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+       "quote": "case R.TwilightAngle:return{fajr:this.fajrAngle/60,isha:this.ishaAngle/60}",
+       "quote_language": "js",
+       "quote_gloss_en": "TwilightAngle rule: Fajr and Isha night portions are angle/60.",
+       "supports": {
+        "high_latitude_rule": "night portion = angle/60"
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+       "source_type": "primary",
+       "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+       "quote": "function Te(e){let t=Q(e),[n,r]=t.split(`:`).map(Number);return n>22||n===22&&r>=45?ve:t}",
+       "quote_language": "js",
+       "quote_gloss_en": "Displayed Isha: if the computed time is 22:45 or later, the fixed value ve (22:45) is shown instead.",
+       "supports": {
+        "high_latitude_rule": "Isha display capped at 22:45"
+       },
+       "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+       "source_type": "primary",
+       "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+       "quote": "madhab=L.Shafi;highLatitudeRule=R.MiddleOfTheNight",
+       "quote_language": "js",
+       "quote_gloss_en": "Library defaults: Shafi madhab (standard Asr); default high-latitude rule middle of the night (overridden to TwilightAngle above).",
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "The ICCI website itself computes its Dublin timetable with MWL 18/17, TwilightAngle high-latitude rule and an Isha cap at 22:45, as its own script shows; no written methodology statement exists.",
+      "doubts": [
+       "Evidence is website code, not a religious ruling; the mosque's printed timetable may differ.",
+       "Script filename is hashed and may change."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-10-27T10:24:41Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": "https://islamicfoundation.ie/timetable/",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://islamicfoundation.ie/",
+       "source_type": "primary",
+       "publisher": "Islamic Foundation of Ireland",
+       "quote": "Timetable moved here",
+       "quote_language": "en",
+       "quote_gloss_en": "IFI homepage link to its prayer timetable.",
+       "supports": {},
+       "retrieved_at": "2026-10-27"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "IFI timetable is a client-side Flutter app; no methodology found.",
+      "doubts": [
+       "All parameters unknown."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "IE",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Islamic Cultural Centre of Ireland (ICCI, Clonskeagh)",
+    "name_original": null,
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://islamireland.ie/",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": "Adhan library 'TwilightAngle' rule (Fajr/Isha limited to angle/60 of the night: 18/60 and 17/60); displayed Isha capped at 22:45.",
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 1,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+     },
+     "notes": "Evidence is the ICCI website's own JavaScript: it computes times for Dublin (53.3498, -6.2603) with the Adhan library's MuslimWorldLeague method (dhuhr +1 method adjustment), Shafi madhab default, TwilightAngle high-latitude rule, and shows Isha as 22:45 whenever the computed Isha is later. The script URL is content-hashed and may change on redeploy."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Islamic Foundation of Ireland (IFI, Dublin Mosque)",
+    "name_original": null,
+    "type": "community_org",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": "https://islamicfoundation.ie/timetable/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islamireland.ie/",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+    "quote": "Dublin Prayer Timetable Daily congregational and prayer times for Dublin & Ireland.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://islamireland.ie/",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+    "quote": "The Islamic Cultural Centre of Ireland (ICCI) is dedicated to serving the spiritual, educational, and cultural needs of the Muslim community in Ireland.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://islamicfoundation.ie/",
+    "source_type": "primary",
+    "publisher": "Islamic Foundation of Ireland",
+    "quote": "Timetable moved here",
+    "quote_language": "en",
+    "quote_gloss_en": "IFI homepage button linking to its prayer timetable app (islamicfoundation.ie/timetable/).",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+    "quote": "MuslimWorldLeague(){let e=new Y(`MuslimWorldLeague`,18,17);return e.methodAdjustments.dhuhr=1,e}",
+    "quote_language": "js",
+    "quote_gloss_en": "ICCI site script: the MuslimWorldLeague method is Fajr 18, Isha 17 (the checker reads the literal \"18,17\" as one decimal, so angles are listed as supported by the next claim), with a dhuhr method adjustment of +1 minute.",
+    "supports": {
+     "offsets_min": {
+      "dhuhr": 1
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/dublin",
+    "source_type": "secondary",
+    "publisher": "FivePrayer (app website)",
+    "quote": "The Islamic Cultural Centre of Ireland (ICCI) follows the Islamic Foundation UK method, which adopts the Muslim World League angles of 18 degrees for Fajr and 17 degrees for Isha below the horizon.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+    "quote": "let t=new te(53.3498,-6.2603),n=ge.MuslimWorldLeague();n.highLatitudeRule=R.TwilightAngle;",
+    "quote_language": "js",
+    "quote_gloss_en": "ICCI site script: Dublin coordinates, MuslimWorldLeague parameters, high-latitude rule set to TwilightAngle.",
+    "supports": {
+     "high_latitude_rule": "TwilightAngle (angle/60 of the night)"
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+    "quote": "case R.TwilightAngle:return{fajr:this.fajrAngle/60,isha:this.ishaAngle/60}",
+    "quote_language": "js",
+    "quote_gloss_en": "TwilightAngle rule: Fajr and Isha night portions are angle/60.",
+    "supports": {
+     "high_latitude_rule": "night portion = angle/60"
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+    "quote": "function Te(e){let t=Q(e),[n,r]=t.split(`:`).map(Number);return n>22||n===22&&r>=45?ve:t}",
+    "quote_language": "js",
+    "quote_gloss_en": "Displayed Isha: if the computed time is 22:45 or later, the fixed value ve (22:45) is shown instead.",
+    "supports": {
+     "high_latitude_rule": "Isha display capped at 22:45"
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "source_type": "primary",
+    "publisher": "Islamic Cultural Centre of Ireland (ICCI)",
+    "quote": "madhab=L.Shafi;highLatitudeRule=R.MiddleOfTheNight",
+    "quote_language": "js",
+    "quote_gloss_en": "Library defaults: Shafi madhab (standard Asr); default high-latitude rule middle of the night (overridden to TwilightAngle above).",
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://islamicfoundation.ie/",
+    "source_type": "primary",
+    "publisher": "Islamic Foundation of Ireland",
+    "quote": "Timetable moved here",
+    "quote_language": "en",
+    "quote_gloss_en": "IFI homepage link to its prayer timetable.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: No state authority; the two main Dublin institutions (ICCI Clonskeagh and IFI South Circular Road) each publish their own timetable. | a1: The ICCI website itself computes its Dublin timetable with MWL 18/17, TwilightAngle high-latitude rule and an Isha cap at 22:45, as its own script shows; no written methodology statement exists. | a2: IFI timetable is a client-side Flutter app; no methodology found.",
+   "doubts": [
+    "IFI timetable is a Flutter app with no server-rendered text; its method is unknown.",
+    "Which timetable most Irish mosques follow is not established.",
+    "Evidence is website code, not a religious ruling; the mosque's printed timetable may differ.",
+    "Script filename is hashed and may change.",
+    "All parameters unknown."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: IFI timetable is a Flutter app with no server-rendered text; its method is unknown.",
+    "authorities: Which timetable most Irish mosques follow is not established."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "country_tier": "T4",
+  "country_tier_reason": "no national authority",
+  "authorities": {
+   "a1": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "community",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 10
+  },
+  "claims": [
+   {
+    "source_url": "https://islamireland.ie/",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamireland.ie/",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicfoundation.ie/",
+    "domain": "islamicfoundation.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/dublin",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.C3qPVS_0.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicfoundation.ie/",
+    "domain": "islamicfoundation.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: IFI timetable is a Flutter app with no server-rendered text; its method is unknown.; authorities: Which timetable most Irish mosques follow is not established.)"
+  ]
+ }
+}

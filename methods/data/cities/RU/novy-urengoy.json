@@ -1,0 +1,157 @@
+{
+ "city_id": "RU/novy-urengoy",
+ "city": "Novy Urengoy",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "RU/novy-urengoy",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://www.dumrf.ru/islam/sermon/7461",
+    "source_type": "primary",
+    "publisher": "DUM RF (Council of Ulema, then DUMER), Ildar and Shamil Alyautdinov, 2013",
+    "quote": "Совет улемов Духовного управления мусульман Европейской части России вынес постановление, в соответствии с которым на территории РФ предусматривается возможность объединения второй и третьей молитв в зимнее время, а также четвертой и пятой в летнее время, если своевременное совершение каждой из перечисленных молитв доставляет крайние затруднения.",
+    "quote_language": "ru",
+    "quote_gloss_en": "The Council of Ulema of the Spiritual Administration of Muslims of the European Part of Russia (now DUM RF) ruled that on the territory of the Russian Federation the 2nd and 3rd prayers may be combined in winter, and the 4th and 5th (Maghrib and Isha) in summer, if praying each on time causes extreme difficulty. A permission to combine, not a rule for computing Isha/Fajr times.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia",
+    "quote": "Ростов-на-Дону 2026 Салехард 2026 Самара 2026 Ульяновск 2026 Хабаровск 2026 Чебоксары 2026 Челябинск 2026",
+    "quote_language": "ru",
+    "quote_gloss_en": "Part of TsDUM's full list of 2026 city timetables (20 cities); Salekhard is the only one in the Tyumen-Yamal-Siberia area. Novosibirsk, Omsk, Norilsk/Krasnoyarsk, Surgut, Nyagan, Noyabrsk and Novy Urengoy are not in the list.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia (Salekhard timetable 2026)",
+    "quote": "21 Вс. 2:11 4:45 12:37 18:00 20:26 22:46",
+    "quote_language": "ru",
+    "quote_gloss_en": "Salekhard (YaNAO capital, 66.5 N), 21 June 2026: Fajr 2:11, sunrise 4:45, Dhuhr 12:37, Asr 18:00, Maghrib 20:26, Isha 22:46. Printed during midnight sun, so not derived from the local sun; the nearest regional table for YaNAO cities, but its summer rule is not stated.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "No YaNAO muftiate or city timetable was found; TsDUM's nearest table is Salekhard (YaNAO capital), not this city. DUM RF (a1) remains the default; whether local mosques follow TsDUM's Salekhard schedule is unknown.",
+   "doubts": [
+    "DUM RF (a1) publishes no calculation parameters or high-latitude rule that I could find (its site shows a daily Moscow line only); AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method is unsourced.",
+    "66.1 N, just south of the Arctic Circle: midnight sun for a few days in June and twilight all night May-July. No authority rule found for summer nights when twilight does not end; the only Russian rule found is DUM RT's (a2, Tatarstan only): summer Isha = sunset + 1 h 30 min, sahur end = sunrise - 2 h.",
+    "TsDUM's Salekhard table keeps an almost constant summer schedule (e.g. Isha 22:46, Fajr 2:11 in late June) whose method is not stated; it may hint at the regional practice but is not a rule for this city."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://dumrf.ru/",
+   "source_type": "primary",
+   "publisher": "DUM RF (dumrf.ru home page)",
+   "quote": "Время намазов на сегодня",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a1",
+  "authority_name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": null
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [
+   "|lat| 66.1 >= 48.5 and the authority states no high-latitude rule"
+  ],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://www.dumrf.ru/islam/sermon/7461",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/Surgut/Surgut2015.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 66.1 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+  ]
+ }
+}

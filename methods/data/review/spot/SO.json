@@ -1,0 +1,50 @@
+{
+  "iso2": "SO",
+  "reviewed_by": "claude-subagent",
+  "batch": "s10",
+  "verdict": "minor_issues",
+  "checks": {
+    "authority": {
+      "result": "issue",
+      "note": "Federal Ministry (a1) is real, but the mesa.gov.so quote is its mission statement and does not mention prayer times. Somaliland ministry (a2) rests on a news item (Eid prayer times) and Wikipedia. Puntland's religious ministry is mentioned but not recorded."
+    },
+    "claims": {
+      "result": "issue",
+      "note": "The verified claims are about existence or a one-off Eid schedule; none supports any parameter. The federal city list is assigned to a1 without evidence of any timetable.",
+      "checked": 4
+    },
+    "tier": {
+      "result": "ok",
+      "note": "T4 follows: no Fajr/Isha parameters for either authority."
+    },
+    "cities": {
+      "result": "issue",
+      "note": "Borama is listed in the exceptions as 'Togdheer region' but Borama is in Awdal (the a2 region list itself has Awdal). Hargeisa/Burao/Borama are correctly flagged as disputed territory with regional a2.",
+      "checked": 10
+    }
+  },
+  "issues": [
+    {
+      "severity": "low",
+      "kind": "data_error",
+      "record": "SO/borama",
+      "description": "Exception reason names Togdheer; Borama is in Awdal region."
+    },
+    {
+      "severity": "medium",
+      "kind": "wrong_authority",
+      "record": "SO/a1",
+      "description": "Federal ministry is not shown to publish prayer times; the quote is a mission statement."
+    },
+    {
+      "severity": "low",
+      "kind": "possible_missed_authority",
+      "record": "SO",
+      "description": "Recollection, unverified: Puntland's own religious ministry may also apply."
+    }
+  ],
+  "owner_points": [
+    "Does the owner treat Somaliland (Hargeisa, Burao, Borama) as a separate authority region?",
+    "No method statement exists for either ministry; both need research before any value is chosen."
+  ]
+}

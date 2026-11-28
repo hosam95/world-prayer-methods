@@ -1,0 +1,280 @@
+{
+ "city_id": "SE/stockholm",
+ "city": "Stockholm",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "SE/stockholm",
+  "applies": "community_split",
+  "authority_id": "a2",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude",
+   "city_timetable"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "source_type": "primary",
+    "publisher": "Islamiska Förbundet i Sverige",
+    "quote": "StockholmAlingsås",
+    "quote_language": "sv",
+    "quote_gloss_en": "City list of the timetable, starting with Stockholm",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "source_type": "primary",
+    "publisher": "Islamiska Förbundet i Sverige",
+    "quote": "Slutord för konferens om enade bönetidstabeller i Sverige",
+    "quote_language": "sv",
+    "quote_gloss_en": "Final declaration of the conference on unified prayer-time tables in Sweden (linked from the timetable page)",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "source_type": "primary",
+    "publisher": "Presidency of Religious Affairs (Diyanet), High Council",
+    "quote": "It approved the Scientific Committee’s scheme for drawing up calendars (with prayer times) based on the Islamic definition of “one third of the night” and which provides that the minimum period of a day and of a night is five hours each.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "high_latitude_rule": "one-third-of-night scheme; minimum day and night five hours each"
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "source_type": "primary",
+    "publisher": "Presidency of Religious Affairs (Diyanet), High Council",
+    "quote": "The time of Fajr and the time of ‘Isha should be estimated in approximate terms when there is no sign on the horizon to indicate the time, and this estimation should be based on the most recent day when such a sign was visible.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "high_latitude_rule": "no twilight end: estimate from the most recent day the sign was visible"
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.islamiskaforbundet.se/bonetiders-kalla",
+    "source_type": "primary",
+    "publisher": "Islamiska Förbundet i Sverige",
+    "quote": "وأهـم مـا جـرى فيـه التعديـل تنزيـل درجـة العشـاء مـن 17 درجـة إلـى 16 درجـة، لأنـه يحقق مقصد التيسير ورفـع الحـرج علـى نحـو أفضـل، وهـو موافـق لقـول عـدد مـن الفلكيين والرصـاد المتقدمين والمتأخرين مـن أن غيبوبـة الشـفق الأحمـر يتحقـق لمـا نزلـت الشـمس تحـت الأفـق 16 درجـة، كمـا تـم إلغـاء فتـرة التثبيـت للأوقـات صيفـاً",
+    "quote_language": "ar",
+    "quote_gloss_en": "The main amendment lowers the Isha angle from 17 to 16 degrees; the summer fixing period for the times was cancelled.",
+    "supports": {
+     "isha_angle": 16
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.nu/bonetider/stockholm/2026/6/",
+    "source_type": "primary",
+    "publisher": "Islam.nu",
+    "quote": "21 01:54 03:31 12:50 17:30 22:08 23:40",
+    "quote_language": "sv",
+    "quote_gloss_en": "21 June 2026: Fajr 01:54, Shuruq 03:31, Duhur 12:50, Asr 17:30, Maghrib 22:08, Isha 23:40",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
+    "source_type": "primary",
+    "publisher": "Islam.nu",
+    "quote": "Deras fatwa kan summeras med att tiden för Fajr-bönen är [när solen befinner sig] 18 grader innan soluppgången och tiden för Isha-bönen är 17 grader efter solnedgången.",
+    "quote_language": "sv",
+    "quote_gloss_en": "Their fatwa: Fajr when the sun is 18 degrees before sunrise, Isha 17 degrees after sunset.",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
+    "source_type": "primary",
+    "publisher": "Islam.nu",
+    "quote": "Vi på Islam.nu har valt att följa de tider som är framtagna av Islamic Finder som är ett erkänt institut som tagit fram bönetider för nästan hela världen och som baserar sig på dessa beslut och gradtal från MWL.",
+    "quote_language": "sv",
+    "quote_gloss_en": "Islam.nu follows the times produced by Islamic Finder, based on MWL decisions and angles.",
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "Stockholm is the base city of Islamiska Förbundet / Stockholm Mosque (a2), whose table follows the Congress scheme; islam.nu (a1) publishes a different MWL-based Stockholm table. Nothing city-specific beyond this split.",
+   "doubts": [
+    "Two community timetables with no state or single national authority: islam.nu (a1, MWL 18/17 via IslamicFinder, summer rule unstated) and Islamiska Förbundet (a2, 18/16 with the 2021 Congress scheme). No city- or region-specific authority was found.",
+    "Islamiska Förbundet's city tables load only via a POST request (not citable as a plain URL). Read via POST on 2026-11-23 (my observation, not a quote): Stockholm 21 June 2027 Fajr 02:19, Shuruk 03:25, Dhohr 12:55, Asr 17:34, Magrib 22:15, Isha 23:13; my solar computation puts Fajr/Isha at about 5 deg depression and Shuruk/Magrib about 6-7 min outside the astronomical sunrise/sunset. islam.nu 21 June 2026: Fajr 01:54, Isha 23:40."
+   ],
+   "contested": true
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+   "source_type": "primary",
+   "publisher": "Presidency of Religious Affairs (Diyanet), High Council",
+   "quote": "The time of Fajr and the time of ‘Isha should also be estimated in approximate terms even when there is a sign on the horizon to indicate the time if adhering to the right time were to lead to exceptional hardship such as when the time of ‘Isha or Fajr commences after one third of the night has passed.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "high_latitude_rule": "estimate when Isha/Fajr would fall after one third of the night"
+   },
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:42Z",
+  "authority_id": "a2",
+  "authority_name": "Islamic Association in Sweden (Stockholm Mosque)",
+  "parameters": {
+   "fajr_angle": 18,
+   "isha_angle": 16,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": "Congress scheme: Fajr/Isha estimated from the most recent day their sign was visible, and also estimated when they would fall after one third of the night; summer fixing period cancelled in 2022",
+   "offsets_min": null,
+   "notes": "Isha changed from 17 to 16 degrees at the 2022 follow-up meeting (Istanbul); implementation from 2023. Fajr 18 and the one-third-of-night rule (minimum day and night 5 hours) come from the 2021 Congress final declaration (Diyanet), which Islamiska Förbundet's 'Bönetiders källa' page points to."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a2 from the country (T3)"
+  ],
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)"
+  ],
+  "notes": [
+   "AlAdhan default differs on ['isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "domain": "islamiskaforbundet.se",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "domain": "islamiskaforbundet.se",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.islamiskaforbundet.se/bonetiders-kalla",
+    "domain": "islamiskaforbundet.se",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.nu/bonetider/stockholm/2026/6/",
+    "domain": "islam.nu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
+    "domain": "byenah.com",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
+   {
+    "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
+    "domain": "byenah.com",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen edge case: city_timetable",
+   "a city claim was rejected (quote not in source)",
+   "Qwen: contested (Two community timetables with no state or single national authority: islam.nu (a1, MWL 18/17 via IslamicFinder, summer rule unstated) and Islamiska Förbundet (a2, 18/16 with the 2021 Congress scheme). No city- or region-specific authority was found.; Islamiska Förbundet's city tables load only via a POST request (not citable as a plain URL). Read via POST on 2026-11-23 (my observation, not a quote)",
+   "Qwen: contested (authorities: Diyanet Sweden, Ahmadiyya and Shia centres not researched (budget).; authorities: Islamiska Förbundet's 'Bönetiders källa' page reproduces the Congress follow-up statement without an explicit Swedish sentence saying it adopts it.)"
+  ]
+ }
+}

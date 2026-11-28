@@ -1,0 +1,170 @@
+{
+ "city_id": "CA/calgary",
+ "city": "Calgary",
+ "stage": "city",
+ "via": "single",
+ "run": {
+  "dir": "data\\runs\\claude-city",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-26T19:49:42Z"
+ },
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "CA/calgary",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+   "high_latitude"
+  ],
+  "claims": [
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.moonsighting.com/how-we.html",
+    "source_type": "primary",
+    "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+    "quote": "Above 48.5degrees (e.g., Vancouver, Canada), the sun does not go 18degrees below horizon on the longest day of the year. Above 51.5degrees (e.g., Cambridge, UK), the sun does not go 15degrees below horizon on the longest day of the year.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   },
+   {
+    "authority_id": "a2",
+    "about": "parameters",
+    "source_url": "https://www.moonsighting.com/how-we.html",
+    "source_type": "primary",
+    "publisher": "Moonsighting Committee Worldwide (moonsighting.com)",
+    "quote": "From equator to 55degrees, the 18degrees depression angle calculations are compared with the values given by the functions of latitude and seasons and most favorable values are used, which means; For Fajr, the later of the two and for Isha the earlier of the two.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-23"
+   }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "medium",
+   "reasoning": "No Calgary or Alberta authority with its own method was found; Calgary (51.05 N, below 55) falls in moonsighting.com's (a2) function-of-latitude range, and FCNA's (a1) 13 deg is reached all year there (own calculation: sun minimum about -15.5 deg on 21 June), so neither recorded method needs a high-latitude fallback in Calgary.",
+   "doubts": [
+    "18 deg (and 15 deg for most of the summer near 51 N) is never reached around midsummer, so any local mosque using MWL/18 or ISNA-15 would need an unstated fallback; no Calgary mosque timetable with a stated method was found (Akram Jomaa Islamic Center embeds a JavaScript app, the-masjid-app.vercel.app/129172/prayers).",
+    "The FCNA 2017 13 deg decision was not re-quoted here (no primary page found in this check); it rests on the country record.",
+    "Aggregator sites list ISNA 15/15 as Calgary's default; that is not evidence of local practice."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+   "source_type": "primary",
+   "publisher": "Fiqh Council of North America",
+   "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 13,
+    "isha_angle": 13
+   },
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+   "source_type": "primary",
+   "publisher": "Fiqh Council of North America",
+   "quote": "This is not a requirement, only a recommendation.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:28Z",
+  "authority_id": "a1",
+  "authority_name": "Fiqh Council of North America (ISNA-affiliated; its suggested angles are the 'ISNA' app method)",
+  "parameters": {
+   "fajr_angle": 13,
+   "isha_angle": 13,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "FCNA General Body Meeting Oct 27-29, 2017: 13° for both Fajr and Isha in Canada, throughout the year. FCNA also recommends (not requires) delaying Fajr/Isha and hastening the start of fasting by a few minutes where observation allows; no fixed minutes given. Earlier positions: 18/18 (2010, per ICOP) and 17.5/15 or moonsighting.com functions (2011, per ICOP)."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [
+   "|lat| 51.1 >= 48.5 and the authority states no high-latitude rule"
+  ],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle', 'isha_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://www.moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ]
+   },
+   {
+    "source_url": "https://www.moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ]
+   },
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "|lat| 51.1 >= 48.5 and the authority states no high-latitude rule",
+   "Qwen: contested (authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.; authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).; authorities: No Canadian national body with its own timetable method was found; FCNA')"
+  ]
+ }
+}

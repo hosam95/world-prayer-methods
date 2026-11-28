@@ -1,0 +1,430 @@
+{
+ "group_id": "IN.g01",
+ "stage": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "city_ids": [
+  "IN/srinagar",
+  "IN/jammu",
+  "IN/amritsar",
+  "IN/jalandhar",
+  "IN/ludhiana",
+  "IN/chandigarh",
+  "IN/ambala",
+  "IN/patiala"
+ ],
+ "qwen": {
+  "cities": [
+   {
+    "city_id": "IN/srinagar",
+    "applies": "city_specific",
+    "authority_id": null,
+    "new_authority": {
+     "id": "c1",
+     "name": "Anjuman Auqaf Jama Masjid Srinagar",
+     "name_original": null,
+     "type": "official_timetable_publisher",
+     "scope": "city_list",
+     "regions": [],
+     "cities": [
+      "IN/srinagar"
+     ],
+     "community": null,
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Publishes a yearly calendar with daily prayer times (Meeqat-us-Salaat); parameters not found."
+     },
+     "official_timetable_url": null
+    },
+    "differs_from_country": true,
+    "edge_cases": [
+     "city_timetable",
+     "disputed_territory"
+    ],
+    "claims": [
+     {
+      "authority_id": "c1",
+      "about": "timetable",
+      "source_url": "https://kashmirlife.net/anjumam-auqaf-jamia-masjid-releases-annual-calendar-285231/",
+      "source_type": "secondary",
+      "publisher": "Kashmir Life (news)",
+      "quote": "The Anjuman in a statement said the calendar for the year 2022-23, includes Meeqat-us-Salaat, Wa Saum timings.",
+      "quote_language": "en",
+      "quote_gloss_en": "Anjuman Auqaf Jama Masjid Srinagar's yearly calendar includes daily prayer and fasting timings.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "Anjuman Auqaf Jama Masjid Srinagar publishes a yearly calendar with daily prayer times for the city.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found.",
+      "The calendar's method (angles, Asr school) is unknown; only a 2022-23 news report was found.",
+      "Jammu and Kashmir is a disputed territory (India/Pakistan); Kashmir also has a large Ahl-e-Hadith community."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/jammu",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [
+     "disputed_territory"
+    ],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found.",
+      "Jammu and Kashmir is a disputed territory; no Jammu-specific authority found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/amritsar",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/jalandhar",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/ludhiana",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/chandigarh",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/ambala",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found."
+     ],
+     "contested": false
+    }
+   },
+   {
+    "city_id": "IN/patiala",
+    "applies": "community_split",
+    "authority_id": null,
+    "new_authority": null,
+    "differs_from_country": false,
+    "edge_cases": [],
+    "claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "No city or regional authority with its own timetable found; the country-wide Hanafi community bodies (a1 Deobandi, a2 Barelvi) apply.",
+     "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source; no state waqf board timetable was found."
+     ],
+     "contested": false
+    }
+   }
+  ],
+  "findings": []
+ },
+ "missing": [],
+ "unexpected": []
+}

@@ -1,0 +1,1201 @@
+#!/usr/bin/env python3
+"""
+Layer-1 validation of each country's (and then each city's) prayer-time calculation method.
+
+Qwen gathers sourced evidence in three small jobs (who the authorities are, then each authority's parameters,
+then each city); these scripts check it and judge it. Nothing here decides a religious question: the output
+sorts cities into "evidence is solid" and "the owner must look".
+
+Stages (run in this order; each one is resumable):
+    worklist --stage authority   data/work/authorities.jsonl, one record per country (wave 1 first)
+    <batch run>                  node batch-run.mjs ... --out data/runs/authority     (see README)
+    split --stage authority      -> data/countries/<ISO2>.json  parts.authority (schema-checked)
+    worklist --stage params      data/work/params.jsonl, one record per authority found
+    <batch run>                  ... --out data/runs/params
+    split --stage params         -> parts.params.<id>; the merged `qwen` view appears when every authority has one
+    worklist --stage city        data/work/cities.jsonl, one record per city of every complete country
+    <batch run>                  ... --out data/runs/city
+    split --stage city           -> data/cities/<ISO2>/<slug>.json
+    fetch --go                 downloads every cited source page once (~1 request/s) into data/sources/
+    validate                   quote checks, tiers, script_judgment and overall_judgment written into the files
+    report                     data/city_certainty.csv and data/summary.json
+    status                     progress of every stage
+
+Qwen paused (2026-11-22): Claude subagents answer the jobs instead (prompts/agent_brief*.md), one round at a time:
+    run --wave 2 --no-qwen     import subagent answers, fetch, rebuild worklists, judge, report, show what is pending
+    batches --stage S --wave 2 data/work/batches/<S>.txt: the pending records split into one line per subagent
+
+Usage examples:
+    python methods.py worklist --stage authority
+    python methods.py split --stage authority
+    python methods.py fetch --go --max-calls 50
+    python methods.py validate && python methods.py report
+"""
+import argparse, csv, glob, gzip, hashlib, html, json, os, re, sys, time
+from datetime import datetime, timezone
+from html.parser import HTMLParser
+
+import checks as K
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.normpath(os.path.join(HERE, ".."))
+sys.path.insert(0, os.path.join(ROOT, "sampling"))
+from sampler import city_id  # noqa: E402  (same ids as the sampled shards: "<ISO2>/<slug>")
+
+CITY_FILE = os.path.join(ROOT, "major_cities.json")
+ALADHAN_METHODS = os.path.join(ROOT, "sampling", "data", "city_methods.json")
+SECONDARY = os.path.join(HERE, "secondary", "global_tables.json")
+DATA = os.path.join(HERE, "data")
+WORK = os.path.join(DATA, "work")
+RUNS = os.path.join(DATA, "runs")
+COUNTRIES = os.path.join(DATA, "countries")
+CITIES = os.path.join(DATA, "cities")
+SOURCES = os.path.join(DATA, "sources")
+TIMETABLES = os.path.join(DATA, "timetables")
+CITYGROUPS = os.path.join(DATA, "citygroups")
+FETCH_LOG = os.path.join(SOURCES, "fetch_log.jsonl")
+
+# Wave 1: Muslim-majority countries (rule D of the city list) plus the home countries of methods AlAdhan has
+# and the module lacks (issue #6) that are not already in that set.
+WAVE1_EXTRA = {"PT", "SG"}
+USER_AGENT = "GamePause-SalahEvents-MethodValidation/1.0 (prayer-time method research; contact via github.com/hosam95/Game-Pause)"
+# Sites that refuse USER_AGENT but serve curl's default agent (owner decision, issue #9). Fetched with curl and
+# no -A, so they get curl's own agent; TLS verification is unchanged.
+DEFAULT_UA_DOMAINS = {"wifaqululama.co.uk", "centralmosque.co.uk", "musthafadarimikaripur.com"}
+MIN_INTERVAL = 1.0           # seconds between any two fetches
+MAX_BYTES = 15 * 1024 * 1024
+
+
+def now_utc():
+    return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def atomic_write(path, data, binary=False):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    tmp = path + ".tmp"
+    with open(tmp, "wb" if binary else "w", **({} if binary else {"encoding": "utf-8", "newline": "\n"})) as f:
+        f.write(data)
+    os.replace(tmp, path)
+
+
+def write_json(path, obj):
+    atomic_write(path, json.dumps(obj, ensure_ascii=False, indent=1) + "\n")
+
+
+def read_json(path, default=None):
+    if not os.path.exists(path):
+        return default
+    with open(path, encoding="utf-8") as f:
+        return json.load(f)
+
+
+def read_jsonl(path):
+    if not os.path.exists(path):
+        return []
+    with open(path, encoding="utf-8") as f:
+        return [json.loads(l) for l in f if l.strip()]
+
+
+# ---------------------------------------------------------------- inputs
+
+def load_cities():
+    """All cities keyed by city id, in list order (duplicate ids keep the first, as the sampler does)."""
+    out = {}
+    for c in read_json(CITY_FILE):
+        out.setdefault(city_id(c), c)
+    return out
+
+
+def load_aladhan():
+    m = read_json(ALADHAN_METHODS)
+    if m is None:
+        raise SystemExit(f"{ALADHAN_METHODS} missing: run `python CityData/sampling/sampler.py resolve --go` first")
+    return m
+
+
+def aladhan_label(m):
+    if not m:
+        return "unknown"
+    p = m.get("params") or {}
+    return f"{m['method_name']} (Fajr {p.get('Fajr')}, Isha {p.get('Isha')})"
+
+
+def by_country(cities):
+    out = {}
+    for cid, c in cities.items():
+        out.setdefault(c["iso2"], []).append((cid, c))
+    return out
+
+
+def country_file(iso2):
+    return os.path.join(COUNTRIES, f"{iso2}.json")
+
+
+def city_file(cid):
+    iso2, slug = cid.split("/", 1)
+    return os.path.join(CITIES, iso2, f"{slug}.json")
+
+
+def secondary_hints(country_name):
+    """Region claims of the global method tables that name this country (secondary, unverified)."""
+    reg = read_json(SECONDARY, {"tables": []})
+    hints = []
+    for t in reg["tables"]:
+        for m in t["methods"]:
+            if any(country_name.lower() == r.lower() for r in m.get("regions", [])):
+                hints.append(f"{t['name']} ({t['url']}) lists \"{m['name']}\" for {country_name}: {m['params']}")
+    return hints
+
+
+# ---------------------------------------------------------------- worklist
+
+STAGES = ("authority", "params", "timetable", "citygroup", "city")
+WORK_FILES = {"authority": "authorities.jsonl", "params": "params.jsonl", "timetable": "timetables.jsonl",
+              "citygroup": "citygroups.jsonl", "city": "cities.jsonl"}
+GROUP_SIZE = 8            # cities per grouped check (same country, sorted by time zone and latitude)
+EXCERPT_CHARS = 7000      # page text shown to Qwen for timetable extraction
+
+
+def authority_line(x):
+    where = x.get("regions") or x.get("cities") or []
+    comm = f", community {x['community']}" if x.get("community") else ""
+    return f"{x['id']}: {x['name']} [{x['type']}, scope {x['scope']}{': ' + ', '.join(where) if where else ''}{comm}]"
+
+
+def timetable_url(doc, authority):
+    """The authority's official timetable page: its own field, else the first timetable claim for it."""
+    if authority.get("official_timetable_url"):
+        return authority["official_timetable_url"]
+    for c in doc["qwen"].get("claims") or []:
+        if c.get("authority_id") == authority["id"] and c.get("about") == "timetable":
+            return c["source_url"]
+    return None
+
+
+def timetable_excerpt(text, min_times=24):
+    """The EXCERPT_CHARS window of the page text with the most HH:MM times, or None if it has too few."""
+    digits = text.translate(K._DIGITS)          # one-for-one, so positions stay valid in `text`
+    hits = [m.start() for m in re.finditer(r"(?<!\d)(?:[01]?\d|2[0-3])[:.][0-5]\d(?!\d)", digits)]
+    if len(hits) < min_times:
+        return None
+    best, j = (0, 0), 0
+    for i, h in enumerate(hits):
+        while hits[j] < h - EXCERPT_CHARS:
+            j += 1
+        if i - j + 1 > best[0]:
+            best = (i - j + 1, j)
+    start = max(0, hits[best[1]] - 300)
+    return re.sub(r"[ \t]*\n\s*", "\n", text[start:start + EXCERPT_CHARS])
+
+
+def lat_note(c):
+    return ("polar latitude" if abs(c["lat"]) >= K.POLAR else
+            "high latitude: Fajr/Isha angles may not be reached in summer"
+            if abs(c["lat"]) >= K.HIGH_LATITUDE else "none")
+
+
+def country_summary(q):
+    return "\n".join(f"- {authority_line(x)} parameters {json.dumps(x.get('parameters'), ensure_ascii=False)}"
+                     for x in q["authorities"]) or "- none found"
+
+
+def deep_reasons(cd, city, exception_note, country_confidence="high"):
+    """Why a city needs its own single-city check after the grouped one ([] = it does not)."""
+    why = []
+    if cd is None:
+        return ["no valid answer in its grouped check"]
+    if cd.get("schema_errors"):
+        return ["grouped answer had schema errors"]
+    q = cd["qwen"]
+    if q.get("differs_from_country"):
+        why.append("grouped check: differs from the country")
+    if q.get("edge_cases"):
+        why.append(f"grouped check: edge cases {q['edge_cases']}")
+    if q.get("applies") in ("unknown", "community_split", "city_specific"):
+        why.append(f"grouped check: applies = {q['applies']}")
+    if q["qwen_judgment"].get("contested"):
+        why.append("grouped check: contested")
+    # Low confidence alone only counts when the country itself is well evidenced: where the whole country lacks
+    # evidence, the city inherits that gap and the country goes to the owner as a whole; a per-city search
+    # cannot fill it. Real city edge cases (above and below) always trigger a deep check.
+    if q["qwen_judgment"].get("confidence") == "low" and country_confidence in ("high", "medium"):
+        why.append("grouped check: low confidence in a well-evidenced country")
+    if abs(city["lat"]) >= K.HIGH_LATITUDE:
+        why.append("high latitude")
+    if exception_note:
+        why.append("named as an exception by the country research")
+    return why
+
+
+def cmd_worklist(a):
+    cities, aladhan = load_cities(), load_aladhan()
+    groups = by_country(cities)
+    if a.stage == "authority":
+        wave1 = {c["iso2"] for c in cities.values() if "D:" in c["rules"]} | WAVE1_EXTRA
+        recs = []
+        for iso2, members in groups.items():
+            name = members[0][1]["country"]
+            defaults = {}
+            for cid, _ in members:
+                defaults.setdefault(aladhan_label(aladhan.get(cid)), []).append(cid)
+            lines = [f"{cid} | {c['city']} | lat {c['lat']:.2f} | {c['tz']}" for cid, c in members]
+            recs.append({
+                "id": iso2, "iso2": iso2, "country": name, "wave": 1 if iso2 in wave1 else 2,
+                "n_cities": len(members),
+                "max_abs_lat": round(max(abs(c["lat"]) for _, c in members), 1),
+                "city_lines": "\n".join(lines),
+                "aladhan_defaults": "\n".join(f"- {k}: {len(v)} cities" for k, v in
+                                              sorted(defaults.items(), key=lambda kv: -len(kv[1]))),
+                "secondary_hints": "\n".join(f"- {h}" for h in secondary_hints(name)) or "- none",
+            })
+        recs.sort(key=lambda r: (r["wave"], -r["n_cities"], r["iso2"]))
+        note = f"waves {({w: sum(1 for r in recs if r['wave'] == w) for w in (1, 2)})}"
+    elif a.stage == "params":
+        recs, skipped = [], 0
+        order = {r["iso2"]: i for i, r in enumerate(read_jsonl(os.path.join(WORK, WORK_FILES["authority"])))}
+        for iso2, members in groups.items():
+            part = ((read_json(country_file(iso2)) or {}).get("parts") or {}).get("authority")
+            if not part or part["schema_errors"]:
+                skipped += 1
+                continue
+            auths = part["qwen"]["authorities"]
+            name = members[0][1]["country"]
+            for x in auths:
+                recs.append({
+                    "id": f"{iso2}.{x['id']}", "iso2": iso2, "country": name, "authority_id": x["id"],
+                    "authority": authority_line(x), "authority_name_original": x.get("name_original") or "none",
+                    "other_authorities": "\n".join(f"- {authority_line(y)}" for y in auths if y is not x) or "- none",
+                    "official_timetable_url": x.get("official_timetable_url") or "none known",
+                    "max_abs_lat": round(max(abs(c["lat"]) for _, c in members), 1),
+                    "secondary_hints": "\n".join(f"- {h}" for h in secondary_hints(name)) or "- none",
+                    "_order": order.get(iso2, 999),
+                })
+        recs.sort(key=lambda r: (r.pop("_order"), r["id"]))
+        note = f"(countries without a valid authority answer: {skipped})"
+    elif a.stage == "timetable":
+        recs, notes = [], {"no url": 0, "not fetched": 0, "no times in text": 0}
+        order = {r["iso2"]: i for i, r in enumerate(read_jsonl(os.path.join(WORK, WORK_FILES["authority"])))}
+        for iso2, members in groups.items():
+            doc = read_json(country_file(iso2))
+            if not doc or not doc.get("qwen") or doc.get("schema_errors"):
+                continue
+            for x in doc["qwen"]["authorities"]:
+                url = timetable_url(doc, x)
+                if not url:
+                    notes["no url"] += 1
+                    continue
+                page = load_page(url)
+                if not page or not page["ok"]:
+                    notes["not fetched"] += 1
+                    continue
+                excerpt = timetable_excerpt(page["text"])
+                if excerpt is None:
+                    notes["no times in text"] += 1
+                    continue
+                recs.append({"id": f"{iso2}.{x['id']}", "iso2": iso2, "country": members[0][1]["country"],
+                             "authority_id": x["id"], "authority": x["name"], "source_url": url,
+                             "city_list": "\n".join(f"{cid} | {c['city']}" for cid, c in members),
+                             "excerpt": excerpt, "_order": order.get(iso2, 999)})
+        recs.sort(key=lambda r: (r.pop("_order"), r["id"]))
+        note = f"(skipped: {notes})"
+    elif a.stage == "citygroup":
+        recs, skipped = [], 0
+        for iso2, members in groups.items():
+            doc = read_json(country_file(iso2))
+            if not doc or not doc.get("qwen") or doc.get("schema_errors"):
+                skipped += 1
+                continue
+            q = doc["qwen"]
+            summary = country_summary(q)
+            exc = {x["city_id"]: x.get("reason", "") for x in q.get("city_exceptions") or []}
+            todo = sorted([(cid, c) for cid, c in members if not os.path.exists(city_file(cid))],
+                          key=lambda m: (m[1]["tz"], -m[1]["lat"], m[0]))
+            # number new groups after every group id already used for this country (stored groups and subagent
+            # files), so a rebuilt worklist never reuses an id and overwrites an earlier group's answer
+            used = [int(m.group(1)) for p in glob.glob(os.path.join(CITYGROUPS, f"{iso2}.g*.json"))
+                    + glob.glob(os.path.join(RUNS, "claude", "citygroup", f"{iso2}.g*.json"))
+                    if (m := re.search(r"\.g(\d+)\.json$", p))]
+            first = max(used, default=0) + 1
+            for g in range(0, len(todo), GROUP_SIZE):
+                chunk = todo[g:g + GROUP_SIZE]
+                recs.append({
+                    "id": f"{iso2}.g{first + g // GROUP_SIZE:02d}", "iso2": iso2, "country": members[0][1]["country"],
+                    "country_authorities": summary, "city_ids": [cid for cid, _ in chunk],
+                    "city_lines": "\n".join(
+                        f"{cid} | {c['city']} | {c['lat']:.2f}, {c['lon']:.2f} | {c['tz']} | {lat_note(c)} | "
+                        f"{aladhan_label(aladhan.get(cid))} | {exc.get(cid) or 'none'}" for cid, c in chunk),
+                })
+        recs.sort(key=lambda r: r["id"])
+        note = f"(countries not complete yet: {skipped})"
+    else:
+        # deep single-city checks: cities whose grouped answer needs a closer look, and grouped cities that got
+        # no valid answer
+        recs, skipped = [], 0
+        group_done = {cid for gp in glob.glob(os.path.join(CITYGROUPS, "*.json")) for cid in read_json(gp)["city_ids"]}
+        for iso2, members in groups.items():
+            doc = read_json(country_file(iso2))
+            if not doc or not doc.get("qwen") or doc.get("schema_errors"):
+                skipped += 1
+                continue
+            q = doc["qwen"]
+            summary = country_summary(q)
+            exc = {x["city_id"]: x.get("reason", "") for x in q.get("city_exceptions") or []}
+            for cid, c in members:
+                cd = read_json(city_file(cid))
+                if cd and cd.get("via") == "single":
+                    continue
+                if cd is None and cid not in group_done:
+                    continue                      # waits for its grouped check
+                why = deep_reasons(cd, c, exc.get(cid), q["qwen_judgment"]["confidence"])
+                if not why:
+                    continue
+                recs.append({
+                    "id": cid, "city_id": cid, "city": c["city"], "country": c["country"], "iso2": iso2,
+                    "lat": c["lat"], "lon": c["lon"], "tz": c["tz"],
+                    "aladhan_default": aladhan_label(aladhan.get(cid)),
+                    "country_authorities": summary,
+                    "country_exception_note": "; ".join([exc.get(cid) or "none"] + why),
+                    "lat_note": lat_note(c),
+                })
+        recs.sort(key=lambda r: (r["iso2"], r["city_id"]))
+        note = f"(countries not complete yet: {skipped})"
+    path = os.path.join(WORK, WORK_FILES[a.stage])
+    atomic_write(path, "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in recs))
+    print(f"{path}: {len(recs)} records {note}")
+
+
+# ---------------------------------------------------------------- split
+
+def merge_into(doc, city_ids):
+    """Rebuild the merged `qwen` view of a country file from its parts; judgments reset when it changes."""
+    part = doc["parts"].get("authority")
+    merged, errors = None, []
+    if part and not part["schema_errors"]:
+        ok = {k: p["qwen"] for k, p in doc["parts"]["params"].items() if not p["schema_errors"]}
+        merged = K.merge_country(part["qwen"], ok)
+        if merged is not None:
+            ids = {x["id"] for x in merged["authorities"]}
+            seen = {K.claim_key(c) for c in merged["claims"]}
+            for p in [part] + [doc["parts"]["params"][k] for k in ok]:
+                for c in p.get("earlier_claims") or []:
+                    if c.get("authority_id") in ids and K.claim_key(c) not in seen:
+                        seen.add(K.claim_key(c))
+                        merged["claims"].append(dict(c, from_earlier_run=True))
+            errors = K.validate_country_answer(merged, doc["iso2"], city_ids)
+    if merged != doc.get("qwen"):
+        doc.update({"qwen": merged, "script_judgment": None, "overall_judgment": None})
+    doc["schema_errors"] = errors
+    doc["complete"] = merged is not None
+    if not part or part["schema_errors"]:
+        doc["waiting_for"] = ["authority"]
+    else:
+        doc["waiting_for"] = [f"params:{x['id']}" for x in part["qwen"]["authorities"]
+                              if not doc["parts"]["params"].get(x["id"])
+                              or doc["parts"]["params"][x["id"]]["schema_errors"]]
+
+
+def cmd_split(a):
+    run_dir = a.run or os.path.join(RUNS, a.stage)
+    results = {}
+    for r in read_jsonl(os.path.join(run_dir, "results.jsonl")):
+        results[r["id"]] = r          # last result per id wins (re-runs append)
+    cities = load_cities()
+    groups = by_country(cities)
+    work_records = {w["id"]: w for w in read_jsonl(os.path.join(WORK, WORK_FILES[a.stage]))}
+    written, invalid_ids, failed = 0, [], 0
+    for rid, r in sorted(results.items()):
+        if not r.get("ok"):
+            failed += 1
+            continue
+        K.normalize_answer(r["data"])
+        meta = {"run": {"dir": os.path.relpath(run_dir, HERE), "attempts": r.get("attempts"),
+                        "secs": r.get("secs"), "split_at_utc": now_utc()}}
+        if a.stage == "citygroup":
+            w = work_records.get(rid)
+            if w is None:
+                # the worklist was rebuilt since this group ran (its cities now have files); keep what was split
+                if not os.path.exists(os.path.join(CITYGROUPS, f"{rid}.json")):
+                    print(f"  {rid}: not in the current worklist and never split; skipped")
+                continue
+            gdoc = {"group_id": rid, "stage": "citygroup", **meta, "city_ids": w.get("city_ids", []),
+                    "qwen": r["data"]}
+            cdoc = read_json(country_file(rid.split(".")[0])) or {}
+            auth_ids = [x["id"] for x in (cdoc.get("qwen") or {}).get("authorities", [])]
+            answers = {x.get("city_id"): x for x in (r["data"].get("cities") or []) if isinstance(x, dict)}
+            gdoc["missing"] = [cid for cid in gdoc["city_ids"] if cid not in answers]
+            gdoc["unexpected"] = [cid for cid in answers if cid not in gdoc["city_ids"]]
+            write_json(os.path.join(CITYGROUPS, f"{rid}.json"), gdoc)
+            for cid in gdoc["city_ids"]:
+                if cid not in answers:
+                    continue
+                old = read_json(city_file(cid))
+                if old and (old.get("via") == "single" or old.get("qwen") == answers[cid]):
+                    continue
+                errors = K.validate_city_answer(answers[cid], cid, auth_ids, gdoc["city_ids"] + [c for c, _ in groups.get(cid[:2], [])])
+                write_json(city_file(cid), {
+                    "city_id": cid, "city": cities[cid]["city"] if cid in cities else None, "stage": "city",
+                    "via": "citygroup", **meta, "group": rid, "schema_errors": errors, "qwen": answers[cid],
+                    "earlier_claims": K.carry_claims(old, answers[cid]),
+                    "script_judgment": None, "overall_judgment": None})
+                written += 1
+                if errors:
+                    invalid_ids.append(cid)
+            continue
+        if a.stage == "city":
+            cdoc = read_json(country_file(rid.split("/")[0])) or {}
+            auth_ids = [x["id"] for x in (cdoc.get("qwen") or {}).get("authorities", [])]
+            errors = K.validate_city_answer(r["data"], rid, auth_ids, [c for c, _ in groups.get(rid[:2], [])])
+            path, old = city_file(rid), read_json(city_file(rid))
+            if old and old.get("qwen") == r["data"]:
+                continue
+            doc = {"city_id": rid, "city": cities[rid]["city"] if rid in cities else None, "stage": "city",
+                   "via": "single", **meta, "schema_errors": errors, "qwen": r["data"],
+                   "earlier_claims": K.carry_claims(old, r["data"]),
+                   "script_judgment": None, "overall_judgment": None}
+        else:
+            iso2 = rid.split(".")[0]
+            city_ids = [cid for cid, _ in groups.get(iso2, [])]
+            path = country_file(iso2)
+            doc = read_json(path) or {"iso2": iso2, "country": groups[iso2][0][1]["country"] if iso2 in groups else None,
+                                      "parts": {"authority": None, "params": {}}}
+            if a.stage == "timetable":
+                aid = rid.split(".", 1)[1]
+                errors = K.validate_timetable_answer(r["data"], city_ids)
+                tt = doc["parts"].setdefault("timetable", {})
+                if tt.get(aid) and tt[aid]["qwen"] == r["data"]:
+                    continue
+                tt[aid] = {**meta, "schema_errors": errors, "qwen": r["data"]}
+                write_json(path, doc)
+                written += 1
+                if errors:
+                    invalid_ids.append(rid)
+                continue
+            if a.stage == "authority":
+                errors = K.validate_country_answer(r["data"], iso2, city_ids, require_params=False)
+                if doc["parts"]["authority"] and doc["parts"]["authority"]["qwen"] == r["data"]:
+                    continue
+                doc["parts"]["authority"] = {**meta, "schema_errors": errors, "qwen": r["data"],
+                                             "earlier_claims": K.carry_claims(doc["parts"]["authority"], r["data"])}
+            else:
+                aid = rid.split(".", 1)[1]
+                errors = K.validate_params_answer(r["data"], aid)
+                old = doc["parts"]["params"].get(aid)
+                if old and old["qwen"] == r["data"]:
+                    continue
+                doc["parts"]["params"][aid] = {**meta, "schema_errors": errors, "qwen": r["data"],
+                                               "earlier_claims": K.carry_claims(old, r["data"])}
+            merge_into(doc, city_ids)
+            errors = errors or doc["schema_errors"]
+        write_json(path, doc)
+        written += 1
+        if errors:
+            invalid_ids.append(rid)
+    print(f"{a.stage}: {len(results)} results, {written} files written, {len(invalid_ids)} with schema errors, "
+          f"{failed} failed runs")
+    if invalid_ids:
+        print("re-run the invalid ones with:  --only " + ",".join(invalid_ids))
+
+
+# ---------------------------------------------------------------- fetch
+
+class _Text(HTMLParser):
+    SKIP = {"script", "style", "noscript", "svg", "template"}
+    BLOCK = {"p", "div", "br", "li", "tr", "td", "th", "h1", "h2", "h3", "h4", "h5", "h6", "section", "article",
+             "table", "ul", "ol", "header", "footer", "dd", "dt"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.out, self.skip = [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "meta":                  # search snippets (and Qwen's quotes) often come from these
+            d = dict(attrs)
+            if (d.get("name") or d.get("property") or "").lower() in ("description", "og:description", "og:title"):
+                self.out.append("\n" + (d.get("content") or "") + "\n")
+        if tag in self.SKIP:
+            self.skip += 1
+        elif tag in self.BLOCK:
+            self.out.append("\n")
+
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self.skip:
+            self.skip -= 1
+        elif tag in self.BLOCK:
+            self.out.append("\n")
+
+    def handle_data(self, data):
+        if not self.skip:
+            self.out.append(data)
+
+
+def html_to_text(s):
+    p = _Text()
+    p.feed(s)
+    return html.unescape(re.sub(r"[ \t]+", " ", "".join(p.out)))
+
+
+def pdf_to_text(body):
+    try:
+        import pypdf
+    except ImportError:
+        return None, "PDF text extraction unavailable (pypdf not installed)"
+    import io
+    try:
+        r = pypdf.PdfReader(io.BytesIO(body))
+        return "\n".join((pg.extract_text() or "") for pg in r.pages[:200]), None
+    except Exception as e:  # malformed PDFs are common; the claim becomes "unreadable"
+        return None, f"PDF parse error: {e}"
+
+
+def source_key(url):
+    return hashlib.sha1(url.strip().encode("utf-8")).hexdigest()[:16]
+
+
+def source_meta_path(url):
+    return os.path.join(SOURCES, "meta", source_key(url) + ".json")
+
+
+def load_page(url):
+    """Cached page for checks.verify_claim: None if never fetched."""
+    meta = read_json(source_meta_path(url))
+    if meta is None:
+        return None
+    text = ""
+    if meta.get("text_file") and os.path.exists(os.path.join(DATA, meta["text_file"])):
+        with open(os.path.join(DATA, meta["text_file"]), encoding="utf-8") as f:
+            text = f.read()
+    raw = None
+    if meta.get("ok") and str(meta.get("raw_file", "")).endswith(".html.gz"):
+        try:   # the authority's own page source: settings in inline scripts, attributes (checked as a fallback)
+            body = gzip.decompress(open(os.path.join(DATA, meta["raw_file"]), "rb").read())
+            raw = html.unescape(body.decode("utf-8", errors="replace"))
+        except OSError:
+            raw = None
+    return {"ok": meta.get("ok", False), "text": text, "error": meta.get("error"), "raw": raw}
+
+
+def doc_answers(doc):
+    """(record id, Qwen answer, earlier claims) for every schema-valid answer stored in a country or city file
+    (a grouped city check contributes only its findings; its per-city answers live in the city files)."""
+    if doc.get("stage") == "citygroup":
+        return [(doc["group_id"], {"claims": [], "findings": doc["qwen"].get("findings")}, [])]
+    if doc.get("stage") == "city":
+        return [] if doc.get("schema_errors") else [(doc["city_id"], doc["qwen"], doc.get("earlier_claims") or [])]
+    parts = doc.get("parts") or {}
+    out = []
+    a = parts.get("authority")
+    if a and not a["schema_errors"]:
+        out.append((doc["iso2"], a["qwen"], a.get("earlier_claims") or []))
+    for k, p in sorted((parts.get("params") or {}).items()):
+        if not p["schema_errors"]:
+            out.append((f"{doc['iso2']}.{k}", p["qwen"], p.get("earlier_claims") or []))
+    return out
+
+
+def all_docs():
+    for path in sorted(glob.glob(os.path.join(COUNTRIES, "*.json")) + glob.glob(os.path.join(CITIES, "*", "*.json"))
+                       + glob.glob(os.path.join(CITYGROUPS, "*.json"))):
+        yield path, read_json(path)
+
+
+def all_claims():
+    """(file path, claim, finding or timetable page) for everything with a source_url in every valid answer."""
+    for path, doc in all_docs():
+        for _, q, earlier in doc_answers(doc):
+            for c in (q.get("claims") or []) + earlier + K.check_findings(q.get("findings"))[0]:
+                yield path, c
+            for x in q.get("authorities") or []:
+                if x.get("official_timetable_url"):
+                    yield path, {"source_url": x["official_timetable_url"]}
+
+
+def _get_requests(session, url):
+    r = session.get(url, timeout=(20, 120), stream=True, allow_redirects=True)
+    body = r.raw.read(MAX_BYTES + 1, decode_content=True)
+    enc = r.encoding if r.encoding and r.encoding.lower() != "iso-8859-1" else None
+    if enc is None and not body[:5] == b"%PDF-":
+        import charset_normalizer  # ships with requests
+        enc = (charset_normalizer.from_bytes(body[:200_000]).best() or type("x", (), {"encoding": "utf-8"})).encoding
+    return {"final_url": r.url, "http_status": r.status_code, "content_type": r.headers.get("Content-Type", ""),
+            "body": body, "encoding": enc, "via": "requests"}
+
+
+def _get_curl(url, own_agent=True):
+    """Fallback for TLS failures: Windows curl uses Schannel, which validates against the Windows store and
+    fetches missing intermediate certificates (many government sites omit them). Verification stays on."""
+    import subprocess, tempfile
+    with tempfile.TemporaryDirectory() as tmp:
+        out = os.path.join(tmp, "body")
+        agent = ["-A", USER_AGENT] if own_agent else []
+        p = subprocess.run(["curl.exe", "-sS", "-L", "--max-time", "180", "--max-filesize", str(MAX_BYTES + 1),
+                            *agent, "-H", "Accept-Language: en,ar;q=0.8,*;q=0.5", "-o", out,
+                            "-w", "%{http_code}\t%{content_type}\t%{url_effective}", url],
+                           capture_output=True, text=True, timeout=200)
+        if p.returncode != 0:
+            raise RuntimeError(f"curl exit {p.returncode}: {p.stderr.strip()[:200]}")
+        status, ctype, final = (p.stdout.split("	") + ["", "", ""])[:3]
+        with open(out, "rb") as f:
+            body = f.read()
+    m = re.search(r"charset=([\w-]+)", ctype, re.I)
+    return {"final_url": final, "http_status": int(status or 0), "content_type": ctype, "body": body,
+            "encoding": m.group(1) if m else "utf-8", "via": "curl-schannel"}
+
+
+def fetch_one(session, url):
+    meta = {"url": url, "key": source_key(url), "retrieved_at_utc": now_utc(), "ok": False, "error": None}
+    try:
+        try:
+            if K.registrable_domain(url) in DEFAULT_UA_DOMAINS:
+                got = _get_curl(url, own_agent=False)
+            else:
+                got = _get_requests(session, url)
+        except Exception as e:
+            if "SSL" not in type(e).__name__ and "CERTIFICATE" not in str(e):
+                raise
+            got = _get_curl(url)
+        body = got.pop("body")
+        enc = got.pop("encoding")
+        meta.update(got)
+        meta.update({"bytes": len(body), "sha256": hashlib.sha256(body).hexdigest()})
+        if len(body) > MAX_BYTES:
+            meta["error"] = "larger than 15 MB; not stored"
+            return meta
+        ext = "pdf" if ("pdf" in meta["content_type"].lower() or body[:5] == b"%PDF-") else "html"
+        raw_rel = f"sources/raw/{meta['key']}.{ext}.gz"
+        atomic_write(os.path.join(DATA, raw_rel), gzip.compress(body), binary=True)
+        meta["raw_file"] = raw_rel
+        if meta["http_status"] >= 400:
+            meta["error"] = f"HTTP {meta['http_status']}"
+            return meta
+        if ext == "pdf":
+            text, err = pdf_to_text(body)
+        else:
+            text, err = html_to_text(body.decode(enc or "utf-8", errors="replace")), None
+        if text is None:
+            meta["error"] = err
+            return meta
+        text_rel = f"sources/text/{meta['key']}.txt"
+        atomic_write(os.path.join(DATA, text_rel), text)
+        meta.update({"text_file": text_rel, "text_chars": len(text), "ok": True})
+    except Exception as e:  # network errors: recorded, the claim stays unreadable until a later fetch
+        meta["error"] = f"{type(e).__name__}: {e}"[:300]
+    return meta
+
+
+def cmd_fetch(a):
+    urls = []
+    for _, c in all_claims():
+        u = (c.get("source_url") or "").strip()
+        if not u or u in urls:
+            continue
+        m = read_json(source_meta_path(u))
+        if m is None or (a.refetch_failed and not m.get("ok")):
+            urls.append(u)
+    domains = sorted({K.registrable_domain(u) for u in urls})
+    print(f"{len(urls)} source pages to fetch from {len(domains)} domains (cap {a.max_calls or 'none'})")
+    if not a.go:
+        print("dry run; add --go to fetch")
+        return
+    import requests
+    s = requests.Session()
+    s.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en,ar;q=0.8,*;q=0.5"})
+    last = 0.0
+    for i, u in enumerate(urls[: a.max_calls or None]):
+        wait = MIN_INTERVAL - (time.time() - last)
+        if wait > 0:
+            time.sleep(wait)
+        last = time.time()
+        meta = fetch_one(s, u)
+        write_json(source_meta_path(u), meta)
+        with open(FETCH_LOG, "a", encoding="utf-8") as f:
+            f.write(json.dumps({"at": meta["retrieved_at_utc"], "domain": K.registrable_domain(u), "url": u,
+                                "status": meta.get("http_status"), "ok": meta["ok"], "error": meta["error"]},
+                               ensure_ascii=False) + "\n")
+        print(f"[{i + 1}/{len(urls)}] {'ok ' if meta['ok'] else 'ERR'} {meta.get('via', '')} {u[:100]} {meta['error'] or ''}")
+
+
+# ---------------------------------------------------------------- validate
+
+def judge_claims(claims):
+    out = []
+    for c in claims:
+        v = K.verify_claim(c, load_page(c["source_url"]))
+        out.append((c, v))
+    return out
+
+
+def claim_summary(c, v):
+    return {"source_url": c["source_url"], "domain": K.registrable_domain(c["source_url"]),
+            "source_type": K.effective_source_type(c, v), "about": c.get("about"),
+            "authority_id": c.get("authority_id"), "status": v["status"], "reasons": v["reasons"]}
+
+
+def fit_timetable(rows, city):
+    """Which parameters reproduce an official timetable: for each prayer, the angle or minute offset that best
+    fits the verified rows, with the worst remaining difference in minutes. Evidence for the owner ("the official
+    timetable fits Fajr 18.2 deg"), never a parameter and never a tier: no source states these values."""
+    import praycalc as P
+    if not rows:
+        return None
+    def worst(diffs):
+        return max(abs(d) for d in diffs) if diffs else None
+
+    def angle_fit(key, prayer):
+        best = None
+        for tenth in range(100, 221):
+            a = tenth / 10
+            diffs = []
+            for r in rows:
+                c = P.compute(r["date"], city["lat"], city["lon"], city["tz"],
+                              {key: a, "fajr_angle": a if key == "fajr_angle" else 18,
+                               "isha_angle": a if key == "isha_angle" else 17})
+                if c[prayer] is not None:
+                    diffs.append(P.diff_minutes(r[prayer], c[prayer]))
+            if diffs and (best is None or worst(diffs) < best[1]):
+                best = (a, worst(diffs))
+        return {"angle": best[0], "worst_min": best[1]} if best else None
+
+    def offset_fit(prayer, school="standard"):
+        diffs = []
+        for r in rows:
+            c = P.compute(r["date"], city["lat"], city["lon"], city["tz"],
+                          {"fajr_angle": 18, "isha_angle": 17, "asr_school": school})
+            if c[prayer] is not None:
+                diffs.append(P.diff_minutes(r[prayer], c[prayer]))
+        if not diffs:
+            return None
+        med = sorted(diffs)[len(diffs) // 2]
+        return {"offset_min": med, "worst_min": worst([d - med for d in diffs])}
+
+    asr = {sch: offset_fit("asr", sch) for sch in ("standard", "hanafi")}
+    asr_best = min((s for s in asr if asr[s]), key=lambda s: (asr[s]["worst_min"], abs(asr[s]["offset_min"])), default=None)
+    gaps = [P.to_minutes(r["isha"]) - P.to_minutes(r["maghrib"]) for r in rows]
+    gaps = [(g + 1440) % 1440 for g in gaps]
+    med = sorted(gaps)[len(gaps) // 2]
+    return {
+        "note": "best fit to the official rows; evidence only, not a stated parameter",
+        "rows": len(rows),
+        "fajr": angle_fit("fajr_angle", "fajr"),
+        "isha_angle": angle_fit("isha_angle", "isha"),
+        "isha_after_maghrib": {"minutes": med, "worst_min": max(abs(g - med) for g in gaps)},
+        "sunrise": offset_fit("sunrise"), "dhuhr": offset_fit("dhuhr"), "maghrib": offset_fit("maghrib"),
+        "asr": dict(asr[asr_best], school=asr_best) if asr_best else None,
+    }
+
+
+def run_t1(doc, cities):
+    """Compare each extracted official timetable with times computed from the authority's parameters and
+    write data/timetables/<ISO2>.<authority>.json (read back by timetable_check)."""
+    import praycalc as P
+    for aid, part in (doc["parts"].get("timetable") or {}).items():
+        out = os.path.join(TIMETABLES, f"{doc['iso2']}.{aid}.json")
+        auth = next((x for x in doc["qwen"]["authorities"] if x["id"] == aid), None)
+        q = part["qwen"]
+        base = {"computed_at_utc": now_utc(), "source_url": timetable_url(doc, auth) if auth else None,
+                "city_id": q.get("city_id"), "place_name": q.get("place_name")}
+        reasons = []
+        if part["schema_errors"]:
+            reasons.append("timetable extraction has schema errors")
+        if auth is None:
+            reasons.append("authority no longer in the country answer")
+        if not q.get("city_id") or q["city_id"] not in cities:
+            reasons.append("timetable place is not one of the major cities (no coordinates)")
+        page = load_page(base["source_url"]) if base["source_url"] else None
+        if not page or not page["ok"]:
+            reasons.append("timetable page not readable")
+        params = (auth or {}).get("parameters") or {}
+        if params.get("fajr_angle") is None or (params.get("isha_angle") is None and params.get("isha_interval_min") is None):
+            reasons.append("no Fajr/Isha parameters to compute with")
+        city = cities.get(q.get("city_id"))
+        rows = [r for r in q.get("rows") or [] if page and page["ok"] and K.row_in_text(r, page["text"])]
+        if city and len(rows) >= 3 and not part["schema_errors"]:
+            base["fit"] = fit_timetable(rows, city)
+        if reasons:
+            write_json(out, dict(base, passed=False, reasons=reasons, rows_verified=len(rows)))
+            continue
+        fits = {}
+        for school in ("standard", "hanafi"):
+            p = dict(params, asr_school=school)
+            diffs = {k: [] for k in K.T1_PRAYERS}
+            for r in rows:
+                c = P.compute(r["date"], city["lat"], city["lon"], city["tz"], p)
+                for k in K.T1_PRAYERS:
+                    if c[k] is not None:
+                        diffs[k].append(P.diff_minutes(r[k], c[k]))
+            fits[school] = diffs
+        best = min(fits, key=lambda s: max((abs(v) for v in fits[s]["asr"]), default=999))
+        stated = params.get("asr_school")
+        summary = K.t1_summary(fits[stated or best], len(rows), stated, best)
+        write_json(out, dict(base, **summary, rows_total=len(q["rows"]),
+                             parameters={k: v for k, v in params.items() if k != "notes"},
+                             diffs=fits[stated or best]))
+
+
+def timetable_check(iso2, authority_id):
+    return read_json(os.path.join(TIMETABLES, f"{iso2}.{authority_id}.json"))
+
+
+def country_judgment(doc):
+    q = doc["qwen"]
+    judged = judge_claims(q.get("claims") or [])
+    auths = {}
+    for x in q["authorities"]:
+        mine = [(c, v) for c, v in judged if c.get("authority_id") == x["id"]]
+        tier, reasons = K.authority_tier(x, mine, timetable_check(doc["iso2"], x["id"]))
+        auths[x["id"]] = {"tier": tier, "reasons": reasons, "scope": x["scope"],
+                          "aladhan_equivalent": None}
+    national = [k for k, x in zip([x["id"] for x in q["authorities"]], q["authorities"]) if x["scope"] == "national"]
+    if not q["authorities"]:
+        country_tier, why = "T4", "no authority found"
+    elif not national:
+        country_tier, why = "T4", "no national authority"
+    else:
+        order = ["T1", "T2", "T3", "T4"]
+        country_tier = max((auths[k]["tier"] for k in national), key=order.index)
+        why = f"weakest national authority ({', '.join(national)})"
+    counts = {}
+    for _, v in judged:
+        counts[v["status"]] = counts.get(v["status"], 0) + 1
+    return {"computed_at_utc": now_utc(), "country_tier": country_tier, "country_tier_reason": why,
+            "authorities": auths, "claim_status_counts": counts,
+            "claims": [claim_summary(c, v) for c, v in judged]}
+
+
+def city_judgment(doc, city, cdoc, aladhan):
+    q = doc["qwen"]
+    ids = {x["id"] for x in cdoc["qwen"]["authorities"]} | ({q["new_authority"]["id"]} if q.get("new_authority") else set())
+    earlier = [c for c in doc.get("earlier_claims") or [] if c.get("authority_id") in ids]
+    judged = judge_claims((q.get("claims") or []) + earlier)
+    cq, cj = cdoc["qwen"], cdoc.get("script_judgment") or {}
+    authority, tier, reasons = None, "T4", []
+    if q.get("new_authority"):
+        authority = q["new_authority"]
+        mine = [(c, v) for c, v in judged if c.get("authority_id") == authority["id"]]
+        tier, reasons = K.authority_tier(authority, mine, None)
+        reasons = ["city-specific authority"] + reasons
+    elif q.get("authority_id"):
+        authority = next(x for x in cq["authorities"] if x["id"] == q["authority_id"])
+        inherited = (cj.get("authorities") or {}).get(authority["id"], {})
+        tier = inherited.get("tier", "T3")
+        reasons = [f"inherits {authority['id']} from the country ({tier})"]
+        conflicts = K.param_conflicts(authority.get("parameters") or {},
+                                      [(c, v) for c, v in judged if c.get("authority_id") == authority["id"]])
+        if conflicts:
+            tier, reasons = "T4", reasons + [f"city claims contradict the country on {conflicts}"]
+    else:
+        reasons = [f"applies = {q.get('applies')}"]
+    if q.get("applies") in ("unknown", "community_split"):
+        tier = "T4"
+    flags, notes = K.city_flags(city, authority.get("parameters") if authority else None,
+                                (aladhan or {}).get("params"), q.get("edge_cases"))
+    if any(v["status"] == "rejected" for _, v in judged):
+        flags.append("a city claim was rejected (quote not in source)")
+    return {"computed_at_utc": now_utc(), "authority_id": authority["id"] if authority else None,
+            "authority_name": authority["name"] if authority else None,
+            "parameters": authority.get("parameters") if authority else None,
+            "tier": tier, "reasons": reasons, "flags": flags, "notes": notes,
+            "claims": [claim_summary(c, v) for c, v in judged]}
+
+
+def cmd_validate(a):
+    cities, aladhan = load_cities(), load_aladhan()
+    groups = by_country(cities)
+    nc = ncity = 0
+    for path in sorted(glob.glob(os.path.join(COUNTRIES, "*.json"))):
+        doc = read_json(path)
+        merge_into(doc, [cid for cid, _ in groups.get(doc["iso2"], [])])   # picks up rule changes in merging
+        if not doc.get("qwen") or doc.get("schema_errors"):
+            write_json(path, doc)
+            continue
+        run_t1(doc, cities)
+        doc["script_judgment"] = sj = country_judgment(doc)
+        doc["overall_judgment"] = K.overall_judgment(doc["qwen"]["qwen_judgment"]["confidence"], sj["country_tier"],
+                                                     K.qwen_flags(doc["qwen"]["qwen_judgment"]))
+        write_json(path, doc)
+        nc += 1
+    for path in sorted(glob.glob(os.path.join(CITIES, "*", "*.json"))):
+        doc = read_json(path)
+        cdoc = read_json(country_file(doc["city_id"].split("/")[0]))
+        if doc.get("schema_errors") or not cdoc or not cdoc.get("qwen") or cdoc.get("schema_errors"):
+            continue
+        cid = doc["city_id"]
+        doc["script_judgment"] = sj = city_judgment(doc, cities[cid], cdoc, aladhan.get(cid))
+        doc["overall_judgment"] = K.overall_judgment(doc["qwen"]["qwen_judgment"]["confidence"], sj["tier"],
+                                                     sj["flags"] + K.qwen_flags(doc["qwen"]["qwen_judgment"])
+                                                     + K.qwen_flags(cdoc["qwen"]["qwen_judgment"]))
+        write_json(path, doc)
+        ncity += 1
+    rows = []
+    for path, doc in all_docs():
+        for rid, q, _ in doc_answers(doc):
+            valid, errors = K.check_findings(q.get("findings"))
+            for f in valid:
+                v = K.verify_claim(f, load_page(f["source_url"]))
+                rows.append({"record": rid, "category": f["category"], "country": f.get("country"),
+                             "source_url": f["source_url"], "domain": K.registrable_domain(f["source_url"]),
+                             "quote": f["quote"], "quote_language": f.get("quote_language"), "why": f["why"],
+                             "status": v["status"]})
+            rows += [{"record": rid, "status": "invalid", "error": e} for e in errors]
+    atomic_write(os.path.join(DATA, "findings.jsonl"), "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows))
+    print(f"judged {nc} countries and {ncity} cities; {sum(r['status'] == 'verified' for r in rows)} verified "
+          f"findings of {len(rows)} (data/findings.jsonl)")
+
+
+# ---------------------------------------------------------------- report
+
+def cmd_report(a):
+    cities, aladhan = load_cities(), load_aladhan()
+    rows, counts = [], {}
+    for cid, c in cities.items():
+        doc, cdoc = read_json(city_file(cid)), read_json(country_file(c["iso2"]))
+        sj, oj = (doc or {}).get("script_judgment"), (doc or {}).get("overall_judgment")
+        if sj and oj:
+            status = "judged"
+        elif doc:
+            status = "schema_error" if doc.get("schema_errors") else "not_validated"
+        elif cdoc:
+            status = "country_only"
+        else:
+            status = "pending"
+        p = (sj or {}).get("parameters") or {}
+        row = {"city_id": cid, "city": c["city"], "country": c["country"], "iso2": c["iso2"],
+               "lat": c["lat"], "status": status, "aladhan_default": aladhan_label(aladhan.get(cid)),
+               "country_tier": ((cdoc or {}).get("script_judgment") or {}).get("country_tier", ""),
+               "authority": (sj or {}).get("authority_name") or "",
+               "fajr": p.get("fajr_angle", ""), "isha": p.get("isha_angle") or (
+                   f"{p['isha_interval_min']} min" if p.get("isha_interval_min") else ""),
+               "tier": (sj or {}).get("tier", ""), "agreement": (oj or {}).get("agreement", ""),
+               "certainty": (oj or {}).get("certainty", ""),
+               "needs_human": "" if not oj else ("yes" if oj["needs_human"] else "no"),
+               "flags": "; ".join((oj or {}).get("flags") or []), "notes": "; ".join((sj or {}).get("notes") or [])}
+        rows.append(row)
+        key = (status, row["tier"], row["agreement"])
+        counts[key] = counts.get(key, 0) + 1
+    out = os.path.join(DATA, "city_certainty.csv")
+    os.makedirs(DATA, exist_ok=True)
+    with open(out, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(rows[0]))
+        w.writeheader()
+        w.writerows(rows)
+    judged = [r for r in rows if r["status"] == "judged"]
+    uncertain = [r for r in judged if r["needs_human"] == "yes"]
+    summary = {"generated_at_utc": now_utc(), "cities": len(rows), "judged": len(judged),
+               "uncertain": len(uncertain),
+               "by_tier": {t: sum(1 for r in judged if r["tier"] == t) for t in ("T1", "T2", "T3", "T4")},
+               "by_agreement": {g: sum(1 for r in judged if r["agreement"] == g)
+                                for g in ("agree_strong", "agree_weak", "disagree", "contested")},
+               "by_status": {s: sum(1 for r in rows if r["status"] == s)
+                             for s in ("judged", "not_validated", "schema_error", "country_only", "pending")}}
+    write_json(os.path.join(DATA, "summary.json"), summary)
+    print(json.dumps(summary, indent=1))
+    print(f"wrote {out}")
+
+
+def cmd_status(a):
+    for st in STAGES:
+        work = len(read_jsonl(os.path.join(WORK, WORK_FILES[st])))
+        res = {r["id"]: r for r in read_jsonl(os.path.join(RUNS, st, "results.jsonl"))}
+        agents = read_jsonl(os.path.join(RUNS, f"claude-{st}", "results.jsonl"))
+        print(f"{st:9}  worklist {work:5}  qwen ok {sum(r['ok'] for r in res.values()):5}  "
+              f"failed {sum(not r['ok'] for r in res.values()):4}  subagents ok {sum(r['ok'] for r in agents):5}")
+    cf = [read_json(p) for p in glob.glob(os.path.join(COUNTRIES, "*.json"))]
+    tf = [read_json(p) for p in glob.glob(os.path.join(CITIES, "*", "*.json"))]
+    print(f"countries: {len(cf)} files, {sum(1 for d in cf if d.get('complete') and not d['schema_errors'])} complete, "
+          f"{sum(1 for d in cf if d.get('script_judgment'))} judged")
+    print(f"cities:    {len(tf)} files, {sum(1 for d in tf if d['schema_errors'])} schema errors, "
+          f"{sum(1 for d in tf if d.get('script_judgment'))} judged")
+    fnd = read_jsonl(os.path.join(DATA, "findings.jsonl"))
+    by = {}
+    for r in fnd:
+        k = f"{r.get('category', '-')}/{r['status']}"
+        by[k] = by.get(k, 0) + 1
+    print(f"findings:  {len(fnd)} (as of the last validate) {dict(sorted(by.items()))}")
+    pages = [read_json(p) for p in glob.glob(os.path.join(SOURCES, "meta", "*.json"))]
+    print(f"sources:   {len(pages)} pages cached ({sum(1 for m in pages if m.get('ok'))} readable)")
+
+
+# ---------------------------------------------------------------- run (all stages for a wave)
+
+BATCH_RUNNER = r"C:\dev\agent-setup\batch\batch-run.mjs"
+STAGE_THINKING = {"authority": "medium", "params": "medium", "timetable": "low", "citygroup": "medium",
+                  "city": "medium"}
+
+
+def wave_countries(wave):
+    return {r["iso2"] for r in read_jsonl(os.path.join(WORK, WORK_FILES["authority"])) if r["wave"] in wave}
+
+
+def answered(stage, rid):
+    """True when a valid answer for this record is already stored, from any run (Qwen or a Claude subagent)."""
+    if stage in ("citygroup", "city"):
+        return False                     # their worklists only contain records still to do
+    doc = read_json(country_file(rid.split(".")[0])) or {}
+    parts = doc.get("parts") or {}
+    if stage == "authority":
+        part = parts.get("authority")
+    else:
+        part = (parts.get(stage if stage != "params" else "params") or {}).get(rid.split(".", 1)[1])
+    return bool(part) and not part.get("schema_errors")
+
+
+AGENT_DIR = os.path.join(RUNS, "claude")
+BATCH_DIR = os.path.join(WORK, "batches")
+# records per subagent: authority = whole countries (jobs 1 and 2 together, agent_brief.md), citygroup = groups
+BATCH_SIZE = {"authority": 7, "params": 6, "timetable": 12, "citygroup": 8, "city": 6}
+
+
+def agent_file(stage, rid):
+    return os.path.join(AGENT_DIR, stage, rid.replace("/", "__") + ".json")
+
+
+def make_batches(ids, size):
+    """Consecutive chunks of at most `size` ids, named b01, b02, ...; ids stay in worklist order, so a country's
+    records (sorted together by the worklist) mostly share a batch."""
+    size = max(1, int(size))
+    return [(f"b{i // size + 1:02d}", ids[i:i + size]) for i in range(0, len(ids), size)]
+
+
+def agent_answer_waiting(stage, rec):
+    """A subagent file for this record exists. Group ids (XX.g01) are reused when the worklist is rebuilt, so a
+    citygroup file only counts if it answers every city of this record."""
+    path = agent_file(stage, rec["id"])
+    if not os.path.exists(path):
+        return False
+    if stage != "citygroup":
+        return True
+    try:
+        done = {c.get("city_id") for c in (read_json(path) or {}).get("cities") or []}
+    except ValueError:
+        return False
+    return set(rec["city_ids"]) <= done
+
+
+def pending_ids(stage, countries):
+    """Worklist records of these countries without a valid stored answer and without a subagent answer file
+    waiting to be imported."""
+    return [r["id"] for r in read_jsonl(os.path.join(WORK, WORK_FILES[stage]))
+            if r["iso2"] in countries and not answered(stage, r["id"])
+            and not agent_answer_waiting(stage, r)]
+
+
+def cmd_batches(a):
+    """Split one stage's pending records of the given waves into subagent batches:
+    data/work/batches/<stage>.txt, one line `bNN: id,id,...` per subagent."""
+    waves = {int(w) for w in str(a.wave).split(",")}
+    ids = pending_ids(a.stage, wave_countries(waves))
+    batches = make_batches(ids, a.size or BATCH_SIZE[a.stage])
+    path = os.path.join(BATCH_DIR, f"{a.stage}.txt")
+    atomic_write(path, "".join(f"{name}: {','.join(b)}\n" for name, b in batches))
+    print(f"{path}: {len(ids)} records in {len(batches)} batches (wave(s) {sorted(waves)})")
+
+
+def cmd_run_no_qwen(a, waves):
+    """Qwen paused: import the subagents' answers, fetch, rebuild every worklist, judge and report, then say which
+    stage has pending records for the next subagent round. Nothing is sent to the batch runner."""
+    countries = wave_countries(waves)
+    cmd_import_agents(a)
+    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))
+    pending = {}
+    for st in STAGES:
+        cmd_worklist(argparse.Namespace(stage=st))
+        pending[st] = len(pending_ids(st, countries))
+    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))   # pages cited by new answers
+    cmd_validate(a)
+    cmd_report(a)
+    cmd_status(a)
+    print(f"pending in wave(s) {sorted(waves)}: " + ", ".join(f"{st} {n}" for st, n in pending.items()))
+    nxt = [st for st in STAGES if pending[st]]
+    for st in nxt:      # pending records of different stages belong to different countries, so they can run together
+        print(f"next round: python methods.py batches --stage {st} --wave {a.wave}")
+    if not nxt:
+        print("nothing pending (later stages appear once earlier ones are answered and imported)")
+
+
+def cmd_run(a):
+    """authority -> params -> timetable -> citygroup -> city for the countries of the given waves, then fetch,
+    validate, report. Every step is resumable, so re-running the same command continues where it stopped.
+    With --no-qwen the batch runner is skipped (see cmd_run_no_qwen)."""
+    import subprocess
+    waves = {int(w) for w in str(a.wave).split(",")}
+    if not os.path.exists(os.path.join(WORK, WORK_FILES["authority"])):
+        cmd_worklist(argparse.Namespace(stage="authority"))
+    if a.no_qwen:
+        return cmd_run_no_qwen(a, waves)
+    if not os.path.exists(os.path.join(WORK, WORK_FILES["authority"])):
+        cmd_worklist(argparse.Namespace(stage="authority"))
+    countries = wave_countries(waves)
+    stages = [s for s in STAGES if s in a.stages.split(",")]
+    env = dict(os.environ, WEB_SEARCH_MIN_MS=os.environ.get("WEB_SEARCH_MIN_MS", "3000"))
+    for st in stages:
+        if st == "timetable":           # the extraction reads cached official pages, so fetch them first
+            cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))
+        cmd_worklist(argparse.Namespace(stage=st))
+        ids = [r["id"] for r in read_jsonl(os.path.join(WORK, WORK_FILES[st]))
+               if r["iso2"] in countries and not answered(st, r["id"])]
+        print(f"== {st}: {len(ids)} records in wave(s) {sorted(waves)}", flush=True)
+        if ids:
+            only = os.path.join(WORK, f"only.{st}.txt")
+            atomic_write(only, ",".join(ids))
+            cmd = ["node", BATCH_RUNNER, "--input", os.path.join(WORK, WORK_FILES[st]),
+                   "--prompt", os.path.join(HERE, "prompts", f"{st}.md"), "--out", os.path.join(RUNS, st),
+                   "--id-field", "id", "--only", ",".join(ids), "--thinking", STAGE_THINKING[st],
+                   "--timeout-min", "20", "--retries", "1"]
+            if a.retry_failed:
+                cmd.append("--retry-failed")
+            subprocess.run(cmd, cwd=HERE, env=env)      # non-zero when some records failed; carry on
+        cmd_split(argparse.Namespace(stage=st, run=None))
+    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))
+    cmd_validate(a)
+    cmd_report(a)
+    cmd_status(a)
+
+
+def cmd_import_agents(a):
+    """Answers written by Claude subagents (data/runs/claude/<stage>/<id>.json, same schemas as the Qwen jobs)
+    -> data/runs/claude-<stage>/results.jsonl, then split like any batch run. Provenance stays visible in each
+    part's run.dir; quotes and tiers are checked exactly like Qwen's."""
+    for st in ("authority", "params", "timetable", "citygroup", "city"):
+        src = os.path.join(RUNS, "claude", st)
+        lines = []
+        for path in sorted(glob.glob(os.path.join(src, "*.json"))):
+            rid = os.path.basename(path)[:-5].replace("__", "/")     # city files: XX__slug -> XX/slug
+            try:
+                data = read_json(path)
+                lines.append({"id": rid, "ok": True, "attempts": 1, "secs": None, "by": "claude-subagent", "data": data})
+            except ValueError as e:
+                lines.append({"id": rid, "ok": False, "error": f"invalid JSON: {e}", "by": "claude-subagent"})
+        out = os.path.join(RUNS, f"claude-{st}")
+        atomic_write(os.path.join(out, "results.jsonl"), "".join(json.dumps(l, ensure_ascii=False) + "\n" for l in lines))
+        print(f"{st}: {len(lines)} subagent answers")
+        cmd_split(argparse.Namespace(stage=st, run=out))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("worklist"); p.add_argument("--stage", choices=STAGES, required=True)
+    p.set_defaults(fn=cmd_worklist)
+    p = sub.add_parser("split"); p.add_argument("--stage", choices=STAGES, required=True)
+    p.add_argument("--run", help="batch run directory (default data/runs/<stage>)"); p.set_defaults(fn=cmd_split)
+    p = sub.add_parser("fetch"); p.add_argument("--go", action="store_true")
+    p.add_argument("--max-calls", type=int, default=0); p.add_argument("--refetch-failed", action="store_true")
+    p.set_defaults(fn=cmd_fetch)
+    sub.add_parser("validate").set_defaults(fn=cmd_validate)
+    sub.add_parser("report").set_defaults(fn=cmd_report)
+    sub.add_parser("status").set_defaults(fn=cmd_status)
+    sub.add_parser("import-agents").set_defaults(fn=cmd_import_agents)
+    p = sub.add_parser("run"); p.add_argument("--wave", default="1", help="wave(s), e.g. 1 or 1,2")
+    p.add_argument("--stages", default=",".join(STAGES)); p.add_argument("--retry-failed", action="store_true")
+    p.add_argument("--no-qwen", action="store_true",
+                   help="skip the batch runner: import subagent answers, fetch, judge, report, show what is pending")
+    p.set_defaults(fn=cmd_run)
+    p = sub.add_parser("batches"); p.add_argument("--stage", choices=STAGES, required=True)
+    p.add_argument("--wave", default="2", help="wave(s), e.g. 2 or 1,2")
+    p.add_argument("--size", type=int, default=0, help="records per subagent (default per stage)")
+    p.set_defaults(fn=cmd_batches)
+    a = ap.parse_args()
+    a.fn(a)
+
+
+if __name__ == "__main__":
+    main()

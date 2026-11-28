@@ -1,0 +1,134 @@
+{
+ "city_id": "IR/sarvestan",
+ "city": "Sarvestan",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-10-27T12:00:17Z"
+ },
+ "group": "IR.g02",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "IR/sarvestan",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://markazesh.com/time/prayer/",
+    "source_type": "secondary",
+    "publisher": "markazesh.com (prayer-times tool)",
+    "quote": "در این ابزار زمان دقیق اذان صبح، ظهر و مغرب تهران و دیگر شهرها (نهاد رسمی تعیین اوقات شرعی) طبق دستور دانشگاه تهران تعیین می‌شود.",
+    "quote_language": "fa",
+    "quote_gloss_en": "In this tool, the exact times of the Fajr, Dhuhr and Maghrib adhan for Tehran and other cities (the official body that determines sharīʿī times) are determined per the instruction of the University of Tehran.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+    "source_type": "primary",
+    "publisher": "Institute of Geophysics, University of Tehran (Calendar Center)",
+    "quote": "تقویم استخراجی و اوقات شرعی هنگامی مصوب تلقی می‌گردد که به تصویب دست کم 5 نفر از متخصصان تقویم عضو شورا برسد.",
+    "quote_language": "fa",
+    "quote_gloss_en": "The computed calendar and sharīʿī (prayer) times are considered approved when they are approved by at least 5 calendar experts who are members of the council.",
+    "supports": {},
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.hawzahnews.com/news/896560/",
+    "source_type": "secondary",
+    "publisher": "خبرگزاری حوزه (Hawza News) — interview with حجت الاسلام و المسلمین مهدی سهرابی, member of the Calendar Council of the Institute of Geophysics, University of Tehran",
+    "quote": "ما به عدد هفده و هفت دهم (۱۷.۷) رسیدم. زمان فجر و اذان صبحی که الآن اعلام می‌شود بر اساس این هفده و هفت دهم انحطاط یا ارتفاع منفی خورشید است که مؤسسۀ ژئوفیزیک آن را اعلام می‌کند.",
+    "quote_language": "fa",
+    "quote_gloss_en": "We reached the number seventeen and seven tenths (17.7). The Fajr and Fajr-azan time that is announced now is based on this 17.7 depression or negative altitude of the sun, which the Institute of Geophysics announces.",
+    "supports": {
+     "fajr_angle": 17.7
+    },
+    "retrieved_at": "2026-10-27"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "high",
+   "reasoning": "The official Iranian prayer times are published by the Institute of Geophysics (University of Tehran) for Tehran and other cities; no regional or city authority with different parameters was found.",
+   "doubts": [
+    "Institute of Geophysics parameters other than Fajr 17.7 and Maghrib 4.5 are from secondary sources (see country record)."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:36Z",
+  "authority_id": "a1",
+  "authority_name": "Institute of Geophysics, University of Tehran (Calendar Center / Markaz-e Taqvim)",
+  "parameters": {
+   "fajr_angle": 17.7,
+   "isha_angle": 14,
+   "isha_interval_min": null,
+   "maghrib_angle": 4.5,
+   "maghrib_interval_min": null,
+   "asr_school": "standard",
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one)."
+  },
+  "tier": "T3",
+  "reasons": [
+   "inherits a1 from the country (T3)"
+  ],
+  "flags": [],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle']"
+  ],
+  "claims": [
+   {
+    "source_url": "https://markazesh.com/time/prayer/",
+    "domain": "markazesh.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://geophysics.ut.ac.ir/%D9%85%D8%B1%DA%A9%D8%B2-%D8%AA%D9%82%D9%88%DB%8C%D9%85",
+    "domain": "ut.ac.ir",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://www.hawzahnews.com/news/896560/",
+    "domain": "hawzahnews.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "disagree",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: geophysics.ut.ac.ir and calendar.ut.ac.ir pages returned only a JS 'transferring...' redirect stub to my fetcher, so the checker may not find the primary quote on the page as served.; authorities: No verified URL or quote for the Supreme Leader's office annual prayer-timetable booklet (khamenei.ir) was found within the search budget.; authorities: Astan Quds Razavi (Mashhad shrine tru)"
+  ]
+ }
+}

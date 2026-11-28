@@ -1,0 +1,485 @@
+{
+ "iso2": "SO",
+ "country": "Somalia",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\authority",
+    "attempts": 1,
+    "secs": 362,
+    "split_at_utc": "2026-10-12T23:12:17Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "SO",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Ministry of Endowments and Islamic Affairs of the Federal Republic of Somalia",
+      "name_original": "Wasaaradda Awqaafta iyo Arrimaha Islaamka ee Jamhuuriyadda Federaalka Soomaaliya",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [
+       "SO/muqdisho-mogadishu",
+       "SO/kismayo",
+       "SO/baidoa",
+       "SO/wanlaweyn",
+       "SO/merca",
+       "SO/beledweyne",
+       "SO/jowhar"
+      ],
+      "community": null,
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Ministry of Endowment and Religious Affairs of Somaliland",
+      "name_original": "Wasaaradda Diinta iyo Awqaafta Jamhuuriyadda Somaliland",
+      "type": "ministry",
+      "scope": "region",
+      "regions": [
+       "Sanaag",
+       "Sool",
+       "Togdheer",
+       "Saaxil",
+       "Maroodi Jeex",
+       "Awdal"
+      ],
+      "cities": [
+       "SO/hargeisa",
+       "SO/burao",
+       "SO/borama"
+      ],
+      "community": null,
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://mesa.gov.so/about-us/",
+      "source_type": "primary",
+      "publisher": "Ministry of Endowments and Islamic Affairs (JFS), mesa.gov.so",
+      "quote": "Wasaaradda Awqaafta iyo Arrimaha Islaamka waxey oo ka shaqeysa horumarinta arrimaha diinta Islaamka iyo adeegyada bulshada, sida zakada, awqaafta, waxbarashada, iyo caafimaadka.",
+      "quote_language": "so",
+      "quote_gloss_en": "The Ministry of Endowments and Islamic Affairs works on the development of Islamic religious affairs and community services, such as zakat, endowments, education and health.",
+      "supports": {},
+      "retrieved_at": "2026-09-15"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+      "source_type": "secondary",
+      "publisher": "Qaran News (Somali news outlet)",
+      "quote": "Wasaaradda Diinta iyo Awqaafta JSL, ayaa caawa soo saartay Jadwalka waqtiyada Salaadda Ciidul Fidriga laga tukanayo Gobolada Jamhuuriyadda Somaliland.",
+      "quote_language": "so",
+      "quote_gloss_en": "The Somaliland Ministry of Religious Affairs and Endowments released tonight the schedule of Eid-ul-Fitr prayer times for the regions of the Republic of Somaliland.",
+      "supports": {},
+      "retrieved_at": "2026-09-15"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Endowment_and_Religious_Affairs_(Somaliland)",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "The Ministry of Endowment and Religious Affairs of Somaliland (Somali: Wasaaradda Diinta iyo Awqaafta Somaliland) (Arabic: وزارة الأوقاف والشؤون الدينية) is a Somaliland government is the Somaliland branch of government charged with religious affairs and endowments.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-09-15"
+     }
+    ],
+    "city_exceptions": [
+     {
+      "city_id": "SO/hargeisa",
+      "reason": "Located in Somaliland (Saaxil region), under the de facto Somaliland Ministry of Religious Affairs and Endowments rather than the federal JFS ministry."
+     },
+     {
+      "city_id": "SO/burao",
+      "reason": "Located in Somaliland (Togdheer region), under the de facto Somaliland Ministry of Religious Affairs and Endowments."
+     },
+     {
+      "city_id": "SO/borama",
+      "reason": "Located in Somaliland (Togdheer region), under the de facto Somaliland Ministry of Religious Affairs and Endowments."
+     }
+    ],
+    "findings": [
+     {
+      "category": "official_timetable",
+      "country": "SO",
+      "source_url": "https://mesa.gov.so/",
+      "quote": "Shirka Sanadlaha ah ee Culimada Soomaaliyeed waa dhacdo heer qaran ah oo sannad kasta ay qabato Wasaaradda Awqaafta iyo Arrimaha Islaamka.",
+      "quote_language": "so",
+      "why": "The JFS religious ministry's official site lists its annual scholars' conference but contains no daily prayer-timetable page, so its daily-times role remains unverified."
+     }
+    ],
+    "qwen_judgment": {
+     "confidence": "medium",
+     "reasoning": "Both de facto governments have a ministry responsible for religious affairs (primary source for the JFS ministry; secondary sources for Somaliland's ministry, which news coverage shows has published regional prayer schedules), but neither has a verifiable official daily prayer-timetable page.",
+     "doubts": [
+      "No official daily prayer-timetable URL found for either the federal ministry (mesa.gov.so) or Somaliland's ministry (their published channel appears to be the Facebook page facebook.com/wasaaradadiintajsl).",
+      "The Somaliland timetable evidence covers only the one-off Eid prayer schedule by region, not a standing daily schedule.",
+      "Puntland also has its own religious-affairs ministry, but none of the 10 listed cities fall in Puntland, so it is not recorded as an authority here.",
+      "No source establishes who publishes official daily adhan times for the JFS cities; commercial sites (IslamicFinder, etc.) are not authorities."
+     ],
+     "contested": true
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 281,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No primary or secondary source found that states the calculation method (Fajr/Isha angles, Asr school, offsets) used by the Ministry of Endowments and Islamic Affairs of the Federal Republic of Somalia. The ministry publishes Hajj-related schedules (e.g., via Hiiraan Online) but no published prayer-time methodology page was located. Somalia's highest major-city latitude (~9.9°) makes a high-latitude rule largely irrelevant in practice."
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [
+      {
+       "category": "other",
+       "country": "SO",
+       "source_url": "https://www.islamicfinder.org/world/somalia/",
+       "quote": "Prayer Times in Somalia",
+       "quote_language": "en",
+       "why": "Secondary (non-official) prayer timetable covering Somali cities incl. Mogadishu and Kismayo; the page text retrieved does not name the calculation method, so it cannot be used to attribute parameters to the Somali ministry."
+      },
+      {
+       "category": "other",
+       "country": "SO",
+       "source_url": "https://www.hiiraan.com/news/2026/Aug/wararka_maanta04-194510.htm",
+       "quote": "Talaado, Agoosto 4, 2026 (HOL) - Wasaaradda Awqaafta iyo Arrimaha Islaamka ee Dowladda Federaalka Soomaaliya ayaa soo saartay war-saxaafadeed ay ku shaacisay jadwalka iyo shuruudaha lagu maamulayo howlaha Xajka ee sanadka 1448H/2027, iyadoo ugu baaqday...",
+       "quote_language": "so",
+       "why": "Shows the federal ministry issues official schedules (Hajj 1448/2027) via press releases, indicating an official channel where a prayer-time schedule could plausibly appear but none was found."
+      }
+     ],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Extensive searching in Somali and English found no primary document (methodology page, regulation, fatwa, or official timetable) from the Somali Ministry of Endowments stating Fajr/Isha angles, Asr school, or offsets, and no secondary source explicitly attributes a method to this ministry.",
+      "doubts": [
+       "Fajr angle unknown (no source found)",
+       "Isha angle or interval unknown (no source found)",
+       "Asr school unknown",
+       "No official timetable page URL found for the ministry",
+       "AlAdhan has no Somalia-specific method in its published method list, so app defaults would not reflect an official Somali method"
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\params",
+     "attempts": 1,
+     "secs": 179,
+     "split_at_utc": "2026-10-27T10:31:47Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "No methodology (angles, intervals, Asr school, offsets) is published by the Somaliland Ministry of Endowment and Religious Affairs on any findable page. The ministry has no official website; it publishes timetables (e.g., per-region Eid prayer times) via its Facebook page, as reported by local Somali-language news. Since Somaliland's highest latitude is ~9.9N, high-latitude rules are irrelevant for its cities. Values should be determined by a human owner comparing the ministry's actual published timetables against astronomical times."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+       "source_type": "secondary",
+       "publisher": "Qaran News",
+       "quote": "Wasaaradda Diinta iyo Awqaafta JSL, ayaa caawa soo saartay Jadwalka waqtiyada Salaadda Ciidul Fidriga laga tukanayo Gobolada Jamhuuriyadda Somaliland. Sidan ayaana gobolada looga kala tukan doonaa. 1. Sanaag – 7:45 Subaxnimo 2. Sool – 7:50 Subaxnimo 3. Togdheer – 7:50 Subaxnimo 4. Saaxil – 8:00 Subaxnimo 5. Maroodi Jeex – 8:00 Subaxnimo 6. Awdal – 8:10 Subaxnimo",
+       "quote_language": "so",
+       "quote_gloss_en": "The Somaliland Ministry of Endowment and Religious Affairs released this evening the timetable of Eid al-Fitr prayer times for the regions of Somaliland. This is when they will be prayed by region: 1. Sanaag – 7:45 am, 2. Sool – 7:50 am, 3. Togdheer – 7:50 am, 4. Saaxil – 8:00 am, 5. Maroodi Jeex – 8:00 am, 6. Awdal – 8:10 am",
+       "supports": {},
+       "retrieved_at": "2026-07-08"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The Somaliland ministry publishes concrete prayer times but I found no page — primary or secondary — that states the calculation parameters (Fajr/Isha angles, Asr school, offsets) it uses; it has no official website, only a Facebook page.",
+      "doubts": [
+       "The ministry's Facebook page (facebook.com/wasaaradadiintajsl) was not fetchable and may contain methodology posts or PDF calendars not indexed by search.",
+       "No source states the Fajr angle, Isha angle/interval, Asr school, or minute offsets.",
+       "It is unverified whether the ministry's printed timetables follow a standard convention (e.g., MWL 18°/17°) or a custom method."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "SO",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Ministry of Endowments and Islamic Affairs of the Federal Republic of Somalia",
+    "name_original": "Wasaaradda Awqaafta iyo Arrimaha Islaamka ee Jamhuuriyadda Federaalka Soomaaliya",
+    "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [
+     "SO/muqdisho-mogadishu",
+     "SO/kismayo",
+     "SO/baidoa",
+     "SO/wanlaweyn",
+     "SO/merca",
+     "SO/beledweyne",
+     "SO/jowhar"
+    ],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary or secondary source found that states the calculation method (Fajr/Isha angles, Asr school, offsets) used by the Ministry of Endowments and Islamic Affairs of the Federal Republic of Somalia. The ministry publishes Hajj-related schedules (e.g., via Hiiraan Online) but no published prayer-time methodology page was located. Somalia's highest major-city latitude (~9.9°) makes a high-latitude rule largely irrelevant in practice."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Ministry of Endowment and Religious Affairs of Somaliland",
+    "name_original": "Wasaaradda Diinta iyo Awqaafta Jamhuuriyadda Somaliland",
+    "type": "ministry",
+    "scope": "region",
+    "regions": [
+     "Sanaag",
+     "Sool",
+     "Togdheer",
+     "Saaxil",
+     "Maroodi Jeex",
+     "Awdal"
+    ],
+    "cities": [
+     "SO/hargeisa",
+     "SO/burao",
+     "SO/borama"
+    ],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No methodology (angles, intervals, Asr school, offsets) is published by the Somaliland Ministry of Endowment and Religious Affairs on any findable page. The ministry has no official website; it publishes timetables (e.g., per-region Eid prayer times) via its Facebook page, as reported by local Somali-language news. Since Somaliland's highest latitude is ~9.9N, high-latitude rules are irrelevant for its cities. Values should be determined by a human owner comparing the ministry's actual published timetables against astronomical times."
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://mesa.gov.so/about-us/",
+    "source_type": "primary",
+    "publisher": "Ministry of Endowments and Islamic Affairs (JFS), mesa.gov.so",
+    "quote": "Wasaaradda Awqaafta iyo Arrimaha Islaamka waxey oo ka shaqeysa horumarinta arrimaha diinta Islaamka iyo adeegyada bulshada, sida zakada, awqaafta, waxbarashada, iyo caafimaadka.",
+    "quote_language": "so",
+    "quote_gloss_en": "The Ministry of Endowments and Islamic Affairs works on the development of Islamic religious affairs and community services, such as zakat, endowments, education and health.",
+    "supports": {},
+    "retrieved_at": "2026-09-15"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+    "source_type": "secondary",
+    "publisher": "Qaran News (Somali news outlet)",
+    "quote": "Wasaaradda Diinta iyo Awqaafta JSL, ayaa caawa soo saartay Jadwalka waqtiyada Salaadda Ciidul Fidriga laga tukanayo Gobolada Jamhuuriyadda Somaliland.",
+    "quote_language": "so",
+    "quote_gloss_en": "The Somaliland Ministry of Religious Affairs and Endowments released tonight the schedule of Eid-ul-Fitr prayer times for the regions of the Republic of Somaliland.",
+    "supports": {},
+    "retrieved_at": "2026-09-15"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Endowment_and_Religious_Affairs_(Somaliland)",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "The Ministry of Endowment and Religious Affairs of Somaliland (Somali: Wasaaradda Diinta iyo Awqaafta Somaliland) (Arabic: وزارة الأوقاف والشؤون الدينية) is a Somaliland government is the Somaliland branch of government charged with religious affairs and endowments.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-09-15"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+    "source_type": "secondary",
+    "publisher": "Qaran News",
+    "quote": "Wasaaradda Diinta iyo Awqaafta JSL, ayaa caawa soo saartay Jadwalka waqtiyada Salaadda Ciidul Fidriga laga tukanayo Gobolada Jamhuuriyadda Somaliland. Sidan ayaana gobolada looga kala tukan doonaa. 1. Sanaag – 7:45 Subaxnimo 2. Sool – 7:50 Subaxnimo 3. Togdheer – 7:50 Subaxnimo 4. Saaxil – 8:00 Subaxnimo 5. Maroodi Jeex – 8:00 Subaxnimo 6. Awdal – 8:10 Subaxnimo",
+    "quote_language": "so",
+    "quote_gloss_en": "The Somaliland Ministry of Endowment and Religious Affairs released this evening the timetable of Eid al-Fitr prayer times for the regions of Somaliland. This is when they will be prayed by region: 1. Sanaag – 7:45 am, 2. Sool – 7:50 am, 3. Togdheer – 7:50 am, 4. Saaxil – 8:00 am, 5. Maroodi Jeex – 8:00 am, 6. Awdal – 8:10 am",
+    "supports": {},
+    "retrieved_at": "2026-07-08"
+   }
+  ],
+  "city_exceptions": [
+   {
+    "city_id": "SO/hargeisa",
+    "reason": "Located in Somaliland (Saaxil region), under the de facto Somaliland Ministry of Religious Affairs and Endowments rather than the federal JFS ministry."
+   },
+   {
+    "city_id": "SO/burao",
+    "reason": "Located in Somaliland (Togdheer region), under the de facto Somaliland Ministry of Religious Affairs and Endowments."
+   },
+   {
+    "city_id": "SO/borama",
+    "reason": "Located in Somaliland (Togdheer region), under the de facto Somaliland Ministry of Religious Affairs and Endowments."
+   }
+  ],
+  "findings": [
+   {
+    "category": "official_timetable",
+    "country": "SO",
+    "source_url": "https://mesa.gov.so/",
+    "quote": "Shirka Sanadlaha ah ee Culimada Soomaaliyeed waa dhacdo heer qaran ah oo sannad kasta ay qabato Wasaaradda Awqaafta iyo Arrimaha Islaamka.",
+    "quote_language": "so",
+    "why": "The JFS religious ministry's official site lists its annual scholars' conference but contains no daily prayer-timetable page, so its daily-times role remains unverified."
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: Both de facto governments have a ministry responsible for religious affairs (primary source for the JFS ministry; secondary sources for Somaliland's ministry, which news coverage shows has published regional prayer schedules), but neither has a verifiable official daily prayer-timetable page. | a1: Extensive searching in Somali and English found no primary document (methodology page, regulation, fatwa, or official timetable) from the Somali Ministry of Endowments stating Fajr/Isha angles, Asr school, or offsets, and no secondary source explicitly attributes a method to this ministry. | a2: The Somaliland ministry publishes concrete prayer times but I found no page — primary or secondary — that states the calculation parameters (Fajr/Isha angles, Asr school, offsets) it uses; it has no official website, only a Facebook page.",
+   "doubts": [
+    "No official daily prayer-timetable URL found for either the federal ministry (mesa.gov.so) or Somaliland's ministry (their published channel appears to be the Facebook page facebook.com/wasaaradadiintajsl).",
+    "The Somaliland timetable evidence covers only the one-off Eid prayer schedule by region, not a standing daily schedule.",
+    "Puntland also has its own religious-affairs ministry, but none of the 10 listed cities fall in Puntland, so it is not recorded as an authority here.",
+    "No source establishes who publishes official daily adhan times for the JFS cities; commercial sites (IslamicFinder, etc.) are not authorities.",
+    "Fajr angle unknown (no source found)",
+    "Isha angle or interval unknown (no source found)",
+    "Asr school unknown",
+    "No official timetable page URL found for the ministry",
+    "AlAdhan has no Somalia-specific method in its published method list, so app defaults would not reflect an official Somali method",
+    "The ministry's Facebook page (facebook.com/wasaaradadiintajsl) was not fetchable and may contain methodology posts or PDF calendars not indexed by search.",
+    "No source states the Fajr angle, Isha angle/interval, Asr school, or minute offsets.",
+    "It is unverified whether the ministry's printed timetables follow a standard convention (e.g., MWL 18°/17°) or a custom method."
+   ],
+   "contested": true,
+   "contested_doubts": [
+    "authorities: No official daily prayer-timetable URL found for either the federal ministry (mesa.gov.so) or Somaliland's ministry (their published channel appears to be the Facebook page facebook.com/wasaaradadiintajsl).",
+    "authorities: The Somaliland timetable evidence covers only the one-off Eid prayer schedule by region, not a standing daily schedule.",
+    "authorities: Puntland also has its own religious-affairs ministry, but none of the 10 listed cities fall in Puntland, so it is not recorded as an authority here.",
+    "authorities: No source establishes who publishes official daily adhan times for the JFS cities; commercial sites (IslamicFinder, etc.) are not authorities."
+   ]
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:23Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "region",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 4
+  },
+  "claims": [
+   {
+    "source_url": "https://mesa.gov.so/about-us/",
+    "domain": "mesa.gov.so",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+    "domain": "qarannews.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Ministry_of_Endowment_and_Religious_Affairs_(Somaliland)",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://qarannews.com/wasaarada-diinta-iyo-awqaafta-oo-shaacsiyay-wakhtiyada-bari-laga-tukan-doono-salaada-ciida/",
+    "domain": "qarannews.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No official daily prayer-timetable URL found for either the federal ministry (mesa.gov.so) or Somaliland's ministry (their published channel appears to be the Facebook page facebook.com/wasaaradadiintajsl).; authorities: The Somaliland timetable evidence covers only the one-off Eid prayer schedule by region, not a standing daily schedule.; authorities: Puntland also has its own religi)"
+  ]
+ }
+}

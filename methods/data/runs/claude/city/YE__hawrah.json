@@ -1,0 +1,61 @@
+{
+ "city_id": "YE/hawrah",
+ "applies": "unknown",
+ "authority_id": null,
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "disputed_territory"
+ ],
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://awqaf.ye/Home/payertimespage",
+   "source_type": "primary",
+   "publisher": "General Authority for Awqaf and Guidance (awqaf.ye, Sanaa)",
+   "quote": "اختر المحافظة / المدينة",
+   "quote_language": "ar",
+   "quote_gloss_en": "Select governorate / city (selector of the awqaf.ye timetable; entries include Sanaa, Aden, Taiz, Ibb - city, Hodeidah - city, Dhamar)",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://yemenawqaf.org/prayer-times",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+   "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م",
+   "quote_language": "ar",
+   "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 (the Aden ministry's selector offers only Aden, Mukalla, Seiyun, Marib, Al-Ghaydah, Al-Hawtah)",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://yemenawqaf.org/prayer-times",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+   "quote": "وزارة الأوقاف تعمم على الخطباء تخصيص خطبة الجمعة القادمة للتوعية بمعاناة أبناء مدينة تعز جراء حصار المليشيات الخـ.وثية الإرهابية المدعومة إيرانيًا، ووجوب نصرتهم ورفع الحصار عنهم",
+   "quote_language": "ar",
+   "quote_gloss_en": "The Ministry of Awqaf instructs preachers to devote next Friday's sermon to the suffering of the people of Taiz city under the siege by the Houthi militias, and the duty to support them and lift the siege",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Small place in Taiz governorate (13.34N 44.17E, south of Taiz city); the only candidates are a2's 'تعز' entry or a1's Aden table.",
+  "doubts": [
+   "Control of Hawrah (government or Houthi) was not verified; the area south of Taiz city is generally government-held (unquoted).",
+   "No local timetable found.",
+   "Neither awqaf.ye (a2) nor yemenawqaf.org (a1) states its calculation parameters; the two publish separate timetables with different values.",
+   "awqaf.ye returned HTTP 503/403 on 2026-11-22; its governorate list is quoted from the project's cached copy of 2026-10-13.",
+   "Territorial control is general knowledge, not quoted; the owner decides which timetable to use, never the legitimacy question."
+  ],
+  "contested": true
+ }
+}

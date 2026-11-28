@@ -1,0 +1,70 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": 90,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Isha 90 min after Maghrib agreed by both secondary tables; Fajr disputed (AlAdhan 18 vs ITL 19.5). Qatar Calendar House PDF (Sep 12 2026, Doha): Fajr 4:00, Sunrise 5:19, Dhuhr 11:31, Asr 2:59, Maghrib 5:44, Isha 7:14 (Isha exactly 90 min after Maghrib). Calendar note: Doha times are the reference for east-coast cities Al Khor to Al Wakrah; per-city +N minute differences are printed for other places."
+  },
+  "official_timetable_url": "http://www.qatarch.com/cal",
+  "claims": [
+    {
+      "about": "parameters",
+      "source_url": "https://api.aladhan.com/v1/methods",
+      "source_type": "secondary",
+      "publisher": "AlAdhan API",
+      "quote": "\"name\":\"Qatar\",\"params\":{\"Fajr\":18,\"Isha\":\"90 min\"}",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18,
+        "isha_interval_min": 90
+      },
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a1"
+    },
+    {
+      "about": "parameters",
+      "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+      "source_type": "secondary",
+      "publisher": "Arabeyes ITL (self-described 'tentative' attributions)",
+      "quote": "Fajr Angle: 19.5\nIshaa Angle: 0 (not used)\nIshaa Interval: 90 minutes from Maghrib prayer\nUsed in: Bahrain, Oman, Qatar, United Arab Emirates",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 19.5,
+        "isha_interval_min": 90
+      },
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a1"
+    },
+    {
+      "about": "timetable",
+      "source_url": "http://www.qatarch.com/cal",
+      "source_type": "primary",
+      "publisher": "Qatar Calendar House, Sheikh Abdullah Al-Ansari Complex",
+      "quote": "التقويم الرسمي لدولة قطر",
+      "quote_language": "ar",
+      "quote_gloss_en": "The official calendar of the State of Qatar",
+      "supports": {},
+      "retrieved_at": "2026-10-27",
+      "authority_id": "a1"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No Ministry methodology page was found; secondary tables agree on Isha = Maghrib + 90 min but disagree on Fajr (18 vs 19.5). The official calendar is published by the Qatar Calendar House (a2).",
+    "doubts": [
+      "Fajr angle unresolved between 18 and 19.5; no primary statement.",
+      "Asr school, offsets and Ramadan Isha rule not found.",
+      "Ministry's own site/app (islam.gov.qa) not checked successfully."
+    ],
+    "contested": true
+  }
+}

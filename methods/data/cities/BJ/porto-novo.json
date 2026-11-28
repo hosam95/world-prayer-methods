@@ -1,0 +1,87 @@
+{
+ "city_id": "BJ/porto-novo",
+ "city": "Porto-Novo",
+ "stage": "city",
+ "via": "citygroup",
+ "run": {
+  "dir": "data\\runs\\claude-citygroup",
+  "attempts": 1,
+  "secs": null,
+  "split_at_utc": "2026-11-22T21:00:27Z"
+ },
+ "group": "BJ.g01",
+ "schema_errors": [],
+ "qwen": {
+  "city_id": "BJ/porto-novo",
+  "applies": "national",
+  "authority_id": "a1",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://lanouvelletribune.info/2025/03/benin-la-fete-de-laid-el-fitr-2025-fixee-a-ce-dimanche/",
+    "source_type": "secondary",
+    "publisher": "La Nouvelle Tribune",
+    "quote": "L’Union Islamique du Bénin (UIB) a officiellement annoncé que la célébration de l’Aïd El-Fitr 1446 se tiendra le dimanche 30 mars 2025 sur toute l’étendue du territoire national.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The Islamic Union of Benin (UIB) officially announced that Eid al-Fitr 1446 would be celebrated on Sunday 30 March 2025 throughout the national territory.",
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   }
+  ],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "UIB acts nationwide; no regional or city authority with its own timetable was found for the south (Porto-Novo/Cotonou).",
+   "doubts": [
+    "UIB publishes no prayer timetable or calculation parameters that could be found; online timetables for Cotonou/Porto-Novo come from calculator sites (AlAdhan, IslamicFinder, Oumma) using differing methods, not evidence.",
+    "AlAdhan default (Morocco 19/17) has no Benin source."
+   ],
+   "contested": false
+  }
+ },
+ "earlier_claims": [],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:27Z",
+  "authority_id": "a1",
+  "authority_name": "Islamic Union of Benin (UIB)",
+  "parameters": {
+   "fajr_angle": null,
+   "isha_angle": null,
+   "isha_interval_min": null,
+   "maghrib_angle": null,
+   "maghrib_interval_min": null,
+   "asr_school": null,
+   "high_latitude_rule": null,
+   "offsets_min": null,
+   "notes": "No published parameters found."
+  },
+  "tier": "T4",
+  "reasons": [
+   "inherits a1 from the country (T4)"
+  ],
+  "flags": [],
+  "notes": [],
+  "claims": [
+   {
+    "source_url": "https://lanouvelletribune.info/2025/03/benin-la-fete-de-laid-el-fitr-2025-fixee-a-ce-dimanche/",
+    "domain": "lanouvelletribune.info",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": [
+   "Qwen: contested (authorities: No UIB website or daily prayer timetable found.; authorities: The UIB's role is shown only for Eid dates, not for daily prayer times.; authorities: AlAdhan's Morocco default is not evidence of local practice.; a1: Fajr, Isha, Asr school and offsets all unknown.; a1: Only calculator sites (ihadis, IslamicFinder; MWL/Karachi defaults) list times for this country; they are not evidence.)"
+  ]
+ }
+}

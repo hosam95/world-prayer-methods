@@ -1,0 +1,113 @@
+{
+ "cities": [
+  {
+   "city_id": "ME/podgorica",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://www.monteislam.com/vaktija",
+     "source_type": "secondary",
+     "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori), Vaktija",
+     "quote": "Vremena se računaju za Podgorica (19.5° za zoru, 17.5° za jaciju, standardna ikindija), a ostala mjesta se pomjeraju za utvrđen broj minuta — isto kako je objavljeno u zvaničnom takvimu.",
+     "quote_language": "sr-Latn-ME",
+     "quote_gloss_en": "Times are calculated for Podgorica (19.5 deg for Fajr, 17.5 deg for Isha, standard Asr), and other places are shifted by a fixed number of minutes, the same as published in the official takvim.",
+     "supports": {
+      "fajr_angle": 19.5,
+      "isha_angle": 17.5,
+      "asr_school": "standard"
+     },
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://www.monteislam.com/vaktija",
+     "source_type": "secondary",
+     "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori), Vaktija",
+     "quote": "Obračun je usklađen sa zvanično objavljenim vremenima; za konačnu potvrdu mjerodavan je takvim Islamske zajednice u Crnoj Gori.",
+     "quote_language": "sr-Latn-ME",
+     "quote_gloss_en": "The calculation is aligned with the officially published times; for final confirmation the takvim of the Islamic Community in Montenegro is authoritative.",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://www.monteislam.com/vaktija",
+     "source_type": "secondary",
+     "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori), Vaktija",
+     "quote": "Podgorica sutra Zora04:57Zora04:56Akšam16:23",
+     "quote_language": "sr-Latn-ME",
+     "quote_gloss_en": "Podgorica, tomorrow: Fajr 04:57 ... Maghrib 16:23 (daily overview).",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "Podgorica is the reference city of the Islamic Community in Montenegro takvim; the portal states 19.5/17.5 deg and standard Asr for it.",
+    "doubts": [
+     "monteislam.com describes itself as an Islamic web portal and defers to the Islamic Community's takvim; it may not be the Islamic Community's own site, so the angles are marked secondary.",
+     "Sunrise/Dhuhr/Maghrib minute offsets (back-calculated earlier at about -8/+1/+8 min) are not stated on the page."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "ME/cetinje",
+   "applies": "national",
+   "authority_id": "a1",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "other"
+   ],
+   "claims": [
+    {
+     "authority_id": "a1",
+     "about": "parameters",
+     "source_url": "https://www.monteislam.com/vaktija",
+     "source_type": "secondary",
+     "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori), Vaktija",
+     "quote": "Vremena se računaju za Podgorica (19.5° za zoru, 17.5° za jaciju, standardna ikindija), a ostala mjesta se pomjeraju za utvrđen broj minuta — isto kako je objavljeno u zvaničnom takvimu.",
+     "quote_language": "sr-Latn-ME",
+     "quote_gloss_en": "Times are calculated for Podgorica (19.5 deg for Fajr, 17.5 deg for Isha, standard Asr), and other places are shifted by a fixed number of minutes, the same as published in the official takvim.",
+     "supports": {
+      "fajr_angle": 19.5,
+      "isha_angle": 17.5,
+      "asr_school": "standard"
+     },
+     "retrieved_at": "2026-11-22"
+    },
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://www.monteislam.com/vaktija",
+     "source_type": "secondary",
+     "publisher": "monteislam.com (Prvi Islamski Web Portal u Crnoj Gori), Vaktija",
+     "quote": "Obračun je usklađen sa zvanično objavljenim vremenima; za konačnu potvrdu mjerodavan je takvim Islamske zajednice u Crnoj Gori.",
+     "quote_language": "sr-Latn-ME",
+     "quote_gloss_en": "The calculation is aligned with the officially published times; for final confirmation the takvim of the Islamic Community in Montenegro is authoritative.",
+     "supports": {},
+     "retrieved_at": "2026-11-22"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Nothing suggests a separate authority for Cetinje; the national takvim (computed for Podgorica and shifted by minutes) applies, but Cetinje is not among the 12 places listed.",
+    "doubts": [
+     "The vaktija lists 12 places (Podgorica, Bar, Ulcinj, Pljevlja, Nikšić, Herceg Novi, Bijelo Polje, Berane, Petnjica, Plav, Gusinje, Rožaje) but not Cetinje, so its minute shift from Podgorica is not published; Cetinje lies about 0.35 deg west of Podgorica (roughly +1 min).",
+     "Same source caveat as Podgorica: the portal may not be the Islamic Community's own site."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

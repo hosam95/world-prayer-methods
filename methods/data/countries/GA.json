@@ -1,0 +1,190 @@
+{
+ "iso2": "GA",
+ "country": "Gabon",
+ "parts": {
+  "authority": {
+   "run": {
+    "dir": "data\\runs\\claude-authority",
+    "attempts": 1,
+    "secs": null,
+    "split_at_utc": "2026-11-22T21:00:24Z"
+   },
+   "schema_errors": [],
+   "qwen": {
+    "iso2": "GA",
+    "authorities": [
+     {
+      "id": "a1",
+      "name": "Supreme Council of Islamic Affairs of Gabon (CSAIG)",
+      "name_original": "Conseil supérieur des affaires islamiques du Gabon",
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+     }
+    ],
+    "claims": [
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.gabonreview.com/gabon-limam-oceni-annonce-le-debut-du-mois-de-ramadan/",
+      "source_type": "secondary",
+      "publisher": "Gabonreview",
+      "quote": "Le président du Conseil supérieur des affaires islamiques du Gabon l’a annoncé à travers une allocution de circonstance en fin d’après-midi.",
+      "quote_language": "fr",
+      "quote_gloss_en": "The president of the Supreme Council of Islamic Affairs of Gabon announced it [the start of Ramadan] in a speech late in the afternoon.",
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+     }
+    ],
+    "city_exceptions": [],
+    "findings": [],
+    "qwen_judgment": {
+     "confidence": "low",
+     "reasoning": "The CSAIG is Gabon's national Islamic council and announces the start and end of Ramadan; no prayer timetable or method published by it was found.",
+     "doubts": [
+      "No CSAIG prayer timetable, website or calendar was found online; its role in prayer times is not shown.",
+      "Community = Sunni is an assumption from context, not quoted.",
+      "AlAdhan's Egyptian default is not evidence."
+     ],
+     "contested": false
+    }
+   },
+   "earlier_claims": []
+  },
+  "params": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-22T21:00:25Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a1",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": null
+     },
+     "official_timetable_url": null,
+     "claims": [],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "No parameters published by the CSAIG were found; searches returned only IslamicFinder-type calculators and Ramadan-date news.",
+      "doubts": [
+       "Fajr, Isha, Asr school and offsets of the CSAIG are unknown.",
+       "Libreville is at 0.4 N, so no high-latitude rule is needed."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   }
+  }
+ },
+ "schema_errors": [],
+ "complete": true,
+ "waiting_for": [],
+ "qwen": {
+  "iso2": "GA",
+  "authorities": [
+   {
+    "id": "a1",
+    "name": "Supreme Council of Islamic Affairs of Gabon (CSAIG)",
+    "name_original": "Conseil supérieur des affaires islamiques du Gabon",
+    "type": "religious_council",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    }
+   }
+  ],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://www.gabonreview.com/gabon-limam-oceni-annonce-le-debut-du-mois-de-ramadan/",
+    "source_type": "secondary",
+    "publisher": "Gabonreview",
+    "quote": "Le président du Conseil supérieur des affaires islamiques du Gabon l’a annoncé à travers une allocution de circonstance en fin d’après-midi.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The president of the Supreme Council of Islamic Affairs of Gabon announced it [the start of Ramadan] in a speech late in the afternoon.",
+    "supports": {},
+    "retrieved_at": "2026-11-22"
+   }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+   "confidence": "low",
+   "reasoning": "authorities: The CSAIG is Gabon's national Islamic council and announces the start and end of Ramadan; no prayer timetable or method published by it was found. | a1: No parameters published by the CSAIG were found; searches returned only IslamicFinder-type calculators and Ramadan-date news.",
+   "doubts": [
+    "No CSAIG prayer timetable, website or calendar was found online; its role in prayer times is not shown.",
+    "Community = Sunni is an assumption from context, not quoted.",
+    "AlAdhan's Egyptian default is not evidence.",
+    "Fajr, Isha, Asr school and offsets of the CSAIG are unknown.",
+    "Libreville is at 0.4 N, so no high-latitude rule is needed."
+   ],
+   "contested": false,
+   "contested_doubts": []
+  }
+ },
+ "script_judgment": {
+  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1)",
+  "authorities": {
+   "a1": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "national",
+    "aladhan_equivalent": null
+   }
+  },
+  "claim_status_counts": {
+   "verified": 1
+  },
+  "claims": [
+   {
+    "source_url": "https://www.gabonreview.com/gabon-limam-oceni-annonce-le-debut-du-mois-de-ramadan/",
+    "domain": "gabonreview.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   }
+  ]
+ },
+ "overall_judgment": {
+  "agreement": "contested",
+  "certainty": "low",
+  "needs_human": true,
+  "flags": []
+ }
+}
