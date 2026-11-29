@@ -373,25 +373,44 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:15Z",
-  "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "computed_at_utc": "2026-11-29T07:44:36Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
     "tier": "T3",
     "reasons": [
-     "no verified primary claim",
      "no verified primary claim states ['fajr_angle', 'isha_angle']",
      "only one domain states ['isha_angle']"
     ],
     "scope": "city_list",
+    "parameters": {
+     "fajr_angle": 19,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -3,
+      "dhuhr": 5,
+      "asr": 0,
+      "maghrib": 5,
+      "isha": 0
+     },
+     "notes": "Values from secondary sources only (bladi.net says its Morocco default is calibrated on Habous publications). The Ministry portal is in maintenance; its home page shows the official timetable with a monthly JSON file (data/horaires-YYYY-MM.json, 190 places) that includes Laayoune (العيون), Smara, Boujdour, Tarfaya, Dakhla, Lagouira, Aousserd, Bir Gandouz, Bir Anzarane, Tifariti, Boukraa, Guelta Zemmour, Amgala, Akhfennir. The old URL habous.gov.ma/prieres/horaire-des-communes.html now returns 404. No methodology text from the Ministry found."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "unreadable": 2,
-   "verified": 3,
-   "rejected": 1
+   "unreadable": 7,
+   "verified": 7,
+   "rejected": 2
   },
   "claims": [
    {
@@ -453,11 +472,123 @@
     "reasons": [
      "quote not found in page"
     ]
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EH/boujdour"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "EH/boujdour"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ],
+    "from_city": "EH/boujdour"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ],
+    "from_city": "EH/boujdour"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EH/dakhla"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ],
+    "from_city": "EH/dakhla"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EH/laayoune-el-aaiun"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ],
+    "from_city": "EH/laayoune-el-aaiun"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EH/smara"
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-10.json",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ],
+    "from_city": "EH/smara"
    }
   ]
  },
  "overall_judgment": {
-  "agreement": "contested",
+  "agreement": "disagree",
   "certainty": "low",
   "needs_human": true,
   "flags": []

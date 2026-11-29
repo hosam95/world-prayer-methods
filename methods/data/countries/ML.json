@@ -454,7 +454,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "computed_at_utc": "2026-11-29T07:44:39Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -466,6 +466,19 @@
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary HCIM source found; no official timetable page exists online. Fajr/Isha angles come only from secondary Bamako timetable sites (Muslim World League values). No high-latitude rule is relevant at Mali's latitudes (max ~16.8°N). Imsak is shown as 10 minutes before Fajr on heure-priere.org, but that is a site convention, not an HCIM ruling."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -474,6 +487,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No official timetable or methodology page of the Ministère des Affaires religieuses, du Culte et des Coutumes (Mali) was found, and no primary (ministry/gazette) statement of angles, offsets or a high-latitude rule. Only secondary signal: the prayer app Gotopray states its default calculation method for Bamako, Mali is the Muslim World League (Ligue islamique mondiale), i.e. Fajr 18° / Isha 17° per standard method tables, but the page is behind a bot challenge so the quote could not be machine-verified, and it is an app default, not an authority statement. AlAdhan's official methods list (api.aladhan.com/v1/methods) contains no Mali-specific method. Mali's max major-city latitude (~16.8°) is far below the ~48.5° where high-latitude rules kick in, so a high-latitude rule is unlikely to be in practical use there."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },

@@ -657,18 +657,29 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:25Z",
+  "computed_at_utc": "2026-11-29T07:44:43Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T4)",
   "authorities": {
    "a1": {
     "tier": "T3",
     "reasons": [
-     "no verified primary claim",
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 15,
+     "isha_angle": 15,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "FCNA General Body Meeting Oct 27-29, 2017: 15° for both Fajr and Isha in the USA, throughout the year. FCNA also recommends (not requires) delaying Fajr/Isha and hastening the start of fasting by a few minutes where observation allows; no fixed minutes given. Earlier positions: 18/18 (2010, per ICOP) and 17.5/15 or moonsighting.com functions (2011, per ICOP)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -677,12 +688,32 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Up to 55°: seasonal functions of latitude and day of year, compared with 18° (Fajr = later, Isha = earlier of the two). 55-60°: also 1/7 of the night (Fajr = later of Subh Sadiq and last 1/7; Isha = earlier of Shafaq and first 1/7). Above 60°: compute at 60° with the 1/7 rule in summer.",
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 5,
+      "asr": 0,
+      "maghrib": 3,
+      "isha": 0
+     },
+     "notes": "Fajr/Isha are not fixed angles: curve-fitted functions of latitude and season (Shaukat), bounded by 18° up to 55°. Isha uses Shafaq Ahmer in summer and Abyad in winter ('Shafaq General' option also described). Asr factor 1 (Shafi'i/Maliki/Hanbali) or 2 (Hanafi), user-selectable; Ja'fari 4/7 and Maghrib +17 min. Zero offsets mean none stated."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "unreadable": 4,
-   "verified": 13
+   "unreadable": 5,
+   "verified": 25
   },
   "claims": [
    {
@@ -861,6 +892,146 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ],
+    "from_city": "US/anchorage"
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islamic_Community_Center_of_Anchorage_Alaska",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "US/anchorage"
+   },
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ],
+    "from_city": "US/austin"
+   },
+   {
+    "source_url": "https://www.moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ],
+    "from_city": "US/austin"
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ],
+    "from_city": "US/bakersfield"
+   },
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "US/dallas"
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/dearborn",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "US/detroit"
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ],
+    "from_city": "US/miami"
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "US/minneapolis-saint-paul"
+   },
+   {
+    "source_url": "https://mcceastbay.org/prayer-guidelines/",
+    "domain": "mcceastbay.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "US/oakland"
+   },
+   {
+    "source_url": "https://mcceastbay.org/prayer-guidelines/",
+    "domain": "mcceastbay.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "US/oakland"
+   },
+   {
+    "source_url": "https://mcceastbay.org/prayer-guidelines/",
+    "domain": "mcceastbay.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "US/oakland"
+   },
+   {
+    "source_url": "https://idrismosque.com/",
+    "domain": "idrismosque.com",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "US/seattle"
    }
   ]
  },

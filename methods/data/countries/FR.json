@@ -511,9 +511,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "computed_at_utc": "2026-11-29T07:44:36Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T3)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -521,6 +521,19 @@
      "verified claims disagree on ['fajr_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "From 2012 secondary press (Saphirnews, quoting the GMP denying a change from 18°). Al-Kanz (2012) reported the GMP used 15° in summer (a reader comment there says 15° Fajr / 13° Isha). At 18° Paris has no end of astronomical twilight around the June solstice, so some summer rule must exist; it is undocumented."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -531,11 +544,24 @@
      "only one domain states ['isha_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 12,
+     "isha_angle": 12,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "12° gives a Fajr/Isha all year in mainland France. Saphirnews quotes the UOIF president that 18° cannot be kept all year, one reason for choosing 12°. Secondary sources only."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 10
+   "verified": 14
   },
   "claims": [
    {
@@ -627,6 +653,52 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://mawaqit.net/fr/mosquee-en-nour-marseille-13003-france-1",
+    "domain": "mawaqit.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ],
+    "from_city": "FR/marseille"
+   },
+   {
+    "source_url": "https://mawaqit.net/fr/mosquee-dair-bel-marseille-13011-france",
+    "domain": "mawaqit.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ],
+    "from_city": "FR/marseille"
+   },
+   {
+    "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+    "domain": "grandemosqueedeparis.fr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "FR/paris"
+   },
+   {
+    "source_url": "https://mawaqit.net/fr/mosquee-al-fath-toulouse-31200-france",
+    "domain": "mawaqit.net",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [
+     "found in the page source (script or attribute), not in the visible text"
+    ],
+    "from_city": "FR/toulouse"
    }
   ]
  },

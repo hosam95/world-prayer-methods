@@ -68,15 +68,33 @@ def normalize_text(s):
     return re.sub(r"\s+", " ", s.casefold()).strip()
 
 
+MIN_SPACELESS_CHARS = 30
+_CITATION = re.compile(r"\[(?:\d+|[a-z]|citation needed|note \d+)\]")
+
+
+def _loose(s):
+    """Drop wiki citation markers ([4], [a], [citation needed]) and the spaces that extraction puts inside
+    brackets or before punctuation ("( Turkish : x )" -> "(Turkish: x)"). Applied to quote and page alike."""
+    s = _CITATION.sub("", s)
+    s = re.sub(r"([(\[])\s+", r"\1", s)
+    s = re.sub(r"\s+([)\],.;:!?])", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
 def quote_in_text(quote, page_text):
     """True when the normalised quote occurs in the normalised page. Pages often break a sentence across
     markup, so a quote also passes when every one of its fragments (split on . ; : and line breaks) occurs
     in the page in order. Punctuation at either end of the quote is ignored, and an ellipsis (... or …)
     inside it marks an omission."""
-    q, p = normalize_text(quote).strip(_EDGE_PUNCT), normalize_text(page_text)
+    q, p = _loose(normalize_text(quote)).strip(_EDGE_PUNCT), _loose(normalize_text(page_text))
     if not q:
         return False
     if q in p:
+        return True
+    # Text extraction joins or splits words ("Valg en by" vs "Valgenby", widget names without spaces).
+    # Ignoring whitespace keeps the exact character sequence, so a long quote cannot pass by accident.
+    qs = re.sub(r"\s", "", q)
+    if len(qs) >= MIN_SPACELESS_CHARS and qs in re.sub(r"\s", "", p):
         return True
     parts = [x.strip().strip(_EDGE_PUNCT) for x in re.split(r"\.\.\.|…|[.;:\n]| - ", q)]
     parts = [x for x in parts if x]
@@ -539,6 +557,44 @@ def authority_tier(authority, claims, timetable_check=None):
     if single_domain:
         reasons.append(f"only one domain states {single_domain}")
     return "T3", reasons
+
+
+PARAM_TEXT = ("asr_school",)
+
+
+def fill_parameters(params, claims):
+    """Parameters the authority answer left null but its verified primary claims state (for example a value
+    found only in a city deep check). Fills a value only when every verified primary claim that states it
+    agrees; a disagreement is left to param_conflicts (T4). claims: [(claim, verification)].
+    Returns (parameters, {name: [source_url, ...]} for each filled value)."""
+    params, filled = dict(params or {}), {}
+    for k in PARAM_NUMBERS + PARAM_TEXT:
+        if params.get(k) is not None:
+            continue
+        vals = [((c.get("supports") or {}).get(k), c["source_url"]) for c, v in claims
+                if v["status"] == "verified" and effective_source_type(c, v) == "primary"
+                and (c.get("supports") or {}).get(k) is not None]
+        if not vals:
+            continue
+        first = vals[0][0]
+        same = (lambda x: same_number(x, first)) if k in PARAM_NUMBERS else (lambda x: x == first)
+        if all(same(x) for x, _ in vals):
+            params[k] = first
+            filled[k] = sorted({u for _, u in vals})
+    return params, filled
+
+
+def unsupported_parameters(params, claims):
+    """Fajr/Isha/Maghrib values in the answer that no verified claim states (the agent's value with no
+    checkable source). They stay in the record but are listed, so an export never presents them as sourced."""
+    verified = [c for c, v in claims if v["status"] == "verified"]
+    return [k for k in PARAM_NUMBERS if (params or {}).get(k) is not None
+            and not any(same_number((c.get("supports") or {}).get(k), params[k]) for c in verified)]
+
+
+def covers_city(authority, city_id):
+    """Whether an authority's own record says it covers a city: national scope, or the city in its list."""
+    return authority.get("scope") == "national" or city_id in (authority.get("cities") or [])
 
 
 TIER_STRONG = {"T1", "T2"}

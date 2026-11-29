@@ -403,23 +403,35 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "computed_at_utc": "2026-11-29T07:44:41Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
     "tier": "T3",
     "reasons": [
-     "no verified primary claim",
      "no verified primary claim states ['fajr_angle', 'isha_interval_min']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18.5,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Isha computed as 90 minutes after Maghrib on normal days; the PrayTimes table for the Makkah/Umm al-Qura row also shows '120 min during Ramadan' (secondary source, not quoted as a claim). PrayTimes historical note: Fajr angle was 19 degrees before Muharram 1430H (December 2008). Asr 'standard' rests on a single search-snippet source (prayertimeshub.com), not a fetched page. No source found for minute offsets (ihtiyat) or a high-latitude rule; Saudi cities all lie below ~28.4N so no published rule is expected. The official ummulqura.org.sa pages are client-side rendered and contain no methodology text, so no primary quote of the angles exists."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
    "unreadable": 4,
-   "verified": 4,
+   "verified": 11,
    "rejected": 1
   },
   "claims": [
@@ -513,6 +525,76 @@
     "reasons": [
      "too little text extracted"
     ]
+   },
+   {
+    "source_url": "https://www.sistani.org/arabic/qa/0268/",
+    "domain": "sistani.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SA/al-ahsa"
+   },
+   {
+    "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+    "domain": "okaz.com.sa",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SA/al-ahsa"
+   },
+   {
+    "source_url": "https://www.okaz.com.sa/local/saudi-arabia/2232065",
+    "domain": "okaz.com.sa",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SA/al-ahsa"
+   },
+   {
+    "source_url": "https://www.al-madina.com/ampArticle/727314",
+    "domain": "al-madina.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SA/mecca"
+   },
+   {
+    "source_url": "https://www.al-madina.com/ampArticle/727314",
+    "domain": "al-madina.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SA/medina"
+   },
+   {
+    "source_url": "https://praytimes.org/docs/calculation",
+    "domain": "praytimes.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SA/medina"
+   },
+   {
+    "source_url": "https://www.almowaten.net/2021/04/%D9%85%D9%88%D8%B9%D8%AF-%D8%A3%D8%B0%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%BA%D8%B1%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3-%D9%85%D9%86-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-2/",
+    "domain": "almowaten.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SA/medina"
    }
   ]
  },

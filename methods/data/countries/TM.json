@@ -694,7 +694,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "computed_at_utc": "2026-11-29T07:44:42Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2, a4)",
   "authorities": {
@@ -704,6 +704,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary publication of the Mavarannahr Board (Tashkent) on its prayer-time calculation method was located. Its apparent domains mawarannahr.uz (now a perfume brand) and muftiyat.uz (fetch failed) did not yield content. Secondary aggregator muwaqqit.net attributes Turkmenistan/Uzbekistan city times to the 'Spiritual Administration of Muslims of Russia' method (Fajr 16°, Isha 15°, Hanafi, middle of night), but this is the aggregator's attribution, not the board's published method, so no value is assigned to a1."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -712,6 +725,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No prayer timetable or calculation method published by the Council of Religious Affairs (Gengesh) or the Turkmen Kaziat was found online; searches in Turkmen and Russian returned only third-party calculators (ihadis.com, IslamicFinder) and the Namaz wagty app (a4), whose 'approved' claim names no approving body."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a3": {
@@ -721,6 +747,26 @@
      "only one domain states ['fajr_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -7,
+      "dhuhr": 5,
+      "asr": 4,
+      "maghrib": 7,
+      "isha": 0
+     },
+     "notes": "Diyanet itself publishes Turkmenistan cities on namazvakitleri.diyanet.gov.tr (country id 159, e.g. Askabat 16408, also Atamyrat, Balkanabat, Bayramaly, Charjew ...), so the aggregator namazvakitleri.com.tr is not needed. Unsourced back-calculation (not evidence): Diyanet Askabat 2026-10-27 showed Imsak 05:58, Gunes 07:19 (astronomical 07:26), Ogle 12:55, Ikindi 15:53, Aksam 18:21 (astronomical sunset 18:14), Yatsi 19:37 = sun -18.1 deg at Imsak, -17.0 deg at Yatsi, Asr = 1x shadow +4 min, Dhuhr = solar noon +5 min. Isha 17 deg and standard Asr are widely attributed to Diyanet but no quotable page was found in this run."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a4": {
@@ -729,11 +775,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Google Play listing (package com.akyolnm, publisher shown as celocity) claims 'approved' (tassyklanan) prayer times for any place in Turkmenistan but names neither the approving body nor any calculation parameter; the RuStore listing of the same package asks users to report wrong times. Times could be compared against the app to back-calculate its method; not done here."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 11
+   "verified": 27
   },
   "claims": [
    {
@@ -834,6 +893,166 @@
     "authority_id": "a4",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/andalyp"
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Turkmenistan",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/andalyp"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/asgabat-ashgabat"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/asgabat-ashgabat"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/balkanabat"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/balkanabat"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16415/tasauz-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/dashoguz"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/dashoguz"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16410/kohne-urgenc-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/konye-urgench"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/konye-urgench"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16411/merv-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/mary"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/mary"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/18938/turkmenabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/turkmenabat"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/turkmenabat"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16412/turkmenbasi-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/turkmenbashy"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/16408/askabat-icin-namaz-vakti",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TM/turkmenbashy"
    }
   ]
  },

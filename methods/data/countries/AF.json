@@ -357,23 +357,34 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "computed_at_utc": "2026-11-29T07:44:34Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
     "tier": "T3",
     "reasons": [
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No methodology statement is published on mohia.gov.af; the official timetable is a 1-page scanned PDF with no text layer, so no primary quote of the angles could be obtained. Secondary sources (afghanistan.af, PrayTimes) agree on University of Islamic Sciences, Karachi method for Afghanistan: Fajr 18 deg, Isha 18 deg, Maghrib at sunset, Asr shadow 2x (Hanafi, described as مستحب/mustahab). A Shia portal also lists the Tehran method (Fajr 16, Isha 14) for Ja'fari communities in Afghanistan. No fixed minute offsets, ihtiyat or high-latitude rule found (max city latitude 36.7 deg, so high-latitude handling is likely irrelevant in practice)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 6,
-   "rejected": 1
+   "verified": 10
   },
   "claims": [
    {
@@ -438,10 +449,38 @@
     "source_type": "secondary",
     "about": "parameters",
     "authority_id": "a1",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ]
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "AF/charikar"
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/afghanistan/1140026/herat",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "AF/herat"
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/afghanistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "AF/herat"
    }
   ]
  },

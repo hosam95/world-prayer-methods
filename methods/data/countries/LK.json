@@ -226,7 +226,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "computed_at_utc": "2026-11-29T07:44:38Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -236,11 +236,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "ACJU publishes zone tables (13 district zones), not angles. The tables state they follow the calculations of the late M.I. Abdus Samad Makdoomi. Each table adds a height correction for apartments (Fajr/Sunrise -1 or -2 min, Maghrib/Isha +1 or +2 min by storey) and asks that Sahr end 2 minutes before Fajr. Unsourced back-calculation (Colombo, 13 Oct 2026 table: Fajr 4:40, Isha 7:07, Asr 3:17) gives roughly Fajr ~19.9 deg, Isha ~18.2 deg, standard (shadow 1x) Asr; this is NOT evidence."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 2,
+   "verified": 8,
    "rejected": 2
   },
   "claims": [
@@ -283,6 +296,66 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/12.-Galle-District-Matara-District-Sri-lanka-Hanafi__11_011.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LK/galle"
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/01.-Colombo-11.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LK/galle"
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/01.-Colombo-11.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LK/galle"
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/02.-Jaffna-11.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LK/jaffna"
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/07.-Kandy-11.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LK/kandy"
+   },
+   {
+    "source_url": "https://www.acju.lk/wp-content/uploads/2026/10/01.-Colombo-11.pdf",
+    "domain": "acju.lk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LK/sri-jayawardenepura-kotte-colombo"
    }
   ]
  },

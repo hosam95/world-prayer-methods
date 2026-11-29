@@ -429,7 +429,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:25Z",
+  "computed_at_utc": "2026-11-29T07:44:43Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -439,6 +439,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Timetable cities: Aden, Mukalla, Seiyun, Marib, Al-Ghaydah, Al-Hawtah; Aden table prepared by Salem Al-Juaidi; the 'approved Yemeni standard' is not described. Sample 2026-10-27 Aden (12.85N 44.983E): Fajr 4:47, Sunrise 5:52, Dhuhr 11:46, Asr 3:04, Maghrib 5:36, Isha 6:43."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -447,12 +460,25 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Timetable selectable for ~30 governorates/cities, years 2021-2026. Sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40 (Isha 54 min after Maghrib). No method statement on the page."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 6,
-   "rejected": 3
+   "verified": 11,
+   "rejected": 4
   },
   "claims": [
    {
@@ -541,6 +567,68 @@
     "reasons": [
      "quote not found in page"
     ]
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "YE/aden-adan"
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "YE/hawrah"
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "YE/hawrah"
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "YE/hawrah"
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "YE/hodeidah"
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "YE/ta-izz"
    }
   ]
  },

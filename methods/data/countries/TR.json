@@ -615,7 +615,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "computed_at_utc": "2026-11-29T07:44:42Z",
   "country_tier": "T1",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -625,12 +625,32 @@
      "official timetable reproduced"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -7,
+      "dhuhr": 5,
+      "asr": 4,
+      "maghrib": 7,
+      "isha": 0
+     },
+     "notes": "Diyanet's official temkin page (per 1982 Din İşleri Yüksek Kurulu decision, applied since 1983): 7 min temkin on sunrise (shown 7 min earlier) and sunset (Maghrib shown 7 min after sunset), 4 min for Asr, Dhuhr starts 5 min after zenith; no temkin for imsak/Isha. Official city pages corroborate: e.g. Diyadin 'Astronomik Güneş Doğuş 06:12' vs 'Güneş 06:05', 'Astronomik Güneş Batış 17:32' vs 'Akşam 17:39'. Fajr 18° / Isha 17° values are not stated on any page found on diyanet.gov.tr itself; they are stated by third parties describing the Diyanet method. Fazilet Takvimi (rival, non-official calendar) claims Diyanet lowered imsak from -19° to -18° in 1983 and objects to that. No Ramadan-specific change found."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 11,
-   "rejected": 2
+   "verified": 17,
+   "rejected": 13
   },
   "claims": [
    {
@@ -753,6 +773,198 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9146/adana-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/adana"
+   },
+   {
+    "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TR/ankara"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9225/antalya-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/antalya"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9225/antalya-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/antalya"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9402/diyarbakir-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TR/diyarbakir"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9479/gaziantep-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TR/gaziantep"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/20089/hatay-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/hatay"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/20089/hatay-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/hatay"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/9541/istanbul-prayer-times",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TR/istanbul"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9577/kahramanmaras-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/kahramanmaras"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9703/malatya-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TR/malatya"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9737/mersin-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/mersin"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9737/mersin-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/mersin"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9819/samsun-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/samsun"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9819/samsun-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/samsun"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9831/sanliurfa-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "TR/sanlurfa"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9930/van-namaz-vakitleri",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TR/van"
    }
   ]
  },

@@ -531,7 +531,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "computed_at_utc": "2026-11-29T07:44:38Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a2)",
   "authorities": {
@@ -539,10 +539,29 @@
     "tier": "T3",
     "reasons": [
      "no verified primary claim",
-     "no verified primary claim states ['fajr_angle']",
-     "only one domain states ['fajr_angle']"
+     "no verified primary claim states ['fajr_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 15,
+      "sunrise": 0,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+     },
+     "notes": "The 15-minute Fajr value is an optional religious precaution (ihtiyat) that makes the time LATER (+15), described by the US office of the same Marja'iyya as 'approximately 15 minutes', equivalent to a 16-degree angle. Isha angle/interval, Maghrib rule, Asr school, and high-latitude rule could not be verified within budget: nojumi.org (the authority's own site, English and Arabic) is JavaScript-rendered and only page titles could be retrieved; no static methodology page or PDF calendar was found. The Arabic timetable UI lists غروب (sunset) and المغرب (Maghrib) as separate rows, suggesting Maghrib is computed after sunset, but no value was stated."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -551,12 +570,25 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No calculation-methodology or timetable page found on the official site (h-iftaa.com), which hosts only fatwas and news. Per Wikipedia, the Dar al-Ifta was abolished in 1976 and its religious role passed to the Iraqi Ministry of Endowments and Religious Affairs (وزارة الأوقاف والشؤون الدينية), which likely publishes the official Iraqi prayer calendar — should be checked in a separate record. The ITL hint (Fajr 20 / Isha 18 for Iraq) is unsourced secondary information and was not used."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
    "rejected": 5,
-   "verified": 4
+   "verified": 9
   },
   "claims": [
    {
@@ -649,6 +681,56 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://apps.apple.com/us/app/id1497907678",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IQ/ad-diwaniyah"
+   },
+   {
+    "source_url": "https://apps.apple.com/us/app/id1497907678",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IQ/baghdad-baghdad"
+   },
+   {
+    "source_url": "https://rudaw.net/english/middleeast/iraq/28032024",
+    "domain": "rudaw.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IQ/baghdad-baghdad"
+   },
+   {
+    "source_url": "https://apps.apple.com/us/app/id1497907678",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IQ/basra"
+   },
+   {
+    "source_url": "https://apps.apple.com/us/app/id1497907678",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IQ/basra"
    }
   ]
  },

@@ -417,7 +417,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "computed_at_utc": "2026-11-29T07:44:39Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -427,12 +427,25 @@
      "verified claims disagree on ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 19,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary ministry document stating the angles was found; the habous.gov.ma timetable pages contain no methodology text. Fajr 19 / Isha 17 per Aladhan/AlAdhan method 21 ('Morocco') and calendriermaroc.com; aw9atsalat.com conflicts (18°/18°). AlAdhan method 21 has no Maghrib offset, but the ITL table hints (unsourced) at +5 min on Dhuhr/Maghrib — unverified. Asr: Morocco is Maliki; secondary source states the 1x (standard) shadow rule. No high-latitude rule or Ramadan-specific rule verified (max latitude ~36°N is far below high-latitude thresholds)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "unreadable": 2,
-   "verified": 8
+   "unreadable": 4,
+   "verified": 11
   },
   "claims": [
    {
@@ -528,6 +541,60 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://e-services.ma/infos-pratiques/horaires-priere-maroc/",
+    "domain": "e-services.ma",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "MA/agadir"
+   },
+   {
+    "source_url": "https://www.wadifapublic.ma/fr/horaires-priere-maroc/casablanca",
+    "domain": "wadifapublic.ma",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ],
+    "from_city": "MA/casablanca"
+   },
+   {
+    "source_url": "https://heure-de-priere.com/maroc/casablanca",
+    "domain": "heure-de-priere.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "MA/casablanca"
+   },
+   {
+    "source_url": "https://habous.gov.ma/fr/horaires-de-pri%C3%A8re.html",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ],
+    "from_city": "MA/rabat"
+   },
+   {
+    "source_url": "https://www.communesmaroc.com/fr/commune/tanger/prayer-times",
+    "domain": "communesmaroc.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "MA/tangier"
    }
   ]
  },

@@ -1243,17 +1243,29 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "computed_at_utc": "2026-11-29T07:44:40Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2, a3)",
   "authorities": {
    "a1": {
     "tier": "T3",
     "reasons": [
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "All values rest on secondary sources; the Ministry (mra.gov.pk) was unreachable and no primary methodology page or official timetable URL was found. A Lahore site reports a standard 1-minute Ehtiyat added before the Maghrib Azan, but it is not ministry-sourced and is not asserted here. No high-latitude rule or Ramadan Isha change documented for this authority."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -1262,16 +1274,48 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The Central Ruet-e-Hilal Committee (Markazi Ruet-e-Hilal Committee) is a crescent-moon sighting body that announces the start of Islamic months (Ramadan, Shawwal, Muharram, etc.) under the Pakistan Ruet-e-Hilal Act, 2023; it is not a prayer-time calculation authority and no primary publication of its own states any Fajr/Isha angles, Asr school, high-latitude rule, or minute offsets. No national prayer timetable is published by it or by MoRA; the de-facto convention in Pakistan is the University of Islamic Sciences, Karachi method (attributed to other authorities a1/a3 in this project)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a3": {
     "tier": "T3",
     "reasons": [
      "no verified primary claim",
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 1,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+     },
+     "notes": "Maghrib is sunset itself (PrayTimes table: '= Sunset'); no interval after sunset is defined by the method. The +1 minute on Dhuhr is described by secondary method pages as a built-in ihtiyat of the Karachi preset so Dhuhr never falls before true zawal; it is not documented by the university. No Ramadan change to Isha (angle, not interval) and no high-latitude rule found in any source examined. No primary methodology document from the university was located."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a4": {
@@ -1280,12 +1324,25 @@
      "official timetable reproduced"
     ],
     "scope": "city_list",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": "If white twilight (18°) never sets but red twilight does: Maghrib after sunset, Isha after red twilight (degree not fixed, observation-based, reported between 5.16 and 12), Fajr 1.5 hours before sunrise, sehri ends 2 hours before sunrise. If even red twilight never sets: Maghrib after sunset, Isha 1 hour after Maghrib, Fajr 1.5 hours before sunrise, sehri ends 2 hours before sunrise.",
+     "offsets_min": null,
+     "notes": "Darul Ifta of the seminary declares the chart shows the exact start times (عین ابتدائی وقت) and readers must apply precaution of a few minutes, at least 3: sehri ends >=3 min before Fajr, iftar >=3 min after sunset, adhan delayed 3 min. Secondary comparison (ezanim.app) finds the published Banuri Town timetable matches the 18°/18° calculation with a 0-minute difference, so no baked-in ihtiyat in the published table. Dhuhr time begins 5 minutes after zawal per the same fatwa; the table's زوال column prints zawal itself. A 15° opinion (Muftee Rashid Ahmed) is mentioned in the fatwa but explicitly not the institution's mufti-bih position. No Ramadan-specific Isha change found."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 22,
-   "rejected": 3
+   "verified": 29,
+   "rejected": 1
   },
   "claims": [
    {
@@ -1375,10 +1432,8 @@
     "source_type": "secondary",
     "about": "parameters",
     "authority_id": "a1",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ]
+    "status": "verified",
+    "reasons": []
    },
    {
     "source_url": "https://www.mora.gov.pk/Detail/ZTNhOGU5YjEtZTBmMy00OWQ2LWJlNmMtNWUxNzBkNGJmY2Nl",
@@ -1431,10 +1486,8 @@
     "source_type": "secondary",
     "about": "parameters",
     "authority_id": "a3",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ]
+    "status": "verified",
+    "reasons": []
    },
    {
     "source_url": "https://ezanim.app/prayer-times/india",
@@ -1442,10 +1495,8 @@
     "source_type": "secondary",
     "about": "parameters",
     "authority_id": "a3",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ]
+    "status": "verified",
+    "reasons": []
    },
    {
     "source_url": "https://ezanim.app/prayer-times/india",
@@ -1518,6 +1569,58 @@
     "authority_id": "a4",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/pakistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "PK/abbottabad"
+   },
+   {
+    "source_url": "https://islamicprayerstimes.com/world/pakistan",
+    "domain": "islamicprayerstimes.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "PK/abbottabad"
+   },
+   {
+    "source_url": "https://www.banuri.edu.pk/namaz-times",
+    "domain": "banuri.edu.pk",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "PK/karachi"
+   },
+   {
+    "source_url": "https://www.banuri.edu.pk/namaz-times",
+    "domain": "banuri.edu.pk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "PK/karachi"
+   },
+   {
+    "source_url": "https://banuri.edu.pk/namaz-times",
+    "domain": "banuri.edu.pk",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "PK/karachi"
    }
   ]
  },

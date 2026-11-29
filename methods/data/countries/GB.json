@@ -1025,9 +1025,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:16Z",
+  "computed_at_utc": "2026-11-29T07:44:37Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 city_list (T4), a2 community (T4), a3 community (T3), a4 community (T4)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -1035,6 +1035,26 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "city_list",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Not angle-based: Fajr (daybreak) and Isha are taken from the Hizbul Ulama observation timetable, including the summer months.",
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -3,
+      "dhuhr": 5,
+      "asr": 0,
+      "maghrib": 3,
+      "isha": 0
+     },
+     "notes": "Sunrise, Zuhr, Asr and sunset from HMNAO; sunrise -3 and sunset +3 to cover the whole M25 region; Zuhr +5. Both Asr times (Mithl 1 and Mithl 2) are published, so asr_school is null."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -1043,6 +1063,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Observation-based (mushahadah, Sep 1987 to Aug 1988) tables with no fixed angle; reported to vary between about 12 and 16 degrees.",
+     "offsets_min": null,
+     "notes": "Timetables come from naked-eye observation, not a formula. Criticised by other scholars (e.g. a Darul Uloom Deoband answer)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a3": {
@@ -1053,6 +1086,26 @@
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Up to 55 deg: compare 18 deg with a latitude/season function, take the later Fajr and the earlier Isha. 55-60 deg: also compute 1/7 of the night; Fajr = later, Isha = earlier of the two.",
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 5,
+      "asr": 0,
+      "maghrib": 3,
+      "isha": 0
+     },
+     "notes": "18 deg is only a bound: actual Fajr/Isha come from moonsighting.com's seasonal function (Shafaq General: Abyad in summer, Ahmer in winter). Asr factor 1 or 2 by madhhab."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a4": {
@@ -1061,11 +1114,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Persistent twilight (above 48 deg, May-July): Nearest Day (aqrab al-ayyam) for the end of suhoor, One-Seventh of the night for Isha/Tarawih; nearest latitude (48 deg) and middle of the night are also listed as options.",
+     "offsets_min": null,
+     "notes": "Fajr: 18 deg to end the fast, 15 deg to pray Fajr. Isha: 18 deg (white twilight) or 15 deg (red twilight). Two angles per prayer are given, so no single value is filled in."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 22
+   "verified": 25
   },
   "claims": [
    {
@@ -1275,6 +1341,36 @@
     "authority_id": "a4",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.londonprayertimes.com/",
+    "domain": "londonprayertimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "GB/london"
+   },
+   {
+    "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+    "domain": "eastlondonmosque.org.uk",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "GB/london"
+   },
+   {
+    "source_url": "https://www.londonprayertimes.com/",
+    "domain": "londonprayertimes.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "GB/london"
    }
   ]
  },

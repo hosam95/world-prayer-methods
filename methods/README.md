@@ -49,7 +49,8 @@ Every country and city file holds them side by side:
   its national authorities.
 * `script_judgment`: fixed rules in `checks.py`, from checkable evidence only.
   * Each claim's source page is downloaded and the verbatim quote must occur in it (Unicode, Arabic diacritics,
-    Eastern digits, whitespace and punctuation at the ends are normalised; `...` marks an omission). Every number a
+    Eastern digits, whitespace, punctuation at the ends and wiki citation markers are normalised, and a quote of 30+
+    characters may also match with whitespace ignored (D-007); `...` marks an omission). Every number a
     claim says it supports must be in its quote. Status: `verified`, `rejected` (not in the page; discarded),
     `unreadable` (scanned PDF, script-only page, blocked, unreachable; kept for manual review, never counted),
     `pending` (not fetched yet). A quote that is not in the visible text but is in the page's own HTML source
@@ -64,8 +65,13 @@ Every country and city file holds them side by side:
     (offsets or the Asr school alone do not qualify);
     **T3** anything weaker (secondary only, unverified, AlAdhan default);
     **T4** verified claims disagree on a value, or there are no Fajr/Isha parameters.
-    The country tier is that of its weakest national authority; no national authority means T4.
-  * Cities inherit the tier of the authority that applies, unless a city-specific authority is found (own tier)
+    The country tier is that of its weakest national authority (an authority listing every major city of the
+    country counts as national); no national authority means T4.
+  * Claims made in city answers about a country authority count for it, and fill parameters it left null when
+    every verified primary claim agrees (`parameters_filled`); values no verified claim states are listed as
+    `parameters_unsupported` (DECISIONS.md D-008, D-011).
+  * Cities inherit the tier of the authority that applies (capped at the country tier when that authority's
+    record does not cover the city, D-009), unless a city-specific authority is found (own tier)
     or city claims contradict the country. Script flags (need a human): |lat| ≥ 48.5° with no stated high-latitude
     rule, polar latitude, no authority, sectarian split, disputed territory, city timetable, regional authority,
     a rejected city claim.

@@ -586,17 +586,29 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "computed_at_utc": "2026-11-29T07:44:41Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T3)",
   "authorities": {
    "a1": {
     "tier": "T3",
     "reasons": [
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Islam.nu says it follows Islamic Finder's times based on the MWL fatwa (18/17). For 24 April - 19 August (Stockholm) it describes the 1986 fatwa (nearest place, latitude 45) and the 2009 fatwa (estimation, no return to nearest city) but does not state which rule its own tables use."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -606,12 +618,24 @@
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 16,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Congress scheme: Fajr/Isha estimated from the most recent day their sign was visible, and also estimated when they would fall after one third of the night; summer fixing period cancelled in 2022",
+     "offsets_min": null,
+     "notes": "Isha changed from 17 to 16 degrees at the 2022 follow-up meeting (Istanbul); implementation from 2023. Fajr 18 and the one-third-of-night rule (minimum day and night 5 hours) come from the 2021 Congress final declaration (Diyanet), which Islamiska Förbundet's 'Bönetiders källa' page points to."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 12,
-   "rejected": 1
+   "verified": 23
   },
   "claims": [
    {
@@ -665,10 +689,8 @@
     "source_type": "primary",
     "about": "parameters",
     "authority_id": "a1",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ]
+    "status": "verified",
+    "reasons": []
    },
    {
     "source_url": "https://cdn.byenah.com/contents/14549/sv-bonetider-i-sverige.pdf",
@@ -732,6 +754,106 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "domain": "islamiskaforbundet.se",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/gothenburg"
+   },
+   {
+    "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/gothenburg"
+   },
+   {
+    "source_url": "https://islam.nu/bonetider/goteborg/",
+    "domain": "islam.nu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/gothenburg"
+   },
+   {
+    "source_url": "https://islam.nu/bonetider/goteborg/2026/6/",
+    "domain": "islam.nu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/gothenburg"
+   },
+   {
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "domain": "islamiskaforbundet.se",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/stockholm"
+   },
+   {
+    "source_url": "https://islam.nu/bonetider/stockholm/2026/6/",
+    "domain": "islam.nu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/stockholm"
+   },
+   {
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "domain": "islamiskaforbundet.se",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/umea"
+   },
+   {
+    "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/umea"
+   },
+   {
+    "source_url": "https://islam.nu/bonetider/umea/",
+    "domain": "islam.nu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/umea"
+   },
+   {
+    "source_url": "https://islam.nu/bonetider/umea/2026/6/",
+    "domain": "islam.nu",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "SE/umea"
    }
   ]
  },

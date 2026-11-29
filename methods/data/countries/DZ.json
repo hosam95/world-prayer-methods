@@ -280,7 +280,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:14Z",
+  "computed_at_utc": "2026-11-29T07:44:36Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -291,11 +291,24 @@
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Angles and Asr school come from a secondary source (IslamicFinder), not from a MARW primary document. MARW publishes official daily timetables and yearly PDF calendars (e.g. https://www.marw.dz/media/calendrier/1442/alger.pdf) whose footnotes could not be read (PDF fetch returned HTTP 400). No high-latitude rule, minute offsets, Maghrib interval or Ramadan-specific Isha rule found; Algeria's max |lat| is ~36.9 so high-latitude rules are unlikely to be needed."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 5
+   "verified": 13
   },
   "claims": [
    {
@@ -342,6 +355,86 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.algerie360.com/application-adhan-algerie-officielle-horaires-priere/",
+    "domain": "algerie360.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "DZ/annaba"
+   },
+   {
+    "source_url": "https://www.algerie360.com/heures-de-limsak-et-de-liftar-du-vendredi-26-ramadan-05-avril-2024/",
+    "domain": "algerie360.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "DZ/annaba"
+   },
+   {
+    "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "domain": "marw.gov.dz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "DZ/annaba"
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "DZ/annaba"
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "DZ/annaba"
+   },
+   {
+    "source_url": "https://salam-muslim.com/horaires-priere/alger/",
+    "domain": "salam-muslim.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "DZ/annaba"
+   },
+   {
+    "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "domain": "marw.gov.dz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "DZ/djelfa"
+   },
+   {
+    "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+    "domain": "marw.gov.dz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "DZ/djelfa"
    }
   ]
  },

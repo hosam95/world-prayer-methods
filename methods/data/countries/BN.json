@@ -238,7 +238,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:13Z",
+  "computed_at_utc": "2026-11-29T07:44:34Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -248,12 +248,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "City exception from the official page: the national table is for Brunei-Muara; Belait district adds 3 minutes and Tutong district adds 1 minute to every prayer. The table itself loads by script (columns Imsak, Suboh, Syuruk, Doha, Zohor, Asar, Maghrib, Isyak) and no method statement was found."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "rejected": 1,
-   "verified": 2
+   "verified": 4
   },
   "claims": [
    {
@@ -262,10 +274,8 @@
     "source_type": "secondary",
     "about": "authority_scope",
     "authority_id": "a1",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ]
+    "status": "verified",
+    "reasons": []
    },
    {
     "source_url": "https://waktusolatbn.com/",
@@ -284,6 +294,16 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.mora.gov.bn/SitePages/WaktuSembahyang.aspx",
+    "domain": "mora.gov.bn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "BN/bandar-seri-begawan"
    }
   ]
  },

@@ -205,9 +205,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "computed_at_utc": "2026-11-29T07:44:38Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T4)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -215,11 +215,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "KMF states it uses the Muslim World League method 'without arbitrary corrections' (임의보정 없음), computed for Seoul (lat 37.6, lon 127). The page does not state the MWL angles themselves (commonly cited as Fajr 18 / Isha 17, but not in a KMF source). 'No arbitrary correction' suggests zero offsets, but no number is quoted. Asr school not stated."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "unreadable": 3
+   "unreadable": 4
   },
   "claims": [
    {
@@ -254,6 +267,18 @@
     "reasons": [
      "HTTP 403"
     ]
+   },
+   {
+    "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+    "domain": "koreaislam.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ],
+    "from_city": "KR/busan"
    }
   ]
  },

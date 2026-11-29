@@ -551,7 +551,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:22Z",
+  "computed_at_utc": "2026-11-29T07:44:40Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -561,6 +561,19 @@
      "verified claims disagree on ['fajr_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Isha 90 min after Maghrib agreed by both secondary tables; Fajr disputed (AlAdhan 18 vs ITL 19.5). Qatar Calendar House PDF (Sep 12 2026, Doha): Fajr 4:00, Sunrise 5:19, Dhuhr 11:31, Asr 2:59, Maghrib 5:44, Isha 7:14 (Isha exactly 90 min after Maghrib). Calendar note: Doha times are the reference for east-coast cities Al Khor to Al Wakrah; per-city +N minute differences are printed for other places."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -569,11 +582,24 @@
      "verified claims disagree on ['fajr_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Isha 90 min after Maghrib agreed by both secondary tables; Fajr disputed (AlAdhan 18 vs ITL 19.5). Qatar Calendar House PDF (Sep 12 2026, Doha): Fajr 4:00, Sunrise 5:19, Dhuhr 11:31, Asr 2:59, Maghrib 5:44, Isha 7:14 (Isha exactly 90 min after Maghrib). Calendar note: Doha times are the reference for east-coast cities Al Khor to Al Wakrah; per-city +N minute differences are printed for other places."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 12
+   "verified": 15
   },
   "claims": [
    {
@@ -683,6 +709,36 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "QA/al-dhakira"
+   },
+   {
+    "source_url": "https://qatarch.com/public/uploads/orginal/documents/4)%20Rabia%20II%201448.pdf",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "QA/al-dhakira"
+   },
+   {
+    "source_url": "http://www.qatarch.com/cal",
+    "domain": "qatarch.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "QA/al-dhakira"
    }
   ]
  },

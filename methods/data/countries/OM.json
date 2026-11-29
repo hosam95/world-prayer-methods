@@ -332,24 +332,36 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "computed_at_utc": "2026-11-29T07:44:39Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
     "tier": "T3",
     "reasons": [
-     "no verified primary claim",
      "no verified primary claim states ['isha_interval_min']",
      "only one domain states ['isha_interval_min']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary (ministry) statement of angles found; the official timetable page is only a table index. Secondary sources agree Isha = 90 min after Maghrib, but disagree on Fajr: omancalc.com claims 'Umm al-Qura' (Fajr 18.5 deg) for Oman, while the closest AlAdhan method ('Gulf Region', which AlAdhan offers without any Oman-specific method) uses Fajr 19.5 deg. ITL hint (Fajr 19.5, Isha 90 min, self-described tentative) was not used as evidence. Asr 'standard' rests only on the weak secondary omancalc claim (Shafi'i shadow factor 1). No high-latitude rule or precaution offsets found; Oman max |lat| ~24.4 deg, so a high-latitude rule is likely irrelevant in practice."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "unreadable": 4,
-   "verified": 1,
+   "unreadable": 5,
+   "verified": 8,
    "rejected": 1
   },
   "claims": [
@@ -416,6 +428,88 @@
     "reasons": [
      "quote not found in page"
     ]
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar.html",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ],
+    "from_city": "OM/al-amerat"
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "OM/al-amerat"
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "OM/al-buraimi"
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "OM/al-rustaq"
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "OM/barka"
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "OM/dahariz-park"
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "OM/ibri"
+   },
+   {
+    "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+    "domain": "mara.gov.om",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "OM/sohar"
    }
   ]
  },

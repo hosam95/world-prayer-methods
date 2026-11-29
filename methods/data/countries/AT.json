@@ -618,7 +618,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:12Z",
+  "computed_at_utc": "2026-11-29T07:44:34Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -628,6 +628,26 @@
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 16,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": "Takdir (estimation) north of 44.5 deg: Isha = Maghrib + 1/3 of night (sunset to sunrise) when astronomical Isha would fall later; Fajr = sunrise minus a span from the night-third ratio plus a 2-degree correction; 20-minute gradual transition; 21 June reference day; day and night each kept at least 5 hours.",
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -7,
+      "dhuhr": 5,
+      "asr": 4,
+      "maghrib": 7,
+      "isha": 0
+     },
+     "notes": "Method of the International Congress on Unification of Prayer Times (Istanbul, 26-27 Sept 2021), also used by Diyanet. Sunrise temkin is tabled as '+7 Minuten' but described as Fajr ending 7 min BEFORE astronomical sunrise, hence -7."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },

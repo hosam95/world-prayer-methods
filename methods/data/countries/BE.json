@@ -493,7 +493,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:13Z",
+  "computed_at_utc": "2026-11-29T07:44:34Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -501,10 +501,22 @@
     "tier": "T3",
     "reasons": [
      "no verified primary claim",
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Only an app website (FivePrayer) attributes MWL 18/17 to the EMB and the Grand Mosque of Brussels; its sample summer table (Fajr 3:34 at 18 deg in late June) is astronomically impossible for Brussels, so the source is weak."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -513,11 +525,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": "Diyanet common Europe calendar (from 2023): Isha not later than one third of the shar'i night; Imsak (Fajr) uses the same measure.",
+     "offsets_min": null,
+     "notes": "On 27 Oct 2026 the Diyanet Brussels page showed Fajr 05:35, Sun 07:18, Maghrib 17:35, Isha 19:06 with 'Astronomik Sunrise 07:25 / Sunset 17:28' (sunrise -7, maghrib +7; observation, not evidence)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 8
+   "verified": 12
   },
   "claims": [
    {
@@ -591,6 +616,46 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.bladi.net/horaires-priere/belgique/anvers/calendrier-2026-10.pdf",
+    "domain": "bladi.net",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "BE/antwerp"
+   },
+   {
+    "source_url": "https://www.bladi.net/horaires-priere/belgique/anvers/calendrier-2026-10.pdf",
+    "domain": "bladi.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "BE/antwerp"
+   },
+   {
+    "source_url": "https://namazvakitleri.diyanet.gov.tr/en-US/11914/prayer-time-for-antwerpen",
+    "domain": "diyanet.gov.tr",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "BE/antwerp"
+   },
+   {
+    "source_url": "https://www.bladi.net/horaires-priere/belgique/bruxelles.html",
+    "domain": "bladi.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "BE/bruxelles-brussels"
    }
   ]
  },

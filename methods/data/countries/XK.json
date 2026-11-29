@@ -392,7 +392,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:25Z",
+  "computed_at_utc": "2026-11-29T07:44:43Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -402,11 +402,31 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": -6,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 6,
+      "isha": 0
+     },
+     "notes": "Official Takvim 2026 (approved by the Presidency of BIK, called an official document) is computed for 42.5° N, 21° E with temkin 1.5° = 6 min; sunrise is shown 6 min earlier and sunset 6 min later than astronomical calendars (highest Kosovo mountains as horizon). Only sunrise/maghrib temkin is stated explicitly; whether temkin also applies to Fajr/Dhuhr/Asr/Isha is not stated, so those offsets are left 0 (unknown, not confirmed zero). Imsak column = start of fasting; Sabah prayer said to begin 20 min after Imsak (preferably 30). Bayram prayer 45 min after sunrise. Place differences: Sharri T+2, Ferizaj/Gjilan/Prishtina/Podujeva/Vushtrri T-1, Presheva T-2 min. Irtifa observation done at Deçan."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 7,
+   "verified": 10,
    "rejected": 2
   },
   "claims": [
@@ -494,6 +514,36 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+    "domain": "dituriaislame.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "XK/ferizaj"
+   },
+   {
+    "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+    "domain": "dituriaislame.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "XK/mitrovica"
+   },
+   {
+    "source_url": "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf",
+    "domain": "dituriaislame.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "XK/mitrovica"
    }
   ]
  },

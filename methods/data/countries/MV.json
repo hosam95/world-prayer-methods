@@ -204,7 +204,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "computed_at_utc": "2026-11-29T07:44:39Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -214,12 +214,25 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No ministry methodology found. Maldivian apps (salatmv, Namaadhu) ship a per-island table database (island ids, atoll + island names) rather than computing from angles, which suggests the ministry publishes island-specific times; the open repo https://github.com/WovenCoast/mv-prayertimes contains salat.db/salat.json that could be compared against angles. The ministry's 2025 adhan-to-iqamah intervals (Fajr 15, Dhuhr 12, Asr 12, Maghrib 8, Isha 10 min, per Edition.mv) concern iqamah, not prayer start times."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
    "unreadable": 1,
-   "verified": 2
+   "verified": 3
   },
   "claims": [
    {
@@ -250,6 +263,16 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://apps.apple.com/us/app/-/id673543869",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "MV/male"
    }
   ]
  },

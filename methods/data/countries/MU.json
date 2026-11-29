@@ -245,9 +245,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:20Z",
+  "computed_at_utc": "2026-11-29T07:44:39Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T4)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -255,11 +255,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Base table is for Port Louis and coastal areas; inland regions add +2/+3/+4 min to Iftar/Maghrib and subtract the same from Sehri. The home page lists, per prayer, start (Debut), Azaan and Jamaat times, plus a separate Sehri limit (Soubh Sadiq)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 4
+   "verified": 5
   },
   "claims": [
    {
@@ -297,6 +310,16 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://namaztimes.jummahmasjid.org/llms.txt",
+    "domain": "jummahmasjid.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "MU/port-louis"
    }
   ]
  },

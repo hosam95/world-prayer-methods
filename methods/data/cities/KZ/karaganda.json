@@ -114,12 +114,12 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:37Z",
+  "computed_at_utc": "2026-11-29T07:44:54Z",
   "authority_id": "a1",
   "authority_name": "Spiritual Administration of Muslims of Kazakhstan (QMDb)",
   "parameters": {
-   "fajr_angle": null,
-   "isha_angle": null,
+   "fajr_angle": 15,
+   "isha_angle": 15,
    "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
@@ -128,14 +128,16 @@
    "offsets_min": null,
    "notes": "Primary sources confirm QMDb uses its own proprietary method: the official timetable is footnoted 'Намаз уақыты ҚМДБ методологиясымен есептелген*.' (times calculated with QMDb methodology), and a dedicated settings page (namaz.muftyat.kz/kk/namaz/settings/) covers 'намаз уақытын есептеу методы, екінті намазын есептеу, уақыттарды қолмен түзету' (method of calculation, Asr calculation, manual time adjustments) — but the page content is JS-rendered and the actual angle values could not be retrieved. asr_school='hanafi' rests only on a secondary site (qoran.kz) recommending Hanafi Asr for the QMDb method; the community is Hanafi-majority but no QMDb document stating the shadow factor was found. A PDF titled 'Намаз уақыттары қалай есептеледі?' (namaztimes.kz/books/namaz/eng.pdf) likely describes the method but could not be read (PDF). No Ramadan-specific Isha rule or offset minutes found."
   },
-  "tier": "T4",
+  "tier": "T3",
   "reasons": [
-   "inherits a1 from the country (T4)"
+   "inherits a1 from the country (T3)"
   ],
   "flags": [
    "|lat| 49.8 >= 48.5 and the authority states no high-latitude rule"
   ],
-  "notes": [],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle']"
+  ],
   "claims": [
    {
     "source_url": "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js",
@@ -194,7 +196,7 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "contested",
+  "agreement": "disagree",
   "certainty": "low",
   "needs_human": true,
   "flags": [

@@ -485,9 +485,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "computed_at_utc": "2026-11-29T07:44:37Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T4)",
   "authorities": {
    "a1": {
     "tier": "T3",
@@ -496,6 +496,26 @@
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 17,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": "Adhan library 'TwilightAngle' rule (Fajr/Isha limited to angle/60 of the night: 18/60 and 17/60); displayed Isha capped at 22:45.",
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 1,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+     },
+     "notes": "Evidence is the ICCI website's own JavaScript: it computes times for Dublin (53.3498, -6.2603) with the Adhan library's MuslimWorldLeague method (dhuhr +1 method adjustment), Shafi madhab default, TwilightAngle high-latitude rule, and shows Isha as 22:45 whenever the computed Isha is later. The script URL is content-hashed and may change on redeploy."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -504,11 +524,25 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 10
+   "verified": 13,
+   "unreadable": 2
   },
   "claims": [
    {
@@ -600,6 +634,60 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.CdhprpeS.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ],
+    "from_city": "IE/dublin"
+   },
+   {
+    "source_url": "https://islamireland.ie/_app/immutable/nodes/2.CdhprpeS.js",
+    "domain": "islamireland.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 404"
+    ],
+    "from_city": "IE/dublin"
+   },
+   {
+    "source_url": "https://islamicfoundation.ie/api/timetable/",
+    "domain": "islamicfoundation.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IE/dublin"
+   },
+   {
+    "source_url": "https://islamicfoundation.ie/site/assets/files/1621/dublin_ramadan_timetable_2026.pdf",
+    "domain": "islamicfoundation.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IE/dublin"
+   },
+   {
+    "source_url": "https://islamicfoundation.ie/site/assets/files/1621/dublin_ramadan_timetable_2026.pdf",
+    "domain": "islamicfoundation.ie",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IE/dublin"
    }
   ]
  },

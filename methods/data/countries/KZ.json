@@ -383,21 +383,42 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:18Z",
-  "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "computed_at_utc": "2026-11-29T07:44:38Z",
+  "country_tier": "T3",
+  "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T4",
+    "tier": "T3",
     "reasons": [
-     "no Fajr/Isha parameters"
+     "only one domain states ['fajr_angle', 'isha_angle']",
+     "filled from verified primary claims: ['fajr_angle', 'isha_angle']"
     ],
     "scope": "city_list",
+    "parameters": {
+     "fajr_angle": 15,
+     "isha_angle": 15,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "hanafi",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Primary sources confirm QMDb uses its own proprietary method: the official timetable is footnoted 'Намаз уақыты ҚМДБ методологиясымен есептелген*.' (times calculated with QMDb methodology), and a dedicated settings page (namaz.muftyat.kz/kk/namaz/settings/) covers 'намаз уақытын есептеу методы, екінті намазын есептеу, уақыттарды қолмен түзету' (method of calculation, Asr calculation, manual time adjustments) — but the page content is JS-rendered and the actual angle values could not be retrieved. asr_school='hanafi' rests only on a secondary site (qoran.kz) recommending Hanafi Asr for the QMDb method; the community is Hanafi-majority but no QMDb document stating the shadow factor was found. A PDF titled 'Намаз уақыттары қалай есептеледі?' (namaztimes.kz/books/namaz/eng.pdf) likely describes the method but could not be read (PDF). No Ramadan-specific Isha rule or offset minutes found."
+    },
+    "parameters_filled": {
+     "fajr_angle": [
+      "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js"
+     ],
+     "isha_angle": [
+      "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js"
+     ]
+    },
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 8
+   "verified": 29
   },
   "claims": [
    {
@@ -471,11 +492,221 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/43.635379/51.169135",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/aktau"
+   },
+   {
+    "source_url": "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/aktobe"
+   },
+   {
+    "source_url": "https://namaz.muftyat.kz/kk/namaz/settings/",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/aktobe"
+   },
+   {
+    "source_url": "https://namaz.muftyat.kz/kk/namaz/settings/",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/aktobe"
+   },
+   {
+    "source_url": "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/aktobe"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/50.300377/57.154555",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/aktobe"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/50.300377/57.154555",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/aktobe"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/43.238293/76.945465",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/almaty"
+   },
+   {
+    "source_url": "https://informburo.kz/kaz/newskaz/bir-uaqyt-beldeuine-kosu-zuma-namazy-1-nauryzdan-bastap-nesede-oqylady",
+    "domain": "informburo.kz",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/almaty"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/51.133333/71.433333",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/astana"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/51.133333/71.433333",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/astana"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/49.806406/73.085485",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/karaganda"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/49.806406/73.085485",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/karaganda"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/44.842544/65.502563",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/kyzylorda"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/52.315556/76.956389",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/pavlodar"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/52.315556/76.956389",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/pavlodar"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/50.404976/80.249235",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/semey"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/50.404976/80.249235",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/semey"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/42.368009/69.612769",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/shymkent"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/49.948325/82.627848",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/ust-kamenogorsk"
+   },
+   {
+    "source_url": "https://api.muftyat.kz/prayer-times/2026/49.948325/82.627848",
+    "domain": "muftyat.kz",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KZ/ust-kamenogorsk"
    }
   ]
  },
  "overall_judgment": {
-  "agreement": "contested",
+  "agreement": "agree_weak",
   "certainty": "low",
   "needs_human": true,
   "flags": []

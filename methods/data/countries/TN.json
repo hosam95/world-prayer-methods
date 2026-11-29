@@ -426,7 +426,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:24Z",
+  "computed_at_utc": "2026-11-29T07:44:42Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -437,6 +437,19 @@
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Angles only from AlAdhan's 'Tunisia' method (secondary); INM publishes daily times without stating its method. Sample INM page 2026-10-27 (Tunis): Maghrib 17:30, Isha 18:55."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -447,11 +460,24 @@
      "only one domain states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No Ministry publication found; Ramadan timings reported as computed by INM (a1). Angles only from AlAdhan's 'Tunisia' method (secondary), which AlAdhan does not attribute to a named body."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 7,
+   "verified": 8,
    "rejected": 1
   },
   "claims": [
@@ -528,6 +554,16 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.meteo.tn/fr/heures-prieres",
+    "domain": "meteo.tn",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "TN/bizerte"
    }
   ]
  },

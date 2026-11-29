@@ -692,7 +692,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:15Z",
+  "computed_at_utc": "2026-11-29T07:44:36Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -702,6 +702,19 @@
      "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Official timetable page (esa.gov.eg/praytimes.aspx) gives daily times per city but publishes no calculation angles or offsets; the angles 19.5/17.5 come from secondary sources describing the authority's official method (consistent across multiple sites and with the ITL hint). Maghrib appears to be plain sunset; no high-latitude rule or precaution offsets found (Egypt's max |latitude| ~31.4° makes one unlikely to be needed)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -711,11 +724,24 @@
      "only one domain states ['isha_angle']"
     ],
     "scope": "city_list",
+    "parameters": {
+     "fajr_angle": 19.5,
+     "isha_angle": 17.5,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Dar al-Ifta's timetables are produced in coordination with, and its fatwa (4021, Sh. Shawki Allam) mandates following, the Egyptian General Authority of Survey (a1) almanac, so a2 inherits a1's method: Fajr 19.5°, Isha 17.5°, Maghrib at sunset, Asr shadow = 1x object (Shafi'i/Maliki/Hanbali). Dar al-Ifta's site (dar-alifta.org) blocked all automated fetches; the fatwa text was verified via a verbatim mirror and news quotes. No fixed minute offsets, no Ramadan change, and no high-latitude rule were found (max |latitude| of listed cities is 31.4°). A 2018 letter from the National Institute of Astronomical and Geophysical Researches proposed changing Fajr to 14.7°, which Dar al-Ifta rejected."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 14
+   "verified": 20
   },
   "claims": [
    {
@@ -843,6 +869,66 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EG/al-ismailiya"
+   },
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EG/al-ismailiya"
+   },
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EG/al-minya"
+   },
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EG/damanhur"
+   },
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EG/el-mahalla-el-kubra"
+   },
+   {
+    "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+    "domain": "esa.gov.eg",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "EG/faiyum"
    }
   ]
  },

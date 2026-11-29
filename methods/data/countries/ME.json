@@ -284,7 +284,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "computed_at_utc": "2026-11-29T07:44:39Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -294,11 +294,25 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No stated parameters found. Own back-calculation from the Podgorica October 2026 table (not evidence): Fajr ~19.4 deg, Isha ~17.7 deg, sunrise ~-8 min, Dhuhr ~+1, standard Asr ~0, Maghrib ~+8 min. All 12 towns share Podgorica's times shifted by whole minutes."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 3
+   "verified": 5,
+   "rejected": 1
   },
   "claims": [
    {
@@ -327,6 +341,38 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ME/cetinje"
+   },
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ME/cetinje"
+   },
+   {
+    "source_url": "https://www.monteislam.com/vaktija",
+    "domain": "monteislam.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "ME/podgorica"
    }
   ]
  },

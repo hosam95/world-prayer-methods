@@ -349,9 +349,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "computed_at_utc": "2026-11-29T07:44:37Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -359,6 +359,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Secondary report (ShariahBoard.org) that Darul Uloom Deoband's Darul Iftaa follows 18 degrees as the precautionary view for Fajr/Isha; the quote does not say which prayer explicitly, so no angle is set. Asr for a Hanafi body is presumably hanafi but no source states it."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -367,11 +380,25 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Dawat-e-Islami's India page lists, per city, Asr(Shafi), Asr(Hanafi), Isha(Shafi) and Isha(Hanafi) columns, i.e. both schools. Unsourced back-calculation for Agra on 13 Oct 2026 (Fajr 04:58, Maghrib 17:52, Isha Shafi 18:42, Isha Hanafi 19:09) gives about Fajr 18 deg, Isha(Hanafi) 18 deg, Isha(Shafi) 12 deg, Maghrib about 1 min after sunset; NOT evidence."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 5
+   "verified": 25,
+   "rejected": 11
   },
   "claims": [
    {
@@ -418,6 +445,338 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/agartala"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/agra-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/agra"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/ahmedabad-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/ahmedabad"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/ajmer-sharif-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/ajmer"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/akola-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/akola"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/aligarh-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/aligarh"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/anand-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/anand"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/anand-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/anand"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/arrah-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/arrah"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/arrah-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/arrah"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/bahraich-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/bahraich"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/bahraich-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/bahraich"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/ballia-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/ballia"
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Bareilly",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/bareilly"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/bareilly-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/bareilly"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/bengaluru-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/bengaluru"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/bengaluru-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IN/bengaluru"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/bhubaneswar-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/bhubaneshwar"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/bhubaneswar-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/bhubaneshwar"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/chennai-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/chennai"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/faizabad-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/faizabad"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/faizabad-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/faizabad"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/guwahati-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/guwahati"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/guwahati-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/guwahati"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/guwahati-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/guwahati"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/jalgaon-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/jalgaon"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/kanpur-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/kanpur"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/kolkata-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/kolkata"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/kolkata-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/kolkata"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/kota-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/kota"
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/kota-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IN/kota"
    }
   ]
  },

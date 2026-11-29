@@ -727,7 +727,8 @@ def judge_claims(claims):
 def claim_summary(c, v):
     return {"source_url": c["source_url"], "domain": K.registrable_domain(c["source_url"]),
             "source_type": K.effective_source_type(c, v), "about": c.get("about"),
-            "authority_id": c.get("authority_id"), "status": v["status"], "reasons": v["reasons"]}
+            "authority_id": c.get("authority_id"), "status": v["status"], "reasons": v["reasons"],
+            **({"from_city": c["from_city"]} if c.get("from_city") else {})}
 
 
 def fit_timetable(rows, city):
@@ -783,7 +784,7 @@ def fit_timetable(rows, city):
     }
 
 
-def run_t1(doc, cities):
+def run_t1(doc, cities, effective=None):
     """Compare each extracted official timetable with times computed from the authority's parameters and
     write data/timetables/<ISO2>.<authority>.json (read back by timetable_check)."""
     import praycalc as P
@@ -803,7 +804,7 @@ def run_t1(doc, cities):
         page = load_page(base["source_url"]) if base["source_url"] else None
         if not page or not page["ok"]:
             reasons.append("timetable page not readable")
-        params = (auth or {}).get("parameters") or {}
+        params = (effective or {}).get(aid, {}).get("parameters") or (auth or {}).get("parameters") or {}
         if params.get("fajr_angle") is None or (params.get("isha_angle") is None and params.get("isha_interval_min") is None):
             reasons.append("no Fajr/Isha parameters to compute with")
         city = cities.get(q.get("city_id"))
@@ -835,20 +836,65 @@ def timetable_check(iso2, authority_id):
     return read_json(os.path.join(TIMETABLES, f"{iso2}.{authority_id}.json"))
 
 
-def country_judgment(doc):
+TIER_ORDER = ["T1", "T2", "T3", "T4"]
+
+
+def city_evidence(doc):
+    """Claims about a country authority made in its cities' answers (deep checks often find what the country
+    job missed). Claims of a city's own new authority are not included. Each is tagged `from_city`."""
+    ids = {x["id"] for x in doc["qwen"]["authorities"]}
+    seen, out = {K.claim_key(c) for c in doc["qwen"].get("claims") or []}, []
+    for path in sorted(glob.glob(os.path.join(CITIES, doc["iso2"], "*.json"))):
+        cd = read_json(path)
+        q = cd.get("qwen")
+        if not q or cd.get("schema_errors"):
+            continue
+        own = (q.get("new_authority") or {}).get("id")
+        for c in (q.get("claims") or []) + (cd.get("earlier_claims") or []):
+            aid = c.get("authority_id")
+            if aid in ids and aid != own and K.claim_key(c) not in seen:
+                seen.add(K.claim_key(c))
+                out.append(dict(c, from_city=cd["city_id"]))
+    return out
+
+
+def country_evidence(doc):
+    """Judged claims (country answer plus city_evidence) and, per authority, the parameters with null values
+    filled from verified primary claims (K.fill_parameters). Used by T1, the country tier and the cities."""
+    judged = judge_claims((doc["qwen"].get("claims") or []) + city_evidence(doc))
+    effective = {}
+    for x in doc["qwen"]["authorities"]:
+        mine = [(c, v) for c, v in judged if c.get("authority_id") == x["id"]]
+        params, filled = K.fill_parameters(x.get("parameters"), mine)
+        effective[x["id"]] = {"parameters": params, "filled": filled, "claims": mine}
+    return judged, effective
+
+
+def country_judgment(doc, evidence=None):
     q = doc["qwen"]
-    judged = judge_claims(q.get("claims") or [])
+    judged, effective = evidence or country_evidence(doc)
     auths = {}
     for x in q["authorities"]:
-        mine = [(c, v) for c, v in judged if c.get("authority_id") == x["id"]]
-        tier, reasons = K.authority_tier(x, mine, timetable_check(doc["iso2"], x["id"]))
+        e = effective[x["id"]]
+        tier, reasons = K.authority_tier(dict(x, parameters=e["parameters"]), e["claims"],
+                                         timetable_check(doc["iso2"], x["id"]))
+        if e["filled"]:
+            reasons = reasons + [f"filled from verified primary claims: {sorted(e['filled'])}"]
         auths[x["id"]] = {"tier": tier, "reasons": reasons, "scope": x["scope"],
+                          "parameters": e["parameters"], "parameters_filled": e["filled"],
+                          "parameters_unsupported": K.unsupported_parameters(e["parameters"], e["claims"]),
                           "aladhan_equivalent": None}
-    national = [k for k, x in zip([x["id"] for x in q["authorities"]], q["authorities"]) if x["scope"] == "national"]
+    # An authority whose own city list holds every major city of the country counts as national here
+    # (Kazakhstan's QMDb was typed city_list with all ten cities).
+    country_cities = {os.path.basename(p)[:-5] for p in glob.glob(os.path.join(CITIES, doc["iso2"], "*.json"))}
+    country_cities = {f"{doc['iso2']}/{s}" for s in country_cities}
+    national = [x["id"] for x in q["authorities"] if x["scope"] == "national"
+                or (country_cities and country_cities <= set(x.get("cities") or []))]
     if not q["authorities"]:
         country_tier, why = "T4", "no authority found"
     elif not national:
-        country_tier, why = "T4", "no national authority"
+        country_tier, why = "T4", "no authority typed national; found: " + ", ".join(
+            f"{x['id']} {x['scope']} ({auths[x['id']]['tier']})" for x in q["authorities"])
     else:
         order = ["T1", "T2", "T3", "T4"]
         country_tier = max((auths[k]["tier"] for k in national), key=order.index)
@@ -876,8 +922,19 @@ def city_judgment(doc, city, cdoc, aladhan):
     elif q.get("authority_id"):
         authority = next(x for x in cq["authorities"] if x["id"] == q["authority_id"])
         inherited = (cj.get("authorities") or {}).get(authority["id"], {})
+        if inherited.get("parameters"):
+            authority = dict(authority, parameters=inherited["parameters"])
         tier = inherited.get("tier", "T3")
         reasons = [f"inherits {authority['id']} from the country ({tier})"]
+        # The tier measures the evidence for the authority's method, not that it applies here. When the
+        # authority's own record does not cover this city (a community body), the city cannot be better
+        # evidenced than its country.
+        country_tier = cj.get("country_tier", "T4")
+        if not K.covers_city(authority, doc["city_id"]) \
+                and TIER_ORDER.index(country_tier) > TIER_ORDER.index(tier):
+            reasons.append(f"{authority['id']} is {authority.get('scope')} scope and does not list this city: "
+                           f"capped at the country tier ({country_tier})")
+            tier = country_tier
         conflicts = K.param_conflicts(authority.get("parameters") or {},
                                       [(c, v) for c, v in judged if c.get("authority_id") == authority["id"]])
         if conflicts:
@@ -907,8 +964,9 @@ def cmd_validate(a):
         if not doc.get("qwen") or doc.get("schema_errors"):
             write_json(path, doc)
             continue
-        run_t1(doc, cities)
-        doc["script_judgment"] = sj = country_judgment(doc)
+        evidence = country_evidence(doc)
+        run_t1(doc, cities, evidence[1])
+        doc["script_judgment"] = sj = country_judgment(doc, evidence)
         doc["overall_judgment"] = K.overall_judgment(doc["qwen"]["qwen_judgment"]["confidence"], sj["country_tier"],
                                                      K.qwen_flags(doc["qwen"]["qwen_judgment"]))
         write_json(path, doc)

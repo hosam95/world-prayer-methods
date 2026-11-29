@@ -443,9 +443,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:25Z",
+  "computed_at_utc": "2026-11-29T07:44:43Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 city_list (T4)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -453,6 +453,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Timetable columns: Suhoor Ends, Fajr, Sunrise, Zawaal, Zuhr, Asr (S), Asr (H), Sunset, Maghrib, Isha (S), Isha (H). Method not stated. Unverified fit by me (Durban, 1 Oct 2026, one day only): Fajr = 18 deg, Suhoor ends 5 min earlier; Isha (S) ~15 deg, Isha (H) ~18 deg; Zuhr = Zawaal + 10 min; Maghrib = listed Sunset + 6 min."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -461,11 +474,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "city_list",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Method not stated on the MJC page. Unverified fit by me (Cape Town, 13 Oct 2026, one day only): Fajr 04:41 matches 18 deg, Isha 20:19 matches 17 deg (MWL-like), sunrise/Dhuhr/Maghrib with no offsets."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 6
+   "verified": 28
   },
   "claims": [
    {
@@ -521,6 +547,228 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=13e8e7f3520e66b731971f4fb9a72b8601c0af3e",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/bloemfontein"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=13e8e7f3520e66b731971f4fb9a72b8601c0af3e",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/bloemfontein"
+   },
+   {
+    "source_url": "https://mjc.org.za/salaah-times/",
+    "domain": "mjc.org.za",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/cape-town"
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/cape-town",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/cape-town"
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/cape-town",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/cape-town"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a8e12c9f28bf220e8243849cd2231fd9fb427566",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/cape-town"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a8e12c9f28bf220e8243849cd2231fd9fb427566",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/cape-town"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/durban"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/durban"
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ],
+    "from_city": "ZA/durban"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a68df82095e7342ed09dfddbdc513f21e6686b65",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/evaton"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a68df82095e7342ed09dfddbdc513f21e6686b65",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/evaton"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a0c80a4c16b36e8e04878464768e2e6b735056e0",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/gqeberha"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a0c80a4c16b36e8e04878464768e2e6b735056e0",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/gqeberha"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=fdead345d15555d292e52a041aef1c4e402369b8",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/johannesburg"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=fdead345d15555d292e52a041aef1c4e402369b8",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/johannesburg"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=cff8e007b3dfc09559a76a424cff510beb3aea2d",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/klipgat"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=cff8e007b3dfc09559a76a424cff510beb3aea2d",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/klipgat"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=275632bb2260ea0ef7e1098233a4a1b06971c5a5",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/masetjhaba-view"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=275632bb2260ea0ef7e1098233a4a1b06971c5a5",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/masetjhaba-view"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=661cc79b7bd90a37b08202146a95cb0cfc690fcc",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/tembisa"
+   },
+   {
+    "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=661cc79b7bd90a37b08202146a95cb0cfc690fcc",
+    "domain": "jamiat.org.za",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "ZA/tembisa"
    }
   ]
  },

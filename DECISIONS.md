@@ -52,3 +52,37 @@ ruled), the dataset lists the options with their sources and does not rule.
   T4 alone covers 218 countries. Results: `methods/data/review/` (`summary.md`, `owner_points.md`); 20 countries
   with problems, 13 tier disagreements. Reviews change no judgment; fixes go through the pipeline (see
   `ROADMAP.md`).
+
+## 2026-11-29: pipeline fixes from the review (ROADMAP step 1)
+
+Effect of D-007 to D-010 together: T3 289 → 268 cities, T4 1,226 → 1,247, T1 unchanged (22). Kazakhstan's 10 cities
+and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and Australia drop from T3 to T4.
+
+- **D-007** Quote check: wiki citation markers (`[4]`, `[a]`, `[citation needed]`) and the spaces extraction puts
+  inside brackets or before punctuation are ignored on both sides. A quote of at least 30 non-space characters
+  also passes when it matches with all whitespace removed, because extracted text joins table cells and widget
+  labels ("Valgenby"). Reason: the review found correct quotes rejected this way (BN, NR, LI, DK, HR). The match
+  is still the exact character sequence, so a different text cannot pass; short quotes keep the strict check.
+  Measured on all 1,500 distinct quotes: 19 rejected → verified, none the other way; each of the 19 was read.
+- **D-008** City evidence reaches the country. Claims about a country authority made in its cities' answers
+  count for that authority's tier (tagged `from_city`). A parameter the country answer left null is filled when
+  every verified *primary* claim stating it agrees (`parameters_filled`, with the URLs); a stated value is never
+  overwritten, and disagreement stays T4. Reason: deep checks found evidence the country job missed (Kazakhstan's
+  QMDb `prayTimes.js` gives Fajr 15°/Isha 15°; Iceland's 90-minute Isha). Secondary claims never fill a value,
+  so Montenegro's portal (19.5/17.5, secondary) stays a hint; Luxembourg's and Malaysia's city claims state no
+  new number. An authority whose city list holds every major city of its country counts as national for the
+  country tier (Kazakhstan, Western Sahara).
+- **D-009** A city that inherits a non-national authority which does not list that city is capped at its
+  country's tier. Reason: the tier measures evidence for a method, not that the method applies to the city; a
+  community body in Sydney says nothing about Canberra (US, Canada, Australia). Mali is unchanged: both its
+  bodies are national, and the city inherits the one it follows.
+- **D-010** Scope typing is not corrected by hand. The review found national umbrella bodies typed "community"
+  (BI, BJ, BW, CF, CG, MG, MN, NZ, LR, KE, ...). None has Fajr/Isha parameters, so no tier changes, and the
+  evidence for "national" is secondary in every case. The country reason now lists what was found
+  (`no authority typed national; found: a1 community (T4)`) instead of "no national authority". Re-research
+  (ROADMAP step 3) fixes scope at the source.
+- **D-011** Parameter values that no verified claim states are listed per authority (`parameters_unsupported`;
+  5 of 217 authorities: AE.a2, CA.a1, ER.a1, NE.a1, SI.a1). They stay in the record as the agent's answer, but
+  the release export must mark them as unsourced. Claims whose quote does not support their `about` category
+  (94 review notes) change no tier, because tiers use only the numbers a quote contains; they are left to
+  re-research rather than a text rule that would guess at meaning.

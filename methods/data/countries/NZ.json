@@ -205,9 +205,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "computed_at_utc": "2026-11-29T07:44:39Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T4)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -215,11 +215,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No FIANZ method statement found. A secondary app says FIANZ uses MWL. FIANZ's site has two widgets: a city table (plugin 'city-prayer-times', data via admin-ajax) and a geolocation widget whose script calls the AlAdhan API with method=3 (MWL). Unsourced back-calculation of the city table (Auckland 13 Oct 2026: Fajr 05:11, Isha 21:05) gives about Fajr 18 deg and Isha 18 deg (not MWL's 17), standard Asr, Maghrib at sunset; Dunedin 21 Dec 2026 (Fajr 03:30, Isha 23:30) gives only about 16/15 deg, so some high-latitude adjustment seems applied in summer. NOT evidence."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 3
+   "verified": 5
   },
   "claims": [
    {
@@ -248,6 +261,26 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://fianz.com/prayer-times/",
+    "domain": "fianz.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "NZ/hamilton"
+   },
+   {
+    "source_url": "https://fianz.com/prayer-times/",
+    "domain": "fianz.com",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "NZ/wellington"
    }
   ]
  },

@@ -349,7 +349,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "computed_at_utc": "2026-11-29T07:44:38Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -359,6 +359,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No Muftorat/Dar al-Ifta methodology found. La Gazette des Comores prints 'official hours' in 5-day blocks (who computes them is not stated). Own back-calculation for Moroni, 6-10 Oct 2025 (inference, NOT evidence): Fajr 04:35 ~ 18° with no offset; Dhuhr 11:59 ~ +5 min; Asr 15:18 ~ standard shadow +10-12 min; Maghrib 18:06 = printed sunset 18:03 + 3 min; Isha 19:20 ~ 19.5° or 18° +6 min. Printed sunrise 05:47 is the astronomical value for 6 Oct (block uses first-day/rounded values). The Dar al-Ifta fixed Friday prayer at 13:00 by fatwa of 30 Sept 2025 (no. 25N°26/Dar_Ifta/CF). The Facebook page in the record cannot be fetched without JavaScript/login."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -367,12 +380,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No publication by the Comorian Ministry of Islamic Affairs on prayer times or method was found online. The only official-looking table found is La Gazette des Comores' 'Prières aux heures officielles' (see KM.a1), which names no issuer; it may come from the Muftorat or the Ministry."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "rejected": 1,
-   "verified": 5
+   "verified": 9
   },
   "claims": [
    {
@@ -381,10 +406,8 @@
     "source_type": "primary",
     "about": "authority_scope",
     "authority_id": "a1",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ]
+    "status": "verified",
+    "reasons": []
    },
    {
     "source_url": "https://lagazettedescomores.com/soci%C3%A9t%C3%A9/religion-le-muftorat-fixe-officiellement-l%E2%80%99heure-de-la-pri%C3%A8re-du-vendredi-%C3%A0-13h00-.html",
@@ -430,6 +453,36 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://lagazettedescomores.com/assets/images2025/pdf/lagazette-4971.pdf",
+    "domain": "lagazettedescomores.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KM/fomboni"
+   },
+   {
+    "source_url": "https://lagazettedescomores.com/assets/images2025/pdf/lagazette-4971.pdf",
+    "domain": "lagazettedescomores.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KM/fomboni"
+   },
+   {
+    "source_url": "https://lagazettedescomores.com/assets/images2025/pdf/lagazette-4971.pdf",
+    "domain": "lagazettedescomores.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "KM/fomboni"
    }
   ]
  },

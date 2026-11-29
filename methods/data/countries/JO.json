@@ -447,7 +447,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:18Z",
+  "computed_at_utc": "2026-11-29T07:44:38Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -457,11 +457,31 @@
      "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 5,
+      "isha": 0
+     },
+     "notes": "No primary ministry statement of the calculation method was found; the official timetable page (awqaf.gov.jo/ar/Pages/PrayerTime) lists times only, without angles or offsets. Isha is angle-based (18°) per all secondary sources, not a fixed interval. Fajr is contested: two secondary sites say 18°, while ITL (self-described 'tentative') attributes the Egyptian GAO 20°/18° to Jordan, and islamicdates.org claims Jordan's default is MWL (18°/17°). A +5 min Maghrib precaution (after astronomical sunset) is reported by one secondary site only (prayertimesglobal meta description; not verified on the ministry's own site). No Ramadan change, Asr school, or high-latitude rule documented (highest major-city latitude 32.6°N, below high-latitude concerns)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 5,
+   "verified": 6,
    "rejected": 1
   },
   "claims": [
@@ -520,6 +540,16 @@
     "reasons": [
      "quote not found in page"
     ]
+   },
+   {
+    "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+    "domain": "awqaf.gov.jo",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "JO/ajloun"
    }
   ]
  },

@@ -356,16 +356,34 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "computed_at_utc": "2026-11-29T07:44:38Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 community (T2), a2 community (T4), a3 community (T4)",
   "authorities": {
    "a1": {
-    "tier": "T4",
+    "tier": "T2",
     "reasons": [
-     "no Fajr/Isha parameters"
+     "isha_interval_min each stated by a verified primary claim and on two domains",
+     "filled from verified primary claims: ['isha_interval_min']"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": 90,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    },
+    "parameters_filled": {
+     "isha_interval_min": [
+      "https://felagmuslima.is/manadartimar"
+     ]
+    },
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -374,6 +392,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a3": {
@@ -382,11 +413,25 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "community",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 3
+   "verified": 9,
+   "rejected": 1
   },
   "claims": [
    {
@@ -415,6 +460,78 @@
     "authority_id": "a3",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://felagmuslima.is/manadartimar",
+    "domain": "felagmuslima.is",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IS/reykjavik"
+   },
+   {
+    "source_url": "https://felagmuslima.is/manadartimar",
+    "domain": "felagmuslima.is",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IS/reykjavik"
+   },
+   {
+    "source_url": "https://felagmuslima.is/manadartimar",
+    "domain": "felagmuslima.is",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IS/reykjavik"
+   },
+   {
+    "source_url": "https://felagmuslima.is/api/monthly-prayer-times?city=Reykjavik&year=2026&month=6",
+    "domain": "felagmuslima.is",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "from_city": "IS/reykjavik"
+   },
+   {
+    "source_url": "https://islam.is/en/",
+    "domain": "islam.is",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IS/reykjavik"
+   },
+   {
+    "source_url": "https://islam.is/en/",
+    "domain": "islam.is",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IS/reykjavik"
+   },
+   {
+    "source_url": "https://islam.is/en/",
+    "domain": "islam.is",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "IS/reykjavik"
    }
   ]
  },

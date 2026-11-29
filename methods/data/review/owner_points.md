@@ -148,7 +148,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Is the Korea Muslim Federation to count as the national authority for Korea? It is a community body, so the script makes the country T4 'no national authority'. Rests on the koreaislam.org timetable page, unreadable to the fetcher.
 - The MWL angles (18/17) and the Asr school are not on the KMF page; decide whether the MWL name is enough.
 
-## KZ (10 cities, T4, problems)
+## KZ (10 cities, T3, problems)
 - Accept QMDb = ISNA angles 15/15 + Hanafi Asr + angle-based rule as read from muftyat.kz's own code (namaz.muftyat.kz/static/namaz/js/prayTimes.js and the settings page inline script)? Angle-based as the high-latitude rule for Astana, Pavlodar etc. is a religious/technical rule only the owner can approve.
 - Imsak printed 10 min after Fajr in the API and Maghrib = sunset + 3/5 min (checker's own observation, unsourced): decide whether they matter.
 
@@ -335,7 +335,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 ## CM (4 cities, T4, minor_issues)
 - No sourced method for Cameroon; decide a default.
 
-## EH (4 cities, T4, minor_issues)
+## EH (4 cities, T3, minor_issues)
 - Do you accept applying the Moroccan Ministry's method to Western Sahara cities (disputed territory; the Ministry lists them by name)?
 - Should a T1 fit against the Ministry's Laayoune/Dakhla rows replace the bladi.net secondary values?
 

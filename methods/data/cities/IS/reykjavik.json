@@ -160,13 +160,13 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:36Z",
+  "computed_at_utc": "2026-11-29T07:44:53Z",
   "authority_id": "a1",
   "authority_name": "Icelandic Muslim Association",
   "parameters": {
    "fajr_angle": null,
    "isha_angle": null,
-   "isha_interval_min": null,
+   "isha_interval_min": 90,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
    "asr_school": null,
@@ -176,13 +176,16 @@
   },
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T4)"
+   "inherits a1 from the country (T2)",
+   "a1 is community scope and does not list this city: capped at the country tier (T4)"
   ],
   "flags": [
    "|lat| 64.1 >= 48.5 and the authority states no high-latitude rule",
    "a city claim was rejected (quote not in source)"
   ],
-  "notes": [],
+  "notes": [
+   "AlAdhan default differs on ['isha (interval vs angle)']"
+  ],
   "claims": [
    {
     "source_url": "https://felagmuslima.is/manadartimar",

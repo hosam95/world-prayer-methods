@@ -521,7 +521,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:17Z",
+  "computed_at_utc": "2026-11-29T07:44:38Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -532,6 +532,19 @@
      "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": 17.7,
+     "isha_angle": 14,
+     "isha_interval_min": null,
+     "maghrib_angle": 4.5,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one)."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    },
    "a2": {
@@ -540,6 +553,19 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary page of the Office of the Supreme Leader (khamenei.ir / farsi.khamenei.ir) publishing prayer-time calculation parameters could be located or fetched within budget. farsi.khamenei.ir fetches failed; www.khamenei.ir pages retrieved show no timetable or methodology. Traditional Shia fiqh framing (Fajr = true dawn / white horizon, Isha = disappearance of red horizon, Asr standard) is not stated with numbers on any page I could cite, so all values are left null. Secondary hint tables (PrayTimes 17.7/14/4.5 attributed to University of Tehran; ITL's 'tentative' 18/18) were not retrieved and are not used."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },

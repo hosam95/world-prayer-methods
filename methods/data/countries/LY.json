@@ -323,7 +323,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:19Z",
+  "computed_at_utc": "2026-11-29T07:44:39Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -333,11 +333,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "No primary statement of method found on awqaf.gov.ly. Secondary sources conflict: prayertimes.cc attributes Libya to the Egyptian General Survey Authority method (which is 19.5/17.5, but the numbers are NOT stated on the cited page), while timesprayer.com says the Qatari method (18 degrees / Isha 90 min after Maghrib). Angles therefore left null. Highest major-city latitude is 32.9, so a high-latitude rule is likely irrelevant in practice."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 6
+   "verified": 10
   },
   "claims": [
    {
@@ -393,6 +406,46 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://apps.apple.com/app/id574303341",
+    "domain": "apple.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LY/al-zawiyah"
+   },
+   {
+    "source_url": "https://shafaq.com/ar/%D9%85%D9%86%D9%88%D8%B9%D9%80%D8%A7%D8%AA/%D8%AE%D9%84%D8%A7%D9%81-%D9%81%D9%8A-%D8%AF%D9%88%D9%84%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D8%B1%D9%85%D8%B6%D8%A7%D9%86-28-%D9%8A%D9%88%D9%85-%D8%A7-%D9%88%D9%8A%D9%88%D9%85-%D8%B5%D9%8A%D8%A7%D9%85-%D8%A8%D8%B9%D8%AF-%D8%A7%D9%84%D8%B9%D9%8A%D8%AF",
+    "domain": "shafaq.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LY/bayda"
+   },
+   {
+    "source_url": "https://menas.co.uk/blog/tensions-between-libyas-madkhali-salafis-and-the-dar-al-ifta",
+    "domain": "menas.co.uk",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LY/marj"
+   },
+   {
+    "source_url": "https://menas.co.uk/blog/libyas-religious-tensions-bubble-to-the-surface-again",
+    "domain": "menas.co.uk",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "LY/marj"
    }
   ]
  },

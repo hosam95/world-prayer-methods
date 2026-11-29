@@ -186,9 +186,9 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-27T08:05:21Z",
+  "computed_at_utc": "2026-11-29T07:44:40Z",
   "country_tier": "T4",
-  "country_tier_reason": "no national authority",
+  "country_tier_reason": "no authority typed national; found: a1 region (T4)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -196,12 +196,24 @@
      "no Fajr/Isha parameters"
     ],
     "scope": "region",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": null
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 1,
-   "rejected": 1
+   "verified": 3
   },
   "claims": [
    {
@@ -219,10 +231,18 @@
     "source_type": "secondary",
     "about": "usage",
     "authority_id": "a1",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ]
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.gmanetwork.com/regionaltv/news/112973/ramadan-starts-february-19-2026/story",
+    "domain": "gmanetwork.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "from_city": "PH/angeles"
    }
   ]
  },
