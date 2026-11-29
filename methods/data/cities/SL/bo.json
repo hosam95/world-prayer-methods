@@ -31,36 +31,34 @@
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T09:34:38Z",
+  "computed_at_utc": "2026-11-29T09:39:43Z",
   "authority_id": "a2",
   "authority_name": "Supreme Islamic Council (Sierra Leone)",
   "parameters": {
-   "fajr_angle": 18,
-   "isha_angle": 17,
+   "fajr_angle": null,
+   "isha_angle": null,
    "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
-   "asr_school": "standard",
+   "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "No primary source (official timetable, regulation, or fatwa) from the Supreme Islamic Council of Sierra Leone was found online. Values above rest on secondary sources: IslamicFinder (Fajr 18.0 deg, Isha 17.0 deg, non-Hanafi) and salahtimes.com (default 'Muslim World League', Asr 'Shafi', 'High Latitude Method None' for Sierra Leone). AlAdhan API deviates, applying Morocco's method (Fajr 19/Isha 17 with +5 min Dhuhr and Maghrib offsets) to Sierra Leone coordinates, which appears to be a data error, not a Sierra Leone rule. No Ramadan-specific rule or precaution offsets found."
+   "notes": "No published parameters found for this body. Only aggregators state a method for Sierra Leone: IslamicFinder, PrayerAll, salahtimes.com and ihadis show Muslim World League 18/17 with standard (Shafi) Asr as their country default; AlAdhan applies Morocco 19/17 by nearest home point. These are app defaults, not this body's method, so no value is filled. Highest city latitude 9.1, so no high-latitude rule is needed."
   },
-  "tier": "T3",
+  "tier": "T4",
   "reasons": [
-   "inherits a2 from the country (T3)"
+   "inherits a2 from the country (T4)"
   ],
   "flags": [],
-  "notes": [
-   "AlAdhan default differs on ['fajr_angle']"
-  ],
+  "notes": [],
   "claims": []
  },
  "overall_judgment": {
-  "agreement": "agree_weak",
+  "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
   "flags": [
-   "Qwen: contested (authorities: Could not verify whether any of the seven Muslim organizations (e.g., Supreme Islamic Council) publishes an official prayer timetable.; authorities: No official timetable URL found; all published timetables found are commercial calculators (IslamicFinder, Muslim Pro, Salahtimes).; authorities: The 2023 IRF report is a secondary source; a 2024 report or local sources (e.g., in Temne/Me)"
+   "Qwen: contested (authorities: IRCSL (a1) is kept only because it is the official umbrella for religious affairs; it publishes no prayer times.; authorities: No website, timetable, PDF calendar or method statement was found for the Supreme Islamic Council, the Muslim Congress or the United Council of Imams (searched in English and Arabic).; authorities: The ranking among a2-a4 is unknown; no source shows which one )"
   ]
  }
 }

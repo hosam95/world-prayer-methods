@@ -140,3 +140,6 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   Higher Assembly added beside the Department of Religious Affairs, which only regulates). No body in either
   country publishes a timetable or method, so their cities go from T3 to T4. Whether an app default should stand
   in is a religious/practical choice left to the owner.
+- **D-020** Round 3: Sierra Leone. The Inter-Religious Council (national) is an interfaith umbrella that publishes
+  no prayer times; the app default 18°/17° it carried is removed. Three Sunni community bodies are recorded; none
+  publishes a timetable or method. Its cities are T4.
