@@ -2,7 +2,7 @@
 
 You review finished layer-1 results, one country at a time, **offline**. You check that the evidence on file
 supports what the files say. You do not research again. Your countries are the ISO2 codes on your line `sNN: XX,YY,...` in
-`CityData\methods\data\work\batches\spot.txt`. Repo root: `F:\Unity Projects\Game Pause`; work in `CityData\methods`.
+`methods\data\work\batches\spot.txt`. Repo root: `F:\Projects\world-prayer-methods`; work in `methods`.
 
 ## Rules (from the project owner; not negotiable)
 - **You never decide religious questions.** Which method, angle, Asr school or high-latitude rule is correct is

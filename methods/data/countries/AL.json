@@ -129,6 +129,88 @@
     },
     "earlier_claims": []
    }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "AL/tirane-tirana",
+     "place_name": "Tiranë (base city; header gives offsets for DURRËS +2', SHKODËR +2', VLORË +1', LUSHNJË +1', BERAT 0', ELBASAN -1', KUKËS -1', PESHKOPI -2', LIBRAZHD -2', KORÇË -5')",
+     "rows": [
+      {
+       "date": "2026-08-01",
+       "fajr": "03:43",
+       "sunrise": "05:29",
+       "dhuhr": "12:52",
+       "asr": "16:47",
+       "maghrib": "20:06",
+       "isha": "21:44"
+      },
+      {
+       "date": "2026-08-16",
+       "fajr": "04:06",
+       "sunrise": "05:44",
+       "dhuhr": "12:50",
+       "asr": "16:39",
+       "maghrib": "19:47",
+       "isha": "21:17"
+      },
+      {
+       "date": "2026-09-01",
+       "fajr": "04:29",
+       "sunrise": "06:00",
+       "dhuhr": "12:46",
+       "asr": "16:26",
+       "maghrib": "19:22",
+       "isha": "20:47"
+      },
+      {
+       "date": "2026-09-16",
+       "fajr": "04:48",
+       "sunrise": "06:15",
+       "dhuhr": "12:41",
+       "asr": "16:11",
+       "maghrib": "18:57",
+       "isha": "20:18"
+      },
+      {
+       "date": "2026-10-01",
+       "fajr": "05:05",
+       "sunrise": "06:30",
+       "dhuhr": "12:36",
+       "asr": "15:53",
+       "maghrib": "18:31",
+       "isha": "19:51"
+      },
+      {
+       "date": "2026-11-01",
+       "fajr": "04:38",
+       "sunrise": "06:05",
+       "dhuhr": "11:29",
+       "asr": "14:17",
+       "maghrib": "16:44",
+       "isha": "18:05"
+      },
+      {
+       "date": "2026-11-16",
+       "fajr": "04:54",
+       "sunrise": "06:23",
+       "dhuhr": "11:30",
+       "asr": "14:04",
+       "maghrib": "16:28",
+       "isha": "17:51"
+      }
+     ],
+     "column_notes": "Fajr = 'Agimi / Imsaku' (single column); Sunrise = 'Lindja e Diellit'; Dhuhr = 'Dreka / Yleja'; Asr = 'Pasditja / Iqindia'; Maghrib = 'Perëndimi / Akshami'; Isha = 'Darka / Jacia'. Columns are extracted column-wise from the PDF; rows reassembled by position.",
+     "notes": "City not named explicitly in the excerpt; Tirana inferred as the base because the header lists minute offsets for other cities and not Tirana. Times printed without leading zero (e.g. 3:43). Clock change printed from 2026-10-25 (note: 'Pritet të bëhet ndryshimi i orës 60’ prapa'), so Oct 25 onward is UTC+1."
+    }
+   }
   }
  },
  "schema_errors": [],
@@ -228,7 +310,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:34Z",
+  "computed_at_utc": "2026-11-29T07:50:53Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {

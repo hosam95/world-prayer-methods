@@ -392,6 +392,86 @@
      "column_notes": "Columns: فجر, شروق, ظهر, عصر, مغرب, عشاء.",
      "notes": "Page shows one day (2026-10-13) for many cities; only Cairo row copied. 12-hour times with ص/م converted to 24-hour; minutes printed unpadded on some rows (e.g. 7:1)."
     }
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "EG/al-qahirah-cairo",
+     "place_name": "القاهرة",
+     "rows": [
+      {
+       "date": "2026-11-01",
+       "fajr": "04:41",
+       "sunrise": "06:09",
+       "dhuhr": "11:38",
+       "asr": "14:45",
+       "maghrib": "17:08",
+       "isha": "18:27"
+      },
+      {
+       "date": "2026-11-06",
+       "fajr": "04:44",
+       "sunrise": "06:13",
+       "dhuhr": "11:39",
+       "asr": "14:42",
+       "maghrib": "17:04",
+       "isha": "18:23"
+      },
+      {
+       "date": "2026-11-11",
+       "fajr": "04:47",
+       "sunrise": "06:17",
+       "dhuhr": "11:39",
+       "asr": "14:40",
+       "maghrib": "17:01",
+       "isha": "18:21"
+      },
+      {
+       "date": "2026-11-16",
+       "fajr": "04:51",
+       "sunrise": "06:21",
+       "dhuhr": "11:40",
+       "asr": "14:38",
+       "maghrib": "16:58",
+       "isha": "18:19"
+      },
+      {
+       "date": "2026-11-21",
+       "fajr": "04:54",
+       "sunrise": "06:25",
+       "dhuhr": "11:41",
+       "asr": "14:36",
+       "maghrib": "16:56",
+       "isha": "18:17"
+      },
+      {
+       "date": "2026-11-26",
+       "fajr": "04:58",
+       "sunrise": "06:29",
+       "dhuhr": "11:42",
+       "asr": "14:36",
+       "maghrib": "16:55",
+       "isha": "18:17"
+      },
+      {
+       "date": "2026-11-30",
+       "fajr": "05:01",
+       "sunrise": "06:32",
+       "dhuhr": "11:44",
+       "asr": "14:35",
+       "maghrib": "16:55",
+       "isha": "18:17"
+      }
+     ],
+     "column_notes": "Columns: الفجر=fajr, الشروق=sunrise, الظهر=dhuhr, العصر=asr, المغرب=maghrib, العشاء=isha (monthly table 'مواقيت الصلاة خلال الشهر').",
+     "notes": "Monthly table for November 2026; city not named above the table, but its 26 Nov row equals the Cairo widget ('القاهرة · 26 نوفمبر 2026'). 12-hour times with ص/م converted; Dhuhr printed as e.g. '11:38 م' (marked م) kept as 11:38 since it is around noon."
+    }
    }
   }
  },
@@ -692,7 +772,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:36Z",
+  "computed_at_utc": "2026-11-29T07:50:58Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -718,10 +798,9 @@
     "aladhan_equivalent": null
    },
    "a2": {
-    "tier": "T3",
+    "tier": "T1",
     "reasons": [
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['isha_angle']"
+     "official timetable reproduced"
     ],
     "scope": "city_list",
     "parameters": {

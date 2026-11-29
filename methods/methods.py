@@ -172,6 +172,16 @@ def timetable_url(doc, authority):
     return None
 
 
+def timetable_candidates(doc, authority, judged):
+    """Pages that may hold the authority's official timetable: its official timetable URL, then the pages of
+    its verified primary "timetable" claims in the country and city answers (DECISIONS.md D-012)."""
+    urls = [timetable_url(doc, authority)] + [
+        c["source_url"] for c, v in judged
+        if c.get("authority_id") == authority["id"] and c.get("about") == "timetable"
+        and v["status"] == "verified" and K.effective_source_type(c, v) == "primary"]
+    return list(dict.fromkeys(u for u in urls if u))
+
+
 def timetable_excerpt(text, min_times=24):
     """The EXCERPT_CHARS window of the page text with the most HH:MM times, or None if it has too few."""
     digits = text.translate(K._DIGITS)          # one-for-one, so positions stay valid in `text`
@@ -273,24 +283,23 @@ def cmd_worklist(a):
         recs.sort(key=lambda r: (r.pop("_order"), r["id"]))
         note = f"(countries without a valid authority answer: {skipped})"
     elif a.stage == "timetable":
-        recs, notes = [], {"no url": 0, "not fetched": 0, "no times in text": 0}
+        recs, notes = [], {"no url": 0, "no cached page with times": 0}
         order = {r["iso2"]: i for i, r in enumerate(read_jsonl(os.path.join(WORK, WORK_FILES["authority"])))}
         for iso2, members in groups.items():
             doc = read_json(country_file(iso2))
             if not doc or not doc.get("qwen") or doc.get("schema_errors"):
                 continue
+            judged = judge_claims((doc["qwen"].get("claims") or []) + city_evidence(doc))
             for x in doc["qwen"]["authorities"]:
-                url = timetable_url(doc, x)
-                if not url:
-                    notes["no url"] += 1
-                    continue
-                page = load_page(url)
-                if not page or not page["ok"]:
-                    notes["not fetched"] += 1
-                    continue
-                excerpt = timetable_excerpt(page["text"])
+                urls = timetable_candidates(doc, x, judged)
+                url = excerpt = None
+                for u in urls:
+                    page = load_page(u)
+                    if page and page["ok"] and timetable_excerpt(page["text"]) is not None:
+                        url, excerpt = u, timetable_excerpt(page["text"])
+                        break
                 if excerpt is None:
-                    notes["no times in text"] += 1
+                    notes["no url" if not urls else "no cached page with times"] += 1
                     continue
                 recs.append({"id": f"{iso2}.{x['id']}", "iso2": iso2, "country": members[0][1]["country"],
                              "authority_id": x["id"], "authority": x["name"], "source_url": url,
@@ -784,7 +793,7 @@ def fit_timetable(rows, city):
     }
 
 
-def run_t1(doc, cities, effective=None):
+def run_t1(doc, cities, effective=None, judged=None):
     """Compare each extracted official timetable with times computed from the authority's parameters and
     write data/timetables/<ISO2>.<authority>.json (read back by timetable_check)."""
     import praycalc as P
@@ -792,7 +801,16 @@ def run_t1(doc, cities, effective=None):
         out = os.path.join(TIMETABLES, f"{doc['iso2']}.{aid}.json")
         auth = next((x for x in doc["qwen"]["authorities"] if x["id"] == aid), None)
         q = part["qwen"]
-        base = {"computed_at_utc": now_utc(), "source_url": timetable_url(doc, auth) if auth else None,
+        q0 = part["qwen"]
+        src = None
+        if auth:
+            for u in timetable_candidates(doc, auth, judged or []):
+                pg = load_page(u)
+                if pg and pg["ok"] and any(K.row_in_text(r, pg["text"]) for r in q0.get("rows") or []):
+                    src = u
+                    break
+            src = src or timetable_url(doc, auth)
+        base = {"computed_at_utc": now_utc(), "source_url": src,
                 "city_id": q.get("city_id"), "place_name": q.get("place_name")}
         reasons = []
         if part["schema_errors"]:
@@ -965,7 +983,7 @@ def cmd_validate(a):
             write_json(path, doc)
             continue
         evidence = country_evidence(doc)
-        run_t1(doc, cities, evidence[1])
+        run_t1(doc, cities, evidence[1], evidence[0])
         doc["script_judgment"] = sj = country_judgment(doc, evidence)
         doc["overall_judgment"] = K.overall_judgment(doc["qwen"]["qwen_judgment"]["confidence"], sj["country_tier"],
                                                      K.qwen_flags(doc["qwen"]["qwen_judgment"]))

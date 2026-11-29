@@ -12,8 +12,9 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
 ## Next
 
 1. ~~Pipeline fixes found by the review~~: done 2026-11-29 (DECISIONS.md D-007 to D-011).
-2. **T1 runs for official timetables already cached but never fitted**: Chile, Cyprus, Czechia, Albania,
-   Mauritius, Kyrgyzstan, Senegal, Western Sahara, Argentina, Sri Lanka, Kazakhstan, Montenegro.
+2. ~~T1 runs for cached official timetables~~: done 2026-11-29 (D-012 to D-014). Egypt's Dar al-Ifta passes T1;
+   26 fits in `methods/data/review/timetable_fits.md`. Left: Sri Lanka, Sweden, Russia (DUM RF) and Ukraine need a
+   copy of the table with its dates or a row-ordered text; Western Sahara needs an excerpt with its own cities.
 3. **Re-research the 20 problem countries**, largest and Muslim-majority first: Bangladesh (its params job ran
    with broken web tools), Nigeria, Pakistan, India, UAE, Oman, Kazakhstan, Niger, Eritrea, Sierra Leone,
    Tajikistan, Turkmenistan, Yemen, South Africa, Ukraine, France, US, Australia, Iceland, Montenegro.

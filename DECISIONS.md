@@ -86,3 +86,26 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   the release export must mark them as unsourced. Claims whose quote does not support their `about` category
   (94 review notes) change no tier, because tiers use only the numbers a quote contains; they are left to
   re-research rather than a text rule that would guess at meaning.
+
+## 2026-11-29: official timetables (ROADMAP step 2)
+
+- **D-012** The timetable job now looks beyond each authority's `official_timetable_url`: it also tries the pages
+  of the authority's verified *primary* "timetable" claims in the country and city answers, and uses the first
+  cached page with at least 24 printed times. The T1 check reads the candidate page that holds the extracted rows.
+  Reason: the review found official tables cached but never compared (Kazakhstan's API, Albania's KMSH calendar,
+  Chile, Sri Lanka, Mauritius, ...). Only primary pages qualify, so an app's table never becomes an "official
+  timetable". This added 23 records (53 in total); 60 authorities still have a URL but no cached page with
+  times (JavaScript pages, scanned PDFs), 104 have no timetable URL at all.
+- **D-013** The subagent briefs now point at this repository (`F:\Projects\world-prayer-methods`) instead of the
+  Game Pause folder.
+- **D-014** Results of the 23 new timetable records (subagents copied rows from the cached pages, offline):
+  16 with verified rows, 7 without (Sri Lanka and Sweden print no full date, Russia's DUM RF page has no
+  Gregorian date, Oulu has no sunrise column, Uzbekistan's widget has no labels, Ukraine's PDF text runs column
+  by column, Albania's rows did not verify). Egypt's Dar al-Ifta table (Cairo) passes T1 with its stated 19.5°/17.5°.
+  Kazakhstan's QMDb table (Aktau) fits Fajr 15.0°/Isha 14.9° with sunrise −3 and Dhuhr/Asr/Maghrib +3; it fails
+  T1 only because no source states those offsets. Fits are never turned into parameters (D-000c); they are
+  listed for the owner in `methods/data/review/timetable_fits.md`. Rows the agents had to infer are not promoted:
+  a place not printed on the table (Kosovo, Portugal's Braga, Western Sahara's excerpt with Rabat only) gives
+  no city, so no comparison. Choices that are religious (Kosovo's table prints *Imsaku* 20 minutes before
+  *Sabahu*; Mauritius prints *Soubh Sadiq* 10 minutes before the Fajr "Début") are recorded in the answers'
+  notes and left to the owner.

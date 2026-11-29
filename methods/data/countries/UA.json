@@ -164,6 +164,88 @@
     },
     "earlier_claims": []
    }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "UA/kyiv-kiev",
+     "place_name": "г. Киев",
+     "rows": [
+      {
+       "date": "2026-03-01",
+       "fajr": "04:54",
+       "sunrise": "06:34",
+       "dhuhr": "12:15",
+       "asr": "15:09",
+       "maghrib": "17:47",
+       "isha": "19:17"
+      },
+      {
+       "date": "2026-03-15",
+       "fajr": "04:25",
+       "sunrise": "06:05",
+       "dhuhr": "12:12",
+       "asr": "15:24",
+       "maghrib": "18:10",
+       "isha": "19:40"
+      },
+      {
+       "date": "2026-04-01",
+       "fajr": "04:47",
+       "sunrise": "06:27",
+       "dhuhr": "13:07",
+       "asr": "16:40",
+       "maghrib": "19:38",
+       "isha": "21:08"
+      },
+      {
+       "date": "2026-04-15",
+       "fajr": "04:17",
+       "sunrise": "05:57",
+       "dhuhr": "13:03",
+       "asr": "16:51",
+       "maghrib": "20:01",
+       "isha": "21:31"
+      },
+      {
+       "date": "2026-05-01",
+       "fajr": "03:45",
+       "sunrise": "05:25",
+       "dhuhr": "13:00",
+       "asr": "17:02",
+       "maghrib": "20:26",
+       "isha": "21:56"
+      },
+      {
+       "date": "2026-05-15",
+       "fajr": "03:21",
+       "sunrise": "05:01",
+       "dhuhr": "12:59",
+       "asr": "17:10",
+       "maghrib": "20:48",
+       "isha": "22:18"
+      },
+      {
+       "date": "2026-05-31",
+       "fajr": "03:03",
+       "sunrise": "04:43",
+       "dhuhr": "13:01",
+       "asr": "17:18",
+       "maghrib": "21:09",
+       "isha": "22:49"
+      }
+     ],
+     "column_notes": "Рассвет (الفجر) = Fajr, Восход = Sunrise, Зуhр, ‘Аср, Магриб, ‘Иша’.",
+     "notes": "PDF text is extracted column by column (all Fajr values of a month, then all Sunrise values, ...), so rows were rebuilt by position: day n = n-th value in each column; month lengths and weekdays (1 March = ВС, 1 April = СР, 1 May = ПТ, 2026) check out. The printed rows will not appear as contiguous lines in the text. The March day-number column is cut in the excerpt (starts at 11) but all six time columns have 31 values. DST jump after 28 March. Calendar says times are approximate ('Время намаза указано приблизительно')."
+    }
+   }
   }
  },
  "schema_errors": [],
@@ -279,7 +361,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:42Z",
+  "computed_at_utc": "2026-11-29T07:51:11Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4)",
   "authorities": {

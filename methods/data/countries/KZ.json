@@ -219,6 +219,88 @@
     },
     "earlier_claims": []
    }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "KZ/aktau",
+     "place_name": "43.635379, 51.169135 (coordinates in the API URL; no place name printed)",
+     "rows": [
+      {
+       "date": "2026-01-01",
+       "fajr": "07:42",
+       "sunrise": "09:06",
+       "dhuhr": "13:42",
+       "asr": "16:30",
+       "maghrib": "18:12",
+       "isha": "19:35"
+      },
+      {
+       "date": "2026-01-08",
+       "fajr": "07:43",
+       "sunrise": "09:05",
+       "dhuhr": "13:45",
+       "asr": "16:37",
+       "maghrib": "18:19",
+       "isha": "19:41"
+      },
+      {
+       "date": "2026-01-15",
+       "fajr": "07:41",
+       "sunrise": "09:03",
+       "dhuhr": "13:48",
+       "asr": "16:44",
+       "maghrib": "18:27",
+       "isha": "19:49"
+      },
+      {
+       "date": "2026-01-22",
+       "fajr": "07:38",
+       "sunrise": "08:58",
+       "dhuhr": "13:50",
+       "asr": "16:53",
+       "maghrib": "18:36",
+       "isha": "19:56"
+      },
+      {
+       "date": "2026-01-29",
+       "fajr": "07:33",
+       "sunrise": "08:52",
+       "dhuhr": "13:51",
+       "asr": "17:02",
+       "maghrib": "18:45",
+       "isha": "20:04"
+      },
+      {
+       "date": "2026-02-05",
+       "fajr": "07:26",
+       "sunrise": "08:45",
+       "dhuhr": "13:52",
+       "asr": "17:11",
+       "maghrib": "18:55",
+       "isha": "20:13"
+      },
+      {
+       "date": "2026-02-10",
+       "fajr": "07:21",
+       "sunrise": "08:38",
+       "dhuhr": "13:53",
+       "asr": "17:18",
+       "maghrib": "19:01",
+       "isha": "20:19"
+      }
+     ],
+     "column_notes": "fajr = JSON field 'fajr'; the API also has 'imsak', which is printed 10 minutes LATER than 'fajr' (e.g. imsak 07:52, fajr 07:42), not used. maghrib = 'maghrib' (3 min after 'sunset').",
+     "notes": "No city name in the text; city_id inferred from the URL coordinates (Aktau is at about 43.65 N, 51.17 E). Unusual: imsak later than fajr in every row. Excerpt truncated after 2026-02-10."
+    }
+   }
   }
  },
  "schema_errors": [],
@@ -383,7 +465,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:38Z",
+  "computed_at_utc": "2026-11-29T07:51:03Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {

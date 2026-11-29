@@ -94,7 +94,35 @@ def main():
             P += [f"- {cell(p)}" for p in pts] + [""]
     with open(os.path.join(REVIEW, "owner_points.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(P))
-    print(f"{len(reviews)} reviews; {len(narrow)} uncertain cities; wrote data/review/summary.md and owner_points.md")
+    write_fits()
+    print(f"{len(reviews)} reviews; {len(narrow)} uncertain cities; "
+          f"wrote data/review/summary.md, owner_points.md and timetable_fits.md")
+
+
+def write_fits():
+    """data/review/timetable_fits.md: for every official timetable with verified rows, the parameters that
+    reproduce it (evidence only, never a stated parameter) and whether the stated parameters pass T1."""
+    import glob
+    T = ["# What the official timetables imply", "",
+         "Best fit of each official timetable with at least 3 verified rows (`fit` in `data/timetables/`). A fit is",
+         "evidence, never a parameter: no source states these values. Worst remaining difference in minutes in",
+         "brackets; offsets are displayed minus astronomical. T1 = the authority's stated parameters reproduce the",
+         "table within 2 minutes.", "",
+         "| record | city | T1 | Fajr | Isha angle | Isha after Maghrib | sunrise | Dhuhr | Maghrib | Asr | source |",
+         "|---|---|---|---|---|---|---|---|---|---|---|"]
+    for path in sorted(glob.glob(os.path.join(os.path.dirname(REVIEW), "timetables", "*.json"))):
+        with open(path, encoding="utf-8") as f:
+            t = json.load(f)
+        x = t.get("fit")
+        if not x:
+            continue
+        g = lambda k, s: f"{(x.get(k) or {}).get(s)} ({(x.get(k) or {}).get('worst_min')})"
+        T.append(f"| {os.path.basename(path)[:-5]} | {t.get('city_id')} | {'pass' if t.get('passed') else ''} | "
+                 f"{g('fajr', 'angle')}° | {g('isha_angle', 'angle')}° | {g('isha_after_maghrib', 'minutes')} min | "
+                 f"{g('sunrise', 'offset_min')} | {g('dhuhr', 'offset_min')} | {g('maghrib', 'offset_min')} | "
+                 f"{(x.get('asr') or {}).get('school')} | {t.get('source_url')} |")
+    with open(os.path.join(REVIEW, "timetable_fits.md"), "w", encoding="utf-8") as f:
+        f.write(chr(10).join(T) + chr(10))
 
 
 if __name__ == "__main__":

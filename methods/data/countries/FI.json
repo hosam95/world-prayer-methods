@@ -226,6 +226,24 @@
     },
     "earlier_claims": []
    }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "FI/oulu",
+     "place_name": "Oulu",
+     "rows": [],
+     "column_notes": "Columns: Date, Fajar, Zuhur, Asr, Maghrib, Isha. There is no Sunrise column.",
+     "notes": "No complete six-time rows: the timetable has no sunrise column, so rows are empty. Dates are printed DD.MM.2026 (Feb-Jul 2026). From 26.04.2026 Fajr is fixed at 03:30, Maghrib at 21:30 and Isha at 23:00 (high-latitude fixed times). Clocks changed 29.03.2026."
+    }
+   }
   }
  },
  "schema_errors": [],
@@ -380,7 +398,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:36Z",
+  "computed_at_utc": "2026-11-29T07:50:58Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4), a3 community (T4)",
   "authorities": {

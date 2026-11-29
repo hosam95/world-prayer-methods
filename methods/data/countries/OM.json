@@ -187,6 +187,34 @@
     },
     "earlier_claims": []
    }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "OM/masqat-muscat",
+     "place_name": "مسقط",
+     "rows": [
+      {
+       "date": "2026-10-27",
+       "fajr": "04:54",
+       "sunrise": "06:10",
+       "dhuhr": "11:56",
+       "asr": "15:11",
+       "maghrib": "17:37",
+       "isha": "18:48"
+      }
+     ],
+     "column_notes": "Columns: الفجر, الشروق, الظهر, العصر, المغرب, العشاء; row for المنطقة مسقط.",
+     "notes": "Single-day table for many regions; only Muscat copied. Date taken from the page's own line 'الثلاثاء 27 أكتوبر 2026 ميلادى' (assumed to be the displayed day). Times printed in 12-hour form without am/pm; Asr, Maghrib and Isha converted to p.m."
+    }
+   }
   }
  },
  "schema_errors": [],
@@ -332,7 +360,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:39Z",
+  "computed_at_utc": "2026-11-29T07:51:06Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {

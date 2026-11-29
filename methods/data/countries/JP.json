@@ -206,6 +206,88 @@
     },
     "earlier_claims": []
    }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "JP/tokyo-tokyo",
+     "place_name": "Tokyo Masjid (Camii)",
+     "rows": [
+      {
+       "date": "2025-02-01",
+       "fajr": "05:14",
+       "sunrise": "06:35",
+       "dhuhr": "12:00",
+       "asr": "14:51",
+       "maghrib": "17:15",
+       "isha": "18:31"
+      },
+      {
+       "date": "2025-02-05",
+       "fajr": "05:11",
+       "sunrise": "06:31",
+       "dhuhr": "12:00",
+       "asr": "14:55",
+       "maghrib": "17:20",
+       "isha": "18:35"
+      },
+      {
+       "date": "2025-02-10",
+       "fajr": "05:07",
+       "sunrise": "06:27",
+       "dhuhr": "12:01",
+       "asr": "14:59",
+       "maghrib": "17:25",
+       "isha": "18:39"
+      },
+      {
+       "date": "2025-02-13",
+       "fajr": "05:05",
+       "sunrise": "06:24",
+       "dhuhr": "12:01",
+       "asr": "15:01",
+       "maghrib": "17:28",
+       "isha": "18:42"
+      },
+      {
+       "date": "2025-02-18",
+       "fajr": "05:00",
+       "sunrise": "06:18",
+       "dhuhr": "12:00",
+       "asr": "15:04",
+       "maghrib": "17:33",
+       "isha": "18:46"
+      },
+      {
+       "date": "2025-02-23",
+       "fajr": "04:54",
+       "sunrise": "06:12",
+       "dhuhr": "12:00",
+       "asr": "15:08",
+       "maghrib": "17:38",
+       "isha": "18:51"
+      },
+      {
+       "date": "2025-02-27",
+       "fajr": "04:49",
+       "sunrise": "06:07",
+       "dhuhr": "11:59",
+       "asr": "15:10",
+       "maghrib": "17:41",
+       "isha": "18:54"
+      }
+     ],
+     "column_notes": "Day (Gregorian, then Sha'ban day), Fajr/Sabah, Sunrise/Güneş, Zuhr/Öğle, Asr/İkindi, Maghrib/Akşam, Isha/Yatsı.",
+     "notes": "February 2025 & Sha'ban 1446. Fridays skipped because the Zuhr column prints the 12:30 Friday prayer instead of the Zuhr time. Header notes say congregational Fajr is 45 min before sunrise and weekend Asr is at 15:30; the table columns appear to be the prayer-time starts."
+    }
+   }
   }
  },
  "schema_errors": [],
@@ -361,7 +443,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:38Z",
+  "computed_at_utc": "2026-11-29T07:51:02Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 city_list (T4), a2 community (T4)",
   "authorities": {

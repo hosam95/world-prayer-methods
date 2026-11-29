@@ -304,6 +304,88 @@
     },
     "earlier_claims": []
    }
+  },
+  "timetable": {
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "QA/ad-dawhah-doha",
+     "place_name": "Not named in the excerpt; Qatar national calendar (Doha assumed as base)",
+     "rows": [
+      {
+       "date": "2026-09-14",
+       "fajr": "04:01",
+       "sunrise": "05:19",
+       "dhuhr": "11:30",
+       "asr": "14:58",
+       "maghrib": "17:42",
+       "isha": "19:12"
+      },
+      {
+       "date": "2026-09-15",
+       "fajr": "04:02",
+       "sunrise": "05:20",
+       "dhuhr": "11:30",
+       "asr": "14:58",
+       "maghrib": "17:41",
+       "isha": "19:11"
+      },
+      {
+       "date": "2026-09-16",
+       "fajr": "04:02",
+       "sunrise": "05:20",
+       "dhuhr": "11:30",
+       "asr": "14:57",
+       "maghrib": "17:40",
+       "isha": "19:10"
+      },
+      {
+       "date": "2026-09-18",
+       "fajr": "04:03",
+       "sunrise": "05:21",
+       "dhuhr": "11:29",
+       "asr": "14:56",
+       "maghrib": "17:37",
+       "isha": "19:07"
+      },
+      {
+       "date": "2026-09-20",
+       "fajr": "04:04",
+       "sunrise": "05:22",
+       "dhuhr": "11:28",
+       "asr": "14:55",
+       "maghrib": "17:35",
+       "isha": "19:05"
+      },
+      {
+       "date": "2026-09-22",
+       "fajr": "04:05",
+       "sunrise": "05:22",
+       "dhuhr": "11:28",
+       "asr": "14:54",
+       "maghrib": "17:33",
+       "isha": "19:03"
+      },
+      {
+       "date": "2026-09-24",
+       "fajr": "04:06",
+       "sunrise": "05:23",
+       "dhuhr": "11:27",
+       "asr": "14:53",
+       "maghrib": "17:31",
+       "isha": "19:01"
+      }
+     ],
+     "column_notes": "Daily tear-off calendar pages; column labels are not in the extracted text. Each page prints two lines of three 12-hour times in Arabic right-to-left order, e.g. '11:30  5:19  4:01' (read as Fajr 4:01, Sunrise 5:19, Dhuhr 11:30) and '7:12  5:42  2:58' (Asr 2:58, Maghrib 5:42, Isha 7:12). Assignment by order and magnitude; only one dawn time printed (no separate Imsak).",
+     "notes": "12-hour times converted (Asr, Maghrib, Isha +12h). Gregorian date = the day number printed on each page under 'September' (Rabia II 3 = 14 September, Monday; weekdays match 2026). Place not printed in the excerpt; Doha assumed. The '+N' figures on each page and other times (e.g. 10:51, 12:35) are unlabelled and were ignored."
+    }
+   }
   }
  },
  "schema_errors": [],
@@ -551,7 +633,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:40Z",
+  "computed_at_utc": "2026-11-29T07:51:07Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {

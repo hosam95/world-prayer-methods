@@ -170,6 +170,88 @@
     },
     "earlier_claims": []
    }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T07:50:42Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": null,
+     "place_name": "BRAGA",
+     "rows": [
+      {
+       "date": "2026-01-01",
+       "fajr": "06:21",
+       "sunrise": "08:00",
+       "dhuhr": "12:43",
+       "asr": "14:57",
+       "maghrib": "17:18",
+       "isha": "18:24"
+      },
+      {
+       "date": "2026-01-16",
+       "fajr": "06:20",
+       "sunrise": "07:57",
+       "dhuhr": "12:49",
+       "asr": "15:11",
+       "maghrib": "17:33",
+       "isha": "18:38"
+      },
+      {
+       "date": "2026-02-01",
+       "fajr": "06:10",
+       "sunrise": "07:45",
+       "dhuhr": "12:53",
+       "asr": "15:28",
+       "maghrib": "17:53",
+       "isha": "18:56"
+      },
+      {
+       "date": "2026-02-15",
+       "fajr": "05:56",
+       "sunrise": "07:28",
+       "dhuhr": "12:53",
+       "asr": "15:42",
+       "maghrib": "18:11",
+       "isha": "19:12"
+      },
+      {
+       "date": "2026-03-01",
+       "fajr": "05:36",
+       "sunrise": "07:08",
+       "dhuhr": "12:51",
+       "asr": "15:54",
+       "maghrib": "18:28",
+       "isha": "19:28"
+      },
+      {
+       "date": "2026-03-15",
+       "fajr": "05:13",
+       "sunrise": "06:45",
+       "dhuhr": "12:48",
+       "asr": "16:04",
+       "maghrib": "18:44",
+       "isha": "19:44"
+      },
+      {
+       "date": "2026-03-22",
+       "fajr": "05:00",
+       "sunrise": "06:33",
+       "dhuhr": "12:46",
+       "asr": "16:08",
+       "maghrib": "18:51",
+       "isha": "19:52"
+      }
+     ],
+     "column_notes": "Columns: Data, Dia da Semana, Data Islâmica, Fajr (Sehri), Nascer do Sol, Zawal, Zuhr, Assr, Magrib (Iftar), Ishá (12º + 3 min), Ishá (01:20). Fajr = 'Fajr (Sehri)' (single dawn column); Sunrise = 'Nascer do Sol'; Dhuhr = 'Zuhr' (not the Zawal column, which is 5 min earlier); Asr = 'Assr'; Maghrib = 'Magrib (Iftar)'; Isha = first Ishá column '(12º + 3 min)'.",
+     "notes": "Timetable is for Braga, which is not in the city list (Lisboa, Porto), so city_id is null. Two Isha columns are printed; the second, labelled '(01:20)', is ignored here (e.g. 2026-01-01: 18:35). Footnote: Sehri - start fasting 3-5 min before the time shown; Magrib based on rounded sunset for Braga."
+    }
+   }
   }
  },
  "schema_errors": [],
@@ -314,7 +396,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:44:40Z",
+  "computed_at_utc": "2026-11-29T07:51:07Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
