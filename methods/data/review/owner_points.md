@@ -433,7 +433,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 ## KP (2 cities, T4, ok)
 - Default method for DPRK cities (Iranian practice by the embassy mosque is inference only).
 
-## ME (2 cities, T4, problems)
+## ME (2 cities, T3, problems)
 - Is a portal that says 'aligned with the official takvim' acceptable as a T3 source for 19.5/17.5, or must the Islamic Community's own takvim be found? Page: https://www.monteislam.com/vaktija
 
 ## MS (2 cities, T4, ok)

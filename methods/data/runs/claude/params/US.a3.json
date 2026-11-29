@@ -1,0 +1,41 @@
+{
+ "authority_id": "a3",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": "standard",
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "ISGH's monthly PDFs name the method 'Islamic Society of North America' (Hanbali, Maliki & Shafi Asr) without stating angles; FCNA (a1) says this app method is its 15/15."
+ },
+ "official_timetable_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+   "source_type": "primary",
+   "publisher": "Islamic Society of Greater Houston",
+   "quote": "* Calculation Method: Islamic Society of North America - Hanbali, Maliki, & Shafi.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "standard"
+   },
+   "retrieved_at": "2026-11-29"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "medium",
+  "reasoning": "ISGH's own Houston timetable names the ISNA method and standard (non-Hanafi) Asr, but no angles.",
+  "doubts": [
+   "Angles are not stated by ISGH; 15/15 follows only via FCNA's statement about the ISNA app method.",
+   "The project fetcher has no PDF extraction (pypdf missing), so the PDF claim may show unreadable."
+  ],
+  "contested": false
+ }
+}

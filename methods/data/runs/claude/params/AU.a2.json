@@ -1,41 +1,50 @@
 {
  "authority_id": "a2",
  "parameters": {
-  "fajr_angle": 18,
-  "isha_angle": 17,
+  "fajr_angle": null,
+  "isha_angle": null,
   "isha_interval_min": null,
   "maghrib_angle": null,
   "maghrib_interval_min": null,
   "asr_school": null,
   "high_latitude_rule": null,
   "offsets_min": null,
-  "notes": "Values come only from a commercial app page (FivePrayer) describing AFIC's timetable as MWL 18/17; no AFIC publication found."
+  "notes": "No AFIC publication of a timetable or method was found on afic.com.au. A commercial app (FivePrayer) attributes MWL 18/17 to an AFIC timetable, but the same app says there is no single official method for Australia; app values are not used."
  },
  "official_timetable_url": null,
  "claims": [
   {
    "authority_id": "a2",
-   "about": "parameters",
+   "about": "usage",
    "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
    "source_type": "secondary",
    "publisher": "FivePrayer (app)",
-   "quote": "The Australian Federation of Islamic Councils (AFIC) publishes the official Australian prayer timetable based on MWL with Fajr at 18 degrees and Isha at 17 degrees.",
+   "quote": "The AFIC timetable is available as a printed annual booklet at most Sydney mosques, and FivePrayer provides the same accuracy digitally.",
    "quote_language": "en",
    "quote_gloss_en": null,
-   "supports": {
-    "fajr_angle": 18,
-    "isha_angle": 17
-   },
-   "retrieved_at": "2026-10-13"
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://www.fiveprayer.app/prayer-times/melbourne",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (app)",
+   "quote": "Melbourne mosques follow the Australian Federation of Islamic Councils (AFIC) standard, which is closely aligned with the Muslim World League (MWL) method and endorsed by the Islamic Council of Victoria (ICV).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
   }
  ],
  "findings": [],
  "qwen_judgment": {
   "confidence": "low",
-  "reasoning": "Only one secondary app source states 18/17 for AFIC; AFIC's own site shows no timetable or method.",
+  "reasoning": "AFIC publishes no timetable or method on its own site; the only sources are app pages that contradict each other.",
   "doubts": [
-   "AFIC's own publication of a timetable is unverified.",
-   "Asr school, offsets and Maghrib rule unknown."
+   "AFIC's timetable (a 'printed annual booklet' per FivePrayer) could not be found.",
+   "The 18/17 attribution comes only from a commercial app and is not recorded as a parameter."
   ],
   "contested": false
  }

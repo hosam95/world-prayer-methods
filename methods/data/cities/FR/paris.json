@@ -61,19 +61,19 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T12:45:37Z",
+  "computed_at_utc": "2026-11-29T12:56:08Z",
   "authority_id": "a1",
   "authority_name": "Grand Mosque of Paris",
   "parameters": {
-   "fajr_angle": 18,
-   "isha_angle": 18,
+   "fajr_angle": null,
+   "isha_angle": null,
    "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "From 2012 secondary press (Saphirnews, quoting the GMP denying a change from 18°). Al-Kanz (2012) reported the GMP used 15° in summer (a reader comment there says 15° Fajr / 13° Isha). At 18° Paris has no end of astronomical twilight around the June solstice, so some summer rule must exist; it is undocumented."
+   "notes": "GMP states no method on its site. 2012 press (Saphirnews) and an undated Muslim Pro help page say 18°/18°, but GMP's own 2026 Paris tables do not fit that (own back-calculation, NOT evidence): Isha = Maghrib + 87 min on every day checked in May, June and November 2026 (about sunset + 90 min); Fajr is 96-98 min before sunrise in November, 102 on 1 May and 117 at the June solstice (depression 13.1-16.2°, varying by season; these minutes match the Moonsighting Committee seasonal Fajr formula for lat 48.85 within about 1 min); Dhuhr about solar noon + 5 min, Maghrib about sunset + 2-4 min, Asr fits the standard (shadow 1x) rule. Timetable image for November 2026: https://static.wixstatic.com/media/fb33fe_4ce1f951fbe74b659543de9b69db2d24~mv2.jpg (heading 'Heures des Prières de Paris et ses Banlieues 2026 - 1448 Selon Paris'). Values left null because no GMP statement of its current method was found."
   },
   "tier": "T4",
   "reasons": [
@@ -83,9 +83,7 @@
    "|lat| 48.8 >= 48.5 and the authority states no high-latitude rule",
    "Qwen edge case: city_timetable"
   ],
-  "notes": [
-   "AlAdhan default differs on ['fajr_angle', 'isha_angle']"
-  ],
+  "notes": [],
   "claims": [
    {
     "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
@@ -115,7 +113,7 @@
    "|lat| 48.8 >= 48.5 and the authority states no high-latitude rule",
    "Qwen edge case: city_timetable",
    "Qwen: contested (The GMP timetable is only an image ('Heures des Prières de Paris et ses Banlieues 2026 - 1448 Selon Paris', November 2026); no method, angle or summer rule is printed.; Own back-calculation from the November 2026 image (NOT evidence): Fajr at sun about 16.2 deg (1 Nov) to 15.5 deg (30 Nov) below the horizon, Isha at about 15.2 to 14.2 deg; sunrise as computed, Maghrib about 3 min after sunset. Thi)",
-   "Qwen: contested (authorities: The GMP timetable page is a Wix page showing images; no method statement on the GMP site was found.; authorities: No primary Musulmans de France timetable or method page found; musulmansdefrance.fr now shows a casino page.; authorities: Other bodies (CFCM, other mosque federations, Al-Kanz with 18°/15°, Mawaqit mosques) were not researched as separate authorities.; a1: Isha 18° rests )"
+   "Qwen: contested (authorities: CFCM given scope national from its own self-description, but it publishes no prayer timetable or method, so it should not supply city parameters.; authorities: GMP 2026 monthly tables (own analysis, not evidence) do not fit 18°/18°: Isha is always Maghrib + 87 min (about sunset + 90), Fajr back-calculates to 13-16° by season. The 18° statements are 2012 press and an undated app help p)"
   ]
  }
 }

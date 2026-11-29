@@ -153,3 +153,16 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   whose own site states MWL 18°/17°. Which body a city in a divided country follows (Yemen, Ukraine's two
   muftiates, Gauteng in South Africa) is recorded as a doubt; the dataset lists the bodies and does not choose.
   Tajikistan's two differing city-offset notes (Tajik vs Russian/English/Arabic editions) are both recorded.
+- **D-022** Round 5: France, US, Australia, Iceland, Montenegro (step 3 complete, 20 of 20).
+  France: the Grande Mosquée de Paris states no method and its 2026 tables do not fit 18°/18° (the agent's
+  fit: Isha = Maghrib + 87 min, a seasonal Fajr close to the Moonsighting Committee formula), so a1 has null
+  parameters and Paris no longer inherits 18°/18°; the CFCM is recorded as national (its own self-description)
+  with no times, which keeps France T4. US: five community bodies with their own statements (FCNA/ISNA 15°/15°,
+  the Moonsighting Committee's seasonal rule, Houston's ISGH, the Shia I.M.A.M. with Fajr 18° and Maghrib 4.5°,
+  the Shariah Board of America 18°/18°); no national body, so US cities are T4 under D-009 even where a body is
+  T2/T3. Australia: AFIC publishes no times (its whole sitemap was checked), so the app's 18°/17° is gone; the
+  Islamic Council of Victoria and the Lebanese Muslim Association (Sydney) are added with their own timetables.
+  Iceland: the main association states Isha = Maghrib + 90 min all year because of the latitude (primary); no
+  body states a Fajr angle. Montenegro: `monteislam.com` is accepted as primary because the page calls itself
+  the official portal of the Islamic Community and Wikipedia lists it as the Community's site; it states
+  19.5°/17.5°/standard Asr, which the Podgorica table fit (19.2°/17.7°) supports. The country is T3 (one domain).

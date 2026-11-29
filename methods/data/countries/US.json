@@ -7,7 +7,7 @@
     "dir": "data\\runs\\claude-authority",
     "attempts": 1,
     "secs": null,
-    "split_at_utc": "2026-10-13T08:27:22Z"
+    "split_at_utc": "2026-11-29T12:55:01Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -15,7 +15,7 @@
     "authorities": [
      {
       "id": "a1",
-      "name": "Fiqh Council of North America (ISNA-affiliated; its suggested angles are the 'ISNA' app method)",
+      "name": "Fiqh Council of North America (FCNA, fiqh council of ISNA; its 15/15 suggestion is the 'Islamic Society of North America' app method)",
       "name_original": null,
       "type": "fatwa_body",
       "scope": "community",
@@ -34,20 +34,67 @@
       "cities": [],
       "community": "Sunni (North American Muslim community)",
       "official_timetable_url": "https://moonsighting.com/pray.php"
+     },
+     {
+      "id": "a3",
+      "name": "Islamic Society of Greater Houston (ISGH)",
+      "name_original": null,
+      "type": "community_org",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+       "US/houston"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf"
+     },
+     {
+      "id": "a4",
+      "name": "I.M.A.M. (Imam Mahdi Association of Marjaeya), follows the Najaf marja'iyya office's timings via the Astronomical Research Center",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Shia (Twelver, followers of the Najaf marja'iyya)",
+      "official_timetable_url": "https://english.nojumi.org/prayertimes"
+     },
+     {
+      "id": "a5",
+      "name": "Shariah Board of America (Darul Ifta, Hanafi)",
+      "name_original": null,
+      "type": "fatwa_body",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Hanafi)",
+      "official_timetable_url": null
      }
     ],
     "claims": [
      {
       "authority_id": "a1",
       "about": "authority_scope",
-      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
       "source_type": "primary",
       "publisher": "Fiqh Council of North America",
       "quote": "Due to repeated inquiries sent to the Fiqh Council of North America and the Islamic Society of North America, two sessions were held to discuss the topic in 2016 and 2017.",
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This corresponds to “Islamic Society of North America” in most prayer apps.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a1",
@@ -59,31 +106,7 @@
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
-     },
-     {
-      "authority_id": "a1",
-      "about": "usage",
-      "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
-      "source_type": "secondary",
-      "publisher": "International Astronomical Center (ICOP)",
-      "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {},
-      "retrieved_at": "2026-10-13"
-     },
-     {
-      "authority_id": "a2",
-      "about": "usage",
-      "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
-      "source_type": "secondary",
-      "publisher": "International Astronomical Center (ICOP)",
-      "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a2",
@@ -95,22 +118,127 @@
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+      "source_type": "secondary",
+      "publisher": "International Astronomical Center (ICOP)",
+      "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+      "source_type": "primary",
+      "publisher": "Islamic Society of Greater Houston",
+      "quote": "* Calculation Method: Islamic Society of North America - Hanbali, Maliki, & Shafi.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a4",
+      "about": "authority_scope",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "primary",
+      "publisher": "I.M.A.M. (Imam Mahdi Association of Marjaeya)",
+      "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a4",
+      "about": "timetable",
+      "source_url": "https://english.nojumi.org/prayertimes",
+      "source_type": "primary",
+      "publisher": "Astronomical Research Center (A.R.C.), nojumi.org",
+      "quote": "Dawn angle 18 Maghrib angle 4.5",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a5",
+      "about": "authority_scope",
+      "source_url": "https://shariahboard.org/",
+      "source_type": "primary",
+      "publisher": "Shariah Board of America",
+      "quote": "Welcome to Shariah Board of America Serving the Muslim community by providing authentic Fatwas and Islamic guidance in the light of the Qur'an and Sunnah",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a5",
+      "about": "usage",
+      "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+      "source_type": "secondary",
+      "publisher": "Shariah Board of America (via islamqa.org)",
+      "quote": "Hanafi Fiqh From ShariahBoard.org",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      }
     ],
-    "city_exceptions": [],
+    "city_exceptions": [
+     {
+      "city_id": "US/houston",
+      "reason": "ISGH publishes its own monthly Houston timetable PDFs (method stated as ISNA, standard Asr)."
+     }
+    ],
     "findings": [],
     "qwen_judgment": {
      "confidence": "medium",
-     "reasoning": "FCNA (ISNA's fiqh council) publishes the 15°/15° suggestion for the USA on its own site; moonsighting.com's seasonal method is the main alternative, which FCNA itself endorsed in 2011.",
+     "reasoning": "There is no US state or national religious authority; FCNA (15/15, own page) and the Moonsighting Committee (seasonal functions, own page) are the main community methods, while a Shia body (I.M.A.M., dawn 18 via the Najaf office's A.R.C.) and a Hanafi body (Shariah Board of America, 18/18) differ.",
      "doubts": [
-      "No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.",
-      "FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026)."
+      "No national authority: all bodies are community scope (ISGH city level); cities must not inherit any of them as 'national'.",
+      "fiqhcouncil.org returns HTTP 403 to the project fetcher's User-Agent (200 to a browser); the same FCNA text is also cited from the site's own WordPress JSON endpoint (wp-json), where the degree sign is JSON-escaped, so that quote uses '...' in place of the degree sign.",
+      "isna.net is a JavaScript-only site; no ISNA statement of its own method was readable, so ISNA is covered through FCNA's page.",
+      "imam-us.org returns 403 to plain HTTP; its quotes came via WebFetch as fragments and will likely be unreadable.",
+      "No local Shura council (Chicago, New York, Southern California) method page found; ICCAA (Anchorage, alaskamasjid.org) publishes no method on its site, so Anchorage/Campbell (>60N) have no body-specific rule."
      ],
      "contested": true
     }
    },
-   "earlier_claims": []
+   "earlier_claims": [
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+     "source_type": "primary",
+     "publisher": "Fiqh Council of North America",
+     "quote": "Due to repeated inquiries sent to the Fiqh Council of North America and the Islamic Society of North America, two sessions were held to discuss the topic in 2016 and 2017.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-10-13"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+     "source_type": "secondary",
+     "publisher": "International Astronomical Center (ICOP)",
+     "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-10-13"
+    }
+   ]
   },
   "params": {
    "a1": {
@@ -118,7 +246,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-13T08:27:23Z"
+     "split_at_utc": "2026-11-29T12:55:01Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -132,10 +260,25 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "FCNA General Body Meeting Oct 27-29, 2017: 15° for both Fajr and Isha in the USA, throughout the year. FCNA also recommends (not requires) delaying Fajr/Isha and hastening the start of fasting by a few minutes where observation allows; no fixed minutes given. Earlier positions: 18/18 (2010, per ICOP) and 17.5/15 or moonsighting.com functions (2011, per ICOP)."
+      "notes": "FCNA General Body Meeting, Dallas, Oct 27-29 2017: 15 deg Fajr and Isha in the USA (13 in Canada), throughout the year. FCNA recommends, not requires, delaying Fajr/Isha and hastening the start of fasting by 'a few minutes' where observation allows; no fixed minutes. Earlier positions per ICOP: 18 (2010), 17.5/15 (2011)."
      },
      "official_timetable_url": null,
      "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
+       "source_type": "primary",
+       "publisher": "Fiqh Council of North America",
+       "quote": "The Fiqh Council of North America suggests using 15... for both Fajr and Isha in the USA and using 13... for both Fajr and Isha in Canada, throughout the year.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 15,
+        "isha_angle": 15
+       },
+       "retrieved_at": "2026-11-29"
+      },
       {
        "authority_id": "a1",
        "about": "parameters",
@@ -149,19 +292,19 @@
         "fajr_angle": 15,
         "isha_angle": 15
        },
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a1",
-       "about": "usage",
-       "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+       "about": "parameters",
+       "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
        "source_type": "primary",
        "publisher": "Fiqh Council of North America",
-       "quote": "This corresponds to “Islamic Society of North America” in most prayer apps.",
+       "quote": "This is not a requirement, only a recommendation.",
        "quote_language": "en",
        "quote_gloss_en": null,
        "supports": {},
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a1",
@@ -173,7 +316,7 @@
        "quote_language": "en",
        "quote_gloss_en": null,
        "supports": {},
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a1",
@@ -185,28 +328,42 @@
        "quote_language": "en",
        "quote_gloss_en": null,
        "supports": {},
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "high",
-      "reasoning": "FCNA's own page states 15° for Fajr and Isha in the USA (2017 decision).",
+      "reasoning": "FCNA's own page (HTML and its wp-json copy) states 15 degrees for Fajr and Isha in the USA.",
       "doubts": [
-       "No Asr school, high-latitude rule or minute offsets are stated by FCNA.",
-       "Older FCNA/ISNA positions (18/18 in 2010, 17.5/15 in 2011, reported by ICOP) differ; the 2017 statement appears to supersede them."
+       "FCNA states no Asr school, high-latitude rule or fixed offsets; Alaska (>60N) is not addressed.",
+       "The HTML page is 403 to the project fetcher; the wp-json copy is the readable one (quote uses '...' for the JSON-escaped degree sign).",
+       "Older positions (18 in 2010, 17.5/15 in 2011, per ICOP) are superseded by the 2017 statement (page updated 2026)."
       ],
       "contested": false
      }
     },
-    "earlier_claims": []
+    "earlier_claims": [
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+      "source_type": "primary",
+      "publisher": "Fiqh Council of North America",
+      "quote": "This corresponds to “Islamic Society of North America” in most prayer apps.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-10-13"
+     }
+    ]
    },
    "a2": {
     "run": {
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-13T08:27:23Z"
+     "split_at_utc": "2026-11-29T12:55:01Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -241,7 +398,7 @@
        "quote_language": "en",
        "quote_gloss_en": null,
        "supports": {},
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a2",
@@ -255,7 +412,7 @@
        "supports": {
         "high_latitude_rule": "55-60°: 1/7 of the night (Sab'u Lail)"
        },
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a2",
@@ -269,7 +426,7 @@
        "supports": {
         "high_latitude_rule": "above 60°: use 60° with 1/7 rule in summer"
        },
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a2",
@@ -285,7 +442,7 @@
          "maghrib": 3
         }
        },
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a2",
@@ -301,7 +458,7 @@
          "dhuhr": 5
         }
        },
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a2",
@@ -313,7 +470,7 @@
        "quote_language": "en",
        "quote_gloss_en": null,
        "supports": {},
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a2",
@@ -325,7 +482,7 @@
        "quote_language": "en",
        "quote_gloss_en": null,
        "supports": {},
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a2",
@@ -337,7 +494,7 @@
        "quote_language": "en",
        "quote_gloss_en": null,
        "supports": {},
-       "retrieved_at": "2026-10-13"
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [],
@@ -347,7 +504,202 @@
       "doubts": [
        "The seasonal function coefficients (Shaukat's formulas) are not on the cited page; fajr_angle/isha_angle left null.",
        "Maghrib +3 and Dhuhr +5 are presented as corrections/precautions; treated as offsets, not as a Maghrib interval.",
-       "Asr school is user-selectable on the site, so asr_school is null."
+       "Asr school is user-selectable on the site, so asr_school is null.",
+       "moonsighting.com is the committee's own site, recorded as primary; the script's domain list classes it secondary (owner point)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a3": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T12:55:01Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a3",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "ISGH's monthly PDFs name the method 'Islamic Society of North America' (Hanbali, Maliki & Shafi Asr) without stating angles; FCNA (a1) says this app method is its 15/15."
+     },
+     "official_timetable_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+     "claims": [
+      {
+       "authority_id": "a3",
+       "about": "parameters",
+       "source_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+       "source_type": "primary",
+       "publisher": "Islamic Society of Greater Houston",
+       "quote": "* Calculation Method: Islamic Society of North America - Hanbali, Maliki, & Shafi.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-11-29"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "ISGH's own Houston timetable names the ISNA method and standard (non-Hanafi) Asr, but no angles.",
+      "doubts": [
+       "Angles are not stated by ISGH; 15/15 follows only via FCNA's statement about the ISNA app method.",
+       "The project fetcher has no PDF extraction (pypdf missing), so the PDF claim may show unreadable."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a4": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T12:55:01Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a4",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": 4.5,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Ja'fari: Maghrib at sun 4.5 deg below the horizon (A.R.C. calculator default). I.M.A.M. says those wishing precaution may delay Fajr by about 15 minutes (close to 16 deg); optional, not an offset. The A.R.C. table has no separate Isha column."
+     },
+     "official_timetable_url": "https://english.nojumi.org/prayertimes",
+     "claims": [
+      {
+       "authority_id": "a4",
+       "about": "parameters",
+       "source_url": "https://imam-us.org/know-your-prayer-times",
+       "source_type": "primary",
+       "publisher": "I.M.A.M. (Imam Mahdi Association of Marjaeya)",
+       "quote": "using the widely recognized astronomical calculation of 18 degrees below the horizon.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18
+       },
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a4",
+       "about": "parameters",
+       "source_url": "https://english.nojumi.org/prayertimes",
+       "source_type": "primary",
+       "publisher": "Astronomical Research Center (A.R.C.), nojumi.org",
+       "quote": "Dawn angle 18 Maghrib angle 4.5",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "maghrib_angle": 4.5
+       },
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a4",
+       "about": "usage",
+       "source_url": "https://imam-us.org/prayer-time-apps",
+       "source_type": "primary",
+       "publisher": "I.M.A.M. (Imam Mahdi Association of Marjaeya)",
+       "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "medium",
+      "reasoning": "I.M.A.M. says it adopts the Najaf office's timings with dawn at 18 degrees; the A.R.C. calculator it links shows dawn 18 and Maghrib 4.5.",
+      "doubts": [
+       "imam-us.org is 403 to plain HTTP; its quotes are WebFetch fragments.",
+       "The A.R.C. values are the calculator's default settings, not a written method statement; Isha angle and high-latitude rule not stated.",
+       "Treating nojumi.org as primary (I.M.A.M.'s designated publisher) is a judgment for the owner."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a5": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T12:55:01Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a5",
+     "parameters": {
+      "fajr_angle": 18,
+      "isha_angle": 18,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Fatwa (Mufti Nawal-ur-Rahman) endorsing Mufti Taqi Usmani's 18 deg for Fajr and Isha 'because there is precaution in it', advising a slight delay of Fajr prayer and early suhur. Hanafi Asr likely but not stated."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a5",
+       "about": "parameters",
+       "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+       "source_type": "secondary",
+       "publisher": "Shariah Board of America (via islamqa.org)",
+       "quote": "We should follow his opinion, in another words on the opinion of 18° because there is precaution in it.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a5",
+       "about": "usage",
+       "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+       "source_type": "secondary",
+       "publisher": "Shariah Board of America (via islamqa.org)",
+       "quote": "Majority of Muslim here follow ISNA salat time for Isha and Fajar, which is 15 degree.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The Board's fatwa (republished on islamqa.org, labelled 'From ShariahBoard.org') endorses 18 degrees for Fajr and Isha; not found on shariahboard.org itself.",
+      "doubts": [
+       "Source is a republication (islamqa.org), so secondary; the answer is undated (question refers to 2004).",
+       "The Board's homepage timetable (Masjidal widget) states no method."
       ],
       "contested": false
      }
@@ -364,7 +716,7 @@
   "authorities": [
    {
     "id": "a1",
-    "name": "Fiqh Council of North America (ISNA-affiliated; its suggested angles are the 'ISNA' app method)",
+    "name": "Fiqh Council of North America (FCNA, fiqh council of ISNA; its 15/15 suggestion is the 'Islamic Society of North America' app method)",
     "name_original": null,
     "type": "fatwa_body",
     "scope": "community",
@@ -381,7 +733,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "FCNA General Body Meeting Oct 27-29, 2017: 15° for both Fajr and Isha in the USA, throughout the year. FCNA also recommends (not requires) delaying Fajr/Isha and hastening the start of fasting by a few minutes where observation allows; no fixed minutes given. Earlier positions: 18/18 (2010, per ICOP) and 17.5/15 or moonsighting.com functions (2011, per ICOP)."
+     "notes": "FCNA General Body Meeting, Dallas, Oct 27-29 2017: 15 deg Fajr and Isha in the USA (13 in Canada), throughout the year. FCNA recommends, not requires, delaying Fajr/Isha and hastening the start of fasting by 'a few minutes' where observation allows; no fixed minutes. Earlier positions per ICOP: 18 (2010), 17.5/15 (2011)."
     }
    },
    {
@@ -412,20 +764,100 @@
      },
      "notes": "Fajr/Isha are not fixed angles: curve-fitted functions of latitude and season (Shaukat), bounded by 18° up to 55°. Isha uses Shafaq Ahmer in summer and Abyad in winter ('Shafaq General' option also described). Asr factor 1 (Shafi'i/Maliki/Hanbali) or 2 (Hanafi), user-selectable; Ja'fari 4/7 and Maghrib +17 min. Zero offsets mean none stated."
     }
+   },
+   {
+    "id": "a3",
+    "name": "Islamic Society of Greater Houston (ISGH)",
+    "name_original": null,
+    "type": "community_org",
+    "scope": "city_list",
+    "regions": [],
+    "cities": [
+     "US/houston"
+    ],
+    "community": "Sunni",
+    "official_timetable_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "ISGH's monthly PDFs name the method 'Islamic Society of North America' (Hanbali, Maliki & Shafi Asr) without stating angles; FCNA (a1) says this app method is its 15/15."
+    }
+   },
+   {
+    "id": "a4",
+    "name": "I.M.A.M. (Imam Mahdi Association of Marjaeya), follows the Najaf marja'iyya office's timings via the Astronomical Research Center",
+    "name_original": null,
+    "type": "religious_council",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Shia (Twelver, followers of the Najaf marja'iyya)",
+    "official_timetable_url": "https://english.nojumi.org/prayertimes",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": 4.5,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Ja'fari: Maghrib at sun 4.5 deg below the horizon (A.R.C. calculator default). I.M.A.M. says those wishing precaution may delay Fajr by about 15 minutes (close to 16 deg); optional, not an offset. The A.R.C. table has no separate Isha column."
+    }
+   },
+   {
+    "id": "a5",
+    "name": "Shariah Board of America (Darul Ifta, Hanafi)",
+    "name_original": null,
+    "type": "fatwa_body",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni (Hanafi)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Fatwa (Mufti Nawal-ur-Rahman) endorsing Mufti Taqi Usmani's 18 deg for Fajr and Isha 'because there is precaution in it', advising a slight delay of Fajr prayer and early suhur. Hanafi Asr likely but not stated."
+    }
    }
   ],
   "claims": [
    {
     "authority_id": "a1",
     "about": "authority_scope",
-    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
     "source_type": "primary",
     "publisher": "Fiqh Council of North America",
     "quote": "Due to repeated inquiries sent to the Fiqh Council of North America and the Islamic Society of North America, two sessions were held to discuss the topic in 2016 and 2017.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "This corresponds to “Islamic Society of North America” in most prayer apps.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
@@ -437,31 +869,7 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
-   },
-   {
-    "authority_id": "a1",
-    "about": "usage",
-    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
-    "source_type": "secondary",
-    "publisher": "International Astronomical Center (ICOP)",
-    "quote": "It shows that starting from September 2011 ISNA has adopted new angles for Fajer and Isha, which are 17.5 for Fajer and 15 for Isha.",
-    "quote_language": "en",
-    "quote_gloss_en": null,
-    "supports": {},
-    "retrieved_at": "2026-10-13"
-   },
-   {
-    "authority_id": "a2",
-    "about": "usage",
-    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
-    "source_type": "secondary",
-    "publisher": "International Astronomical Center (ICOP)",
-    "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
-    "quote_language": "en",
-    "quote_gloss_en": null,
-    "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -473,7 +881,94 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "source_type": "secondary",
+    "publisher": "International Astronomical Center (ICOP)",
+    "quote": "For North America Use functions of latitude and seasons for Fajr, and Isha’ as determined by Moonsighting.com.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Islamic Society of Greater Houston",
+    "quote": "* Calculation Method: Islamic Society of North America - Hanbali, Maliki, & Shafi.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a4",
+    "about": "authority_scope",
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "source_type": "primary",
+    "publisher": "I.M.A.M. (Imam Mahdi Association of Marjaeya)",
+    "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a4",
+    "about": "timetable",
+    "source_url": "https://english.nojumi.org/prayertimes",
+    "source_type": "primary",
+    "publisher": "Astronomical Research Center (A.R.C.), nojumi.org",
+    "quote": "Dawn angle 18 Maghrib angle 4.5",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a5",
+    "about": "authority_scope",
+    "source_url": "https://shariahboard.org/",
+    "source_type": "primary",
+    "publisher": "Shariah Board of America",
+    "quote": "Welcome to Shariah Board of America Serving the Muslim community by providing authentic Fatwas and Islamic guidance in the light of the Qur'an and Sunnah",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a5",
+    "about": "usage",
+    "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+    "source_type": "secondary",
+    "publisher": "Shariah Board of America (via islamqa.org)",
+    "quote": "Hanafi Fiqh From ShariahBoard.org",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "The Fiqh Council of North America suggests using 15... for both Fajr and Isha in the USA and using 13... for both Fajr and Isha in Canada, throughout the year.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 15,
+     "isha_angle": 15
+    },
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
@@ -488,19 +983,19 @@
      "fajr_angle": 15,
      "isha_angle": 15
     },
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
-    "about": "usage",
-    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "about": "parameters",
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
     "source_type": "primary",
     "publisher": "Fiqh Council of North America",
-    "quote": "This corresponds to “Islamic Society of North America” in most prayer apps.",
+    "quote": "This is not a requirement, only a recommendation.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
@@ -512,7 +1007,7 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
@@ -524,7 +1019,7 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -536,7 +1031,7 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -550,7 +1045,7 @@
     "supports": {
      "high_latitude_rule": "55-60°: 1/7 of the night (Sab'u Lail)"
     },
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -564,7 +1059,7 @@
     "supports": {
      "high_latitude_rule": "above 60°: use 60° with 1/7 rule in summer"
     },
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -580,7 +1075,7 @@
       "maghrib": 3
      }
     },
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -596,7 +1091,7 @@
       "dhuhr": 5
      }
     },
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -608,7 +1103,7 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -620,7 +1115,7 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -632,34 +1127,149 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+    "source_type": "primary",
+    "publisher": "Islamic Society of Greater Houston",
+    "quote": "* Calculation Method: Islamic Society of North America - Hanbali, Maliki, & Shafi.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a4",
+    "about": "parameters",
+    "source_url": "https://imam-us.org/know-your-prayer-times",
+    "source_type": "primary",
+    "publisher": "I.M.A.M. (Imam Mahdi Association of Marjaeya)",
+    "quote": "using the widely recognized astronomical calculation of 18 degrees below the horizon.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18
+    },
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a4",
+    "about": "parameters",
+    "source_url": "https://english.nojumi.org/prayertimes",
+    "source_type": "primary",
+    "publisher": "Astronomical Research Center (A.R.C.), nojumi.org",
+    "quote": "Dawn angle 18 Maghrib angle 4.5",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "maghrib_angle": 4.5
+    },
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a4",
+    "about": "usage",
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "source_type": "primary",
+    "publisher": "I.M.A.M. (Imam Mahdi Association of Marjaeya)",
+    "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a5",
+    "about": "parameters",
+    "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+    "source_type": "secondary",
+    "publisher": "Shariah Board of America (via islamqa.org)",
+    "quote": "We should follow his opinion, in another words on the opinion of 18° because there is precaution in it.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a5",
+    "about": "usage",
+    "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+    "source_type": "secondary",
+    "publisher": "Shariah Board of America (via islamqa.org)",
+    "quote": "Majority of Muslim here follow ISNA salat time for Isha and Fajar, which is 15 degree.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_type": "primary",
+    "publisher": "Fiqh Council of North America",
+    "quote": "Due to repeated inquiries sent to the Fiqh Council of North America and the Islamic Society of North America, two sessions were held to discuss the topic in 2016 and 2017.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13",
+    "from_earlier_run": true
    }
   ],
-  "city_exceptions": [],
+  "city_exceptions": [
+   {
+    "city_id": "US/houston",
+    "reason": "ISGH publishes its own monthly Houston timetable PDFs (method stated as ISNA, standard Asr)."
+   }
+  ],
   "findings": [],
   "qwen_judgment": {
-   "confidence": "medium",
-   "reasoning": "authorities: FCNA (ISNA's fiqh council) publishes the 15°/15° suggestion for the USA on its own site; moonsighting.com's seasonal method is the main alternative, which FCNA itself endorsed in 2011. | a1: FCNA's own page states 15° for Fajr and Isha in the USA (2017 decision). | a2: moonsighting.com states its method itself, but Fajr/Isha are seasonal curve-fit functions, not angles; the coefficients are not on this page.",
+   "confidence": "low",
+   "reasoning": "authorities: There is no US state or national religious authority; FCNA (15/15, own page) and the Moonsighting Committee (seasonal functions, own page) are the main community methods, while a Shia body (I.M.A.M., dawn 18 via the Najaf office's A.R.C.) and a Hanafi body (Shariah Board of America, 18/18) differ. | a1: FCNA's own page (HTML and its wp-json copy) states 15 degrees for Fajr and Isha in the USA. | a2: moonsighting.com states its method itself, but Fajr/Isha are seasonal curve-fit functions, not angles; the coefficients are not on this page. | a3: ISGH's own Houston timetable names the ISNA method and standard (non-Hanafi) Asr, but no angles. | a4: I.M.A.M. says it adopts the Najaf office's timings with dawn at 18 degrees; the A.R.C. calculator it links shows dawn 18 and Maghrib 4.5. | a5: The Board's fatwa (republished on islamqa.org, labelled 'From ShariahBoard.org') endorses 18 degrees for Fajr and Isha; not found on shariahboard.org itself.",
    "doubts": [
-    "No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.",
-    "FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).",
-    "No Asr school, high-latitude rule or minute offsets are stated by FCNA.",
-    "Older FCNA/ISNA positions (18/18 in 2010, 17.5/15 in 2011, reported by ICOP) differ; the 2017 statement appears to supersede them.",
+    "No national authority: all bodies are community scope (ISGH city level); cities must not inherit any of them as 'national'.",
+    "fiqhcouncil.org returns HTTP 403 to the project fetcher's User-Agent (200 to a browser); the same FCNA text is also cited from the site's own WordPress JSON endpoint (wp-json), where the degree sign is JSON-escaped, so that quote uses '...' in place of the degree sign.",
+    "isna.net is a JavaScript-only site; no ISNA statement of its own method was readable, so ISNA is covered through FCNA's page.",
+    "imam-us.org returns 403 to plain HTTP; its quotes came via WebFetch as fragments and will likely be unreadable.",
+    "No local Shura council (Chicago, New York, Southern California) method page found; ICCAA (Anchorage, alaskamasjid.org) publishes no method on its site, so Anchorage/Campbell (>60N) have no body-specific rule.",
+    "FCNA states no Asr school, high-latitude rule or fixed offsets; Alaska (>60N) is not addressed.",
+    "The HTML page is 403 to the project fetcher; the wp-json copy is the readable one (quote uses '...' for the JSON-escaped degree sign).",
+    "Older positions (18 in 2010, 17.5/15 in 2011, per ICOP) are superseded by the 2017 statement (page updated 2026).",
     "The seasonal function coefficients (Shaukat's formulas) are not on the cited page; fajr_angle/isha_angle left null.",
     "Maghrib +3 and Dhuhr +5 are presented as corrections/precautions; treated as offsets, not as a Maghrib interval.",
-    "Asr school is user-selectable on the site, so asr_school is null."
+    "Asr school is user-selectable on the site, so asr_school is null.",
+    "moonsighting.com is the committee's own site, recorded as primary; the script's domain list classes it secondary (owner point).",
+    "Angles are not stated by ISGH; 15/15 follows only via FCNA's statement about the ISNA app method.",
+    "The project fetcher has no PDF extraction (pypdf missing), so the PDF claim may show unreadable.",
+    "imam-us.org is 403 to plain HTTP; its quotes are WebFetch fragments.",
+    "The A.R.C. values are the calculator's default settings, not a written method statement; Isha angle and high-latitude rule not stated.",
+    "Treating nojumi.org as primary (I.M.A.M.'s designated publisher) is a judgment for the owner.",
+    "Source is a republication (islamqa.org), so secondary; the answer is undated (question refers to 2004).",
+    "The Board's homepage timetable (Masjidal widget) states no method."
    ],
    "contested": true,
    "contested_doubts": [
-    "authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.",
-    "authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026)."
+    "authorities: No national authority: all bodies are community scope (ISGH city level); cities must not inherit any of them as 'national'.",
+    "authorities: fiqhcouncil.org returns HTTP 403 to the project fetcher's User-Agent (200 to a browser); the same FCNA text is also cited from the site's own WordPress JSON endpoint (wp-json), where the degree sign is JSON-escaped, so that quote uses '...' in place of the degree sign.",
+    "authorities: isna.net is a JavaScript-only site; no ISNA statement of its own method was readable, so ISNA is covered through FCNA's page.",
+    "authorities: imam-us.org returns 403 to plain HTTP; its quotes came via WebFetch as fragments and will likely be unreadable.",
+    "authorities: No local Shura council (Chicago, New York, Southern California) method page found; ICCAA (Anchorage, alaskamasjid.org) publishes no method on its site, so Anchorage/Campbell (>60N) have no body-specific rule."
    ]
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T12:45:30Z",
+  "computed_at_utc": "2026-11-29T12:56:01Z",
   "country_tier": "T4",
-  "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T4)",
+  "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T4), a3 city_list (T4), a4 community (T2), a5 community (T3)",
   "authorities": {
    "a1": {
     "tier": "T3",
@@ -676,7 +1286,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "FCNA General Body Meeting Oct 27-29, 2017: 15° for both Fajr and Isha in the USA, throughout the year. FCNA also recommends (not requires) delaying Fajr/Isha and hastening the start of fasting by a few minutes where observation allows; no fixed minutes given. Earlier positions: 18/18 (2010, per ICOP) and 17.5/15 or moonsighting.com functions (2011, per ICOP)."
+     "notes": "FCNA General Body Meeting, Dallas, Oct 27-29 2017: 15 deg Fajr and Isha in the USA (13 in Canada), throughout the year. FCNA recommends, not requires, delaying Fajr/Isha and hastening the start of fasting by 'a few minutes' where observation allows; no fixed minutes. Earlier positions per ICOP: 18 (2010), 17.5/15 (2011)."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -709,15 +1319,80 @@
     "parameters_filled": {},
     "parameters_unsupported": [],
     "aladhan_equivalent": null
+   },
+   "a3": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "city_list",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "ISGH's monthly PDFs name the method 'Islamic Society of North America' (Hanbali, Maliki & Shafi Asr) without stating angles; FCNA (a1) says this app method is its 15/15."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
+    "aladhan_equivalent": null
+   },
+   "a4": {
+    "tier": "T2",
+    "reasons": [
+     "fajr_angle each stated by a verified primary claim and on two domains"
+    ],
+    "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": 4.5,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Ja'fari: Maghrib at sun 4.5 deg below the horizon (A.R.C. calculator default). I.M.A.M. says those wishing precaution may delay Fajr by about 15 minutes (close to 16 deg); optional, not an offset. The A.R.C. table has no separate Isha column."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
+    "aladhan_equivalent": null
+   },
+   "a5": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']",
+     "only one domain states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "community",
+    "parameters": {
+     "fajr_angle": 18,
+     "isha_angle": 18,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Fatwa (Mufti Nawal-ur-Rahman) endorsing Mufti Taqi Usmani's 18 deg for Fajr and Isha 'because there is precaution in it', advising a slight delay of Fajr prayer and early suhur. Hanafi Asr likely but not stated."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
+    "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "unreadable": 5,
-   "verified": 25
+   "unreadable": 11,
+   "verified": 32
   },
   "claims": [
    {
-    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
     "domain": "fiqhcouncil.org",
     "source_type": "primary",
     "about": "authority_scope",
@@ -728,7 +1403,7 @@
     ]
    },
    {
-    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
     "domain": "fiqhcouncil.org",
     "source_type": "primary",
     "about": "usage",
@@ -739,22 +1414,15 @@
     ]
    },
    {
-    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
-    "domain": "astronomycenter.net",
-    "source_type": "secondary",
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
     "about": "usage",
     "authority_id": "a1",
-    "status": "verified",
-    "reasons": []
-   },
-   {
-    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
-    "domain": "astronomycenter.net",
-    "source_type": "secondary",
-    "about": "usage",
-    "authority_id": "a2",
-    "status": "verified",
-    "reasons": []
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
    },
    {
     "source_url": "https://moonsighting.com/how-we.html",
@@ -765,6 +1433,75 @@
     "status": "verified",
     "reasons": [
      "moonsighting.com is a secondary domain"
+    ]
+   },
+   {
+    "source_url": "https://astronomycenter.net/articles/2012/07/30/81?l=en",
+    "domain": "astronomycenter.net",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+    "domain": "isgh.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "domain": "imam-us.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://english.nojumi.org/prayertimes",
+    "domain": "nojumi.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://shariahboard.org/",
+    "domain": "shariahboard.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a5",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a5",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
     ]
    },
    {
@@ -779,10 +1516,10 @@
     ]
    },
    {
-    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
     "domain": "fiqhcouncil.org",
     "source_type": "primary",
-    "about": "usage",
+    "about": "parameters",
     "authority_id": "a1",
     "status": "unreadable",
     "reasons": [
@@ -892,6 +1629,73 @@
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://isgh.org/wp-content/uploads/2026/01/Prayer-Times_Jan-2026.pdf",
+    "domain": "isgh.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
+   },
+   {
+    "source_url": "https://imam-us.org/know-your-prayer-times",
+    "domain": "imam-us.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://english.nojumi.org/prayertimes",
+    "domain": "nojumi.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://imam-us.org/prayer-time-apps",
+    "domain": "imam-us.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a5",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islamqa.org/hanafi/shariahboard/235154/could-you-please-advise-us-what-method-of-salat-time-calculation-should-be-taken-for-muslims-in-minnesota-majority-of-muslim-here-follow-isna-salat-time-for-isha-and-fajar-which-is-15-degree-accord/",
+    "domain": "islamqa.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a5",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ]
    },
    {
     "source_url": "https://www.moonsighting.com/how-we.html",
@@ -1040,7 +1844,7 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
-   "Qwen: contested (authorities: No state authority: FCNA/ISNA and moonsighting.com are community bodies; individual mosques choose their own method.; authorities: FCNA's position changed over time: 18/18 (ICOP report, 2010), 17.5/15 or moonsighting.com functions (2011), 15/15 USA and 13/13 Canada (2017 meeting, page updated 2026).)"
+   "Qwen: contested (authorities: No national authority: all bodies are community scope (ISGH city level); cities must not inherit any of them as 'national'.; authorities: fiqhcouncil.org returns HTTP 403 to the project fetcher's User-Agent (200 to a browser); the same FCNA text is also cited from the site's own WordPress JSON endpoint (wp-json), where the degree sign is JSON-escaped, so that quote uses '...' in place)"
   ]
  }
 }

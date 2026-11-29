@@ -9,16 +9,103 @@
     "asr_school": null,
     "high_latitude_rule": null,
     "offsets_min": null,
-    "notes": null
+    "notes": "Not stated in words. The mosque's own yearly table (my-masjid JSON embedded on grandmosque-iceland.is) shows Isha = Maghrib + 90 min from about August to early May and a shorter computed gap in summer (21 June: 39 min after Maghrib); Fajr 41 min before sunrise on 21 June, the same as FMÍ. The table has no year and one bad row (15 May Isha '11:56')."
   },
-  "official_timetable_url": null,
-  "claims": [],
+  "official_timetable_url": "https://time.my-masjid.com/api/TimingsInfoScreen/GetMasjidTimings?GuidId=26c54086-df34-4c32-b8fe-6b690e5de664",
+  "claims": [
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://time.my-masjid.com/api/TimingsInfoScreen/GetMasjidTimings?GuidId=26c54086-df34-4c32-b8fe-6b690e5de664",
+      "source_type": "primary",
+      "publisher": "Stofnun múslima á Íslandi (Grand Mosque of Iceland), timetable data on my-masjid embedded on grandmosque-iceland.is",
+      "quote": "{\"fajr\":\"08:01\",\"shouruq\":\"10:46\",\"zuhr\":\"13:17\",\"asr\":\"13:51\",\"maghrib\":\"15:47\",\"isha\":\"17:17\",\"day\":1,\"month\":12",
+      "quote_language": "en",
+      "quote_gloss_en": "Grand Mosque table, Reykjavík, 1 December: Maghrib 15:47, Isha 17:17 (90 min later).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://time.my-masjid.com/api/TimingsInfoScreen/GetMasjidTimings?GuidId=26c54086-df34-4c32-b8fe-6b690e5de664",
+      "source_type": "primary",
+      "publisher": "Stofnun múslima á Íslandi (Grand Mosque of Iceland), timetable data on my-masjid embedded on grandmosque-iceland.is",
+      "quote": "{\"fajr\":\"02:15\",\"shouruq\":\"02:56\",\"zuhr\":\"13:30\",\"asr\":\"18:23\",\"maghrib\":\"00:03\",\"isha\":\"00:42\",\"day\":21,\"month\":6",
+      "quote_language": "en",
+      "quote_gloss_en": "Grand Mosque table, 21 June: Fajr 41 min before sunrise; Isha 39 min after Maghrib (not 90).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://grandmosque-iceland.is/?page_id=1453",
+      "source_type": "primary",
+      "publisher": "Stofnun múslima á Íslandi (Grand Mosque of Iceland)",
+      "quote": "Bænatímar fyrir Júní 2026 júní 1, 2026 Bænatímar fyrir Maí 2026 apríl 29, 2026",
+      "quote_language": "is",
+      "quote_gloss_en": "Recent posts: 'Prayer times for June 2026' (1 June 2026), 'Prayer times for May 2026' (29 April 2026). The monthly tables are images.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://islam.is/en/",
+      "source_type": "secondary",
+      "publisher": "islam.is (independent site, not affiliated with any mosque)",
+      "quote": "The same times as this site, except Fajr about 5 min earlier in autumn and winter, and summer Isha sooner after Maghrib, close to the Fiqh Academy's estimate.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://aboutislam.net/muslim-issues/europe/observing-ramadan-land-midnight-sun/",
+      "source_type": "secondary",
+      "publisher": "AboutIslam (2018 news report quoting CNBC)",
+      "quote": "“I’m going by the local time in Reykjavik. Going 21 hours without eating is a long time. But the majority of Muslims here in Reykjavik are doing it too,” Karim Askari, executive director of the Islamic Foundation of Iceland told CNBC on May 23.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://aboutislam.net/muslim-issues/europe/observing-ramadan-land-midnight-sun/",
+      "source_type": "secondary",
+      "publisher": "AboutIslam (2018 news report)",
+      "quote": "Two mosques in Iceland’s capital city Reykjavik have agreed to follow local dawn and dusk times to decide when they should break their fast.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://aboutislam.net/muslim-issues/europe/observing-ramadan-land-midnight-sun/",
+      "source_type": "secondary",
+      "publisher": "AboutIslam (2018 news report)",
+      "quote": "“One mosque in Reykjavik is following the times of a city in France,” Askari informed.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "low",
-    "reasoning": "No timetable or method published by this organisation was found.",
+    "reasoning": "The Grand Mosque publishes monthly tables (images) and a yearly my-masjid table but states no method; the table suggests Maghrib + 90 Isha outside summer and a computed summer Isha.",
     "doubts": [
-      "All parameters and the summer rule unknown."
+      "No Fajr/Isha angle, Asr school or high-latitude rule stated by the mosque; the pattern is read off its table, not stated.",
+      "Monthly JPG tables on grandmosque-iceland.is were not opened (images).",
+      "2018 news: the director followed local Reykjavík time in Ramadan, and one Reykjavík mosque followed a French city's times; unclear which and whether still current."
     ],
     "contested": false
   }

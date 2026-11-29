@@ -160,9 +160,9 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T12:45:43Z",
+  "computed_at_utc": "2026-11-29T12:56:13Z",
   "authority_id": "a1",
-  "authority_name": "Icelandic Muslim Association",
+  "authority_name": "Icelandic Muslim Association (FMÍ, Masjid al-Nur)",
   "parameters": {
    "fajr_angle": null,
    "isha_angle": null,
@@ -170,17 +170,16 @@
    "maghrib_angle": null,
    "maghrib_interval_min": null,
    "asr_school": null,
-   "high_latitude_rule": null,
+   "high_latitude_rule": "Isha fixed at Maghrib + 90 min all year (stated as FMÍ's answer to Iceland's long twilight); no Fajr high-latitude rule stated.",
    "offsets_min": null,
-   "notes": null
+   "notes": "Iqamah 10 min after the Isha adhan. FMÍ says its times follow whichever data source it uses at the time; its JSON feed (AlAdhan-style fields, Maghrib = Sunset) has Fajr 40 min before sunrise on 21 June (about 14/60 of the night), consistent with the secondary islam.is description (Fajr 14.2 deg, capped at 14.2/60 of the night), but FMÍ states no Fajr angle, Asr school or Fajr summer rule."
   },
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T2)",
+   "inherits a1 from the country (T3)",
    "a1 is community scope and does not list this city: capped at the country tier (T4)"
   ],
   "flags": [
-   "|lat| 64.1 >= 48.5 and the authority states no high-latitude rule",
    "a city claim was rejected (quote not in source)"
   ],
   "notes": [
@@ -286,10 +285,9 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
-   "|lat| 64.1 >= 48.5 and the authority states no high-latitude rule",
    "a city claim was rejected (quote not in source)",
    "Qwen: contested (No mosque states its Fajr angle or summer Fajr rule in words; 14.2 deg and the 14.2/60-of-night cap come from the secondary islam.is site and from back-calculating FMÍ's own JSON feed (21 June: Fajr 40 min before sunrise in a 2 h 51 min night), NOT from a stated rule.; FMÍ says its times follow whichever data source it uses at the time ('samkvæmt þeim gagnagjafa sem FMÍ notar hverju sinni'); the f)",
-   "Qwen: contested (authorities: No timetable or method from any Icelandic Muslim organisation found; search results were only calculator sites.; authorities: Reykjavík (64.1 N) has no astronomical twilight for months; summer rule unknown.)"
+   "Qwen: contested (authorities: islam.is (Oct 2026, citing mbl.is) says four Muslim associations are registered; the fourth was not identified.; authorities: No single authority: which body applies to Reykjavík is an owner decision.)"
   ]
  }
 }

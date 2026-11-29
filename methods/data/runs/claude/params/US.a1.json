@@ -9,10 +9,25 @@
   "asr_school": null,
   "high_latitude_rule": null,
   "offsets_min": null,
-  "notes": "FCNA General Body Meeting Oct 27-29, 2017: 15° for both Fajr and Isha in the USA, throughout the year. FCNA also recommends (not requires) delaying Fajr/Isha and hastening the start of fasting by a few minutes where observation allows; no fixed minutes given. Earlier positions: 18/18 (2010, per ICOP) and 17.5/15 or moonsighting.com functions (2011, per ICOP)."
+  "notes": "FCNA General Body Meeting, Dallas, Oct 27-29 2017: 15 deg Fajr and Isha in the USA (13 in Canada), throughout the year. FCNA recommends, not requires, delaying Fajr/Isha and hastening the start of fasting by 'a few minutes' where observation allows; no fixed minutes. Earlier positions per ICOP: 18 (2010), 17.5/15 (2011)."
  },
  "official_timetable_url": null,
  "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
+   "source_type": "primary",
+   "publisher": "Fiqh Council of North America",
+   "quote": "The Fiqh Council of North America suggests using 15... for both Fajr and Isha in the USA and using 13... for both Fajr and Isha in Canada, throughout the year.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 15,
+    "isha_angle": 15
+   },
+   "retrieved_at": "2026-11-29"
+  },
   {
    "authority_id": "a1",
    "about": "parameters",
@@ -26,19 +41,19 @@
     "fajr_angle": 15,
     "isha_angle": 15
    },
-   "retrieved_at": "2026-10-13"
+   "retrieved_at": "2026-11-29"
   },
   {
    "authority_id": "a1",
-   "about": "usage",
-   "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+   "about": "parameters",
+   "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
    "source_type": "primary",
    "publisher": "Fiqh Council of North America",
-   "quote": "This corresponds to “Islamic Society of North America” in most prayer apps.",
+   "quote": "This is not a requirement, only a recommendation.",
    "quote_language": "en",
    "quote_gloss_en": null,
    "supports": {},
-   "retrieved_at": "2026-10-13"
+   "retrieved_at": "2026-11-29"
   },
   {
    "authority_id": "a1",
@@ -50,7 +65,7 @@
    "quote_language": "en",
    "quote_gloss_en": null,
    "supports": {},
-   "retrieved_at": "2026-10-13"
+   "retrieved_at": "2026-11-29"
   },
   {
    "authority_id": "a1",
@@ -62,16 +77,17 @@
    "quote_language": "en",
    "quote_gloss_en": null,
    "supports": {},
-   "retrieved_at": "2026-10-13"
+   "retrieved_at": "2026-11-29"
   }
  ],
  "findings": [],
  "qwen_judgment": {
   "confidence": "high",
-  "reasoning": "FCNA's own page states 15° for Fajr and Isha in the USA (2017 decision).",
+  "reasoning": "FCNA's own page (HTML and its wp-json copy) states 15 degrees for Fajr and Isha in the USA.",
   "doubts": [
-   "No Asr school, high-latitude rule or minute offsets are stated by FCNA.",
-   "Older FCNA/ISNA positions (18/18 in 2010, 17.5/15 in 2011, reported by ICOP) differ; the 2017 statement appears to supersede them."
+   "FCNA states no Asr school, high-latitude rule or fixed offsets; Alaska (>60N) is not addressed.",
+   "The HTML page is 403 to the project fetcher; the wp-json copy is the readable one (quote uses '...' for the JSON-escaped degree sign).",
+   "Older positions (18 in 2010, 17.5/15 in 2011, per ICOP) are superseded by the 2017 statement (page updated 2026)."
   ],
   "contested": false
  }

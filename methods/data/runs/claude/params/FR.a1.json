@@ -1,82 +1,64 @@
 {
  "authority_id": "a1",
  "parameters": {
-  "fajr_angle": 18,
-  "isha_angle": 18,
+  "fajr_angle": null,
+  "isha_angle": null,
   "isha_interval_min": null,
   "maghrib_angle": null,
   "maghrib_interval_min": null,
   "asr_school": null,
   "high_latitude_rule": null,
   "offsets_min": null,
-  "notes": "From 2012 secondary press (Saphirnews, quoting the GMP denying a change from 18°). Al-Kanz (2012) reported the GMP used 15° in summer (a reader comment there says 15° Fajr / 13° Isha). At 18° Paris has no end of astronomical twilight around the June solstice, so some summer rule must exist; it is undocumented."
+  "notes": "GMP states no method on its site. 2012 press (Saphirnews) and an undated Muslim Pro help page say 18°/18°, but GMP's own 2026 Paris tables do not fit that (own back-calculation, NOT evidence): Isha = Maghrib + 87 min on every day checked in May, June and November 2026 (about sunset + 90 min); Fajr is 96-98 min before sunrise in November, 102 on 1 May and 117 at the June solstice (depression 13.1-16.2°, varying by season; these minutes match the Moonsighting Committee seasonal Fajr formula for lat 48.85 within about 1 min); Dhuhr about solar noon + 5 min, Maghrib about sunset + 2-4 min, Asr fits the standard (shadow 1x) rule. Timetable image for November 2026: https://static.wixstatic.com/media/fb33fe_4ce1f951fbe74b659543de9b69db2d24~mv2.jpg (heading 'Heures des Prières de Paris et ses Banlieues 2026 - 1448 Selon Paris'). Values left null because no GMP statement of its current method was found."
  },
  "official_timetable_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
  "claims": [
-  {
-   "authority_id": "a1",
-   "about": "parameters",
-   "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
-   "source_type": "secondary",
-   "publisher": "Saphirnews",
-   "quote": "Pour déterminer ses horaires, l’UOIF se fonde sur le 12e degré de latitude quand la GMP choisit de prendre en compte le 18e degré de latitude. Des choix différents qui font qu’il y a un écart de près de 30 minutes entre les calendriers de l’UOIF et ceux de la GMP pour les prières de l’icha (prière de la nuit) et du sobh (prière de l’aube).",
-   "quote_language": "fr",
-   "quote_gloss_en": "To set its times the UOIF uses the 12th degree while the GMP uses the 18th degree; hence a gap of nearly 30 minutes between UOIF and GMP calendars for Isha and Sobh (Fajr).",
-   "supports": {
-    "fajr_angle": 18,
-    "isha_angle": 18
-   },
-   "retrieved_at": "2026-10-13"
-  },
-  {
-   "authority_id": "a1",
-   "about": "parameters",
-   "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
-   "source_type": "secondary",
-   "publisher": "Saphirnews",
-   "quote": "L’instance utilise donc toujours l’angle du 18e degré, correspondant au crépuscule astronomique, contrairement à l’UOIF, qui tient compte du crépuscule nautique et donc du 12e degré de latitude.",
-   "quote_language": "fr",
-   "quote_gloss_en": "The body (GMP) thus still uses the 18th-degree angle (astronomical twilight), unlike the UOIF which uses nautical twilight, the 12th degree.",
-   "supports": {
-    "fajr_angle": 18
-   },
-   "retrieved_at": "2026-10-13"
-  },
-  {
-   "authority_id": "a1",
-   "about": "parameters",
-   "source_url": "https://www.al-kanz.org/2012/07/25/calendrier-ramadan-mosquee-paris/",
-   "source_type": "secondary",
-   "publisher": "Al-Kanz",
-   "quote": "Durant l’année, la mosquée de Paris utilise l’angle 18°, mais, semble-t-il, en été, elle préconise le 15°.",
-   "quote_language": "fr",
-   "quote_gloss_en": "During the year the Paris mosque uses the 18° angle but, apparently, in summer it recommends 15°.",
-   "supports": {
-    "fajr_angle": 15
-   },
-   "retrieved_at": "2026-10-13"
-  },
   {
    "authority_id": "a1",
    "about": "timetable",
    "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
    "source_type": "primary",
    "publisher": "Grande Mosquée de Paris",
-   "quote": "Horaires des prières de toutes les villes, Paris · Amiens · Besançon · Bordeaux · Lille · Marseille",
+   "quote": "Horaires des prières : Paris | Grande Mosquée de Paris",
    "quote_language": "fr",
-   "quote_gloss_en": "Prayer times for all cities: Paris, Amiens, Besançon, Bordeaux, Lille, Marseille...",
+   "quote_gloss_en": "Prayer times: Paris | Grande Mosquée de Paris (monthly timetable image).",
    "supports": {},
-   "retrieved_at": "2026-10-13"
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://www.saphirnews.com/La-Grande-Mosquee-de-Paris-garde-le-18e-degre-de-latitude-pour-les-horaires-de-priere_a14937.html",
+   "source_type": "secondary",
+   "publisher": "Saphirnews (2012)",
+   "quote": "L’instance utilise donc toujours l’angle du 18e degré, correspondant au crépuscule astronomique, contrairement à l’UOIF, qui tient compte du crépuscule nautique et donc du 12e degré de latitude.",
+   "quote_language": "fr",
+   "quote_gloss_en": "The body (GMP) thus still uses the 18th-degree angle (astronomical twilight), unlike the UOIF which uses nautical twilight, the 12th degree.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://support.muslimpro.com/hc/en-us/articles/204983270-Does-the-Muslim-Pro-application-use-12-15-or-18-angles-for-prayer-times-in-France",
+   "source_type": "secondary",
+   "publisher": "Muslim Pro help centre",
+   "quote": "The Grande Mosquée de Paris uses 18° angles for Fajr and Isha'a",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
   }
  ],
  "findings": [],
  "qwen_judgment": {
   "confidence": "low",
-  "reasoning": "Only 2012 secondary sources state the GMP angle (18°), and one reports a 15° summer practice; no GMP method page was found.",
+  "reasoning": "The GMP publishes its own Paris timetable but no method; the only method statements (18°/18°) are secondary, from 2012 or undated, and the GMP's own 2026 tables contradict them (fixed Isha interval, seasonal Fajr).",
   "doubts": [
-   "Isha 18° rests on a sentence covering both Isha and Sobh; no source states the Isha angle alone.",
-   "No source after 2012 for the GMP method; it may have changed.",
-   "Asr school, Maghrib definition, offsets and the summer/high-latitude rule are undocumented."
+   "Current GMP Fajr/Isha method unknown; back-calculation suggests Isha = Maghrib + 87 min and a seasonal minutes-before-sunrise Fajr, but no GMP text confirms it.",
+   "Al-Kanz (2012) sentence about a 15° summer angle dropped: hedged ('semble-t-il') and reported by Saphirnews as a denied rumour; al-kanz.org returns 403 to plain HTTP.",
+   "Asr school, offsets and high-latitude rule are not stated by the GMP.",
+   "The timetable is only a JPG image on a Wix page (no text rows); the old multi-city list is no longer on the page."
   ],
   "contested": true
  }

@@ -46,29 +46,26 @@
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T12:45:32Z",
+  "computed_at_utc": "2026-11-29T12:56:03Z",
   "authority_id": "a2",
   "authority_name": "Australian Federation of Islamic Councils (AFIC)",
   "parameters": {
-   "fajr_angle": 18,
-   "isha_angle": 17,
+   "fajr_angle": null,
+   "isha_angle": null,
    "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Values come only from a commercial app page (FivePrayer) describing AFIC's timetable as MWL 18/17; no AFIC publication found."
+   "notes": "No AFIC publication of a timetable or method was found on afic.com.au. A commercial app (FivePrayer) attributes MWL 18/17 to an AFIC timetable, but the same app says there is no single official method for Australia; app values are not used."
   },
   "tier": "T4",
   "reasons": [
-   "inherits a2 from the country (T3)",
-   "a2 is community scope and does not list this city: capped at the country tier (T4)"
+   "inherits a2 from the country (T4)"
   ],
   "flags": [],
-  "notes": [
-   "AlAdhan default differs on ['fajr_angle', 'isha_angle']"
-  ],
+  "notes": [],
   "claims": [
    {
     "source_url": "https://www.fiveprayer.app/prayer-times/sydney",
@@ -86,7 +83,7 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
-   "Qwen: contested (authorities: No AFIC page with a prayer timetable was found on afic.com.au; the AFIC claim is secondary and unverified.; authorities: ANIC (Australian National Imams Council), the Islamic Council of Victoria and the Lebanese Muslim Association (Lakemba Mosque) show prayer times or calendars, but their source/method was not found in plain HTML.; authorities: No timetable source was found for Perth,)"
+   "Qwen: contested (authorities: AFIC (a2): afic.com.au (full sitemap checked, about 780 URLs) has no prayer timetable or method page, only Ramadan/Eid announcements; its 'official timetable' role rests only on the FivePrayer app, whose own Adelaide page says there is no single official method. Kept with its old id, but it may not matter.; authorities: ANIC (Australian National Imams Council): anic.org.au (sitemap ch)"
   ]
  }
 }
