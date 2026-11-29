@@ -36,7 +36,7 @@ MIN_READABLE_CHARS = 400        # extracted page text shorter than this is "unre
 # Domains that publish method tables for everyone. Their claims are always secondary, and two of them never
 # count as independent of each other (they copy one another; see README "Secondary sources").
 SECONDARY_DOMAINS = {
-    "aladhan.com", "praytimes.org", "praytime.info", "github.com", "githubusercontent.com", "salahtimes.com",
+    "aladhan.com", "praytimes.org", "praytime.info", "github.com", "githubusercontent.com", "github.io", "gitlab.io", "salahtimes.com",
     "islamicfinder.org", "muslimpro.com", "mawaqit.net", "wikipedia.org", "moonsighting.com",
     "prayertimes.org", "islamicprayerstimes.com", "salaahdaily.com", "pub.dev", "npmjs.com", "pypi.org",
     "docs.rs", "nuget.org", "time.now", "timeanddate.com", "muslimandquran.com", "prayer-times.info",
@@ -49,7 +49,7 @@ _GOV_HINT = re.compile(r"(^|\.)(gov|go|gob|gouv|govt|mil)\.[a-z]{2}$|\.gov$|\.gc
 # ---------------------------------------------------------------- text
 
 _ARABIC_MARKS = re.compile("[ؐ-ًؚ-ٰٟۖ-ۭـ]")   # harakat, Quranic marks, tatweel
-_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789")
+_DIGITS = str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹০১২৩৪৫৬৭৮৯०१२३४५६७८९", "0123456789" * 4)  # Arabic, Persian/Urdu, Bengali, Devanagari
 _PUNCT = str.maketrans({"‘": "'", "’": "'", "“": '"', "”": '"', "«": '"', "»": '"',
                         "–": "-", "—": "-", "−": "-", "٫": ".", "٬": ",", "،": ",",
                         "º": "°", "˚": "°"})

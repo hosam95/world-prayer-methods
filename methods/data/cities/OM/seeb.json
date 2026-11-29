@@ -57,28 +57,26 @@
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:51:33Z",
+  "computed_at_utc": "2026-11-29T09:29:16Z",
   "authority_id": "a1",
   "authority_name": "Ministry of Endowments and Religious Affairs (Oman)",
   "parameters": {
    "fajr_angle": null,
    "isha_angle": null,
-   "isha_interval_min": 90,
+   "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
-   "asr_school": "standard",
+   "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "No primary (ministry) statement of angles found; the official timetable page is only a table index. Secondary sources agree Isha = 90 min after Maghrib, but disagree on Fajr: omancalc.com claims 'Umm al-Qura' (Fajr 18.5 deg) for Oman, while the closest AlAdhan method ('Gulf Region', which AlAdhan offers without any Oman-specific method) uses Fajr 19.5 deg. ITL hint (Fajr 19.5, Isha 90 min, self-described tentative) was not used as evidence. Asr 'standard' rests only on the weak secondary omancalc claim (Shafi'i shadow factor 1). No high-latitude rule or precaution offsets found; Oman max |lat| ~24.4 deg, so a high-latitude rule is likely irrelevant in practice."
+   "notes": "The ministry publishes tables only, with no stated method ('approved astronomical calculations'). NOT EVIDENCE, own fit of the ministry's monthly tables (scratch rr-om/fit.py; Muscat 23.588N 58.408E and Salalah 17.015N 54.092E, Jun/Nov/Dec 2026, weekly rows): Fajr at sun altitude -17.8 to -18.1 deg, Isha at -17.9 to -18.2 deg, so both look like 18 deg depression; the Isha-Maghrib gap varies by season (Muscat 71-83 min, Salalah 72-77 min), so it is not a fixed 90-minute interval. Maghrib at altitude about -1.8 to -2.2 deg (roughly 4-5 min after standard sunset at -0.833), sunrise at about -0.6 to -0.9 deg (close to standard), Asr at shadow factor 1.04-1.09 (standard school, Asr shown roughly 1-3 min late). Oman max |lat| 24.4 deg, so no high-latitude rule is needed; none published."
   },
-  "tier": "T3",
+  "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T3)"
+   "inherits a1 from the country (T4)"
   ],
   "flags": [],
-  "notes": [
-   "AlAdhan default differs on ['isha (interval vs angle)']"
-  ],
+  "notes": [],
   "claims": [
    {
     "source_url": "https://www.mara.gov.om/arabic/calendar.html",
@@ -103,11 +101,11 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "disagree",
+  "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
   "flags": [
-   "Qwen: contested (a1: Official MARA site was unreachable (fetch failures / Wayback rate limits), so a methodology page or PDF calendar could not be checked.; a1: Fajr angle is contested between secondary sources (18.5 deg vs 19.5 deg) and unconfirmed by any primary source.; a1: Asr school, Maghrib handling, and any precaution offsets are unverified.; a1: Whether Oman follows 'Gulf Region' (19.5/90) or a local varia)"
+   "Qwen: contested (a1: No primary statement of any parameter found (ministry site, app listing, press); all values left null for the owner.; a1: The 18/18 fit, Maghrib about +4-5 min and Asr about +1-3 min are my own computation from the official tables, not a quote; a formal timetable fit job should confirm them.; a1: khaleejcalculators.com says Oman uses MWL 18/18 with ministry adjustments, but it is a private sit)"
   ]
  }
 }

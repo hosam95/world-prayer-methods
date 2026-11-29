@@ -171,7 +171,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 ## NE (10 cities, T3, problems)
 - Is there any Niger body publishing prayer times? If not, decide whether the MWL 18/17 default (isubqo.com, secondary) is acceptable; it would need a source.
 
-## OM (10 cities, T3, problems)
+## OM (10 cities, T4, problems)
 - Run the timetable/fit job on calendar_page4.asp (Muscat, Salalah, Sohar rows) so the owner sees the angles/Isha interval the ministry actually follows.
 - Decide Fajr (18.5 vs 19.5 vs fitted) and the Isha rule once the official table is fitted; the 90-minute figure is not supported by the ministry table.
 

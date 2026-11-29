@@ -1,0 +1,89 @@
+{
+  "iso2": "NG",
+  "authorities": [
+    {
+      "id": "a1",
+      "name": "Prayer Times Nigeria (prayertimesnigeria.com), private timetable website/app",
+      "name_original": null,
+      "type": "other",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://prayertimesnigeria.com/"
+    },
+    {
+      "id": "a2",
+      "name": "Nigerian Supreme Council for Islamic Affairs (NSCIA)",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni",
+      "official_timetable_url": null
+    }
+  ],
+  "claims": [
+    {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://nscia.com.ng/history/",
+      "source_type": "primary",
+      "publisher": "Nigerian Supreme Council for Islamic Affairs",
+      "quote": "The Nigerian Supreme Council for Islamic Affairs (NSCIA) is the apex Islamic authority in Nigeria.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "https://nscia.com.ng/history/",
+      "source_type": "primary",
+      "publisher": "Nigerian Supreme Council for Islamic Affairs",
+      "quote": "The organisation is, inter alia, responsible for the official announcement of commencement and termination of the Ramadan fast or moon sighting in Nigeria.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://play.google.com/store/apps/details?id=com.prayertimesnigeria.app",
+      "source_type": "secondary",
+      "publisher": "Google Play listing of the Prayer Times Nigeria app",
+      "quote": "Get daily prayer times calculated for Nigeria using the Maliki standard method, with support for manual time adjustments.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
+  "city_exceptions": [],
+  "findings": [
+    {
+      "category": "edge_case",
+      "country": "NG",
+      "source_url": "https://threadreaderapp.com/thread/1141376808899809280.html",
+      "quote": "Timing committee , Timing chapter and Astro Qiblah calendars in Nigeria use 65 minutes after sunset.",
+      "quote_language": "en",
+      "why": "Secondary (a 2019 X thread by @Simwal): unnamed Nigerian 'Timing committee' / 'Astro Qiblah' calendars reportedly set Isha at 65 minutes after sunset; no primary source for these groups was found."
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "NSCIA's own site calls it the apex Islamic authority in Nigeria (President-General: the Sultan of Sokoto), but it states its role only for moon sighting/Ramadan; no daily prayer timetable or method from NSCIA, JNI, the Sultanate Council or the Abuja National Mosque was found. a1 is a private site kept only because the old answer used it.",
+    "doubts": [
+      "No Nigerian religious body was found to publish a daily prayer timetable or calculation method; NSCIA (a2) is recorded as the national authority with null parameters.",
+      "a1 (prayertimesnigeria.com) is a private website/app, not a religious body; its site timed out again (connection failed), so only its Play Store listing could be read. Kept under id a1 per the id rule; scope changed to community.",
+      "Jama'atu Nasril Islam (JNI, north) and the League of Imams and Alfas in Yorubaland (south-west) act regionally, mainly on moon sighting; neither was found to publish prayer timetables, so they are not listed.",
+      "A secondary 2019 thread says unnamed Nigerian 'Timing committee' and 'Astro Qiblah' calendars put Isha at 65 minutes after sunset; these groups could not be identified (Astro-Quiblah Initiative is mentioned in a 2015 Daily Trust article on PressReader that could not be read).",
+      "North/south or Sokoto-emirate differences in local mosque practice remain unverified; no city exceptions recorded.",
+      "Hausa and Yoruba searches returned only news on Eid/moon sighting, no timetables."
+    ],
+    "contested": false
+  }
+}

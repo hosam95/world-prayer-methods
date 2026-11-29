@@ -1,0 +1,64 @@
+{
+ "authority_id": "a2",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "Awqaf publishes times through a JavaScript app and mobile app; no methodology text found. The old values Fajr 19.5 / Isha 90 min came from a rejected secondary claim and are removed. Researcher's rough check (own low-precision solar calculation, NOT evidence): Khaleej Times Abu Dhabi table, 1 Nov 2026 (Fajr 5:12, Sunrise 6:27, Dhuhr 12:09, Asr 3:19, Maghrib 5:46, Isha 7:01): sun about -18.0 deg at Fajr and -18.25 deg at Isha, sunrise ~2 min early, Dhuhr ~3 min after solar noon, Maghrib ~3 min after sunset, Asr shadow factor 1.00. SZGMC calendar, Abu Dhabi city 19 Jul 2023 (4:18/5:41/12:31/3:52/7:16/8:39): about -18.15 / -18.1 deg, same small offsets, Asr 1.00. This pattern matches the Adhan 'dubai' preset (18.2/18.2, +3 min) far better than 19.5/90 min."
+ },
+ "official_timetable_url": "https://www.awqaf.gov.ae/prayer-times",
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.awqaf.gov.ae/prayer-times",
+   "source_type": "primary",
+   "publisher": "General Authority of Islamic Affairs, Endowments and Zakat",
+   "quote": "الهيئة العامة للشؤون الإسلامية والأوقاف والزكاة",
+   "quote_language": "ar",
+   "quote_gloss_en": "Page title of the authority's prayer-times page (a JavaScript app; times are not in the static HTML).",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://raw.githubusercontent.com/batoulapps/adhan-swift/main/METHODS.md",
+   "source_type": "secondary",
+   "publisher": "Adhan library (Batoul Apps) METHODS.md",
+   "quote": "Used in the UAE. Slightly earlier Fajr time and slightly later Isha time with angles of 18.2° for Fajr and Isha in addition to 3 minute offsets for sunrise, Dhuhr, Asr, and Maghrib.",
+   "quote_language": "en",
+   "quote_gloss_en": "Library preset 'dubai'; not attributed to any UAE authority. Values deliberately not put in 'supports' (library, not authority).",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://aladhan.com/calculation-methods",
+   "source_type": "secondary",
+   "publisher": "AlAdhan",
+   "quote": "Dubai, UAE - this is not an official calculation but based on the research done by the Batoul Apps team which uses 18.2 degrees for both Fajr and Isha",
+   "quote_language": "en",
+   "quote_gloss_en": "AlAdhan states its Dubai method is not official. Values deliberately not put in 'supports'.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No Awqaf statement of angles, offsets or Asr school was found; only libraries (Adhan 18.2/18.2 +3, AlAdhan 'not official') give values.",
+  "doubts": [
+   "All parameters null: no primary source.",
+   "No cached Awqaf timetable (site is a JS app; its API URL is obfuscated in the bundle).",
+   "Khaleej Times monthly tables (khaleejtimes.com/prayer-time-uae/abu-dhabi) are server-rendered but do not name their source."
+  ],
+  "contested": false
+ }
+}

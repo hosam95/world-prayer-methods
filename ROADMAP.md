@@ -6,7 +6,7 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
 
 ## Status (2026-11-29)
 
-1,537 cities in 237 countries judged. Tiers: T1 22 (Turkey, Karachi), T3 268, T4 1,247. All 237 countries reviewed
+1,537 cities in 237 countries judged. Tiers: T1 22 (Turkey, Karachi), T3 227, T4 1,288. All 237 countries reviewed
 (`methods/data/review/summary.md`).
 
 ## Next
@@ -15,7 +15,7 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
 2. ~~T1 runs for cached official timetables~~: done 2026-11-29 (D-012 to D-014). Egypt's Dar al-Ifta passes T1;
    26 fits in `methods/data/review/timetable_fits.md`. Left: Sri Lanka, Sweden, Russia (DUM RF) and Ukraine need a
    copy of the table with its dates or a row-ordered text; Western Sahara needs an excerpt with its own cities.
-3. **Re-research the 20 problem countries**, largest and Muslim-majority first: Bangladesh (its params job ran
+3. **Re-research the 20 problem countries** (done: BD, NG, PK, IN, AE, OM, KZ; D-016, D-017), largest and Muslim-majority first: Bangladesh (its params job ran
    with broken web tools), Nigeria, Pakistan, India, UAE, Oman, Kazakhstan, Niger, Eritrea, Sierra Leone,
    Tajikistan, Turkmenistan, Yemen, South Africa, Ukraine, France, US, Australia, Iceland, Montenegro.
 4. **City-list data errors**: IN/cape-town (Cuttack coordinates), IN/maharajganj (Siwan vs Uttar Pradesh), HK

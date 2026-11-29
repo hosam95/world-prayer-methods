@@ -7,7 +7,6 @@ table within 2 minutes.
 
 | record | city | T1 | Fajr | Isha angle | Isha after Maghrib | sunrise | Dhuhr | Maghrib | Asr | source |
 |---|---|---|---|---|---|---|---|---|---|---|
-| BD.a1 | BD/dhaka |  | 17.3 (0)° | 18.3 (1)° | 74 (1) min | 0 (1) | 4 (1) | 4 (1) | hanafi | https://kivabe.com/namaz/en/?zilla=1 |
 | BE.a2 | BE/bruxelles-brussels |  | 17.9 (1)° | 15.8 (1)° | 94 (7) min | -7 (1) | 5 (1) | 6 (1) | standard | https://namazvakitleri.diyanet.gov.tr/en-US/11915/bruksel-prayer-times |
 | BR.a2 | BR/sao-paulo |  | 17.8 (1)° | 16.9 (1)° | 73 (4) min | 0 (1) | 1 (1) | 0 (1) | standard | https://institutoislamico.org.br/horarios-salat |
 | BY.a1 | BY/minsk |  | 15.7 (1)° | 15.1 (1)° | 104 (7) min | -1 (1) | 1 (1) | 3 (1) | standard | https://islam.by/2026-noyabr-minsk |

@@ -4,10 +4,10 @@
  "parts": {
   "authority": {
    "run": {
-    "dir": "data\\runs\\authority",
+    "dir": "data\\runs\\claude-authority",
     "attempts": 1,
-    "secs": 255,
-    "split_at_utc": "2026-10-12T23:12:17Z"
+    "secs": null,
+    "split_at_utc": "2026-11-29T09:25:49Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -22,69 +22,131 @@
       "regions": [],
       "cities": [],
       "community": null,
-      "official_timetable_url": null
+      "official_timetable_url": "https://kivabe.com/namaz/islamicfoundation.php"
      }
     ],
     "claims": [
      {
       "authority_id": "a1",
       "about": "authority_scope",
-      "source_url": "https://islamicfoundation.gov.bd/",
+      "source_url": "https://islamicfoundation.gov.bd/pages/static-pages/6922ded0933eb65569e1d913",
       "source_type": "primary",
-      "publisher": "Islamic Foundation Bangladesh (government portal)",
-      "quote": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার",
+      "publisher": "Islamic Foundation Bangladesh (official site, 'about' page)",
+      "quote": "ইসলামের প্রচার-প্রসারের লক্ষ্যে ১৯৭৫ সালের ২২ মার্চ এক অধ্যাদেশবলে ইসলামিক ফাউন্ডেশন প্রতিষ্ঠিত হয়।",
       "quote_language": "bn",
-      "quote_gloss_en": "Government of the People's Republic of Bangladesh (motto line under the 'Islamic Foundation' heading, i.e. an official state office; the page also lists the Minister and Secretary of the Ministry of Religious Affairs)",
+      "quote_gloss_en": "The Islamic Foundation was established by an ordinance on 22 March 1975 to promote Islam. (Shows statutory state status only; the page does not mention prayer times.)",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+      "source_type": "secondary",
+      "publisher": "bdnews24.com (Bangla), quoting an Islamic Foundation press release, 27 Feb 2025",
+      "quote": "প্রায় ৩৩ বছর আগে সেহরি, ইফতার এবং নামাজের সময়সূচি প্রণয়ন হয়। ওই সময়সূচি কয়েক যুগ ধরে চলে।",
+      "quote_language": "bn",
+      "quote_gloss_en": "(Islamic Foundation says:) About 33 years ago the Sehri, Iftar and prayer timetable was drawn up. That timetable ran for several decades.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://bdnews24.com/bangladesh/30fbe58fadea",
+      "source_type": "secondary",
+      "publisher": "bdnews24.com (English), 25 Jan 2026",
+      "quote": "Terming the reports inaccurate, the Islamic Foundation said the published schedule is primarily applicable to Dhaka district and surrounding areas, but added that this year it has prepared separate Sehri and Iftar schedules for all 64 districts of the country.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a1",
       "about": "timetable",
       "source_url": "https://kivabe.com/namaz/en/?zilla=1",
       "source_type": "secondary",
-      "publisher": "kivabe.com (third-party site mirroring the Foundation's schedule)",
-      "quote": "Data and time on the above five daily prayers and the schedule of Seheri and Iftar have been collected from the permanent schedule of prayers published by the Islamic Foundation (http://www.islamicfoundation.gov.bd/).",
+      "publisher": "kivabe.com (third-party copy of the Foundation's permanent schedule)",
+      "quote": "We prepared this District wise Salah time Table of 2026 based on Islamic Foundation, Bangladesh Permanent schedule of prayers and fasting .",
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a1",
       "about": "timetable",
-      "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+      "source_url": "https://kivabe.com/namaz/islamicfoundation.php",
       "source_type": "secondary",
-      "publisher": "kivabe.com (reprinting the Foundation's official notes for all 64 districts)",
-      "quote": "We prepared this District wise Salah time Table of 2026 based on Islamic Foundation, Bangladesh Permanent schedule of prayers and fasting . We prepared this Prayer time so that you can get in from Online easily based on your aria of living.",
-      "quote_language": "en",
-      "quote_gloss_en": null,
+      "publisher": "kivabe.com (hosts images and a PDF copy of the Foundation's permanent schedule)",
+      "quote": "নামায ও রোযার ইসলামিক ফাউন্ডেশন এর স্থায়ী সময়সূচী টি ঢাকা জেলা কেন্দ্রিক।",
+      "quote_language": "bn",
+      "quote_gloss_en": "The Islamic Foundation's permanent prayer and fasting schedule is centred on Dhaka district (other districts by minute differences printed on it).",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
      }
     ],
     "city_exceptions": [],
     "findings": [],
     "qwen_judgment": {
      "confidence": "medium",
-     "reasoning": "The Islamic Foundation is clearly the state office (islamicfoundation.gov.bd, under the Ministry of Religious Affairs), and a secondary site plus multiple other sites state their nationwide prayer calendars are taken from the Foundation's permanent schedule, but I could not load a Foundation page that itself publishes the timetable, so the role rests partly on secondary sources.",
+     "reasoning": "The Islamic Foundation (statutory body under the Ministry of Religious Affairs) is the only body publishing a national prayer/Sehri-Iftar timetable; its role is shown by news reports of its own press releases and by copies of its permanent schedule, but no Foundation page itself carrying the timetable was found online.",
      "doubts": [
-      "No dedicated prayer-timetable page on islamicfoundation.gov.bd was located; the official schedule appears to be a printed book ('নামাযের স্থায়ী সময়সূচী') whose online mirror I did not verify directly.",
-      "Dhaka Tribune article 'Islamic Foundation announces Sehri, Iftar timetable' confirmed the role in search results but returned HTTP 403 on fetch, so it was not cited.",
-      "Whether the Foundation's official method matches the Karachi parameters used by AlAdhan is for the parameters job; the mirrored notes mention a 3-minute precautionary offset on Fajr/Zohr/Maghrib and a possible subtraction for Asr in northern Bengal, unverified against the official book."
+      "No prayer timetable or method page on islamicfoundation.gov.bd (national-portal template; notices/news lists render client-side). The primary claim proves state status only.",
+      "The permanent schedule is Dhaka-based with per-district minute corrections; since 2026 the Foundation also issues 64 district Ramadan (Sehri/Iftar) schedules, but no district daily-prayer tables were found.",
+      "kivabe.com says its copy of the permanent schedule was last updated 18 Nov 2015; the Feb 2025 committee decision to drop precaution minutes for Sehri/Fajr/Iftar may not be reflected in it.",
+      "Dhaka Tribune / Jagonews daily IF-attributed timetables returned 403 to fetchers; not cited."
      ],
      "contested": false
     }
    },
-   "earlier_claims": []
+   "earlier_claims": [
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://islamicfoundation.gov.bd/",
+     "source_type": "primary",
+     "publisher": "Islamic Foundation Bangladesh (government portal)",
+     "quote": "গণপ্রজাতন্ত্রী বাংলাদেশ সরকার",
+     "quote_language": "bn",
+     "quote_gloss_en": "Government of the People's Republic of Bangladesh (motto line under the 'Islamic Foundation' heading, i.e. an official state office; the page also lists the Minister and Secretary of the Ministry of Religious Affairs)",
+     "supports": {},
+     "retrieved_at": "2026-10-13"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+     "source_type": "secondary",
+     "publisher": "kivabe.com (third-party site mirroring the Foundation's schedule)",
+     "quote": "Data and time on the above five daily prayers and the schedule of Seheri and Iftar have been collected from the permanent schedule of prayers published by the Islamic Foundation (http://www.islamicfoundation.gov.bd/).",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-10-13"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+     "source_type": "secondary",
+     "publisher": "kivabe.com (reprinting the Foundation's official notes for all 64 districts)",
+     "quote": "We prepared this District wise Salah time Table of 2026 based on Islamic Foundation, Bangladesh Permanent schedule of prayers and fasting . We prepared this Prayer time so that you can get in from Online easily based on your aria of living.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-10-13"
+    }
+   ]
   },
   "params": {
    "a1": {
     "run": {
-     "dir": "data\\runs\\params",
+     "dir": "data\\runs\\claude-params",
      "attempts": 1,
-     "secs": 165,
-     "split_at_utc": "2026-10-27T10:31:47Z"
+     "secs": null,
+     "split_at_utc": "2026-11-29T09:25:50Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -98,19 +160,81 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "No evidence could be collected: web_search returned no results for every query and web_fetch failed for every URL (including a google.com connectivity test). Hints (PrayTimes/ITL listing 'University of Islamic Sciences, Karachi' Fajr 18/Isha 18 for Bangladesh) are unsourced and not used as values."
+      "notes": "The Foundation publishes times only (Dhaka permanent schedule + district minute corrections); no angles or Asr rule found in any of its texts. Its schedule notes (copied on kivabe.com, also in the Bijoy-encoded PDF copy there) say 3 minutes of precaution were ADDED to Fajr, Dhuhr and Maghrib, so Sehri ends at least 3 min before and Fajr starts 3 min after true dawn (i.e. offsets fajr +3, dhuhr +3, maghrib +3); offsets_min left null only because the checker cannot read Bengali digits as numbers. Feb 2025 IF press release (bdnews24): the committee decided the Foundation will publish only the 'correct time' for Sehri, Fajr adhan and Iftar, with no precaution (so fajr/maghrib offset 0 going forward; Dhuhr not mentioned). Unsourced fit by rr-bd on kivabe's Dhaka Nov 2026 rows: true dawn (Sehri+3) at 18.1-18.3 deg, Isha 18.2-18.4 deg, Dhuhr = noon +3 min, Maghrib about sunset +3 min: consistent with Karachi 18/18 plus 3 min precaution; NOT evidence. Highest latitude 25.7, no high-latitude rule needed."
      },
-     "official_timetable_url": null,
-     "claims": [],
+     "official_timetable_url": "https://kivabe.com/namaz/islamicfoundation.php",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+       "source_type": "secondary",
+       "publisher": "kivabe.com, reprinting the Foundation's own schedule notes",
+       "quote": "এই সময়সূচীতে ফজর, যোহর ও মাগরিবের নামাযের প্রকৃত সময়ের সাথে সতর্কতামূলক ব্যবস্থা হিসেবে ৩ (তিন) মিনিট যোগ করা হয়েছে।",
+       "quote_language": "bn",
+       "quote_gloss_en": "In this schedule 3 (three) minutes have been added to the true times of Fajr, Dhuhr and Maghrib as a precaution (offsets fajr +3, dhuhr +3, maghrib +3; supports left empty because the number is in Bengali digits).",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+       "source_type": "secondary",
+       "publisher": "bdnews24.com (Bangla), quoting an Islamic Foundation press release, 27 Feb 2025",
+       "quote": "সেখানে সেহরি, ফজরের আজান ও ইফতারের সময়ের সঙ্গে ৩ মিনিট করে সতর্কতামূলক সময় রাখা হয়েছিল।",
+       "quote_language": "bn",
+       "quote_gloss_en": "In it [the old schedule] 3 minutes of precaution each were kept with the Sehri, Fajr adhan and Iftar times.",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+       "source_type": "secondary",
+       "publisher": "bdnews24.com (Bangla), quoting an Islamic Foundation press release, 27 Feb 2025",
+       "quote": "সার্বিক বিষয় বিবেচনা করে কমিটি সিদ্ধান্ত নিয়েছে সেহরি, ফজরের আযান এবং ইফতারের জন্য কেবল ‘সঠিক সময়’ ইসলামিক ফাউন্ডেশন তৈরি করবে।",
+       "quote_language": "bn",
+       "quote_gloss_en": "Considering everything, the committee decided that the Islamic Foundation will prepare only the 'correct time' for Sehri, the Fajr adhan and Iftar (i.e. precaution minutes removed).",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.fiveprayer.app/prayer-times/dhaka",
+       "source_type": "secondary",
+       "publisher": "FivePrayer app (commercial; not evidence of the Foundation's method)",
+       "quote": "Fajr is set at 18 degrees and Isha at 18 degrees below the horizon. Bangladesh's Islamic Foundation publishes the official timetable using this calculation.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+       "source_type": "secondary",
+       "publisher": "kivabe.com, Dhaka district table (row for 29 Nov: Sehri, Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha)",
+       "quote": "29 -- Sunday 4:59 am 5:04 am 6:22 am 11:51 am 3:35 pm 5:14 pm 6:32 pm",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      }
+     ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "No primary or secondary source could be retrieved; both web_search and web_fetch were non-functional for the entire session, so no value is supported by any claim.",
+      "reasoning": "No Foundation text states Fajr/Isha angles or Asr school; only its precaution-minute rule is documented (via copies and news), and that rule was changed for Sehri/Fajr/Iftar in Feb 2025.",
       "doubts": [
-       "Web tools appear broken (all searches empty, all fetches failed); research should be re-run once tools work",
-       "Fajr and Isha angles unverified (hint says 18/18 via Karachi method, but that is unsourced)",
-       "Asr school, offsets, and high-latitude rule completely unknown",
-       "No official timetable page located (islamicfoundation.gov.bd fetch failed)"
+       "Fajr/Isha angles: only an app (FivePrayer) and PrayTimes/ITL tables say Karachi 18/18; the back-fit agrees but is not evidence.",
+       "Asr school not stated anywhere; the copied schedule looks Hanafi (unverified).",
+       "Offsets: 2015 schedule notes say +3 Fajr/Dhuhr/Maghrib; the Feb 2025 statement removes precaution for Sehri/Fajr/Iftar; unclear whether the daily (non-Ramadan) schedule and Dhuhr changed too. Owner to decide which applies.",
+       "Checker limitation: Bengali digits are not normalised in checks.py, so Bengali numeric quotes cannot carry 'supports'.",
+       "Official timetable available only as third-party copies (kivabe.com page + PDF of the permanent schedule); no IF-hosted copy found."
       ],
       "contested": false
      }
@@ -216,7 +340,7 @@
     "regions": [],
     "cities": [],
     "community": null,
-    "official_timetable_url": null,
+    "official_timetable_url": "https://kivabe.com/namaz/islamicfoundation.php",
     "parameters": {
      "fajr_angle": null,
      "isha_angle": null,
@@ -226,11 +350,131 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "No evidence could be collected: web_search returned no results for every query and web_fetch failed for every URL (including a google.com connectivity test). Hints (PrayTimes/ITL listing 'University of Islamic Sciences, Karachi' Fajr 18/Isha 18 for Bangladesh) are unsourced and not used as values."
+     "notes": "The Foundation publishes times only (Dhaka permanent schedule + district minute corrections); no angles or Asr rule found in any of its texts. Its schedule notes (copied on kivabe.com, also in the Bijoy-encoded PDF copy there) say 3 minutes of precaution were ADDED to Fajr, Dhuhr and Maghrib, so Sehri ends at least 3 min before and Fajr starts 3 min after true dawn (i.e. offsets fajr +3, dhuhr +3, maghrib +3); offsets_min left null only because the checker cannot read Bengali digits as numbers. Feb 2025 IF press release (bdnews24): the committee decided the Foundation will publish only the 'correct time' for Sehri, Fajr adhan and Iftar, with no precaution (so fajr/maghrib offset 0 going forward; Dhuhr not mentioned). Unsourced fit by rr-bd on kivabe's Dhaka Nov 2026 rows: true dawn (Sehri+3) at 18.1-18.3 deg, Isha 18.2-18.4 deg, Dhuhr = noon +3 min, Maghrib about sunset +3 min: consistent with Karachi 18/18 plus 3 min precaution; NOT evidence. Highest latitude 25.7, no high-latitude rule needed."
     }
    }
   ],
   "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://islamicfoundation.gov.bd/pages/static-pages/6922ded0933eb65569e1d913",
+    "source_type": "primary",
+    "publisher": "Islamic Foundation Bangladesh (official site, 'about' page)",
+    "quote": "ইসলামের প্রচার-প্রসারের লক্ষ্যে ১৯৭৫ সালের ২২ মার্চ এক অধ্যাদেশবলে ইসলামিক ফাউন্ডেশন প্রতিষ্ঠিত হয়।",
+    "quote_language": "bn",
+    "quote_gloss_en": "The Islamic Foundation was established by an ordinance on 22 March 1975 to promote Islam. (Shows statutory state status only; the page does not mention prayer times.)",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+    "source_type": "secondary",
+    "publisher": "bdnews24.com (Bangla), quoting an Islamic Foundation press release, 27 Feb 2025",
+    "quote": "প্রায় ৩৩ বছর আগে সেহরি, ইফতার এবং নামাজের সময়সূচি প্রণয়ন হয়। ওই সময়সূচি কয়েক যুগ ধরে চলে।",
+    "quote_language": "bn",
+    "quote_gloss_en": "(Islamic Foundation says:) About 33 years ago the Sehri, Iftar and prayer timetable was drawn up. That timetable ran for several decades.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://bdnews24.com/bangladesh/30fbe58fadea",
+    "source_type": "secondary",
+    "publisher": "bdnews24.com (English), 25 Jan 2026",
+    "quote": "Terming the reports inaccurate, the Islamic Foundation said the published schedule is primarily applicable to Dhaka district and surrounding areas, but added that this year it has prepared separate Sehri and Iftar schedules for all 64 districts of the country.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+    "source_type": "secondary",
+    "publisher": "kivabe.com (third-party copy of the Foundation's permanent schedule)",
+    "quote": "We prepared this District wise Salah time Table of 2026 based on Islamic Foundation, Bangladesh Permanent schedule of prayers and fasting .",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://kivabe.com/namaz/islamicfoundation.php",
+    "source_type": "secondary",
+    "publisher": "kivabe.com (hosts images and a PDF copy of the Foundation's permanent schedule)",
+    "quote": "নামায ও রোযার ইসলামিক ফাউন্ডেশন এর স্থায়ী সময়সূচী টি ঢাকা জেলা কেন্দ্রিক।",
+    "quote_language": "bn",
+    "quote_gloss_en": "The Islamic Foundation's permanent prayer and fasting schedule is centred on Dhaka district (other districts by minute differences printed on it).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+    "source_type": "secondary",
+    "publisher": "kivabe.com, reprinting the Foundation's own schedule notes",
+    "quote": "এই সময়সূচীতে ফজর, যোহর ও মাগরিবের নামাযের প্রকৃত সময়ের সাথে সতর্কতামূলক ব্যবস্থা হিসেবে ৩ (তিন) মিনিট যোগ করা হয়েছে।",
+    "quote_language": "bn",
+    "quote_gloss_en": "In this schedule 3 (three) minutes have been added to the true times of Fajr, Dhuhr and Maghrib as a precaution (offsets fajr +3, dhuhr +3, maghrib +3; supports left empty because the number is in Bengali digits).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+    "source_type": "secondary",
+    "publisher": "bdnews24.com (Bangla), quoting an Islamic Foundation press release, 27 Feb 2025",
+    "quote": "সেখানে সেহরি, ফজরের আজান ও ইফতারের সময়ের সঙ্গে ৩ মিনিট করে সতর্কতামূলক সময় রাখা হয়েছিল।",
+    "quote_language": "bn",
+    "quote_gloss_en": "In it [the old schedule] 3 minutes of precaution each were kept with the Sehri, Fajr adhan and Iftar times.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+    "source_type": "secondary",
+    "publisher": "bdnews24.com (Bangla), quoting an Islamic Foundation press release, 27 Feb 2025",
+    "quote": "সার্বিক বিষয় বিবেচনা করে কমিটি সিদ্ধান্ত নিয়েছে সেহরি, ফজরের আযান এবং ইফতারের জন্য কেবল ‘সঠিক সময়’ ইসলামিক ফাউন্ডেশন তৈরি করবে।",
+    "quote_language": "bn",
+    "quote_gloss_en": "Considering everything, the committee decided that the Islamic Foundation will prepare only the 'correct time' for Sehri, the Fajr adhan and Iftar (i.e. precaution minutes removed).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.fiveprayer.app/prayer-times/dhaka",
+    "source_type": "secondary",
+    "publisher": "FivePrayer app (commercial; not evidence of the Foundation's method)",
+    "quote": "Fajr is set at 18 degrees and Isha at 18 degrees below the horizon. Bangladesh's Islamic Foundation publishes the official timetable using this calculation.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+    "source_type": "secondary",
+    "publisher": "kivabe.com, Dhaka district table (row for 29 Nov: Sehri, Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha)",
+    "quote": "29 -- Sunday 4:59 am 5:04 am 6:22 am 11:51 am 3:35 pm 5:14 pm 6:32 pm",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
    {
     "authority_id": "a1",
     "about": "authority_scope",
@@ -241,7 +485,8 @@
     "quote_language": "bn",
     "quote_gloss_en": "Government of the People's Republic of Bangladesh (motto line under the 'Islamic Foundation' heading, i.e. an official state office; the page also lists the Minister and Secretary of the Ministry of Religious Affairs)",
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-10-13",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a1",
@@ -253,7 +498,8 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-10-13",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a1",
@@ -265,29 +511,32 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-10-13",
+    "from_earlier_run": true
    }
   ],
   "city_exceptions": [],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "authorities: The Islamic Foundation is clearly the state office (islamicfoundation.gov.bd, under the Ministry of Religious Affairs), and a secondary site plus multiple other sites state their nationwide prayer calendars are taken from the Foundation's permanent schedule, but I could not load a Foundation page that itself publishes the timetable, so the role rests partly on secondary sources. | a1: No primary or secondary source could be retrieved; both web_search and web_fetch were non-functional for the entire session, so no value is supported by any claim.",
+   "reasoning": "authorities: The Islamic Foundation (statutory body under the Ministry of Religious Affairs) is the only body publishing a national prayer/Sehri-Iftar timetable; its role is shown by news reports of its own press releases and by copies of its permanent schedule, but no Foundation page itself carrying the timetable was found online. | a1: No Foundation text states Fajr/Isha angles or Asr school; only its precaution-minute rule is documented (via copies and news), and that rule was changed for Sehri/Fajr/Iftar in Feb 2025.",
    "doubts": [
-    "No dedicated prayer-timetable page on islamicfoundation.gov.bd was located; the official schedule appears to be a printed book ('নামাযের স্থায়ী সময়সূচী') whose online mirror I did not verify directly.",
-    "Dhaka Tribune article 'Islamic Foundation announces Sehri, Iftar timetable' confirmed the role in search results but returned HTTP 403 on fetch, so it was not cited.",
-    "Whether the Foundation's official method matches the Karachi parameters used by AlAdhan is for the parameters job; the mirrored notes mention a 3-minute precautionary offset on Fajr/Zohr/Maghrib and a possible subtraction for Asr in northern Bengal, unverified against the official book.",
-    "Web tools appear broken (all searches empty, all fetches failed); research should be re-run once tools work",
-    "Fajr and Isha angles unverified (hint says 18/18 via Karachi method, but that is unsourced)",
-    "Asr school, offsets, and high-latitude rule completely unknown",
-    "No official timetable page located (islamicfoundation.gov.bd fetch failed)"
+    "No prayer timetable or method page on islamicfoundation.gov.bd (national-portal template; notices/news lists render client-side). The primary claim proves state status only.",
+    "The permanent schedule is Dhaka-based with per-district minute corrections; since 2026 the Foundation also issues 64 district Ramadan (Sehri/Iftar) schedules, but no district daily-prayer tables were found.",
+    "kivabe.com says its copy of the permanent schedule was last updated 18 Nov 2015; the Feb 2025 committee decision to drop precaution minutes for Sehri/Fajr/Iftar may not be reflected in it.",
+    "Dhaka Tribune / Jagonews daily IF-attributed timetables returned 403 to fetchers; not cited.",
+    "Fajr/Isha angles: only an app (FivePrayer) and PrayTimes/ITL tables say Karachi 18/18; the back-fit agrees but is not evidence.",
+    "Asr school not stated anywhere; the copied schedule looks Hanafi (unverified).",
+    "Offsets: 2015 schedule notes say +3 Fajr/Dhuhr/Maghrib; the Feb 2025 statement removes precaution for Sehri/Fajr/Iftar; unclear whether the daily (non-Ramadan) schedule and Dhuhr changed too. Owner to decide which applies.",
+    "Checker limitation: Bengali digits are not normalised in checks.py, so Bengali numeric quotes cannot carry 'supports'.",
+    "Official timetable available only as third-party copies (kivabe.com page + PDF of the permanent schedule); no IF-hosted copy found."
    ],
    "contested": false,
    "contested_doubts": []
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:50:54Z",
+  "computed_at_utc": "2026-11-29T09:28:52Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -306,7 +555,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "No evidence could be collected: web_search returned no results for every query and web_fetch failed for every URL (including a google.com connectivity test). Hints (PrayTimes/ITL listing 'University of Islamic Sciences, Karachi' Fajr 18/Isha 18 for Bangladesh) are unsourced and not used as values."
+     "notes": "The Foundation publishes times only (Dhaka permanent schedule + district minute corrections); no angles or Asr rule found in any of its texts. Its schedule notes (copied on kivabe.com, also in the Bijoy-encoded PDF copy there) say 3 minutes of precaution were ADDED to Fajr, Dhuhr and Maghrib, so Sehri ends at least 3 min before and Fajr starts 3 min after true dawn (i.e. offsets fajr +3, dhuhr +3, maghrib +3); offsets_min left null only because the checker cannot read Bengali digits as numbers. Feb 2025 IF press release (bdnews24): the committee decided the Foundation will publish only the 'correct time' for Sehri, Fajr adhan and Iftar, with no precaution (so fajr/maghrib offset 0 going forward; Dhuhr not mentioned). Unsourced fit by rr-bd on kivabe's Dhaka Nov 2026 rows: true dawn (Sehri+3) at 18.1-18.3 deg, Isha 18.2-18.4 deg, Dhuhr = noon +3 min, Maghrib about sunset +3 min: consistent with Karachi 18/18 plus 3 min precaution; NOT evidence. Highest latitude 25.7, no high-latitude rule needed."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -314,10 +563,102 @@
    }
   },
   "claim_status_counts": {
-   "verified": 5,
-   "rejected": 1
+   "verified": 12,
+   "rejected": 2
   },
   "claims": [
+   {
+    "source_url": "https://islamicfoundation.gov.bd/pages/static-pages/6922ded0933eb65569e1d913",
+    "domain": "islamicfoundation.gov.bd",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+    "domain": "bdnews24.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://bdnews24.com/bangladesh/30fbe58fadea",
+    "domain": "bdnews24.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+    "domain": "kivabe.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kivabe.com/namaz/islamicfoundation.php",
+    "domain": "kivabe.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+    "domain": "kivabe.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+    "domain": "bdnews24.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+    "domain": "bdnews24.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://www.fiveprayer.app/prayer-times/dhaka",
+    "domain": "fiveprayer.app",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+    "domain": "kivabe.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ]
+   },
    {
     "source_url": "https://islamicfoundation.gov.bd/",
     "domain": "islamicfoundation.gov.bd",
@@ -348,30 +689,10 @@
     "reasons": []
    },
    {
-    "source_url": "https://www.fiveprayer.app/prayer-times/dhaka",
-    "domain": "fiveprayer.app",
-    "source_type": "secondary",
-    "about": "parameters",
-    "authority_id": "a1",
-    "status": "verified",
-    "reasons": [],
-    "from_city": "BD/belkuchi"
-   },
-   {
     "source_url": "https://islamicprayerstimes.com/world/bangladesh",
     "domain": "islamicprayerstimes.com",
     "source_type": "secondary",
     "about": "usage",
-    "authority_id": "a1",
-    "status": "verified",
-    "reasons": [],
-    "from_city": "BD/belkuchi"
-   },
-   {
-    "source_url": "https://bdnews24.com/bangladesh/30fbe58fadea",
-    "domain": "bdnews24.com",
-    "source_type": "secondary",
-    "about": "authority_scope",
     "authority_id": "a1",
     "status": "verified",
     "reasons": [],

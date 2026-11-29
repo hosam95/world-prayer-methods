@@ -109,3 +109,29 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   no city, so no comparison. Choices that are religious (Kosovo's table prints *Imsaku* 20 minutes before
   *Sabahu*; Mauritius prints *Soubh Sadiq* 10 minutes before the Fajr "Début") are recorded in the answers'
   notes and left to the owner.
+
+## 2026-11-29: re-research of the problem countries (ROADMAP step 3)
+
+- **D-015** *(owner: usage standard)* Long multi-round work proceeds without asking between rounds while the
+  5-hour usage window stays under 80%; when the next round would cross it, work pauses until the reset.
+- **D-016** Re-research brief `methods/prompts/agent_brief_reresearch.md`: one subagent per country reads the
+  review issues and the current claim statuses, searches deeper (about 15 searches, 25 fetches, in the
+  country's own languages) and overwrites the authority and parameter answers. Ids stay stable (same
+  organisation = same id, new bodies get new ids, an old id is never reused for another body) because city
+  answers and carried-over verified claims refer to them. The old answers stay in git history; verified claims
+  of the old run are carried forward by the pipeline (`earlier_claims`). Round 1: Bangladesh, Nigeria,
+  Pakistan, India (largest and Muslim-majority first).
+- **D-017** Rounds 1-2 results (Bangladesh, Nigeria, Pakistan, India, UAE, Oman, Kazakhstan). Unsupported values
+  were removed, not replaced: Pakistan's Ministry of Religious Affairs publishes no method (its 18°/18°/Hanafi came
+  from a private site and PrayTimes), so 31 Pakistani cities go from T3 to T4 while Karachi's Banuri Town
+  timetable stays T1; Oman's ministry states no method (the old Isha "90 min" contradicts its own tables, which
+  run 71-83 min after Maghrib), so its 10 cities go to T4; the UAE's 19.5°/90 min (from a rejected claim) is gone.
+  Added bodies: Nigeria's NSCIA, India's regional bodies (Samastha Kerala, Imarat Shariah, Srinagar's Anjuman
+  Auqaf), Pakistan's Dawat-e-Islami, the UAE's Sharjah department and Sheikh Zayed Grand Mosque calendar.
+  Kazakhstan's QMDb is now national with Fajr 15°/Isha 15°/Hanafi from its own pages (T3: one domain). Agents'
+  own back-fits of official tables (Bangladesh ≈18°/18°, Oman ≈18°/18°, UAE ≈18°/18°) stay in notes only, as
+  D-000c requires. Religious choices found (Bangladesh's 2015 precaution minutes vs the 2025 rule dropping them
+  for Sehri, Fajr adhan and Iftar; QMDb's AngleBased high-latitude rule and offsets stated only in a script) are
+  listed for the owner.
+- **D-018** The quote check reads Bengali and Devanagari digits like Arabic ones, and `github.io`/`gitlab.io`
+  pages count as secondary (a GitHub Pages copy of a Kerala timetable was typed primary).

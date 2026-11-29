@@ -1,0 +1,75 @@
+{
+ "authority_id": "a1",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "IACAD publishes daily Dubai times (page and Dulook DXB app, computed under the International Astronomical Center) but no angles, offsets or Asr school. The app offers alternative times where signs disappear (for high latitudes abroad; irrelevant for the UAE at ~25N). Researcher's rough check (own low-precision solar calculation, NOT evidence): Khaleej Times Abu Dhabi table, 1 Nov 2026 (Fajr 5:12, Sunrise 6:27, Dhuhr 12:09, Asr 3:19, Maghrib 5:46, Isha 7:01): sun about -18.0 deg at Fajr and -18.25 deg at Isha, sunrise ~2 min early, Dhuhr ~3 min after solar noon, Maghrib ~3 min after sunset, Asr shadow factor 1.00. SZGMC calendar, Abu Dhabi city 19 Jul 2023 (4:18/5:41/12:31/3:52/7:16/8:39): about -18.15 / -18.1 deg, same small offsets, Asr 1.00. This pattern matches the Adhan 'dubai' preset (18.2/18.2, +3 min) far better than 19.5/90 min."
+ },
+ "official_timetable_url": "https://www.iacad.gov.ae/en/prayer-times",
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://www.iacad.gov.ae/en/prayer-times",
+   "source_type": "primary",
+   "publisher": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+   "quote": "The first international app using astronomical Sharia-compliant criteria issued by a government institution (Islamic Affairs and Charitable Activities Department in Dubai, under the supervision of the International Astronomical Center).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.iacad.gov.ae/en/prayer-times",
+   "source_type": "primary",
+   "publisher": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
+   "quote": "For other emirates, please account for possible time differences.",
+   "quote_language": "en",
+   "quote_gloss_en": "IACAD's daily prayer-times page is for Dubai and tells users in other emirates to allow for time differences.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://khaleejtimes.com/uae/accurate-prayer-timings-for-the-next-15-years?amp=1",
+   "source_type": "secondary",
+   "publisher": "Khaleej Times (undated news report)",
+   "quote": "\"The UAE, Gulf states, and all Islamic countries base their calculations on degree No '18' that starts from the exact dawn time to the time of the red afterglow and Isha 'late evening' prayer.\"",
+   "quote_language": "en",
+   "quote_gloss_en": "IACAD's Dr Omar Al Khatib (quoted) says the UAE bases calculations on 18 degrees for dawn and Isha. Not put in 'supports': an undated news quote, not a published method.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://emirates247.com/prayer-time",
+   "source_type": "secondary",
+   "publisher": "Emirates 24|7",
+   "quote": "Timings are based on Dubai (IACAD) with official adjustments applied for each city.",
+   "quote_language": "en",
+   "quote_gloss_en": "Claims IACAD as source, but its 29 Nov 2026 Dubai row (Fajr 5:18, Maghrib 5:28, Isha 6:58) fits ~19.5 deg Fajr and Isha = Maghrib + 90 min (AlAdhan 'Gulf Region'); treat as unreliable.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No IACAD document states its parameters; an IACAD official quoted in an undated news report mentions 18 degrees.",
+  "doubts": [
+   "All parameters null: no primary statement found.",
+   "IACAD's timetable is JavaScript-rendered; no cached Dubai timetable from IACAD itself was found (emirates247's 'IACAD' rows look like AlAdhan Gulf Region)."
+  ],
+  "contested": false
+ }
+}

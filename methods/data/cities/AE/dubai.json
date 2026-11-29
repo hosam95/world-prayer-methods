@@ -70,7 +70,7 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:51:13Z",
+  "computed_at_utc": "2026-11-29T09:29:03Z",
   "authority_id": "a1",
   "authority_name": "Islamic Affairs and Charitable Activities Department (IACAD), Dubai",
   "parameters": {
@@ -82,7 +82,7 @@
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "IACAD's official prayer-times page (iacad.gov.ae/en/prayer-times) lists only the daily times; it does not state any calculation angles, offsets, or high-latitude rule. IACAD says its criteria are 'astronomical Sharia-compliant criteria issued by a government institution ... under the supervision of the International Astronomical Center' (Dulook DXB app). A secondary source (dubaiuncover.com) reports that Dubai timetable sites use the AlAdhan 'Gulf Region' method (method ID 8: Fajr 19.5 degrees, Isha 90 minutes after Maghrib, standard Asr), but explicitly warns these 'should not be described as official IACAD or UAE Awqaf timings' and that AlAdhan's Gulf Region calculations 'may differ from Dubai IACAD or UAE Awqaf by approximately one to five minutes'. The Dulook DXB app offers 'alternative prayer times when the Sharia signs disappear' (implies some high-latitude handling) but no rule is specified. No values could be verified against a primary IACAD source."
+   "notes": "IACAD publishes daily Dubai times (page and Dulook DXB app, computed under the International Astronomical Center) but no angles, offsets or Asr school. The app offers alternative times where signs disappear (for high latitudes abroad; irrelevant for the UAE at ~25N). Researcher's rough check (own low-precision solar calculation, NOT evidence): Khaleej Times Abu Dhabi table, 1 Nov 2026 (Fajr 5:12, Sunrise 6:27, Dhuhr 12:09, Asr 3:19, Maghrib 5:46, Isha 7:01): sun about -18.0 deg at Fajr and -18.25 deg at Isha, sunrise ~2 min early, Dhuhr ~3 min after solar noon, Maghrib ~3 min after sunset, Asr shadow factor 1.00. SZGMC calendar, Abu Dhabi city 19 Jul 2023 (4:18/5:41/12:31/3:52/7:16/8:39): about -18.15 / -18.1 deg, same small offsets, Asr 1.00. This pattern matches the Adhan 'dubai' preset (18.2/18.2, +3 min) far better than 19.5/90 min."
   },
   "tier": "T4",
   "reasons": [
@@ -128,7 +128,7 @@
   "needs_human": true,
   "flags": [
    "Qwen edge case: regional_authority",
-   "Qwen: contested (authorities: Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.; authorities: awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title )"
+   "Qwen: contested (authorities: a2 'national' scope rests on undated Khaleej Times reports (secondary); the federal law text (uaelegislation.gov.ae) returned HTTP 403, and awqaf.gov.ae is a JavaScript app with no static role text.; authorities: No evidence found that the Emirates Fatwa Council or the International Astronomical Center set official times; the IAC is the calculator behind IACAD's app and SZGMC's calend)"
   ]
  }
 }

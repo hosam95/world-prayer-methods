@@ -1,0 +1,65 @@
+{
+  "iso2": "OM",
+  "authorities": [
+    {
+      "id": "a1",
+      "name": "Ministry of Endowments and Religious Affairs (Oman)",
+      "name_original": "وزارة الأوقاف والشؤون الدينية",
+      "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": "https://www.mara.gov.om/arabic/calendar_page4.asp"
+    }
+  ],
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.mara.gov.om/arabic/calendar_page4.asp",
+      "source_type": "primary",
+      "publisher": "Ministry of Endowments and Religious Affairs (Oman), mara.gov.om (all-regions daily table)",
+      "quote": "اليوم المنطقة الفجر الشروق الظهر العصر المغرب العشاء",
+      "quote_language": "ar",
+      "quote_gloss_en": "Day, region, Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (header of the ministry's daily table, one row per region of the Sultanate, ~90 regions incl. Muscat, Sohar, Salalah, Ibri, Barka, Rustaq, Buraimi).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://www.mara.gov.om/arabic/calendar_page2.asp",
+      "source_type": "primary",
+      "publisher": "Ministry of Endowments and Religious Affairs (Oman), mara.gov.om (monthly table)",
+      "quote": "مدينة توقيت الصلوات تاريخ الفجر الشروق الظهر العصر المغرب العشاء",
+      "quote_language": "ar",
+      "quote_gloss_en": "City; prayer timings; date, Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (monthly table, selectable for every region of the Sultanate, years 2021-2031).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.omandaily.om/ampArticle/1197257",
+      "source_type": "secondary",
+      "publisher": "Oman Daily (عمان), national newspaper",
+      "quote": "وكانت وزارة الأوقاف والشؤون الدينية قد أصدرت جدول مواقيت الصلاة لشهر رمضان لعام 1447هـ/2026م وفق الحسابات الفلكية المعتمدة",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Ministry of Endowments and Religious Affairs had issued the prayer-times table for Ramadan 1447/2026 according to the approved astronomical calculations.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
+  "city_exceptions": [],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "high",
+    "reasoning": "The ministry's own site serves daily and monthly prayer tables for every region of the Sultanate, and the national press reports that the ministry issues the prayer timetable; no other body publishes competing official times.",
+    "doubts": [
+      "The scope 'national' rests on the ministry tables covering all regions (Muscat to Dhofar and Musandam), not on an explicit legal text.",
+      "The ministry index page calendar.html has too little text for the checker; the table pages calendar_page2.asp and calendar_page4.asp are server-rendered and readable."
+    ],
+    "contested": false
+  }
+}

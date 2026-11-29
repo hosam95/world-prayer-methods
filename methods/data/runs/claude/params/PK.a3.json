@@ -1,0 +1,93 @@
+{
+ "authority_id": "a3",
+ "parameters": {
+  "fajr_angle": 18,
+  "isha_angle": 18,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": "hanafi",
+  "high_latitude_rule": null,
+  "offsets_min": {
+   "fajr": 0,
+   "sunrise": 0,
+   "dhuhr": 1,
+   "asr": 0,
+   "maghrib": 0,
+   "isha": 0
+  },
+  "notes": "All values secondary (app/website method descriptions that copy each other). The +1 min Dhuhr is a software-preset convention reported by SalaahDaily, not an institutional statement. Maghrib = sunset."
+ },
+ "official_timetable_url": null,
+ "claims": [
+  {
+   "authority_id": "a3",
+   "about": "usage",
+   "source_url": "https://ezanim.app/prayer-times/pakistan",
+   "source_type": "secondary",
+   "publisher": "ezanim.app (SalahNow developers)",
+   "quote": "The convention set by the University of Islamic Sciences in Karachi puts Fajr when the sun is eighteen degrees below the horizon and Isha at the same eighteen degrees on the other side of the night. It travels well across the range of latitudes between Karachi and Gilgit, and it is what the majority of printed Pakistani timetables are built on.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-13"
+  },
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://islamicprayerstimes.com/world/pakistan",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 18
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://islamicprayerstimes.com/world/pakistan",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a3",
+   "about": "parameters",
+   "source_url": "https://salaahdaily.com/methods/karachi/",
+   "source_type": "secondary",
+   "publisher": "SalaahDaily",
+   "quote": "The University of Islamic Sciences, Karachi method places Fajr when the sun is 18° below the horizon, and Isha when it is 18° below. Safety minutes (ihtiyat) added to the calculated times: Dhuhr +1.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "offsets_min": {
+     "dhuhr": 1
+    }
+   },
+   "retrieved_at": "2026-08-06"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Several secondary sites agree on 18/18 with Hanafi Asr for the 'Karachi' convention, but no primary document of any institution of that name was found.",
+  "doubts": [
+   "The institution behind the name is unidentified (possibly Banuri Town a4, possibly Darul Uloom Karachi).",
+   "ezanim.app says its Pakistan calculation was fitted to Banuri Town's table, so it is not independent of a4."
+  ],
+  "contested": false
+ }
+}

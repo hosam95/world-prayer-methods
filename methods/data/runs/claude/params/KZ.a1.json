@@ -1,0 +1,107 @@
+{
+ "authority_id": "a1",
+ "parameters": {
+  "fajr_angle": 15,
+  "isha_angle": 15,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": "hanafi",
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "Fajr/Isha 15 from QMDb's own prayTimes.js; Hanafi Asr from QMDb's settings page text. high_latitude_rule and offsets_min are left null only because their sole primary source is the settings-page inline script, which the quote checker skips: it sets highLats='AngleBased' (Fajr/Isha limited to 15/60 = 1/4 of the night) and offsets by latitude band: below 48 N sunrise -3, dhuhr/asr/maghrib +3; at or above 48 N sunrise -5, dhuhr/asr/maghrib +5; fajr/isha 0 (verbatim code in doubts). The API also prints 'imsak' 10 min after 'fajr' (not a prayer) and 'maghrib' 3 min after its 'sunset' field. Kazakhstan is UTC+5 nationwide since 1 March 2024."
+ },
+ "official_timetable_url": "https://www.muftyat.kz/kk/namaz_times/",
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (QMDb, muftyat.kz)",
+   "quote": "QMDB: { name: 'Qazaqstan Musylmandary Dini basqarmasy', params: { fajr: 15, isha: 15 } }",
+   "quote_language": "en",
+   "quote_gloss_en": "Method table in the JavaScript of QMDb's own prayer-time site: QMDb method = Fajr 15 deg, Isha 15 deg.",
+   "supports": {
+    "fajr_angle": 15,
+    "isha_angle": 15
+   },
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://namaz.muftyat.kz/kk/namaz/settings/",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (QMDb, muftyat.kz)",
+   "quote": "Қазақстан мұсылмандарының ұстанатын шариғит мектебі Ханафи мәзһабы болғандықтан ҚМДБ әдісін таңдаған қазақстандық қолданушылар үшін автоматты түрде екінті намазын ханафи әдісі арқылы шығарып береді.",
+   "quote_language": "kk",
+   "quote_gloss_en": "Because Kazakhstan's Muslims follow the Hanafi school, for users who choose the QMDb method Asr is automatically calculated by the Hanafi method.",
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://namaz.muftyat.kz/static/namaz/js/prayTimes.js",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (QMDb, muftyat.kz)",
+   "quote": "'AngleBased',  // angle/60th of night",
+   "quote_language": "en",
+   "quote_gloss_en": "Definition of the Angle-Based high-latitude rule in QMDb's script (Fajr/Isha limited to angle/60 of the night, i.e. 1/4 for 15 deg). This line does not itself say QMDb uses it; that is in the settings page inline script (see doubts).",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.muftyat.kz/kk/namaz_times/",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (QMDb, muftyat.kz)",
+   "quote": "Намаз уақыты ҚМДБ методологиясымен есептелген*",
+   "quote_language": "kk",
+   "quote_gloss_en": "Prayer times are calculated with the QMDb methodology (footnote on the official national timetable page, which lists cities in every region).",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://api.muftyat.kz/prayer-times/2026/43.635379/51.169135",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (QMDb, muftyat.kz)",
+   "quote": "{\"imsak\":\"07:52\",\"fajr\":\"07:42\",\"sunrise\":\"09:06\",\"dhuhr\":\"13:42\",\"asr\":\"16:30\",\"sunset\":\"18:09\",\"maghrib\":\"18:12\",\"isha\":\"19:35\",\"midnight\":\"01:39\",\"Date\":\"2026-01-01\"}",
+   "quote_language": "en",
+   "quote_gloss_en": "QMDb official API times for Aktau (coordinates in URL), 1 Jan 2026, UTC+5.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://api.muftyat.kz/prayer-times/2026/51.133333/71.433333",
+   "source_type": "primary",
+   "publisher": "Spiritual Administration of Muslims of Kazakhstan (QMDb, muftyat.kz)",
+   "quote": "{\"imsak\":\"02:17\",\"fajr\":\"02:07\",\"sunrise\":\"03:54\",\"dhuhr\":\"12:21\",\"asr\":\"17:58\",\"sunset\":\"20:33\",\"maghrib\":\"20:38\",\"isha\":\"22:25\",\"midnight\":\"00:16\",\"Date\":\"2026-06-21\"}",
+   "quote_language": "en",
+   "quote_gloss_en": "QMDb official API times for Astana, 21 June 2026: distinct Fajr and Isha printed at lat 51.1.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "high",
+  "reasoning": "QMDb's own site code states Fajr 15 / Isha 15 and its settings page states Hanafi Asr; the official API timetable fits these values with latitude-banded offsets and the angle-based rule.",
+  "doubts": [
+   "Settings page inline script (inside <script>, so the quote checker cannot verify it; cited verbatim): \"if($method === 'kmdb') { $asr='hanafi'; $highLats='AngleBased'; prayTimes.setMethod('ISNA'); }\" and \"if($c1<48) { if($i===1) $add-=3; else if($i>1 && $i<5) $add+=3; } else { if($i===1) $add-=5; else if($i>1 && $i<5) $add+=5; }\" (i: 0 fajr, 1 sunrise, 2 dhuhr, 3 asr, 4 maghrib, 5 isha). Read: QMDb = ISNA 15/15, Hanafi Asr, AngleBased high-latitude rule; offsets by latitude: below 48 N sunrise -3, dhuhr/asr/maghrib +3; at or above 48 N sunrise -5, dhuhr/asr/maghrib +5; fajr/isha 0. Re-confirmed in the live page on 2026-11-29.",
+   "Timetable fit (own computation, not a quote): the official API for Aktau (43.6 N) fits Fajr 15.0 / Isha 14.9 deg with sunrise -3 and dhuhr/asr/maghrib +3 min; the six cities at or above 48 N reproduce 15/15 + Hanafi + AngleBased + (-5/+5) on all 365 days of 2026 (city deep checks).",
+   "No written QMDb text (fatwa, regulation, article, PDF) stating the precaution minutes or the high-latitude rule was found after searches in Kazakh and Russian on muftyat.kz and the web; the only primary statement of offsets and AngleBased is the settings-page code.",
+   "Approving AngleBased (1/4 of night) as the high-latitude rule and the -3/+3 vs -5/+5 latitude-band offsets is an owner decision; the evidence is QMDb's published calculator and timetable, not a ruling text.",
+   "namaztimes.kz/books/namaz/eng.pdf (earlier named as possibly explaining QMDb's method) is an English translation of the Turkish 'Endless Bliss' prayer-time chapter, not a QMDb document; ignored."
+  ],
+  "contested": false
+ }
+}

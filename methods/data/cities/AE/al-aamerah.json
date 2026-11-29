@@ -57,28 +57,26 @@
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:51:13Z",
+  "computed_at_utc": "2026-11-29T09:29:03Z",
   "authority_id": "a2",
-  "authority_name": "General Authority of Islamic Affairs, Endowments and Zakat, Abu Dhabi",
+  "authority_name": "General Authority of Islamic Affairs, Endowments and Zakat (Awqaf, federal)",
   "parameters": {
-   "fajr_angle": 19.5,
+   "fajr_angle": null,
    "isha_angle": null,
-   "isha_interval_min": 90,
+   "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
-   "asr_school": "standard",
+   "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Values rest on one secondary blog (calculatorvip.com) claiming a 'Gulf Region method' (Fajr 19.5, Isha fixed +90 min after Maghrib, Asr Shafi'i), consistent with the ITL hint; a second secondary source (gulfcalc.com) claims the Saudi Umm al-Qura angles (18.5°) instead. No primary awqaf.gov.ae document (methodology page, calendar footnote, PDF) could be located — the official prayer-times page is a JS app with no static methodology text. No evidence found for high-latitude rules or precaution offsets; Ramadan rule unverified."
+   "notes": "Awqaf publishes times through a JavaScript app and mobile app; no methodology text found. The old values Fajr 19.5 / Isha 90 min came from a rejected secondary claim and are removed. Researcher's rough check (own low-precision solar calculation, NOT evidence): Khaleej Times Abu Dhabi table, 1 Nov 2026 (Fajr 5:12, Sunrise 6:27, Dhuhr 12:09, Asr 3:19, Maghrib 5:46, Isha 7:01): sun about -18.0 deg at Fajr and -18.25 deg at Isha, sunrise ~2 min early, Dhuhr ~3 min after solar noon, Maghrib ~3 min after sunset, Asr shadow factor 1.00. SZGMC calendar, Abu Dhabi city 19 Jul 2023 (4:18/5:41/12:31/3:52/7:16/8:39): about -18.15 / -18.1 deg, same small offsets, Asr 1.00. This pattern matches the Adhan 'dubai' preset (18.2/18.2, +3 min) far better than 19.5/90 min."
   },
   "tier": "T4",
   "reasons": [
    "inherits a2 from the country (T4)"
   ],
   "flags": [],
-  "notes": [
-   "AlAdhan default differs on ['fajr_angle', 'isha (interval vs angle)']"
-  ],
+  "notes": [],
   "claims": [
    {
     "source_url": "https://www.albayan.ae/news/uae/1142357",
@@ -105,7 +103,7 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
-   "Qwen: contested (authorities: Direct fetches of iacad.gov.ae/ar/prayer-times and eservices.iacad.gov.ae/prayer-time returned HTTP 403 (bot-blocked); the Arabic quote for IACAD comes from a search snippet of the exact URL, not a full page fetch.; authorities: awqaf.gov.ae/prayer-times is a JavaScript app; only the page title was extractable, so the Abu Dhabi authority's role quote is minimal, though the page title )"
+   "Qwen: contested (authorities: a2 'national' scope rests on undated Khaleej Times reports (secondary); the federal law text (uaelegislation.gov.ae) returned HTTP 403, and awqaf.gov.ae is a JavaScript app with no static role text.; authorities: No evidence found that the Emirates Fatwa Council or the International Astronomical Center set official times; the IAC is the calculator behind IACAD's app and SZGMC's calend)"
   ]
  }
 }

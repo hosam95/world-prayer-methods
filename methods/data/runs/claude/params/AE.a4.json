@@ -1,0 +1,51 @@
+{
+ "authority_id": "a4",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "SZGMC calendar: times for Abu Dhabi, Al Ain, Zayed City and other Abu Dhabi-emirate regions, computed by the International Astronomy Center per the 'unified standards' of SZGMC's Sharia and Astronomical Committee; the standards are not stated. 1447 Arabic edition: https://szgmc.gov.ae/Ftp/%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AA%D9%82%D9%88%D9%8A%D9%85%20%D8%A7%D9%84%D9%87%D8%AC%D8%B1%D9%8A%20%D9%84%D8%B9%D8%A7%D9%85%201447.pdf . Researcher's rough check (own low-precision solar calculation, NOT evidence): Khaleej Times Abu Dhabi table, 1 Nov 2026 (Fajr 5:12, Sunrise 6:27, Dhuhr 12:09, Asr 3:19, Maghrib 5:46, Isha 7:01): sun about -18.0 deg at Fajr and -18.25 deg at Isha, sunrise ~2 min early, Dhuhr ~3 min after solar noon, Maghrib ~3 min after sunset, Asr shadow factor 1.00. SZGMC calendar, Abu Dhabi city 19 Jul 2023 (4:18/5:41/12:31/3:52/7:16/8:39): about -18.15 / -18.1 deg, same small offsets, Asr 1.00. This pattern matches the Adhan 'dubai' preset (18.2/18.2, +3 min) far better than 19.5/90 min."
+ },
+ "official_timetable_url": "https://www.szgmc.gov.ae/images/calendar/HijriBook1445_en.pdf",
+ "claims": [
+  {
+   "authority_id": "a4",
+   "about": "timetable",
+   "source_url": "https://www.szgmc.gov.ae/images/calendar/HijriBook1445_en.pdf",
+   "source_type": "primary",
+   "publisher": "Sheikh Zayed Grand Mosque Centre, Abu Dhabi (Hijri calendar 1445)",
+   "quote": "The International Astronomy Center - Abu Dhabi calculated prayer times based on the unified standards of the Sharia and Astronomical Committee at Sheikh Zayed Grand Mosque Centre.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a4",
+   "about": "timetable",
+   "source_url": "https://www.szgmc.gov.ae/images/calendar/HijriBook1445_en.pdf",
+   "source_type": "primary",
+   "publisher": "Sheikh Zayed Grand Mosque Centre, Abu Dhabi (Hijri calendar 1445)",
+   "quote": "The following table shows the regions for which the prayer times were calculated and the cities under each region",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Dated PDF timetable with place names exists; angles not stated.",
+  "doubts": [
+   "All parameters null.",
+   "Day pages list three cities without per-column labels in extracted text (order inferred by solar check: Zayed City, Al Ain, Abu Dhabi)."
+  ],
+  "contested": false
+ }
+}

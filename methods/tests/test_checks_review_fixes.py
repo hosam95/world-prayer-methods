@@ -36,6 +36,12 @@ class QuoteLoose(unittest.TestCase):
                                        "Fajr is at 19 degrees below the horizon"))
 
 
+class Digits(unittest.TestCase):
+    def test_bengali_and_devanagari_digits(self):
+        self.assertTrue(quote_in_text("৩ মিনিট", "3 মিনিট"))
+        self.assertTrue(quote_in_text("१८ डिग्री", "18 डिग्री"))
+
+
 class FillParameters(unittest.TestCase):
     def test_fills_null_from_verified_primary(self):
         p, filled = fill_parameters({"fajr_angle": None}, [(claim({"fajr_angle": 15}), OK)])

@@ -56,7 +56,7 @@
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T07:51:29Z",
+  "computed_at_utc": "2026-11-29T09:29:14Z",
   "authority_id": "a1",
   "authority_name": "Spiritual Administration of Muslims of Kazakhstan (QMDb)",
   "parameters": {
@@ -68,7 +68,7 @@
    "asr_school": "hanafi",
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Primary sources confirm QMDb uses its own proprietary method: the official timetable is footnoted 'Намаз уақыты ҚМДБ методологиясымен есептелген*.' (times calculated with QMDb methodology), and a dedicated settings page (namaz.muftyat.kz/kk/namaz/settings/) covers 'намаз уақытын есептеу методы, екінті намазын есептеу, уақыттарды қолмен түзету' (method of calculation, Asr calculation, manual time adjustments) — but the page content is JS-rendered and the actual angle values could not be retrieved. asr_school='hanafi' rests only on a secondary site (qoran.kz) recommending Hanafi Asr for the QMDb method; the community is Hanafi-majority but no QMDb document stating the shadow factor was found. A PDF titled 'Намаз уақыттары қалай есептеледі?' (namaztimes.kz/books/namaz/eng.pdf) likely describes the method but could not be read (PDF). No Ramadan-specific Isha rule or offset minutes found."
+   "notes": "Fajr/Isha 15 from QMDb's own prayTimes.js; Hanafi Asr from QMDb's settings page text. high_latitude_rule and offsets_min are left null only because their sole primary source is the settings-page inline script, which the quote checker skips: it sets highLats='AngleBased' (Fajr/Isha limited to 15/60 = 1/4 of the night) and offsets by latitude band: below 48 N sunrise -3, dhuhr/asr/maghrib +3; at or above 48 N sunrise -5, dhuhr/asr/maghrib +5; fajr/isha 0 (verbatim code in doubts). The API also prints 'imsak' 10 min after 'fajr' (not a prayer) and 'maghrib' 3 min after its 'sunset' field. Kazakhstan is UTC+5 nationwide since 1 March 2024."
   },
   "tier": "T3",
   "reasons": [
