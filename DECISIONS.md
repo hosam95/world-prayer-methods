@@ -268,3 +268,11 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   (geo-blocked) found nothing new. Jordan publishes a 17.9 MB annual calendar PDF, over the 15 MB fetch limit,
   that may state its minutes. In IR.a1 the agent removed `maghrib_angle` from the `supports` of an
   already-rejected claim whose quote gives 4.5 only in words, so that the file passes the schema check.
+- **D-032** An authority's own timetable outranks disagreeing secondary claims. Morocco's ministry data file is
+  reproduced within 2 min by 19°/17° with the offsets now on record. Its offsets were added from the claim
+  already verified for Western Sahara (same ministry, secondary bladi.net). Yet the authority was T4, because
+  one French blog (aw9atsalat.com) says 18°/18°. Rule: when the official-timetable comparison passes, verified
+  *secondary* claims that state other values no longer count as a disagreement; the reason is kept in the tier
+  reasons. A disagreeing *primary* claim still makes the authority T4 (tests in `test_tier_timetable.py`).
+  This is a rule about weighing evidence, not a religious ruling: the times themselves come from the ministry.
+  Morocco's 10 cities become T1, and no other authority changed tier. Totals: T1 92, T3 129, T4 1,316.

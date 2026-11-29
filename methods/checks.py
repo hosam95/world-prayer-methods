@@ -525,6 +525,13 @@ def authority_tier(authority, claims, timetable_check=None):
     reasons = []
     params = authority.get("parameters") or {}
     conflicts = param_conflicts(params, claims)
+    if conflicts and timetable_check and timetable_check.get("passed"):
+        # D-032: the authority's own timetable, reproduced by its stated values, outranks secondary claims that
+        # state other values; a disagreeing primary claim still makes it T4
+        primary_only = [(c, v) for c, v in claims if effective_source_type(c, v) == "primary"]
+        if not param_conflicts(params, primary_only):
+            reasons.append(f"secondary claims disagreeing on {conflicts} are contradicted by the official timetable")
+            conflicts = []
     has_params = any(params.get(k) is not None for k in ("fajr_angle", "isha_angle", "isha_interval_min"))
     if conflicts:
         reasons.append(f"verified claims disagree on {conflicts}")

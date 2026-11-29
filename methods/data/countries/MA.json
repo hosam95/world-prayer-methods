@@ -94,7 +94,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-11-29T18:21:11Z"
+     "split_at_utc": "2026-11-29T18:50:07Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -107,7 +107,11 @@
       "maghrib_interval_min": null,
       "asr_school": "standard",
       "high_latitude_rule": null,
-      "offsets_min": null,
+      "offsets_min": {
+       "sunrise": -3,
+       "dhuhr": 5,
+       "maghrib": 5
+      },
       "notes": "No primary ministry document stating the angles was found; the habous.gov.ma timetable pages contain no methodology text. Fajr 19 / Isha 17 per Aladhan/AlAdhan method 21 ('Morocco') and calendriermaroc.com; aw9atsalat.com conflicts (18°/18°). AlAdhan method 21 has no Maghrib offset, but the ITL table hints (unsourced) at +5 min on Dhuhr/Maghrib — unverified. Asr: Morocco is Maliki; secondary source states the 1x (standard) shadow rule. No high-latitude rule or Ramadan-specific rule verified (max latitude ~36°N is far below high-latitude thresholds)."
      },
      "official_timetable_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
@@ -194,6 +198,27 @@
        "quote_gloss_en": "City 1 Rabat (الرباط), first row of November 2026: Fajr 05:17, sunrise 06:44, Dhuhr 12:16, Asr 15:12, Maghrib 17:39, Isha 18:54 (file header: \"annee\":2026,\"mois\":11, cols Fajr/Chorouq/Dhuhr/Asr/Maghrib/Ishae)",
        "supports": {},
        "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.bladi.net/horaires-priere/maroc/rabat.html",
+       "source_type": "secondary",
+       "publisher": "bladi.net",
+       "quote": "Méthode par défaut : Maroc — Ministère des Habous. Fajr est fixé à 19° sous l’horizon et Isha à 17°, Asr standard (ombre simple). Ajustements appliqués : Chourouq −3 min, Dhuhr +5 min, Maghrib +5 min.",
+       "quote_language": "fr",
+       "quote_gloss_en": "Default method: Morocco — Ministry of Habous. Fajr is set at 19° below the horizon and Isha at 17°, standard Asr (single shadow). Adjustments applied: sunrise -3 min, Dhuhr +5 min, Maghrib +5 min.",
+       "supports": {
+        "fajr_angle": 19,
+        "isha_angle": 17,
+        "asr_school": "standard",
+        "offsets_min": {
+         "sunrise": -3,
+         "dhuhr": 5,
+         "maghrib": 5
+        }
+       },
+       "retrieved_at": "2026-10-27"
       }
      ],
      "qwen_judgment": {
@@ -346,7 +371,11 @@
      "maghrib_interval_min": null,
      "asr_school": "standard",
      "high_latitude_rule": null,
-     "offsets_min": null,
+     "offsets_min": {
+      "sunrise": -3,
+      "dhuhr": 5,
+      "maghrib": 5
+     },
      "notes": "No primary ministry document stating the angles was found; the habous.gov.ma timetable pages contain no methodology text. Fajr 19 / Isha 17 per Aladhan/AlAdhan method 21 ('Morocco') and calendriermaroc.com; aw9atsalat.com conflicts (18°/18°). AlAdhan method 21 has no Maghrib offset, but the ITL table hints (unsourced) at +5 min on Dhuhr/Maghrib — unverified. Asr: Morocco is Maliki; secondary source states the 1x (standard) shadow rule. No high-latitude rule or Ramadan-specific rule verified (max latitude ~36°N is far below high-latitude thresholds)."
     }
    }
@@ -486,6 +515,27 @@
    {
     "authority_id": "a1",
     "about": "parameters",
+    "source_url": "https://www.bladi.net/horaires-priere/maroc/rabat.html",
+    "source_type": "secondary",
+    "publisher": "bladi.net",
+    "quote": "Méthode par défaut : Maroc — Ministère des Habous. Fajr est fixé à 19° sous l’horizon et Isha à 17°, Asr standard (ombre simple). Ajustements appliqués : Chourouq −3 min, Dhuhr +5 min, Maghrib +5 min.",
+    "quote_language": "fr",
+    "quote_gloss_en": "Default method: Morocco — Ministry of Habous. Fajr is set at 19° below the horizon and Isha at 17°, standard Asr (single shadow). Adjustments applied: sunrise -3 min, Dhuhr +5 min, Maghrib +5 min.",
+    "supports": {
+     "fajr_angle": 19,
+     "isha_angle": 17,
+     "asr_school": "standard",
+     "offsets_min": {
+      "sunrise": -3,
+      "dhuhr": 5,
+      "maghrib": 5
+     }
+    },
+    "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
     "source_url": "https://api.aladhan.com/v1/methods",
     "source_type": "secondary",
     "publisher": "AlAdhan API",
@@ -523,14 +573,15 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T18:32:32Z",
-  "country_tier": "T4",
+  "computed_at_utc": "2026-11-29T18:52:15Z",
+  "country_tier": "T1",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T4",
+    "tier": "T1",
     "reasons": [
-     "verified claims disagree on ['fajr_angle', 'isha_angle']"
+     "official timetable reproduced",
+     "secondary claims disagreeing on ['fajr_angle', 'isha_angle'] are contradicted by the official timetable"
     ],
     "scope": "national",
     "parameters": {
@@ -541,7 +592,11 @@
      "maghrib_interval_min": null,
      "asr_school": "standard",
      "high_latitude_rule": null,
-     "offsets_min": null,
+     "offsets_min": {
+      "sunrise": -3,
+      "dhuhr": 5,
+      "maghrib": 5
+     },
      "notes": "No primary ministry document stating the angles was found; the habous.gov.ma timetable pages contain no methodology text. Fajr 19 / Isha 17 per Aladhan/AlAdhan method 21 ('Morocco') and calendriermaroc.com; aw9atsalat.com conflicts (18°/18°). AlAdhan method 21 has no Maghrib offset, but the ITL table hints (unsourced) at +5 min on Dhuhr/Maghrib — unverified. Asr: Morocco is Maliki; secondary source states the 1x (standard) shadow rule. No high-latitude rule or Ramadan-specific rule verified (max latitude ~36°N is far below high-latitude thresholds)."
     },
     "parameters_filled": {},
@@ -551,7 +606,7 @@
   },
   "claim_status_counts": {
    "unreadable": 4,
-   "verified": 12
+   "verified": 13
   },
   "claims": [
    {
@@ -670,6 +725,21 @@
     "supports": []
    },
    {
+    "source_url": "https://www.bladi.net/horaires-priere/maroc/rabat.html",
+    "domain": "bladi.net",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": [
+     "asr_school",
+     "fajr_angle",
+     "isha_angle",
+     "offsets_min"
+    ]
+   },
+   {
     "source_url": "https://api.aladhan.com/v1/methods",
     "domain": "aladhan.com",
     "source_type": "secondary",
@@ -746,8 +816,8 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "contested",
-  "certainty": "low",
+  "agreement": "agree_strong",
+  "certainty": "high",
   "needs_human": true,
   "flags": [
    "Qwen: contested (a1: No primary source from habous.gov.ma or the official gazette documents the calculation angles; a1: Fajr angle disputed among secondary sources: 19° (Aladhan, calendriermaroc) vs 18° (aw9atsalat); Isha 17° vs 18°; a1: Maghrib offset unverified: ITL hints at +5 min after sunset, but no retrieved source states it; a1: No evidence found on high-latitude rule or fixed precaution offsets (ihtiyat/ta)"

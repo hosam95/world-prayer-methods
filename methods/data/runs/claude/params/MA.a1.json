@@ -8,7 +8,11 @@
     "maghrib_interval_min": null,
     "asr_school": "standard",
     "high_latitude_rule": null,
-    "offsets_min": null,
+    "offsets_min": {
+      "sunrise": -3,
+      "dhuhr": 5,
+      "maghrib": 5
+    },
     "notes": "No primary ministry document stating the angles was found; the habous.gov.ma timetable pages contain no methodology text. Fajr 19 / Isha 17 per Aladhan/AlAdhan method 21 ('Morocco') and calendriermaroc.com; aw9atsalat.com conflicts (18°/18°). AlAdhan method 21 has no Maghrib offset, but the ITL table hints (unsourced) at +5 min on Dhuhr/Maghrib — unverified. Asr: Morocco is Maliki; secondary source states the 1x (standard) shadow rule. No high-latitude rule or Ramadan-specific rule verified (max latitude ~36°N is far below high-latitude thresholds)."
   },
   "official_timetable_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
@@ -95,6 +99,27 @@
       "quote_gloss_en": "City 1 Rabat (الرباط), first row of November 2026: Fajr 05:17, sunrise 06:44, Dhuhr 12:16, Asr 15:12, Maghrib 17:39, Isha 18:54 (file header: \"annee\":2026,\"mois\":11, cols Fajr/Chorouq/Dhuhr/Asr/Maghrib/Ishae)",
       "supports": {},
       "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.bladi.net/horaires-priere/maroc/rabat.html",
+      "source_type": "secondary",
+      "publisher": "bladi.net",
+      "quote": "Méthode par défaut : Maroc — Ministère des Habous. Fajr est fixé à 19° sous l’horizon et Isha à 17°, Asr standard (ombre simple). Ajustements appliqués : Chourouq −3 min, Dhuhr +5 min, Maghrib +5 min.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Default method: Morocco — Ministry of Habous. Fajr is set at 19° below the horizon and Isha at 17°, standard Asr (single shadow). Adjustments applied: sunrise -3 min, Dhuhr +5 min, Maghrib +5 min.",
+      "supports": {
+        "fajr_angle": 19,
+        "isha_angle": 17,
+        "asr_school": "standard",
+        "offsets_min": {
+          "sunrise": -3,
+          "dhuhr": 5,
+          "maghrib": 5
+        }
+      },
+      "retrieved_at": "2026-10-27"
     }
   ],
   "qwen_judgment": {
