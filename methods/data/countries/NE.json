@@ -4,10 +4,10 @@
  "parts": {
   "authority": {
    "run": {
-    "dir": "data\\runs\\authority",
+    "dir": "data\\runs\\claude-authority",
     "attempts": 1,
-    "secs": 268,
-    "split_at_utc": "2026-10-12T23:12:17Z"
+    "secs": null,
+    "split_at_utc": "2026-11-29T09:33:59Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -29,14 +29,38 @@
      {
       "authority_id": "a1",
       "about": "authority_scope",
-      "source_url": "https://lesechosduniger.com/2026/02/18/niger-debut-ce-mercredi-18-fevrier-du-ramadan/",
+      "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
       "source_type": "secondary",
-      "publisher": "Les Échos du Niger (news site)",
-      "quote": "A l’instar de plusieurs pays de la Oumma Islamique, le Ramadan 2026/1447H débute officiellement le mercredi 18 février au Niger. L’annonce a été faite ce mardi dans la soirée par le Conseil Islamique(CIN), suite à l’observation du croissant lunaire marquant le début du mois Saint, dans plusieurs localités du pays.",
-      "quote_language": "fr",
-      "quote_gloss_en": "As in several countries of the Islamic Ummah, Ramadan 2026/1447H officially begins on Wednesday 18 February in Niger. The announcement was made Tuesday evening by the Islamic Council (CIN), following the sighting of the crescent moon marking the start of the holy month, in several localities in the country.",
+      "publisher": "Wikipedia (Niger Islamic Council)",
+      "quote": "is a government mandated consultative and regulatory body of Muslim religious leaders and government representatives in the West African state of Niger",
+      "quote_language": "en",
+      "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-06-29"
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
+      "source_type": "secondary",
+      "publisher": "Wikipedia (Niger Islamic Council)",
+      "quote": "The CIN sets the dates for religious observances, licenses religious education and training, and asserts the right to oversee sermons and the building of Mosques",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "authority_scope",
+      "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
+      "source_type": "secondary",
+      "publisher": "Wikipedia (Niger Islamic Council)",
+      "quote": "The CIN is a successor organization of the 1974 Islamic Association of Niger (AIN), which itself succeeded the Islamic Cultural Association of Niger (f. 1960).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a1",
@@ -46,102 +70,119 @@
       "publisher": "Les Échos du Niger (news site)",
       "quote": "A cet effet, a indiqué le Secrétaire Permanent du Conseil Islamique du Niger, Cheik Abdourahamane Amadou Tidjani, le premier jour de jeûne du mois de Ramadan débutera le mercredi 18 février 2026, correspondant au 1er Ramadan 1447 de l’hégire.",
       "quote_language": "fr",
-      "quote_gloss_en": "To this effect, indicated the Permanent Secretary of the Islamic Council of Niger, Sheikh Abdourahamane Amadou Tidjani, the first day of fasting of the month of Ramadan will begin on Wednesday 18 February 2026, corresponding to 1 Ramadan 1447 of the Hijri calendar.",
+      "quote_gloss_en": "The Permanent Secretary of the Islamic Council of Niger, Sheikh Abdourahamane Amadou Tidjani, indicated that the first day of the Ramadan fast will be Wednesday 18 February 2026, i.e. 1 Ramadan 1447 AH.",
       "supports": {},
       "retrieved_at": "2026-06-29"
      }
     ],
     "city_exceptions": [],
-    "findings": [
-     {
-      "category": "other",
-      "country": "NE",
-      "source_url": "https://lesechosduniger.com/2026/02/18/niger-debut-ce-mercredi-18-fevrier-du-ramadan/",
-      "quote": "Il faut noter que bien qu’il soit un pays laïque, le Niger est un pays largement musulman.",
-      "quote_language": "fr",
-      "why": "Confirms Niger is a secular state, consistent with no state ministry of religious affairs publishing prayer times."
-     }
-    ],
+    "findings": [],
     "qwen_judgment": {
-     "confidence": "medium",
-     "reasoning": "The Conseil Islamique du Niger is clearly the national religious council that officially announces Islamic dates (Ramadan, Tabaski), but no source was found showing it (or any ministry) publishes daily prayer timetables; all found timetable pages are commercial aggregators. Evidence is from press coverage of the council, not a primary source.",
+     "confidence": "low",
+     "reasoning": "The CIN is the government-mandated national Islamic council that sets religious dates (Ramadan by moon sighting), so it is recorded as the national authority; no source shows that it, a ministry or any other body publishes daily prayer timetables or a calculation method. Evidence is secondary only.",
      "doubts": [
-      "No official prayer-timetable URL found for any Niger city or region.",
-      "Whether the CIN publishes daily prayer times (vs. only religious calendar dates) is unverified.",
-      "No primary source (CIN or government site) was located; the council's official website could not be found in the searches made.",
-      "It could not be ruled out that a ministry (e.g. justice or higher education) handles religious affairs, but no such ministry with a religious role was found in searches."
+      "No CIN website, communiqué or document publishing daily prayer times was found (searches in French, Arabic and Hausa).",
+      "No official prayer timetable for any Niger city was found; all timetables online are aggregators (IslamicFinder, isubqo, heure-de-priere, miqatona) using a site default.",
+      "Association Islamique du Niger (AIN, 1974) is per Wikipedia the predecessor of the CIN, not a separate current timetable publisher; not added as an authority.",
+      "The 2006 founding decree of the CIN and the Ministry of Religious Affairs' attributions were not located, so the national mandate rests on secondary sources.",
+      "Printed mosque or radio timetables may exist offline."
      ],
      "contested": false
     }
    },
-   "earlier_claims": []
+   "earlier_claims": [
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://lesechosduniger.com/2026/02/18/niger-debut-ce-mercredi-18-fevrier-du-ramadan/",
+     "source_type": "secondary",
+     "publisher": "Les Échos du Niger (news site)",
+     "quote": "A l’instar de plusieurs pays de la Oumma Islamique, le Ramadan 2026/1447H débute officiellement le mercredi 18 février au Niger. L’annonce a été faite ce mardi dans la soirée par le Conseil Islamique(CIN), suite à l’observation du croissant lunaire marquant le début du mois Saint, dans plusieurs localités du pays.",
+     "quote_language": "fr",
+     "quote_gloss_en": "As in several countries of the Islamic Ummah, Ramadan 2026/1447H officially begins on Wednesday 18 February in Niger. The announcement was made Tuesday evening by the Islamic Council (CIN), following the sighting of the crescent moon marking the start of the holy month, in several localities in the country.",
+     "supports": {},
+     "retrieved_at": "2026-06-29"
+    }
+   ]
   },
   "params": {
    "a1": {
     "run": {
-     "dir": "data\\runs\\params",
+     "dir": "data\\runs\\claude-params",
      "attempts": 1,
-     "secs": 251,
-     "split_at_utc": "2026-10-27T10:31:47Z"
+     "secs": null,
+     "split_at_utc": "2026-11-29T09:34:00Z"
     },
     "schema_errors": [],
     "qwen": {
      "authority_id": "a1",
      "parameters": {
-      "fajr_angle": 18,
-      "isha_angle": 17,
+      "fajr_angle": null,
+      "isha_angle": null,
       "isha_interval_min": null,
       "maghrib_angle": null,
       "maghrib_interval_min": null,
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "No primary publication of the Conseil Islamique du Niger (methodology page, regulation, or timetable) could be found; the angles come only from secondary prayer-time sites that default to the Muslim World League (18°/17°) for Niamey, not from the CIN itself. Asr is not attributable: sites display both standard and Hanafi times for Niger. High-latitude rules are not an issue for Niger (max city latitude ~17°). No Ramadan-specific interval rule found; CIN communiqués announce Ramadan start by moon sighting, not by calculation."
+      "notes": "The Conseil Islamique du Niger publishes no prayer timetable or calculation method that could be found; all values null. The earlier 18/17 came from aggregator defaults (Muslim World League on heure-de-priere.com, isubqo.com, IslamicFinder), not from the CIN. High-latitude rules are irrelevant (max city latitude ~17). Ramadan start is fixed by moon sighting."
      },
      "official_timetable_url": null,
      "claims": [
       {
        "authority_id": "a1",
-       "about": "parameters",
+       "about": "usage",
        "source_url": "https://heure-de-priere.com/niger/niamey",
        "source_type": "secondary",
-       "publisher": "heure-de-priere.com",
-       "quote": "Méthode utilisée pour calculer l'heure du namaz pour aujourd'hui (13 Octobre 2026) à Niamey, en Niger: Ligue islamique mondiale | Angle de prière Fajr – 18°, Angle de prière Isha – 17°.",
+       "publisher": "heure-de-priere.com (aggregator)",
+       "quote": "Ligue islamique mondiale | Angle de prière Fajr – 18°, Angle de prière Isha – 17°",
        "quote_language": "fr",
-       "quote_gloss_en": "Method used to compute the namaz time for today (13 October 2026) in Niamey, Niger: World Islamic League (Muslim World League) | Fajr prayer angle – 18°, Isha prayer angle – 17°.",
-       "supports": {
-        "fajr_angle": 18,
-        "isha_angle": 17
-       },
-       "retrieved_at": "2026-07-14"
+       "quote_gloss_en": "Muslim World League | Fajr angle 18°, Isha angle 17° (the site's default method shown for Niamey; not attributed to any Niger authority).",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a1",
-       "about": "parameters",
+       "about": "usage",
        "source_url": "https://isubqo.com/horaires-des-prieres/niger",
        "source_type": "secondary",
-       "publisher": "iSubqo",
+       "publisher": "iSubqo (aggregator)",
        "quote": "Méthode: Muslim World League (MWL) Fuseau Horaire: Africa/Niamey",
        "quote_language": "fr",
        "quote_gloss_en": "Method: Muslim World League (MWL). Time zone: Africa/Niamey.",
        "supports": {},
-       "retrieved_at": "2026-07-14"
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "The CIN itself publishes no online timetable or calculation-methodology document that could be found; the only evidence is that two independent secondary prayer-time websites use the Muslim World League method (Fajr 18°, Isha 17°) for Niamey, which is a plausible country default but is not attributed to the Conseil Islamique du Niger.",
+      "reasoning": "No publication of the CIN or any Niger body states a Fajr/Isha angle, Asr school or offsets; the only numbers are aggregator defaults (MWL 18/17), which are not authority evidence.",
       "doubts": [
-       "No primary source from the Conseil Islamique du Niger was found; the 18°/17° values are site defaults, not an official CIN statement",
-       "Asr school (standard vs Hanafi) for Niger is unverified",
-       "Fixed offsets, Ramadan rule and Maghrib treatment are entirely unverified",
-       "CIN may publish printed timetables or radio communiqués not indexed online"
+       "No method, offsets, Asr school or timetable published by the CIN was found.",
+       "Aggregators show both standard and Hanafi Asr for Niger; the local practice (Maliki majority, i.e. standard shadow) is not documented by the CIN.",
+       "Whether mosques in Niamey follow a printed calendar with its own method is unknown."
       ],
       "contested": false
      }
     },
-    "earlier_claims": []
+    "earlier_claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://heure-de-priere.com/niger/niamey",
+      "source_type": "secondary",
+      "publisher": "heure-de-priere.com",
+      "quote": "Méthode utilisée pour calculer l'heure du namaz pour aujourd'hui (13 Octobre 2026) à Niamey, en Niger: Ligue islamique mondiale | Angle de prière Fajr – 18°, Angle de prière Isha – 17°.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Method used to compute the namaz time for today (13 October 2026) in Niamey, Niger: World Islamic League (Muslim World League) | Fajr prayer angle – 18°, Isha prayer angle – 17°.",
+      "supports": {
+       "fajr_angle": 18,
+       "isha_angle": 17
+      },
+      "retrieved_at": "2026-07-14"
+     }
+    ]
    }
   }
  },
@@ -162,19 +203,91 @@
     "community": "Sunni",
     "official_timetable_url": null,
     "parameters": {
-     "fajr_angle": 18,
-     "isha_angle": 17,
+     "fajr_angle": null,
+     "isha_angle": null,
      "isha_interval_min": null,
      "maghrib_angle": null,
      "maghrib_interval_min": null,
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "No primary publication of the Conseil Islamique du Niger (methodology page, regulation, or timetable) could be found; the angles come only from secondary prayer-time sites that default to the Muslim World League (18°/17°) for Niamey, not from the CIN itself. Asr is not attributable: sites display both standard and Hanafi times for Niger. High-latitude rules are not an issue for Niger (max city latitude ~17°). No Ramadan-specific interval rule found; CIN communiqués announce Ramadan start by moon sighting, not by calculation."
+     "notes": "The Conseil Islamique du Niger publishes no prayer timetable or calculation method that could be found; all values null. The earlier 18/17 came from aggregator defaults (Muslim World League on heure-de-priere.com, isubqo.com, IslamicFinder), not from the CIN. High-latitude rules are irrelevant (max city latitude ~17). Ramadan start is fixed by moon sighting."
     }
    }
   ],
   "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (Niger Islamic Council)",
+    "quote": "is a government mandated consultative and regulatory body of Muslim religious leaders and government representatives in the West African state of Niger",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (Niger Islamic Council)",
+    "quote": "The CIN sets the dates for religious observances, licenses religious education and training, and asserts the right to oversee sermons and the building of Mosques",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
+    "source_type": "secondary",
+    "publisher": "Wikipedia (Niger Islamic Council)",
+    "quote": "The CIN is a successor organization of the 1974 Islamic Association of Niger (AIN), which itself succeeded the Islamic Cultural Association of Niger (f. 1960).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://lesechosduniger.com/2026/02/18/niger-debut-ce-mercredi-18-fevrier-du-ramadan/",
+    "source_type": "secondary",
+    "publisher": "Les Échos du Niger (news site)",
+    "quote": "A cet effet, a indiqué le Secrétaire Permanent du Conseil Islamique du Niger, Cheik Abdourahamane Amadou Tidjani, le premier jour de jeûne du mois de Ramadan débutera le mercredi 18 février 2026, correspondant au 1er Ramadan 1447 de l’hégire.",
+    "quote_language": "fr",
+    "quote_gloss_en": "The Permanent Secretary of the Islamic Council of Niger, Sheikh Abdourahamane Amadou Tidjani, indicated that the first day of the Ramadan fast will be Wednesday 18 February 2026, i.e. 1 Ramadan 1447 AH.",
+    "supports": {},
+    "retrieved_at": "2026-06-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://heure-de-priere.com/niger/niamey",
+    "source_type": "secondary",
+    "publisher": "heure-de-priere.com (aggregator)",
+    "quote": "Ligue islamique mondiale | Angle de prière Fajr – 18°, Angle de prière Isha – 17°",
+    "quote_language": "fr",
+    "quote_gloss_en": "Muslim World League | Fajr angle 18°, Isha angle 17° (the site's default method shown for Niamey; not attributed to any Niger authority).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://isubqo.com/horaires-des-prieres/niger",
+    "source_type": "secondary",
+    "publisher": "iSubqo (aggregator)",
+    "quote": "Méthode: Muslim World League (MWL) Fuseau Horaire: Africa/Niamey",
+    "quote_language": "fr",
+    "quote_gloss_en": "Method: Muslim World League (MWL). Time zone: Africa/Niamey.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
    {
     "authority_id": "a1",
     "about": "authority_scope",
@@ -185,19 +298,8 @@
     "quote_language": "fr",
     "quote_gloss_en": "As in several countries of the Islamic Ummah, Ramadan 2026/1447H officially begins on Wednesday 18 February in Niger. The announcement was made Tuesday evening by the Islamic Council (CIN), following the sighting of the crescent moon marking the start of the holy month, in several localities in the country.",
     "supports": {},
-    "retrieved_at": "2026-06-29"
-   },
-   {
-    "authority_id": "a1",
-    "about": "authority_scope",
-    "source_url": "https://lesechosduniger.com/2026/02/18/niger-debut-ce-mercredi-18-fevrier-du-ramadan/",
-    "source_type": "secondary",
-    "publisher": "Les Échos du Niger (news site)",
-    "quote": "A cet effet, a indiqué le Secrétaire Permanent du Conseil Islamique du Niger, Cheik Abdourahamane Amadou Tidjani, le premier jour de jeûne du mois de Ramadan débutera le mercredi 18 février 2026, correspondant au 1er Ramadan 1447 de l’hégire.",
-    "quote_language": "fr",
-    "quote_gloss_en": "To this effect, indicated the Permanent Secretary of the Islamic Council of Niger, Sheikh Abdourahamane Amadou Tidjani, the first day of fasting of the month of Ramadan will begin on Wednesday 18 February 2026, corresponding to 1 Ramadan 1447 of the Hijri calendar.",
-    "supports": {},
-    "retrieved_at": "2026-06-29"
+    "retrieved_at": "2026-06-29",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a1",
@@ -212,91 +314,111 @@
      "fajr_angle": 18,
      "isha_angle": 17
     },
-    "retrieved_at": "2026-07-14"
-   },
-   {
-    "authority_id": "a1",
-    "about": "parameters",
-    "source_url": "https://isubqo.com/horaires-des-prieres/niger",
-    "source_type": "secondary",
-    "publisher": "iSubqo",
-    "quote": "Méthode: Muslim World League (MWL) Fuseau Horaire: Africa/Niamey",
-    "quote_language": "fr",
-    "quote_gloss_en": "Method: Muslim World League (MWL). Time zone: Africa/Niamey.",
-    "supports": {},
-    "retrieved_at": "2026-07-14"
+    "retrieved_at": "2026-07-14",
+    "from_earlier_run": true
    }
   ],
   "city_exceptions": [],
-  "findings": [
-   {
-    "category": "other",
-    "country": "NE",
-    "source_url": "https://lesechosduniger.com/2026/02/18/niger-debut-ce-mercredi-18-fevrier-du-ramadan/",
-    "quote": "Il faut noter que bien qu’il soit un pays laïque, le Niger est un pays largement musulman.",
-    "quote_language": "fr",
-    "why": "Confirms Niger is a secular state, consistent with no state ministry of religious affairs publishing prayer times."
-   }
-  ],
+  "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "authorities: The Conseil Islamique du Niger is clearly the national religious council that officially announces Islamic dates (Ramadan, Tabaski), but no source was found showing it (or any ministry) publishes daily prayer timetables; all found timetable pages are commercial aggregators. Evidence is from press coverage of the council, not a primary source. | a1: The CIN itself publishes no online timetable or calculation-methodology document that could be found; the only evidence is that two independent secondary prayer-time websites use the Muslim World League method (Fajr 18°, Isha 17°) for Niamey, which is a plausible country default but is not attributed to the Conseil Islamique du Niger.",
+   "reasoning": "authorities: The CIN is the government-mandated national Islamic council that sets religious dates (Ramadan by moon sighting), so it is recorded as the national authority; no source shows that it, a ministry or any other body publishes daily prayer timetables or a calculation method. Evidence is secondary only. | a1: No publication of the CIN or any Niger body states a Fajr/Isha angle, Asr school or offsets; the only numbers are aggregator defaults (MWL 18/17), which are not authority evidence.",
    "doubts": [
-    "No official prayer-timetable URL found for any Niger city or region.",
-    "Whether the CIN publishes daily prayer times (vs. only religious calendar dates) is unverified.",
-    "No primary source (CIN or government site) was located; the council's official website could not be found in the searches made.",
-    "It could not be ruled out that a ministry (e.g. justice or higher education) handles religious affairs, but no such ministry with a religious role was found in searches.",
-    "No primary source from the Conseil Islamique du Niger was found; the 18°/17° values are site defaults, not an official CIN statement",
-    "Asr school (standard vs Hanafi) for Niger is unverified",
-    "Fixed offsets, Ramadan rule and Maghrib treatment are entirely unverified",
-    "CIN may publish printed timetables or radio communiqués not indexed online"
+    "No CIN website, communiqué or document publishing daily prayer times was found (searches in French, Arabic and Hausa).",
+    "No official prayer timetable for any Niger city was found; all timetables online are aggregators (IslamicFinder, isubqo, heure-de-priere, miqatona) using a site default.",
+    "Association Islamique du Niger (AIN, 1974) is per Wikipedia the predecessor of the CIN, not a separate current timetable publisher; not added as an authority.",
+    "The 2006 founding decree of the CIN and the Ministry of Religious Affairs' attributions were not located, so the national mandate rests on secondary sources.",
+    "Printed mosque or radio timetables may exist offline.",
+    "No method, offsets, Asr school or timetable published by the CIN was found.",
+    "Aggregators show both standard and Hanafi Asr for Niger; the local practice (Maliki majority, i.e. standard shadow) is not documented by the CIN.",
+    "Whether mosques in Niamey follow a printed calendar with its own method is unknown."
    ],
    "contested": false,
    "contested_doubts": []
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T09:28:58Z",
-  "country_tier": "T3",
+  "computed_at_utc": "2026-11-29T09:34:15Z",
+  "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T3",
+    "tier": "T4",
     "reasons": [
-     "no verified primary claim",
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "no Fajr/Isha parameters"
     ],
     "scope": "national",
     "parameters": {
-     "fajr_angle": 18,
-     "isha_angle": 17,
+     "fajr_angle": null,
+     "isha_angle": null,
      "isha_interval_min": null,
      "maghrib_angle": null,
      "maghrib_interval_min": null,
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "No primary publication of the Conseil Islamique du Niger (methodology page, regulation, or timetable) could be found; the angles come only from secondary prayer-time sites that default to the Muslim World League (18°/17°) for Niamey, not from the CIN itself. Asr is not attributable: sites display both standard and Hanafi times for Niger. High-latitude rules are not an issue for Niger (max city latitude ~17°). No Ramadan-specific interval rule found; CIN communiqués announce Ramadan start by moon sighting, not by calculation."
+     "notes": "The Conseil Islamique du Niger publishes no prayer timetable or calculation method that could be found; all values null. The earlier 18/17 came from aggregator defaults (Muslim World League on heure-de-priere.com, isubqo.com, IslamicFinder), not from the CIN. High-latitude rules are irrelevant (max city latitude ~17). Ramadan start is fixed by moon sighting."
     },
     "parameters_filled": {},
-    "parameters_unsupported": [
-     "fajr_angle",
-     "isha_angle"
-    ],
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 3,
+   "verified": 7,
    "rejected": 1
   },
   "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Niger_Islamic_Council",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
    {
     "source_url": "https://lesechosduniger.com/2026/02/18/niger-debut-ce-mercredi-18-fevrier-du-ramadan/",
     "domain": "lesechosduniger.com",
     "source_type": "secondary",
     "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://heure-de-priere.com/niger/niamey",
+    "domain": "heure-de-priere.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://isubqo.com/horaires-des-prieres/niger",
+    "domain": "isubqo.com",
+    "source_type": "secondary",
+    "about": "usage",
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
@@ -320,20 +442,11 @@
     "reasons": [
      "quote not found in page"
     ]
-   },
-   {
-    "source_url": "https://isubqo.com/horaires-des-prieres/niger",
-    "domain": "isubqo.com",
-    "source_type": "secondary",
-    "about": "parameters",
-    "authority_id": "a1",
-    "status": "verified",
-    "reasons": []
    }
   ]
  },
  "overall_judgment": {
-  "agreement": "agree_weak",
+  "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
   "flags": []

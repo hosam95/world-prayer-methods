@@ -135,3 +135,8 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   listed for the owner.
 - **D-018** The quote check reads Bengali and Devanagari digits like Arabic ones, and `github.io`/`gitlab.io`
   pages count as secondary (a GitHub Pages copy of a Kerala timetable was typed primary).
+- **D-019** Round 3: Niger and Eritrea. Both had an app default (18°/17°) carried as the national body's method;
+  both are now national bodies with null parameters (Niger: Islamic Council of Niger; Eritrea: the Mufti and
+  Higher Assembly added beside the Department of Religious Affairs, which only regulates). No body in either
+  country publishes a timetable or method, so their cities go from T3 to T4. Whether an app default should stand
+  in is a religious/practical choice left to the owner.

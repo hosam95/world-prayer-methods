@@ -132,7 +132,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 ## DZ (10 cities, T3, minor_issues)
 - Read the ministry calendar PDFs (footnotes, minute corrections per wilaya) before accepting 18/17.
 
-## ER (10 cities, T3, problems)
+## ER (10 cities, T4, problems)
 - Decide whether Eritrea is treated as no-authority (T4) and which method applies then.
 - Should the Mufti of Eritrea's office be researched as the reference body?
 
@@ -168,7 +168,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Mauritania publishes only Nouakchott times on the ministry page: apply the Nouakchott method (unpublished) to the other cities? Observation in the notes, not a source: widget gave Fajr-sunrise 89 min and Maghrib-Isha 79 min on one day.
 - Find the ministry's method document (calendar PDF, decree).
 
-## NE (10 cities, T3, problems)
+## NE (10 cities, T4, problems)
 - Is there any Niger body publishing prayer times? If not, decide whether the MWL 18/17 default (isubqo.com, secondary) is acceptable; it would need a source.
 
 ## OM (10 cities, T4, problems)

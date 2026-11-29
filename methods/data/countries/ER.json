@@ -4,10 +4,10 @@
  "parts": {
   "authority": {
    "run": {
-    "dir": "data\\runs\\authority",
+    "dir": "data\\runs\\claude-authority",
     "attempts": 1,
-    "secs": 389,
-    "split_at_utc": "2026-10-12T23:12:17Z"
+    "secs": null,
+    "split_at_utc": "2026-11-29T09:33:59Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -15,9 +15,20 @@
     "authorities": [
      {
       "id": "a1",
-      "name": "Office of Religious Affairs, Ministry of Internal Affairs (Eritrea)",
+      "name": "Department (Office) of Religious Affairs, Ministry of Internal Affairs (Eritrea)",
       "name_original": null,
       "type": "ministry",
+      "scope": "national",
+      "regions": [],
+      "cities": [],
+      "community": null,
+      "official_timetable_url": null
+     },
+     {
+      "id": "a2",
+      "name": "Mufti of Eritrea / Higher Assembly of Eritrean Iftae and Islamic Affairs",
+      "name_original": null,
+      "type": "religious_council",
       "scope": "national",
       "regions": [],
       "cities": [],
@@ -29,30 +40,6 @@
      {
       "authority_id": "a1",
       "about": "authority_scope",
-      "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
-      "source_type": "secondary",
-      "publisher": "U.S. Department of State (2023 Report on International Religious Freedom)",
-      "quote": "The Office of Religious Affairs has authority to regulate religious activities and institutions, including approval of the applications of religious groups seeking official registration.",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {},
-      "retrieved_at": "2026-07-08"
-     },
-     {
-      "authority_id": "a1",
-      "about": "authority_scope",
-      "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
-      "source_type": "secondary",
-      "publisher": "U.S. Department of State (2023 Report on International Religious Freedom)",
-      "quote": "The government recognizes four officially registered religious groups: the Eritrean Orthodox Tewahedo Church, Sunni Islam, the Catholic Church, and the Evangelical Lutheran Church of Eritrea.",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {},
-      "retrieved_at": "2026-07-08"
-     },
-     {
-      "authority_id": "a1",
-      "about": "authority_scope",
       "source_url": "https://en.wikipedia.org/wiki/Religion_in_Eritrea",
       "source_type": "secondary",
       "publisher": "Wikipedia (Religion in Eritrea)",
@@ -61,96 +48,187 @@
       "quote_gloss_en": null,
       "supports": {},
       "retrieved_at": "2026-07-08"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://www.africa-newsroom.com/press/eritrea-eid-mewlid-alnebi-celebrated-nationwide-1?lang=en",
+      "source_type": "secondary",
+      "publisher": "Ministry of Information, Eritrea (press release distributed by APO / Africa Newsroom)",
+      "quote": "Speaking at the event, Sheik Salem Ibrahim Almuktar, Mufti of Eritrea and Chairman of the Higher Assembly of Eritrean Iftae and Islamic Affairs, congratulated the Eritrean people at home and abroad.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      }
     ],
     "city_exceptions": [],
-    "findings": [
-     {
-      "category": "other_country_authority",
-      "country": "ET",
-      "source_url": "https://ethiopianmajlis.org.et/",
-      "quote": "The Ethiopian Islamic Affairs Supreme Council, the country’s highest Islamic authority, is a public institution that was reinstated by decree No. 1207/2020 and has been representing Ethiopian Muslims for the last 60 years both domestically and abroad.",
-      "quote_language": "en",
-      "why": "Ethiopia (Eritrea's main neighbor and shared Tigrinya/Tigre population) has a named state Islamic authority, unlike Eritrea, useful for the package's per-country method assignment."
-     }
-    ],
+    "findings": [],
     "qwen_judgment": {
      "confidence": "low",
-     "reasoning": "No Eritrean authority that actually publishes official prayer timetables could be found in English or Arabic searches; the only documented body is the Office of Religious Affairs (Ministry of Internal Affairs), which regulates and registers religious groups (Sunni Islam is one of four registered groups) but no source shows it issuing prayer times.",
+     "reasoning": "The Sunni community is led by the Mufti of Eritrea, chairman of the Higher Assembly of Eritrean Iftae and Islamic Affairs (state-media press release), the most plausible religious reference for prayer times; the Department of Religious Affairs (a1) only regulates religious groups. Neither body publishes a prayer timetable or calculation method anywhere online that I could find in English or Arabic searches.",
      "doubts": [
-      "No official Eritrean prayer-timetable URL exists in any source I could reach; the Office of Religious Affairs may operate an Islamic council or issue timetables that are not published online.",
-      "Eritrea's government controls recognized religious groups closely, so an official Islamic body may exist without a public web presence; none could be verified.",
-      "The only timetables found for Eritrean cities (IslamicFinder, prayeradhan.com, athanpro, al-hamdoulillah) are all third-party calculators, not authorities."
+      "No official Eritrean prayer timetable, imsakiya or method statement was found from the Mufti/Higher Assembly, the Department of Religious Affairs or state media; Eritrea effectively has no published prayer-time authority (owner may treat it as T4).",
+      "a1 (Department of Religious Affairs) is a state regulator of religious groups, not shown to publish prayer times; kept only because the old answer listed it and city answers refer to it.",
+      "The Mufti's role is evidenced only by Ministry of Information press releases republished by news aggregators; the Higher Assembly has no website found. One 2024 release calls him General Secretary of the Central Office of Eritrean Iftae and Islamic Affairs, so the body name varies.",
+      "Third-party apps disagree on the Eritrean method (salahtimes/GTAF/IslamicFinder use Muslim World League 18/17; ihadis.com says University of Islamic Sciences, Karachi is most followed); none cites an Eritrean source, so neither is recorded as an authority value.",
+      "No evidence on whether Assab (Afar coast) or other cities follow a different practice."
      ],
      "contested": false
     }
    },
-   "earlier_claims": []
+   "earlier_claims": [
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
+     "source_type": "secondary",
+     "publisher": "U.S. Department of State (2023 Report on International Religious Freedom)",
+     "quote": "The Office of Religious Affairs has authority to regulate religious activities and institutions, including approval of the applications of religious groups seeking official registration.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-07-08"
+    },
+    {
+     "authority_id": "a1",
+     "about": "authority_scope",
+     "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
+     "source_type": "secondary",
+     "publisher": "U.S. Department of State (2023 Report on International Religious Freedom)",
+     "quote": "The government recognizes four officially registered religious groups: the Eritrean Orthodox Tewahedo Church, Sunni Islam, the Catholic Church, and the Evangelical Lutheran Church of Eritrea.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-07-08"
+    }
+   ]
   },
   "params": {
    "a1": {
     "run": {
-     "dir": "data\\runs\\params",
+     "dir": "data\\runs\\claude-params",
      "attempts": 1,
-     "secs": 184,
-     "split_at_utc": "2026-10-27T10:31:47Z"
+     "secs": null,
+     "split_at_utc": "2026-11-29T09:34:00Z"
     },
     "schema_errors": [],
     "qwen": {
      "authority_id": "a1",
      "parameters": {
-      "fajr_angle": 18,
-      "isha_angle": 17,
+      "fajr_angle": null,
+      "isha_angle": null,
       "isha_interval_min": null,
       "maghrib_angle": null,
       "maghrib_interval_min": null,
-      "asr_school": "standard",
+      "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "All values come from a single secondary app (salahtimes.com) that sets Muslim World League (18/17), Shafi' (standard) Asr and no high-latitude rule as the default for Eritrea. No publication of the Office of Religious Affairs, Ministry of Internal Affairs (Eritrea) stating any calculation parameters, Ramadan rule or minute offsets was found. Maghrib is implied to be simple sunset (no interval or angle stated by any source)."
+      "notes": "The Department of Religious Affairs regulates and registers religious groups; it publishes no prayer timetable or calculation parameters that could be found. All values null; the earlier 18/17 came from a third-party app default (salahtimes.com) and is not this body's."
      },
      "official_timetable_url": null,
      "claims": [
       {
        "authority_id": "a1",
-       "about": "parameters",
-       "source_url": "https://www.salahtimes.com/eritrea/settings",
+       "about": "authority_scope",
+       "source_url": "https://en.wikipedia.org/wiki/Religion_in_Eritrea",
        "source_type": "secondary",
-       "publisher": "salahtimes.com (third-party prayer-time website, not an Eritrean authority)",
-       "quote": "By default, Eritrea prayer times use the Muslim World League prayer method, the None high latitude method and the Shafi Asr method.",
+       "publisher": "Wikipedia (Religion in Eritrea)",
+       "quote": "Pursuant to this Proclamation there is the establishment of the Department of Religious Affairs within the Ministry of Internal Affairs. This is tasked with regulating religious activities and institutions.",
        "quote_language": "en",
        "quote_gloss_en": null,
-       "supports": {
-        "asr_school": "standard",
-        "high_latitude_rule": "None"
-       },
-       "retrieved_at": "2026-09-26"
-      },
-      {
-       "authority_id": "a1",
-       "about": "parameters",
-       "source_url": "https://www.salahtimes.com/eritrea/settings",
-       "source_type": "secondary",
-       "publisher": "salahtimes.com (third-party prayer-time website, not an Eritrean authority)",
-       "quote": "Muslim World League (/faq/twilight) 18 17 Default",
-       "quote_language": "en",
-       "quote_gloss_en": "Table row: Muslim World League method, Fajr Angle 18, Isha Angle 17, marked Default for Eritrea.",
-       "supports": {
-        "fajr_angle": 18,
-        "isha_angle": 17
-       },
-       "retrieved_at": "2026-09-26"
+       "supports": {},
+       "retrieved_at": "2026-07-08"
       }
      ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "No primary source from the Eritrean Office of Religious Affairs or any Eritrean government publication of prayer-time calculation parameters was found; the only evidence is a third-party app's country default of Muslim World League 18°/17° with standard Asr and no high-latitude rule.",
+      "reasoning": "No publication of this regulator states any prayer-time parameter; it is not shown to issue prayer times at all.",
       "doubts": [
-       "No official Eritrean timetable page, methodology statement, regulation or calendar footnotes could be located",
-       "The 18/17 values reflect one app's default and are not confirmed by a second independent source for Eritrea",
-       "No information on minute offsets (ihtiyat), Ramadan adjustments or any city exceptions",
-       "Whether the ministry's official mosques in practice follow MWL at all is unverified"
+       "No method, offsets, Asr school or timetable published by this body was found.",
+       "App defaults (MWL 18/17 vs Karachi 18/18) conflict and are not authority evidence."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": [
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.salahtimes.com/eritrea/settings",
+      "source_type": "secondary",
+      "publisher": "salahtimes.com (third-party prayer-time website, not an Eritrean authority)",
+      "quote": "By default, Eritrea prayer times use the Muslim World League prayer method, the None high latitude method and the Shafi Asr method.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+       "asr_school": "standard",
+       "high_latitude_rule": "None"
+      },
+      "retrieved_at": "2026-09-26"
+     },
+     {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.salahtimes.com/eritrea/settings",
+      "source_type": "secondary",
+      "publisher": "salahtimes.com (third-party prayer-time website, not an Eritrean authority)",
+      "quote": "Muslim World League (/faq/twilight) 18 17 Default",
+      "quote_language": "en",
+      "quote_gloss_en": "Table row: Muslim World League method, Fajr Angle 18, Isha Angle 17, marked Default for Eritrea.",
+      "supports": {
+       "fajr_angle": 18,
+       "isha_angle": 17
+      },
+      "retrieved_at": "2026-09-26"
+     }
+    ]
+   },
+   "a2": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T09:34:00Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a2",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "The Mufti of Eritrea / Higher Assembly of Eritrean Iftae and Islamic Affairs publishes no prayer timetable or calculation method online that could be found (searched English and Arabic). All values null. Eritrea lies at 13-16 N, so no high-latitude rule is needed."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "authority_scope",
+       "source_url": "https://www.africa-newsroom.com/press/eritrea-eid-mewlid-alnebi-celebrated-nationwide-1?lang=en",
+       "source_type": "secondary",
+       "publisher": "Ministry of Information, Eritrea (press release distributed by APO / Africa Newsroom)",
+       "quote": "Speaking at the event, Sheik Salem Ibrahim Almuktar, Mufti of Eritrea and Chairman of the Higher Assembly of Eritrean Iftae and Islamic Affairs, congratulated the Eritrean people at home and abroad.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The Mufti is the Sunni religious head per state media, but no source shows the Fajr/Isha angles, Asr school or offsets used for Eritrean timetables.",
+      "doubts": [
+       "No Fajr/Isha angle, Asr school, offsets or timetable found from the Mufti or Higher Assembly.",
+       "Asr school likely Shafi'i by regional practice but unsourced, so left null.",
+       "Third-party apps disagree (MWL vs Karachi); neither cites the Mufti."
       ],
       "contested": false
      }
@@ -167,24 +245,46 @@
   "authorities": [
    {
     "id": "a1",
-    "name": "Office of Religious Affairs, Ministry of Internal Affairs (Eritrea)",
+    "name": "Department (Office) of Religious Affairs, Ministry of Internal Affairs (Eritrea)",
     "name_original": null,
     "type": "ministry",
+    "scope": "national",
+    "regions": [],
+    "cities": [],
+    "community": null,
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The Department of Religious Affairs regulates and registers religious groups; it publishes no prayer timetable or calculation parameters that could be found. All values null; the earlier 18/17 came from a third-party app default (salahtimes.com) and is not this body's."
+    }
+   },
+   {
+    "id": "a2",
+    "name": "Mufti of Eritrea / Higher Assembly of Eritrean Iftae and Islamic Affairs",
+    "name_original": null,
+    "type": "religious_council",
     "scope": "national",
     "regions": [],
     "cities": [],
     "community": "Sunni",
     "official_timetable_url": null,
     "parameters": {
-     "fajr_angle": 18,
-     "isha_angle": 17,
+     "fajr_angle": null,
+     "isha_angle": null,
      "isha_interval_min": null,
      "maghrib_angle": null,
      "maghrib_interval_min": null,
-     "asr_school": "standard",
+     "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "All values come from a single secondary app (salahtimes.com) that sets Muslim World League (18/17), Shafi' (standard) Asr and no high-latitude rule as the default for Eritrea. No publication of the Office of Religious Affairs, Ministry of Internal Affairs (Eritrea) stating any calculation parameters, Ramadan rule or minute offsets was found. Maghrib is implied to be simple sunset (no interval or angle stated by any source)."
+     "notes": "The Mufti of Eritrea / Higher Assembly of Eritrean Iftae and Islamic Affairs publishes no prayer timetable or calculation method online that could be found (searched English and Arabic). All values null. Eritrea lies at 13-16 N, so no high-latitude rule is needed."
     }
    }
   ],
@@ -192,26 +292,26 @@
    {
     "authority_id": "a1",
     "about": "authority_scope",
-    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
+    "source_url": "https://en.wikipedia.org/wiki/Religion_in_Eritrea",
     "source_type": "secondary",
-    "publisher": "U.S. Department of State (2023 Report on International Religious Freedom)",
-    "quote": "The Office of Religious Affairs has authority to regulate religious activities and institutions, including approval of the applications of religious groups seeking official registration.",
+    "publisher": "Wikipedia (Religion in Eritrea)",
+    "quote": "Pursuant to this Proclamation there is the establishment of the Department of Religious Affairs within the Ministry of Internal Affairs. This is tasked with regulating religious activities and institutions.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
     "retrieved_at": "2026-07-08"
    },
    {
-    "authority_id": "a1",
+    "authority_id": "a2",
     "about": "authority_scope",
-    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
+    "source_url": "https://www.africa-newsroom.com/press/eritrea-eid-mewlid-alnebi-celebrated-nationwide-1?lang=en",
     "source_type": "secondary",
-    "publisher": "U.S. Department of State (2023 Report on International Religious Freedom)",
-    "quote": "The government recognizes four officially registered religious groups: the Eritrean Orthodox Tewahedo Church, Sunni Islam, the Catholic Church, and the Evangelical Lutheran Church of Eritrea.",
+    "publisher": "Ministry of Information, Eritrea (press release distributed by APO / Africa Newsroom)",
+    "quote": "Speaking at the event, Sheik Salem Ibrahim Almuktar, Mufti of Eritrea and Chairman of the Higher Assembly of Eritrean Iftae and Islamic Affairs, congratulated the Eritrean people at home and abroad.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-07-08"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
@@ -226,6 +326,44 @@
     "retrieved_at": "2026-07-08"
    },
    {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://www.africa-newsroom.com/press/eritrea-eid-mewlid-alnebi-celebrated-nationwide-1?lang=en",
+    "source_type": "secondary",
+    "publisher": "Ministry of Information, Eritrea (press release distributed by APO / Africa Newsroom)",
+    "quote": "Speaking at the event, Sheik Salem Ibrahim Almuktar, Mufti of Eritrea and Chairman of the Higher Assembly of Eritrean Iftae and Islamic Affairs, congratulated the Eritrean people at home and abroad.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
+    "source_type": "secondary",
+    "publisher": "U.S. Department of State (2023 Report on International Religious Freedom)",
+    "quote": "The Office of Religious Affairs has authority to regulate religious activities and institutions, including approval of the applications of religious groups seeking official registration.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-08",
+    "from_earlier_run": true
+   },
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
+    "source_type": "secondary",
+    "publisher": "U.S. Department of State (2023 Report on International Religious Freedom)",
+    "quote": "The government recognizes four officially registered religious groups: the Eritrean Orthodox Tewahedo Church, Sunni Islam, the Catholic Church, and the Evangelical Lutheran Church of Eritrea.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-07-08",
+    "from_earlier_run": true
+   },
+   {
     "authority_id": "a1",
     "about": "parameters",
     "source_url": "https://www.salahtimes.com/eritrea/settings",
@@ -238,7 +376,8 @@
      "asr_school": "standard",
      "high_latitude_rule": "None"
     },
-    "retrieved_at": "2026-09-26"
+    "retrieved_at": "2026-09-26",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a1",
@@ -253,95 +392,102 @@
      "fajr_angle": 18,
      "isha_angle": 17
     },
-    "retrieved_at": "2026-09-26"
+    "retrieved_at": "2026-09-26",
+    "from_earlier_run": true
    }
   ],
   "city_exceptions": [],
-  "findings": [
-   {
-    "category": "other_country_authority",
-    "country": "ET",
-    "source_url": "https://ethiopianmajlis.org.et/",
-    "quote": "The Ethiopian Islamic Affairs Supreme Council, the country’s highest Islamic authority, is a public institution that was reinstated by decree No. 1207/2020 and has been representing Ethiopian Muslims for the last 60 years both domestically and abroad.",
-    "quote_language": "en",
-    "why": "Ethiopia (Eritrea's main neighbor and shared Tigrinya/Tigre population) has a named state Islamic authority, unlike Eritrea, useful for the package's per-country method assignment."
-   }
-  ],
+  "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "authorities: No Eritrean authority that actually publishes official prayer timetables could be found in English or Arabic searches; the only documented body is the Office of Religious Affairs (Ministry of Internal Affairs), which regulates and registers religious groups (Sunni Islam is one of four registered groups) but no source shows it issuing prayer times. | a1: No primary source from the Eritrean Office of Religious Affairs or any Eritrean government publication of prayer-time calculation parameters was found; the only evidence is a third-party app's country default of Muslim World League 18°/17° with standard Asr and no high-latitude rule.",
+   "reasoning": "authorities: The Sunni community is led by the Mufti of Eritrea, chairman of the Higher Assembly of Eritrean Iftae and Islamic Affairs (state-media press release), the most plausible religious reference for prayer times; the Department of Religious Affairs (a1) only regulates religious groups. Neither body publishes a prayer timetable or calculation method anywhere online that I could find in English or Arabic searches. | a1: No publication of this regulator states any prayer-time parameter; it is not shown to issue prayer times at all. | a2: The Mufti is the Sunni religious head per state media, but no source shows the Fajr/Isha angles, Asr school or offsets used for Eritrean timetables.",
    "doubts": [
-    "No official Eritrean prayer-timetable URL exists in any source I could reach; the Office of Religious Affairs may operate an Islamic council or issue timetables that are not published online.",
-    "Eritrea's government controls recognized religious groups closely, so an official Islamic body may exist without a public web presence; none could be verified.",
-    "The only timetables found for Eritrean cities (IslamicFinder, prayeradhan.com, athanpro, al-hamdoulillah) are all third-party calculators, not authorities.",
-    "No official Eritrean timetable page, methodology statement, regulation or calendar footnotes could be located",
-    "The 18/17 values reflect one app's default and are not confirmed by a second independent source for Eritrea",
-    "No information on minute offsets (ihtiyat), Ramadan adjustments or any city exceptions",
-    "Whether the ministry's official mosques in practice follow MWL at all is unverified"
+    "No official Eritrean prayer timetable, imsakiya or method statement was found from the Mufti/Higher Assembly, the Department of Religious Affairs or state media; Eritrea effectively has no published prayer-time authority (owner may treat it as T4).",
+    "a1 (Department of Religious Affairs) is a state regulator of religious groups, not shown to publish prayer times; kept only because the old answer listed it and city answers refer to it.",
+    "The Mufti's role is evidenced only by Ministry of Information press releases republished by news aggregators; the Higher Assembly has no website found. One 2024 release calls him General Secretary of the Central Office of Eritrean Iftae and Islamic Affairs, so the body name varies.",
+    "Third-party apps disagree on the Eritrean method (salahtimes/GTAF/IslamicFinder use Muslim World League 18/17; ihadis.com says University of Islamic Sciences, Karachi is most followed); none cites an Eritrean source, so neither is recorded as an authority value.",
+    "No evidence on whether Assab (Afar coast) or other cities follow a different practice.",
+    "No method, offsets, Asr school or timetable published by this body was found.",
+    "App defaults (MWL 18/17 vs Karachi 18/18) conflict and are not authority evidence.",
+    "No Fajr/Isha angle, Asr school, offsets or timetable found from the Mufti or Higher Assembly.",
+    "Asr school likely Shafi'i by regional practice but unsourced, so left null.",
+    "Third-party apps disagree (MWL vs Karachi); neither cites the Mufti."
    ],
    "contested": false,
    "contested_doubts": []
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T09:28:55Z",
-  "country_tier": "T3",
-  "country_tier_reason": "weakest national authority (a1)",
+  "computed_at_utc": "2026-11-29T09:34:10Z",
+  "country_tier": "T4",
+  "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
    "a1": {
-    "tier": "T3",
+    "tier": "T4",
     "reasons": [
-     "no verified primary claim",
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "no Fajr/Isha parameters"
     ],
     "scope": "national",
     "parameters": {
-     "fajr_angle": 18,
-     "isha_angle": 17,
+     "fajr_angle": null,
+     "isha_angle": null,
      "isha_interval_min": null,
      "maghrib_angle": null,
      "maghrib_interval_min": null,
-     "asr_school": "standard",
+     "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "All values come from a single secondary app (salahtimes.com) that sets Muslim World League (18/17), Shafi' (standard) Asr and no high-latitude rule as the default for Eritrea. No publication of the Office of Religious Affairs, Ministry of Internal Affairs (Eritrea) stating any calculation parameters, Ramadan rule or minute offsets was found. Maghrib is implied to be simple sunset (no interval or angle stated by any source)."
+     "notes": "The Department of Religious Affairs regulates and registers religious groups; it publishes no prayer timetable or calculation parameters that could be found. All values null; the earlier 18/17 came from a third-party app default (salahtimes.com) and is not this body's."
     },
     "parameters_filled": {},
-    "parameters_unsupported": [
-     "fajr_angle",
-     "isha_angle"
+    "parameters_unsupported": [],
+    "aladhan_equivalent": null
+   },
+   "a2": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
     ],
+    "scope": "national",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "The Mufti of Eritrea / Higher Assembly of Eritrean Iftae and Islamic Affairs publishes no prayer timetable or calculation method online that could be found (searched English and Arabic). All values null. Eritrea lies at 13-16 N, so no high-latitude rule is needed."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
     "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
+   "verified": 5,
    "unreadable": 2,
-   "verified": 2,
    "rejected": 1
   },
   "claims": [
    {
-    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
-    "domain": "state.gov",
+    "source_url": "https://en.wikipedia.org/wiki/Religion_in_Eritrea",
+    "domain": "wikipedia.org",
     "source_type": "secondary",
     "about": "authority_scope",
     "authority_id": "a1",
-    "status": "unreadable",
-    "reasons": [
-     "too little text extracted"
-    ]
+    "status": "verified",
+    "reasons": []
    },
    {
-    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
-    "domain": "state.gov",
+    "source_url": "https://www.africa-newsroom.com/press/eritrea-eid-mewlid-alnebi-celebrated-nationwide-1?lang=en",
+    "domain": "africa-newsroom.com",
     "source_type": "secondary",
     "about": "authority_scope",
-    "authority_id": "a1",
-    "status": "unreadable",
-    "reasons": [
-     "too little text extracted"
-    ]
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
    },
    {
     "source_url": "https://en.wikipedia.org/wiki/Religion_in_Eritrea",
@@ -351,6 +497,37 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
+   },
+   {
+    "source_url": "https://www.africa-newsroom.com/press/eritrea-eid-mewlid-alnebi-celebrated-nationwide-1?lang=en",
+    "domain": "africa-newsroom.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
+    "domain": "state.gov",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
+   },
+   {
+    "source_url": "https://2021-2025.state.gov/reports/2023-report-on-international-religious-freedom/eritrea/",
+    "domain": "state.gov",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "too little text extracted"
+    ]
    },
    {
     "source_url": "https://www.salahtimes.com/eritrea/settings",
@@ -375,7 +552,7 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "agree_weak",
+  "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
   "flags": []
