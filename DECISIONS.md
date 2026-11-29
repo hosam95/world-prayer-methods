@@ -177,3 +177,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   under 0.3 minutes for prayer times, so it is kept; IN/maharajganj is the Bihar town (Siwan), and answers that
   discuss Uttar Pradesh are wrong about the town. Somalia's Borama issue is a wrong region name (Togdheer for
   Awdal) inside an answer's text, not the list, and is left to the next city check.
+
+## 2026-11-29: first release (ROADMAP step 5)
+
+- **D-024** Release 0.1.0: `methods/export.py` writes one JSON record and one CSV row per city (authority,
+  scope, parameters, per-parameter provenance, verified evidence URLs primary first, official-timetable fit,
+  other authorities in the country, review flags, AlAdhan default labelled "not evidence", corrected city
+  name). Provenance: numeric values are `unsourced` when no verified quote contains them (D-011); Asr school,
+  offsets and high-latitude rule are `stated` only when a verified claim of that authority says it supports
+  them, otherwise `unsourced` (claim summaries now record the supported keys). The files are attached to the
+  GitHub release, not committed (`release/` is git-ignored), so the repository stays small and each release
+  is a fixed snapshot. Version 0.x signals that most cities are still uncertain.

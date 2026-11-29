@@ -737,6 +737,7 @@ def claim_summary(c, v):
     return {"source_url": c["source_url"], "domain": K.registrable_domain(c["source_url"]),
             "source_type": K.effective_source_type(c, v), "about": c.get("about"),
             "authority_id": c.get("authority_id"), "status": v["status"], "reasons": v["reasons"],
+            "supports": sorted(k for k, x in (c.get("supports") or {}).items() if x is not None),
             **({"from_city": c["from_city"]} if c.get("from_city") else {})}
 
 

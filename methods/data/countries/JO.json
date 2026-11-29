@@ -447,7 +447,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T12:55:53Z",
+  "computed_at_utc": "2026-11-29T12:59:55Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -492,7 +492,8 @@
     "about": "timetable",
     "authority_id": "a1",
     "status": "verified",
-    "reasons": []
+    "reasons": [],
+    "supports": []
    },
    {
     "source_url": "https://astronomycenter.net/?l=en",
@@ -501,7 +502,8 @@
     "about": "usage",
     "authority_id": "a1",
     "status": "verified",
-    "reasons": []
+    "reasons": [],
+    "supports": []
    },
    {
     "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
@@ -510,7 +512,8 @@
     "about": "timetable",
     "authority_id": "a1",
     "status": "verified",
-    "reasons": []
+    "reasons": [],
+    "supports": []
    },
    {
     "source_url": "https://www.fiveprayer.app/prayer-times/amman",
@@ -519,7 +522,11 @@
     "about": "parameters",
     "authority_id": "a1",
     "status": "verified",
-    "reasons": []
+    "reasons": [],
+    "supports": [
+     "fajr_angle",
+     "isha_angle"
+    ]
    },
    {
     "source_url": "https://prayertimesglobal.com/prayer-times/amman/",
@@ -528,7 +535,12 @@
     "about": "parameters",
     "authority_id": "a1",
     "status": "verified",
-    "reasons": []
+    "reasons": [],
+    "supports": [
+     "fajr_angle",
+     "isha_angle",
+     "offsets_min"
+    ]
    },
    {
     "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
@@ -539,6 +551,10 @@
     "status": "rejected",
     "reasons": [
      "quote not found in page"
+    ],
+    "supports": [
+     "fajr_angle",
+     "isha_angle"
     ]
    },
    {
@@ -549,6 +565,7 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": [],
+    "supports": [],
     "from_city": "JO/ajloun"
    }
   ]

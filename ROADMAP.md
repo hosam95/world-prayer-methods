@@ -19,5 +19,11 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
    removed rather than replaced; open choices are logged for the owner. City answers in PK, TM, YE, US and FR
    still refer to the old picture and should get a fresh grouped check.
 4. ~~City-list data errors~~: done 2026-11-29 (`city_corrections.json`, D-023).
-5. **First release**: one versioned export (CSV and JSON, one row per city: authority, parameters, tier, evidence
-   URLs), plus a changelog.
+5. ~~First release~~: v0.1.0 published 2026-11-29 (D-024).
+
+## After 0.1.0
+
+6. Fresh grouped city checks for countries whose authority picture changed (PK, TM, YE, US, FR, ZA, UA, IN).
+7. Archive every cited page on the Internet Archive and verify quotes against the snapshot (waiting for the
+   owner's choice: check existing snapshots only, or also request new ones).
+8. Timetables still without rows: Sri Lanka, Sweden, Russia (DUM RF), Ukraine (column-ordered PDF), Western Sahara.

@@ -7,6 +7,8 @@ issues religious rulings.
 
 - `methods/`: the method validation pipeline and its results (start with [methods/README.md](methods/README.md);
   per-city results in `methods/data/city_certainty.csv`, review in `methods/data/review/`).
+- **Releases**: download the dataset (JSON and CSV, one record per city) from the GitHub releases page; see
+  [CHANGELOG.md](CHANGELOG.md) for what each field means and what changed. Built by `methods/export.py`.
 - [DECISIONS.md](DECISIONS.md): every decision with its reason and sources. [ROADMAP.md](ROADMAP.md): what is next.
 - [LICENSE](LICENSE): code MIT, our data CC BY 4.0, third-party material keeps its own terms.
 - The rest of this file covers the city list and the AlAdhan reference sampling. The project started as
