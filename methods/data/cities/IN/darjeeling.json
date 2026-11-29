@@ -7,12 +7,12 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
   "city_id": "IN/darjeeling",
-  "applies": "unknown",
+  "applies": "community_split",
   "authority_id": null,
   "new_authority": null,
   "differs_from_country": false,
@@ -36,12 +36,13 @@
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "A short search found no mosque, Islamic centre or body in Darjeeling (West Bengal) publishing prayer times or a calculation method; only third-party calculators (UrduPoint, OneIndia, athkarapp, app2mob) appeared. The Indian community split (a1/a2) presumably applies but nothing city-level confirms it.",
+   "reasoning": "Darjeeling is in West Bengal, outside the regional bodies a3 (Kerala), a4 (Bihar/Odisha/Jharkhand) and a5 (Srinagar); no city body publishing times was found, so the Indian community split (a1/a2) presumably applies.",
    "doubts": [
     "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
     "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
     "Darjeeling lies at about 2,000 m elevation in hills; no source says whether local mosques adjust sunrise/Maghrib for elevation or horizon.",
-    "Only secondary calculator sites were found for this city; they disagree with each other and are not evidence."
+    "Only secondary calculator sites were found for this city; they disagree with each other and are not evidence.",
+    "Re-checked 2026-11-29 after a3-a5 were added: none of them covers West Bengal."
    ],
    "contested": false
   }
@@ -63,13 +64,13 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:14Z",
+  "computed_at_utc": "2026-11-29T17:47:17Z",
   "authority_id": null,
   "authority_name": null,
   "parameters": null,
   "tier": "T4",
   "reasons": [
-   "applies = unknown"
+   "applies = community_split"
   ],
   "flags": [
    "no authority applies",

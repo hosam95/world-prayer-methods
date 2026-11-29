@@ -1,22 +1,49 @@
 {
- "city_id": "IN/raipur",
- "applies": "unknown",
- "authority_id": null,
- "new_authority": null,
- "differs_from_country": false,
- "edge_cases": [
-  "sectarian_split"
- ],
- "claims": [],
- "findings": [],
- "qwen_judgment": {
-  "confidence": "low",
-  "reasoning": "A short search found no Raipur-specific mosque, Islamic centre or body publishing prayer times or a method (aggregators only); so no city-level evidence beyond the Indian community split (a1 Deobandi, a2 Barelvi).",
-  "doubts": [
-   "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
-   "Searched for Raipur mosque timetables (Jama Masjid Baijnathpara); only aggregators and an unverified mosque-directory page tied to the city default were found."
+  "city_id": "IN/raipur",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "sectarian_split"
   ],
-  "contested": false
- }
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": "The India timetable prints both Shafi'i and Hanafi columns for Asr and Isha.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Raipur is in Chhattisgarh, outside the scope of the new regional bodies a3 (Kerala), a4 (Bihar, Odisha, Jharkhand) and a5 (Srinagar); no city publisher found, so the India community split (a1/a2) applies unchanged.",
+    "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
+      "Chhattisgarh is outside the scope of a3 (Kerala), a4 (Bihar, Odisha, Jharkhand) and a5 (Srinagar); no Chhattisgarh state body publishing prayer times was found."
+    ],
+    "contested": false
+  }
 }

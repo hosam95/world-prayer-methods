@@ -7,7 +7,7 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
@@ -16,34 +16,61 @@
   "authority_id": null,
   "new_authority": null,
   "differs_from_country": false,
-  "edge_cases": [],
-  "claims": [],
+  "edge_cases": [
+   "sectarian_split"
+  ],
+  "claims": [
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Mysore",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "is a city in the southern Indian state of Karnataka.",
+    "quote_language": "en",
+    "quote_gloss_en": "Locates the city in Karnataka, outside Kerala (a3's region).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "source_type": "secondary",
+    "publisher": "KERALA-AZAN-DATA (GitHub Pages digitisation)",
+    "quote": "A high-precision, perpetual dataset of prayer (Azaan) times for 140+ locations across Kerala, India.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+    "quote_language": "en",
+    "quote_gloss_en": "Dawat-e-Islami's India timetable lists both Shafi and Hanafi Asr and Isha columns; this city is not among the cities listed.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "A short search found no mosque or Karnataka body publishing prayer times with a stated method for Mysuru; only calculator sites (UrduPoint, OneIndia, Ilmkidunya) and an undated, unsourced aggregator listing of fixed jama'at times for Jumma Masjid Mysore appear.",
+   "reasoning": "The city is in Karnataka, outside the regions of a3 (Kerala), a4 (Bihar, Odisha, Jharkhand) and a5 (Srinagar); no local body publishing times was found, so the a1/a2 community split remains.",
    "doubts": [
-    "Karnataka has a sizeable Shafi'i (coastal) and Hanafi community mix; which Asr school Mysuru mosques use was not found in any source.",
-    "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-    "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
-    "dawateislami.net pages were not used: they cannot be verified by the pipeline's fetcher."
+    "The a3 table index lists only the 14 Kerala districts (no Tamil Nadu or Karnataka location), so a3 publishes no times for this city.",
+    "No Tamil Nadu/Karnataka state body timetable found; only calculator sites (UrduPoint, Ilmkidunya, timesprayer, app2mob).",
+    "Mosques follow their maslak (Deobandi a1, Barelvi a2, Shafi'i, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle; neither a1 nor a2 states Fajr/Isha angles in a primary source.",
+    "Whether Mysuru mosques follow Hanafi or Shafi'i Asr is unsourced."
    ],
    "contested": false
   }
  },
  "earlier_claims": [
-  {
-   "authority_id": "a2",
-   "about": "timetable",
-   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
-   "source_type": "primary",
-   "publisher": "Dawat-e-Islami",
-   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
-   "quote_language": "en",
-   "quote_gloss_en": null,
-   "supports": {},
-   "retrieved_at": "2026-11-22"
-  },
   {
    "authority_id": "a1",
    "about": "parameters",
@@ -60,7 +87,7 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:15Z",
+  "computed_at_utc": "2026-11-29T17:47:18Z",
   "authority_id": null,
   "authority_name": null,
   "parameters": null,
@@ -69,10 +96,31 @@
    "applies = unknown"
   ],
   "flags": [
-   "no authority applies"
+   "no authority applies",
+   "Qwen edge case: sectarian_split"
   ],
   "notes": [],
   "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Mysore",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "domain": "github.io",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
    {
     "source_url": "https://www.dawateislami.net/prayer-times/world/india",
     "domain": "dawateislami.net",
@@ -103,6 +151,7 @@
   "needs_human": true,
   "flags": [
    "no authority applies",
+   "Qwen edge case: sectarian_split",
    "Qwen: contested (authorities: Deoband's own sites (darulifta-deoband.com 403, darululoom-deoband.com 406) refuse plain HTTP; its 18-degree position is known only from a secondary ShariahBoard answer, and no Deoband timetable was found.; authorities: Dawat-e-Islami is headquartered in Karachi; its India page is computed by its own software by Ahmad Raza Khan's principles; no angle is stated on any page found.; auth)"
   ]
  }

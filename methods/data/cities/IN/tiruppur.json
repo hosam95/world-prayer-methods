@@ -7,7 +7,7 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
@@ -19,33 +19,58 @@
   "edge_cases": [
    "sectarian_split"
   ],
-  "claims": [],
+  "claims": [
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://en.wikipedia.org/wiki/Tiruppur",
+    "source_type": "secondary",
+    "publisher": "Wikipedia",
+    "quote": "is a city and municipal corporation in the Indian state of Tamil Nadu.",
+    "quote_language": "en",
+    "quote_gloss_en": "Locates the city in Tamil Nadu, outside Kerala (a3's region).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "source_type": "secondary",
+    "publisher": "KERALA-AZAN-DATA (GitHub Pages digitisation)",
+    "quote": "A high-precision, perpetual dataset of prayer (Azaan) times for 140+ locations across Kerala, India.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+    "quote_language": "en",
+    "quote_gloss_en": "Dawat-e-Islami's India timetable lists both Shafi and Hanafi Asr and Isha columns; this city is not among the cities listed.",
+    "supports": {},
+    "retrieved_at": "2026-11-26"
+   }
+  ],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "Search found only calculator sites (UrduPoint, IslamicFinder, salahtimes, OneIndia) for Tiruppur; no pallivasal, Jamaathul Ulama or other body publishing times or a method. The Indian community split (a1/a2) presumably applies but nothing city-level confirms it.",
+   "reasoning": "The city is in Tamil Nadu, outside the regions of a3 (Kerala), a4 (Bihar, Odisha, Jharkhand) and a5 (Srinagar); no local body publishing times was found, so the a1/a2 community split remains.",
    "doubts": [
-    "Tamil Nadu has a large Shafi'i community alongside Hanafis, so Asr (and possibly Isha) may differ between mosques; no mosque-level source found.",
-    "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-    "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
-    "Dawat-e-Islami pages were not used (they redirect or serve IP-based content to the verifier)."
+    "The a3 table index lists only the 14 Kerala districts (no Tamil Nadu or Karnataka location), so a3 publishes no times for this city.",
+    "No Tamil Nadu/Karnataka state body timetable found; only calculator sites (UrduPoint, Ilmkidunya, timesprayer, app2mob).",
+    "Mosques follow their maslak (Deobandi a1, Barelvi a2, Shafi'i, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle; neither a1 nor a2 states Fajr/Isha angles in a primary source.",
+    "Coimbatore and Tiruppur lie east of the Kerala border (Palakkad gap); whether Malayali-run mosques there use a3 times is unverified."
    ],
    "contested": false
   }
  },
  "earlier_claims": [
-  {
-   "authority_id": "a2",
-   "about": "timetable",
-   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
-   "source_type": "primary",
-   "publisher": "Dawat-e-Islami",
-   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
-   "quote_language": "en",
-   "quote_gloss_en": null,
-   "supports": {},
-   "retrieved_at": "2026-11-22"
-  },
   {
    "authority_id": "a1",
    "about": "parameters",
@@ -62,7 +87,7 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:15Z",
+  "computed_at_utc": "2026-11-29T17:47:19Z",
   "authority_id": null,
   "authority_name": null,
   "parameters": null,
@@ -76,6 +101,26 @@
   ],
   "notes": [],
   "claims": [
+   {
+    "source_url": "https://en.wikipedia.org/wiki/Tiruppur",
+    "domain": "wikipedia.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "domain": "github.io",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
    {
     "source_url": "https://www.dawateislami.net/prayer-times/world/india",
     "domain": "dawateislami.net",

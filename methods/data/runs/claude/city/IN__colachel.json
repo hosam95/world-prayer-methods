@@ -1,36 +1,85 @@
 {
- "city_id": "IN/colachel",
- "applies": "community_split",
- "authority_id": null,
- "new_authority": null,
- "differs_from_country": true,
- "edge_cases": [
-  "other"
- ],
- "claims": [
-  {
-   "authority_id": "a2",
-   "about": "timetable",
-   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
-   "source_type": "primary",
-   "publisher": "Dawat-e-Islami",
-   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
-   "quote_language": "en",
-   "quote_gloss_en": null,
-   "supports": {},
-   "retrieved_at": "2026-11-23"
-  }
- ],
- "findings": [],
- "qwen_judgment": {
-  "confidence": "low",
-  "reasoning": "Colachel (Kanyakumari, Tamil Nadu) is a coastal Muslim town whose community is understood to be Shafi'i like neighbouring Kerala, unlike the Hanafi bodies a1/a2; no local jamaat, Tamil Nadu Chief Kazi or Waqf Board timetable was found. a2's India page carries Shafi'i Asr/Isha columns, which may fit, but nothing ties Colachel to a2.",
-  "doubts": [
-   "Shafi'i majority is inferred from secondary sources on coastal Tamil/Kerala Muslims (e.g. Wikipedia 'Marakkar'), not from a Colachel source; Asr should then be the Shafi'i (shadow = 1x) time.",
-   "Kerala Shafi'i bodies (e.g. Samastha) may publish timetables used in Kanyakumari district; none was found or checked.",
-   "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source."
+  "city_id": "IN/colachel",
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "regional_authority",
+    "other"
   ],
-  "contested": false
- }
+  "claims": [
+    {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+      "source_type": "secondary",
+      "publisher": "KERALA-AZAN-DATA (third-party digitisation on GitHub)",
+      "quote": "A high-precision, perpetual dataset of prayer (Azaan) times for 140+ locations across Kerala, India.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://samastha.info/about",
+      "source_type": "primary",
+      "publisher": "Samastha Kerala Jamiyyathul Ulama",
+      "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+      "source_type": "secondary",
+      "publisher": "KERALA-AZAN-DATA (third-party digitisation on GitHub)",
+      "quote": "Prepared with the approval of the Samastha Kerala Islam Matha Vidyabhyasa Board",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/1411.json",
+      "source_type": "secondary",
+      "publisher": "KERALA-AZAN-DATA (location 1411 = Parassala, nearest listed location, Kerala side of the border)",
+      "quote": "\"date\": \"01-01\", \"fajr\": \"5:13\", \"sunrise\": \"6:36\", \"dhuhr\": \"12:28\", \"asr\": \"3:48\", \"maghrib\": \"6:18\", \"isha\": \"7:31\"",
+      "quote_language": "en",
+      "quote_gloss_en": "Parassala, 1 January: Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (12-hour clock). Not Colachel; nearest a3 location for comparison only.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": null,
+      "about": "usage",
+      "source_url": "https://en.wikipedia.org/wiki/Marakkar",
+      "source_type": "secondary",
+      "publisher": "Wikipedia",
+      "quote": "In contrast to the Hanafis of Northern India, Bangladesh, and Pakistan, the Marakkars are part of a distinct South Indian Muslim community that follows the Shafi'i school of Islamic jurisprudence.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-22"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "Colachel is in Kanyakumari district, Tamil Nadu, not Kerala; the a3 (Samastha/Darimi Karipur) table covers only Kerala's 14 districts and has no Colachel or Kanyakumari entry (nearest: Parassala, 1411). No a3, Tamil Nadu or local jamaat timetable for Colachel was found.",
+    "doubts": [
+      "Whether Colachel mosques use the Kerala a3 table (e.g. the Parassala or Thiruvananthapuram entry) is unconfirmed; no source ties Colachel to a3.",
+      "Shafi'i practice of the local community is inferred from secondary sources (Wikipedia 'Marakkar'), not a Colachel source; it would put Asr at shadow 1x, unlike Hanafi a1.",
+      "No Tamil Nadu Chief Kazi or Waqf Board timetable found; a4 (Bihar/Odisha/Jharkhand) and a5 (Srinagar) do not apply.",
+      "Search for a Samastha Kanyakumari calendar returned only aggregators (IslamicFinder, Oneindia, Hamariweb)."
+    ],
+    "contested": false
+  }
 }

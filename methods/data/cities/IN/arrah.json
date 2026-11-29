@@ -7,7 +7,7 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
@@ -17,21 +17,10 @@
   "new_authority": null,
   "differs_from_country": false,
   "edge_cases": [
-   "city_timetable"
+   "city_timetable",
+   "regional_authority"
   ],
   "claims": [
-   {
-    "authority_id": "a2",
-    "about": "timetable",
-    "source_url": "https://www.dawateislami.net/prayer-times/world/india/arrah-prayer-times",
-    "source_type": "primary",
-    "publisher": "Dawat-e-Islami",
-    "quote": "Prayer Times in Arrah GMT: 5.5 Height: 0.0 feet",
-    "quote_language": "en",
-    "quote_gloss_en": null,
-    "supports": {},
-    "retrieved_at": "2026-11-26"
-   },
    {
     "authority_id": "a2",
     "about": "parameters",
@@ -55,16 +44,29 @@
     "quote_gloss_en": null,
     "supports": {},
     "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a4",
+    "about": "authority_scope",
+    "source_url": "https://imaratshariah.com/",
+    "source_type": "primary",
+    "publisher": "Imarat Shariah, Phulwari Sharif",
+    "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "Dawat-e-Islami (a2, Barelvi) publishes a calculated city page for Arrah with both Hanafi and Shafi Asr/Isha columns; no local mosque, Deobandi (a1) or regional body timetable for Arrah was found, so the national community split stands.",
+   "reasoning": "Arrah (25.56 N, 84.66 E) is the Bhojpur district seat in Bihar, within the scope of the regional body a4 Imarat Shariah, but a4 publishes no timetable or method found online, so it gives no times for this city; the Indian community split (a1/a2) presumably still applies.",
    "doubts": [
+    "Re-check 2026-11-29: imaratshariah.com (menu: About, Activity, Academic, Darul Ifta, Darul Qaza, Naqeeb, Gallery...) has no prayer-time, auqat or sehri/iftar page; searches in English, Urdu and Hindi found no timetable, perpetual chart (naqsha) or calculation method issued by Imarat Shariah (a4).",
     "No primary source states a2's Fajr/Isha angles; the city page says only that it follows Tauqeet rules.",
-    "No timetable from a local mosque, Imarat-e-Shariah or a Deobandi body for this city was found in a short search.",
-    "The page uses Height 0.0 feet, i.e. no elevation correction."
+    "The page uses Height 0.0 feet, i.e. no elevation correction.",
+    "Whether mosques in this city follow an Imarat Shariah (a4) printed chart offline is unknown."
    ],
    "contested": false
   }
@@ -83,10 +85,22 @@
     "asr_school": "hanafi"
    },
    "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.dawateislami.net/prayer-times/world/india/arrah-prayer-times",
+   "source_type": "primary",
+   "publisher": "Dawat-e-Islami",
+   "quote": "Prayer Times in Arrah GMT: 5.5 Height: 0.0 feet",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-26"
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:13Z",
+  "computed_at_utc": "2026-11-29T17:47:16Z",
   "authority_id": null,
   "authority_name": null,
   "parameters": null,
@@ -97,22 +111,11 @@
   "flags": [
    "no authority applies",
    "Qwen edge case: city_timetable",
+   "Qwen edge case: regional_authority",
    "a city claim was rejected (quote not in source)"
   ],
   "notes": [],
   "claims": [
-   {
-    "source_url": "https://www.dawateislami.net/prayer-times/world/india/arrah-prayer-times",
-    "domain": "dawateislami.net",
-    "source_type": "primary",
-    "about": "timetable",
-    "authority_id": "a2",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ],
-    "supports": []
-   },
    {
     "source_url": "https://www.dawateislami.net/prayer-times/world/india/arrah-prayer-times",
     "domain": "dawateislami.net",
@@ -134,6 +137,16 @@
     "supports": []
    },
    {
+    "source_url": "https://imaratshariah.com/",
+    "domain": "imaratshariah.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
     "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
     "domain": "islamqa.org",
     "source_type": "secondary",
@@ -144,6 +157,18 @@
     "supports": [
      "asr_school"
     ]
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india/arrah-prayer-times",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "rejected",
+    "reasons": [
+     "quote not found in page"
+    ],
+    "supports": []
    }
   ]
  },
@@ -154,6 +179,7 @@
   "flags": [
    "no authority applies",
    "Qwen edge case: city_timetable",
+   "Qwen edge case: regional_authority",
    "a city claim was rejected (quote not in source)",
    "Qwen: contested (authorities: Deoband's own sites (darulifta-deoband.com 403, darululoom-deoband.com 406) refuse plain HTTP; its 18-degree position is known only from a secondary ShariahBoard answer, and no Deoband timetable was found.; authorities: Dawat-e-Islami is headquartered in Karachi; its India page is computed by its own software by Ahmad Raza Khan's principles; no angle is stated on any page found.; auth)"
   ]

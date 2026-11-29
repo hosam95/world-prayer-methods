@@ -7,44 +7,22 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-26T19:49:42Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
   "city_id": "IN/kollam",
   "applies": "regional",
-  "authority_id": null,
-  "new_authority": {
-   "id": "c1",
-   "name": "Samastha Kerala Jamiyyathul Ulama",
-   "name_original": null,
-   "type": "religious_council",
-   "scope": "region",
-   "regions": [
-    "Kerala"
-   ],
-   "cities": [],
-   "community": "Sunni Shafi'i (Kerala)",
-   "parameters": {
-    "fajr_angle": null,
-    "isha_angle": null,
-    "isha_interval_min": null,
-    "maghrib_angle": null,
-    "maghrib_interval_min": null,
-    "asr_school": null,
-    "high_latitude_rule": null,
-    "offsets_min": null,
-    "notes": "Samastha states Kerala Muslims follow the Shafi'i school (unlike the Hanafi a1/a2), which would put Asr at shadow length 1x (standard), but no Samastha source states Asr or any timetable parameter; left null for the owner. No published Samastha/Kerala timetable or Fajr/Isha angles found."
-   },
-   "official_timetable_url": null
-  },
-  "differs_from_country": true,
+  "authority_id": "a3",
+  "new_authority": null,
+  "differs_from_country": false,
   "edge_cases": [
-   "regional_authority"
+   "regional_authority",
+   "city_timetable"
   ],
   "claims": [
    {
-    "authority_id": "c1",
+    "authority_id": "a3",
     "about": "authority_scope",
     "source_url": "https://samastha.info/about",
     "source_type": "primary",
@@ -53,39 +31,87 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    },
    {
-    "authority_id": "c1",
+    "authority_id": "a3",
     "about": "usage",
-    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+    "source_url": "https://www.musthafadarimikaripur.com",
+    "source_type": "primary",
+    "publisher": "Dr. Musthafa Darimi Karipur (timetable author)",
+    "quote": "Keralathile sunni vibhagangal upayogikkunna niskara samayangal krityamayi ariyanulla Malayalam calendar",
+    "quote_language": "ml",
+    "quote_gloss_en": "A Malayalam calendar to know exactly the prayer times used by the Sunni groups of Kerala.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "usage",
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
     "source_type": "secondary",
-    "publisher": "Wikipedia",
-    "quote": "Most of the Muslims in Kerala follow Sunni Islam of Shāfiʿī School of thought.",
+    "publisher": "KERALA-AZAN-DATA (third-party digitisation on GitHub)",
+    "quote": "Prepared with the approval of the Samastha Kerala Islam Matha Vidyabhyasa Board",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "usage",
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "source_type": "secondary",
+    "publisher": "KERALA-AZAN-DATA (third-party digitisation on GitHub)",
+    "quote": "These timings are intended for use in all Masjids for Baang (Azaan) and Prayer",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/1309.json",
+    "source_type": "secondary",
+    "publisher": "KERALA-AZAN-DATA (location 1309 = Kollam, district Kollam)",
+    "quote": "\"date\": \"01-01\", \"fajr\": \"5:16\", \"sunrise\": \"6:39\", \"dhuhr\": \"12:30\", \"asr\": \"3:49\", \"maghrib\": \"6:19\", \"isha\": \"7:32\"",
+    "quote_language": "en",
+    "quote_gloss_en": "Kollam, 1 January: Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (12-hour clock, no AM/PM).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "findings": [],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "Kollam is in Kerala, whose Muslims follow the Shafi'i school per Samastha's own site, so the Hanafi national-level bodies a1/a2 likely do not reflect local Asr practice; no Kerala timetable with parameters was found.",
+   "reasoning": "Kollam is in Kerala (Kollam district); the Samastha-approved Darimi Karipur perpetual table (a3) lists it as its own location 1309, so a3 applies rather than the Hanafi a1/a2.",
    "doubts": [
-    "No Samastha, Kerala Qazi or Kerala Waqf Board timetable or Fajr/Isha angles found in Malayalam or English searches; timetables online are aggregators (IslamicFinder, al-habib.info using Karachi 18/18).",
-    "Samastha split into two bodies (EK and AP factions) and the Mujahid (KNM, Salafi) and Jamaat-e-Islami communities are sizeable; whether their timetables differ was not checked.",
-    "Asr school is inferred from the Shafi'i madhhab, not stated by a source; owner to decide.",
-    "Southern Kerala (Kollam, Kottayam) has a smaller Muslim share and a mix of Samastha, Mujahid and Hanafi (Dakhni/Rowther) communities; regional assignment is less certain here."
+    "a3 states no Fajr/Isha angles, Asr rule or precaution minutes; the times are a perpetual per-town table only (back-calculation in the IN record is not evidence).",
+    "The Samastha approval and per-town table are known from the author's site and a third-party GitHub digitisation, not from a samastha.info page or the original PDF.",
+    "Other Kerala communities (Samastha AP/Kanthapuram faction, Mujahid/KNM, Jamaat-e-Islami) may use different calendars; not compared."
    ],
    "contested": false
   }
  },
- "earlier_claims": [],
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
+   "source_type": "secondary",
+   "publisher": "Wikipedia",
+   "quote": "Most of the Muslims in Kerala follow Sunni Islam of Shāfiʿī School of thought.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:14Z",
-  "authority_id": "c1",
-  "authority_name": "Samastha Kerala Jamiyyathul Ulama",
+  "computed_at_utc": "2026-11-29T17:47:18Z",
+  "authority_id": "a3",
+  "authority_name": "Samastha Kerala Jamiyyathul Ulama / Samastha Kerala Islam Matha Vidyabhyasa Board (timetable by Dr. Musthafa Darimi Karipur)",
   "parameters": {
    "fajr_angle": null,
    "isha_angle": null,
@@ -95,15 +121,15 @@
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Samastha states Kerala Muslims follow the Shafi'i school (unlike the Hanafi a1/a2), which would put Asr at shadow length 1x (standard), but no Samastha source states Asr or any timetable parameter; left null for the owner. No published Samastha/Kerala timetable or Fajr/Isha angles found."
+   "notes": "Perpetual per-town table (140+ Kerala locations, valid about 40 years) by Dr. Musthafa Darimi Karipur; Shafi'i community. No angles, Asr rule or precaution minutes stated in any source found. Unsourced back-calculation from the Thalassery table (about 19.6-20 deg Fajr, 18.4-18.7 deg Isha, Maghrib 3-4 min after sunset) is NOT evidence."
   },
   "tier": "T4",
   "reasons": [
-   "city-specific authority",
-   "no Fajr/Isha parameters"
+   "inherits a3 from the country (T4)"
   ],
   "flags": [
-   "Qwen edge case: regional_authority"
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable"
   ],
   "notes": [],
   "claims": [
@@ -112,17 +138,47 @@
     "domain": "samastha.info",
     "source_type": "primary",
     "about": "authority_scope",
-    "authority_id": "c1",
+    "authority_id": "a3",
     "status": "verified",
     "reasons": [],
     "supports": []
    },
    {
-    "source_url": "https://en.wikipedia.org/wiki/Islam_in_Kerala",
-    "domain": "wikipedia.org",
+    "source_url": "https://www.musthafadarimikaripur.com",
+    "domain": "musthafadarimikaripur.com",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "domain": "github.io",
     "source_type": "secondary",
     "about": "usage",
-    "authority_id": "c1",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+    "domain": "github.io",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/1309.json",
+    "domain": "github.io",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a3",
     "status": "verified",
     "reasons": [],
     "supports": []
@@ -135,6 +191,7 @@
   "needs_human": true,
   "flags": [
    "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable",
    "Qwen: contested (authorities: Deoband's own sites (darulifta-deoband.com 403, darululoom-deoband.com 406) refuse plain HTTP; its 18-degree position is known only from a secondary ShariahBoard answer, and no Deoband timetable was found.; authorities: Dawat-e-Islami is headquartered in Karachi; its India page is computed by its own software by Ahmad Raza Khan's principles; no angle is stated on any page found.; auth)"
   ]
  }

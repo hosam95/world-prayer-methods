@@ -1,47 +1,74 @@
 {
-  "city_id": "IN/bhore",
-  "applies": "unknown",
-  "authority_id": null,
-  "new_authority": null,
-  "differs_from_country": false,
-  "edge_cases": [],
-  "claims": [
-    {
-      "authority_id": null,
-      "about": "usage",
-      "source_url": "https://patnapress.com/?p=62045",
-      "source_type": "secondary",
-      "publisher": "Patna Press",
-      "quote": "Patna: 4:57 am (Shia), 5:02 am (Sunni)",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {},
-      "retrieved_at": "2026-11-26"
-    },
-    {
-      "authority_id": "a1",
-      "about": "parameters",
-      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
-      "source_type": "secondary",
-      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
-      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {
-        "asr_school": "hanafi"
-      },
-      "retrieved_at": "2026-11-26"
-    }
-  ],
-  "findings": [],
-  "qwen_judgment": {
-    "confidence": "low",
-    "reasoning": "A short search found nothing specific to Bhore (Gopalganj district, Bihar); Bihar reports show separate Shia and Sunni Sehri times for some districts, but none for Gopalganj.",
-    "doubts": [
-      "No Bhore or Gopalganj mosque/authority timetable found; Gopalganj is not in the Patna Press district list.",
-      "No Imarat-e-Shariah (Bihar) published timetable or method found online.",
-      "Neither a1 nor a2 states Fajr/Isha angles in a primary source."
-    ],
-    "contested": false
+ "city_id": "IN/bhore",
+ "applies": "community_split",
+ "authority_id": null,
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "regional_authority",
+  "sectarian_split"
+ ],
+ "claims": [
+  {
+   "authority_id": "a4",
+   "about": "authority_scope",
+   "source_url": "https://imaratshariah.com/",
+   "source_type": "primary",
+   "publisher": "Imarat Shariah, Phulwari Sharif",
+   "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://patnapress.com/?p=62045",
+   "source_type": "secondary",
+   "publisher": "Patna Press",
+   "quote": "Patna: 4:57 am (Shia), 5:02 am (Sunni)",
+   "quote_language": "en",
+   "quote_gloss_en": "News report (no publisher of the times named) of Sehri on 2026-02-20 showing separate Shia and Sunni times in Bihar districts.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+   "source_type": "primary",
+   "publisher": "Dawat-e-Islami",
+   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+   "quote_language": "en",
+   "quote_gloss_en": "Dawat-e-Islami's India page has Shafi and Hanafi Asr/Isha columns; this city has no own page there.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-22"
   }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Bhore (26.4335 N, 84.1487 E) is in Gopalganj district, Bihar, close to the Uttar Pradesh border but on the Bihar side, so Imarat Shariah's region covers it; no Imarat or local timetable was found. The Indian community split (a1/a2, plus Shia) presumably applies; a4 is listed as the regional body but gives no times.",
+  "doubts": [
+   "Imarat Shariah (a4) covers Bihar, but neither its website (home, English index, Nashr-o-Ishaat, Masajid, Darul Ifta pages checked 2026-11-29) nor Urdu/Hindi/English searches showed any timetable, Ramadan calendar or calculation method published by it.",
+   "Gopalganj is not in the Patna Press district list.",
+   "India has no national prayer-time authority; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle; neither a1 nor a2 states Fajr/Isha angles in a primary source."
+  ],
+  "contested": false
+ }
 }

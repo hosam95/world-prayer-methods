@@ -1,23 +1,65 @@
 {
- "city_id": "IN/cape-town",
- "applies": "community_split",
- "authority_id": null,
- "new_authority": null,
- "differs_from_country": false,
- "edge_cases": [
-  "other"
- ],
- "claims": [],
- "findings": [],
- "qwen_judgment": {
-  "confidence": "low",
-  "reasoning": "Almost certainly a gazetteer error: coordinates 20.46 N, 85.88 E are Cuttack, Odisha, and no locality named 'Cape Town' in Cuttack was found; nothing about the place differs from the Indian default (community split a1/a2).",
-  "doubts": [
-   "Data error suspected: the record should probably be Cuttack (Odisha) or be dropped; no source names a 'Cape Town' locality in India.",
-   "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
-   "No Odisha state or Cuttack prayer-time authority was found."
+  "city_id": "IN/cape-town",
+  "applies": "community_split",
+  "authority_id": null,
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "sectarian_split",
+    "regional_authority",
+    "other"
   ],
-  "contested": false
- }
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+      "source_type": "secondary",
+      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+      "source_type": "primary",
+      "publisher": "Dawat-e-Islami",
+      "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+      "quote_language": "en",
+      "quote_gloss_en": "The India timetable prints both Shafi'i and Hanafi columns for Asr and Isha.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a4",
+      "about": "authority_scope",
+      "source_url": "https://imaratshariah.com/indexE.php",
+      "source_type": "primary",
+      "publisher": "Imarat Shariah, Phulwari Sharif",
+      "quote": "Bihar, Orissa & Jharkhand is a unique and un-paralleled socio religious organization of Muslim Ummah in the state of Bihar, Orissa and Jharkhand in particular",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "The record is Cuttack, Odisha (20.46 N, 85.88 E; city_corrections.json), inside Imarat Shariah's scope (a4); no timetable or method from a4 or a Cuttack mosque was found, so the India community split (a1/a2) applies.",
+    "doubts": [
+      "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+      "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
+      "Imarat Shariah (a4) covers this state, but its site (imaratshariah.com: home, Darul Ifta, Masajid, Nashr-o-Isha'at pages) has no prayer timetable, calendar or method; searches in English and Urdu found none, and no mosque here was found citing an Imarat Shariah timetable.",
+      "Record name 'Cape Town' is a UN label error; the point and population are Cuttack, Odisha (city_corrections.json). Sources searched under Cuttack.",
+      "Wikipedia-derived pages say Imarat-e-Shariah's Odisha branch became an independent entity in 1964; no website or timetable of an Odisha Imarat was found."
+    ],
+    "contested": false
+  }
 }

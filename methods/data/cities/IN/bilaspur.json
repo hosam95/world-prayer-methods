@@ -7,17 +7,33 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
   "city_id": "IN/bilaspur",
-  "applies": "unknown",
+  "applies": "community_split",
   "authority_id": null,
   "new_authority": null,
   "differs_from_country": false,
-  "edge_cases": [],
+  "edge_cases": [
+   "sectarian_split"
+  ],
   "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+    "source_type": "secondary",
+    "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+    "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-11-29"
+   },
    {
     "authority_id": "a2",
     "about": "timetable",
@@ -26,62 +42,39 @@
     "publisher": "Dawat-e-Islami",
     "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
     "quote_language": "en",
-    "quote_gloss_en": null,
+    "quote_gloss_en": "The India timetable prints both Shafi'i and Hanafi columns for Asr and Isha.",
     "supports": {},
-    "retrieved_at": "2026-11-26"
+    "retrieved_at": "2026-11-29"
    }
   ],
   "findings": [],
   "qwen_judgment": {
-   "confidence": "low",
-   "reasoning": "Dawat-e-Islami has no Bilaspur page (URL redirects); only its India page, with both Asr/Isha schools; no city-level publisher or method for Bilaspur (Chhattisgarh) was found, so the India community split (a1/a2) presumably applies unchanged.",
+   "confidence": "medium",
+   "reasoning": "The point (22.08 N, 82.15 E) is Bilaspur, Chhattisgarh (not Himachal), outside a3/a4/a5 scope; no city publisher found, so the India community split (a1/a2) applies unchanged.",
    "doubts": [
-    "A short search found no mosque, Islamic centre or body in Bilaspur publishing its own timetable or method; only aggregator sites (UrduPoint, Oneindia, IslamicFinder, gtaf.org) that compute times themselves.",
-    "India has no national prayer-time authority; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle; a1/a2 angles are not stated in a primary source."
+    "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+    "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
+    "Chhattisgarh is outside the scope of a3 (Kerala), a4 (Bihar, Odisha, Jharkhand) and a5 (Srinagar); no Chhattisgarh state body publishing prayer times was found."
    ],
    "contested": false
   }
  },
- "earlier_claims": [
-  {
-   "authority_id": "a1",
-   "about": "parameters",
-   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
-   "source_type": "secondary",
-   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
-   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
-   "quote_language": "en",
-   "quote_gloss_en": null,
-   "supports": {
-    "asr_school": "hanafi"
-   },
-   "retrieved_at": "2026-11-22"
-  }
- ],
+ "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:14Z",
+  "computed_at_utc": "2026-11-29T17:47:17Z",
   "authority_id": null,
   "authority_name": null,
   "parameters": null,
   "tier": "T4",
   "reasons": [
-   "applies = unknown"
+   "applies = community_split"
   ],
   "flags": [
-   "no authority applies"
+   "no authority applies",
+   "Qwen edge case: sectarian_split"
   ],
   "notes": [],
   "claims": [
-   {
-    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
-    "domain": "dawateislami.net",
-    "source_type": "primary",
-    "about": "timetable",
-    "authority_id": "a2",
-    "status": "verified",
-    "reasons": [],
-    "supports": []
-   },
    {
     "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
     "domain": "islamqa.org",
@@ -93,6 +86,16 @@
     "supports": [
      "asr_school"
     ]
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    }
   ]
  },
@@ -102,6 +105,7 @@
   "needs_human": true,
   "flags": [
    "no authority applies",
+   "Qwen edge case: sectarian_split",
    "Qwen: contested (authorities: Deoband's own sites (darulifta-deoband.com 403, darululoom-deoband.com 406) refuse plain HTTP; its 18-degree position is known only from a secondary ShariahBoard answer, and no Deoband timetable was found.; authorities: Dawat-e-Islami is headquartered in Karachi; its India page is computed by its own software by Ahmad Raza Khan's principles; no angle is stated on any page found.; auth)"
   ]
  }

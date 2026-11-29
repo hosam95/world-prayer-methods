@@ -1,22 +1,73 @@
 {
  "city_id": "IN/mehsi",
- "applies": "unknown",
+ "applies": "community_split",
  "authority_id": null,
  "new_authority": null,
  "differs_from_country": false,
  "edge_cases": [
+  "regional_authority",
   "sectarian_split"
  ],
- "claims": [],
+ "claims": [
+  {
+   "authority_id": "a4",
+   "about": "authority_scope",
+   "source_url": "https://imaratshariah.com/",
+   "source_type": "primary",
+   "publisher": "Imarat Shariah, Phulwari Sharif",
+   "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://patnapress.com/?p=62045",
+   "source_type": "secondary",
+   "publisher": "Patna Press",
+   "quote": "Motihari: 5:06 am",
+   "quote_language": "en",
+   "quote_gloss_en": "Sehri time on 2026-02-20 for Motihari, headquarters of East Champaran district where Mehsi lies; source of the times not named.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://patnapress.com/?p=62045",
+   "source_type": "secondary",
+   "publisher": "Patna Press",
+   "quote": "Patna: 4:57 am (Shia), 5:02 am (Sunni)",
+   "quote_language": "en",
+   "quote_gloss_en": "News report (no publisher of the times named) of Sehri on 2026-02-20 showing separate Shia and Sunni times in Bihar districts.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-22"
+  }
+ ],
  "findings": [],
  "qwen_judgment": {
   "confidence": "low",
-  "reasoning": "Mehsi is a small town in East Champaran, Bihar; short searches found no local mosque or body publishing prayer times or a method.",
+  "reasoning": "Mehsi (26.3667 N, 85.3429 E, East Champaran, Bihar) is in Imarat Shariah's region; no Imarat or local timetable was found, only an unattributed news Sehri time for Motihari (district HQ). The Indian community split (a1/a2, plus Shia) presumably applies; a4 is listed as the regional body but gives no times.",
   "doubts": [
-   "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
-   "Bihar's Imarat-e-Shariah (Phulwari Sharif) may issue Ramadan timetables for districts; none found online for East Champaran/Mehsi.",
-   "Dawat-e-Islami has no Mehsi city page."
+   "Imarat Shariah (a4) covers Bihar, but neither its website (home, English index, Nashr-o-Ishaat, Masajid, Darul Ifta pages checked 2026-11-29) nor Urdu/Hindi/English searches showed any timetable, Ramadan calendar or calculation method published by it.",
+   "The Motihari time is for the district headquarters, not Mehsi, and has no named source.",
+   "India has no national prayer-time authority; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle; neither a1 nor a2 states Fajr/Isha angles in a primary source."
   ],
   "contested": false
  }

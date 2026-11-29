@@ -7,7 +7,7 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
@@ -17,6 +17,7 @@
   "new_authority": null,
   "differs_from_country": false,
   "edge_cases": [
+   "regional_authority",
    "sectarian_split"
   ],
   "claims": [
@@ -43,17 +44,27 @@
     "quote_gloss_en": null,
     "supports": {},
     "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a4",
+    "about": "authority_scope",
+    "source_url": "https://imaratshariah.com/",
+    "source_type": "primary",
+    "publisher": "Imarat Shariah Bihar, Odisha & Jharkhand",
+    "quote": "Imarat Shariah Bihar, Odisha & Jharkhand Phulwari Sharif Patna-801505",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "A Bihar news report gives separate Shia and Sunni Sehri times for Patna on 20 Feb 2026 (Shia 5 min earlier), showing a sectarian split; it does not name who issued them or the method.",
+   "reasoning": "City is in Bihar (Patna district, state capital; Imarat Shariah's seat is Phulwari Sharif, Patna), so a4 Imarat Shariah Bihar, Odisha & Jharkhand is the regional body; no timetable or method published by it was found, so it cannot be applied and the earlier result (community_split) stands.",
    "doubts": [
-    "The Patna Press report does not name the issuing body (Imarat-e-Shariah, Phulwari Sharif, or Shia ulama).",
-    "No Imarat-e-Shariah published timetable or method found online.",
-    "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-    "Neither a1 nor a2 states its Fajr/Isha angles in a primary source."
+    "Imarat Shariah (a4) covers Bihar, but its website (imaratshariah.com: About, Activities, Dar ul Ifta, News sections) shows no prayer or Sehri/Iftar timetable or calculation method, and searches in English, Hindi and Urdu found none issued by it.",
+    "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle; neither a1 nor a2 states Fajr/Isha angles in a primary source."
    ],
    "contested": false
   }
@@ -87,7 +98,7 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:15Z",
+  "computed_at_utc": "2026-11-29T17:47:18Z",
   "authority_id": null,
   "authority_name": null,
   "parameters": null,
@@ -97,6 +108,7 @@
   ],
   "flags": [
    "no authority applies",
+   "Qwen edge case: regional_authority",
    "Qwen edge case: sectarian_split"
   ],
   "notes": [],
@@ -117,6 +129,16 @@
     "source_type": "secondary",
     "about": "timetable",
     "authority_id": null,
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://imaratshariah.com/",
+    "domain": "imaratshariah.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a4",
     "status": "verified",
     "reasons": [],
     "supports": []
@@ -151,6 +173,7 @@
   "needs_human": true,
   "flags": [
    "no authority applies",
+   "Qwen edge case: regional_authority",
    "Qwen edge case: sectarian_split",
    "Qwen: contested (authorities: Deoband's own sites (darulifta-deoband.com 403, darululoom-deoband.com 406) refuse plain HTTP; its 18-degree position is known only from a secondary ShariahBoard answer, and no Deoband timetable was found.; authorities: Dawat-e-Islami is headquartered in Karachi; its India page is computed by its own software by Ahmad Raza Khan's principles; no angle is stated on any page found.; auth)"
   ]

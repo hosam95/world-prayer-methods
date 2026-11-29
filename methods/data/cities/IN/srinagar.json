@@ -7,45 +7,22 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-26T19:49:42Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
   "city_id": "IN/srinagar",
   "applies": "city_specific",
-  "authority_id": null,
-  "new_authority": {
-   "id": "c1",
-   "name": "Anjuman Auqaf Jama Masjid Srinagar (with the Mirwaiz Foundation)",
-   "name_original": null,
-   "type": "official_timetable_publisher",
-   "scope": "city_list",
-   "regions": [],
-   "cities": [
-    "IN/srinagar"
-   ],
-   "community": null,
-   "parameters": {
-    "fajr_angle": null,
-    "isha_angle": null,
-    "isha_interval_min": null,
-    "maghrib_angle": null,
-    "maghrib_interval_min": null,
-    "asr_school": null,
-    "high_latitude_rule": null,
-    "offsets_min": null,
-    "notes": "Publishes a yearly printed calendar with daily prayer (Meeqat-us-Salaat), fasting and Zawal timings (editions reported for 2021, 2022-23, 2025). No online copy and no stated parameters found."
-   },
-   "official_timetable_url": null
-  },
-  "differs_from_country": true,
+  "authority_id": "a5",
+  "new_authority": null,
+  "differs_from_country": false,
   "edge_cases": [
    "city_timetable",
    "disputed_territory"
   ],
   "claims": [
    {
-    "authority_id": "c1",
+    "authority_id": "a5",
     "about": "timetable",
     "source_url": "https://kashmirlife.net/anjumam-auqaf-jamia-masjid-releases-annual-calendar-285231/",
     "source_type": "secondary",
@@ -57,7 +34,7 @@
     "retrieved_at": "2026-11-23"
    },
    {
-    "authority_id": "c1",
+    "authority_id": "a5",
     "about": "timetable",
     "source_url": "https://knskashmir.com/mirwaiz-foundation-launches-annual-hijri-calendar-for-1446-1447-ah-(2025-ce)-191684",
     "source_type": "secondary",
@@ -72,9 +49,10 @@
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "Srinagar's main mosque body (Anjuman Auqaf Jama Masjid / Mirwaiz Foundation) publishes its own yearly prayer-time calendar, still reported for 2025; its method is unknown, so it may or may not match a1/a2. Time zone is IST like the rest of India.",
+   "reasoning": "Srinagar's main mosque body (Anjuman Auqaf Jama Masjid / Mirwaiz Foundation, now country authority a5) publishes a yearly calendar with daily prayer timings (reported for 2022-23 and 2025; a 2026 edition was launched); its method is unknown. Time zone is IST.",
    "doubts": [
     "The calendar's Fajr/Isha angles, Asr school and offsets are unknown; no online copy found.",
+    "A 2026 edition was launched (KNS Kashmir) but the report seen does not describe its contents; a 2024 edition report gives only a bit.ly digital copy link, not opened.",
     "Jammu and Kashmir is disputed (India/Pakistan); Kashmir also has large Ahl-e-Hadith and Shia communities whose timetables were not found.",
     "No J&K Waqf Board or Grand Mufti prayer timetable found; the Grand Mufti was only seen announcing moon sighting."
    ],
@@ -110,8 +88,8 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:15Z",
-  "authority_id": "c1",
+  "computed_at_utc": "2026-11-29T17:47:18Z",
+  "authority_id": "a5",
   "authority_name": "Anjuman Auqaf Jama Masjid Srinagar (with the Mirwaiz Foundation)",
   "parameters": {
    "fajr_angle": null,
@@ -122,12 +100,11 @@
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Publishes a yearly printed calendar with daily prayer (Meeqat-us-Salaat), fasting and Zawal timings (editions reported for 2021, 2022-23, 2025). No online copy and no stated parameters found."
+   "notes": "Yearly printed calendar with daily prayer (Meeqat-us-Salaat) and Zawal timings; no online copy and no parameters found."
   },
   "tier": "T4",
   "reasons": [
-   "city-specific authority",
-   "no Fajr/Isha parameters"
+   "inherits a5 from the country (T4)"
   ],
   "flags": [
    "Qwen edge case: city_timetable",
@@ -140,7 +117,7 @@
     "domain": "kashmirlife.net",
     "source_type": "secondary",
     "about": "timetable",
-    "authority_id": "c1",
+    "authority_id": "a5",
     "status": "verified",
     "reasons": [],
     "supports": []
@@ -150,7 +127,7 @@
     "domain": "knskashmir.com",
     "source_type": "secondary",
     "about": "timetable",
-    "authority_id": "c1",
+    "authority_id": "a5",
     "status": "verified",
     "reasons": [],
     "supports": []

@@ -5,9 +5,36 @@
  "new_authority": null,
  "differs_from_country": false,
  "edge_cases": [
-  "sectarian_split"
+  "sectarian_split",
+  "regional_authority"
  ],
  "claims": [
+  {
+   "authority_id": "a4",
+   "about": "authority_scope",
+   "source_url": "https://imaratshariah.com/",
+   "source_type": "primary",
+   "publisher": "Imarat Shariah, Phulwari Sharif",
+   "quote": "Bihar, Odisha & Jharkhand",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-29"
+  },
   {
    "authority_id": "a2",
    "about": "timetable",
@@ -18,18 +45,19 @@
    "quote_language": "en",
    "quote_gloss_en": null,
    "supports": {},
-   "retrieved_at": "2026-11-26"
+   "retrieved_at": "2026-11-29"
   }
  ],
  "findings": [],
  "qwen_judgment": {
   "confidence": "low",
-  "reasoning": "No Gaya-specific mosque, city qazi or regional body timetable or method was found in a short search; Dawat-e-Islami has no Gaya city page (URL redirects), so only the Indian community split (a1/a2) can be stated.",
+  "reasoning": "City is in Bihar (Gaya district), inside the stated scope of a4 Imarat Shariah Bihar, Odisha & Jharkhand, but a4 publishes no timetable or method online; so only the India community split (a1/a2) can be stated.",
   "doubts": [
-   "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
-   "No Gaya timetable from Imarat-e-Shariah (Phulwari Sharif) or a local mosque was found; press lists (e.g. Patna Press, Feb 2026) give Gaya sehri times without naming a source, and separate Shia/Sunni sehri times for some Bihar districts.",
-   "Dawat-e-Islami's /india/gaya-prayer-times URL redirected to its world index on 2026-11-26; the India page quote is generic, not city-specific."
+   "Searched (Urdu, Hindi, English) for an Imarat Shariah prayer timetable, Nizam-ul-Auqat or sehri/iftar chart and checked imaratshariah.com (home, books, Nashr-o-Ishaat pages): none found; only aggregators (UrduPoint, OneIndia, IslamicFinder, gtaf).",
+   "a4 may issue a printed chart or Ramadan sehri/iftar list locally; none is online, so a4 cannot be used for times.",
+   "India has no national prayer-time authority; mosques follow their maslak (a1 Deobandi, a2 Barelvi, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+   "Neither a1 nor a2 states Fajr/Isha angles in a primary source.",
+   "Press lists give separate Shia/Sunni sehri times for some Bihar districts without naming a source."
   ],
   "contested": false
  }

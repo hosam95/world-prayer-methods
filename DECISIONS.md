@@ -228,3 +228,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   difference stays in the record's doubts. Which convention Shia users follow is for the owner; a printed jantri
   from a Shia institution would settle it. The country stays T4: its national bodies (MoRA, Ruet-e-Hilal) state
   no method. City answers can now name `a6` at their next check.
+- **D-029** India, regional re-check (ROADMAP step 6, open part): only cities that could fall under the regional
+  bodies added in step 3 were re-checked one by one: Samastha Kerala (a3), Imarat Shariah Bihar, Odisha &
+  Jharkhand (a4) and Jama Masjid Srinagar (a5). The 55 cities were chosen by coordinates; the agents confirmed
+  each state. The other 117 Indian cities have no new body to consider and keep their checks. Results: 8 Kerala
+  cities are covered by the Samastha-approved per-town table, which states no angles. The Bihar, Jharkhand and
+  Odisha cities fall in Imarat Shariah's region, but it publishes no timetable or method online. Srinagar follows
+  the Jama Masjid yearly calendar (method unknown). Border cities in Tamil Nadu, Karnataka, West Bengal,
+  Chhattisgarh and Uttar Pradesh stay split between Deoband and Dawat-e-Islami. No tier changed (all 172 T4).
+  Leads for later: an independent Imarat-e-Shariah for Odisha (since 1964; nothing online found); the
+  coordinates and population of IN/rajmahal look like a wider area.

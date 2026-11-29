@@ -1,20 +1,36 @@
 {
-  "city_id": "IN/begusarai",
-  "applies": "unknown",
-  "authority_id": null,
-  "new_authority": null,
-  "differs_from_country": false,
-  "edge_cases": [],
-  "claims": [],
-  "findings": [],
-  "qwen_judgment": {
-    "confidence": "low",
-    "reasoning": "No city-level evidence was found for Begusarai: no local mosque, Islamic centre or regional body publishing times or a method. Presumably the country-level Sunni Hanafi community split (a1/a2) applies, but nothing quotable confirms it.",
-    "doubts": [
-      "No mosque, Islamic centre or regional body was found publishing its own timetable or stating its method for this city in a short search (about 3 searches); only aggregator sites (UrduPoint, OneIndia, GTAF, IslamicFinder) that use Karachi 18/18 by default.",
-      "Imarat-e-Shariah (Phulwari Sharif), the regional body for Bihar, was searched but no published prayer timetable or method was found online.",
-      "Dawat-e-Islami has no city page for Begusarai (URL redirects)."
-    ],
-    "contested": false
+ "city_id": "IN/begusarai",
+ "applies": "unknown",
+ "authority_id": null,
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "regional_authority"
+ ],
+ "claims": [
+  {
+   "authority_id": "a4",
+   "about": "authority_scope",
+   "source_url": "https://imaratshariah.com/",
+   "source_type": "primary",
+   "publisher": "Imarat Shariah, Phulwari Sharif",
+   "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
   }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Begusarai (25.45 N, 86.05 E) is in Bihar, within the scope of the regional body a4 Imarat Shariah, but a4 publishes no timetable or method found online, so it gives no times for this city; the Indian community split (a1/a2) presumably still applies.",
+  "doubts": [
+   "Re-check 2026-11-29: imaratshariah.com (menu: About, Activity, Academic, Darul Ifta, Darul Qaza, Naqeeb, Gallery...) has no prayer-time, auqat or sehri/iftar page; searches in English, Urdu and Hindi found no timetable, perpetual chart (naqsha) or calculation method issued by Imarat Shariah (a4).",
+   "No mosque, Islamic centre or regional body was found publishing its own timetable or stating its method for this city in a short search (about 3 searches); only aggregator sites (UrduPoint, OneIndia, GTAF, IslamicFinder) that use Karachi 18/18 by default.",
+   "Dawat-e-Islami has no city page for Begusarai (URL redirects).",
+   "Whether mosques in this city follow an Imarat Shariah (a4) printed chart offline is unknown."
+  ],
+  "contested": false
+ }
 }

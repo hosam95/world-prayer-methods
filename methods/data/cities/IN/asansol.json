@@ -7,17 +7,33 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
   "city_id": "IN/asansol",
-  "applies": "unknown",
+  "applies": "community_split",
   "authority_id": null,
   "new_authority": null,
   "differs_from_country": false,
-  "edge_cases": [],
+  "edge_cases": [
+   "sectarian_split"
+  ],
   "claims": [
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+    "source_type": "secondary",
+    "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+    "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "asr_school": "hanafi"
+    },
+    "retrieved_at": "2026-11-29"
+   },
    {
     "authority_id": "a2",
     "about": "timetable",
@@ -28,60 +44,38 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-26"
+    "retrieved_at": "2026-11-29"
    }
   ],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "A short search found no mosque, Islamic centre or body publishing prayer times for Asansol; Dawat-e-Islami has no city page for it (its India list does not include Asansol), only third-party calculator sites.",
+   "reasoning": "City is in West Bengal (Paschim Bardhaman district); none of India's regional bodies (a3 Kerala, a4 Bihar/Odisha/Jharkhand, a5 Srinagar) covers West Bengal, and no city timetable publisher was found, so only the India community split (a1/a2) applies.",
    "doubts": [
-    "Which method Asansol's mosques follow (a1 Deobandi, a2 Barelvi or another body) is not documented online.",
-    "Only secondary calculator sites (UrduPoint, HamariWeb, OneIndia) list times for this city; they are not evidence."
+    "No West Bengal or city body publishing prayer times for this city was found; only aggregators.",
+    "India has no national prayer-time authority; mosques follow their maslak (a1 Deobandi, a2 Barelvi, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+    "Neither a1 nor a2 states Fajr/Isha angles in a primary source.",
+    "Asansol borders Jharkhand (Dhanbad); a4's scope ends at the state border."
    ],
    "contested": false
   }
  },
- "earlier_claims": [
-  {
-   "authority_id": "a1",
-   "about": "parameters",
-   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
-   "source_type": "secondary",
-   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
-   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
-   "quote_language": "en",
-   "quote_gloss_en": null,
-   "supports": {
-    "asr_school": "hanafi"
-   },
-   "retrieved_at": "2026-11-22"
-  }
- ],
+ "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:13Z",
+  "computed_at_utc": "2026-11-29T17:47:16Z",
   "authority_id": null,
   "authority_name": null,
   "parameters": null,
   "tier": "T4",
   "reasons": [
-   "applies = unknown"
+   "applies = community_split"
   ],
   "flags": [
-   "no authority applies"
+   "no authority applies",
+   "Qwen edge case: sectarian_split"
   ],
   "notes": [],
   "claims": [
-   {
-    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
-    "domain": "dawateislami.net",
-    "source_type": "primary",
-    "about": "timetable",
-    "authority_id": "a2",
-    "status": "verified",
-    "reasons": [],
-    "supports": []
-   },
    {
     "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
     "domain": "islamqa.org",
@@ -93,6 +87,16 @@
     "supports": [
      "asr_school"
     ]
+   },
+   {
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "domain": "dawateislami.net",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    }
   ]
  },
@@ -102,6 +106,7 @@
   "needs_human": true,
   "flags": [
    "no authority applies",
+   "Qwen edge case: sectarian_split",
    "Qwen: contested (authorities: Deoband's own sites (darulifta-deoband.com 403, darululoom-deoband.com 406) refuse plain HTTP; its 18-degree position is known only from a secondary ShariahBoard answer, and no Deoband timetable was found.; authorities: Dawat-e-Islami is headquartered in Karachi; its India page is computed by its own software by Ahmad Raza Khan's principles; no angle is stated on any page found.; auth)"
   ]
  }

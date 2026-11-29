@@ -7,56 +7,20 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
   "city_id": "IN/rourkela",
-  "applies": "unknown",
+  "applies": "community_split",
   "authority_id": null,
-  "new_authority": {
-   "id": "c1",
-   "name": "Imarat Shariah Bihar, Odisha & Jharkhand",
-   "name_original": "امارت شرعیہ بہار، اڈیشہ و جھارکھنڈ",
-   "type": "religious_council",
-   "scope": "region",
-   "regions": [
-    "Bihar",
-    "Odisha",
-    "Jharkhand"
-   ],
-   "cities": [],
-   "community": "Sunni (mainly Deobandi)",
-   "parameters": {
-    "fajr_angle": null,
-    "isha_angle": null,
-    "isha_interval_min": null,
-    "maghrib_angle": null,
-    "maghrib_interval_min": null,
-    "asr_school": null,
-    "high_latitude_rule": null,
-    "offsets_min": null,
-    "notes": "Regional Sunni religious body whose stated scope includes Odisha. No prayer timetable or calculation method published by it was found; recorded only as a candidate regional reference, not as evidence that it sets times."
-   },
-   "official_timetable_url": null
-  },
+  "new_authority": null,
   "differs_from_country": false,
   "edge_cases": [
+   "sectarian_split",
    "regional_authority"
   ],
   "claims": [
-   {
-    "authority_id": "c1",
-    "about": "authority_scope",
-    "source_url": "https://imaratshariah.com/",
-    "source_type": "primary",
-    "publisher": "Imarat Shariah, Phulwari Sharif",
-    "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
-    "quote_language": "en",
-    "quote_gloss_en": null,
-    "supports": {},
-    "retrieved_at": "2026-11-26"
-   },
    {
     "authority_id": "a1",
     "about": "parameters",
@@ -69,70 +33,75 @@
     "supports": {
      "asr_school": "hanafi"
     },
-    "retrieved_at": "2026-11-26"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+    "source_type": "primary",
+    "publisher": "Dawat-e-Islami",
+    "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+    "quote_language": "en",
+    "quote_gloss_en": "The India timetable prints both Shafi'i and Hanafi columns for Asr and Isha.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a4",
+    "about": "authority_scope",
+    "source_url": "https://imaratshariah.com/indexE.php",
+    "source_type": "primary",
+    "publisher": "Imarat Shariah, Phulwari Sharif",
+    "quote": "Bihar, Orissa & Jharkhand is a unique and un-paralleled socio religious organization of Muslim Ummah in the state of Bihar, Orissa and Jharkhand in particular",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "findings": [],
   "qwen_judgment": {
-   "confidence": "low",
-   "reasoning": "Imarat Shariah's stated scope covers Odisha, but no timetable or method from it, or from any Rourkela mosque, was found; only UrduPoint (Karachi method, Hanafi Asr, not evidence). The India community split (a1/a2) presumably applies.",
+   "confidence": "medium",
+   "reasoning": "Rourkela is in Odisha (Sundargarh), inside Imarat Shariah's stated scope (a4), but no timetable or method from a4 or a local mosque was found; the India community split (a1/a2) applies.",
    "doubts": [
-    "Imarat Shariah may publish a printed Nizam-ul-Auqat for its region; none found online.",
-    "Neither a1 nor a2 states Fajr/Isha angles in a primary source.",
-    "Dawat-e-Islami pages were not used: they redirect or serve IP-based content to the fetcher."
+    "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+    "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
+    "Imarat Shariah (a4) covers this state, but its site (imaratshariah.com: home, Darul Ifta, Masajid, Nashr-o-Isha'at pages) has no prayer timetable, calendar or method; searches in English and Urdu found none, and no mosque here was found citing an Imarat Shariah timetable."
    ],
    "contested": false
   }
  },
  "earlier_claims": [
   {
-   "authority_id": "a2",
-   "about": "timetable",
-   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://imaratshariah.com/",
    "source_type": "primary",
-   "publisher": "Dawat-e-Islami",
-   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+   "publisher": "Imarat Shariah, Phulwari Sharif",
+   "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
    "quote_language": "en",
    "quote_gloss_en": null,
    "supports": {},
-   "retrieved_at": "2026-11-22"
+   "retrieved_at": "2026-11-26"
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:15Z",
-  "authority_id": "c1",
-  "authority_name": "Imarat Shariah Bihar, Odisha & Jharkhand",
-  "parameters": {
-   "fajr_angle": null,
-   "isha_angle": null,
-   "isha_interval_min": null,
-   "maghrib_angle": null,
-   "maghrib_interval_min": null,
-   "asr_school": null,
-   "high_latitude_rule": null,
-   "offsets_min": null,
-   "notes": "Regional Sunni religious body whose stated scope includes Odisha. No prayer timetable or calculation method published by it was found; recorded only as a candidate regional reference, not as evidence that it sets times."
-  },
+  "computed_at_utc": "2026-11-29T17:47:18Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
   "tier": "T4",
   "reasons": [
-   "city-specific authority",
-   "no Fajr/Isha parameters"
+   "applies = community_split"
   ],
   "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split",
    "Qwen edge case: regional_authority"
   ],
   "notes": [],
   "claims": [
-   {
-    "source_url": "https://imaratshariah.com/",
-    "domain": "imaratshariah.com",
-    "source_type": "primary",
-    "about": "authority_scope",
-    "authority_id": "c1",
-    "status": "verified",
-    "reasons": [],
-    "supports": []
-   },
    {
     "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
     "domain": "islamqa.org",
@@ -154,6 +123,16 @@
     "status": "verified",
     "reasons": [],
     "supports": []
+   },
+   {
+    "source_url": "https://imaratshariah.com/indexE.php",
+    "domain": "imaratshariah.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    }
   ]
  },
@@ -162,6 +141,8 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
+   "no authority applies",
+   "Qwen edge case: sectarian_split",
    "Qwen edge case: regional_authority",
    "Qwen: contested (authorities: Deoband's own sites (darulifta-deoband.com 403, darululoom-deoband.com 406) refuse plain HTTP; its 18-degree position is known only from a secondary ShariahBoard answer, and no Deoband timetable was found.; authorities: Dawat-e-Islami is headquartered in Karachi; its India page is computed by its own software by Ahmad Raza Khan's principles; no angle is stated on any page found.; auth)"
   ]

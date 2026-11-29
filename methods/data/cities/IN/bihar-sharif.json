@@ -7,7 +7,7 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-27T08:01:54Z"
+  "split_at_utc": "2026-11-29T17:46:40Z"
  },
  "schema_errors": [],
  "qwen": {
@@ -16,7 +16,9 @@
   "authority_id": null,
   "new_authority": null,
   "differs_from_country": false,
-  "edge_cases": [],
+  "edge_cases": [
+   "regional_authority"
+  ],
   "claims": [
    {
     "authority_id": "a2",
@@ -29,16 +31,29 @@
     "quote_gloss_en": null,
     "supports": {},
     "retrieved_at": "2026-11-26"
+   },
+   {
+    "authority_id": "a4",
+    "about": "authority_scope",
+    "source_url": "https://imaratshariah.com/",
+    "source_type": "primary",
+    "publisher": "Imarat Shariah, Phulwari Sharif",
+    "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "Dawat-e-Islami has no Bihar Sharif page (URL redirects); only its India page, with both Asr/Isha schools; no city-level publisher or method for Bihar Sharif (Bihar) was found, so the India community split (a1/a2) presumably applies unchanged.",
+   "reasoning": "Bihar Sharif (25.20 N, 85.52 E) is the Nalanda district seat in Bihar, within the scope of the regional body a4 Imarat Shariah, but a4 publishes no timetable or method found online, so it gives no times for this city; the Indian community split (a1/a2) presumably still applies.",
    "doubts": [
+    "Re-check 2026-11-29: imaratshariah.com (menu: About, Activity, Academic, Darul Ifta, Darul Qaza, Naqeeb, Gallery...) has no prayer-time, auqat or sehri/iftar page; searches in English, Urdu and Hindi found no timetable, perpetual chart (naqsha) or calculation method issued by Imarat Shariah (a4).",
     "A short search found no mosque, Islamic centre or body in Bihar Sharif publishing its own timetable or method; only aggregator sites (UrduPoint, Oneindia, IslamicFinder, gtaf.org) that compute times themselves.",
     "India has no national prayer-time authority; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle; a1/a2 angles are not stated in a primary source.",
-    "Imarat-e-Shariah (Phulwari Sharif), the Muslim religious body for Bihar, Jharkhand and Odisha, was not found publishing a prayer timetable online; not checked further."
+    "Whether mosques in this city follow an Imarat Shariah (a4) printed chart offline is unknown."
    ],
    "contested": false
   }
@@ -60,7 +75,7 @@
   }
  ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:40:13Z",
+  "computed_at_utc": "2026-11-29T17:47:17Z",
   "authority_id": null,
   "authority_name": null,
   "parameters": null,
@@ -69,7 +84,8 @@
    "applies = unknown"
   ],
   "flags": [
-   "no authority applies"
+   "no authority applies",
+   "Qwen edge case: regional_authority"
   ],
   "notes": [],
   "claims": [
@@ -79,6 +95,16 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://imaratshariah.com/",
+    "domain": "imaratshariah.com",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a4",
     "status": "verified",
     "reasons": [],
     "supports": []
@@ -103,6 +129,7 @@
   "needs_human": true,
   "flags": [
    "no authority applies",
+   "Qwen edge case: regional_authority",
    "Qwen: contested (authorities: Deoband's own sites (darulifta-deoband.com 403, darululoom-deoband.com 406) refuse plain HTTP; its 18-degree position is known only from a secondary ShariahBoard answer, and no Deoband timetable was found.; authorities: Dawat-e-Islami is headquartered in Karachi; its India page is computed by its own software by Ahmad Raza Khan's principles; no angle is stated on any page found.; auth)"
   ]
  }

@@ -1,61 +1,74 @@
 {
-  "city_id": "IN/bettiah",
-  "applies": "community_split",
-  "authority_id": null,
-  "new_authority": null,
-  "differs_from_country": false,
-  "edge_cases": [
-    "sectarian_split"
-  ],
-  "claims": [
-    {
-      "authority_id": null,
-      "about": "timetable",
-      "source_url": "https://patnapress.com/?p=62045",
-      "source_type": "secondary",
-      "publisher": "Patna Press",
-      "quote": "West Champaran: 5:01 am",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {},
-      "retrieved_at": "2026-11-26"
-    },
-    {
-      "authority_id": null,
-      "about": "usage",
-      "source_url": "https://patnapress.com/?p=62045",
-      "source_type": "secondary",
-      "publisher": "Patna Press",
-      "quote": "Patna: 4:57 am (Shia), 5:02 am (Sunni)",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {},
-      "retrieved_at": "2026-11-26"
-    },
-    {
-      "authority_id": "a1",
-      "about": "parameters",
-      "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
-      "source_type": "secondary",
-      "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
-      "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
-      "quote_language": "en",
-      "quote_gloss_en": null,
-      "supports": {
-        "asr_school": "hanafi"
-      },
-      "retrieved_at": "2026-11-26"
-    }
-  ],
-  "findings": [],
-  "qwen_judgment": {
-    "confidence": "low",
-    "reasoning": "Bettiah is the seat of West Champaran; a Bihar news report lists a single Sehri time for West Champaran but separate Shia and Sunni times for Patna, showing a sectarian split in Bihar; the issuing authority is not named.",
-    "doubts": [
-      "The Patna Press report does not name who issued the times (Imarat-e-Shariah or others).",
-      "No Imarat-e-Shariah (Phulwari Sharif) published timetable or method found online.",
-      "Neither a1 nor a2 states Fajr/Isha angles in a primary source."
-    ],
-    "contested": false
+ "city_id": "IN/bettiah",
+ "applies": "community_split",
+ "authority_id": null,
+ "new_authority": null,
+ "differs_from_country": false,
+ "edge_cases": [
+  "sectarian_split",
+  "regional_authority"
+ ],
+ "claims": [
+  {
+   "authority_id": "a4",
+   "about": "authority_scope",
+   "source_url": "https://imaratshariah.com/",
+   "source_type": "primary",
+   "publisher": "Imarat Shariah Bihar, Odisha & Jharkhand",
+   "quote": "Imarat Shariah Bihar, Odisha & Jharkhand Phulwari Sharif Patna-801505",
+   "quote_language": "en",
+   "quote_gloss_en": "The body's own site names its jurisdiction as Bihar, Odisha and Jharkhand, seated at Phulwari Sharif, Patna.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": null,
+   "about": "timetable",
+   "source_url": "https://patnapress.com/?p=62045",
+   "source_type": "secondary",
+   "publisher": "Patna Press",
+   "quote": "West Champaran: 5:01 am",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://patnapress.com/?p=62045",
+   "source_type": "secondary",
+   "publisher": "Patna Press",
+   "quote": "Patna: 4:57 am (Shia), 5:02 am (Sunni)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-26"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-26"
   }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Bettiah (West Champaran district) lies inside Bihar, the core jurisdiction of Imarat Shariah (a4); a4 publishes no timetable or method found online, so the evidence only supports the Indian community split (a1/a2), with a4 as a possible regional reference.",
+  "doubts": [
+   "Imarat Shariah (a4) covers Bihar, but its site (homepage, Darul Iftaa and Masajid pages, fetched 2026-11-29) shows no prayer or sehri/iftar timetable or method, and searches in English and Urdu found none, so whether Bihar mosques use an a4 timetable is unknown.",
+   "A Bihar news report (Patna Press) prints separate Shia and Sunni sehri times for some districts without naming the issuer.",
+   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source."
+  ],
+  "contested": false
+ }
 }

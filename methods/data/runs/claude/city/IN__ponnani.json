@@ -1,28 +1,84 @@
 {
   "city_id": "IN/ponnani",
   "applies": "regional",
-  "authority_id": null,
-  "new_authority": {
-    "id": "c1", "name": "Samastha Kerala Jamiyyathul Ulama", "name_original": "സമസ്ത കേരള ജംഇയ്യത്തുൽ ഉലമ",
-    "type": "religious_council", "scope": "region", "regions": ["Kerala"], "cities": [], "community": "Sunni Shafi'i",
-    "parameters": {"fajr_angle": null, "isha_angle": null, "isha_interval_min": null, "maghrib_angle": null,
-                   "maghrib_interval_min": null, "asr_school": null, "high_latitude_rule": null,
-                   "offsets_min": null, "notes": "Samastha states Kerala Muslims follow the Shafi'i school (which would mean the earlier Asr, shadow 1x), unlike the Hanafi a1/a2; the quote does not mention Asr, so asr_school is left null. No Samastha prayer timetable or Fajr/Isha angles found."},
-    "official_timetable_url": null
-  },
-  "differs_from_country": true,
-  "edge_cases": ["regional_authority"],
+  "authority_id": "a3",
+  "new_authority": null,
+  "differs_from_country": false,
+  "edge_cases": [
+    "regional_authority",
+    "city_timetable"
+  ],
   "claims": [
-    {"authority_id": "c1", "about": "authority_scope", "source_url": "https://samastha.info/about", "source_type": "primary",
-     "publisher": "Samastha Kerala Jamiyyathul Ulama",
-     "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
-     "quote_language": "en", "quote_gloss_en": null, "supports": {}, "retrieved_at": "2026-11-23"}
+    {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://samastha.info/about",
+      "source_type": "primary",
+      "publisher": "Samastha Kerala Jamiyyathul Ulama",
+      "quote": "In contrast to the rest of Muslims in India, Kerala Muslims observe the Shafi’i school of law.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://www.musthafadarimikaripur.com",
+      "source_type": "primary",
+      "publisher": "Dr. Musthafa Darimi Karipur (timetable author)",
+      "quote": "Keralathile sunni vibhagangal upayogikkunna niskara samayangal krityamayi ariyanulla Malayalam calendar",
+      "quote_language": "ml",
+      "quote_gloss_en": "A Malayalam calendar to know exactly the prayer times used by the Sunni groups of Kerala.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+      "source_type": "secondary",
+      "publisher": "KERALA-AZAN-DATA (third-party digitisation on GitHub)",
+      "quote": "Prepared with the approval of the Samastha Kerala Islam Matha Vidyabhyasa Board",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/",
+      "source_type": "secondary",
+      "publisher": "KERALA-AZAN-DATA (third-party digitisation on GitHub)",
+      "quote": "These timings are intended for use in all Masjids for Baang (Azaan) and Prayer",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://its-me-nishmal.github.io/KERALA-AZAN-DATA/516.json",
+      "source_type": "secondary",
+      "publisher": "KERALA-AZAN-DATA (location 516 = Ponnani, district Malappuram)",
+      "quote": "\"date\": \"01-01\", \"fajr\": \"5:21\", \"sunrise\": \"6:45\", \"dhuhr\": \"12:33\", \"asr\": \"3:50\", \"maghrib\": \"6:18\", \"isha\": \"7:32\"",
+      "quote_language": "en",
+      "quote_gloss_en": "Ponnani, 1 January: Fajr, sunrise, Dhuhr, Asr, Maghrib, Isha (12-hour clock, no AM/PM).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
   ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "medium",
-    "reasoning": "Ponnani (Malappuram, Kerala) is a historic centre of Kerala's Shafi'i Sunni community; Samastha's own site says Kerala Muslims follow the Shafi'i school, unlike the Hanafi a1/a2, so at least Asr differs. No city-specific timetable found.",
-    "doubts": ["No Samastha or Kerala timetable with Fajr/Isha angles or offsets found in Malayalam or English searches.", "Kerala almanacs (Arabic-Malayalam, e.g. Thirurangadi press tables) traditionally give prayer times, but their method is unknown.", "Samastha split in 1989 (EK and AP factions) and a Mujahid (Salafi) minority exists; whether their timetables differ was not checked."],
+    "reasoning": "Ponnani is in Kerala (Malappuram district); the Samastha-approved Darimi Karipur perpetual table (a3) lists it as its own location 516, so a3 applies rather than the Hanafi a1/a2.",
+    "doubts": [
+      "a3 states no Fajr/Isha angles, Asr rule or precaution minutes; the times are a perpetual per-town table only (back-calculation in the IN record is not evidence).",
+      "The Samastha approval and per-town table are known from the author's site and a third-party GitHub digitisation, not from a samastha.info page or the original PDF.",
+      "Other Kerala communities (Samastha AP/Kanthapuram faction, Mujahid/KNM, Jamaat-e-Islami) may use different calendars; not compared."
+    ],
     "contested": false
   }
 }

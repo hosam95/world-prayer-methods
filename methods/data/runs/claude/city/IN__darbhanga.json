@@ -1,13 +1,50 @@
 {
  "city_id": "IN/darbhanga",
- "applies": "unknown",
+ "applies": "community_split",
  "authority_id": null,
  "new_authority": null,
  "differs_from_country": false,
  "edge_cases": [
+  "regional_authority",
   "sectarian_split"
  ],
  "claims": [
+  {
+   "authority_id": "a4",
+   "about": "authority_scope",
+   "source_url": "https://imaratshariah.com/",
+   "source_type": "primary",
+   "publisher": "Imarat Shariah, Phulwari Sharif",
+   "quote": "Imarat Shariah Bihar, Odisha & Jharkhand",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://patnapress.com/?p=62045",
+   "source_type": "secondary",
+   "publisher": "Patna Press",
+   "quote": "Darbhanga: 4:54 am",
+   "quote_language": "en",
+   "quote_gloss_en": "Sehri time for Darbhanga on 2026-02-20 in a Patna Press list; the source of the times is not named and no Shia/Sunni split is given for Darbhanga.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": null,
+   "about": "usage",
+   "source_url": "https://patnapress.com/?p=62045",
+   "source_type": "secondary",
+   "publisher": "Patna Press",
+   "quote": "Patna: 4:57 am (Shia), 5:02 am (Sunni)",
+   "quote_language": "en",
+   "quote_gloss_en": "News report (no publisher of the times named) of Sehri on 2026-02-20 showing separate Shia and Sunni times in Bihar districts.",
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  },
   {
    "authority_id": "a2",
    "about": "timetable",
@@ -16,20 +53,33 @@
    "publisher": "Dawat-e-Islami",
    "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
    "quote_language": "en",
-   "quote_gloss_en": "Dawat-e-Islami's India timetable lists both Shafi and Hanafi Asr and Isha columns; this city is not among the cities listed on that page and its city page (/darbhanga-prayer-times) redirected away on 2026-11-26.",
+   "quote_gloss_en": "Dawat-e-Islami's India page has Shafi and Hanafi Asr/Isha columns; this city has no own page there.",
    "supports": {},
-   "retrieved_at": "2026-11-26"
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-22"
   }
  ],
  "findings": [],
  "qwen_judgment": {
   "confidence": "low",
-  "reasoning": "A short search found no mosque, Islamic centre or body in Darbhanga (Bihar) publishing prayer times or a calculation method; only third-party calculators (UrduPoint, OneIndia, athkarapp, app2mob) appeared. The Indian community split (a1/a2) presumably applies but nothing city-level confirms it.",
+  "reasoning": "Darbhanga (Bihar) is in Imarat Shariah's region, but Imarat publishes no timetable found online; a news Sehri list for Darbhanga names no publisher. The Indian community split (a1/a2, plus Shia) presumably applies; a4 is listed as the regional body but gives no times.",
   "doubts": [
-   "India has no national or state prayer-time authority found; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
-   "Neither a1 nor a2 states its Fajr/Isha angles in a primary source.",
-   "Imarat-e-Shariah (Bihar, Odisha, Jharkhand) is a regional body that might publish times, but no Darbhanga or Imarat timetable/method page was found.",
-   "Only secondary calculator sites were found for this city; they disagree with each other and are not evidence."
+   "Imarat Shariah (a4) covers Bihar, but neither its website (home, English index, Nashr-o-Ishaat, Masajid, Darul Ifta pages checked 2026-11-29) nor Urdu/Hindi/English searches showed any timetable, Ramadan calendar or calculation method published by it.",
+   "The Patna Press Darbhanga Sehri time has no named source and cannot be tied to a1, a2 or a4.",
+   "India has no national prayer-time authority; mosques follow their maslak (Deobandi a1, Barelvi a2, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle; neither a1 nor a2 states Fajr/Isha angles in a primary source."
   ],
   "contested": false
  }

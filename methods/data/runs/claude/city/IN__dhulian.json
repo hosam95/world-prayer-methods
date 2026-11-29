@@ -1,18 +1,50 @@
 {
  "city_id": "IN/dhulian",
- "applies": "unknown",
+ "applies": "community_split",
  "authority_id": null,
  "new_authority": null,
  "differs_from_country": false,
- "edge_cases": [],
- "claims": [],
+ "edge_cases": [
+  "sectarian_split"
+ ],
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://islamqa.org/hanafi/darulifta-deoband/110341/can-shafi-is-join-asr-jamah-without-repeating-in-hanafi-time-can-they-lead-as-imam-in-shafi-i-time/",
+   "source_type": "secondary",
+   "publisher": "Darul Ifta Darul Uloom Deoband answer via IslamQA.org",
+   "quote": "But according to Hanafi Fiqh the preferred time and practice is that the time of Asr starts at mithl thani (when the shadow of an object becomes double of its size).",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "asr_school": "hanafi"
+   },
+   "retrieved_at": "2026-11-29"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.dawateislami.net/prayer-times/world/india",
+   "source_type": "primary",
+   "publisher": "Dawat-e-Islami",
+   "quote": "Fajr Sunrise Dahwa-e-Kubra Zuhr Asr(Shafi) Asr(Hanafi) Maghrib Isha(Shafi) Isha(Hanafi)",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-29"
+  }
+ ],
  "findings": [],
  "qwen_judgment": {
   "confidence": "low",
-  "reasoning": "Searches found only mosque listings without timetables (e.g. Gajinagar Jame Masjid) and calculator sites (Almosaly, pray.zone); Dawat-e-Islami has no Dhulian city page.",
+  "reasoning": "City is in West Bengal (Murshidabad district); none of India's regional bodies (a3 Kerala, a4 Bihar/Odisha/Jharkhand, a5 Srinagar) covers West Bengal, and no city timetable publisher was found, so only the India community split (a1/a2) applies.",
   "doubts": [
-   "Which method Dhulian's mosques follow (a1 Deobandi, a2 Barelvi or another body) is not documented online.",
-   "Third-party calculator sites list differing times for this city; they are not evidence."
+   "No West Bengal or city body publishing prayer times for this city was found; only aggregators.",
+   "India has no national prayer-time authority; mosques follow their maslak (a1 Deobandi, a2 Barelvi, Ahl-e-Hadith, Shia), which can differ in Asr school and Isha angle.",
+   "Neither a1 nor a2 states Fajr/Isha angles in a primary source.",
+   "Dhulian is across the Ganga from Jharkhand's Sahibganj district; a4's scope ends at the state border.",
+   "The listed point (24.7574, 87.9349) is near Farakka; Murshidabad district is Muslim-majority, still no local publisher found."
   ],
   "contested": false
  }
