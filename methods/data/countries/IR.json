@@ -102,10 +102,10 @@
   "params": {
    "a1": {
     "run": {
-     "dir": "data\\runs\\params",
+     "dir": "data\\runs\\claude-params",
      "attempts": 1,
-     "secs": 568,
-     "split_at_utc": "2026-10-27T10:31:47Z"
+     "secs": null,
+     "split_at_utc": "2026-11-29T18:21:11Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -119,7 +119,7 @@
       "asr_school": "standard",
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one)."
+      "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one). Official timetable (Tehran 1404 PDF, Institute of Geophysics) lists Fajr, sunrise, Dhuhr, sunset, Maghrib and midnight only; no Asr or Isha column, and no precaution note on the sheet. The live site calendar.ut.ac.ir sits behind an ArvanCloud browser check, so the claim cites the Wayback Machine copy of the authority's own PDF."
      },
      "official_timetable_url": "https://calendar.ut.ac.ir/",
      "claims": [
@@ -146,9 +146,7 @@
        "quote": "معیار در مغرب را ذهاب حمرۀ مشرقیه یا رسیدن آن بالای سر دانسته‌اند. اتفاقا دربارۀ این هم در شورای تقویم بحث و بررسی شد و چهار و نیم درجه زاویه انحطاط خورشید از افق را معیار متوسط زمان مغرب دانسته‌اند.",
        "quote_language": "fa",
        "quote_gloss_en": "The criterion for Maghrib is taken to be the disappearance of the eastern redness (or its passing overhead). On this too the Calendar Council discussed and considered an angle of 4.5 degrees depression of the sun below the horizon as the average criterion for Maghrib time.",
-       "supports": {
-        "maghrib_angle": 4.5
-       },
+       "supports": {},
        "retrieved_at": "2026-07-07"
       },
       {
@@ -220,6 +218,18 @@
         "asr_school": "standard"
        },
        "retrieved_at": "2026-07-07"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://web.archive.org/web/20250615154317id_/https://calendar.ut.ac.ir/documents/2139738/46899016/Tehran1404.pdf/7e6f68c1-40fb-00a1-e45c-52a6a06b7b55",
+       "source_type": "primary",
+       "publisher": "Institute of Geophysics, University of Tehran (Calendar Center), archived copy of its own PDF",
+       "quote": "1404  سال   فروردين   در  تهران  شرعي اوقات",
+       "quote_language": "fa",
+       "quote_gloss_en": "Religious (prayer) times of Tehran in Farvardin, year 1404 (pypdf extracts the RTL heading in reversed word order: 'اوقات شرعی تهران در فروردین سال 1404'). 12 monthly pages, columns: Fajr adhan, sunrise, Dhuhr adhan, sunset, Maghrib adhan, midnight; no Asr or Isha column. Coordinates printed: 35/70 N, 51/42 E.",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [
@@ -320,7 +330,7 @@
      "asr_school": "standard",
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one)."
+     "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one). Official timetable (Tehran 1404 PDF, Institute of Geophysics) lists Fajr, sunrise, Dhuhr, sunset, Maghrib and midnight only; no Asr or Isha column, and no precaution note on the sheet. The live site calendar.ut.ac.ir sits behind an ArvanCloud browser check, so the claim cites the Wayback Machine copy of the authority's own PDF."
     }
    },
    {
@@ -406,9 +416,7 @@
     "quote": "معیار در مغرب را ذهاب حمرۀ مشرقیه یا رسیدن آن بالای سر دانسته‌اند. اتفاقا دربارۀ این هم در شورای تقویم بحث و بررسی شد و چهار و نیم درجه زاویه انحطاط خورشید از افق را معیار متوسط زمان مغرب دانسته‌اند.",
     "quote_language": "fa",
     "quote_gloss_en": "The criterion for Maghrib is taken to be the disappearance of the eastern redness (or its passing overhead). On this too the Calendar Council discussed and considered an angle of 4.5 degrees depression of the sun below the horizon as the average criterion for Maghrib time.",
-    "supports": {
-     "maghrib_angle": 4.5
-    },
+    "supports": {},
     "retrieved_at": "2026-07-07"
    },
    {
@@ -480,6 +488,18 @@
      "asr_school": "standard"
     },
     "retrieved_at": "2026-07-07"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://web.archive.org/web/20250615154317id_/https://calendar.ut.ac.ir/documents/2139738/46899016/Tehran1404.pdf/7e6f68c1-40fb-00a1-e45c-52a6a06b7b55",
+    "source_type": "primary",
+    "publisher": "Institute of Geophysics, University of Tehran (Calendar Center), archived copy of its own PDF",
+    "quote": "1404  سال   فروردين   در  تهران  شرعي اوقات",
+    "quote_language": "fa",
+    "quote_gloss_en": "Religious (prayer) times of Tehran in Farvardin, year 1404 (pypdf extracts the RTL heading in reversed word order: 'اوقات شرعی تهران در فروردین سال 1404'). 12 monthly pages, columns: Fajr adhan, sunrise, Dhuhr adhan, sunset, Maghrib adhan, midnight; no Asr or Isha column. Coordinates printed: 35/70 N, 51/42 E.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "city_exceptions": [],
@@ -521,14 +541,13 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:47:00Z",
+  "computed_at_utc": "2026-11-29T18:32:30Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
    "a1": {
     "tier": "T3",
     "reasons": [
-     "no verified primary claim",
      "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
@@ -541,7 +560,7 @@
      "asr_school": "standard",
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one)."
+     "notes": "Official Iranian timetable publishes only Fajr, sunrise, Dhuhr and Maghrib; Asr and Isha are not part of the official table (in Shia fiqh their windows overlap Dhuhr/Maghrib). Isha 14° and Asr values come from secondary descriptions of the method; PrayTimes itself notes 'Isha angle is not explicitly specified in Tehran method'. Islamic midnight is defined as the midpoint of sunset to Fajr, not sunset to sunrise. A calendar-council member advised a few minutes of early imsak as ihtiyat in Ramadan, but no fixed published precaution minutes exist for any prayer. No high-latitude rule is documented (Iran's max latitude ~38.1° never triggers one). Official timetable (Tehran 1404 PDF, Institute of Geophysics) lists Fajr, sunrise, Dhuhr, sunset, Maghrib and midnight only; no Asr or Isha column, and no precaution note on the sheet. The live site calendar.ut.ac.ir sits behind an ArvanCloud browser check, so the claim cites the Wayback Machine copy of the authority's own PDF."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -571,8 +590,7 @@
   },
   "claim_status_counts": {
    "unreadable": 2,
-   "verified": 7,
-   "rejected": 1
+   "verified": 9
   },
   "claims": [
    {
@@ -627,13 +645,9 @@
     "source_type": "secondary",
     "about": "parameters",
     "authority_id": "a1",
-    "status": "rejected",
-    "reasons": [
-     "supported values not in the quote: ['maghrib_angle']"
-    ],
-    "supports": [
-     "maghrib_angle"
-    ]
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    },
    {
     "source_url": "https://pishkhanak.com/tools/prayer-times",
@@ -694,6 +708,16 @@
     "supports": [
      "asr_school"
     ]
+   },
+   {
+    "source_url": "https://web.archive.org/web/20250615154317id_/https://calendar.ut.ac.ir/documents/2139738/46899016/Tehran1404.pdf/7e6f68c1-40fb-00a1-e45c-52a6a06b7b55",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    }
   ]
  },

@@ -19,7 +19,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Summer rule for Russia's north: only DUM RT states one (Isha = sunset+1h30, sahur end = sunrise-2h, Tatarstan only). Murmansk, Norilsk, Vorkuta, Salekhard have no rule; Salekhard's TsDUM table has glitch rows in June and Asr = Dhuhr in December.
 - Dagestan (Makhachkala) follows a Shafi'i observation-based table (islamdag.ru); the source is secondary and the Minbar article was unreadable.
 
-## ID (41 cities, T3, minor_issues)
+## ID (41 cities, T1, minor_issues)
 - Fajr 20 deg vs the debated -19/-18 deg: Kemenag reaffirmed -20 in Dec 2020 (nu.or.id) while the Dec 2025 Kompas piece records dissenting findings from -18 to -13 (ID.json finding).
 - Isha 18 deg and the 2-minute ihtiyat rest on a regional Kemenag reprint (Mimika) and salat.id; no Kemenag RI primary page was loaded.
 - Whether the elevation table (Maghrib +, sunrise -, 0 to +6 min) should be applied to hill towns such as Bandung, Cipanas, Tarogong, Malang.
@@ -175,7 +175,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Run the timetable/fit job on calendar_page4.asp (Muscat, Salalah, Sohar rows) so the owner sees the angles/Isha interval the ministry actually follows.
 - Decide Fajr (18.5 vs 19.5 vs fitted) and the Isha rule once the official table is fitted; the 90-minute figure is not supported by the ministry table.
 
-## SA (10 cities, T3, minor_issues)
+## SA (10 cities, T1, minor_issues)
 - Should the Ramadan 120-minute Isha rule be a parameter? Source: al-madina.com/ampArticle/727314 (2021 ministry circular).
 - Shia practice in the Eastern Province (Dammam, Al-Ahsa): the Sistani quote ties Maghrib to loss of the eastern redness; owner decides whether a community split is wanted.
 - A primary statement of the Umm al-Qura angles is still missing (ITL says 18, others 18.5).
@@ -258,7 +258,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - BIK Takvim states no Fajr/Isha angles; Imsak vs Sabah (+20 min) in the Takvim must be understood before Fajr is mapped (countries/XK.json notes). Decide the Fajr/Isha angle from a timetable fit.
 - namaz.kmsh.al (Albania) also covers Kosovo with different shifts; decide that BIK governs Kosovo cities.
 
-## BA (7 cities, T3, minor_issues)
+## BA (7 cities, T1, minor_issues)
 - Decide whether Isha 16 deg (Takvim text) or 17 deg (Diyanet harmonisation) is the practice; a timetable check is needed (countries/BA.json doubts).
 - Per-city corrections (Banja Luka, Prijedor, Bijeljina) are in image tables not read; decide whether to hand-check.
 

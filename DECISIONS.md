@@ -238,3 +238,33 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   Chhattisgarh and Uttar Pradesh stay split between Deoband and Dawat-e-Islami. No tier changed (all 172 T4).
   Leads for later: an independent Imarat-e-Shariah for Odisha (since 1964; nothing online found); the
   coordinates and population of IN/rajmahal look like a wider area.
+
+## 2026-11-29: weekly push toward T1
+
+- **D-030** The owner asked to use the rest of the week's limit well. The largest gain is T3 → T1: 30 authorities
+  state Fajr/Isha parameters but have no readable official timetable, or one their stated values do not
+  reproduce (216 cities, 185 of them T3). Brief `prompts/agent_brief_timetable_hunt.md`: find the authority's own
+  plain-HTTP timetable (or data file) and any precaution minutes it states, append them as primary claims, and
+  never fill a value from a fit. Then the large T4 countries are re-researched with the step-3 brief, in order of
+  city count: China, Russia, Nigeria, Bangladesh, Iraq, Palestine, Azerbaijan. Order follows cities gained per subagent.
+- **D-031** Results of the timetable hunt (D-030). The 7 subagents found official plain-HTTP timetables for 13
+  authorities. Three now pass T1: Indonesia (Kemenag's SIHAT data for Jakarta, the record's 20°/18°), Saudi
+  Arabia (KACST's Umm al-Qura month data for Riyadh, 18.5° and Isha 90 min) and Bosnia (the Rijaset's 2026
+  takvim, computed for Sarajevo per the takvim's own statement, with the temkin minutes on file). T1 goes from
+  26 to 82 cities. Two cases were accepted on purpose. Saudi Arabia's page identifies the place only by Riyadh's
+  coordinates in the request; Bosnia's calendar pages print no place, but the Rijaset's takvim says they are for
+  Sarajevo. Both are recorded in the answers' notes. Rule change: `checks.row_in_text` also accepts tables that
+  print hour and minute in separate columns (Bosnia: "5  35"), only as a fallback with spaces alone between
+  the six times (tests in `test_row_spaced.py`). Still failing:
+  - Malaysia: +2/+3 min ihtiyat that JAKIM's almanac does not state.
+  - Morocco: the Western Sahara record carries the ministry's offsets, but Morocco's own answer does not.
+    Both use one ministry file; a params fix is queued.
+  - Johannesburg: the Asr school is not stated.
+  - Stockholm (Islamiska förbundet): the page has Diyanet-like minutes nobody states.
+  - Dublin: the table switches its summer rule in August.
+  Austria's page does not show its city. Iran's Institute of Geophysics PDF (Tehran, archived copy, since the
+  site sits behind a browser check) has no Asr or Isha column; whether a 4-prayer table can count for T1 is an
+  owner question. Kazakhstan, Kyrgyzstan, Kuwait, Montenegro, Belgium, Mali, France (MdF) and Algeria
+  (geo-blocked) found nothing new. Jordan publishes a 17.9 MB annual calendar PDF, over the 15 MB fetch limit,
+  that may state its minutes. In IR.a1 the agent removed `maghrib_angle` from the `supports` of an
+  already-rejected claim whose quote gives 4.5 only in words, so that the file passes the schema check.

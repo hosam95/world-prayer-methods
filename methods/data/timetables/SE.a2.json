@@ -1,11 +1,128 @@
 {
- "computed_at_utc": "2026-11-29T17:47:05Z",
+ "computed_at_utc": "2026-11-29T18:32:34Z",
  "source_url": "https://www.islamiskaforbundet.se/bonetider/",
- "city_id": null,
- "place_name": "not printed (city selector list cut; table has day numbers only)",
+ "city_id": "SE/stockholm",
+ "place_name": "Stockholm (default, first option of the city dropdown)",
+ "fit": {
+  "note": "best fit to the official rows; evidence only, not a stated parameter",
+  "rows": 7,
+  "fajr": {
+   "angle": 17.9,
+   "worst_min": 1
+  },
+  "isha_angle": {
+   "angle": 16.2,
+   "worst_min": 1
+  },
+  "isha_after_maghrib": {
+   "minutes": 114,
+   "worst_min": 3
+  },
+  "sunrise": {
+   "offset_min": -8,
+   "worst_min": 1
+  },
+  "dhuhr": {
+   "offset_min": 5,
+   "worst_min": 1
+  },
+  "maghrib": {
+   "offset_min": 9,
+   "worst_min": 0
+  },
+  "asr": {
+   "offset_min": 5,
+   "worst_min": 0,
+   "school": "standard"
+  }
+ },
  "passed": false,
  "reasons": [
-  "timetable place is not one of the major cities (no coordinates)"
+  "differences beyond 2 min: {'sunrise': -8, 'dhuhr': 5, 'asr': 5, 'maghrib': 9, 'isha': 3}",
+  "Asr school not stated; the timetable fits standard"
  ],
- "rows_verified": 0
+ "worst_diff": {
+  "fajr": -1,
+  "sunrise": -8,
+  "dhuhr": 5,
+  "asr": 5,
+  "maghrib": 9,
+  "isha": 3
+ },
+ "suggested_offsets": {
+  "sunrise": -8,
+  "dhuhr": 5,
+  "asr": 5,
+  "maghrib": 9,
+  "isha": 2
+ },
+ "rows_verified": 7,
+ "asr_school_fit": "standard",
+ "rows_total": 7,
+ "parameters": {
+  "fajr_angle": 18,
+  "isha_angle": 16,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": "Congress scheme: Fajr/Isha estimated from the most recent day their sign was visible, and also estimated when they would fall after one third of the night; summer fixing period cancelled in 2022",
+  "offsets_min": null
+ },
+ "diffs": {
+  "fajr": [
+   0,
+   0,
+   -1,
+   -1,
+   0,
+   0,
+   0
+  ],
+  "sunrise": [
+   -8,
+   -7,
+   -8,
+   -8,
+   -8,
+   -7,
+   -7
+  ],
+  "dhuhr": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   4
+  ],
+  "asr": [
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5
+  ],
+  "maghrib": [
+   9,
+   9,
+   9,
+   9,
+   9,
+   9,
+   9
+  ],
+  "isha": [
+   3,
+   2,
+   2,
+   2,
+   2,
+   1,
+   2
+  ]
+ }
 }

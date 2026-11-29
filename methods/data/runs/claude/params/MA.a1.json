@@ -1,0 +1,111 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 19,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": "standard",
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No primary ministry document stating the angles was found; the habous.gov.ma timetable pages contain no methodology text. Fajr 19 / Isha 17 per Aladhan/AlAdhan method 21 ('Morocco') and calendriermaroc.com; aw9atsalat.com conflicts (18°/18°). AlAdhan method 21 has no Maghrib offset, but the ITL table hints (unsourced) at +5 min on Dhuhr/Maghrib — unverified. Asr: Morocco is Maliki; secondary source states the 1x (standard) shadow rule. No high-latitude rule or Ramadan-specific rule verified (max latitude ~36°N is far below high-latitude thresholds)."
+  },
+  "official_timetable_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.habous.gov.ma/prieres/horaire-des-communes.html",
+      "source_type": "primary",
+      "publisher": "Ministry of Habous and Islamic Affairs (Morocco)",
+      "quote": "مواقيت الصلاة حسب توقيت وزارة الاوقاف والشؤون الاسلامية بالمغرب",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer times according to the timetable of the Ministry of Habous and Islamic Affairs of Morocco",
+      "supports": {},
+      "retrieved_at": "2026-09-14"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://api.aladhan.com/v1/methods",
+      "source_type": "secondary",
+      "publisher": "Aladhan/AlAdhan (API)",
+      "quote": "\"MOROCCO\":{\"id\":21,\"name\":\"Morocco\",\"params\":{\"Fajr\":19,\"Isha\":17},\"location\":{\"latitude\":33.9715904,\"longitude\":-6.8498129}}",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 19,
+        "isha_angle": 17
+      },
+      "retrieved_at": "2026-09-14"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.calendriermaroc.com/prieres/",
+      "source_type": "secondary",
+      "publisher": "calendriermaroc.com",
+      "quote": "Le Maroc utilise la méthode officielle du Ministère des Habous et des Affaires Islamiques : Fajr à 19° sous l'horizon et Isha à 17°.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Morocco uses the official method of the Ministry of Habous and Islamic Affairs: Fajr at 19° below the horizon and Isha at 17°.",
+      "supports": {
+        "fajr_angle": 19,
+        "isha_angle": 17
+      },
+      "retrieved_at": "2026-09-14"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://aw9atsalat.com/blog/comment-calculer-horaires-priere-maroc",
+      "source_type": "secondary",
+      "publisher": "aw9atsalat.com",
+      "quote": "Au Maroc, les horaires sont établis par le Ministère des Habous et des Affaires Islamiques avec un angle de 18 degrés sous l'horizon pour Fajr et Icha.",
+      "quote_language": "fr",
+      "quote_gloss_en": "In Morocco, the times are established by the Ministry of Habous and Islamic Affairs with an angle of 18 degrees below the horizon for Fajr and Isha.",
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+      },
+      "retrieved_at": "2026-09-14"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://aw9atsalat.com/blog/comment-calculer-horaires-priere-maroc",
+      "source_type": "secondary",
+      "publisher": "aw9atsalat.com",
+      "quote": "Le Maroc suit l'école Shafi'ite : l'ombre doit être égale à une fois la hauteur de l'objet.",
+      "quote_language": "fr",
+      "quote_gloss_en": "Morocco follows the Shafi'ite school: the shadow must equal one times the height of the object (standard Asr).",
+      "supports": {
+        "asr_school": "standard"
+      },
+      "retrieved_at": "2026-09-14"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+      "source_type": "primary",
+      "publisher": "وزارة الأوقاف والشؤون الإسلامية",
+      "quote": "{\"c\":1,\"n\":\"الرباط\",\"h\":[[\"05:17\",\"06:44\",\"12:16\",\"15:12\",\"17:39\",\"18:54\"]",
+      "quote_language": "ar",
+      "quote_gloss_en": "City 1 Rabat (الرباط), first row of November 2026: Fajr 05:17, sunrise 06:44, Dhuhr 12:16, Asr 15:12, Maghrib 17:39, Isha 18:54 (file header: \"annee\":2026,\"mois\":11, cols Fajr/Chorouq/Dhuhr/Asr/Maghrib/Ishae)",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Two secondary sources (Aladhan/AlAdhan method 21 and calendriermaroc.com) agree on Fajr 19° / Isha 17° for the Ministry of Habous method, matching the ITL hint, but no primary ministry document states the angles, and one secondary source (aw9atsalat.com) claims 18°/18°.",
+    "doubts": [
+      "No primary source from habous.gov.ma or the official gazette documents the calculation angles",
+      "Fajr angle disputed among secondary sources: 19° (Aladhan, calendriermaroc) vs 18° (aw9atsalat); Isha 17° vs 18°",
+      "Maghrib offset unverified: ITL hints at +5 min after sunset, but no retrieved source states it",
+      "No evidence found on high-latitude rule or fixed precaution offsets (ihtiyat/tamkin)"
+    ],
+    "contested": true
+  }
+}

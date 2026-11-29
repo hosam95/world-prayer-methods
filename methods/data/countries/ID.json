@@ -90,10 +90,10 @@
   "params": {
    "a1": {
     "run": {
-     "dir": "data\\runs\\params",
+     "dir": "data\\runs\\claude-params",
      "attempts": 1,
-     "secs": 561,
-     "split_at_utc": "2026-10-27T10:31:47Z"
+     "secs": null,
+     "split_at_utc": "2026-11-29T18:21:11Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -270,6 +270,18 @@
        "quote_gloss_en": "Imsak (end of sahur) 10 minutes before the Subuh time",
        "supports": {},
        "retrieved_at": "2026-10-13"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://bimasislam.kemenag.go.id/api/sihat/jadwal?prov=YTJiM2IxMjFmZmEyMWI4MmI0NGEyZTlmZmNkOTdkOGEyNDRiY2ViMmUxMWJiODdjNWNmYjNkOWNjNzQ1NjVmZmY2MWU2Njk5MWQzYmUzYzliYzUwNmUzYzViYmI5MDFhMWIyNTRkYzZiYmMxYmQ4MDZhYWM0ZGNlNWUzNGI1ZWVtQzVjQXpPdXJ3Vld0Yk1qczdIMmxWMXZOcDNEMG40MUpXaUpSaGRwalZNPQ&kabko=YzU5YjExOTY5Y2ZhNzc3MzA0OTUwZDhmYWRkM2VhYmNmMTEyYjJmOGM5NWNjYzUyZjk1NTJlNTRjYWY5NjMwOTcyYTc1NDE1MDE5NGMxNDMxODM4ZGJjNzBhMjMzNTdiYmNjYzMwYTYwNzA4YjU3Y2YxYjcyYTUzZDQzMTQxNzg3WitvcEkra09PZlZaeFhTVHh0aHBuKzFzOUQvaGkvR0FlT294eHcrZmZLRC9YNG5ZdmhsUVd5OGJSYzZ1cWIv&thn=2026&bln=12",
+       "source_type": "primary",
+       "publisher": "Kementerian Agama RI, Ditjen Bimas Islam (SIHAT API served by bimasislam.kemenag.go.id)",
+       "quote": "\"prov\":\"DKI JAKARTA\",\"kabko\":\"KOTA JAKARTA\"",
+       "quote_language": "id",
+       "quote_gloss_en": "Province DKI Jakarta, city Jakarta (JSON month table Dec 2026: tanggal, imsak, subuh, terbit, dhuha, dzuhur, ashar, maghrib, isya)",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [
@@ -295,6 +307,88 @@
      }
     },
     "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T18:25:11Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "ID/jakarta",
+     "place_name": "KOTA JAKARTA (DKI JAKARTA)",
+     "rows": [
+      {
+       "date": "2026-12-01",
+       "fajr": "04:06",
+       "sunrise": "05:25",
+       "dhuhr": "11:45",
+       "asr": "15:10",
+       "maghrib": "17:58",
+       "isha": "19:13"
+      },
+      {
+       "date": "2026-12-06",
+       "fajr": "04:07",
+       "sunrise": "05:26",
+       "dhuhr": "11:47",
+       "asr": "15:12",
+       "maghrib": "18:01",
+       "isha": "19:16"
+      },
+      {
+       "date": "2026-12-11",
+       "fajr": "04:09",
+       "sunrise": "05:28",
+       "dhuhr": "11:49",
+       "asr": "15:15",
+       "maghrib": "18:03",
+       "isha": "19:19"
+      },
+      {
+       "date": "2026-12-16",
+       "fajr": "04:11",
+       "sunrise": "05:30",
+       "dhuhr": "11:52",
+       "asr": "15:18",
+       "maghrib": "18:06",
+       "isha": "19:21"
+      },
+      {
+       "date": "2026-12-21",
+       "fajr": "04:13",
+       "sunrise": "05:33",
+       "dhuhr": "11:54",
+       "asr": "15:20",
+       "maghrib": "18:08",
+       "isha": "19:24"
+      },
+      {
+       "date": "2026-12-26",
+       "fajr": "04:16",
+       "sunrise": "05:35",
+       "dhuhr": "11:57",
+       "asr": "15:23",
+       "maghrib": "18:11",
+       "isha": "19:26"
+      },
+      {
+       "date": "2026-12-31",
+       "fajr": "04:18",
+       "sunrise": "05:38",
+       "dhuhr": "11:59",
+       "asr": "15:25",
+       "maghrib": "18:13",
+       "isha": "19:28"
+      }
+     ],
+     "column_notes": "JSON keys: fajr=subuh (not imsak, which is 10 min earlier), sunrise=terbit, dhuhr=dzuhur, asr=ashar, maghrib=maghrib, isha=isya; dhuha ignored.",
+     "notes": "Kemenag SIHAT API JSON for kabko \"KOTA JAKARTA\" (prov DKI JAKARTA, lintang 6° 10' 12.32\" S, bujur 106° 49' 51.78\" E), December 2026; dates from the JSON keys. Times in local time (WIB, UTC+7 assumed; not stated in the file)."
+    }
    }
   }
  },
@@ -523,6 +617,18 @@
     "quote_gloss_en": "Imsak (end of sahur) 10 minutes before the Subuh time",
     "supports": {},
     "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://bimasislam.kemenag.go.id/api/sihat/jadwal?prov=YTJiM2IxMjFmZmEyMWI4MmI0NGEyZTlmZmNkOTdkOGEyNDRiY2ViMmUxMWJiODdjNWNmYjNkOWNjNzQ1NjVmZmY2MWU2Njk5MWQzYmUzYzliYzUwNmUzYzViYmI5MDFhMWIyNTRkYzZiYmMxYmQ4MDZhYWM0ZGNlNWUzNGI1ZWVtQzVjQXpPdXJ3Vld0Yk1qczdIMmxWMXZOcDNEMG40MUpXaUpSaGRwalZNPQ&kabko=YzU5YjExOTY5Y2ZhNzc3MzA0OTUwZDhmYWRkM2VhYmNmMTEyYjJmOGM5NWNjYzUyZjk1NTJlNTRjYWY5NjMwOTcyYTc1NDE1MDE5NGMxNDMxODM4ZGJjNzBhMjMzNTdiYmNjYzMwYTYwNzA4YjU3Y2YxYjcyYTUzZDQzMTQxNzg3WitvcEkra09PZlZaeFhTVHh0aHBuKzFzOUQvaGkvR0FlT294eHcrZmZLRC9YNG5ZdmhsUVd5OGJSYzZ1cWIv&thn=2026&bln=12",
+    "source_type": "primary",
+    "publisher": "Kementerian Agama RI, Ditjen Bimas Islam (SIHAT API served by bimasislam.kemenag.go.id)",
+    "quote": "\"prov\":\"DKI JAKARTA\",\"kabko\":\"KOTA JAKARTA\"",
+    "quote_language": "id",
+    "quote_gloss_en": "Province DKI Jakarta, city Jakarta (JSON month table Dec 2026: tanggal, imsak, subuh, terbit, dhuha, dzuhur, ashar, maghrib, isya)",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "city_exceptions": [],
@@ -558,14 +664,14 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:46:59Z",
-  "country_tier": "T3",
+  "computed_at_utc": "2026-11-29T18:32:28Z",
+  "country_tier": "T1",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T3",
+    "tier": "T1",
     "reasons": [
-     "no verified primary claim states ['fajr_angle', 'isha_angle']"
+     "official timetable reproduced"
     ],
     "scope": "national",
     "parameters": {
@@ -592,7 +698,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 21
+   "verified": 22
   },
   "claims": [
    {
@@ -757,6 +863,16 @@
     "supports": []
    },
    {
+    "source_url": "https://bimasislam.kemenag.go.id/api/sihat/jadwal?prov=YTJiM2IxMjFmZmEyMWI4MmI0NGEyZTlmZmNkOTdkOGEyNDRiY2ViMmUxMWJiODdjNWNmYjNkOWNjNzQ1NjVmZmY2MWU2Njk5MWQzYmUzYzliYzUwNmUzYzViYmI5MDFhMWIyNTRkYzZiYmMxYmQ4MDZhYWM0ZGNlNWUzNGI1ZWVtQzVjQXpPdXJ3Vld0Yk1qczdIMmxWMXZOcDNEMG40MUpXaUpSaGRwalZNPQ&kabko=YzU5YjExOTY5Y2ZhNzc3MzA0OTUwZDhmYWRkM2VhYmNmMTEyYjJmOGM5NWNjYzUyZjk1NTJlNTRjYWY5NjMwOTcyYTc1NDE1MDE5NGMxNDMxODM4ZGJjNzBhMjMzNTdiYmNjYzMwYTYwNzA4YjU3Y2YxYjcyYTUzZDQzMTQxNzg3WitvcEkra09PZlZaeFhTVHh0aHBuKzFzOUQvaGkvR0FlT294eHcrZmZLRC9YNG5ZdmhsUVd5OGJSYzZ1cWIv&thn=2026&bln=12",
+    "domain": "kemenag.go.id",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
     "source_url": "https://www.cnnindonesia.com/edukasi/20260121114311-561-1319246/cara-cek-jadwal-imsakiyah-ramadhan-2026",
     "domain": "cnnindonesia.com",
     "source_type": "secondary",
@@ -836,8 +952,8 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "disagree",
-  "certainty": "low",
+  "agreement": "agree_strong",
+  "certainty": "high",
   "needs_human": true,
   "flags": [
    "Qwen: contested (a1: No primary kemenag.go.id page stating the Isha 18° angle could be loaded (bimasislam page is a JS app; kalteng.kemenag.go.id news page fetch failed twice).; a1: The exact ±2 minute ihtiyat values come from a regional BHRD reprint of the criteria, not a nationally published regulation; individual BHRs may apply the elevation correction table differently.; a1: No high-latitude rule found or need)"

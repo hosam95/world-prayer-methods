@@ -228,7 +228,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-27T10:24:41Z"
+     "split_at_utc": "2026-11-29T18:21:11Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -301,6 +301,18 @@
         "high_latitude_rule": "estimate when Isha/Fajr would fall after one third of the night"
        },
        "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+       "source_type": "primary",
+       "publisher": "Islamiska Förbundet i Sverige",
+       "quote": "Dat Fajr Shuruk Dhohr Asr Magrib Isha",
+       "quote_language": "sv",
+       "quote_gloss_en": "Header of the server-rendered monthly table (Date, Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha). The plain GET returns the month selected in the 2026-2027 month list (November 2026) for the first city of the city list, Stockholm; the city name is printed only as that first option, not above the table. Other cities and months load only by JavaScript POST to Bonetider_Widget.php (a GET returns empty).",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [
@@ -333,15 +345,79 @@
      "dir": "data\\runs\\claude-timetable",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-27T12:00:17Z"
+     "split_at_utc": "2026-11-29T18:25:11Z"
     },
     "schema_errors": [],
     "qwen": {
-     "city_id": null,
-     "place_name": "not printed (city selector list cut; table has day numbers only)",
-     "rows": [],
-     "column_notes": "Printed columns: Dat, Fajr, Shuruk, Dhohr, Asr, Magrib, Isha.",
-     "notes": "No rows: the table prints only day numbers 1-31 with no month, year or city heading in the excerpt. A one-hour drop between day 24 and 25 suggests October 2026 (DST ends Sun 25 Oct 2026) and the city is probably Stockholm, but neither is printed, so the dates are not certain."
+     "city_id": "SE/stockholm",
+     "place_name": "Stockholm (default, first option of the city dropdown)",
+     "rows": [
+      {
+       "date": "2026-10-01",
+       "fajr": "04:34",
+       "sunrise": "06:45",
+       "dhuhr": "12:43",
+       "asr": "15:35",
+       "maghrib": "18:30",
+       "isha": "20:25"
+      },
+      {
+       "date": "2026-10-06",
+       "fajr": "04:47",
+       "sunrise": "06:57",
+       "dhuhr": "12:41",
+       "asr": "15:24",
+       "maghrib": "18:16",
+       "isha": "20:09"
+      },
+      {
+       "date": "2026-10-11",
+       "fajr": "04:59",
+       "sunrise": "07:08",
+       "dhuhr": "12:40",
+       "asr": "15:13",
+       "maghrib": "18:01",
+       "isha": "19:54"
+      },
+      {
+       "date": "2026-10-16",
+       "fajr": "05:11",
+       "sunrise": "07:20",
+       "dhuhr": "12:39",
+       "asr": "15:02",
+       "maghrib": "17:47",
+       "isha": "19:40"
+      },
+      {
+       "date": "2026-10-21",
+       "fajr": "05:23",
+       "sunrise": "07:32",
+       "dhuhr": "12:38",
+       "asr": "14:52",
+       "maghrib": "17:33",
+       "isha": "19:27"
+      },
+      {
+       "date": "2026-10-26",
+       "fajr": "04:34",
+       "sunrise": "06:45",
+       "dhuhr": "11:37",
+       "asr": "13:41",
+       "maghrib": "16:19",
+       "isha": "18:14"
+      },
+      {
+       "date": "2026-10-31",
+       "fajr": "04:45",
+       "sunrise": "06:57",
+       "dhuhr": "11:36",
+       "asr": "13:32",
+       "maghrib": "16:06",
+       "isha": "18:03"
+      }
+     ],
+     "column_notes": "Columns Dat, Fajr, Shuruk, Dhohr, Asr, Magrib, Isha mapped to date, fajr, sunrise, dhuhr, asr, maghrib, isha. No separate Imsak column.",
+     "notes": "The page prints no selected city or month: only \"2026 Bönetider\", a month list and a city list. City assumed to be the default first dropdown option, Stockholm. Month inferred as October 2026: the table has 31 days and all times jump one hour earlier on day 25, matching the end of summer time on Sunday 25 October 2026 (the March change falls on 29 March). Treat the month as inferred, not printed."
     }
    },
    "a1": {
@@ -656,6 +732,18 @@
      "high_latitude_rule": "estimate when Isha/Fajr would fall after one third of the night"
     },
     "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "source_type": "primary",
+    "publisher": "Islamiska Förbundet i Sverige",
+    "quote": "Dat Fajr Shuruk Dhohr Asr Magrib Isha",
+    "quote_language": "sv",
+    "quote_gloss_en": "Header of the server-rendered monthly table (Date, Fajr, Sunrise, Dhuhr, Asr, Maghrib, Isha). The plain GET returns the month selected in the 2026-2027 month list (November 2026) for the first city of the city list, Stockholm; the city name is printed only as that first option, not above the table. Other cities and months load only by JavaScript POST to Bonetider_Widget.php (a GET returns empty).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "city_exceptions": [],
@@ -690,7 +778,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:47:05Z",
+  "computed_at_utc": "2026-11-29T18:32:35Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T3)",
   "authorities": {
@@ -739,7 +827,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 24
+   "verified": 25
   },
   "claims": [
    {
@@ -892,6 +980,16 @@
     "supports": [
      "high_latitude_rule"
     ]
+   },
+   {
+    "source_url": "https://www.islamiskaforbundet.se/bonetider/",
+    "domain": "islamiskaforbundet.se",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    },
    {
     "source_url": "https://www.islamiskaforbundet.se/bonetider/",

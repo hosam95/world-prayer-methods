@@ -105,7 +105,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-27T12:00:17Z"
+     "split_at_utc": "2026-11-29T18:21:11Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -160,6 +160,30 @@
         "isha_angle": 18
        },
        "retrieved_at": "2026-10-27",
+       "authority_id": "a1"
+      },
+      {
+       "about": "timetable",
+       "source_url": "https://www.meteo.tn/horaire_gouvernorat/2026-12-15/342/615",
+       "source_type": "primary",
+       "publisher": "Institut National de la Météorologie (INM), Tunisia",
+       "quote": "\"date\":\"2026-12-15 00:00\",\"sobh\":\"05:51\",\"dhohr\":\"12:21\",\"aser\":\"14:46\",\"magreb\":\"17:07\",\"isha\":\"18:38\"",
+       "quote_language": "fr",
+       "quote_gloss_en": "INM prayer-time JSON for gouvernorat 342 Tunis, délégation 615 Tunis (\"intituleFr\":\"Tunis\"), 15 Dec 2026: Fajr 05:51, Dhuhr 12:21, Asr 14:46, Maghrib 17:07, Isha 18:38. One date per URL (/horaire_gouvernorat/YYYY-MM-DD/342/615); no sunrise field.",
+       "supports": {},
+       "retrieved_at": "2026-11-29",
+       "authority_id": "a1"
+      },
+      {
+       "about": "timetable",
+       "source_url": "https://www.meteo.tn/lever_coucher_gouvernorat/2026-12-15/342/615",
+       "source_type": "primary",
+       "publisher": "Institut National de la Météorologie (INM), Tunisia",
+       "quote": "\"date\":\"2026-12-15 00:00\",\"lever\":\"07:24\",\"pm\":\"12:14\",\"coucher\":\"17:05\"",
+       "quote_language": "fr",
+       "quote_gloss_en": "INM sunrise/transit/sunset JSON for Tunis (délégation 615), 15 Dec 2026: sunrise 07:24, solar noon 12:14, sunset 17:05. Companion endpoint (/lever_coucher_gouvernorat/YYYY-MM-DD/342/615) supplying the sunrise column.",
+       "supports": {},
+       "retrieved_at": "2026-11-29",
        "authority_id": "a1"
       }
      ],
@@ -370,6 +394,30 @@
     "authority_id": "a1"
    },
    {
+    "about": "timetable",
+    "source_url": "https://www.meteo.tn/horaire_gouvernorat/2026-12-15/342/615",
+    "source_type": "primary",
+    "publisher": "Institut National de la Météorologie (INM), Tunisia",
+    "quote": "\"date\":\"2026-12-15 00:00\",\"sobh\":\"05:51\",\"dhohr\":\"12:21\",\"aser\":\"14:46\",\"magreb\":\"17:07\",\"isha\":\"18:38\"",
+    "quote_language": "fr",
+    "quote_gloss_en": "INM prayer-time JSON for gouvernorat 342 Tunis, délégation 615 Tunis (\"intituleFr\":\"Tunis\"), 15 Dec 2026: Fajr 05:51, Dhuhr 12:21, Asr 14:46, Maghrib 17:07, Isha 18:38. One date per URL (/horaire_gouvernorat/YYYY-MM-DD/342/615); no sunrise field.",
+    "supports": {},
+    "retrieved_at": "2026-11-29",
+    "authority_id": "a1"
+   },
+   {
+    "about": "timetable",
+    "source_url": "https://www.meteo.tn/lever_coucher_gouvernorat/2026-12-15/342/615",
+    "source_type": "primary",
+    "publisher": "Institut National de la Météorologie (INM), Tunisia",
+    "quote": "\"date\":\"2026-12-15 00:00\",\"lever\":\"07:24\",\"pm\":\"12:14\",\"coucher\":\"17:05\"",
+    "quote_language": "fr",
+    "quote_gloss_en": "INM sunrise/transit/sunset JSON for Tunis (délégation 615), 15 Dec 2026: sunrise 07:24, solar noon 12:14, sunset 17:05. Companion endpoint (/lever_coucher_gouvernorat/YYYY-MM-DD/342/615) supplying the sunrise column.",
+    "supports": {},
+    "retrieved_at": "2026-11-29",
+    "authority_id": "a1"
+   },
+   {
     "about": "usage",
     "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",
     "source_type": "secondary",
@@ -426,7 +474,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:47:06Z",
+  "computed_at_utc": "2026-11-29T18:32:36Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -477,7 +525,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 8,
+   "verified": 10,
    "rejected": 1
   },
   "claims": [
@@ -545,6 +593,26 @@
      "fajr_angle",
      "isha_angle"
     ]
+   },
+   {
+    "source_url": "https://www.meteo.tn/horaire_gouvernorat/2026-12-15/342/615",
+    "domain": "meteo.tn",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://www.meteo.tn/lever_coucher_gouvernorat/2026-12-15/342/615",
+    "domain": "meteo.tn",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    },
    {
     "source_url": "https://kapitalis.com/anbaa-tounes/?p=297822",

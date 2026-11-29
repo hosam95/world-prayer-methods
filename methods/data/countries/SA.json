@@ -90,10 +90,10 @@
   "params": {
    "a1": {
     "run": {
-     "dir": "data\\runs\\params",
+     "dir": "data\\runs\\claude-params",
      "attempts": 1,
-     "secs": 467,
-     "split_at_utc": "2026-10-27T10:31:47Z"
+     "secs": null,
+     "split_at_utc": "2026-11-29T18:21:11Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -191,6 +191,18 @@
        "quote_gloss_en": "The official Umm Al-Qura Calendar.",
        "supports": {},
        "retrieved_at": "2026-09-12"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=11&lat=24.67&lon=46.69&zone=3",
+       "source_type": "primary",
+       "publisher": "Umm Al-Qura Calendar (KACST), data API used by ummulqura.org.sa/ar/prayer-times",
+       "quote": "{\"date\":\"2026-11-01T00:00:00\",\"gregorianDate\":{\"year\":2026,\"month\":11,\"day\":1",
+       "quote_language": "ar",
+       "quote_gloss_en": "First row (1 Nov 2026) of the official monthly prayer table for Riyadh (lat 24.67, lon 46.69, UTC+3 = Riyadh's coordinates in ummulqura.org.sa/assets/data/cities.json); JSON lists fajr, sunrise, dhuhr, asr, maghrib, isha per day.",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [
@@ -217,6 +229,88 @@
      }
     },
     "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T18:25:11Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "SA/ar-riyad-riyadh",
+     "place_name": "lat=24.67, lon=46.69 (Riyadh); no place name in the data",
+     "rows": [
+      {
+       "date": "2026-11-01",
+       "fajr": "04:42",
+       "sunrise": "06:00",
+       "dhuhr": "11:37",
+       "asr": "14:50",
+       "maghrib": "17:14",
+       "isha": "18:44"
+      },
+      {
+       "date": "2026-11-06",
+       "fajr": "04:44",
+       "sunrise": "06:03",
+       "dhuhr": "11:37",
+       "asr": "14:48",
+       "maghrib": "17:11",
+       "isha": "18:41"
+      },
+      {
+       "date": "2026-11-11",
+       "fajr": "04:47",
+       "sunrise": "06:06",
+       "dhuhr": "11:38",
+       "asr": "14:46",
+       "maghrib": "17:08",
+       "isha": "18:38"
+      },
+      {
+       "date": "2026-11-16",
+       "fajr": "04:50",
+       "sunrise": "06:09",
+       "dhuhr": "11:39",
+       "asr": "14:45",
+       "maghrib": "17:06",
+       "isha": "18:36"
+      },
+      {
+       "date": "2026-11-21",
+       "fajr": "04:52",
+       "sunrise": "06:13",
+       "dhuhr": "11:40",
+       "asr": "14:44",
+       "maghrib": "17:05",
+       "isha": "18:35"
+      },
+      {
+       "date": "2026-11-26",
+       "fajr": "04:55",
+       "sunrise": "06:16",
+       "dhuhr": "11:41",
+       "asr": "14:44",
+       "maghrib": "17:04",
+       "isha": "18:34"
+      },
+      {
+       "date": "2026-11-30",
+       "fajr": "04:58",
+       "sunrise": "06:19",
+       "dhuhr": "11:42",
+       "asr": "14:44",
+       "maghrib": "17:04",
+       "isha": "18:34"
+      }
+     ],
+     "column_notes": "JSON prayerTimes keys fajr, sunrise, dhuhr, asr, maghrib, isha used directly; eid and rabita (fajrExactRabita/ishaExactRabita) ignored.",
+     "notes": "KACST Umm al-Qura API JSON (format=24, zone=3) for November 2026. The place is identified only by coordinates lat=24.67&lon=46.69 in the source_url, which is Riyadh; no city name in the response. Dates from gregorianDate fields. Isha is printed 90 min after Maghrib on these days."
+    }
    }
   }
  },
@@ -366,6 +460,18 @@
     "quote_gloss_en": "The official Umm Al-Qura Calendar.",
     "supports": {},
     "retrieved_at": "2026-09-12"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=11&lat=24.67&lon=46.69&zone=3",
+    "source_type": "primary",
+    "publisher": "Umm Al-Qura Calendar (KACST), data API used by ummulqura.org.sa/ar/prayer-times",
+    "quote": "{\"date\":\"2026-11-01T00:00:00\",\"gregorianDate\":{\"year\":2026,\"month\":11,\"day\":1",
+    "quote_language": "ar",
+    "quote_gloss_en": "First row (1 Nov 2026) of the official monthly prayer table for Riyadh (lat 24.67, lon 46.69, UTC+3 = Riyadh's coordinates in ummulqura.org.sa/assets/data/cities.json); JSON lists fajr, sunrise, dhuhr, asr, maghrib, isha per day.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "city_exceptions": [],
@@ -403,14 +509,14 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:47:05Z",
-  "country_tier": "T3",
+  "computed_at_utc": "2026-11-29T18:32:34Z",
+  "country_tier": "T1",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T3",
+    "tier": "T1",
     "reasons": [
-     "no verified primary claim states ['fajr_angle', 'isha_interval_min']"
+     "official timetable reproduced"
     ],
     "scope": "national",
     "parameters": {
@@ -431,7 +537,7 @@
   },
   "claim_status_counts": {
    "unreadable": 4,
-   "verified": 11,
+   "verified": 12,
    "rejected": 1
   },
   "claims": [
@@ -545,6 +651,16 @@
     "supports": []
    },
    {
+    "source_url": "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=11&lat=24.67&lon=46.69&zone=3",
+    "domain": "kacst.gov.sa",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
     "source_url": "https://www.sistani.org/arabic/qa/0268/",
     "domain": "sistani.org",
     "source_type": "primary",
@@ -626,8 +742,8 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "disagree",
-  "certainty": "low",
+  "agreement": "agree_strong",
+  "certainty": "high",
   "needs_human": true,
   "flags": [
    "Qwen: contested (a1: No primary (official) source could be cited for any parameter value.; a1: The Ramadan Isha 120-minute rule is only attested in the PrayTimes table row and an unverified search snippet, not in a quoted claim.; a1: Asr school (standard) is backed only by a single search snippet from prayertimeshub.com.; a1: ITL's method-info lists Fajr 18° for Umm al-Qura, which conflicts with the 18.5° found he)"

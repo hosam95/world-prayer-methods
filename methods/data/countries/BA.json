@@ -93,7 +93,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-27T12:00:17Z"
+     "split_at_utc": "2026-11-29T18:21:11Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -203,6 +203,30 @@
        "quote_gloss_en": "... and [harmonising] the times of imsak and Isha prayer with the calculation of the Presidency of Religious Affairs of Turkey (Diyanet).",
        "supports": {},
        "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://islamskazajednica.ba/images/download/Takvim_kalendarski_dio_2026.pdf?v=2",
+       "source_type": "primary",
+       "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2026, kalendarski dio)",
+       "quote": "JANUAR 2026.",
+       "quote_language": "bs",
+       "quote_gloss_en": "January 2026 (monthly page heading; 12 text pages, one per month, daily rows with Zora, Izlazak Sunca, Podne, Ikindija, Akšam, Jacija; hours printed only when they change; no place name printed on these pages).",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+       "source_type": "primary",
+       "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+       "quote": "Lijeve stranice Kalendarskog dijela Takvima prikazuju vremena proračunata za Sarajevo.",
+       "quote_language": "bs",
+       "quote_gloss_en": "The left pages of the Takvim's calendar part show the times computed for Sarajevo (identifies the place of the monthly tables in the kalendarski dio PDF).",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [],
@@ -218,6 +242,88 @@
      }
     },
     "earlier_claims": []
+   }
+  },
+  "timetable": {
+   "a1": {
+    "run": {
+     "dir": "data\\runs\\claude-timetable",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T18:25:11Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "city_id": "BA/sarajevo",
+     "place_name": "Sarajevo (not printed on the calendar pages; per the Rijaset statement the calendar times are computed for Sarajevo)",
+     "rows": [
+      {
+       "date": "2026-01-17",
+       "fajr": "05:35",
+       "sunrise": "07:11",
+       "dhuhr": "11:57",
+       "asr": "14:16",
+       "maghrib": "16:43",
+       "isha": "18:07"
+      },
+      {
+       "date": "2026-03-14",
+       "fajr": "04:25",
+       "sunrise": "05:56",
+       "dhuhr": "11:57",
+       "asr": "15:13",
+       "maghrib": "17:57",
+       "isha": "19:15"
+      },
+      {
+       "date": "2026-05-16",
+       "fajr": "03:15",
+       "sunrise": "05:14",
+       "dhuhr": "12:44",
+       "asr": "16:45",
+       "maghrib": "20:12",
+       "isha": "21:53"
+      },
+      {
+       "date": "2026-07-18",
+       "fajr": "03:09",
+       "sunrise": "05:13",
+       "dhuhr": "12:53",
+       "asr": "16:56",
+       "maghrib": "20:31",
+       "isha": "22:17"
+      },
+      {
+       "date": "2026-09-19",
+       "fajr": "04:52",
+       "sunrise": "06:23",
+       "dhuhr": "12:41",
+       "asr": "16:08",
+       "maghrib": "18:57",
+       "isha": "20:16"
+      },
+      {
+       "date": "2026-11-14",
+       "fajr": "05:00",
+       "sunrise": "06:33",
+       "dhuhr": "11:32",
+       "asr": "14:01",
+       "maghrib": "16:28",
+       "isha": "17:50"
+      },
+      {
+       "date": "2026-12-26",
+       "fajr": "05:35",
+       "sunrise": "07:13",
+       "dhuhr": "11:48",
+       "asr": "13:57",
+       "maghrib": "16:20",
+       "isha": "17:47"
+      }
+     ],
+     "column_notes": "Columns: Zora (Sabah) = fajr, Izlazak Sunca = sunrise, Podne = dhuhr, Ikindija = asr, Akšam (zalazak Sunca) = maghrib, Jacija = isha; Kibla-sat (last column) ignored. Each time is printed as hour and minute in separate s/m sub-columns (e.g. \"5  37\").",
+     "notes": "Takvim 2026 kalendarski dio; month and year from the monthly headings (e.g. \"JANUAR 2026.\"), day from the \"Po kalendaru\" column. The table prints the hour only when it changes (or on Saturdays, Su = subota); later rows carry the hour forward and show minutes only. All rows chosen here are Saturday rows where every hour is printed, so no hour was carried forward. Times are local civil time: summer rows (Apr-Oct 24) are in CEST; the jump between 24 and 31 Oct reflects the end of DST. The page names no place; Sarajevo is per the Rijaset's 2025 takvim statement (see BA.a1 params claims). Times are printed as \"H  MM\" without a colon."
+    }
    }
   }
  },
@@ -379,6 +485,30 @@
     "quote_gloss_en": "... and [harmonising] the times of imsak and Isha prayer with the calculation of the Presidency of Religious Affairs of Turkey (Diyanet).",
     "supports": {},
     "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_kalendarski_dio_2026.pdf?v=2",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2026, kalendarski dio)",
+    "quote": "JANUAR 2026.",
+    "quote_language": "bs",
+    "quote_gloss_en": "January 2026 (monthly page heading; 12 text pages, one per month, daily rows with Zora, Izlazak Sunca, Podne, Ikindija, Akšam, Jacija; hours printed only when they change; no place name printed on these pages).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_type": "primary",
+    "publisher": "Islamska zajednica u Bosni i Hercegovini (Takvim 2025)",
+    "quote": "Lijeve stranice Kalendarskog dijela Takvima prikazuju vremena proračunata za Sarajevo.",
+    "quote_language": "bs",
+    "quote_gloss_en": "The left pages of the Takvim's calendar part show the times computed for Sarajevo (identifies the place of the monthly tables in the kalendarski dio PDF).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "city_exceptions": [],
@@ -408,14 +538,14 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:46:55Z",
-  "country_tier": "T3",
+  "computed_at_utc": "2026-11-29T18:32:24Z",
+  "country_tier": "T1",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T3",
+    "tier": "T1",
     "reasons": [
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "official timetable reproduced"
     ],
     "scope": "national",
     "parameters": {
@@ -442,7 +572,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 12
+   "verified": 13
   },
   "claims": [
    {
@@ -546,26 +676,14 @@
     "supports": []
    },
    {
-    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_kalendarski_dio_2026.pdf?v=2",
     "domain": "islamskazajednica.ba",
     "source_type": "primary",
-    "about": "authority_scope",
+    "about": "timetable",
     "authority_id": "a1",
     "status": "verified",
     "reasons": [],
-    "supports": [],
-    "from_city": "BA/banja-luka"
-   },
-   {
-    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
-    "domain": "islamskazajednica.ba",
-    "source_type": "primary",
-    "about": "authority_scope",
-    "authority_id": "a1",
-    "status": "verified",
-    "reasons": [],
-    "supports": [],
-    "from_city": "BA/banja-luka"
+    "supports": []
    },
    {
     "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
@@ -575,15 +693,36 @@
     "authority_id": "a1",
     "status": "verified",
     "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
     "supports": [],
-    "from_city": "BA/sarajevo"
+    "from_city": "BA/banja-luka"
+   },
+   {
+    "source_url": "https://islamskazajednica.ba/images/download/Takvim_2025.pdf",
+    "domain": "islamskazajednica.ba",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": [],
+    "from_city": "BA/banja-luka"
    }
   ]
  },
  "overall_judgment": {
-  "agreement": "disagree",
-  "certainty": "low",
-  "needs_human": true,
+  "agreement": "agree_strong",
+  "certainty": "high",
+  "needs_human": false,
   "flags": []
  }
 }

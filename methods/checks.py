@@ -663,11 +663,12 @@ def validate_timetable_answer(d, city_ids):
     return errors
 
 
-def _time_pattern(hhmm):
-    """'17:05' -> regex matching 17:05, 17.05 and the 12-hour 5:05 / 05:05; '05:31' also matches 5:31."""
+def _time_pattern(hhmm, sep=r"[:.]"):
+    """'17:05' -> regex matching 17:05, 17.05 and the 12-hour 5:05 / 05:05; '05:31' also matches 5:31.
+    sep=r"[ \t]+" matches tables that print hour and minute in separate columns ("5  35")."""
     h, m = int(hhmm[:2]), hhmm[3:5]
     hours = {f"{h:02d}", str(h)} | ({f"{h - 12:02d}", str(h - 12)} if h > 12 else set())
-    return r"(?<!\d)(?:" + "|".join(sorted(hours, key=len, reverse=True)) + r")[:.]" + m + r"(?!\d)"
+    return r"(?<!\d)(?:" + "|".join(sorted(hours, key=len, reverse=True)) + r")" + sep + m + r"(?!\d)"
 
 
 def row_in_text(row, page_text, max_gap=80):
@@ -676,7 +677,11 @@ def row_in_text(row, page_text, max_gap=80):
     12-hour clocks are accepted."""
     t = normalize_text(page_text)
     pattern = (".{0,%d}?" % max_gap).join(_time_pattern(row[k]) for k in T1_PRAYERS)
-    return re.search(pattern, t, re.S) is not None
+    if re.search(pattern, t, re.S):
+        return True
+    # hour and minute in separate columns (Bosnian takvim): the six times must follow each other with only spaces between (D-031)
+    spaced = r"[ \t]{1,12}".join(_time_pattern(row[k], r"[ \t]+") for k in T1_PRAYERS)
+    return re.search(spaced, t) is not None
 
 
 def t1_summary(diffs, rows_verified, school_stated, school_best):

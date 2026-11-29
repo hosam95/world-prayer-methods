@@ -8,7 +8,14 @@
     "maghrib_interval_min": null,
     "asr_school": null,
     "high_latitude_rule": "one-seventh of the night ('sube_al_lail' in JUSA's own city configuration); never triggers at South African latitudes",
-    "offsets_min": {"fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0},
+    "offsets_min": {
+      "fajr": 0,
+      "sunrise": 0,
+      "dhuhr": 0,
+      "asr": 0,
+      "maghrib": 0,
+      "isha": 0
+    },
     "notes": "MWL is the default of the JUSA web tool; the user can switch the method in a drop-down (ISNA, Egypt, Karachi, Umm al-Qura, Tehran). Both Asr (Shafi'i) and Asr (Hanafi) are shown; JUSA's city configs set asr_method 'hanafi' for the main 'asr' field. Timetable data is served as JSON (https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=11), not server-rendered HTML. Check by me: Johannesburg 29 Nov 2026 Fajr 03:39 = 18.0 deg, Isha 20:08 = 17 deg."
   },
   "official_timetable_url": "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=11",
@@ -22,7 +29,10 @@
       "quote": "Times are calculated using the MWL method (Fajr 18°, Isha 17°) as used by SANHA and most South African Ulama bodies.",
       "quote_language": "en",
       "quote_gloss_en": null,
-      "supports": {"fajr_angle": 18, "isha_angle": 17},
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17
+      },
       "retrieved_at": "2026-11-29"
     },
     {
@@ -34,7 +44,29 @@
       "quote": "\"perpetual_method\":\"sube_al_lail\",\"fajr_offset\":0,\"sunrise_offset\":0,\"dhuhr_offset\":0,\"asr_offset\":0,\"maghrib_offset\":0,\"isha_offset\":0",
       "quote_language": "en",
       "quote_gloss_en": "City configuration: high-latitude ('perpetual') method = one-seventh of the night; all prayer offsets 0 minutes.",
-      "supports": {"high_latitude_rule": "one-seventh of the night", "offsets_min": {"fajr": 0, "sunrise": 0, "dhuhr": 0, "asr": 0, "maghrib": 0, "isha": 0}},
+      "supports": {
+        "high_latitude_rule": "one-seventh of the night",
+        "offsets_min": {
+          "fajr": 0,
+          "sunrise": 0,
+          "dhuhr": 0,
+          "asr": 0,
+          "maghrib": 0,
+          "isha": 0
+        }
+      },
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=11",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama South Africa",
+      "quote": "\"city\":\"Johannesburg\",\"year\":2026,\"month\":11,\"method\":\"MWL\"",
+      "quote_language": "en",
+      "quote_gloss_en": "JUSA monthly timetable data for Johannesburg, November 2026, MWL method; one row per day with fajr, sunrise, dhuhr, asr (Hanafi), maghrib, isha and asrShafi.",
+      "supports": {},
       "retrieved_at": "2026-11-29"
     }
   ],
