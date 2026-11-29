@@ -7,7 +7,7 @@
     "dir": "data\\runs\\claude-authority",
     "attempts": 1,
     "secs": null,
-    "split_at_utc": "2026-11-29T09:25:49Z"
+    "split_at_utc": "2026-11-29T17:39:44Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -69,6 +69,17 @@
       "cities": [],
       "community": "Sunni (Barelvi)",
       "official_timetable_url": "https://dawateislami.net/prayer-times"
+     },
+     {
+      "id": "a6",
+      "name": "Fiqh-e-Jafaria (Shia Ithna Ashari) timetable convention, Leva Institute Qum method (publisher not identified)",
+      "name_original": "فقہ جعفریہ",
+      "type": "other",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Shia (Ithna Ashari, Fiqh-e-Jafaria)",
+      "official_timetable_url": null
      }
     ],
     "claims": [
@@ -203,6 +214,30 @@
       "quote_gloss_en": "This department (Auqat-us-Salat of Dawat-e-Islami) has been guiding Muslims worldwide on prayer timetables and the Qibla direction since 1431 AH / 2010 CE.",
       "supports": {},
       "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a6",
+      "about": "usage",
+      "source_url": "https://www.dawn.com/news/1983327",
+      "source_type": "secondary",
+      "publisher": "Dawn (News Desk), 18 March 2026",
+      "quote": "Islamabad Fiqh-i-Hanafia Iftar (today) — 6:19pm Sehri (tomorrow) — 4:49am Fiqh-i-Jafria Iftar (today) — 6:29pm Sehri (tomorrow) — 4:39am",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a6",
+      "about": "timetable",
+      "source_url": "https://tribune.com.pk/namaz-timing/karachi",
+      "source_type": "secondary",
+      "publisher": "The Express Tribune",
+      "quote": "Ramazan Calander 2026 (Fiqa e Jafri) Ramadan Date Sehr Time Iftaar Time 1st 19 Feb 2026 5:36 AM 6:45 PM",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      }
     ],
     "city_exceptions": [
@@ -218,12 +253,13 @@
     "findings": [],
     "qwen_judgment": {
      "confidence": "medium",
-     "reasoning": "No state body publishes daily prayer-time starts or a calculation method for Pakistan: MoRA's own list of functions has Ruet-e-Hilal but no prayer timetable, and its only timetable activity is the Islamabad Nizam-e-Salaat congregation calendar. Daily timetables come from religious institutions per school of thought: Banuri Town (Deobandi, Karachi, primary 18/18 fatwa) and Dawat-e-Islami (Barelvi, nationwide, angles not published); the 'University of Islamic Sciences, Karachi' 18/18 convention is attested only by secondary sites.",
+     "reasoning": "No state body publishes daily prayer-time starts or a calculation method for Pakistan: MoRA's own list of functions has Ruet-e-Hilal but no prayer timetable, and its only timetable activity is the Islamabad Nizam-e-Salaat congregation calendar. Daily timetables come from religious institutions per school of thought: Banuri Town (Deobandi, Karachi, primary 18/18 fatwa) and Dawat-e-Islami (Barelvi, nationwide, angles not published); the 'University of Islamic Sciences, Karachi' 18/18 convention is attested only by secondary sites. The Shia (Fiqh-e-Jafaria) timetables printed nationwide are recorded as a6, a convention (Leva Institute, Qum, per secondary sites) whose publisher is not identified.",
      "doubts": [
       "MoRA (a1) and the Ruet-e-Hilal Committee (a2) publish no prayer-time parameters; the 18/18/Hanafi values formerly on a1 came from private sites and are removed. City answers that inherit a1 have no authority-backed method.",
       "Which institution 'University of Islamic Sciences, Karachi' (a3) names is unproven: Jamia Uloom-ul-Islamia (a4) translates literally as that name, while islamicprayerstimes.com says it was founded in 1951 (the founding year of Jamia Darul Uloom Karachi; Banuri Town dates from 1954). a3 is kept as a separate record until the owner decides.",
-      "No timetable or method found for Shia (Jafari) bodies or Ahl-e-Hadith; Jamia Darul Uloom Karachi, Wifaq-ul-Madaris and the Met Office (PMD) searched without a published method.",
-      "Nizam-e-Salaat calendar text (2015 and the 2026 twin-city version) was not found online; reported only by the press."
+      "Nizam-e-Salaat calendar text (2015 and the 2026 twin-city version) was not found online; reported only by the press.",
+      "Shia (a6): Pakistani newspapers (Dawn, Express Tribune) and portals print separate Fiqh-e-Jafaria Sehri/Iftar tables in every city but name no issuing body; ~15 searches (Urdu/English) for Shia Ulema Council, MWM, Tehreek-e-Jafaria, Wifaq-ul-Madaris al-Shia/Jamia al-Muntazar, Jamia al-Kauthar, ISO, Sistani's office found no published Pakistani Shia timetable or method. a6 is a convention record like a3, not a body.",
+      "Ahl-e-Hadith timetable/method still not found; Jamia Darul Uloom Karachi, Wifaq-ul-Madaris and the Met Office (PMD) searched earlier without a published method."
      ],
      "contested": true
     }
@@ -896,6 +932,101 @@
      }
     },
     "earlier_claims": []
+   },
+   "a6": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-29T17:39:44Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a6",
+     "parameters": {
+      "fajr_angle": 16,
+      "isha_angle": 14,
+      "isha_interval_min": null,
+      "maghrib_angle": 4,
+      "maghrib_interval_min": null,
+      "asr_school": "standard",
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "All values secondary: Pakistani prayer-time portals describe their Fiqh-e-Jafaria times as the Leva Institute, Qum method (16/14, Maghrib 4 deg). No Pakistani Shia body was found stating a method. Newspapers' Jafaria Iftar runs about 10 min (Islamabad/Lahore, Dawn) to 12-18 min (Karachi, Quetta) after the Hanafi one; Daily Pakistan instead applies a flat rule (Sehri 10 min before, Iftar 10 min after the Hanafi table), which is a different convention. Imsak (Sehri end) is printed 10 min before Fajr by portals."
+     },
+     "official_timetable_url": null,
+     "claims": [
+      {
+       "authority_id": "a6",
+       "about": "parameters",
+       "source_url": "https://www.urdupoint.com/islam/shia/karachi-prayer-timings.html",
+       "source_type": "secondary",
+       "publisher": "UrduPoint",
+       "quote": "Shia Ithna-Ashari (Jafari), Leva Institute, Qum – Fajr 16°, Maghrib 4°, Isha 14°",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 16,
+        "maghrib_angle": 4,
+        "isha_angle": 14
+       },
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a6",
+       "about": "parameters",
+       "source_url": "https://karachiprayertime.pk/shia-namaz-time-karachi/",
+       "source_type": "secondary",
+       "publisher": "karachiprayertime.pk",
+       "quote": "Method: Leva Institute, Qum (Shia Ithna Ashari): Fajr at 16°, Maghrib at 4°, Isha at 14°. Zuhr: solar noon. Asr: shadow equal to object length.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {
+        "fajr_angle": 16,
+        "maghrib_angle": 4,
+        "isha_angle": 14,
+        "asr_school": "standard"
+       },
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a6",
+       "about": "usage",
+       "source_url": "https://en.dailypakistan.com.pk/?p=57807",
+       "source_type": "secondary",
+       "publisher": "Daily Pakistan Global (Web Desk)",
+       "quote": "For Fiqa-e-Jafaria: Sehri time 10 minutes before the above-mentioned times. Iftar is 10 minutes after the above-mentioned times.",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a6",
+       "about": "timetable",
+       "source_url": "https://tribune.com.pk/namaz-timing/karachi",
+       "source_type": "secondary",
+       "publisher": "The Express Tribune",
+       "quote": "Ramazan Calander 2026 (Fiqa e Jafri) Ramadan Date Sehr Time Iftaar Time 1st 19 Feb 2026 5:36 AM 6:45 PM",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "Only secondary portals state the Fiqh-e-Jafaria method (Leva Institute, Qum 16/14, Maghrib 4 deg); no Pakistani Shia institution publishing a timetable or method was found.",
+      "doubts": [
+       "Publisher of the newspaper Fiqh-e-Jafaria tables unknown; Leva Qum attribution is the portals' own description.",
+       "Daily Pakistan's flat +/-10 min rule differs from the angle method (Karachi gap is 12-18 min); which one Pakistani Shia mosques follow is unverified.",
+       "No high-latitude rule found (northern Pakistan below 37 N, so minor)."
+      ],
+      "contested": true
+     }
+    },
+    "earlier_claims": []
    }
   },
   "timetable": {
@@ -1105,6 +1236,28 @@
      "offsets_min": null,
      "notes": "Method follows the principles of Imam Ahmad Raza Khan (per its own article); Fajr/Isha angles and Asr school are not published. Printed charts are perpetual (valid 26 years) and list the earliest dawn/sunrise and latest Dhuhr/Asr/Maghrib/Isha over that span, and add 40 s to 1 min or more to sunset and subtract it from sunrise for tall buildings; web/app times are per-location calculations to which users add 1 min precautions (sehri, Fajr adhan, sunrise/sunset in plains). These precautions vary by date and city, so no fixed offsets are given."
     }
+   },
+   {
+    "id": "a6",
+    "name": "Fiqh-e-Jafaria (Shia Ithna Ashari) timetable convention, Leva Institute Qum method (publisher not identified)",
+    "name_original": "فقہ جعفریہ",
+    "type": "other",
+    "scope": "community",
+    "regions": [],
+    "cities": [],
+    "community": "Shia (Ithna Ashari, Fiqh-e-Jafaria)",
+    "official_timetable_url": null,
+    "parameters": {
+     "fajr_angle": 16,
+     "isha_angle": 14,
+     "isha_interval_min": null,
+     "maghrib_angle": 4,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "All values secondary: Pakistani prayer-time portals describe their Fiqh-e-Jafaria times as the Leva Institute, Qum method (16/14, Maghrib 4 deg). No Pakistani Shia body was found stating a method. Newspapers' Jafaria Iftar runs about 10 min (Islamabad/Lahore, Dawn) to 12-18 min (Karachi, Quetta) after the Hanafi one; Daily Pakistan instead applies a flat rule (Sehri 10 min before, Iftar 10 min after the Hanafi table), which is a different convention. Imsak (Sehri end) is printed 10 min before Fajr by portals."
+    }
    }
   ],
   "claims": [
@@ -1237,6 +1390,30 @@
     "quote": "یہ شعبہ 1431ہجری مطابق 2010 عیسوی سے نظامُ الاوقات اور سمتِ قبلہ ( Direction Of Qibla ) سے متعلّق دنیا بھر کے مسلمانوں کی راہنمائی کر رہا ہے۔",
     "quote_language": "ur",
     "quote_gloss_en": "This department (Auqat-us-Salat of Dawat-e-Islami) has been guiding Muslims worldwide on prayer timetables and the Qibla direction since 1431 AH / 2010 CE.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a6",
+    "about": "usage",
+    "source_url": "https://www.dawn.com/news/1983327",
+    "source_type": "secondary",
+    "publisher": "Dawn (News Desk), 18 March 2026",
+    "quote": "Islamabad Fiqh-i-Hanafia Iftar (today) — 6:19pm Sehri (tomorrow) — 4:49am Fiqh-i-Jafria Iftar (today) — 6:29pm Sehri (tomorrow) — 4:39am",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a6",
+    "about": "timetable",
+    "source_url": "https://tribune.com.pk/namaz-timing/karachi",
+    "source_type": "secondary",
+    "publisher": "The Express Tribune",
+    "quote": "Ramazan Calander 2026 (Fiqa e Jafri) Ramadan Date Sehr Time Iftaar Time 1st 19 Feb 2026 5:36 AM 6:45 PM",
+    "quote_language": "en",
+    "quote_gloss_en": null,
     "supports": {},
     "retrieved_at": "2026-11-29"
    },
@@ -1549,6 +1726,63 @@
     "retrieved_at": "2026-11-29"
    },
    {
+    "authority_id": "a6",
+    "about": "parameters",
+    "source_url": "https://www.urdupoint.com/islam/shia/karachi-prayer-timings.html",
+    "source_type": "secondary",
+    "publisher": "UrduPoint",
+    "quote": "Shia Ithna-Ashari (Jafari), Leva Institute, Qum – Fajr 16°, Maghrib 4°, Isha 14°",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 16,
+     "maghrib_angle": 4,
+     "isha_angle": 14
+    },
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a6",
+    "about": "parameters",
+    "source_url": "https://karachiprayertime.pk/shia-namaz-time-karachi/",
+    "source_type": "secondary",
+    "publisher": "karachiprayertime.pk",
+    "quote": "Method: Leva Institute, Qum (Shia Ithna Ashari): Fajr at 16°, Maghrib at 4°, Isha at 14°. Zuhr: solar noon. Asr: shadow equal to object length.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 16,
+     "maghrib_angle": 4,
+     "isha_angle": 14,
+     "asr_school": "standard"
+    },
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a6",
+    "about": "usage",
+    "source_url": "https://en.dailypakistan.com.pk/?p=57807",
+    "source_type": "secondary",
+    "publisher": "Daily Pakistan Global (Web Desk)",
+    "quote": "For Fiqa-e-Jafaria: Sehri time 10 minutes before the above-mentioned times. Iftar is 10 minutes after the above-mentioned times.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a6",
+    "about": "timetable",
+    "source_url": "https://tribune.com.pk/namaz-timing/karachi",
+    "source_type": "secondary",
+    "publisher": "The Express Tribune",
+    "quote": "Ramazan Calander 2026 (Fiqa e Jafri) Ramadan Date Sehr Time Iftaar Time 1st 19 Feb 2026 5:36 AM 6:45 PM",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
     "authority_id": "a1",
     "about": "usage",
     "source_url": "https://www.mora.gov.pk/",
@@ -1723,12 +1957,13 @@
   "findings": [],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "authorities: No state body publishes daily prayer-time starts or a calculation method for Pakistan: MoRA's own list of functions has Ruet-e-Hilal but no prayer timetable, and its only timetable activity is the Islamabad Nizam-e-Salaat congregation calendar. Daily timetables come from religious institutions per school of thought: Banuri Town (Deobandi, Karachi, primary 18/18 fatwa) and Dawat-e-Islami (Barelvi, nationwide, angles not published); the 'University of Islamic Sciences, Karachi' 18/18 convention is attested only by secondary sites. | a1: The Ministry's own Year Book lists its functions (Ruet-e-Hilal, Hajj, Auqaf in ICT ...) with no prayer-timetable role, and no MoRA page states Fajr/Isha angles; all parameters are therefore null. | a2: MoRA's own page describes the committee only as the body that announces the new moon; it has no prayer-time role. | a3: Several secondary sites agree on 18/18 with Hanafi Asr for the 'Karachi' convention, but no primary document of any institution of that name was found. | a4: The seminary's own Darul Ifta states 18 degrees for Fajr and Isha as its mufti-bih basis for timetables, and its published Karachi table matches 18/18 Hanafi. | a5: Dawat-e-Islami's own pages confirm it publishes timetables (since 2010) and describe its precautions, but no page states its Fajr/Isha angles or Asr school.",
+   "reasoning": "authorities: No state body publishes daily prayer-time starts or a calculation method for Pakistan: MoRA's own list of functions has Ruet-e-Hilal but no prayer timetable, and its only timetable activity is the Islamabad Nizam-e-Salaat congregation calendar. Daily timetables come from religious institutions per school of thought: Banuri Town (Deobandi, Karachi, primary 18/18 fatwa) and Dawat-e-Islami (Barelvi, nationwide, angles not published); the 'University of Islamic Sciences, Karachi' 18/18 convention is attested only by secondary sites. The Shia (Fiqh-e-Jafaria) timetables printed nationwide are recorded as a6, a convention (Leva Institute, Qum, per secondary sites) whose publisher is not identified. | a1: The Ministry's own Year Book lists its functions (Ruet-e-Hilal, Hajj, Auqaf in ICT ...) with no prayer-timetable role, and no MoRA page states Fajr/Isha angles; all parameters are therefore null. | a2: MoRA's own page describes the committee only as the body that announces the new moon; it has no prayer-time role. | a3: Several secondary sites agree on 18/18 with Hanafi Asr for the 'Karachi' convention, but no primary document of any institution of that name was found. | a4: The seminary's own Darul Ifta states 18 degrees for Fajr and Isha as its mufti-bih basis for timetables, and its published Karachi table matches 18/18 Hanafi. | a5: Dawat-e-Islami's own pages confirm it publishes timetables (since 2010) and describe its precautions, but no page states its Fajr/Isha angles or Asr school. | a6: Only secondary portals state the Fiqh-e-Jafaria method (Leva Institute, Qum 16/14, Maghrib 4 deg); no Pakistani Shia institution publishing a timetable or method was found.",
    "doubts": [
     "MoRA (a1) and the Ruet-e-Hilal Committee (a2) publish no prayer-time parameters; the 18/18/Hanafi values formerly on a1 came from private sites and are removed. City answers that inherit a1 have no authority-backed method.",
     "Which institution 'University of Islamic Sciences, Karachi' (a3) names is unproven: Jamia Uloom-ul-Islamia (a4) translates literally as that name, while islamicprayerstimes.com says it was founded in 1951 (the founding year of Jamia Darul Uloom Karachi; Banuri Town dates from 1954). a3 is kept as a separate record until the owner decides.",
-    "No timetable or method found for Shia (Jafari) bodies or Ahl-e-Hadith; Jamia Darul Uloom Karachi, Wifaq-ul-Madaris and the Met Office (PMD) searched without a published method.",
     "Nizam-e-Salaat calendar text (2015 and the 2026 twin-city version) was not found online; reported only by the press.",
+    "Shia (a6): Pakistani newspapers (Dawn, Express Tribune) and portals print separate Fiqh-e-Jafaria Sehri/Iftar tables in every city but name no issuing body; ~15 searches (Urdu/English) for Shia Ulema Council, MWM, Tehreek-e-Jafaria, Wifaq-ul-Madaris al-Shia/Jamia al-Muntazar, Jamia al-Kauthar, ISO, Sistani's office found no published Pakistani Shia timetable or method. a6 is a convention record like a3, not a body.",
+    "Ahl-e-Hadith timetable/method still not found; Jamia Darul Uloom Karachi, Wifaq-ul-Madaris and the Met Office (PMD) searched earlier without a published method.",
     "Absence of a method rests on MoRA's function list and a secondary app page, not an explicit MoRA statement.",
     "Nizam-e-Salaat calendar (Islamabad congregation times) not found online; which timetable it was derived from is unknown.",
     "The institution behind the name is unidentified (possibly Banuri Town a4, possibly Darul Uloom Karachi).",
@@ -1736,19 +1971,26 @@
     "Asr school is not stated in a primary quote; Hanafi inferred from the table fit and a secondary source.",
     "Precaution minutes are user-applied, not in the table; owner decides whether events add them.",
     "Fajr/Isha angles and Asr school not found (web timetable is JavaScript-rendered).",
-    "Precautions in printed charts are date-dependent (26-year envelope), not fixed minute offsets."
+    "Precautions in printed charts are date-dependent (26-year envelope), not fixed minute offsets.",
+    "Publisher of the newspaper Fiqh-e-Jafaria tables unknown; Leva Qum attribution is the portals' own description.",
+    "Daily Pakistan's flat +/-10 min rule differs from the angle method (Karachi gap is 12-18 min); which one Pakistani Shia mosques follow is unverified.",
+    "No high-latitude rule found (northern Pakistan below 37 N, so minor)."
    ],
    "contested": true,
    "contested_doubts": [
     "authorities: MoRA (a1) and the Ruet-e-Hilal Committee (a2) publish no prayer-time parameters; the 18/18/Hanafi values formerly on a1 came from private sites and are removed. City answers that inherit a1 have no authority-backed method.",
     "authorities: Which institution 'University of Islamic Sciences, Karachi' (a3) names is unproven: Jamia Uloom-ul-Islamia (a4) translates literally as that name, while islamicprayerstimes.com says it was founded in 1951 (the founding year of Jamia Darul Uloom Karachi; Banuri Town dates from 1954). a3 is kept as a separate record until the owner decides.",
-    "authorities: No timetable or method found for Shia (Jafari) bodies or Ahl-e-Hadith; Jamia Darul Uloom Karachi, Wifaq-ul-Madaris and the Met Office (PMD) searched without a published method.",
-    "authorities: Nizam-e-Salaat calendar text (2015 and the 2026 twin-city version) was not found online; reported only by the press."
+    "authorities: Nizam-e-Salaat calendar text (2015 and the 2026 twin-city version) was not found online; reported only by the press.",
+    "authorities: Shia (a6): Pakistani newspapers (Dawn, Express Tribune) and portals print separate Fiqh-e-Jafaria Sehri/Iftar tables in every city but name no issuing body; ~15 searches (Urdu/English) for Shia Ulema Council, MWM, Tehreek-e-Jafaria, Wifaq-ul-Madaris al-Shia/Jamia al-Muntazar, Jamia al-Kauthar, ISO, Sistani's office found no published Pakistani Shia timetable or method. a6 is a convention record like a3, not a body.",
+    "authorities: Ahl-e-Hadith timetable/method still not found; Jamia Darul Uloom Karachi, Wifaq-ul-Madaris and the Met Office (PMD) searched earlier without a published method.",
+    "a6: Publisher of the newspaper Fiqh-e-Jafaria tables unknown; Leva Qum attribution is the portals' own description.",
+    "a6: Daily Pakistan's flat +/-10 min rule differs from the angle method (Karachi gap is 12-18 min); which one Pakistani Shia mosques follow is unverified.",
+    "a6: No high-latitude rule found (northern Pakistan below 37 N, so minor)."
    ]
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T17:35:45Z",
+  "computed_at_utc": "2026-11-29T17:40:00Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -1864,10 +2106,32 @@
     "parameters_filled": {},
     "parameters_unsupported": [],
     "aladhan_equivalent": null
+   },
+   "a6": {
+    "tier": "T3",
+    "reasons": [
+     "no verified primary claim",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
+    ],
+    "scope": "community",
+    "parameters": {
+     "fajr_angle": 16,
+     "isha_angle": 14,
+     "isha_interval_min": null,
+     "maghrib_angle": 4,
+     "maghrib_interval_min": null,
+     "asr_school": "standard",
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "All values secondary: Pakistani prayer-time portals describe their Fiqh-e-Jafaria times as the Leva Institute, Qum method (16/14, Maghrib 4 deg). No Pakistani Shia body was found stating a method. Newspapers' Jafaria Iftar runs about 10 min (Islamabad/Lahore, Dawn) to 12-18 min (Karachi, Quetta) after the Hanafi one; Daily Pakistan instead applies a flat rule (Sehri 10 min before, Iftar 10 min after the Hanafi table), which is a different convention. Imsak (Sehri end) is printed 10 min before Fajr by portals."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
+    "aladhan_equivalent": null
    }
   },
   "claim_status_counts": {
-   "verified": 63,
+   "verified": 69,
    "rejected": 1
   },
   "claims": [
@@ -1977,6 +2241,26 @@
     "source_type": "primary",
     "about": "authority_scope",
     "authority_id": "a5",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://www.dawn.com/news/1983327",
+    "domain": "dawn.com",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a6",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://tribune.com.pk/namaz-timing/karachi",
+    "domain": "tribune.com.pk",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a6",
     "status": "verified",
     "reasons": [],
     "supports": []
@@ -2235,6 +2519,55 @@
     "source_type": "primary",
     "about": "usage",
     "authority_id": "a5",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://www.urdupoint.com/islam/shia/karachi-prayer-timings.html",
+    "domain": "urdupoint.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a6",
+    "status": "verified",
+    "reasons": [],
+    "supports": [
+     "fajr_angle",
+     "isha_angle",
+     "maghrib_angle"
+    ]
+   },
+   {
+    "source_url": "https://karachiprayertime.pk/shia-namaz-time-karachi/",
+    "domain": "karachiprayertime.pk",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a6",
+    "status": "verified",
+    "reasons": [],
+    "supports": [
+     "asr_school",
+     "fajr_angle",
+     "isha_angle",
+     "maghrib_angle"
+    ]
+   },
+   {
+    "source_url": "https://en.dailypakistan.com.pk/?p=57807",
+    "domain": "dailypakistan.com.pk",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a6",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://tribune.com.pk/namaz-timing/karachi",
+    "domain": "tribune.com.pk",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a6",
     "status": "verified",
     "reasons": [],
     "supports": []

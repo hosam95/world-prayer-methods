@@ -30,5 +30,5 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
    existing snapshots checked, missing ones requested).
 8. Timetables (D-027): Western Sahara now passes T1; Sweden and Sri Lanka fit as evidence only;
    Russia (DUM RF: only an image calendar) and Ukraine (PDFs extract column by column) have none.
-9. Pakistan: city answers report separate Fiqa e Jafri (Shia) calendars in every city; the country record has no
-   Shia authority yet. Research one (re-research brief) so cities can name it.
+9. Pakistan Shia (D-028): recorded as convention a6 (Leva/Qum 16°/14°, Maghrib 4°, secondary only); no Pakistani
+   Shia body publishes a method. Open: a printed jantri from a Shia institution; city answers name a6 at next check.

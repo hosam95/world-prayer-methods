@@ -219,3 +219,12 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   four EH cities become T1. Row-position dates are accepted because the header fixes year and month and the
   rows are consecutive days; the agent's note says so in the answer. Russia's DUM RF publishes only an image
   calendar, and Ukraine's PDFs extract column by column: nothing to compare. Totals: T1 26, T3 185, T4 1,326.
+- **D-028** Pakistan, Shia (ROADMAP item 9): about 18 searches in Urdu and English found no Pakistani Shia body
+  that publishes a method or timetable. Bodies searched: Shia Ulema Council, MWM, Tehreek-e-Jafaria,
+  Wifaq-ul-Madaris al-Shia, Jamia al-Kauthar, ISO, Sistani's office. Newspapers print Fiqh-e-Jafaria columns,
+  and portals name the Leva Institute (Qum) method: 16°/14°, Maghrib 4°. So the record gains `a6` as a
+  community *convention* (like `a3`), not a body, and the claims behind it are secondary (T3 for the authority).
+  Daily Pakistan instead uses a flat rule (Sehri 10 min earlier, Iftar 10 min later than the Hanafi table). That
+  difference stays in the record's doubts. Which convention Shia users follow is for the owner; a printed jantri
+  from a Shia institution would settle it. The country stays T4: its national bodies (MoRA, Ruet-e-Hilal) state
+  no method. City answers can now name `a6` at their next check.
