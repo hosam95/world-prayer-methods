@@ -14,14 +14,14 @@
     },
     {
       "id": "a2",
-      "name": "Spiritual Administration of Muslims of Ukraine 'Umma'",
+      "name": "Spiritual Administration of Muslims of Ukraine Umma (DUMU Umma)",
       "name_original": "Духовне управління мусульман України «УММА»",
       "type": "religious_council",
       "scope": "community",
       "regions": [],
       "cities": [],
       "community": "Sunni",
-      "official_timetable_url": null
+      "official_timetable_url": "https://umma.in.ua/ua/node/531"
     }
   ],
   "claims": [
@@ -35,7 +35,7 @@
       "quote_language": "uk",
       "quote_gloss_en": "Prayer calendar 2026 / 1447-1448 AH for the cities of Ukraine.",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
     },
     {
       "authority_id": "a1",
@@ -45,9 +45,33 @@
       "publisher": "DUMU (islam.ua)",
       "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
       "quote_language": "uk",
-      "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+      "quote_gloss_en": "Cities with DUMU calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "Время намаза указано приблизительно.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times are given approximately (footnote of the DUMU Kyiv 2026 calendar; no method is stated).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Lvov_2026_Print_Cal.pdf",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "г. Львов",
+      "quote_language": "ru",
+      "quote_gloss_en": "City of Lviv: DUMU publishes its own dedicated Lviv 2026 prayer calendar.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
     },
     {
       "authority_id": "a2",
@@ -57,24 +81,38 @@
       "publisher": "DUMU Umma",
       "quote": "Духовне управління мусульман України «УММА»",
       "quote_language": "uk",
-      "quote_gloss_en": "Spiritual Administration of Muslims of Ukraine 'UMMA' (separate muftiate; its calendar page is a Hijri calendar, no prayer times seen).",
+      "quote_gloss_en": "Spiritual Administration of Muslims of Ukraine UMMA (a separate muftiate from DUMU).",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://umma.in.ua/ua/node/531",
+      "source_type": "primary",
+      "publisher": "DUMU Umma",
+      "quote": "Download pdf with pray times",
+      "quote_language": "en",
+      "quote_gloss_en": "DUMU Umma's own prayer-times page (server-rendered monthly table, location by IP with Kyiv and Lviv presets) links yearly PDF timetables.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
     }
   ],
   "city_exceptions": [
     {
       "city_id": "UA/donetsk",
-      "reason": "Not in DUMU's branch city list (occupied territory); no Ukrainian timetable found."
+      "reason": "Occupied since 2014 and on Moscow time; not in DUMU's calendar city list, and no timetable of any Ukrainian or occupation-era Muslim body was found for it."
     }
   ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "medium",
-    "reasoning": "No state authority; several muftiates exist. DUMU (islam.ua) publishes city prayer calendars; no prayer timetable was found for DUMU Umma.",
+    "reasoning": "Ukraine has no state prayer-time authority; the two main muftiates both publish timetables: DUMU (islam.ua) per-city PDF calendars for 13 cities, and DUMU Umma (umma.in.ua) a calculated prayer-times page with Kyiv/Lviv presets and yearly PDFs. Neither states its method, and their times differ (Kyiv 1 Jan 2026 Fajr: DUMU 6:09, Umma 6:18).",
     "doubts": [
-      "Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.",
-      "DUMU calendars are PDFs; method unknown."
+      "Neither muftiate publishes Fajr/Isha angles, Asr school or offsets; the params files describe what the timetables imply (our arithmetic, not stated rules).",
+      "Lviv: DUMU (a1) publishes a dedicated Lviv calendar (primary); DUMU Umma (a2) has a Lviv community and a Lviv preset on its prayer page. The earlier Lviv-to-a2 assignment rested on a Mawaqit page only; no evidence that either body is the Lviv authority over the other.",
+      "Crimea: the Spiritual Administration of Muslims of Crimea (Simferopol, under Russian control) and its Kyiv-based re-founded counterpart (Mufti Ayder Rustemov, hosted by DUMU Umma) were not found to publish timetables for any listed city; no listed city is in Crimea.",
+      "Donetsk: no timetable from Russian-installed bodies or Ukrainian muftiates found; which authority applies there is an owner decision."
     ],
     "contested": true
   }

@@ -9,16 +9,56 @@
     "asr_school": null,
     "high_latitude_rule": null,
     "offsets_min": null,
-    "notes": null
+    "notes": "No method stated. Pattern read from the Kyiv 2026 PDF by our own arithmetic (NOT a stated rule): Fajr = sunrise - 100 min on all 365 days; Isha = Maghrib + 90 min most of the year, + 100 min from about late May to early September (a few 92-99 min transition days); the Ramadan calendar adds Imsak = Fajr - 20 min. Shown sunrise is at solar altitude about -2.1 deg (several minutes earlier than astronomical), Maghrib at about -2.1 deg (later than sunset), Dhuhr about 5 min after solar noon, Asr at shadow factor about 1.05-1.13 (standard Asr plus a precaution)."
   },
-  "official_timetable_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
-  "claims": [],
+  "official_timetable_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "Время намаза указано приблизительно. Даты событий указаны приблизительно, на основании расчётов, а фактические даты определяются исключительно по наблюдению.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times are given approximately. Event dates are approximate, based on calculations; actual dates are determined only by observation.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/images/kalendar-namazov/Ramadan_2026/print/Ramadan_print_Kiev_2026.pdf",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "Часи намазів, імсаку та іфтару вказані приблизно",
+      "quote_language": "uk",
+      "quote_gloss_en": "Times of prayers, imsak and iftar are given approximately (DUMU Ramadan 2026 calendar, Kyiv).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Lvov_2026_Print_Cal.pdf",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "г. Львов",
+      "quote_language": "ru",
+      "quote_gloss_en": "City of Lviv (DUMU's dedicated Lviv 2026 calendar).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "low",
-    "reasoning": "DUMU publishes per-city PDF calendars but no method text was found on the page.",
+    "reasoning": "DUMU's calendars (13 cities, full-year PDFs that download with plain HTTP) state no method, only that times are approximate. The Kyiv PDF follows fixed intervals (Fajr = sunrise - 100, Isha = Maghrib + 90/100), which is our reading, not a quoted rule.",
     "doubts": [
-      "Fajr/Isha angles, Asr school unknown; the PDF calendars may state them but the checker cannot read PDFs."
+      "Fajr/Isha are fixed intervals in the timetable, not angles; whether DUMU defines them that way is not stated anywhere found.",
+      "Asr school and precaution minutes not stated; the timetable implies standard Asr plus a few minutes, sunrise about 8-10 min early, Maghrib a few minutes late, Dhuhr +5 min.",
+      "The Lviv PDF looks less self-consistent (sunrise at about -3 deg, Maghrib about -1.5 to -2 deg); it may be computed for slightly different coordinates.",
+      "No high-latitude rule needed or stated (max latitude 50.4); the summer Isha step to +100 min is unexplained."
     ],
     "contested": false
   }

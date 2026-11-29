@@ -143,3 +143,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-020** Round 3: Sierra Leone. The Inter-Religious Council (national) is an interfaith umbrella that publishes
   no prayer times; the app default 18°/17° it carried is removed. Three Sunni community bodies are recorded; none
   publishes a timetable or method. Its cities are T4.
+- **D-021** Round 4: Tajikistan, Turkmenistan, Yemen, South Africa, Ukraine. Values copied from aggregators
+  were removed (Tajikistan's 18°/17° came from a site that says it copies the official table; the agent found the
+  official 2026 table uses Isha = Maghrib + 90 min every day, a fixed 12:40 Dhuhr and a Fajr no single angle fits,
+  all recorded in notes because the Islamic Center never states them). New bodies: Turkmenistan's Muftiate
+  (approves the fasting calendar for every province; an embassy page says so), Yemen's Sanaa-based General
+  Authority for Awqaf (typed region: created by the Houthi Supreme Political Council in 2021, its own archived
+  page says so) beside the recognised government's ministry in Aden, and South Africa's Jamiatul Ulama (Johannesburg),
+  whose own site states MWL 18°/17°. Which body a city in a divided country follows (Yemen, Ukraine's two
+  muftiates, Gauteng in South Africa) is recorded as a doubt; the dataset lists the bodies and does not choose.
+  Tajikistan's two differing city-offset notes (Tajik vs Russian/English/Arabic editions) are both recorded.

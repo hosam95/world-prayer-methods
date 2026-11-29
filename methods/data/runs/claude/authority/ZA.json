@@ -24,6 +24,17 @@
       ],
       "community": "Sunni",
       "official_timetable_url": "https://mjc.org.za/salaah-times/"
+    },
+    {
+      "id": "a3",
+      "name": "Jamiatul Ulama South Africa (Council of Muslim Theologians, Fordsburg, Johannesburg)",
+      "name_original": null,
+      "type": "religious_council",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Sunni (Hanafi and Shafi'i Asr both shown)",
+      "official_timetable_url": "https://jamiatsa.org/tools/salaah-times.html"
     }
   ],
   "claims": [
@@ -37,7 +48,7 @@
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
     },
     {
       "authority_id": "a1",
@@ -45,11 +56,11 @@
       "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
       "source_type": "primary",
       "publisher": "Jamiatul Ulama KZN",
-      "quote": "Perpetual Salaah Times for Durban",
+      "quote": "Durban - 29°55'S, 31°0'E - Time Zone: +2.0",
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
     },
     {
       "authority_id": "a2",
@@ -61,7 +72,7 @@
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
     },
     {
       "authority_id": "a2",
@@ -73,7 +84,31 @@
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://jamiatsa.org/tools/salaah-times.html",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama South Africa",
+      "quote": "Council of Muslim Theologians – providing religious, educational, social, economic and humanitarian services to the Muslim community since 1923.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://jamiatsa.org/tools/salaah-times.html",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama South Africa",
+      "quote": "Times are calculated using the MWL method (Fajr 18°, Isha 17°) as used by SANHA and most South African Ulama bodies. Kindly verify with your local Masjid or Imām for the method followed in your area.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
     }
   ],
   "city_exceptions": [
@@ -85,10 +120,12 @@
   "findings": [],
   "qwen_judgment": {
     "confidence": "medium",
-    "reasoning": "No state authority; two major ulama bodies publish timetables on their own sites (Jamiatul Ulama KZN for 400+ southern African cities, MJC for Cape Town).",
+    "reasoning": "No state authority. Three ulama bodies publish timetables on their own sites: Jamiatul Ulama KZN (Durban; perpetual tables for 400+ southern African cities), the MJC (Cape Town only), and Jamiatul Ulama South Africa (Johannesburg; web tool with 10 provincial cities, MWL 18/17 by default).",
     "doubts": [
-      "Jamiatul Ulama South Africa (Gauteng) was not researched; it may publish its own Gauteng timetable.",
-      "Neither body states its angles on the pages found; a linked Darul Ihsan 'Salaah Times Guide' PDF on jamiat.org.za returns 404."
+      "Neither Jamiat publishes a regional mandate; which body Gauteng cities (Johannesburg, Pretoria, Tembisa, Klipgat, Evaton) follow is not stated by either. Both publish Johannesburg/Pretoria times, and their Isha differs (JUSA Johannesburg 29 Nov 2026 Isha 20:08; Jamiat KZN Isha (S) 19:57, Isha (H) 20:13); Fajr is identical (03:39).",
+      "Bloemfontein, Gqeberha (Port Elizabeth), Masetjhaba View: Jamiat KZN lists them in its perpetual tables and JUSA's tool lists Bloemfontein and Port Elizabeth; no body claims them exclusively.",
+      "JUSA's statement that MWL is 'used by SANHA and most South African Ulama bodies' is JUSA's own claim; it does not match the Jamiat KZN Isha columns.",
+      "UUCSA (national umbrella, uucsa.co.za) was checked: its site publishes no prayer timetable, so it is not listed."
     ],
     "contested": true
   }

@@ -9,9 +9,9 @@
     "asr_school": null,
     "high_latitude_rule": null,
     "offsets_min": null,
-    "notes": "Timetable columns: Suhoor Ends, Fajr, Sunrise, Zawaal, Zuhr, Asr (S), Asr (H), Sunset, Maghrib, Isha (S), Isha (H). Method not stated. Unverified fit by me (Durban, 1 Oct 2026, one day only): Fajr = 18 deg, Suhoor ends 5 min earlier; Isha (S) ~15 deg, Isha (H) ~18 deg; Zuhr = Zawaal + 10 min; Maghrib = listed Sunset + 6 min."
+    "notes": "Method not stated on any jamiat.org.za page found; the tables come from Darul Ihsan (time.darulihsan.com, same city list) and the 'Darul Ihsan - Salaah Times Guide.pdf' linked from the timetable page still returns 404. Columns: Tahajjud, Suhoor, Fajr, Sunrise, Ishraaq, Chast, Zawaal, Zuhr, Asr (S), Asr (H), Sunset, Maghrib, Isha (S), Isha (H). Unverified fit by me (not evidence), Durban 29 Nov 2026: Fajr 03:14 = 18.0 deg; Isha (S) 19:57 = 14.9 deg; Isha (H) 20:14 = 17.8 deg; Johannesburg same day: Fajr 18.0, Isha (S) 14.9, Isha (H) 17.9 deg. Suhoor = Fajr - 5 min; Zuhr = Zawaal + 10 min; Maghrib = listed Sunset + 6 min. A 2017 Jamiat Durban PDF states Sehri ends 5 min before Subah Saadiq and that its Asr is Hanafi; the current perpetual tables print both Asr columns."
   },
-  "official_timetable_url": "https://jamiat.org.za/salaah-times.php?ref=pst",
+  "official_timetable_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
   "claims": [
     {
       "authority_id": "a1",
@@ -19,20 +19,45 @@
       "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=712755729da76a79096bdf78b8842bf22e349ecd",
       "source_type": "primary",
       "publisher": "Jamiatul Ulama KZN",
-      "quote": "Perpetual Salaah Times for Durban",
+      "quote": "Durban - 29°55'S, 31°0'E - Time Zone: +2.0",
       "quote_language": "en",
       "quote_gloss_en": null,
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://jamiat.org.za/wp-content/uploads/2022/10/March-Durban-Salaah-Times.pdf",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama KZN",
+      "quote": "Note 1: Sehri End Times shown are 5 minutes before Subah Saadiq and should be regarded as final.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://jamiat.org.za/wp-content/uploads/2022/10/March-Durban-Salaah-Times.pdf",
+      "source_type": "primary",
+      "publisher": "Jamiatul Ulama KZN",
+      "quote": "Note 3: Zuhr End and Asr start times are as per the Hanafi Mazhab.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
     }
   ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "low",
-    "reasoning": "The official timetables are published, but no page found states the angles or minute offsets.",
+    "reasoning": "The perpetual timetables are primary and server-rendered, but no Jamiat KZN page states the Fajr/Isha angles; only my own fit suggests 18 deg Fajr with Isha (S) ~15 and Isha (H) ~18 deg.",
     "doubts": [
-      "Fajr/Isha angles, offsets not stated; the method guide PDF (Darul Ihsan) link is dead (404).",
-      "The one-day fit in notes is my own inference, not evidence; the owner can fit the full perpetual tables."
+      "Fajr/Isha angles not stated; the Darul Ihsan method guide PDF is still 404.",
+      "Asr: the 2017 PDF says Hanafi, the current tables give both (S) and (H) columns; Isha likewise has two columns. Which column a community uses is not stated.",
+      "The angle fit in notes is my inference, not evidence."
     ],
     "contested": false
   }

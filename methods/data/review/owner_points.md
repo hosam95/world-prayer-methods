@@ -203,7 +203,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Chad has no authority or parameters on file: decide whether to research CSAI (recollection) or leave it as an explicit fallback-method case (AlAdhan default is GASH/Umm al-Qura by nearest home point; one aggregator claims MWL, unverified).
 - The only 'official' claim found (lemuslimpost.com: MWL) was deliberately not cited because its quote could not be verified; see countries/TD.json qwen_judgment.doubts.
 
-## TJ (10 cities, T3, problems)
+## TJ (10 cities, T4, problems)
 - Isha for the Tajik Council: the official table shows Maghrib+90 min (fit worst diff 0), while the record says 17 deg (time-namaz.com). Fajr fits 18 deg. File: data/timetables/TJ.a1.json.
 - Dhuhr in the official table is a fixed 12:40 every day (+25..+31 min vs astronomical) and Maghrib is about +10 min after sunset: decide how to represent these (offsets or fixed times).
 - Russian vs Tajik city-offset footnotes differ (Khujand 7 vs 3 min); decide which is authoritative.

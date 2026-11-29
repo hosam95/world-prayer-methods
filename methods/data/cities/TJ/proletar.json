@@ -83,30 +83,28 @@
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T09:39:44Z",
+  "computed_at_utc": "2026-11-29T12:45:48Z",
   "authority_id": "a1",
-  "authority_name": "Islamic Center of the Republic of Tajikistan (Council of Scholars, Shuroi Ulamo)",
+  "authority_name": "Islamic Center of the Republic of Tajikistan (Council of Ulema, Shuroi Ulamo)",
   "parameters": {
-   "fajr_angle": 18,
-   "isha_angle": 17,
+   "fajr_angle": null,
+   "isha_angle": null,
    "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
    "asr_school": "hanafi",
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "No primary publication of the calculation method was found; shuroiulamo.tj publishes only the timetable. The official Dushanbe calendar shows Isha starting exactly 90 minutes after Maghrib in every row of October 2026 (e.g., 18:00→19:30), consistent with a fixed interval of 90 min, which at latitude ~38.6°N in this season is nearly indistinguishable from a 17° angle (~87 min). Secondary source time-namaz.com labels the Council's method '18° / 17°'; an older cached version of one of its city pages stated '(угол Фаджр — по календарю, Иша — Магриб + 90 мин)' but that text is no longer on the live page and is therefore uncitable. A plain 18° Fajr calculation yields ~04:57 vs the published 05:03, so the effective Fajr angle may actually be ~17°. The footnote on the official page lists longitude-based corrections for other cities (e.g., Истаравшан +5 мин, Худжанд +7 мин, Мургаб +20 мин, Кургантюбе −4 мин) — these are geographic time-zone adjustments, not ihtiyat offsets. Maghrib coincides with sunset. Tajikistan's max latitude (~40.3°N) does not require a high-latitude rule; none is published."
+   "notes": "The Islamic Center publishes no calculation method; only a Dushanbe table (current month server-rendered; any month 2014-2026 via POST https://shuroiulamo.tj/ru/namaz/ntime with fmonth=MM&fyear=YYYY&fday=0, MM two-digit). Measured against astronomy for Dushanbe (38.56N 68.79E, UTC+5) over all of 2026 (334 rows): Isha = Maghrib + 90 min in every row (89-91); Maghrib = sunset + 6..12 min (mean +9.4); a 'makruh' column starts about 10 min before sunset; Dhuhr is fixed at 12:40 all year (+1..+32 min after true noon); sunrise (end of Fajr) within -9..+3 min; Fajr follows no single angle (best fit 15.3-19.9 deg: about 18 Oct-Mar, about 15.5 in June); Asr is far from standard (+25..+99 min) and near Hanafi but with -15..+25 min swings. The table looks like a fixed traditional calendar, not an angle calculation. None of these numbers is stated by the authority, so isha_interval_min stays null. Asr 'hanafi' rests only on a secondary site. Max latitude 40.3N: no high-latitude rule needed or published. City corrections (Tajik vs Russian notes) are in the authority file."
   },
-  "tier": "T3",
+  "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T3)"
+   "inherits a1 from the country (T4)"
   ],
   "flags": [
    "Qwen edge case: city_timetable"
   ],
-  "notes": [
-   "AlAdhan default differs on ['fajr_angle', 'isha_angle']"
-  ],
+  "notes": [],
   "claims": [
    {
     "source_url": "https://shuroiulamo.tj/ru/namaz",
@@ -147,13 +145,13 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "disagree",
+  "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
   "flags": [
    "Qwen edge case: city_timetable",
    "Qwen: contested (The Russian (/ru/namaz) and Tajik (/tj/namaz) versions of the same official page give different minute shifts for several cities; the owner must choose which footnote is authoritative.; Sign: 'ahead/before' (вперёд / пеш аз) means the city's times are earlier than Dushanbe's (negative shift); 'lag/after' (отстают / баъд аз) means later (positive). The footnote gives one shift per city, assumed for)",
-   "Qwen: contested (a1: Isha: fixed 90 min after Maghrib (pattern in primary calendar, uncitable as a number) vs 17° angle (secondary) — cannot be settled without a Council methodology document.; a1: Fajr angle: published 05:03 fits ~17° better than the stated 18° (~04:57), so 18° is uncertain.; a1: No official statement found on Ramadan-specific Isha handling or on any ihtiyat/rounding offsets.; a1: The exact 'Иша —)"
+   "Qwen: contested (authorities: The state Committee on Religious Affairs announces Ramadan dates after Shuroi Ulamo meetings, but no prayer timetable of its own was found; it is not listed as an authority.; authorities: The city-correction notes differ between the Tajik page (newer: uses Bokhtar, renamed 2018, 18 places) and the Russian/English/Arabic pages (older: Kurgan-Tyube/Qurganteppa, 13 places): Khujand 3 vs )"
   ]
  }
 }

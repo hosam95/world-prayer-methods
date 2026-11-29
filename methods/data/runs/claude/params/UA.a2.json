@@ -9,16 +9,31 @@
     "asr_school": null,
     "high_latitude_rule": null,
     "offsets_min": null,
-    "notes": null
+    "notes": "No method stated. Our own back-calculation from Umma's 2026 yearly PDF for (49.868, 24.013) (Lviv), NOT a stated rule: Fajr and Isha at solar depression 15.0 deg (+/-0.3) all year, sunrise/Maghrib at about -0.8 deg (plain astronomical, no precaution), Asr at shadow factor 1.00 (standard); in mid-June/early July Isha falls after midnight (no high-latitude adjustment visible). The page uses a Drupal 'adhan' module."
   },
-  "official_timetable_url": null,
-  "claims": [],
+  "official_timetable_url": "https://umma.in.ua/ua/pray-year-calendar/2026/49.867948/24.0134498",
+  "claims": [
+    {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://umma.in.ua/ua/node/531",
+      "source_type": "primary",
+      "publisher": "DUMU Umma",
+      "quote": "Download pdf with pray times",
+      "quote_language": "en",
+      "quote_gloss_en": "Umma's prayer-times page (Ukrainian version) links yearly PDF timetables; it shows a monthly table for the visitor's location, with Kyiv and Lviv presets.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "low",
-    "reasoning": "No prayer timetable or parameters found for DUMU Umma.",
+    "reasoning": "DUMU Umma publishes a calculated prayer-time table on its own site but states no method; the numbers fit Fajr 15 / Isha 15 with standard Asr, which is our derivation only.",
     "doubts": [
-      "All parameters unknown."
+      "Fajr/Isha angles, Asr school and offsets are not stated on any Umma page found.",
+      "The yearly PDF has no place name, only coordinates in its URL (49.867948/24.0134498 = Lviv); the same URL pattern also returns Kyiv coordinates (e.g. /2026/50.4501/30.5234), but that Kyiv URL was built by us, not linked by the site.",
+      "Unclear whether Umma's mosques actually follow this web table or a printed calendar."
     ],
     "contested": false
   }

@@ -4,10 +4,10 @@
  "parts": {
   "authority": {
    "run": {
-    "dir": "data\\runs\\authority",
+    "dir": "data\\runs\\claude-authority",
     "attempts": 1,
-    "secs": 319,
-    "split_at_utc": "2026-10-12T23:12:17Z"
+    "secs": null,
+    "split_at_utc": "2026-11-29T12:44:51Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -15,23 +15,25 @@
     "authorities": [
      {
       "id": "a1",
-      "name": "Ministry of Awqaf and Guidance (Yemen)",
+      "name": "Ministry of Awqaf and Guidance (internationally recognised government, Aden)",
       "name_original": "وزارة الأوقاف والإرشاد",
       "type": "ministry",
       "scope": "national",
-      "regions": null,
-      "cities": null,
+      "regions": [],
+      "cities": [],
       "community": null,
       "official_timetable_url": "https://yemenawqaf.org/prayer-times"
      },
      {
       "id": "a2",
-      "name": "General Authority for Awqaf and Guidance (awqaf.ye timetable portal, same ministry's older/alternate name and domain)",
-      "name_original": "الهيئة العامة للاوقاف والإرشاد",
+      "name": "General Authority for Awqaf (Sanaa; created by the Supreme Political Council, 2021)",
+      "name_original": "الهيئة العامة للأوقاف",
       "type": "official_timetable_publisher",
-      "scope": "national",
-      "regions": null,
-      "cities": null,
+      "scope": "region",
+      "regions": [
+       "Areas administered from Sanaa by the Supreme Political Council (Houthi-controlled governorates)"
+      ],
+      "cities": [],
       "community": null,
       "official_timetable_url": "https://awqaf.ye/Home/payertimespage"
      }
@@ -39,68 +41,141 @@
     "claims": [
      {
       "authority_id": "a1",
-      "about": "timetable",
-      "source_url": "https://yemenawqaf.org/",
-      "source_type": "primary",
-      "publisher": "Ministry of Awqaf and Guidance, Yemen",
-      "quote": "خدمة إلكترونية تقدمها وزارة الأوقاف والإرشاد لعرض مواقيت الصلاة المعتمدة بشكل دقيق لمختلف المدن، مع جدول أسبوعي وإمكانية الطباعة.",
-      "quote_language": "ar",
-      "quote_gloss_en": "An electronic service provided by the Ministry of Awqaf and Guidance to display the approved prayer times accurately for various cities, with a weekly table and print option.",
-      "supports": {},
-      "retrieved_at": "2026-07-15"
-     },
-     {
-      "authority_id": "a1",
       "about": "authority_scope",
       "source_url": "https://yemenawqaf.org/",
       "source_type": "primary",
-      "publisher": "Ministry of Awqaf and Guidance, Yemen",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden)",
       "quote": "وزارة الأوقاف والإرشاد هي أحد وزارات الحكومة اليمنية، وتهدف إلى المحافظة والإشراف على جميع الأموال والأعيان الموقوفة وإدارتها واستثمارها وكذا القيام بواجبات التوجيه والإرشاد ونشر الثقافة الإسلامية.",
       "quote_language": "ar",
-      "quote_gloss_en": "The Ministry of Awqaf and Guidance is one of the Yemeni government's ministries, aiming to preserve and supervise all endowments and manage and invest them, as well as to carry out the duties of direction and guidance and spreading Islamic culture.",
+      "quote_gloss_en": "The Ministry of Awqaf and Guidance is one of the ministries of the Yemeni government; it supervises endowments and carries out religious guidance.",
       "supports": {},
-      "retrieved_at": "2026-07-15"
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a1",
       "about": "timetable",
-      "source_url": "https://yemenawqaf.org/",
+      "source_url": "https://yemenawqaf.org/n/260",
       "source_type": "primary",
-      "publisher": "Ministry of Awqaf and Guidance, Yemen",
-      "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م - إعداد: الأستاذ / سالم الجعيدي",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), news item on the launch of the prayer-times service",
+      "quote": "توفير مرجع رسمي موثوق لمواقيت الصلاة وفق المعيار اليمني المعتمد والصادر عن مكاتب الأوقاف.",
       "quote_language": "ar",
-      "quote_gloss_en": "Source: Prayer times for the city of Aden and its surroundings for the year 2026 — prepared by Mr. Salem Al-Ja'idi",
+      "quote_gloss_en": "(The service aims at) providing a reliable official reference for prayer times according to the approved Yemeni standard issued by the Awqaf offices.",
       "supports": {},
-      "retrieved_at": "2026-07-15"
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://yemenawqaf.org/n/260",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), news item on the launch of the prayer-times service",
+      "quote": "وقد شملت المرحلة الأولى ست مدن هي عدن، والحوطة بمحافظة لحج، ومأرب، والغيضة، وسيئون، والمكلا، مع التوجه لاستكمال إضافة بقية المدن اليمنية خلال المرحلة المقبلة.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The first phase covered six cities: Aden, al-Hawtah (Lahij), Marib, al-Ghaydah, Seiyun and Mukalla, with the remaining Yemeni cities to be added in the next phase.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://yemenawqaf.org/prayer-times",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), prayer-times page",
+      "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م",
+      "quote_language": "ar",
+      "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 (footnote of the ministry's Aden table, prepared by Salem al-Ja'idi).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
+      "source_type": "primary",
+      "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), archived 'about' page (Wayback Machine, 2024-05-23)",
+      "quote": "هيئة عامة ذات شخصية اعتبارية تتمتع بالاستقلال المالي والإداري، ترتبط برئاسة الجمهورية ومقرها صنعاء ولها مكاتب في أمانة العاصمة والمحافظات وفروع في المديريات.",
+      "quote_language": "ar",
+      "quote_gloss_en": "A public authority with legal personality and financial and administrative independence, attached to the Presidency, headquartered in Sanaa, with offices in the capital secretariat and the governorates and branches in the districts.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
+      "source_type": "primary",
+      "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), archived 'about' page (Wayback Machine, 2024-05-23)",
+      "quote": "تم إنشاء الهيئة بقرار رئيس المجلس السياسي الأعلى رقم (4) لسنة 2021م، بتاريخ 17 جماد الثاني 1442هـ الموافق 30 يناير 2021م.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The authority was established by decision No. 4 of 2021 of the President of the Supreme Political Council (the Sanaa-based Houthi governing body), 30 January 2021.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a2",
       "about": "timetable",
       "source_url": "https://awqaf.ye/Home/payertimespage",
       "source_type": "primary",
-      "publisher": "General Authority for Awqaf and Guidance (awqaf.ye)",
-      "quote": "قائمة مواقيت الصلاة يرجى تحديد موقعك للتحقق من مواقيت الصلاة: اختر السنة اختر شهرا اختر المحافظة / المدينة",
+      "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), prayer-times page",
+      "quote": "اختر المحافظة / المدينة",
       "quote_language": "ar",
-      "quote_gloss_en": "Prayer times list — please specify your location to check prayer times: select year, select month, select governorate / city",
+      "quote_gloss_en": "Select governorate / city (selector of the authority's prayer-times page; this string was verified by the pipeline earlier; the site did not answer on 2026-11-29).",
       "supports": {},
-      "retrieved_at": "2026-07-15"
+      "retrieved_at": "2026-11-29"
      }
     ],
     "city_exceptions": [],
     "findings": [],
     "qwen_judgment": {
-     "confidence": "high",
-     "reasoning": "The Yemeni Ministry of Awqaf and Guidance's own website describes an official e-service displaying the approved (المعتمدة) prayer times for various cities, with a national prayer-times page and a city-by-governorate timetable on awqaf.ye covering Sana'a, Aden, Taiz, Ibb, Hodeidah, Dhamar and others.",
+     "confidence": "medium",
+     "reasoning": "Yemen has two rival religious-affairs bodies, each publishing its own timetable: the recognised government's Ministry of Awqaf and Guidance (Aden; official prayer-times service, six cities so far, 'approved Yemeni standard issued by the Awqaf offices') and the General Authority for Awqaf in Sanaa, created in 2021 by the Supreme Political Council, whose site offers a governorate/city timetable.",
      "doubts": [
-      "The awqaf.ye page is titled 'الهيئة العامة للاوقاف والإرشاد', an older/alternate name for the same ministry; it was not verified that it is run by the same current administration.",
-      "Yemen is divided between the internationally recognized government (Aden) and Houthi authorities (Sana'a); no separate official Houthi prayer-timetable publisher was found, so actual usage in Sana'a is unverified.",
-      "The awqaf.ye city list may not include every listed city (e.g., Bi'r Rubak); the yemenawqaf.org page I saw only showed an Aden table.",
-      "No calculation parameters were checked here; the later job should verify them against the ministry's tables."
+      "a2 is NOT the same ministry under an older name (old record was wrong): its own archived page says it was created by SPC decision No. 4 of 2021 with HQ in Sanaa. The live site now titles itself 'الهيئة العامة للاوقاف والإرشاد' (guidance apparently added later); no dated decree found for that change.",
+      "a1 scope 'national' rests on its own text (a ministry of the recognised government); in practice it publishes only six cities in government-held areas. a2 scope 'region' is de facto; its own text claims offices in all governorates. No source maps cities (Taiz, Hawrah, Bi'r Rubak, front-line areas) to either body: owner decision.",
+      "awqaf.ye was unreachable (refused/timeout) on 2026-11-29 and its timetable page is not in the Wayback Machine; the a2 timetable quote reuses a string the pipeline verified earlier.",
+      "Neither body states a calculation method; a1 only cites 'the approved Yemeni standard issued by the Awqaf offices', and its Aden table is prepared by an individual (Salem al-Ja'idi)."
      ],
-     "contested": false
+     "contested": true
     }
    },
-   "earlier_claims": []
+   "earlier_claims": [
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://yemenawqaf.org/",
+     "source_type": "primary",
+     "publisher": "Ministry of Awqaf and Guidance, Yemen",
+     "quote": "خدمة إلكترونية تقدمها وزارة الأوقاف والإرشاد لعرض مواقيت الصلاة المعتمدة بشكل دقيق لمختلف المدن، مع جدول أسبوعي وإمكانية الطباعة.",
+     "quote_language": "ar",
+     "quote_gloss_en": "An electronic service provided by the Ministry of Awqaf and Guidance to display the approved prayer times accurately for various cities, with a weekly table and print option.",
+     "supports": {},
+     "retrieved_at": "2026-07-15"
+    },
+    {
+     "authority_id": "a1",
+     "about": "timetable",
+     "source_url": "https://yemenawqaf.org/",
+     "source_type": "primary",
+     "publisher": "Ministry of Awqaf and Guidance, Yemen",
+     "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م - إعداد: الأستاذ / سالم الجعيدي",
+     "quote_language": "ar",
+     "quote_gloss_en": "Source: Prayer times for the city of Aden and its surroundings for the year 2026 — prepared by Mr. Salem Al-Ja'idi",
+     "supports": {},
+     "retrieved_at": "2026-07-15"
+    },
+    {
+     "authority_id": "a2",
+     "about": "timetable",
+     "source_url": "https://awqaf.ye/Home/payertimespage",
+     "source_type": "primary",
+     "publisher": "General Authority for Awqaf and Guidance (awqaf.ye)",
+     "quote": "قائمة مواقيت الصلاة يرجى تحديد موقعك للتحقق من مواقيت الصلاة: اختر السنة اختر شهرا اختر المحافظة / المدينة",
+     "quote_language": "ar",
+     "quote_gloss_en": "Prayer times list — please specify your location to check prayer times: select year, select month, select governorate / city",
+     "supports": {},
+     "retrieved_at": "2026-07-15"
+    }
+   ]
   },
   "params": {
    "a1": {
@@ -108,7 +183,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-27T12:00:17Z"
+     "split_at_utc": "2026-11-29T12:44:51Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -122,7 +197,7 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "Timetable cities: Aden, Mukalla, Seiyun, Marib, Al-Ghaydah, Al-Hawtah; Aden table prepared by Salem Al-Juaidi; the 'approved Yemeni standard' is not described. Sample 2026-10-27 Aden (12.85N 44.983E): Fajr 4:47, Sunrise 5:52, Dhuhr 11:46, Asr 3:04, Maghrib 5:36, Isha 6:43."
+      "notes": "No method published. The ministry says its times follow 'the approved Yemeni standard issued by the Awqaf offices'; the Aden table is prepared by Salem al-Ja'idi. Cities so far: Aden, al-Hawtah, Marib, al-Ghaydah, Seiyun, Mukalla. Back-computed by this agent from the Aden table (12.85N 44.983E, UTC+3), NOT a source value: Fajr at sun altitude about -16.4 deg, Isha about -17.0 deg (Isha about 70 min after Maghrib on 2026-11-29), sunrise and Maghrib about -0.9 deg (near standard refraction, little or no precaution). Asr school and offsets unknown."
      },
      "official_timetable_url": "https://yemenawqaf.org/prayer-times",
      "claims": [
@@ -131,66 +206,94 @@
        "about": "timetable",
        "source_url": "https://yemenawqaf.org/prayer-times",
        "source_type": "primary",
-       "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
-       "quote": "مواقيت الصلاة المعتمدة",
+       "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), prayer-times page",
+       "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م",
        "quote_language": "ar",
-       "quote_gloss_en": "Approved prayer times",
+       "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 (footnote of the ministry's Aden table, prepared by Salem al-Ja'idi).",
        "supports": {},
-       "retrieved_at": "2026-10-27"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a1",
        "about": "timetable",
-       "source_url": "https://yemenawqaf.org/prayer-times",
+       "source_url": "https://yemenawqaf.org/n/260",
        "source_type": "primary",
-       "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
-       "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م - إعداد: الأستاذ / سالم الجعيدي",
+       "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), news item on the launch of the prayer-times service",
+       "quote": "توفير مرجع رسمي موثوق لمواقيت الصلاة وفق المعيار اليمني المعتمد والصادر عن مكاتب الأوقاف.",
        "quote_language": "ar",
-       "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 - prepared by Mr. Salem Al-Juaidi",
+       "quote_gloss_en": "(The service aims at) providing a reliable official reference for prayer times according to the approved Yemeni standard issued by the Awqaf offices.",
        "supports": {},
-       "retrieved_at": "2026-10-27"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a1",
        "about": "usage",
-       "source_url": "https://yemenawqaf.org/prayer-times",
+       "source_url": "https://yemenawqaf.org/n/260",
        "source_type": "primary",
-       "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
-       "quote": "مركز تقنية المعلومات بالوزارة يدشّن خدمة إلكترونية لمواقيت الصلاة وفق المعيار اليمني المعتمد",
+       "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), news item on the launch of the prayer-times service",
+       "quote": "وقد شملت المرحلة الأولى ست مدن هي عدن، والحوطة بمحافظة لحج، ومأرب، والغيضة، وسيئون، والمكلا، مع التوجه لاستكمال إضافة بقية المدن اليمنية خلال المرحلة المقبلة.",
        "quote_language": "ar",
-       "quote_gloss_en": "The Ministry's IT centre launches an electronic prayer-times service according to the approved Yemeni standard",
+       "quote_gloss_en": "The first phase covered six cities: Aden, al-Hawtah (Lahij), Marib, al-Ghaydah, Seiyun and Mukalla, with the remaining Yemeni cities to be added in the next phase.",
        "supports": {},
-       "retrieved_at": "2026-10-27"
+       "retrieved_at": "2026-11-29"
       }
      ],
-     "findings": [
-      {
-       "category": "edge_case",
-       "country": "YE",
-       "source_url": "https://yemenawqaf.org/prayer-times",
-       "quote": "معالي وزير الأوقاف والإرشاد يترأس اجتماعًا لمجلس الوزارة بالعاصمة المؤقتة عدن",
-       "quote_language": "ar",
-       "why": "yemenawqaf.org is the Aden-based ministry (temporary capital Aden) while awqaf.ye defaults to Sanaa; the two sites publish separate timetables, which may differ by city/region of control."
-      }
-     ],
+     "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "The ministry publishes an official 'approved' timetable and refers to an 'approved Yemeni standard', but no angles, Asr school or offsets are stated anywhere found.",
+      "reasoning": "The ministry publishes an official approved timetable but no angles, Asr school or offsets on its site or in the launch article.",
       "doubts": [
-       "Fajr/Isha angles, Maghrib rule, Asr school and offsets unknown; could be back-derived from the published tables.",
-       "The 'Yemeni standard' announcement article itself was not located."
+       "Fajr/Isha angles, Maghrib rule, Asr school and offsets unknown; the 'approved Yemeni standard' document was not found online.",
+       "Back-computed angles in notes are the agent's estimate from one table, not evidence."
       ],
       "contested": false
      }
     },
-    "earlier_claims": []
+    "earlier_claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://yemenawqaf.org/prayer-times",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
+      "quote": "مواقيت الصلاة المعتمدة",
+      "quote_language": "ar",
+      "quote_gloss_en": "Approved prayer times",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://yemenawqaf.org/prayer-times",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
+      "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م - إعداد: الأستاذ / سالم الجعيدي",
+      "quote_language": "ar",
+      "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 - prepared by Mr. Salem Al-Juaidi",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://yemenawqaf.org/prayer-times",
+      "source_type": "primary",
+      "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org)",
+      "quote": "مركز تقنية المعلومات بالوزارة يدشّن خدمة إلكترونية لمواقيت الصلاة وفق المعيار اليمني المعتمد",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Ministry's IT centre launches an electronic prayer-times service according to the approved Yemeni standard",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ]
    },
    "a2": {
     "run": {
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-27T12:00:17Z"
+     "split_at_utc": "2026-11-29T12:44:51Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -204,7 +307,7 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "Timetable selectable for ~30 governorates/cities, years 2021-2026. Sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40 (Isha 54 min after Maghrib). No method statement on the page."
+      "notes": "No method published on any page found. awqaf.ye was unreachable on 2026-11-29. Earlier pipeline sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40. Back-computed by this agent (15.354N 44.207E), NOT a source value: Fajr about -18.1 deg, Isha about -15.9 deg, sunrise about -0.8 deg, Maghrib at about -3.2 deg (roughly 10 min after astronomical sunset: elevation and/or precaution), Dhuhr about 10 min after solar noon. Pattern differs from the Aden (a1) table."
      },
      "official_timetable_url": "https://awqaf.ye/Home/payertimespage",
      "claims": [
@@ -213,38 +316,63 @@
        "about": "timetable",
        "source_url": "https://awqaf.ye/Home/payertimespage",
        "source_type": "primary",
-       "publisher": "General Authority for Awqaf and Guidance (awqaf.ye)",
-       "quote": "موقع حكومي رسمي تابع للجمهورية اليمنية",
+       "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), prayer-times page",
+       "quote": "اختر المحافظة / المدينة",
        "quote_language": "ar",
-       "quote_gloss_en": "Official government site of the Republic of Yemen",
+       "quote_gloss_en": "Select governorate / city (selector of the authority's prayer-times page; this string was verified by the pipeline earlier; the site did not answer on 2026-11-29).",
        "supports": {},
-       "retrieved_at": "2026-10-27"
+       "retrieved_at": "2026-11-29"
       },
       {
        "authority_id": "a2",
-       "about": "timetable",
-       "source_url": "https://awqaf.ye/Home/payertimespage",
+       "about": "authority_scope",
+       "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
        "source_type": "primary",
-       "publisher": "General Authority for Awqaf and Guidance (awqaf.ye)",
-       "quote": "27 أكتوبر 2026 م صنعاء ، اليمن",
+       "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), archived 'about' page (Wayback Machine, 2024-05-23)",
+       "quote": "تم إنشاء الهيئة بقرار رئيس المجلس السياسي الأعلى رقم (4) لسنة 2021م، بتاريخ 17 جماد الثاني 1442هـ الموافق 30 يناير 2021م.",
        "quote_language": "ar",
-       "quote_gloss_en": "27 October 2026, Sanaa, Yemen (default city of the timetable widget)",
+       "quote_gloss_en": "The authority was established by decision No. 4 of 2021 of the President of the Supreme Political Council (the Sanaa-based Houthi governing body), 30 January 2021.",
        "supports": {},
-       "retrieved_at": "2026-10-27"
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "awqaf.ye publishes a timetable (default Sanaa) but states no calculation parameters; nothing else from this body was found.",
+      "reasoning": "The Sanaa authority publishes a governorate/city timetable but states no calculation parameters on any page found; the site was unreachable for re-checking.",
       "doubts": [
-       "All parameters unknown; Sanaa Dhuhr 11:57 looks about 10 min after solar noon (my estimate, unverified), suggesting precaution offsets.",
-       "Relationship to a1 unclear: separate sites and timetables, possibly reflecting Yemen's two rival administrations (Sanaa vs Aden)."
+       "All parameters unknown.",
+       "Back-computed values in notes come from one earlier sample day and are the agent's estimate, not evidence."
       ],
       "contested": false
      }
     },
-    "earlier_claims": []
+    "earlier_claims": [
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://awqaf.ye/Home/payertimespage",
+      "source_type": "primary",
+      "publisher": "General Authority for Awqaf and Guidance (awqaf.ye)",
+      "quote": "موقع حكومي رسمي تابع للجمهورية اليمنية",
+      "quote_language": "ar",
+      "quote_gloss_en": "Official government site of the Republic of Yemen",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://awqaf.ye/Home/payertimespage",
+      "source_type": "primary",
+      "publisher": "General Authority for Awqaf and Guidance (awqaf.ye)",
+      "quote": "27 أكتوبر 2026 م صنعاء ، اليمن",
+      "quote_language": "ar",
+      "quote_gloss_en": "27 October 2026, Sanaa, Yemen (default city of the timetable widget)",
+      "supports": {},
+      "retrieved_at": "2026-10-27"
+     }
+    ]
    }
   },
   "timetable": {
@@ -338,12 +466,12 @@
   "authorities": [
    {
     "id": "a1",
-    "name": "Ministry of Awqaf and Guidance (Yemen)",
+    "name": "Ministry of Awqaf and Guidance (internationally recognised government, Aden)",
     "name_original": "وزارة الأوقاف والإرشاد",
     "type": "ministry",
     "scope": "national",
-    "regions": null,
-    "cities": null,
+    "regions": [],
+    "cities": [],
     "community": null,
     "official_timetable_url": "https://yemenawqaf.org/prayer-times",
     "parameters": {
@@ -355,17 +483,19 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "Timetable cities: Aden, Mukalla, Seiyun, Marib, Al-Ghaydah, Al-Hawtah; Aden table prepared by Salem Al-Juaidi; the 'approved Yemeni standard' is not described. Sample 2026-10-27 Aden (12.85N 44.983E): Fajr 4:47, Sunrise 5:52, Dhuhr 11:46, Asr 3:04, Maghrib 5:36, Isha 6:43."
+     "notes": "No method published. The ministry says its times follow 'the approved Yemeni standard issued by the Awqaf offices'; the Aden table is prepared by Salem al-Ja'idi. Cities so far: Aden, al-Hawtah, Marib, al-Ghaydah, Seiyun, Mukalla. Back-computed by this agent from the Aden table (12.85N 44.983E, UTC+3), NOT a source value: Fajr at sun altitude about -16.4 deg, Isha about -17.0 deg (Isha about 70 min after Maghrib on 2026-11-29), sunrise and Maghrib about -0.9 deg (near standard refraction, little or no precaution). Asr school and offsets unknown."
     }
    },
    {
     "id": "a2",
-    "name": "General Authority for Awqaf and Guidance (awqaf.ye timetable portal, same ministry's older/alternate name and domain)",
-    "name_original": "الهيئة العامة للاوقاف والإرشاد",
+    "name": "General Authority for Awqaf (Sanaa; created by the Supreme Political Council, 2021)",
+    "name_original": "الهيئة العامة للأوقاف",
     "type": "official_timetable_publisher",
-    "scope": "national",
-    "regions": null,
-    "cities": null,
+    "scope": "region",
+    "regions": [
+     "Areas administered from Sanaa by the Supreme Political Council (Houthi-controlled governorates)"
+    ],
+    "cities": [],
     "community": null,
     "official_timetable_url": "https://awqaf.ye/Home/payertimespage",
     "parameters": {
@@ -377,11 +507,155 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "Timetable selectable for ~30 governorates/cities, years 2021-2026. Sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40 (Isha 54 min after Maghrib). No method statement on the page."
+     "notes": "No method published on any page found. awqaf.ye was unreachable on 2026-11-29. Earlier pipeline sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40. Back-computed by this agent (15.354N 44.207E), NOT a source value: Fajr about -18.1 deg, Isha about -15.9 deg, sunrise about -0.8 deg, Maghrib at about -3.2 deg (roughly 10 min after astronomical sunset: elevation and/or precaution), Dhuhr about 10 min after solar noon. Pattern differs from the Aden (a1) table."
     }
    }
   ],
   "claims": [
+   {
+    "authority_id": "a1",
+    "about": "authority_scope",
+    "source_url": "https://yemenawqaf.org/",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden)",
+    "quote": "وزارة الأوقاف والإرشاد هي أحد وزارات الحكومة اليمنية، وتهدف إلى المحافظة والإشراف على جميع الأموال والأعيان الموقوفة وإدارتها واستثمارها وكذا القيام بواجبات التوجيه والإرشاد ونشر الثقافة الإسلامية.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Ministry of Awqaf and Guidance is one of the ministries of the Yemeni government; it supervises endowments and carries out religious guidance.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://yemenawqaf.org/n/260",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), news item on the launch of the prayer-times service",
+    "quote": "توفير مرجع رسمي موثوق لمواقيت الصلاة وفق المعيار اليمني المعتمد والصادر عن مكاتب الأوقاف.",
+    "quote_language": "ar",
+    "quote_gloss_en": "(The service aims at) providing a reliable official reference for prayer times according to the approved Yemeni standard issued by the Awqaf offices.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://yemenawqaf.org/n/260",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), news item on the launch of the prayer-times service",
+    "quote": "وقد شملت المرحلة الأولى ست مدن هي عدن، والحوطة بمحافظة لحج، ومأرب، والغيضة، وسيئون، والمكلا، مع التوجه لاستكمال إضافة بقية المدن اليمنية خلال المرحلة المقبلة.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The first phase covered six cities: Aden, al-Hawtah (Lahij), Marib, al-Ghaydah, Seiyun and Mukalla, with the remaining Yemeni cities to be added in the next phase.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), prayer-times page",
+    "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م",
+    "quote_language": "ar",
+    "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 (footnote of the ministry's Aden table, prepared by Salem al-Ja'idi).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), archived 'about' page (Wayback Machine, 2024-05-23)",
+    "quote": "هيئة عامة ذات شخصية اعتبارية تتمتع بالاستقلال المالي والإداري، ترتبط برئاسة الجمهورية ومقرها صنعاء ولها مكاتب في أمانة العاصمة والمحافظات وفروع في المديريات.",
+    "quote_language": "ar",
+    "quote_gloss_en": "A public authority with legal personality and financial and administrative independence, attached to the Presidency, headquartered in Sanaa, with offices in the capital secretariat and the governorates and branches in the districts.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), archived 'about' page (Wayback Machine, 2024-05-23)",
+    "quote": "تم إنشاء الهيئة بقرار رئيس المجلس السياسي الأعلى رقم (4) لسنة 2021م، بتاريخ 17 جماد الثاني 1442هـ الموافق 30 يناير 2021م.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The authority was established by decision No. 4 of 2021 of the President of the Supreme Political Council (the Sanaa-based Houthi governing body), 30 January 2021.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), prayer-times page",
+    "quote": "اختر المحافظة / المدينة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Select governorate / city (selector of the authority's prayer-times page; this string was verified by the pipeline earlier; the site did not answer on 2026-11-29).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), prayer-times page",
+    "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م",
+    "quote_language": "ar",
+    "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 (footnote of the ministry's Aden table, prepared by Salem al-Ja'idi).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://yemenawqaf.org/n/260",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), news item on the launch of the prayer-times service",
+    "quote": "توفير مرجع رسمي موثوق لمواقيت الصلاة وفق المعيار اليمني المعتمد والصادر عن مكاتب الأوقاف.",
+    "quote_language": "ar",
+    "quote_gloss_en": "(The service aims at) providing a reliable official reference for prayer times according to the approved Yemeni standard issued by the Awqaf offices.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://yemenawqaf.org/n/260",
+    "source_type": "primary",
+    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, government based in Aden), news item on the launch of the prayer-times service",
+    "quote": "وقد شملت المرحلة الأولى ست مدن هي عدن، والحوطة بمحافظة لحج، ومأرب، والغيضة، وسيئون، والمكلا، مع التوجه لاستكمال إضافة بقية المدن اليمنية خلال المرحلة المقبلة.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The first phase covered six cities: Aden, al-Hawtah (Lahij), Marib, al-Ghaydah, Seiyun and Mukalla, with the remaining Yemeni cities to be added in the next phase.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), prayer-times page",
+    "quote": "اختر المحافظة / المدينة",
+    "quote_language": "ar",
+    "quote_gloss_en": "Select governorate / city (selector of the authority's prayer-times page; this string was verified by the pipeline earlier; the site did not answer on 2026-11-29).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "authority_scope",
+    "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
+    "source_type": "primary",
+    "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), archived 'about' page (Wayback Machine, 2024-05-23)",
+    "quote": "تم إنشاء الهيئة بقرار رئيس المجلس السياسي الأعلى رقم (4) لسنة 2021م، بتاريخ 17 جماد الثاني 1442هـ الموافق 30 يناير 2021م.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The authority was established by decision No. 4 of 2021 of the President of the Supreme Political Council (the Sanaa-based Houthi governing body), 30 January 2021.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
    {
     "authority_id": "a1",
     "about": "timetable",
@@ -392,19 +666,8 @@
     "quote_language": "ar",
     "quote_gloss_en": "An electronic service provided by the Ministry of Awqaf and Guidance to display the approved prayer times accurately for various cities, with a weekly table and print option.",
     "supports": {},
-    "retrieved_at": "2026-07-15"
-   },
-   {
-    "authority_id": "a1",
-    "about": "authority_scope",
-    "source_url": "https://yemenawqaf.org/",
-    "source_type": "primary",
-    "publisher": "Ministry of Awqaf and Guidance, Yemen",
-    "quote": "وزارة الأوقاف والإرشاد هي أحد وزارات الحكومة اليمنية، وتهدف إلى المحافظة والإشراف على جميع الأموال والأعيان الموقوفة وإدارتها واستثمارها وكذا القيام بواجبات التوجيه والإرشاد ونشر الثقافة الإسلامية.",
-    "quote_language": "ar",
-    "quote_gloss_en": "The Ministry of Awqaf and Guidance is one of the Yemeni government's ministries, aiming to preserve and supervise all endowments and manage and invest them, as well as to carry out the duties of direction and guidance and spreading Islamic culture.",
-    "supports": {},
-    "retrieved_at": "2026-07-15"
+    "retrieved_at": "2026-07-15",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a1",
@@ -416,7 +679,8 @@
     "quote_language": "ar",
     "quote_gloss_en": "Source: Prayer times for the city of Aden and its surroundings for the year 2026 — prepared by Mr. Salem Al-Ja'idi",
     "supports": {},
-    "retrieved_at": "2026-07-15"
+    "retrieved_at": "2026-07-15",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a2",
@@ -428,7 +692,8 @@
     "quote_language": "ar",
     "quote_gloss_en": "Prayer times list — please specify your location to check prayer times: select year, select month, select governorate / city",
     "supports": {},
-    "retrieved_at": "2026-07-15"
+    "retrieved_at": "2026-07-15",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a1",
@@ -440,7 +705,8 @@
     "quote_language": "ar",
     "quote_gloss_en": "Approved prayer times",
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-10-27",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a1",
@@ -452,7 +718,8 @@
     "quote_language": "ar",
     "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 - prepared by Mr. Salem Al-Juaidi",
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-10-27",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a1",
@@ -464,7 +731,8 @@
     "quote_language": "ar",
     "quote_gloss_en": "The Ministry's IT centre launches an electronic prayer-times service according to the approved Yemeni standard",
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-10-27",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a2",
@@ -476,7 +744,8 @@
     "quote_language": "ar",
     "quote_gloss_en": "Official government site of the Republic of Yemen",
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-10-27",
+    "from_earlier_run": true
    },
    {
     "authority_id": "a2",
@@ -488,32 +757,38 @@
     "quote_language": "ar",
     "quote_gloss_en": "27 October 2026, Sanaa, Yemen (default city of the timetable widget)",
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-10-27",
+    "from_earlier_run": true
    }
   ],
   "city_exceptions": [],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "authorities: The Yemeni Ministry of Awqaf and Guidance's own website describes an official e-service displaying the approved (المعتمدة) prayer times for various cities, with a national prayer-times page and a city-by-governorate timetable on awqaf.ye covering Sana'a, Aden, Taiz, Ibb, Hodeidah, Dhamar and others. | a1: The ministry publishes an official 'approved' timetable and refers to an 'approved Yemeni standard', but no angles, Asr school or offsets are stated anywhere found. | a2: awqaf.ye publishes a timetable (default Sanaa) but states no calculation parameters; nothing else from this body was found.",
+   "reasoning": "authorities: Yemen has two rival religious-affairs bodies, each publishing its own timetable: the recognised government's Ministry of Awqaf and Guidance (Aden; official prayer-times service, six cities so far, 'approved Yemeni standard issued by the Awqaf offices') and the General Authority for Awqaf in Sanaa, created in 2021 by the Supreme Political Council, whose site offers a governorate/city timetable. | a1: The ministry publishes an official approved timetable but no angles, Asr school or offsets on its site or in the launch article. | a2: The Sanaa authority publishes a governorate/city timetable but states no calculation parameters on any page found; the site was unreachable for re-checking.",
    "doubts": [
-    "The awqaf.ye page is titled 'الهيئة العامة للاوقاف والإرشاد', an older/alternate name for the same ministry; it was not verified that it is run by the same current administration.",
-    "Yemen is divided between the internationally recognized government (Aden) and Houthi authorities (Sana'a); no separate official Houthi prayer-timetable publisher was found, so actual usage in Sana'a is unverified.",
-    "The awqaf.ye city list may not include every listed city (e.g., Bi'r Rubak); the yemenawqaf.org page I saw only showed an Aden table.",
-    "No calculation parameters were checked here; the later job should verify them against the ministry's tables.",
-    "Fajr/Isha angles, Maghrib rule, Asr school and offsets unknown; could be back-derived from the published tables.",
-    "The 'Yemeni standard' announcement article itself was not located.",
-    "All parameters unknown; Sanaa Dhuhr 11:57 looks about 10 min after solar noon (my estimate, unverified), suggesting precaution offsets.",
-    "Relationship to a1 unclear: separate sites and timetables, possibly reflecting Yemen's two rival administrations (Sanaa vs Aden)."
+    "a2 is NOT the same ministry under an older name (old record was wrong): its own archived page says it was created by SPC decision No. 4 of 2021 with HQ in Sanaa. The live site now titles itself 'الهيئة العامة للاوقاف والإرشاد' (guidance apparently added later); no dated decree found for that change.",
+    "a1 scope 'national' rests on its own text (a ministry of the recognised government); in practice it publishes only six cities in government-held areas. a2 scope 'region' is de facto; its own text claims offices in all governorates. No source maps cities (Taiz, Hawrah, Bi'r Rubak, front-line areas) to either body: owner decision.",
+    "awqaf.ye was unreachable (refused/timeout) on 2026-11-29 and its timetable page is not in the Wayback Machine; the a2 timetable quote reuses a string the pipeline verified earlier.",
+    "Neither body states a calculation method; a1 only cites 'the approved Yemeni standard issued by the Awqaf offices', and its Aden table is prepared by an individual (Salem al-Ja'idi).",
+    "Fajr/Isha angles, Maghrib rule, Asr school and offsets unknown; the 'approved Yemeni standard' document was not found online.",
+    "Back-computed angles in notes are the agent's estimate from one table, not evidence.",
+    "All parameters unknown.",
+    "Back-computed values in notes come from one earlier sample day and are the agent's estimate, not evidence."
    ],
-   "contested": false,
-   "contested_doubts": []
+   "contested": true,
+   "contested_doubts": [
+    "authorities: a2 is NOT the same ministry under an older name (old record was wrong): its own archived page says it was created by SPC decision No. 4 of 2021 with HQ in Sanaa. The live site now titles itself 'الهيئة العامة للاوقاف والإرشاد' (guidance apparently added later); no dated decree found for that change.",
+    "authorities: a1 scope 'national' rests on its own text (a ministry of the recognised government); in practice it publishes only six cities in government-held areas. a2 scope 'region' is de facto; its own text claims offices in all governorates. No source maps cities (Taiz, Hawrah, Bi'r Rubak, front-line areas) to either body: owner decision.",
+    "authorities: awqaf.ye was unreachable (refused/timeout) on 2026-11-29 and its timetable page is not in the Wayback Machine; the a2 timetable quote reuses a string the pipeline verified earlier.",
+    "authorities: Neither body states a calculation method; a1 only cites 'the approved Yemeni standard issued by the Awqaf offices', and its Aden table is prepared by an individual (Salem al-Ja'idi)."
+   ]
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T09:39:28Z",
+  "computed_at_utc": "2026-11-29T12:45:31Z",
   "country_tier": "T4",
-  "country_tier_reason": "weakest national authority (a1, a2)",
+  "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
     "tier": "T4",
@@ -530,7 +805,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "Timetable cities: Aden, Mukalla, Seiyun, Marib, Al-Ghaydah, Al-Hawtah; Aden table prepared by Salem Al-Juaidi; the 'approved Yemeni standard' is not described. Sample 2026-10-27 Aden (12.85N 44.983E): Fajr 4:47, Sunrise 5:52, Dhuhr 11:46, Asr 3:04, Maghrib 5:36, Isha 6:43."
+     "notes": "No method published. The ministry says its times follow 'the approved Yemeni standard issued by the Awqaf offices'; the Aden table is prepared by Salem al-Ja'idi. Cities so far: Aden, al-Hawtah, Marib, al-Ghaydah, Seiyun, Mukalla. Back-computed by this agent from the Aden table (12.85N 44.983E, UTC+3), NOT a source value: Fajr at sun altitude about -16.4 deg, Isha about -17.0 deg (Isha about 70 min after Maghrib on 2026-11-29), sunrise and Maghrib about -0.9 deg (near standard refraction, little or no precaution). Asr school and offsets unknown."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -541,7 +816,7 @@
     "reasons": [
      "no Fajr/Isha parameters"
     ],
-    "scope": "national",
+    "scope": "region",
     "parameters": {
      "fajr_angle": null,
      "isha_angle": null,
@@ -551,7 +826,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "Timetable selectable for ~30 governorates/cities, years 2021-2026. Sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40 (Isha 54 min after Maghrib). No method statement on the page."
+     "notes": "No method published on any page found. awqaf.ye was unreachable on 2026-11-29. Earlier pipeline sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40. Back-computed by this agent (15.354N 44.207E), NOT a source value: Fajr about -18.1 deg, Isha about -15.9 deg, sunrise about -0.8 deg, Maghrib at about -3.2 deg (roughly 10 min after astronomical sunset: elevation and/or precaution), Dhuhr about 10 min after solar noon. Pattern differs from the Aden (a1) table."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -559,12 +834,21 @@
    }
   },
   "claim_status_counts": {
-   "verified": 11,
+   "verified": 20,
    "rejected": 4
   },
   "claims": [
    {
     "source_url": "https://yemenawqaf.org/",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://yemenawqaf.org/n/260",
     "domain": "yemenawqaf.org",
     "source_type": "primary",
     "about": "timetable",
@@ -573,10 +857,100 @@
     "reasons": []
    },
    {
+    "source_url": "https://yemenawqaf.org/n/260",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://yemenawqaf.org/n/260",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://yemenawqaf.org/n/260",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://awqaf.ye/Home/payertimespage",
+    "domain": "awqaf.ye",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
+    "domain": "archive.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
     "source_url": "https://yemenawqaf.org/",
     "domain": "yemenawqaf.org",
     "source_type": "primary",
-    "about": "authority_scope",
+    "about": "timetable",
     "authority_id": "a1",
     "status": "verified",
     "reasons": []
@@ -661,26 +1035,6 @@
     "from_city": "YE/aden-adan"
    },
    {
-    "source_url": "https://awqaf.ye/Home/payertimespage",
-    "domain": "awqaf.ye",
-    "source_type": "primary",
-    "about": "timetable",
-    "authority_id": "a2",
-    "status": "verified",
-    "reasons": [],
-    "from_city": "YE/hawrah"
-   },
-   {
-    "source_url": "https://yemenawqaf.org/prayer-times",
-    "domain": "yemenawqaf.org",
-    "source_type": "primary",
-    "about": "timetable",
-    "authority_id": "a1",
-    "status": "verified",
-    "reasons": [],
-    "from_city": "YE/hawrah"
-   },
-   {
     "source_url": "https://yemenawqaf.org/prayer-times",
     "domain": "yemenawqaf.org",
     "source_type": "primary",
@@ -718,6 +1072,8 @@
   "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
-  "flags": []
+  "flags": [
+   "Qwen: contested (authorities: a2 is NOT the same ministry under an older name (old record was wrong): its own archived page says it was created by SPC decision No. 4 of 2021 with HQ in Sanaa. The live site now titles itself 'الهيئة العامة للاوقاف والإرشاد' (guidance apparently added later); no dated decree found for that change.; authorities: a1 scope 'national' rests on its own text (a ministry of the recognised )"
+  ]
  }
 }

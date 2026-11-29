@@ -7,7 +7,7 @@
     "dir": "data\\runs\\claude-authority",
     "attempts": 1,
     "secs": null,
-    "split_at_utc": "2026-10-13T08:27:22Z"
+    "split_at_utc": "2026-11-29T12:44:51Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -26,14 +26,14 @@
      },
      {
       "id": "a2",
-      "name": "Spiritual Administration of Muslims of Ukraine 'Umma'",
+      "name": "Spiritual Administration of Muslims of Ukraine Umma (DUMU Umma)",
       "name_original": "Духовне управління мусульман України «УММА»",
       "type": "religious_council",
       "scope": "community",
       "regions": [],
       "cities": [],
       "community": "Sunni",
-      "official_timetable_url": null
+      "official_timetable_url": "https://umma.in.ua/ua/node/531"
      }
     ],
     "claims": [
@@ -47,7 +47,7 @@
       "quote_language": "uk",
       "quote_gloss_en": "Prayer calendar 2026 / 1447-1448 AH for the cities of Ukraine.",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a1",
@@ -57,9 +57,33 @@
       "publisher": "DUMU (islam.ua)",
       "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
       "quote_language": "uk",
-      "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+      "quote_gloss_en": "Cities with DUMU calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "Время намаза указано приблизительно.",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times are given approximately (footnote of the DUMU Kyiv 2026 calendar; no method is stated).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Lvov_2026_Print_Cal.pdf",
+      "source_type": "primary",
+      "publisher": "DUMU (islam.ua)",
+      "quote": "г. Львов",
+      "quote_language": "ru",
+      "quote_gloss_en": "City of Lviv: DUMU publishes its own dedicated Lviv 2026 prayer calendar.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      },
      {
       "authority_id": "a2",
@@ -69,24 +93,38 @@
       "publisher": "DUMU Umma",
       "quote": "Духовне управління мусульман України «УММА»",
       "quote_language": "uk",
-      "quote_gloss_en": "Spiritual Administration of Muslims of Ukraine 'UMMA' (separate muftiate; its calendar page is a Hijri calendar, no prayer times seen).",
+      "quote_gloss_en": "Spiritual Administration of Muslims of Ukraine UMMA (a separate muftiate from DUMU).",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a2",
+      "about": "timetable",
+      "source_url": "https://umma.in.ua/ua/node/531",
+      "source_type": "primary",
+      "publisher": "DUMU Umma",
+      "quote": "Download pdf with pray times",
+      "quote_language": "en",
+      "quote_gloss_en": "DUMU Umma's own prayer-times page (server-rendered monthly table, location by IP with Kyiv and Lviv presets) links yearly PDF timetables.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      }
     ],
     "city_exceptions": [
      {
       "city_id": "UA/donetsk",
-      "reason": "Not in DUMU's branch city list (occupied territory); no Ukrainian timetable found."
+      "reason": "Occupied since 2014 and on Moscow time; not in DUMU's calendar city list, and no timetable of any Ukrainian or occupation-era Muslim body was found for it."
      }
     ],
     "findings": [],
     "qwen_judgment": {
      "confidence": "medium",
-     "reasoning": "No state authority; several muftiates exist. DUMU (islam.ua) publishes city prayer calendars; no prayer timetable was found for DUMU Umma.",
+     "reasoning": "Ukraine has no state prayer-time authority; the two main muftiates both publish timetables: DUMU (islam.ua) per-city PDF calendars for 13 cities, and DUMU Umma (umma.in.ua) a calculated prayer-times page with Kyiv/Lviv presets and yearly PDFs. Neither states its method, and their times differ (Kyiv 1 Jan 2026 Fajr: DUMU 6:09, Umma 6:18).",
      "doubts": [
-      "Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.",
-      "DUMU calendars are PDFs; method unknown."
+      "Neither muftiate publishes Fajr/Isha angles, Asr school or offsets; the params files describe what the timetables imply (our arithmetic, not stated rules).",
+      "Lviv: DUMU (a1) publishes a dedicated Lviv calendar (primary); DUMU Umma (a2) has a Lviv community and a Lviv preset on its prayer page. The earlier Lviv-to-a2 assignment rested on a Mawaqit page only; no evidence that either body is the Lviv authority over the other.",
+      "Crimea: the Spiritual Administration of Muslims of Crimea (Simferopol, under Russian control) and its Kyiv-based re-founded counterpart (Mufti Ayder Rustemov, hosted by DUMU Umma) were not found to publish timetables for any listed city; no listed city is in Crimea.",
+      "Donetsk: no timetable from Russian-installed bodies or Ukrainian muftiates found; which authority applies there is an owner decision."
      ],
      "contested": true
     }
@@ -99,7 +137,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-13T08:27:23Z"
+     "split_at_utc": "2026-11-29T12:44:51Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -113,16 +151,56 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": null
+      "notes": "No method stated. Pattern read from the Kyiv 2026 PDF by our own arithmetic (NOT a stated rule): Fajr = sunrise - 100 min on all 365 days; Isha = Maghrib + 90 min most of the year, + 100 min from about late May to early September (a few 92-99 min transition days); the Ramadan calendar adds Imsak = Fajr - 20 min. Shown sunrise is at solar altitude about -2.1 deg (several minutes earlier than astronomical), Maghrib at about -2.1 deg (later than sunset), Dhuhr about 5 min after solar noon, Asr at shadow factor about 1.05-1.13 (standard Asr plus a precaution)."
      },
-     "official_timetable_url": "https://islam.ua/uk/bibliotekaukr/kalendar-namaziv",
-     "claims": [],
+     "official_timetable_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+       "source_type": "primary",
+       "publisher": "DUMU (islam.ua)",
+       "quote": "Время намаза указано приблизительно. Даты событий указаны приблизительно, на основании расчётов, а фактические даты определяются исключительно по наблюдению.",
+       "quote_language": "ru",
+       "quote_gloss_en": "Prayer times are given approximately. Event dates are approximate, based on calculations; actual dates are determined only by observation.",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://islam.ua/images/kalendar-namazov/Ramadan_2026/print/Ramadan_print_Kiev_2026.pdf",
+       "source_type": "primary",
+       "publisher": "DUMU (islam.ua)",
+       "quote": "Часи намазів, імсаку та іфтару вказані приблизно",
+       "quote_language": "uk",
+       "quote_gloss_en": "Times of prayers, imsak and iftar are given approximately (DUMU Ramadan 2026 calendar, Kyiv).",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Lvov_2026_Print_Cal.pdf",
+       "source_type": "primary",
+       "publisher": "DUMU (islam.ua)",
+       "quote": "г. Львов",
+       "quote_language": "ru",
+       "quote_gloss_en": "City of Lviv (DUMU's dedicated Lviv 2026 calendar).",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      }
+     ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "DUMU publishes per-city PDF calendars but no method text was found on the page.",
+      "reasoning": "DUMU's calendars (13 cities, full-year PDFs that download with plain HTTP) state no method, only that times are approximate. The Kyiv PDF follows fixed intervals (Fajr = sunrise - 100, Isha = Maghrib + 90/100), which is our reading, not a quoted rule.",
       "doubts": [
-       "Fajr/Isha angles, Asr school unknown; the PDF calendars may state them but the checker cannot read PDFs."
+       "Fajr/Isha are fixed intervals in the timetable, not angles; whether DUMU defines them that way is not stated anywhere found.",
+       "Asr school and precaution minutes not stated; the timetable implies standard Asr plus a few minutes, sunrise about 8-10 min early, Maghrib a few minutes late, Dhuhr +5 min.",
+       "The Lviv PDF looks less self-consistent (sunrise at about -3 deg, Maghrib about -1.5 to -2 deg); it may be computed for slightly different coordinates.",
+       "No high-latitude rule needed or stated (max latitude 50.4); the summer Isha step to +100 min is unexplained."
       ],
       "contested": false
      }
@@ -134,7 +212,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-13T08:27:23Z"
+     "split_at_utc": "2026-11-29T12:44:51Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -148,16 +226,31 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": null
+      "notes": "No method stated. Our own back-calculation from Umma's 2026 yearly PDF for (49.868, 24.013) (Lviv), NOT a stated rule: Fajr and Isha at solar depression 15.0 deg (+/-0.3) all year, sunrise/Maghrib at about -0.8 deg (plain astronomical, no precaution), Asr at shadow factor 1.00 (standard); in mid-June/early July Isha falls after midnight (no high-latitude adjustment visible). The page uses a Drupal 'adhan' module."
      },
-     "official_timetable_url": null,
-     "claims": [],
+     "official_timetable_url": "https://umma.in.ua/ua/pray-year-calendar/2026/49.867948/24.0134498",
+     "claims": [
+      {
+       "authority_id": "a2",
+       "about": "timetable",
+       "source_url": "https://umma.in.ua/ua/node/531",
+       "source_type": "primary",
+       "publisher": "DUMU Umma",
+       "quote": "Download pdf with pray times",
+       "quote_language": "en",
+       "quote_gloss_en": "Umma's prayer-times page (Ukrainian version) links yearly PDF timetables; it shows a monthly table for the visitor's location, with Kyiv and Lviv presets.",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      }
+     ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "No prayer timetable or parameters found for DUMU Umma.",
+      "reasoning": "DUMU Umma publishes a calculated prayer-time table on its own site but states no method; the numbers fit Fajr 15 / Isha 15 with standard Asr, which is our derivation only.",
       "doubts": [
-       "All parameters unknown."
+       "Fajr/Isha angles, Asr school and offsets are not stated on any Umma page found.",
+       "The yearly PDF has no place name, only coordinates in its URL (49.867948/24.0134498 = Lviv); the same URL pattern also returns Kyiv coordinates (e.g. /2026/50.4501/30.5234), but that Kyiv URL was built by us, not linked by the site.",
+       "Unclear whether Umma's mosques actually follow this web table or a printed calendar."
       ],
       "contested": false
      }
@@ -273,19 +366,19 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "No method stated. Pattern read from the Kyiv 2026 PDF by our own arithmetic (NOT a stated rule): Fajr = sunrise - 100 min on all 365 days; Isha = Maghrib + 90 min most of the year, + 100 min from about late May to early September (a few 92-99 min transition days); the Ramadan calendar adds Imsak = Fajr - 20 min. Shown sunrise is at solar altitude about -2.1 deg (several minutes earlier than astronomical), Maghrib at about -2.1 deg (later than sunset), Dhuhr about 5 min after solar noon, Asr at shadow factor about 1.05-1.13 (standard Asr plus a precaution)."
     }
    },
    {
     "id": "a2",
-    "name": "Spiritual Administration of Muslims of Ukraine 'Umma'",
+    "name": "Spiritual Administration of Muslims of Ukraine Umma (DUMU Umma)",
     "name_original": "Духовне управління мусульман України «УММА»",
     "type": "religious_council",
     "scope": "community",
     "regions": [],
     "cities": [],
     "community": "Sunni",
-    "official_timetable_url": null,
+    "official_timetable_url": "https://umma.in.ua/ua/node/531",
     "parameters": {
      "fajr_angle": null,
      "isha_angle": null,
@@ -295,7 +388,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "No method stated. Our own back-calculation from Umma's 2026 yearly PDF for (49.868, 24.013) (Lviv), NOT a stated rule: Fajr and Isha at solar depression 15.0 deg (+/-0.3) all year, sunrise/Maghrib at about -0.8 deg (plain astronomical, no precaution), Asr at shadow factor 1.00 (standard); in mid-June/early July Isha falls after midnight (no high-latitude adjustment visible). The page uses a Drupal 'adhan' module."
     }
    }
   ],
@@ -310,7 +403,7 @@
     "quote_language": "uk",
     "quote_gloss_en": "Prayer calendar 2026 / 1447-1448 AH for the cities of Ukraine.",
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
@@ -320,9 +413,33 @@
     "publisher": "DUMU (islam.ua)",
     "quote": "Черкаси Херсон Львів Кременчук Одеса Полтава Запоріжжя Суми Київ Харків Миколаїв Мелітополь Дніпро",
     "quote_language": "uk",
-    "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
+    "quote_gloss_en": "Cities with DUMU calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "Время намаза указано приблизительно.",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times are given approximately (footnote of the DUMU Kyiv 2026 calendar; no method is stated).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Lvov_2026_Print_Cal.pdf",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "г. Львов",
+    "quote_language": "ru",
+    "quote_gloss_en": "City of Lviv: DUMU publishes its own dedicated Lviv 2026 prayer calendar.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -332,36 +449,105 @@
     "publisher": "DUMU Umma",
     "quote": "Духовне управління мусульман України «УММА»",
     "quote_language": "uk",
-    "quote_gloss_en": "Spiritual Administration of Muslims of Ukraine 'UMMA' (separate muftiate; its calendar page is a Hijri calendar, no prayer times seen).",
+    "quote_gloss_en": "Spiritual Administration of Muslims of Ukraine UMMA (a separate muftiate from DUMU).",
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://umma.in.ua/ua/node/531",
+    "source_type": "primary",
+    "publisher": "DUMU Umma",
+    "quote": "Download pdf with pray times",
+    "quote_language": "en",
+    "quote_gloss_en": "DUMU Umma's own prayer-times page (server-rendered monthly table, location by IP with Kyiv and Lviv presets) links yearly PDF timetables.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "Время намаза указано приблизительно. Даты событий указаны приблизительно, на основании расчётов, а фактические даты определяются исключительно по наблюдению.",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times are given approximately. Event dates are approximate, based on calculations; actual dates are determined only by observation.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/images/kalendar-namazov/Ramadan_2026/print/Ramadan_print_Kiev_2026.pdf",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "Часи намазів, імсаку та іфтару вказані приблизно",
+    "quote_language": "uk",
+    "quote_gloss_en": "Times of prayers, imsak and iftar are given approximately (DUMU Ramadan 2026 calendar, Kyiv).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Lvov_2026_Print_Cal.pdf",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua)",
+    "quote": "г. Львов",
+    "quote_language": "ru",
+    "quote_gloss_en": "City of Lviv (DUMU's dedicated Lviv 2026 calendar).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "timetable",
+    "source_url": "https://umma.in.ua/ua/node/531",
+    "source_type": "primary",
+    "publisher": "DUMU Umma",
+    "quote": "Download pdf with pray times",
+    "quote_language": "en",
+    "quote_gloss_en": "Umma's prayer-times page (Ukrainian version) links yearly PDF timetables; it shows a monthly table for the visitor's location, with Kyiv and Lviv presets.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "city_exceptions": [
    {
     "city_id": "UA/donetsk",
-    "reason": "Not in DUMU's branch city list (occupied territory); no Ukrainian timetable found."
+    "reason": "Occupied since 2014 and on Moscow time; not in DUMU's calendar city list, and no timetable of any Ukrainian or occupation-era Muslim body was found for it."
    }
   ],
   "findings": [],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "authorities: No state authority; several muftiates exist. DUMU (islam.ua) publishes city prayer calendars; no prayer timetable was found for DUMU Umma. | a1: DUMU publishes per-city PDF calendars but no method text was found on the page. | a2: No prayer timetable or parameters found for DUMU Umma.",
+   "reasoning": "authorities: Ukraine has no state prayer-time authority; the two main muftiates both publish timetables: DUMU (islam.ua) per-city PDF calendars for 13 cities, and DUMU Umma (umma.in.ua) a calculated prayer-times page with Kyiv/Lviv presets and yearly PDFs. Neither states its method, and their times differ (Kyiv 1 Jan 2026 Fajr: DUMU 6:09, Umma 6:18). | a1: DUMU's calendars (13 cities, full-year PDFs that download with plain HTTP) state no method, only that times are approximate. The Kyiv PDF follows fixed intervals (Fajr = sunrise - 100, Isha = Maghrib + 90/100), which is our reading, not a quoted rule. | a2: DUMU Umma publishes a calculated prayer-time table on its own site but states no method; the numbers fit Fajr 15 / Isha 15 with standard Asr, which is our derivation only.",
    "doubts": [
-    "Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.",
-    "DUMU calendars are PDFs; method unknown.",
-    "Fajr/Isha angles, Asr school unknown; the PDF calendars may state them but the checker cannot read PDFs.",
-    "All parameters unknown."
+    "Neither muftiate publishes Fajr/Isha angles, Asr school or offsets; the params files describe what the timetables imply (our arithmetic, not stated rules).",
+    "Lviv: DUMU (a1) publishes a dedicated Lviv calendar (primary); DUMU Umma (a2) has a Lviv community and a Lviv preset on its prayer page. The earlier Lviv-to-a2 assignment rested on a Mawaqit page only; no evidence that either body is the Lviv authority over the other.",
+    "Crimea: the Spiritual Administration of Muslims of Crimea (Simferopol, under Russian control) and its Kyiv-based re-founded counterpart (Mufti Ayder Rustemov, hosted by DUMU Umma) were not found to publish timetables for any listed city; no listed city is in Crimea.",
+    "Donetsk: no timetable from Russian-installed bodies or Ukrainian muftiates found; which authority applies there is an owner decision.",
+    "Fajr/Isha are fixed intervals in the timetable, not angles; whether DUMU defines them that way is not stated anywhere found.",
+    "Asr school and precaution minutes not stated; the timetable implies standard Asr plus a few minutes, sunrise about 8-10 min early, Maghrib a few minutes late, Dhuhr +5 min.",
+    "The Lviv PDF looks less self-consistent (sunrise at about -3 deg, Maghrib about -1.5 to -2 deg); it may be computed for slightly different coordinates.",
+    "No high-latitude rule needed or stated (max latitude 50.4); the summer Isha step to +100 min is unexplained.",
+    "Fajr/Isha angles, Asr school and offsets are not stated on any Umma page found.",
+    "The yearly PDF has no place name, only coordinates in its URL (49.867948/24.0134498 = Lviv); the same URL pattern also returns Kyiv coordinates (e.g. /2026/50.4501/30.5234), but that Kyiv URL was built by us, not linked by the site.",
+    "Unclear whether Umma's mosques actually follow this web table or a printed calendar."
    ],
    "contested": true,
    "contested_doubts": [
-    "authorities: Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.",
-    "authorities: DUMU calendars are PDFs; method unknown."
+    "authorities: Neither muftiate publishes Fajr/Isha angles, Asr school or offsets; the params files describe what the timetables imply (our arithmetic, not stated rules).",
+    "authorities: Lviv: DUMU (a1) publishes a dedicated Lviv calendar (primary); DUMU Umma (a2) has a Lviv community and a Lviv preset on its prayer page. The earlier Lviv-to-a2 assignment rested on a Mawaqit page only; no evidence that either body is the Lviv authority over the other.",
+    "authorities: Crimea: the Spiritual Administration of Muslims of Crimea (Simferopol, under Russian control) and its Kyiv-based re-founded counterpart (Mufti Ayder Rustemov, hosted by DUMU Umma) were not found to publish timetables for any listed city; no listed city is in Crimea.",
+    "authorities: Donetsk: no timetable from Russian-installed bodies or Ukrainian muftiates found; which authority applies there is an owner decision."
    ]
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T09:39:27Z",
+  "computed_at_utc": "2026-11-29T12:45:30Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4)",
   "authorities": {
@@ -380,7 +566,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "No method stated. Pattern read from the Kyiv 2026 PDF by our own arithmetic (NOT a stated rule): Fajr = sunrise - 100 min on all 365 days; Isha = Maghrib + 90 min most of the year, + 100 min from about late May to early September (a few 92-99 min transition days); the Ramadan calendar adds Imsak = Fajr - 20 min. Shown sunrise is at solar altitude about -2.1 deg (several minutes earlier than astronomical), Maghrib at about -2.1 deg (later than sunset), Dhuhr about 5 min after solar noon, Asr at shadow factor about 1.05-1.13 (standard Asr plus a precaution)."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -401,7 +587,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "No method stated. Our own back-calculation from Umma's 2026 yearly PDF for (49.868, 24.013) (Lviv), NOT a stated rule: Fajr and Isha at solar depression 15.0 deg (+/-0.3) all year, sunrise/Maghrib at about -0.8 deg (plain astronomical, no precaution), Asr at shadow factor 1.00 (standard); in mid-June/early July Isha falls after midnight (no high-latitude adjustment visible). The page uses a Drupal 'adhan' module."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -409,7 +595,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 10
+   "verified": 16
   },
   "claims": [
    {
@@ -431,10 +617,73 @@
     "reasons": []
    },
    {
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Lvov_2026_Print_Cal.pdf",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
     "source_url": "https://umma.in.ua/ua/calendar",
     "domain": "in.ua",
     "source_type": "primary",
     "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://umma.in.ua/ua/node/531",
+    "domain": "in.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.ua/images/kalendar-namazov/Ramadan_2026/print/Ramadan_print_Kiev_2026.pdf",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Lvov_2026_Print_Cal.pdf",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": []
+   },
+   {
+    "source_url": "https://umma.in.ua/ua/node/531",
+    "domain": "in.ua",
+    "source_type": "primary",
+    "about": "timetable",
     "authority_id": "a2",
     "status": "verified",
     "reasons": []
@@ -480,16 +729,6 @@
     "from_city": "UA/kyiv-kiev"
    },
    {
-    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Kiev_2026_Print_Cal.pdf",
-    "domain": "islam.ua",
-    "source_type": "primary",
-    "about": "timetable",
-    "authority_id": "a1",
-    "status": "verified",
-    "reasons": [],
-    "from_city": "UA/kyiv-kiev"
-   },
-   {
     "source_url": "https://muslims.in.ua/ua/print/4572",
     "domain": "in.ua",
     "source_type": "secondary",
@@ -516,7 +755,7 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
-   "Qwen: contested (authorities: Other bodies (e.g. Crimean muftiate, Kyiv-based Islamic centres) not researched.; authorities: DUMU calendars are PDFs; method unknown.)"
+   "Qwen: contested (authorities: Neither muftiate publishes Fajr/Isha angles, Asr school or offsets; the params files describe what the timetables imply (our arithmetic, not stated rules).; authorities: Lviv: DUMU (a1) publishes a dedicated Lviv calendar (primary); DUMU Umma (a2) has a Lviv community and a Lviv preset on its prayer page. The earlier Lviv-to-a2 assignment rested on a Mawaqit page only; no evidence tha)"
   ]
  }
 }

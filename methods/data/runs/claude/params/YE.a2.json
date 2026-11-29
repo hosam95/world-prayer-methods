@@ -9,7 +9,7 @@
     "asr_school": null,
     "high_latitude_rule": null,
     "offsets_min": null,
-    "notes": "Timetable selectable for ~30 governorates/cities, years 2021-2026. Sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40 (Isha 54 min after Maghrib). No method statement on the page."
+    "notes": "No method published on any page found. awqaf.ye was unreachable on 2026-11-29. Earlier pipeline sample 2026-10-27 Sanaa: Fajr 4:45, Sunrise 5:58, Dhuhr 11:57, Asr 3:07, Maghrib 5:46, Isha 6:40. Back-computed by this agent (15.354N 44.207E), NOT a source value: Fajr about -18.1 deg, Isha about -15.9 deg, sunrise about -0.8 deg, Maghrib at about -3.2 deg (roughly 10 min after astronomical sunset: elevation and/or precaution), Dhuhr about 10 min after solar noon. Pattern differs from the Aden (a1) table."
   },
   "official_timetable_url": "https://awqaf.ye/Home/payertimespage",
   "claims": [
@@ -18,33 +18,33 @@
       "about": "timetable",
       "source_url": "https://awqaf.ye/Home/payertimespage",
       "source_type": "primary",
-      "publisher": "General Authority for Awqaf and Guidance (awqaf.ye)",
-      "quote": "موقع حكومي رسمي تابع للجمهورية اليمنية",
+      "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), prayer-times page",
+      "quote": "اختر المحافظة / المدينة",
       "quote_language": "ar",
-      "quote_gloss_en": "Official government site of the Republic of Yemen",
+      "quote_gloss_en": "Select governorate / city (selector of the authority's prayer-times page; this string was verified by the pipeline earlier; the site did not answer on 2026-11-29).",
       "supports": {},
-      "retrieved_at": "2026-10-27"
+      "retrieved_at": "2026-11-29"
     },
     {
       "authority_id": "a2",
-      "about": "timetable",
-      "source_url": "https://awqaf.ye/Home/payertimespage",
+      "about": "authority_scope",
+      "source_url": "https://web.archive.org/web/20240523143627id_/https://www.awqaf.ye/about.php",
       "source_type": "primary",
-      "publisher": "General Authority for Awqaf and Guidance (awqaf.ye)",
-      "quote": "27 أكتوبر 2026 م صنعاء ، اليمن",
+      "publisher": "General Authority for Awqaf, Sanaa (awqaf.ye), archived 'about' page (Wayback Machine, 2024-05-23)",
+      "quote": "تم إنشاء الهيئة بقرار رئيس المجلس السياسي الأعلى رقم (4) لسنة 2021م، بتاريخ 17 جماد الثاني 1442هـ الموافق 30 يناير 2021م.",
       "quote_language": "ar",
-      "quote_gloss_en": "27 October 2026, Sanaa, Yemen (default city of the timetable widget)",
+      "quote_gloss_en": "The authority was established by decision No. 4 of 2021 of the President of the Supreme Political Council (the Sanaa-based Houthi governing body), 30 January 2021.",
       "supports": {},
-      "retrieved_at": "2026-10-27"
+      "retrieved_at": "2026-11-29"
     }
   ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "low",
-    "reasoning": "awqaf.ye publishes a timetable (default Sanaa) but states no calculation parameters; nothing else from this body was found.",
+    "reasoning": "The Sanaa authority publishes a governorate/city timetable but states no calculation parameters on any page found; the site was unreachable for re-checking.",
     "doubts": [
-      "All parameters unknown; Sanaa Dhuhr 11:57 looks about 10 min after solar noon (my estimate, unverified), suggesting precaution offsets.",
-      "Relationship to a1 unclear: separate sites and timetables, possibly reflecting Yemen's two rival administrations (Sanaa vs Aden)."
+      "All parameters unknown.",
+      "Back-computed values in notes come from one earlier sample day and are the agent's estimate, not evidence."
     ],
     "contested": false
   }
