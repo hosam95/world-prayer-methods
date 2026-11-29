@@ -166,3 +166,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   body states a Fajr angle. Montenegro: `monteislam.com` is accepted as primary because the page calls itself
   the official portal of the Islamic Community and Wikipedia lists it as the Community's site; it states
   19.5°/17.5°/standard Asr, which the Podgorica table fit (19.2°/17.7°) supports. The country is T3 (one domain).
+
+## 2026-11-29: city-list data errors (ROADMAP step 4)
+
+- **D-023** City ids are never changed: they are keys into the shards, the city files, every answer and the
+  manifest, and they are treated as opaque keys. Corrections go to `city_corrections.json` (name plus note),
+  applied by the release export. Of the six items the review raised, one is a source error: UN WUP 2025 F21
+  labels Cuttack (Odisha) "Cape Town", so IN/cape-town gets the name Cuttack. Kasaï-Oriental is a province label
+  for Mbuji-Mayi; VN/a-nang is a slug artefact of Đà Nẵng; Hong Kong's "Tamar" point is 4 km from the site,
+  under 0.3 minutes for prayer times, so it is kept; IN/maharajganj is the Bihar town (Siwan), and answers that
+  discuss Uttar Pradesh are wrong about the town. Somalia's Borama issue is a wrong region name (Togdheer for
+  Awdal) inside an answer's text, not the list, and is left to the next city check.

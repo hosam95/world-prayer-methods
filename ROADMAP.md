@@ -18,7 +18,6 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
 3. ~~Re-research the 20 problem countries~~: done 2026-11-29 (D-016 to D-022). Most unsupported values were
    removed rather than replaced; open choices are logged for the owner. City answers in PK, TM, YE, US and FR
    still refer to the old picture and should get a fresh grouped check.
-4. **City-list data errors**: IN/cape-town (Cuttack coordinates), IN/maharajganj (Siwan vs Uttar Pradesh), HK
-   Tamar point, VN "a-nang" slug, Somalia Borama region, DR Congo "Kasaï-Oriental".
+4. ~~City-list data errors~~: done 2026-11-29 (`city_corrections.json`, D-023).
 5. **First release**: one versioned export (CSV and JSON, one row per city: authority, parameters, tier, evidence
    URLs), plus a changelog.
