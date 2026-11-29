@@ -7,9 +7,9 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-23T01:55:17Z"
+  "split_at_utc": "2026-11-29T17:32:26Z"
  },
- "group": "US.g03",
+ "group": "US.g06",
  "schema_errors": [],
  "qwen": {
   "city_id": "US/oakland",
@@ -32,7 +32,7 @@
      "fajr_angle": 15,
      "isha_angle": 15
     },
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
@@ -44,7 +44,7 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -56,59 +56,84 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
     "about": "usage",
     "source_url": "https://mcceastbay.org/prayer-guidelines/",
-    "source_type": "primary",
-    "publisher": "Muslim Community Center East Bay (MCC East Bay)",
-    "quote": "The calculated start of the Fajr prayer is based on an angle of fifteen degrees.",
+    "source_type": "secondary",
+    "publisher": "Muslim Community Center of the East Bay (Pleasanton, CA), prayer time guidelines",
+    "quote": "The calculated start of the Fajr prayer is based on an angle of fifteen degrees. The actual start time is equivalent to the calculated start time (i.e., no offset is used).",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
     "about": "usage",
     "source_url": "https://mcceastbay.org/prayer-guidelines/",
-    "source_type": "primary",
-    "publisher": "Muslim Community Center East Bay (MCC East Bay)",
-    "quote": "A five-minute offset is added when calculating the actual start time to ensure that Zuhr does not start during the prohibited time.",
-    "quote_language": "en",
-    "quote_gloss_en": null,
-    "supports": {},
-    "retrieved_at": "2026-11-23"
-   },
-   {
-    "authority_id": "a1",
-    "about": "usage",
-    "source_url": "https://mcceastbay.org/prayer-guidelines/",
-    "source_type": "primary",
-    "publisher": "Muslim Community Center East Bay (MCC East Bay)",
+    "source_type": "secondary",
+    "publisher": "Muslim Community Center of the East Bay (Pleasanton, CA), prayer time guidelines",
     "quote": "A four-minute offset is added when calculating the start time to ensure that Maghrib does not start during the prohibited time.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://mcceastbay.org/prayer-guidelines/",
+    "source_type": "secondary",
+    "publisher": "Muslim Community Center of the East Bay (Pleasanton, CA), prayer time guidelines",
+    "quote": "Rulings from the Hanafi madhab take precedence. Islamic Finder is the primary tool used to calculate prayer timings.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "FCNA's USA-wide 15/15 deg suggestion (a1) applies; no city or regional authority with other parameters was found.",
+   "reasoning": "FCNA's USA-wide 15/15 deg suggestion (a1) applies; no city or regional authority with other parameters was found for Oakland.",
    "doubts": [
-    "MCC East Bay (Pleasanton, East Bay, not Oakland itself) states 15 deg Fajr and Isha plus +5 min Zuhr and +4 min Maghrib precaution offsets, all in words (so not put in supports); a single mosque's practice, not an authority for Oakland.",
-    "No federal or state religious authority exists; FCNA (a1) is a community-level recommendation and individual masjids may follow the Moonsighting Committee (a2), 18 deg (MWL-like) or Hanafi Asr; no city shura council timetable with different parameters was found for this city.",
-    "FCNA gives no fixed precaution minutes; masjid timetables often add their own Dhuhr/Maghrib minutes (not verified for this city)."
+    "No federal or state religious authority exists; FCNA (a1) is a community-level recommendation and individual masjids may follow the Moonsighting Committee (a2), 18 deg (a5/MWL-like) or Hanafi Asr; no city or regional shura council timetable with different parameters was found for this city.",
+    "FCNA gives no fixed precaution minutes; masjid timetables often add their own Dhuhr/Maghrib minutes.",
+    "A nearby Bay Area masjid (MCC East Bay, Pleasanton) states it uses 15 deg Fajr/Isha (consistent with a1) but adds +5 min Dhuhr and +4 min Maghrib and gives Hanafi rulings precedence; this is one masjid's practice, not a city authority."
    ],
    "contested": false
   }
  },
- "earlier_claims": [],
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://mcceastbay.org/prayer-guidelines/",
+   "source_type": "primary",
+   "publisher": "Muslim Community Center East Bay (MCC East Bay)",
+   "quote": "The calculated start of the Fajr prayer is based on an angle of fifteen degrees.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://mcceastbay.org/prayer-guidelines/",
+   "source_type": "primary",
+   "publisher": "Muslim Community Center East Bay (MCC East Bay)",
+   "quote": "A five-minute offset is added when calculating the actual start time to ensure that Zuhr does not start during the prohibited time.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T13:00:19Z",
+  "computed_at_utc": "2026-11-29T17:36:08Z",
   "authority_id": "a1",
   "authority_name": "Fiqh Council of North America (FCNA, fiqh council of ISNA; its 15/15 suggestion is the 'Islamic Society of North America' app method)",
   "parameters": {
@@ -172,7 +197,27 @@
    {
     "source_url": "https://mcceastbay.org/prayer-guidelines/",
     "domain": "mcceastbay.org",
-    "source_type": "primary",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://mcceastbay.org/prayer-guidelines/",
+    "domain": "mcceastbay.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://mcceastbay.org/prayer-guidelines/",
+    "domain": "mcceastbay.org",
+    "source_type": "secondary",
     "about": "usage",
     "authority_id": "a1",
     "status": "verified",

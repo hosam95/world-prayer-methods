@@ -317,7 +317,11 @@ def cmd_worklist(a):
             q = doc["qwen"]
             summary = country_summary(q)
             exc = {x["city_id"]: x.get("reason", "") for x in q.get("city_exceptions") or []}
-            todo = sorted([(cid, c) for cid, c in members if not os.path.exists(city_file(cid))],
+            # --redo XX,YY: re-check every city of these countries after their authorities changed (D-026);
+            # deep single-city checks are kept (split never overwrites them)
+            redo = set(filter(None, (getattr(a, "redo", None) or "").split(",")))
+            todo = sorted([(cid, c) for cid, c in members if not os.path.exists(city_file(cid))
+                           or (iso2 in redo and (read_json(city_file(cid)) or {}).get("via") != "single")],
                           key=lambda m: (m[1]["tz"], -m[1]["lat"], m[0]))
             # number new groups after every group id already used for this country (stored groups and subagent
             # files), so a rebuilt worklist never reuses an id and overwrites an earlier group's answer
@@ -1251,6 +1255,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("worklist"); p.add_argument("--stage", choices=STAGES, required=True)
+    p.add_argument("--redo", default="", help="citygroup: ISO2 list whose cities are all checked again")
     p.set_defaults(fn=cmd_worklist)
     p = sub.add_parser("split"); p.add_argument("--stage", choices=STAGES, required=True)
     p.add_argument("--run", help="batch run directory (default data/runs/<stage>)"); p.set_defaults(fn=cmd_split)

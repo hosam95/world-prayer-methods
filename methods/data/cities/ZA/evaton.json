@@ -7,14 +7,14 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-23T01:55:17Z"
+  "split_at_utc": "2026-11-29T17:32:26Z"
  },
- "group": "ZA.g01",
+ "group": "ZA.g03",
  "schema_errors": [],
  "qwen": {
   "city_id": "ZA/evaton",
   "applies": "national",
-  "authority_id": "a1",
+  "authority_id": "a3",
   "new_authority": null,
   "differs_from_country": false,
   "edge_cases": [],
@@ -29,7 +29,7 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
@@ -41,42 +41,79 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://jamiatsa.org/tools/salaah-times.html",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama South Africa",
+    "quote": "Times are calculated using the MWL method (Fajr 18°, Isha 17°) as used by SANHA and most South African Ulama bodies.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://jamiatsa.org/api/salaah/configs",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama South Africa",
+    "quote": "\"city\":\"Johannesburg\",\"province\":\"Gauteng\"",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "Jamiatul Ulama KZN (a1) publishes a perpetual timetable for this city or its nearest listed town; no other regional authority found.",
+   "reasoning": "Follows the country's Sunni ulama bodies (Jamiat KZN a1 and JUSA a3); no regional or city authority and no time-zone or sectarian difference found.",
    "doubts": [
-    "Jamiat KZN has no listing named for this city; nearest listing used: Vereeniging (about 15 km south).",
-    "Jamiat KZN timetables give both Asr (S)/(H) and Isha (S)/(H) columns; which a masjid uses (Gauteng and KZN communities are largely Hanafi, Cape Town largely Shafi'i) is a community choice not stated per city.",
-    "Jamiat KZN states no angles (its guide PDF link is dead); no separate Jamiatul Ulama South Africa (Gauteng) timetable found online; app sites claim MWL 18/17 deg for Johannesburg (not evidence)."
+    "No listing named Evaton; nearest Jamiat KZN listing Vereeniging, nearest JUSA config Johannesburg.",
+    "Two Sunni bodies publish tables: Jamiat KZN (a1, Darul Ihsan tables; fit ~18/14.9 Shafi'i Isha, ~18/17.8 Hanafi Isha) and JUSA (a3, MWL 18/17, Hanafi main Asr); which one a local masjid follows is not stated per city.",
+    "Asr (S)/(H) and Isha (S)/(H) are a community (madhhab) choice, not a regional rule."
    ],
    "contested": false
   }
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T13:00:20Z",
-  "authority_id": "a1",
-  "authority_name": "Jamiatul Ulama KwaZulu-Natal (Council of Muslim Theologians, Durban)",
+  "computed_at_utc": "2026-11-29T17:36:09Z",
+  "authority_id": "a3",
+  "authority_name": "Jamiatul Ulama South Africa (Council of Muslim Theologians, Fordsburg, Johannesburg)",
   "parameters": {
-   "fajr_angle": null,
-   "isha_angle": null,
+   "fajr_angle": 18,
+   "isha_angle": 17,
    "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
    "asr_school": null,
-   "high_latitude_rule": null,
-   "offsets_min": null,
-   "notes": "Method not stated on any jamiat.org.za page found; the tables come from Darul Ihsan (time.darulihsan.com, same city list) and the 'Darul Ihsan - Salaah Times Guide.pdf' linked from the timetable page still returns 404. Columns: Tahajjud, Suhoor, Fajr, Sunrise, Ishraaq, Chast, Zawaal, Zuhr, Asr (S), Asr (H), Sunset, Maghrib, Isha (S), Isha (H). Unverified fit by me (not evidence), Durban 29 Nov 2026: Fajr 03:14 = 18.0 deg; Isha (S) 19:57 = 14.9 deg; Isha (H) 20:14 = 17.8 deg; Johannesburg same day: Fajr 18.0, Isha (S) 14.9, Isha (H) 17.9 deg. Suhoor = Fajr - 5 min; Zuhr = Zawaal + 10 min; Maghrib = listed Sunset + 6 min. A 2017 Jamiat Durban PDF states Sehri ends 5 min before Subah Saadiq and that its Asr is Hanafi; the current perpetual tables print both Asr columns."
+   "high_latitude_rule": "one-seventh of the night ('sube_al_lail' in JUSA's own city configuration); never triggers at South African latitudes",
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": 0,
+    "dhuhr": 0,
+    "asr": 0,
+    "maghrib": 0,
+    "isha": 0
+   },
+   "notes": "MWL is the default of the JUSA web tool; the user can switch the method in a drop-down (ISNA, Egypt, Karachi, Umm al-Qura, Tehran). Both Asr (Shafi'i) and Asr (Hanafi) are shown; JUSA's city configs set asr_method 'hanafi' for the main 'asr' field. Timetable data is served as JSON (https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=11), not server-rendered HTML. Check by me: Johannesburg 29 Nov 2026 Fajr 03:39 = 18.0 deg, Isha 20:08 = 17 deg."
   },
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T4)"
+   "inherits a3 from the country (T3)",
+   "a3 is community scope and does not list this city: capped at the country tier (T4)"
   ],
   "flags": [],
-  "notes": [],
+  "notes": [
+   "AlAdhan default differs on ['fajr_angle']"
+  ],
   "claims": [
    {
     "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a68df82095e7342ed09dfddbdc513f21e6686b65",
@@ -94,6 +131,29 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://jamiatsa.org/tools/salaah-times.html",
+    "domain": "jamiatsa.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": [
+     "fajr_angle",
+     "isha_angle"
+    ]
+   },
+   {
+    "source_url": "https://jamiatsa.org/api/salaah/configs",
+    "domain": "jamiatsa.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
     "status": "verified",
     "reasons": [],
     "supports": []

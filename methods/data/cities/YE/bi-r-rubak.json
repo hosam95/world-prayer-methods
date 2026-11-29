@@ -7,9 +7,9 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-22T05:47:46Z"
+  "split_at_utc": "2026-11-29T17:32:26Z"
  },
- "group": "YE.g02",
+ "group": "YE.g03",
  "schema_errors": [],
  "qwen": {
   "city_id": "YE/bi-r-rubak",
@@ -24,51 +24,65 @@
     "about": "timetable",
     "source_url": "https://yemenawqaf.org/prayer-times",
     "source_type": "primary",
-    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+    "publisher": "Ministry of Awqaf and Guidance (Yemen)",
     "quote": "المصدر: مواقيت الصلاة لمدينة عدن وضواحيها لعام 2026م - إعداد: الأستاذ / سالم الجعيدي",
     "quote_language": "ar",
-    "quote_gloss_en": "Source: prayer times for the city of Aden and its surroundings for 2026 - prepared by Mr. Salem Al-Juaidi",
+    "quote_gloss_en": "Source: prayer times for the city of Aden and its suburbs for 2026 - prepared by Mr. Salem al-Ja'idi",
     "supports": {},
-    "retrieved_at": "2026-11-22"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
-    "about": "usage",
+    "about": "timetable",
     "source_url": "https://yemenawqaf.org/prayer-times",
     "source_type": "primary",
-    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
-    "quote": "مواقيت الصلاة المعتمدة",
+    "publisher": "Ministry of Awqaf and Guidance (Yemen)",
+    "quote": "الموقع الجغرافي لعدن: خط العرض: 12.8500000 خط الطول: 44.9830000",
     "quote_language": "ar",
-    "quote_gloss_en": "Approved prayer times",
+    "quote_gloss_en": "Geographic location of Aden: latitude 12.85, longitude 44.983",
     "supports": {},
-    "retrieved_at": "2026-11-22"
-   },
-   {
-    "authority_id": "a1",
-    "about": "authority_scope",
-    "source_url": "https://yemenawqaf.org/prayer-times",
-    "source_type": "primary",
-    "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
-    "quote": "معالي وزير الأوقاف والإرشاد يترأس اجتماعًا لمجلس الوزارة بالعاصمة المؤقتة عدن",
-    "quote_language": "ar",
-    "quote_gloss_en": "The Minister of Awqaf and Guidance chairs a meeting of the ministry council in the temporary capital Aden",
-    "supports": {},
-    "retrieved_at": "2026-11-22"
+    "retrieved_at": "2026-11-29"
    }
   ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "Bi'r Rubak lies within the Aden area, covered by the Aden ministry's 'Aden and its surroundings' timetable.",
+   "reasoning": "Bi'r Rubak lies about 2-3 km from the Aden reference point (12.85N 44.983E) of the ministry's 'Aden and its suburbs' table.",
    "doubts": [
-    "a1 calculation parameters are not published ('approved Yemeni standard' not described).",
-    "Bi'r Rubak is about 9 km from central Aden; that it counts as one of Aden's 'surroundings' is inferred from coordinates, not stated."
+    "No source names Bi'r Rubak; coverage inferred from the 'Aden and its suburbs' title and the short distance (it appears to be in the Sheikh Othman area of Aden governorate, not verified).",
+    "No method (angles, Asr school, offsets) is published; the table is a prepared timetable (al-Ja'idi) only.",
+    "Aden is administered by the internationally recognised government, so the Sanaa body (a2) does not apply here."
    ],
    "contested": false
   }
  },
- "earlier_claims": [],
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://yemenawqaf.org/prayer-times",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+   "quote": "مواقيت الصلاة المعتمدة",
+   "quote_language": "ar",
+   "quote_gloss_en": "Approved prayer times",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://yemenawqaf.org/prayer-times",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf and Guidance, Republic of Yemen (yemenawqaf.org, Aden)",
+   "quote": "معالي وزير الأوقاف والإرشاد يترأس اجتماعًا لمجلس الوزارة بالعاصمة المؤقتة عدن",
+   "quote_language": "ar",
+   "quote_gloss_en": "The Minister of Awqaf and Guidance chairs a meeting of the ministry council in the temporary capital Aden",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T13:00:20Z",
+  "computed_at_utc": "2026-11-29T17:36:09Z",
   "authority_id": "a1",
   "authority_name": "Ministry of Awqaf and Guidance (internationally recognised government, Aden)",
   "parameters": {
@@ -89,6 +103,16 @@
   "flags": [],
   "notes": [],
   "claims": [
+   {
+    "source_url": "https://yemenawqaf.org/prayer-times",
+    "domain": "yemenawqaf.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
    {
     "source_url": "https://yemenawqaf.org/prayer-times",
     "domain": "yemenawqaf.org",

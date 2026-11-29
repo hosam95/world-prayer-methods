@@ -7,9 +7,9 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-23T01:55:17Z"
+  "split_at_utc": "2026-11-29T17:32:26Z"
  },
- "group": "ZA.g02",
+ "group": "ZA.g04",
  "schema_errors": [],
  "qwen": {
   "city_id": "ZA/gqeberha",
@@ -24,41 +24,69 @@
     "about": "timetable",
     "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a0c80a4c16b36e8e04878464768e2e6b735056e0",
     "source_type": "primary",
-    "publisher": "Jamiatul Ulama KwaZulu-Natal",
+    "publisher": "Jamiatul Ulama KZN",
     "quote": "Port Elizabeth - 33°58'S, 25°33'E - Time Zone: +2.0",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a1",
     "about": "timetable",
     "source_url": "https://jamiat.org.za/salaah-times.php?ref=pst&id=a0c80a4c16b36e8e04878464768e2e6b735056e0",
     "source_type": "primary",
-    "publisher": "Jamiatul Ulama KwaZulu-Natal",
+    "publisher": "Jamiatul Ulama KZN",
     "quote": "Zuhr Asr (S) Asr (H) Sunset Maghrib Isha (S) Isha (H)",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://jamiatsa.org/api/salaah/monthly?city=Port%20Elizabeth&year=2026&month=11",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama South Africa",
+    "quote": "\"city\":\"Port Elizabeth\",\"year\":2026,\"month\":11,\"method\":\"MWL\"",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "parameters",
+    "source_url": "https://jamiatsa.org/tools/salaah-times.html",
+    "source_type": "primary",
+    "publisher": "Jamiatul Ulama South Africa",
+    "quote": "Times are calculated using the MWL method (Fajr 18°, Isha 17°) as used by SANHA and most South African Ulama bodies.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 17
+    },
+    "retrieved_at": "2026-11-29"
    }
   ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "Jamiatul Ulama KZN (a1) publishes a perpetual timetable for this city or its nearest listed town; no other regional authority found.",
+   "reasoning": "No Eastern Cape or Gqeberha authority publishes its own timetable; both Jamiat KZN (a1, perpetual table 'Port Elizabeth') and JUSA (a3, MWL tool city 'Port Elizabeth') publish times for the city, as for other inland cities, so the country-level choice between a1 and a3 decides it.",
    "doubts": [
-    "Jamiat KZN has no listing named for this city; nearest listing used: Port Elizabeth (the city's former name).",
-    "No Eastern Cape authority timetable found; the MJC (a2) timetable is for Cape Town only.",
-    "Jamiat KZN timetables give both Asr (S)/(H) and Isha (S)/(H) columns; which a masjid uses (Gauteng and KZN communities are largely Hanafi, Cape Town largely Shafi'i) is a community choice not stated per city.",
-    "Jamiat KZN states no angles (its guide PDF link is dead); no separate Jamiatul Ulama South Africa (Gauteng) timetable found online; app sites claim MWL 18/17 deg for Johannesburg (not evidence)."
+    "Both a1 and a3 list the city under its former name Port Elizabeth; neither claims it exclusively, and no body states which one Gqeberha masjids follow.",
+    "Derived (my reading, not evidence), 1 Nov 2026: Fajr 03:46 in both; Maghrib a1 18:48 (listed Sunset 18:42 + 6) vs a3 18:45; Isha a1 (S) 20:00 / (H) 20:17 vs a3 20:11; Asr a1 (S) 15:43 / (H) 16:48 = a3 asrShafi 15:43 / asr 16:48.",
+    "a1 states no angles (guide PDF dead); a1 prints both Asr and Isha (S)/(H) columns, and which column is used is a community choice not stated.",
+    "One search found no Eastern Cape Muslim council timetable (only app/aggregator pages); the MJC (a2) covers Cape Town only.",
+    "a3's times are served as JSON from a user-selectable web tool (default MWL), not a printed timetable."
    ],
    "contested": false
   }
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T13:00:20Z",
+  "computed_at_utc": "2026-11-29T17:36:09Z",
   "authority_id": "a1",
   "authority_name": "Jamiatul Ulama KwaZulu-Natal (Council of Muslim Theologians, Durban)",
   "parameters": {
@@ -98,6 +126,29 @@
     "status": "verified",
     "reasons": [],
     "supports": []
+   },
+   {
+    "source_url": "https://jamiatsa.org/api/salaah/monthly?city=Port%20Elizabeth&year=2026&month=11",
+    "domain": "jamiatsa.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://jamiatsa.org/tools/salaah-times.html",
+    "domain": "jamiatsa.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": [
+     "fajr_angle",
+     "isha_angle"
+    ]
    }
   ]
  },

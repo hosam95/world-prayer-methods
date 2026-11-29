@@ -7,9 +7,9 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-23T01:55:17Z"
+  "split_at_utc": "2026-11-29T17:32:26Z"
  },
- "group": "UA.g01",
+ "group": "UA.g02",
  "schema_errors": [],
  "qwen": {
   "city_id": "UA/zaporizhzhia",
@@ -29,22 +29,59 @@
     "quote_language": "uk",
     "quote_gloss_en": "Cities with DUMU branch calendars: Cherkasy, Kherson, Lviv, Kremenchuk, Odesa, Poltava, Zaporizhzhia, Sumy, Kyiv, Kharkiv, Mykolaiv, Melitopol, Dnipro.",
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Zapor_2026_Print_Cal.pdf",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua), 2026 calendar",
+    "quote": "г. Запорожье",
+    "quote_language": "ru",
+    "quote_gloss_en": "City: Zaporizhzhia (Zaporozhye)",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Zapor_2026_Print_Cal.pdf",
+    "source_type": "primary",
+    "publisher": "DUMU (islam.ua), 2026 calendar",
+    "quote": "Время намаза указано приблизительно.",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times are given approximately.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://umma.in.ua/ua/node/531",
+    "source_type": "primary",
+    "publisher": "DUMU Umma (umma.in.ua), prayer-times page",
+    "quote": "«Якты юл» м.Запоріжжя, вул. Пушкіна, 68",
+    "quote_language": "uk",
+    "quote_gloss_en": "Community 'Yakty Yul', Zaporizhzhia, 68 Pushkina St. (a DUMU Umma community).",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "Zaporizhzhia has its own DUMU branch calendar (2026).",
+   "reasoning": "DUMU (a1) publishes a 2026 calendar specifically for Zaporizhzhia; no regional authority with other parameters was found.",
    "doubts": [
-    "No method is stated in the DUMU calendars.",
-    "DUMU 'Umma' (a2) publishes no prayer times that were found; mosques of other muftiates may use other tables."
+    "No method, offsets or high-latitude rule is stated in the DUMU calendar; the a1 pattern (Fajr = sunrise - 100 min, Isha = Maghrib + 90/100 min) is our own back-calculation from the Kyiv PDF, assumed to hold for this city's PDF but not re-derived here.",
+    "DUMU Umma (a2), a second Sunni muftiate whose coordinate-based yearly calendar back-calculates to about 15 deg Fajr/Isha (materially different from a1), lists a member community in this city on its prayer-times page; which muftiate a local mosque follows varies, so the owner should choose.",
+    "The city is government-controlled but its oblast is partly occupied (frontline); not treated as disputed for the city itself."
    ],
    "contested": false
   }
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T13:00:19Z",
+  "computed_at_utc": "2026-11-29T17:36:07Z",
   "authority_id": "a1",
   "authority_name": "Spiritual Administration of Muslims of Ukraine (DUMU, Mufti Akhmed Tamim)",
   "parameters": {
@@ -71,6 +108,36 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Zapor_2026_Print_Cal.pdf",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/Zapor_2026_Print_Cal.pdf",
+    "domain": "islam.ua",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://umma.in.ua/ua/node/531",
+    "domain": "in.ua",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
     "status": "verified",
     "reasons": [],
     "supports": []

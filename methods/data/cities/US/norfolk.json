@@ -7,14 +7,14 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-23T01:55:17Z"
+  "split_at_utc": "2026-11-29T17:32:26Z"
  },
- "group": "US.g04",
+ "group": "US.g07",
  "schema_errors": [],
  "qwen": {
   "city_id": "US/norfolk",
-  "applies": "national",
-  "authority_id": "a1",
+  "applies": "community_split",
+  "authority_id": null,
   "new_authority": null,
   "differs_from_country": false,
   "edge_cases": [],
@@ -22,7 +22,7 @@
    {
     "authority_id": "a1",
     "about": "parameters",
-    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
     "source_type": "primary",
     "publisher": "Fiqh Council of North America",
     "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
@@ -32,19 +32,7 @@
      "fajr_angle": 15,
      "isha_angle": 15
     },
-    "retrieved_at": "2026-11-23"
-   },
-   {
-    "authority_id": "a1",
-    "about": "parameters",
-    "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
-    "source_type": "primary",
-    "publisher": "Fiqh Council of North America",
-    "quote": "This is not a requirement, only a recommendation.",
-    "quote_language": "en",
-    "quote_gloss_en": null,
-    "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    },
    {
     "authority_id": "a2",
@@ -56,43 +44,89 @@
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-29"
    }
   ],
   "qwen_judgment": {
-   "confidence": "medium",
-   "reasoning": "FCNA's USA-wide 15/15 deg suggestion (a1) applies; no city or regional authority with other parameters was found.",
+   "confidence": "low",
+   "reasoning": "Norfolk: no city or state authority found; the US-wide community split applies (FCNA 15/15 a1, moonsighting.com a2, Hanafi 18/18 a5, Shia a4).",
    "doubts": [
-    "No federal or state religious authority exists; FCNA (a1) is a community-level recommendation and individual masjids may follow the Moonsighting Committee (a2), 18 deg (MWL-like) or Hanafi Asr; no city shura council timetable with different parameters was found for this city.",
-    "FCNA gives no fixed precaution minutes; masjid timetables often add their own Dhuhr/Maghrib minutes (not verified for this city)."
+    "Norfolk: no local shura council or main-mosque timetable stating its method was found; each masjid chooses its own method.",
+    "Community authorities disagree nationwide: FCNA 15/15 (a1) vs moonsighting.com seasonal functions (a2) vs Shariah Board 18/18 (a5); Shia followers use I.M.A.M./Najaf timings (a4)."
    ],
-   "contested": false
+   "contested": true
   }
  },
- "earlier_claims": [],
- "script_judgment": {
-  "computed_at_utc": "2026-11-29T13:00:19Z",
-  "authority_id": "a1",
-  "authority_name": "Fiqh Council of North America (FCNA, fiqh council of ISNA; its 15/15 suggestion is the 'Islamic Society of North America' app method)",
-  "parameters": {
-   "fajr_angle": 15,
-   "isha_angle": 15,
-   "isha_interval_min": null,
-   "maghrib_angle": null,
-   "maghrib_interval_min": null,
-   "asr_school": null,
-   "high_latitude_rule": null,
-   "offsets_min": null,
-   "notes": "FCNA General Body Meeting, Dallas, Oct 27-29 2017: 15 deg Fajr and Isha in the USA (13 in Canada), throughout the year. FCNA recommends, not requires, delaying Fajr/Isha and hastening the start of fasting by 'a few minutes' where observation allows; no fixed minutes. Earlier positions per ICOP: 18 (2010), 17.5/15 (2011)."
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+   "source_type": "primary",
+   "publisher": "Fiqh Council of North America",
+   "quote": "The Fiqh Council of North America suggests using 15° for both Fajr and Isha in the USA and using 13° for both Fajr and Isha in Canada, throughout the year.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 15,
+    "isha_angle": 15
+   },
+   "retrieved_at": "2026-11-23"
   },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
+   "source_type": "primary",
+   "publisher": "Fiqh Council of North America",
+   "quote": "This is not a requirement, only a recommendation.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
+ "script_judgment": {
+  "computed_at_utc": "2026-11-29T17:36:08Z",
+  "authority_id": null,
+  "authority_name": null,
+  "parameters": null,
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T3)",
-   "a1 is community scope and does not list this city: capped at the country tier (T4)"
+   "applies = community_split"
   ],
-  "flags": [],
+  "flags": [
+   "no authority applies"
+  ],
   "notes": [],
   "claims": [
+   {
+    "source_url": "https://fiqhcouncil.org/wp-json/wp/v2/posts?slug=the-suggested-calculation-method-for-fajr-and-isha",
+    "domain": "fiqhcouncil.org",
+    "source_type": "primary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "unreadable",
+    "reasons": [
+     "HTTP 403"
+    ],
+    "supports": [
+     "fajr_angle",
+     "isha_angle"
+    ]
+   },
+   {
+    "source_url": "https://moonsighting.com/how-we.html",
+    "domain": "moonsighting.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [
+     "moonsighting.com is a secondary domain"
+    ],
+    "supports": []
+   },
    {
     "source_url": "https://fiqhcouncil.org/the-suggested-calculation-method-for-fajr-and-isha/",
     "domain": "fiqhcouncil.org",
@@ -119,18 +153,6 @@
      "HTTP 403"
     ],
     "supports": []
-   },
-   {
-    "source_url": "https://moonsighting.com/how-we.html",
-    "domain": "moonsighting.com",
-    "source_type": "secondary",
-    "about": "parameters",
-    "authority_id": "a2",
-    "status": "verified",
-    "reasons": [
-     "moonsighting.com is a secondary domain"
-    ],
-    "supports": []
    }
   ]
  },
@@ -139,6 +161,8 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
+   "no authority applies",
+   "Qwen: contested (Norfolk: no local shura council or main-mosque timetable stating its method was found; each masjid chooses its own method.; Community authorities disagree nationwide: FCNA 15/15 (a1) vs moonsighting.com seasonal functions (a2) vs Shariah Board 18/18 (a5); Shia followers use I.M.A.M./Najaf timings (a4).)",
    "Qwen: contested (authorities: No national authority: all bodies are community scope (ISGH city level); cities must not inherit any of them as 'national'.; authorities: fiqhcouncil.org returns HTTP 403 to the project fetcher's User-Agent (200 to a browser); the same FCNA text is also cited from the site's own WordPress JSON endpoint (wp-json), where the degree sign is JSON-escaped, so that quote uses '...' in place)"
   ]
  }

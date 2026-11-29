@@ -127,7 +127,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-27T10:24:41Z"
+     "split_at_utc": "2026-11-29T17:32:23Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -195,6 +195,18 @@
        "quote_gloss_en": "In the second fatwa (2009) they chose to estimate and fix Fajr and Isha during this period, not going back to the nearest city where the signs are visible.",
        "supports": {},
        "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://islam.nu/bonetider/stockholm/2026/11/?download=pdf",
+       "source_type": "primary",
+       "publisher": "Islam.nu",
+       "quote": "Bönetider för Stockholm (2026 november)",
+       "quote_language": "sv",
+       "quote_gloss_en": "Prayer times for Stockholm (2026 November)",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [],
@@ -337,15 +349,79 @@
      "dir": "data\\runs\\claude-timetable",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-11-29T07:50:42Z"
+     "split_at_utc": "2026-11-29T17:35:35Z"
     },
     "schema_errors": [],
     "qwen": {
-     "city_id": null,
-     "place_name": null,
-     "rows": [],
-     "column_notes": "Columns Datum, Dag, Fajr, Shuruq, Duhur, Asr, Maghrib, Ishâ.",
-     "notes": "No rows: the table prints only day numbers 01-30 with no month, year, weekday or city heading in the excerpt (only a month menu 'maj ... november' with years 2027). Times fit Gothenburg (source URL /goteborg/) in November, but neither the place nor the month/year is printed, so the dates are not certain."
+     "city_id": "SE/stockholm",
+     "place_name": "Stockholm",
+     "rows": [
+      {
+       "date": "2026-11-01",
+       "fajr": "04:47",
+       "sunrise": "07:07",
+       "dhuhr": "11:31",
+       "asr": "13:25",
+       "maghrib": "15:55",
+       "isha": "18:07"
+      },
+      {
+       "date": "2026-11-06",
+       "fajr": "04:57",
+       "sunrise": "07:19",
+       "dhuhr": "11:31",
+       "asr": "13:16",
+       "maghrib": "15:42",
+       "isha": "17:56"
+      },
+      {
+       "date": "2026-11-11",
+       "fajr": "05:07",
+       "sunrise": "07:31",
+       "dhuhr": "11:32",
+       "asr": "13:07",
+       "maghrib": "15:31",
+       "isha": "17:47"
+      },
+      {
+       "date": "2026-11-16",
+       "fajr": "05:17",
+       "sunrise": "07:44",
+       "dhuhr": "11:32",
+       "asr": "13:00",
+       "maghrib": "15:20",
+       "isha": "17:39"
+      },
+      {
+       "date": "2026-11-21",
+       "fajr": "05:26",
+       "sunrise": "07:55",
+       "dhuhr": "11:34",
+       "asr": "12:53",
+       "maghrib": "15:11",
+       "isha": "17:33"
+      },
+      {
+       "date": "2026-11-26",
+       "fajr": "05:34",
+       "sunrise": "08:07",
+       "dhuhr": "11:35",
+       "asr": "12:48",
+       "maghrib": "15:03",
+       "isha": "17:27"
+      },
+      {
+       "date": "2026-11-30",
+       "fajr": "05:40",
+       "sunrise": "08:15",
+       "dhuhr": "11:36",
+       "asr": "12:45",
+       "maghrib": "14:57",
+       "isha": "17:24"
+      }
+     ],
+     "column_notes": "Columns Datum, Fajr, Shuruq (sunrise), Duhur, Asr, Maghrib, Ishâ; Fajr from the Fajr column (no Imsak column).",
+     "notes": "Heading 'Bönetider för Stockholm (2026 november)'; dates printed in ISO form."
     }
    }
   }
@@ -514,6 +590,18 @@
     "retrieved_at": "2026-10-27"
    },
    {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://islam.nu/bonetider/stockholm/2026/11/?download=pdf",
+    "source_type": "primary",
+    "publisher": "Islam.nu",
+    "quote": "Bönetider för Stockholm (2026 november)",
+    "quote_language": "sv",
+    "quote_gloss_en": "Prayer times for Stockholm (2026 November)",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
     "authority_id": "a2",
     "about": "parameters",
     "source_url": "https://www.islamiskaforbundet.se/bonetiders-kalla",
@@ -602,7 +690,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T12:59:59Z",
+  "computed_at_utc": "2026-11-29T17:35:46Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T3)",
   "authorities": {
@@ -651,7 +739,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 23
+   "verified": 24
   },
   "claims": [
    {
@@ -742,6 +830,16 @@
     "domain": "byenah.com",
     "source_type": "primary",
     "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://islam.nu/bonetider/stockholm/2026/11/?download=pdf",
+    "domain": "islam.nu",
+    "source_type": "primary",
+    "about": "timetable",
     "authority_id": "a1",
     "status": "verified",
     "reasons": [],

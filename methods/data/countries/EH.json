@@ -110,7 +110,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-27T12:00:17Z"
+     "split_at_utc": "2026-11-29T17:32:23Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -181,6 +181,18 @@
        "quote_gloss_en": "Prayer times according to the official time of the Kingdom of Morocco (GMT).",
        "supports": {},
        "retrieved_at": "2026-10-27"
+      },
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+       "source_type": "primary",
+       "publisher": "وزارة الأوقاف والشؤون الإسلامية",
+       "quote": "{\"c\":156,\"n\":\"العيون\",\"h\":[[\"05:39\",\"07:00\",\"12:42\",\"15:46\",\"18:13\",\"19:24\"]",
+       "quote_language": "ar",
+       "quote_gloss_en": "City 156 Laayoune (العيون), first row of November 2026: Fajr 05:39, sunrise 07:00, Dhuhr 12:42, Asr 15:46, Maghrib 18:13, Isha 19:24 (file header: \"annee\":2026,\"mois\":11)",
+       "supports": {},
+       "retrieved_at": "2026-11-29"
       }
      ],
      "findings": [
@@ -213,79 +225,79 @@
      "dir": "data\\runs\\claude-timetable",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-11-29T07:50:42Z"
+     "split_at_utc": "2026-11-29T17:35:35Z"
     },
     "schema_errors": [],
     "qwen": {
-     "city_id": null,
-     "place_name": "الرباط (Rabat, Morocco); no Western Sahara city appears in the excerpt",
+     "city_id": "EH/laayoune-el-aaiun",
+     "place_name": "العيون (Laayoune)",
      "rows": [
       {
        "date": "2026-11-01",
-       "fajr": "05:17",
-       "sunrise": "06:44",
-       "dhuhr": "12:16",
-       "asr": "15:12",
-       "maghrib": "17:39",
-       "isha": "18:54"
+       "fajr": "05:39",
+       "sunrise": "07:00",
+       "dhuhr": "12:42",
+       "asr": "15:46",
+       "maghrib": "18:13",
+       "isha": "19:24"
       },
       {
-       "date": "2026-11-05",
-       "fajr": "05:20",
-       "sunrise": "06:47",
-       "dhuhr": "12:16",
-       "asr": "15:09",
-       "maghrib": "17:35",
-       "isha": "18:51"
+       "date": "2026-11-06",
+       "fajr": "05:42",
+       "sunrise": "07:04",
+       "dhuhr": "12:42",
+       "asr": "15:44",
+       "maghrib": "18:10",
+       "isha": "19:21"
       },
       {
-       "date": "2026-11-10",
-       "fajr": "05:24",
-       "sunrise": "06:52",
-       "dhuhr": "12:16",
-       "asr": "15:06",
-       "maghrib": "17:31",
-       "isha": "18:48"
+       "date": "2026-11-11",
+       "fajr": "05:45",
+       "sunrise": "07:07",
+       "dhuhr": "12:42",
+       "asr": "15:42",
+       "maghrib": "18:07",
+       "isha": "19:19"
       },
       {
-       "date": "2026-11-15",
-       "fajr": "05:28",
-       "sunrise": "06:57",
-       "dhuhr": "12:17",
-       "asr": "15:04",
-       "maghrib": "17:28",
-       "isha": "18:45"
+       "date": "2026-11-16",
+       "fajr": "05:48",
+       "sunrise": "07:11",
+       "dhuhr": "12:43",
+       "asr": "15:41",
+       "maghrib": "18:05",
+       "isha": "19:17"
       },
       {
-       "date": "2026-11-20",
-       "fajr": "05:32",
-       "sunrise": "07:01",
-       "dhuhr": "12:18",
-       "asr": "15:02",
-       "maghrib": "17:25",
-       "isha": "18:43"
+       "date": "2026-11-21",
+       "fajr": "05:51",
+       "sunrise": "07:15",
+       "dhuhr": "12:44",
+       "asr": "15:40",
+       "maghrib": "18:04",
+       "isha": "19:16"
       },
       {
-       "date": "2026-11-25",
-       "fajr": "05:36",
-       "sunrise": "07:06",
-       "dhuhr": "12:19",
-       "asr": "15:00",
-       "maghrib": "17:23",
-       "isha": "18:42"
+       "date": "2026-11-26",
+       "fajr": "05:55",
+       "sunrise": "07:19",
+       "dhuhr": "12:45",
+       "asr": "15:39",
+       "maghrib": "18:03",
+       "isha": "19:16"
       },
       {
        "date": "2026-11-30",
-       "fajr": "05:40",
-       "sunrise": "07:11",
-       "dhuhr": "12:21",
-       "asr": "15:00",
-       "maghrib": "17:22",
-       "isha": "18:42"
+       "fajr": "05:57",
+       "sunrise": "07:22",
+       "dhuhr": "12:47",
+       "asr": "15:39",
+       "maghrib": "18:02",
+       "isha": "19:16"
       }
      ],
-     "column_notes": "JS data file with explicit cols [\"Fajr\",\"Chorouq\",\"Dhuhr\",\"Asr\",\"Maghrib\",\"Ishae\"]; each city's 'h' array holds one row per day of the month (annee 2026, mois 11). Rows taken from city c=1 'الرباط'.",
-     "notes": "The excerpt is cut after the first five cities (الرباط, الخميسات, تيفلت, الرماني, والماس); Dakhla, Smara, Boujdour and Laayoune are not in it, so no Western Sahara row could be copied. Rabat rows given with city_id null. Times are labelled 'fuseau':'GMT'. A longer excerpt (or the same file filtered to the Western Sahara cities) is needed."
+     "column_notes": "JS data cols [Fajr, Chorouq, Dhuhr, Asr, Maghrib, Ishae]; Chorouq used as sunrise; Fajr from the Fajr column (no Imsak).",
+     "notes": "JS data file with \"annee\":2026,\"mois\":11, city entry \"n\":\"العيون\" (c=156; distinct from العيون الشرقية). Dates come from row position in the 30-row array (row 1 = 1 Nov 2026), not printed. File states \"fuseau\":\"GMT\" (Morocco/Western Sahara civil time is usually UTC+1; check which zone the times are in)."
     }
    }
   }
@@ -418,6 +430,18 @@
     "quote_gloss_en": "Prayer times according to the official time of the Kingdom of Morocco (GMT).",
     "supports": {},
     "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+    "source_type": "primary",
+    "publisher": "وزارة الأوقاف والشؤون الإسلامية",
+    "quote": "{\"c\":156,\"n\":\"العيون\",\"h\":[[\"05:39\",\"07:00\",\"12:42\",\"15:46\",\"18:13\",\"19:24\"]",
+    "quote_language": "ar",
+    "quote_gloss_en": "City 156 Laayoune (العيون), first row of November 2026: Fajr 05:39, sunrise 07:00, Dhuhr 12:42, Asr 15:46, Maghrib 18:13, Isha 19:24 (file header: \"annee\":2026,\"mois\":11)",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "city_exceptions": [],
@@ -455,15 +479,14 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T12:59:53Z",
-  "country_tier": "T3",
+  "computed_at_utc": "2026-11-29T17:35:40Z",
+  "country_tier": "T1",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T3",
+    "tier": "T1",
     "reasons": [
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['isha_angle']"
+     "official timetable reproduced"
     ],
     "scope": "city_list",
     "parameters": {
@@ -491,7 +514,7 @@
   },
   "claim_status_counts": {
    "unreadable": 7,
-   "verified": 7,
+   "verified": 8,
    "rejected": 2
   },
   "claims": [
@@ -566,6 +589,16 @@
     "reasons": [
      "quote not found in page"
     ],
+    "supports": []
+   },
+   {
+    "source_url": "https://www.habous.gov.ma/data/horaires-2026-11.js",
+    "domain": "habous.gov.ma",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
     "supports": []
    },
    {
@@ -693,9 +726,9 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "disagree",
-  "certainty": "low",
-  "needs_human": true,
+  "agreement": "agree_strong",
+  "certainty": "high",
+  "needs_human": false,
   "flags": []
  }
 }

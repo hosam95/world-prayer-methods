@@ -1,0 +1,427 @@
+{
+ "cities": [
+  {
+   "city_id": "PK/taxila",
+   "applies": "national",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "hanafi"
+     },
+     "retrieved_at": "2026-11-29"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No regional or city authority with different parameters found; the city follows the nationwide de facto Karachi convention (a3: 18/18, Hanafi Asr).",
+    "doubts": [
+     "No state body publishes prayer-start times or a method for Pakistan (a1/a2 have none); the 18/18 Hanafi 'Karachi' convention (a3) rests only on secondary sites.",
+     "No provincial (KP or Punjab Auqaf) or city timetable with its own parameters was found for this city.",
+     "Barelvi mosques may follow Dawat-e-Islami (a5) timetables and Shia (Fiqh Jafaria) communities later Maghrib/earlier sehri; Tribune city pages print separate 'Fiqa e Hanafi' and 'Fiqa e Jafri' Ramadan calendars (e.g. https://tribune.com.pk/namaz-timing/kohat), so a community split is likely but no Pakistani Shia authority timetable was found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PK/islamabad",
+   "applies": "national",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "city_timetable"
+   ],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "hanafi"
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://dunyanews.tv/en/Pakistan/276918-NizameSalaat-calendar-unveiled-in-Islamabad",
+     "source_type": "secondary",
+     "publisher": "Dunya News",
+     "quote": "Minister for Religious Affairs Sardar Muhammad Yousaf announced Nizam-e-Salaat today in accordance to which, all sects including Shia, Hanfi (both Deobandi and Barelvi) and Ahle Hadis will offer prayers at uniform timings.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a1",
+     "about": "usage",
+     "source_url": "https://pakobserver.net/uniform-adhan-azan-prayer-timings-due-to-start-in-islamabad-from-jan-1-2026/",
+     "source_type": "secondary",
+     "publisher": "Pakistan Observer",
+     "quote": "Federal Minister for Religious Affairs, Sardar Muhammad Yousaf, confirmed that the uniform prayer timings will be implemented starting January 1, 2026.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {},
+     "retrieved_at": "2026-11-29"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Prayer-start times follow the de facto Karachi convention (a3); MoRA's Nizam-e-Salaat (a1) fixes uniform azan/congregation clock times for all sects in Islamabad, which are not astronomical starts.",
+    "doubts": [
+     "No state body publishes prayer-start times or a method for Pakistan (a1/a2 have none); the 18/18 Hanafi 'Karachi' convention (a3) rests only on secondary sites.",
+     "No provincial (KP or Punjab Auqaf) or city timetable with its own parameters was found for this city.",
+     "Barelvi mosques may follow Dawat-e-Islami (a5) timetables and Shia (Fiqh Jafaria) communities later Maghrib/earlier sehri; Tribune city pages print separate 'Fiqa e Hanafi' and 'Fiqa e Jafri' Ramadan calendars (e.g. https://tribune.com.pk/namaz-timing/kohat), so a community split is likely but no Pakistani Shia authority timetable was found.",
+     "Nizam-e-Salaat (2015) gives two fixed seasonal azan/jamaat schedules (e.g. Isha azan 7:21 pm Oct 15-Apr 14); the 2026 Islamabad-Rawalpindi calendar was announced but no copy was found, and whether it changes start times is unknown."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PK/kohat",
+   "applies": "national",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [
+    "sectarian_split"
+   ],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "hanafi"
+     },
+     "retrieved_at": "2026-11-29"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "No regional or city authority with different parameters found; the city follows the nationwide de facto Karachi convention (a3: 18/18, Hanafi Asr).",
+    "doubts": [
+     "No state body publishes prayer-start times or a method for Pakistan (a1/a2 have none); the 18/18 Hanafi 'Karachi' convention (a3) rests only on secondary sites.",
+     "No provincial (KP or Punjab Auqaf) or city timetable with its own parameters was found for this city.",
+     "Barelvi mosques may follow Dawat-e-Islami (a5) timetables and Shia (Fiqh Jafaria) communities later Maghrib/earlier sehri; Tribune city pages print separate 'Fiqa e Hanafi' and 'Fiqa e Jafri' Ramadan calendars (e.g. https://tribune.com.pk/namaz-timing/kohat), so a community split is likely but no Pakistani Shia authority timetable was found.",
+     "Kohat district has a sizeable Shia population (Kohat/Hangu sectarian divide); a separate Jafari timetable is likely in local use but none was found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PK/bannu",
+   "applies": "national",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "hanafi"
+     },
+     "retrieved_at": "2026-11-29"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No regional or city authority with different parameters found; the city follows the nationwide de facto Karachi convention (a3: 18/18, Hanafi Asr).",
+    "doubts": [
+     "No state body publishes prayer-start times or a method for Pakistan (a1/a2 have none); the 18/18 Hanafi 'Karachi' convention (a3) rests only on secondary sites.",
+     "No provincial (KP or Punjab Auqaf) or city timetable with its own parameters was found for this city.",
+     "Barelvi mosques may follow Dawat-e-Islami (a5) timetables and Shia (Fiqh Jafaria) communities later Maghrib/earlier sehri; Tribune city pages print separate 'Fiqa e Hanafi' and 'Fiqa e Jafri' Ramadan calendars (e.g. https://tribune.com.pk/namaz-timing/kohat), so a community split is likely but no Pakistani Shia authority timetable was found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PK/gujrat",
+   "applies": "national",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "hanafi"
+     },
+     "retrieved_at": "2026-11-29"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No regional or city authority with different parameters found; the city follows the nationwide de facto Karachi convention (a3: 18/18, Hanafi Asr).",
+    "doubts": [
+     "No state body publishes prayer-start times or a method for Pakistan (a1/a2 have none); the 18/18 Hanafi 'Karachi' convention (a3) rests only on secondary sites.",
+     "No provincial (KP or Punjab Auqaf) or city timetable with its own parameters was found for this city.",
+     "Barelvi mosques may follow Dawat-e-Islami (a5) timetables and Shia (Fiqh Jafaria) communities later Maghrib/earlier sehri; Tribune city pages print separate 'Fiqa e Hanafi' and 'Fiqa e Jafri' Ramadan calendars (e.g. https://tribune.com.pk/namaz-timing/kohat), so a community split is likely but no Pakistani Shia authority timetable was found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PK/sialkot",
+   "applies": "national",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "hanafi"
+     },
+     "retrieved_at": "2026-11-29"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No regional or city authority with different parameters found; the city follows the nationwide de facto Karachi convention (a3: 18/18, Hanafi Asr).",
+    "doubts": [
+     "No state body publishes prayer-start times or a method for Pakistan (a1/a2 have none); the 18/18 Hanafi 'Karachi' convention (a3) rests only on secondary sites.",
+     "No provincial (KP or Punjab Auqaf) or city timetable with its own parameters was found for this city.",
+     "Barelvi mosques may follow Dawat-e-Islami (a5) timetables and Shia (Fiqh Jafaria) communities later Maghrib/earlier sehri; Tribune city pages print separate 'Fiqa e Hanafi' and 'Fiqa e Jafri' Ramadan calendars (e.g. https://tribune.com.pk/namaz-timing/kohat), so a community split is likely but no Pakistani Shia authority timetable was found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PK/gujranwala",
+   "applies": "national",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "hanafi"
+     },
+     "retrieved_at": "2026-11-29"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No regional or city authority with different parameters found; the city follows the nationwide de facto Karachi convention (a3: 18/18, Hanafi Asr).",
+    "doubts": [
+     "No state body publishes prayer-start times or a method for Pakistan (a1/a2 have none); the 18/18 Hanafi 'Karachi' convention (a3) rests only on secondary sites.",
+     "No provincial (KP or Punjab Auqaf) or city timetable with its own parameters was found for this city.",
+     "Barelvi mosques may follow Dawat-e-Islami (a5) timetables and Shia (Fiqh Jafaria) communities later Maghrib/earlier sehri; Tribune city pages print separate 'Fiqa e Hanafi' and 'Fiqa e Jafri' Ramadan calendars (e.g. https://tribune.com.pk/namaz-timing/kohat), so a community split is likely but no Pakistani Shia authority timetable was found."
+    ],
+    "contested": false
+   }
+  },
+  {
+   "city_id": "PK/sargodha",
+   "applies": "national",
+   "authority_id": "a3",
+   "new_authority": null,
+   "differs_from_country": false,
+   "edge_cases": [],
+   "claims": [
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "Prayer times across Pakistan are commonly calculated using the University of Islamic Sciences, Karachi method, named for the institution founded in Karachi in 1951, which uses Fajr and Isha twilight angles of 18°.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "fajr_angle": 18,
+      "isha_angle": 18
+     },
+     "retrieved_at": "2026-11-29"
+    },
+    {
+     "authority_id": "a3",
+     "about": "parameters",
+     "source_url": "https://islamicprayerstimes.com/world/pakistan",
+     "source_type": "secondary",
+     "publisher": "islamicprayerstimes.com",
+     "quote": "For Asr, the Hanafi convention is applied — Asr begins when the shadow of an object is twice its length, slightly later than in other schools.",
+     "quote_language": "en",
+     "quote_gloss_en": null,
+     "supports": {
+      "asr_school": "hanafi"
+     },
+     "retrieved_at": "2026-11-29"
+    }
+   ],
+   "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "No regional or city authority with different parameters found; the city follows the nationwide de facto Karachi convention (a3: 18/18, Hanafi Asr).",
+    "doubts": [
+     "No state body publishes prayer-start times or a method for Pakistan (a1/a2 have none); the 18/18 Hanafi 'Karachi' convention (a3) rests only on secondary sites.",
+     "No provincial (KP or Punjab Auqaf) or city timetable with its own parameters was found for this city.",
+     "Barelvi mosques may follow Dawat-e-Islami (a5) timetables and Shia (Fiqh Jafaria) communities later Maghrib/earlier sehri; Tribune city pages print separate 'Fiqa e Hanafi' and 'Fiqa e Jafri' Ramadan calendars (e.g. https://tribune.com.pk/namaz-timing/kohat), so a community split is likely but no Pakistani Shia authority timetable was found."
+    ],
+    "contested": false
+   }
+  }
+ ],
+ "findings": []
+}

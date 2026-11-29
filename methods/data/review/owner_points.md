@@ -335,7 +335,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 ## CM (4 cities, T4, minor_issues)
 - No sourced method for Cameroon; decide a default.
 
-## EH (4 cities, T3, minor_issues)
+## EH (4 cities, T1, minor_issues)
 - Do you accept applying the Moroccan Ministry's method to Western Sahara cities (disputed territory; the Ministry lists them by name)?
 - Should a T1 fit against the Ministry's Laayoune/Dakhla rows replace the bladi.net secondary values?
 

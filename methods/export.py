@@ -13,6 +13,7 @@ import os
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import archive as A  # noqa: E402
 import checks as K  # noqa: E402
 import methods as M  # noqa: E402
 
@@ -49,7 +50,8 @@ def evidence(sj_claims, authority_id):
     for c in rows:
         if c["source_url"] not in seen:
             seen.add(c["source_url"])
-            out.append({"url": c["source_url"], "type": c["source_type"], "about": c.get("about")})
+            out.append({"url": c["source_url"], "type": c["source_type"], "about": c.get("about"),
+                        **(A.lookup(c["source_url"]) or {"archive_url": None, "archive_quotes_found": None})})
     return out
 
 
@@ -114,6 +116,7 @@ def write(version):
                            "filled": "null in the answer, filled from verified primary claims (D-008)",
                            "unsourced": "no verified claim states the value (D-011, D-024); the agent's answer only, do not rely on it"},
             "warning": "Records practice with sources; issues no religious ruling. T3/T4 cities are uncertain.",
+            "archive": "evidence links carry an Internet Archive snapshot (archive_url) and how many of the verified quotes were found in it (D-025)",
             "decisions": "DECISIONS.md"}
     base = os.path.join(OUT, f"world-prayer-methods-{version}")
     with open(base + ".json", "w", encoding="utf-8", newline="\n") as f:

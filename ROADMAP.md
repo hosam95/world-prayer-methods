@@ -23,7 +23,12 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
 
 ## After 0.1.0
 
-6. Fresh grouped city checks for countries whose authority picture changed (PK, TM, YE, US, FR, ZA, UA, IN).
-7. Archive every cited page on the Internet Archive and verify quotes against the snapshot (waiting for the
-   owner's choice: check existing snapshots only, or also request new ones).
-8. Timetables still without rows: Sri Lanka, Sweden, Russia (DUM RF), Ukraine (column-ordered PDF), Western Sahara.
+6. Fresh grouped city checks for countries whose authority picture changed (PK, TM, YE, US, FR, ZA, UA, IN): 67
+   grouped cities done (D-026; no tier changed). Still open: deep re-check of the 172 single-checked Indian cities against
+   the regional bodies added in step 3.
+7. Archive every cited page on the Internet Archive and verify quotes against the snapshot (in progress, D-025:
+   existing snapshots checked, missing ones requested).
+8. Timetables (D-027): Western Sahara now passes T1; Sweden and Sri Lanka fit as evidence only;
+   Russia (DUM RF: only an image calendar) and Ukraine (PDFs extract column by column) have none.
+9. Pakistan: city answers report separate Fiqa e Jafri (Shia) calendars in every city; the country record has no
+   Shia authority yet. Research one (re-research brief) so cities can name it.

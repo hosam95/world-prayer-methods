@@ -188,3 +188,34 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   them, otherwise `unsourced` (claim summaries now record the supported keys). The files are attached to the
   GitHub release, not committed (`release/` is git-ignored), so the repository stays small and each release
   is a fixed snapshot. Version 0.x signals that most cities are still uncertain.
+
+## 2026-11-29: Internet Archive copies (ROADMAP step 7)
+
+- **D-025** The owner chose to check existing snapshots and request new ones wherever possible. `methods/archive.py`
+  handles every cited page we fetched successfully (an error page is no evidence): `check` looks up the newest
+  HTTP-200 Wayback snapshot (CDX API); `save` asks Save Page Now for a fresh one when no snapshot lies within
+  90 days of our fetch, so the archived copy shows the page as we checked it (12 s between requests, 5 min
+  back-off on HTTP 429, two attempts per page); `verify` downloads the raw snapshot and re-runs the quote check
+  on every claim verified against the live page. Records live in `data/sources/archive/`, apart from the fetch
+  meta. The export adds `archive_url` and `archive_quotes_found` (found/verified) to each evidence link. The
+  archive copy is a backup, never a tier input: a quote missing from a snapshot does not change a status.
+
+## 2026-11-29: city re-checks after the re-research (ROADMAP step 6)
+
+- **D-026** `methods.py worklist --stage citygroup --redo XX,...` puts every grouped-checked city of the listed
+  countries back into grouped checks. Countries: PK, TM, YE, US, FR, ZA, UA, IN, whose authority records changed
+  in step 3. Deep single-city checks (`via: single`) are kept: they are more detailed than a grouped answer, and
+  the stable authority ids (D-016) keep their authority choices meaningful. That leaves 11 groups, 67 cities.
+  India's 172 deep-checked cities are not refreshed by this step, though they predate the regional bodies added
+  in step 3; refreshing them is a separate roadmap item. The redo worklist is saved as `citygroups.redo.jsonl`,
+  because group ids are numbered after every id already used, so rebuilding the worklist would shift them.
+  The saved copy is restored before the answers are imported.
+- **D-027** Timetables (ROADMAP step 8): a subagent looked for plain-HTTP copies of the five tables without rows,
+  on the authorities' own sites only, and added each as a primary "timetable" claim. Sweden (islam.nu's monthly
+  PDF export, ISO dates) fits 17.9°/16.9°. Sri Lanka (ACJU's Ramadan 1448 sheet for Zone 01; year from the sheet
+  heading, since the monthly PDFs print none) fits 19.7°/18.2°. Neither body states parameters, so both are
+  evidence only (D-000c). Western Sahara: the Moroccan ministry's data file (`horaires-2026-11.js`, year and
+  month in its header, day = row position) reproduces the stated 19°/17° for Laayoune within 2 min, so the
+  four EH cities become T1. Row-position dates are accepted because the header fixes year and month and the
+  rows are consecutive days; the agent's note says so in the answer. Russia's DUM RF publishes only an image
+  calendar, and Ukraine's PDFs extract column by column: nothing to compare. Totals: T1 26, T3 185, T4 1,326.

@@ -7,18 +7,30 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-10-27T12:00:17Z"
+  "split_at_utc": "2026-11-29T17:32:26Z"
  },
- "group": "PK.g03",
+ "group": "PK.g07",
  "schema_errors": [],
  "qwen": {
   "city_id": "PK/lahore",
   "applies": "national",
-  "authority_id": "a1",
+  "authority_id": "a3",
   "new_authority": null,
   "differs_from_country": false,
   "edge_cases": [],
   "claims": [
+   {
+    "authority_id": "a3",
+    "about": "usage",
+    "source_url": "https://ezanim.app/prayer-times/pakistan",
+    "source_type": "secondary",
+    "publisher": "ezanim.app (SalahNow developers)",
+    "quote": "The convention set by the University of Islamic Sciences in Karachi puts Fajr when the sun is eighteen degrees below the horizon and Isha at the same eighteen degrees on the other side of the night. It travels well across the range of latitudes between Karachi and Gilgit, and it is what the majority of printed Pakistani timetables are built on.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-10-13"
+   },
    {
     "authority_id": "a3",
     "about": "parameters",
@@ -47,41 +59,73 @@
      "asr_school": "hanafi"
     },
     "retrieved_at": "2026-10-27"
+   },
+   {
+    "authority_id": "a3",
+    "about": "usage",
+    "source_url": "https://tribune.com.pk/namaz-timing/lahore",
+    "source_type": "secondary",
+    "publisher": "The Express Tribune (namaz-timing page)",
+    "quote": "Ramazan Calander 2026 (Fiqa e Jafri) Ramadan Date Sehr Time Iftaar Time",
+    "quote_language": "en",
+    "quote_gloss_en": "The city page prints a separate Shia (Fiqh Jafaria) Ramadan calendar next to the Hanafi one; its iftar (Maghrib) is about 11-18 minutes later and sehri earlier, i.e. the Shia community follows different times from the a3 convention.",
+    "supports": {},
+    "retrieved_at": "2026-11-29"
    }
   ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "No regional or city authority with different parameters found; the city follows the national Karachi-method convention (18/18, Hanafi Asr).",
+   "reasoning": "No regional or city authority with different parameters was found; the city follows the country-wide Karachi convention (a3: 18/18, Hanafi Asr), with the country-level Shia/Barelvi caveats.",
    "doubts": [
-    "No primary MoRA methodology or timetable found; parameters rest on secondary sources.",
-    "Shia (Fiqh Jafaria) communities in Pakistan may follow their own times (e.g. Maghrib later than sunset); no primary Pakistani Shia timetable was found."
+    "Pakistan has no national method authority: MoRA (a1) publishes no method or prayer-start timetable; the 18/18 Hanafi convention (a3) rests on secondary sources only.",
+    "No provincial (Punjab/Sindh/Balochistan Auqaf) or city authority timetable with its own parameters was found.",
+    "Shia (Fiqh Jafaria) residents follow separate times (Tribune prints a Fiqa e Jafri calendar with later Maghrib); no Pakistani Shia authority is in the country record, so this community split is unresolved at country level.",
+    "Dawat-e-Islami (a5, Barelvi) publishes per-location times with unpublished parameters; its share of use in this city is unknown."
    ],
    "contested": false
   }
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T13:00:15Z",
-  "authority_id": "a1",
-  "authority_name": "Ministry of Religious Affairs and Interfaith Harmony (MoRA)",
+  "computed_at_utc": "2026-11-29T17:36:04Z",
+  "authority_id": "a3",
+  "authority_name": "University of Islamic Sciences, Karachi (method convention; publisher not identified)",
   "parameters": {
-   "fajr_angle": null,
-   "isha_angle": null,
+   "fajr_angle": 18,
+   "isha_angle": 18,
    "isha_interval_min": null,
    "maghrib_angle": null,
    "maghrib_interval_min": null,
-   "asr_school": null,
+   "asr_school": "hanafi",
    "high_latitude_rule": null,
-   "offsets_min": null,
-   "notes": "MoRA publishes no calculation method or daily prayer-start timetable. Its Nizam-e-Salaat calendar fixes azan and congregation clock times for Islamabad (2015; Islamabad-Rawalpindi approved Jan 2026), agreed with ulema of all sects; these are congregation times, not astronomical starts."
+   "offsets_min": {
+    "fajr": 0,
+    "sunrise": 0,
+    "dhuhr": 1,
+    "asr": 0,
+    "maghrib": 0,
+    "isha": 0
+   },
+   "notes": "All values secondary (app/website method descriptions that copy each other). The +1 min Dhuhr is a software-preset convention reported by SalaahDaily, not an institutional statement. Maghrib = sunset."
   },
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T4)"
+   "inherits a3 from the country (T3)",
+   "a3 is community scope and does not list this city: capped at the country tier (T4)"
   ],
   "flags": [],
   "notes": [],
   "claims": [
+   {
+    "source_url": "https://ezanim.app/prayer-times/pakistan",
+    "domain": "ezanim.app",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
    {
     "source_url": "https://islamicprayerstimes.com/world/pakistan",
     "domain": "islamicprayerstimes.com",
@@ -106,6 +150,16 @@
     "supports": [
      "asr_school"
     ]
+   },
+   {
+    "source_url": "https://tribune.com.pk/namaz-timing/lahore",
+    "domain": "tribune.com.pk",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    }
   ]
  },
