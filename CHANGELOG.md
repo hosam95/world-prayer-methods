@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.1 (2026-11-30): more archived evidence
+
+- Internet Archive (D-025): a second round of Save Page Now requests saved 180 more cited pages. Now 743 of
+  934 cited pages have a Wayback snapshot (544 within 90 days of our check), and 72% of evidence links in the
+  export carry an `archive_url` (was 58%). Of the 3,511 verified quotes on archived pages, 3,400 (97%) are
+  also found in the snapshot. archive.org refused further anonymous captures after about 200 a day; the
+  remaining pages (mostly Wikipedia and some news sites) will be retried later.
+- City answers re-checked against the round B authority records (D-036). No tier changes: T1 92, T3 119,
+  T4 1,326.
+
 ## 0.2.0 (2026-11-30): official timetables and archived evidence
 
 - Tiers: T1 92 cities (was 22), T3 119, T4 1,326. New at T1, each because the authority's own published
