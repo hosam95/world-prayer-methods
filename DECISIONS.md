@@ -299,3 +299,25 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     recorded.
   Where a 4-prayer table could count for T1 (Iran's Institute of Geophysics, Iraq's Sistani tables): owner
   question.
+- **D-034** Round C (brief `prompts/agent_brief_corroborate.md`) targets the T3 authorities. Some already have a
+  primary statement but only one domain: Malaysia, Kuwait, Montenegro, Portugal, Algeria, Tunisia (2),
+  Kazakhstan, Kyrgyzstan, Austria. Others have no primary statement: Egypt's survey authority, Iran,
+  Jordan, Afghanistan. Corroboration must be independent: another official body, an academic source, a reputable
+  newspaper, or the body's second domain. Prayer apps and calculators, and pages that copy them, do not count,
+  because they copy each other (as AlAdhan's defaults did for the original records). Archived `id_` copies of
+  an authority's own pages count as primary when the live page is unreachable (precedent: RO.a1, SI.a1).
+- **D-035** Round C results: no tier went up, and Algeria went down.
+  - **Malaysia:** the Selangor and Federal Territory mufti offices state 18° for Isha and Fajr (secondary,
+    independent domains). JAKIM's own Isha statement and per-prayer ihtiyat were not found, so Malaysia stays T3.
+  - **Algeria:** a statement by 23 Algerian astronomers (many from CRAAG, which drafts the ministry's
+    timetable) gives Fajr and Isha both 18°. The record's Isha 17° rested on IslamicFinder alone. The claims now
+    disagree, so Algeria is T4 (10 cities) until an official Algiers timetable or the owner settles it. This is
+    a correct demotion: the old T3 rested on an app.
+  - **Egypt (survey authority) and Jordan:** Dar al-Ifta's fatwa (19.5°) and a 2015 academic study (Fajr 18°)
+    are added as secondary claims. Neither body's own statement was found.
+  - **Tunisia:** both official sources measure about 18°/18° but state nothing.
+  - **No independent second source:** Kazakhstan, Kyrgyzstan, Austria, Kuwait, Montenegro, Portugal. For these
+    the authority's own site is the only statement; T2 would need a written enquiry to the body.
+  - **No primary text:** Iran (the methodology page is behind a browser check and empty in the archive) and
+    Afghanistan (images only).
+  Totals: T1 92, T3 119, T4 1,326.

@@ -78,10 +78,10 @@
   "params": {
    "a1": {
     "run": {
-     "dir": "data\\runs\\params",
+     "dir": "data\\runs\\claude-params",
      "attempts": 1,
-     "secs": 248,
-     "split_at_utc": "2026-10-27T10:31:47Z"
+     "secs": null,
+     "split_at_utc": "2026-11-30T03:50:06Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -138,6 +138,33 @@
        "quote_gloss_en": null,
        "supports": {},
        "retrieved_at": "2026-02-14"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://siriusalgeria.net/pseudo.htm",
+       "source_type": "secondary",
+       "publisher": "Communiqué of 23 Algerian astronomers (incl. CRAAG researchers), hosted by Sirius astronomy association (siriusalgeria.net)",
+       "quote": "نقصد هنا بشكل أدق قاعدة الـ18 درجة من انخفاض الشمس تحت الأفق والتي تعتمد في حساب مواقيت صلاتي الفجر والعشاء، ومواقيت الفجر هي مواقيت الإمساك.",
+       "quote_language": "ar",
+       "quote_gloss_en": "We mean more precisely the rule of 18 degrees of solar depression below the horizon, which is adopted in computing the times of the Fajr and Isha prayers, and the Fajr times are the Imsak times. (Context: the Ministry's Roznama timetable.)",
+       "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+       },
+       "retrieved_at": "2026-11-30"
+      },
+      {
+       "authority_id": "a1",
+       "about": "usage",
+       "source_url": "https://siriusalgeria.net/pseudo.htm",
+       "source_type": "secondary",
+       "publisher": "Communiqué of 23 Algerian astronomers (incl. CRAAG researchers), hosted by Sirius astronomy association (siriusalgeria.net)",
+       "quote": "يتم وضع جدول مواقيت الصلاة والإمساك والتقويم الهجري المعتمد من طرف وزارة الشؤون الدينية كل سنة من طرف مجموعة من خبراء علم الفلك المنتسبين إلى مركز البحث في الفلك وفيزياء الفلك والجيوفيزياء (CRAAG ) باعتماد قواعد حساب معيارية.",
+       "quote_language": "ar",
+       "quote_gloss_en": "The prayer and Imsak timetable and Hijri calendar adopted by the Ministry of Religious Affairs is drawn up each year by a group of astronomy experts of CRAAG using standard calculation rules.",
+       "supports": {},
+       "retrieved_at": "2026-11-30"
       }
      ],
      "findings": [],
@@ -250,6 +277,33 @@
     "quote_gloss_en": null,
     "supports": {},
     "retrieved_at": "2026-02-14"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://siriusalgeria.net/pseudo.htm",
+    "source_type": "secondary",
+    "publisher": "Communiqué of 23 Algerian astronomers (incl. CRAAG researchers), hosted by Sirius astronomy association (siriusalgeria.net)",
+    "quote": "نقصد هنا بشكل أدق قاعدة الـ18 درجة من انخفاض الشمس تحت الأفق والتي تعتمد في حساب مواقيت صلاتي الفجر والعشاء، ومواقيت الفجر هي مواقيت الإمساك.",
+    "quote_language": "ar",
+    "quote_gloss_en": "We mean more precisely the rule of 18 degrees of solar depression below the horizon, which is adopted in computing the times of the Fajr and Isha prayers, and the Fajr times are the Imsak times. (Context: the Ministry's Roznama timetable.)",
+    "supports": {
+     "fajr_angle": 18,
+     "isha_angle": 18
+    },
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://siriusalgeria.net/pseudo.htm",
+    "source_type": "secondary",
+    "publisher": "Communiqué of 23 Algerian astronomers (incl. CRAAG researchers), hosted by Sirius astronomy association (siriusalgeria.net)",
+    "quote": "يتم وضع جدول مواقيت الصلاة والإمساك والتقويم الهجري المعتمد من طرف وزارة الشؤون الدينية كل سنة من طرف مجموعة من خبراء علم الفلك المنتسبين إلى مركز البحث في الفلك وفيزياء الفلك والجيوفيزياء (CRAAG ) باعتماد قواعد حساب معيارية.",
+    "quote_language": "ar",
+    "quote_gloss_en": "The prayer and Imsak timetable and Hijri calendar adopted by the Ministry of Religious Affairs is drawn up each year by a group of astronomy experts of CRAAG using standard calculation rules.",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
    }
   ],
   "city_exceptions": [],
@@ -280,15 +334,14 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:24:10Z",
-  "country_tier": "T3",
+  "computed_at_utc": "2026-11-30T03:50:24Z",
+  "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T3",
+    "tier": "T4",
     "reasons": [
-     "no verified primary claim states ['fajr_angle', 'isha_angle']",
-     "only one domain states ['fajr_angle', 'isha_angle']"
+     "verified claims disagree on ['isha_angle']"
     ],
     "scope": "national",
     "parameters": {
@@ -308,7 +361,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 13
+   "verified": 15
   },
   "claims": [
    {
@@ -358,6 +411,29 @@
    {
     "source_url": "https://www.islamicfinder.org/world/algeria/2507480/algiers-prayer-times/",
     "domain": "islamicfinder.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://siriusalgeria.net/pseudo.htm",
+    "domain": "siriusalgeria.net",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": [
+     "fajr_angle",
+     "isha_angle"
+    ]
+   },
+   {
+    "source_url": "https://siriusalgeria.net/pseudo.htm",
+    "domain": "siriusalgeria.net",
     "source_type": "secondary",
     "about": "usage",
     "authority_id": "a1",
@@ -456,7 +532,7 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "disagree",
+  "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
   "flags": []

@@ -120,10 +120,10 @@
   "params": {
    "a1": {
     "run": {
-     "dir": "data\\runs\\params",
+     "dir": "data\\runs\\claude-params",
      "attempts": 1,
-     "secs": 361,
-     "split_at_utc": "2026-10-27T10:31:47Z"
+     "secs": null,
+     "split_at_utc": "2026-11-30T03:50:06Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -197,6 +197,20 @@
         "asr_school": "standard"
        },
        "retrieved_at": "2026-07-08"
+      },
+      {
+       "authority_id": "a1",
+       "about": "parameters",
+       "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+       "source_type": "secondary",
+       "publisher": "دار الإفتاء المصرية (Egyptian Dar al-Ifta, official fatwa body), fatwa no. 4021 (2017) on the Fajr time issued by the Egyptian General Authority of Survey",
+       "quote": "توقيت الفجر المعمول به حاليًّا في مصر (وهو عند زاوية انخفاض الشمس تحت الأفق الشرقي بمقدار 19.5°) هو التوقيت الصحيح قطعًا",
+       "quote_language": "ar",
+       "quote_gloss_en": "The Fajr time currently in force in Egypt (at a solar depression of 19.5° below the eastern horizon) is definitely the correct time. (The same fatwa names the Survey Authority as the body that calculates and publishes prayer times.)",
+       "supports": {
+        "fajr_angle": 19.5
+       },
+       "retrieved_at": "2026-11-30"
       }
      ],
      "findings": [],
@@ -639,6 +653,20 @@
     "retrieved_at": "2026-07-08"
    },
    {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+    "source_type": "secondary",
+    "publisher": "دار الإفتاء المصرية (Egyptian Dar al-Ifta, official fatwa body), fatwa no. 4021 (2017) on the Fajr time issued by the Egyptian General Authority of Survey",
+    "quote": "توقيت الفجر المعمول به حاليًّا في مصر (وهو عند زاوية انخفاض الشمس تحت الأفق الشرقي بمقدار 19.5°) هو التوقيت الصحيح قطعًا",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Fajr time currently in force in Egypt (at a solar depression of 19.5° below the eastern horizon) is definitely the correct time. (The same fatwa names the Survey Authority as the body that calculates and publishes prayer times.)",
+    "supports": {
+     "fajr_angle": 19.5
+    },
+    "retrieved_at": "2026-11-30"
+   },
+   {
     "authority_id": "a2",
     "about": "parameters",
     "source_url": "https://www.elbalad.news/5849777",
@@ -772,7 +800,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:24:10Z",
+  "computed_at_utc": "2026-11-30T03:50:25Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -820,7 +848,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 20
+   "verified": 21
   },
   "claims": [
    {
@@ -900,6 +928,18 @@
     "reasons": [],
     "supports": [
      "asr_school"
+    ]
+   },
+   {
+    "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+    "domain": "dar-alifta.org",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": [
+     "fajr_angle"
     ]
    },
    {

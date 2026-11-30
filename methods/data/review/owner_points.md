@@ -129,7 +129,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 ## BF (10 cities, T4, minor_issues)
 - FAIB publishes no readable method (Facebook only). Owner must decide the method with no primary source, and whether the Mouvement sunnite split matters for Bobo-Dioulasso.
 
-## DZ (10 cities, T3, minor_issues)
+## DZ (10 cities, T4, minor_issues)
 - Read the ministry calendar PDFs (footnotes, minute corrections per wilaya) before accepting 18/17.
 
 ## ER (10 cities, T4, problems)

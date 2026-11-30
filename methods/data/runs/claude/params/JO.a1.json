@@ -1,0 +1,120 @@
+{
+ "authority_id": "a1",
+ "parameters": {
+  "fajr_angle": 18,
+  "isha_angle": 18,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": {
+   "fajr": 0,
+   "sunrise": 0,
+   "dhuhr": 0,
+   "asr": 0,
+   "maghrib": 5,
+   "isha": 0
+  },
+  "notes": "No primary ministry statement of the calculation method was found; the official timetable page (awqaf.gov.jo/ar/Pages/PrayerTime) lists times only, without angles or offsets. Isha is angle-based (18°) per all secondary sources, not a fixed interval. Fajr is contested: two secondary sites say 18°, while ITL (self-described 'tentative') attributes the Egyptian GAO 20°/18° to Jordan, and islamicdates.org claims Jordan's default is MWL (18°/17°). A +5 min Maghrib precaution (after astronomical sunset) is reported by one secondary site only (prayertimesglobal meta description; not verified on the ministry's own site). No Ramadan change, Asr school, or high-latitude rule documented (highest major-city latitude 32.6°N, below high-latitude concerns)."
+ },
+ "official_timetable_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+ "claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.awqaf.gov.jo/ar/Pages/PrayerTime",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places, Jordan",
+   "quote": "مواقيت الصلاة - وزارة الاوقاف والشؤون والمقدسات الاسلامية",
+   "quote_language": "ar",
+   "quote_gloss_en": "Prayer times - Ministry of Awqaf, Islamic Affairs and Holy Places",
+   "supports": {},
+   "retrieved_at": "2026-09-30"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.fiveprayer.app/prayer-times/amman",
+   "source_type": "secondary",
+   "publisher": "FivePrayer (third-party prayer-times site/app)",
+   "quote": "Jordan follows a calculation method published by the Ministry of Awqaf and Islamic Affairs, setting Fajr at 18 degrees and Isha at 18 degrees below the horizon.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 18
+   },
+   "retrieved_at": "2026-09-30"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://prayertimesglobal.com/prayer-times/amman/",
+   "source_type": "secondary",
+   "publisher": "PrayerTimesGlobal (third-party prayer-times site)",
+   "quote": "Calculated with Jordan's Ministry of Awqaf method (Fajr 18°, Isha 18°, Maghrib +5 min) in the Asia/Amman timezone (UTC+3, no DST since 2022), with monthly schedules and accurate Qibla direction.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "offsets_min": {
+     "maghrib": 5
+    }
+   },
+   "retrieved_at": "2026-09-30"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+   "source_type": "secondary",
+   "publisher": "arabeyes-org ITL documentation",
+   "quote": "1. Egyptian General Authority of Survey\n\t* Fajr Angle: 20\n\t* Ishaa Angle: 18\n\t* Used in: Indonesia, Iraq, Jordan, Lebanon, Malaysia, Singapore, Syria, parts of Africa, parts of the United States",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 20,
+    "isha_angle": 18
+   },
+   "retrieved_at": "2026-09-30"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://astronomycenter.net/pdf/aabed_2015.pdf",
+   "source_type": "secondary",
+   "publisher": "Abdulkader Abed (University of Jordan), Jordanian dawn-observation study, Jordan Journal for Islamic Studies, 2015 (PDF hosted by the International Astronomical Center)",
+   "quote": "Thus, it is recommended to keep the time of A’than ul Fajr as it is now; i.e. when the sun is at 18 o below the eastern horizon.",
+   "quote_language": "en",
+   "quote_gloss_en": "Recommends keeping Jordan's current Fajr adhan time, i.e. sun at 18° below the eastern horizon (the Arabic text adds that this is what Jordan has applied for a long time).",
+   "supports": {
+    "fajr_angle": 18
+   },
+   "retrieved_at": "2026-11-30"
+  }
+ ],
+ "findings": [
+  {
+   "category": "data_error",
+   "country": "JO",
+   "source_url": "https://islamicdates.org/prayer-times/jordan/",
+   "quote": "طريقة الحساب الافتراضية في الأردن هي رابطة العالم الإسلامي",
+   "quote_language": "ar",
+   "why": "A third secondary site attributes Jordan's default method to the Muslim World League (18°/17°), conflicting with the 18°/18° attribution, so the Fajr/Isha values for Jordan cannot be treated as settled."
+  }
+ ],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "The ministry's own site publishes a national timetable but states no calculation parameters anywhere I could find, and secondary sources disagree on Fajr (18° vs 20° vs MWL 17°-Isha) even though two of them agree on Fajr 18°/Isha 18° with a +5 min Maghrib precaution.",
+  "doubts": [
+   "No primary (ministry) statement of Fajr/Isha angles, offsets, Asr school, or high-latitude rule located; a ministry PDF calendar or methodology memo may exist but was not found within budget.",
+   "Fajr angle is contested: 18° (fiveprayer.app, prayertimesglobal) vs 20° (ITL, self-described tentative) vs MWL attribution (islamicdates.org).",
+   "The +5 min Maghrib offset rests on a single secondary site's meta description, not on the ministry's own site; its literal appearance on the page is unverified by fetch.",
+   "Isha 18° is consistent across all sources found, but none are primary.",
+   "Asr school, sunrise/other precaution offsets, and any Ramadan change are undocumented."
+  ],
+  "contested": true
+ }
+}

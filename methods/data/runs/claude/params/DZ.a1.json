@@ -1,0 +1,96 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": "standard",
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Angles and Asr school come from a secondary source (IslamicFinder), not from a MARW primary document. MARW publishes official daily timetables and yearly PDF calendars (e.g. https://www.marw.dz/media/calendrier/1442/alger.pdf) whose footnotes could not be read (PDF fetch returned HTTP 400). No high-latitude rule, minute offsets, Maghrib interval or Ramadan-specific Isha rule found; Algeria's max |lat| is ~36.9 so high-latitude rules are unlikely to be needed."
+  },
+  "official_timetable_url": "https://marw.gov.dz/index.php/en/node/1501",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://www.islamicfinder.org/ar/world/algeria/40166637/arrondissement-d-alger-prayer-times/",
+      "source_type": "secondary",
+      "publisher": "IslamicFinder (Arabic)",
+      "quote": "وزارة الشؤون الدينية والأوقاف الجزائرية تغيير الإعدادات. الفجر 18.0 درجة، العشاء 17.0 درجة، مالكي,حنبلي,شافعي.",
+      "quote_language": "ar",
+      "quote_gloss_en": "Algerian Ministry of Religious Affairs and Endowments (settings option). Fajr 18.0 degrees, Isha 17.0 degrees, Maliki, Hanbali, Shafi'i.",
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 17,
+        "asr_school": "standard"
+      },
+      "retrieved_at": "2026-02-14"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://marw.gov.dz/index.php/en/node/1501",
+      "source_type": "primary",
+      "publisher": "Ministry of Religious Affairs and Endowments, Algeria (marw.gov.dz)",
+      "quote": "يومية رسمية مع جدول زمني لمواقيت الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "Official daily with a timetable of prayer times.",
+      "supports": {},
+      "retrieved_at": "2026-02-14"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://www.islamicfinder.org/world/algeria/2507480/algiers-prayer-times/",
+      "source_type": "secondary",
+      "publisher": "IslamicFinder (English)",
+      "quote": "How are prayer times calculated in Algiers? All prayer times are calculated by Islamicfinder based on these factors: Your location, Algerian Ministry of Religious Affairs and Wakfs, your time zone, and Islamicfinder settings that you can also change on this page.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-02-14"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://siriusalgeria.net/pseudo.htm",
+      "source_type": "secondary",
+      "publisher": "Communiqué of 23 Algerian astronomers (incl. CRAAG researchers), hosted by Sirius astronomy association (siriusalgeria.net)",
+      "quote": "نقصد هنا بشكل أدق قاعدة الـ18 درجة من انخفاض الشمس تحت الأفق والتي تعتمد في حساب مواقيت صلاتي الفجر والعشاء، ومواقيت الفجر هي مواقيت الإمساك.",
+      "quote_language": "ar",
+      "quote_gloss_en": "We mean more precisely the rule of 18 degrees of solar depression below the horizon, which is adopted in computing the times of the Fajr and Isha prayers, and the Fajr times are the Imsak times. (Context: the Ministry's Roznama timetable.)",
+      "supports": {
+        "fajr_angle": 18,
+        "isha_angle": 18
+      },
+      "retrieved_at": "2026-11-30"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "https://siriusalgeria.net/pseudo.htm",
+      "source_type": "secondary",
+      "publisher": "Communiqué of 23 Algerian astronomers (incl. CRAAG researchers), hosted by Sirius astronomy association (siriusalgeria.net)",
+      "quote": "يتم وضع جدول مواقيت الصلاة والإمساك والتقويم الهجري المعتمد من طرف وزارة الشؤون الدينية كل سنة من طرف مجموعة من خبراء علم الفلك المنتسبين إلى مركز البحث في الفلك وفيزياء الفلك والجيوفيزياء (CRAAG ) باعتماد قواعد حساب معيارية.",
+      "quote_language": "ar",
+      "quote_gloss_en": "The prayer and Imsak timetable and Hijri calendar adopted by the Ministry of Religious Affairs is drawn up each year by a group of astronomy experts of CRAAG using standard calculation rules.",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Two independent secondary sources (IslamicFinder's per-city settings page and the Mawaqit help-centre hint) agree on Fajr 18° / Isha 17° for the Algerian Ministry, and the official timetable page on marw.gov.dz is confirmed, but no primary MARW methodology text could be read (PDF fetch failed), so values rest on secondary evidence only.",
+    "doubts": [
+      "No primary MARW document (methodology page, calendar footnote or fatwa) was read to confirm the angles",
+      "The exact verbatim settings text on IslamicFinder pages may differ slightly from the search-indexed snippet (e.g. 'Shafi'i' apostrophe)",
+      "Asr school inferred from the madhabs listed (Hanbali/Maliki/Shafi'i); MARW itself did not state it in a source I could read",
+      "No evidence found for fixed minute offsets, Maghrib interval, or a high-latitude rule"
+    ],
+    "contested": false
+  }
+}
