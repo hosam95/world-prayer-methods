@@ -7,58 +7,84 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-10-27T12:00:17Z"
+  "split_at_utc": "2026-11-30T03:58:49Z"
  },
- "group": "NG.g04",
+ "group": "NG.g09",
  "schema_errors": [],
  "qwen": {
   "city_id": "NG/aboh",
   "applies": "national",
-  "authority_id": "a1",
+  "authority_id": "a2",
   "new_authority": null,
   "differs_from_country": false,
   "edge_cases": [],
   "claims": [
    {
-    "authority_id": "a1",
+    "authority_id": "a2",
     "about": "authority_scope",
-    "source_url": "https://prayertimesnigeria.com/",
+    "source_url": "https://nscia.com.ng/history/",
     "source_type": "primary",
-    "publisher": "Prayer Times Nigeria",
-    "quote": "Accurate prayer times for all 774 LGAs across Nigeria.",
+    "publisher": "Nigerian Supreme Council for Islamic Affairs",
+    "quote": "The Nigerian Supreme Council for Islamic Affairs (NSCIA) is the apex Islamic authority in Nigeria.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-11-29"
    },
    {
-    "authority_id": "a1",
-    "about": "parameters",
-    "source_url": "https://prayertimesnigeria.com/about",
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://nscia.com.ng/history/",
     "source_type": "primary",
-    "publisher": "Prayer Times Nigeria",
-    "quote": "It is designed around Nigeria's commonly used Maliki practice, with a focus on accuracy, reliability, and everyday ease of use.",
+    "publisher": "Nigerian Supreme Council for Islamic Affairs",
+    "quote": "The organisation is, inter alia, responsible for the official announcement of commencement and termination of the Ramadan fast or moon sighting in Nigeria.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-11-29"
    }
   ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "Single time zone, low latitude, and no regional or city authority with its own timetable was found, so the national authority applies as researched.",
+   "reasoning": "Single time zone (Africa/Lagos), latitude below 10 N, and no regional or city authority with its own timetable was found, so the national authority NSCIA (a2) applies.",
    "doubts": [
-    "No regional, state, emirate or city authority publishing its own prayer timetable was found (searched Sultanate of Sokoto/NSCIA, JNI, Kano Hisbah, MUSWEN for the south-west); absence of evidence, not proof.",
-    "The country authority a1 is a community timetable publisher, not an official body; whether northern emirates (Sultanate of Sokoto) and southern Muslim bodies use different times is unverified."
+    "No state, emirate, league-of-imams or city body publishing its own prayer timetable was found for this city (searched Lagos Central Mosque, Ansar-Ud-Deen, NASFAT, League of Imams and Alfas/MUSWEN, Ilorin Emirate Central Mosque; only generic calculator sites appear); absence of evidence, not proof.",
+    "The national authority a2 (NSCIA) states no prayer-time parameters, so the method for this city stays undetermined; the only institutional timetable in Nigeria is the Abuja National Mosque's (a3), scoped to Abuja only.",
+    "Muslim minority city in the largely Christian south-east/south-south; local mosques may follow their own calendars, none found online."
    ],
    "contested": false
   }
  },
- "earlier_claims": [],
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://prayertimesnigeria.com/",
+   "source_type": "primary",
+   "publisher": "Prayer Times Nigeria",
+   "quote": "Accurate prayer times for all 774 LGAs across Nigeria.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://prayertimesnigeria.com/about",
+   "source_type": "primary",
+   "publisher": "Prayer Times Nigeria",
+   "quote": "It is designed around Nigeria's commonly used Maliki practice, with a focus on accuracy, reliability, and everyday ease of use.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:50:50Z",
-  "authority_id": "a1",
-  "authority_name": "Prayer Times Nigeria (prayertimesnigeria.com), private timetable website/app",
+  "computed_at_utc": "2026-11-30T03:59:33Z",
+  "authority_id": "a2",
+  "authority_name": "Nigerian Supreme Council for Islamic Affairs (NSCIA)",
   "parameters": {
    "fajr_angle": null,
    "isha_angle": null,
@@ -68,15 +94,35 @@
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Only readable text: the Play Store listing says 'Maliki standard method' with manual adjustments; no angles, Asr shadow rule, offsets or high-latitude rule stated. The site is a JavaScript app (not readable by plain HTTP, also not in the Wayback copy)."
+   "notes": "NSCIA publishes no prayer-time method or daily timetable; its stated role is moon sighting and Ramadan announcements. Its address is the National Mosque Complex, Abuja (see a3 for the mosque's timetable). Max latitude 13 N, so no high-latitude rule is needed."
   },
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T4)"
+   "inherits a2 from the country (T4)"
   ],
   "flags": [],
   "notes": [],
   "claims": [
+   {
+    "source_url": "https://nscia.com.ng/history/",
+    "domain": "nscia.com.ng",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://nscia.com.ng/history/",
+    "domain": "nscia.com.ng",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
    {
     "source_url": "https://prayertimesnigeria.com/",
     "domain": "prayertimesnigeria.com",

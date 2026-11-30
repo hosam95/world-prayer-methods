@@ -7,9 +7,9 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-10-27T12:00:17Z"
+  "split_at_utc": "2026-11-30T03:58:49Z"
  },
- "group": "BD.g02",
+ "group": "BD.g05",
  "schema_errors": [],
  "qwen": {
   "city_id": "BD/chandanaish",
@@ -21,58 +21,100 @@
   "claims": [
    {
     "authority_id": "a1",
-    "about": "parameters",
-    "source_url": "https://www.fiveprayer.app/prayer-times/dhaka",
-    "source_type": "secondary",
-    "publisher": "FivePrayer",
-    "quote": "Fajr is set at 18 degrees and Isha at 18 degrees below the horizon. Bangladesh's Islamic Foundation publishes the official timetable using this calculation.",
-    "quote_language": "en",
-    "quote_gloss_en": null,
-    "supports": {
-     "fajr_angle": 18,
-     "isha_angle": 18
-    },
-    "retrieved_at": "2026-10-27"
-   },
-   {
-    "authority_id": "a1",
-    "about": "usage",
-    "source_url": "https://islamicprayerstimes.com/world/bangladesh",
-    "source_type": "secondary",
-    "publisher": "islamicprayerstimes.com",
-    "quote": "Prayer times nationwide are published by the Islamic Foundation of Bangladesh using a method close to the University of Islamic Sciences, Karachi standard.",
-    "quote_language": "en",
-    "quote_gloss_en": null,
-    "supports": {},
-    "retrieved_at": "2026-10-27"
-   },
-   {
-    "authority_id": "a1",
     "about": "authority_scope",
     "source_url": "https://bdnews24.com/bangladesh/30fbe58fadea",
     "source_type": "secondary",
-    "publisher": "bdnews24.com",
+    "publisher": "bdnews24.com (English), 25 Jan 2026",
     "quote": "Terming the reports inaccurate, the Islamic Foundation said the published schedule is primarily applicable to Dhaka district and surrounding areas, but added that this year it has prepared separate Sehri and Iftar schedules for all 64 districts of the country.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://kivabe.com/namaz/islamicfoundation.php",
+    "source_type": "secondary",
+    "publisher": "kivabe.com (hosts images and a PDF copy of the Foundation's permanent schedule)",
+    "quote": "নামায ও রোযার ইসলামিক ফাউন্ডেশন এর স্থায়ী সময়সূচী টি ঢাকা জেলা কেন্দ্রিক।",
+    "quote_language": "bn",
+    "quote_gloss_en": "The Islamic Foundation's permanent prayer and fasting schedule is centred on Dhaka district (other districts by minute differences printed on it).",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+    "source_type": "secondary",
+    "publisher": "kivabe.com, reprinting the Foundation's own schedule notes",
+    "quote": "এই সময়সূচীতে ফজর, যোহর ও মাগরিবের নামাযের প্রকৃত সময়ের সাথে সতর্কতামূলক ব্যবস্থা হিসেবে ৩ (তিন) মিনিট যোগ করা হয়েছে।",
+    "quote_language": "bn",
+    "quote_gloss_en": "In this schedule 3 (three) minutes have been added to the true times of Fajr, Dhuhr and Maghrib as a precaution (2015 permanent schedule as copied by kivabe.com).",
+    "supports": {
+     "offsets_min": {
+      "fajr": 3,
+      "dhuhr": 3,
+      "maghrib": 3
+     }
+    },
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a1",
+    "about": "parameters",
+    "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+    "source_type": "secondary",
+    "publisher": "bdnews24.com (Bangla), quoting an Islamic Foundation press release, 27 Feb 2025",
+    "quote": "সার্বিক বিষয় বিবেচনা করে কমিটি সিদ্ধান্ত নিয়েছে সেহরি, ফজরের আযান এবং ইফতারের জন্য কেবল ‘সঠিক সময়’ ইসলামিক ফাউন্ডেশন তৈরি করবে।",
+    "quote_language": "bn",
+    "quote_gloss_en": "Considering everything, the committee decided that the Islamic Foundation will prepare only the 'correct time' for Sehri, the Fajr adhan and Iftar (i.e. precaution minutes removed).",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
    }
   ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "No regional authority found; the Islamic Foundation publishes district-wise schedules for all 64 districts, so the city follows the national authority.",
+   "reasoning": "Single time zone, latitude below 26 N, no regional religious authority found; the Islamic Foundation publishes schedules for all 64 districts, so the national authority applies.",
    "doubts": [
-    "No primary Islamic Foundation methodology found; 18/18 is secondary and one source says the method is only 'close to' Karachi.",
-    "Asr school not sourced.",
-    "AlAdhan defaults this city to JAKIM (Fajr 20); no source supports a different method here."
+    "Foundation states no Fajr/Isha angles or Asr school; offsets differ between the 2015 schedule (+3 fajr/dhuhr/maghrib) and the 2025 'correct time' decision, owner to choose.",
+    "Sub-district town (in Chattogram district); assumed to use its district's Islamic Foundation schedule, which is computed for the district centre."
    ],
    "contested": false
   }
  },
- "earlier_claims": [],
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://www.fiveprayer.app/prayer-times/dhaka",
+   "source_type": "secondary",
+   "publisher": "FivePrayer",
+   "quote": "Fajr is set at 18 degrees and Isha at 18 degrees below the horizon. Bangladesh's Islamic Foundation publishes the official timetable using this calculation.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {
+    "fajr_angle": 18,
+    "isha_angle": 18
+   },
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "usage",
+   "source_url": "https://islamicprayerstimes.com/world/bangladesh",
+   "source_type": "secondary",
+   "publisher": "islamicprayerstimes.com",
+   "quote": "Prayer times nationwide are published by the Islamic Foundation of Bangladesh using a method close to the University of Islamic Sciences, Karachi standard.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:50:38Z",
+  "computed_at_utc": "2026-11-30T03:59:20Z",
   "authority_id": "a1",
   "authority_name": "Islamic Foundation Bangladesh",
   "parameters": {
@@ -94,6 +136,48 @@
   "notes": [],
   "claims": [
    {
+    "source_url": "https://bdnews24.com/bangladesh/30fbe58fadea",
+    "domain": "bdnews24.com",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://kivabe.com/namaz/islamicfoundation.php",
+    "domain": "kivabe.com",
+    "source_type": "secondary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://kivabe.com/namaz/en/?zilla=1",
+    "domain": "kivabe.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": [
+     "offsets_min"
+    ]
+   },
+   {
+    "source_url": "https://bangla.bdnews24.com/bangladesh/dd70922dc361",
+    "domain": "bdnews24.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
     "source_url": "https://www.fiveprayer.app/prayer-times/dhaka",
     "domain": "fiveprayer.app",
     "source_type": "secondary",
@@ -111,16 +195,6 @@
     "domain": "islamicprayerstimes.com",
     "source_type": "secondary",
     "about": "usage",
-    "authority_id": "a1",
-    "status": "verified",
-    "reasons": [],
-    "supports": []
-   },
-   {
-    "source_url": "https://bdnews24.com/bangladesh/30fbe58fadea",
-    "domain": "bdnews24.com",
-    "source_type": "secondary",
-    "about": "authority_scope",
     "authority_id": "a1",
     "status": "verified",
     "reasons": [],

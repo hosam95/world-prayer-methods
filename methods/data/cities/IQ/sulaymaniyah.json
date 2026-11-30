@@ -7,84 +7,86 @@
   "dir": "data\\runs\\claude-city",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-22T05:47:46Z"
+  "split_at_utc": "2026-11-30T03:58:49Z"
  },
  "schema_errors": [],
  "qwen": {
   "city_id": "IQ/sulaymaniyah",
   "applies": "regional",
-  "authority_id": null,
-  "new_authority": {
-   "id": "c1",
-   "name": "Ministry of Endowments and Religious Affairs, Kurdistan Regional Government (provincial Awqaf directorates)",
-   "name_original": "وەزارەتی ئەوقاف و کاروباری ئایینی",
-   "type": "ministry",
-   "scope": "region",
-   "regions": [
-    "Kurdistan Region (Erbil, Duhok, Sulaymaniyah governorates)"
-   ],
-   "cities": [],
-   "community": null,
-   "parameters": {
-    "fajr_angle": null,
-    "isha_angle": null,
-    "isha_interval_min": null,
-    "maghrib_angle": null,
-    "maghrib_interval_min": null,
-    "asr_school": null,
-    "high_latitude_rule": null,
-    "offsets_min": null,
-    "notes": "Administers Kurdistan Region mosques and runs a centralised (simultaneous) adhan in Erbil, Zakho and Duhok; halted in Raparin for lack of budget. No published timetable or calculation parameters found."
-   },
-   "official_timetable_url": null
-  },
-  "differs_from_country": true,
+  "authority_id": "a5",
+  "new_authority": null,
+  "differs_from_country": false,
   "edge_cases": [
-   "regional_authority"
+   "regional_authority",
+   "city_timetable"
   ],
   "claims": [
    {
-    "authority_id": "c1",
-    "about": "usage",
-    "source_url": "https://rudaw.net/sorani/kurdistan/1005202515",
+    "authority_id": "a5",
+    "about": "authority_scope",
+    "source_url": "https://rudaw.net/sorani/kurdistan/300320235",
     "source_type": "secondary",
-    "publisher": "Rudaw (Sorani)",
-    "quote": "ئەوقافی راپەڕین: لەبەر نەبوونی بودجەی پێویست پرۆژەی بانگدانی مەرکەزی راگیراوە",
+    "publisher": "Rudaw (Sorani), 30-03-2023",
+    "quote": "وەزارەتەکە خشتەیەکی نوێی بانگدانی بە هەریەک لە: سلێمانی، هەڵەبجە، سۆران و گەرمیان داوە پێش پەسەندکردنی",
     "quote_language": "ckb",
-    "quote_gloss_en": "Raparin Endowments: the centralised adhan project has been halted for lack of the necessary budget.",
+    "quote_gloss_en": "The (KRG Endowments) ministry has given a new call-to-prayer timetable to each of Sulaymaniyah, Halabja, Soran and Garmiyan before approving it.",
     "supports": {},
-    "retrieved_at": "2026-11-22"
+    "retrieved_at": "2026-11-30"
    },
    {
-    "authority_id": "c1",
-    "about": "authority_scope",
-    "source_url": "https://www.kurdistan24.net/en/story/370930",
-    "source_type": "secondary",
-    "publisher": "Kurdistan24",
-    "quote": "The project of standardizing the Islamic call to prayer (Adhan) needs to be studied in detail by the Ministry of Endowments and Religious Affairs before a decision is made, said an official from the Ministry on Saturday.",
-    "quote_language": "en",
-    "quote_gloss_en": null,
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://www.sistani.org/arabic/archive/26953/",
+    "source_type": "primary",
+    "publisher": "Office of Grand Ayatollah al-Sistani (sistani.org)",
+    "quote": "الأوقات الشرعية لشهر رمضان المبارك في مدينة السليمانية وضواحيها",
+    "quote_language": "ar",
+    "quote_gloss_en": "Legal (prayer) times for the holy month of Ramadan in the city of Sulaymaniyah and its surroundings (one of the office's per-city 1447 AH / 2026 timetables, PDF linked from this page).",
     "supports": {},
-    "retrieved_at": "2026-11-22"
+    "retrieved_at": "2026-11-30"
    }
   ],
   "findings": [],
   "qwen_judgment": {
-   "confidence": "low",
-   "reasoning": "Kurdistan Region city: mosques are run by the KRG Ministry of Endowments (not the federal endowments or Najaf), which runs a centralised adhan; its timetable and parameters were not found.",
+   "confidence": "medium",
+   "reasoning": "Kurdistan Region (Sulaymaniyah governorate): the KRG ministry (a5) issued a new trial adhan timetable for Sulaymaniyah in 2023; the Sistani office (a1) also publishes a Sulaymaniyah table for its Shia followers.",
    "doubts": [
-    "No KRG Awqaf timetable or calculation parameters found; whether its times differ numerically from federal Sunni Endowment times is unknown (Athkar, secondary, uses the 'Sunni Endowment' method for Kurdistan cities).",
-    "The population is predominantly Sunni Kurdish; a1 (Najaf) is unlikely to apply to most mosques.",
-    "The Rudaw quote concerns Raparin (Sulaymaniyah governorate), not Sulaymaniyah city itself."
+    "The KRG ministry's (a5) timetable and calculation parameters were not found online; the 2023 Rudaw report says a region-wide timetable was planned, and whether it was adopted is unknown.",
+    "Whether Shia residents (Faili Kurds, Shia Turkmen, displaced Arabs) here follow the Sistani table (a1) rather than the mosques' a5 adhan is not documented."
    ],
    "contested": false
   }
  },
- "earlier_claims": [],
+ "earlier_claims": [
+  {
+   "authority_id": "c1",
+   "about": "usage",
+   "source_url": "https://rudaw.net/sorani/kurdistan/1005202515",
+   "source_type": "secondary",
+   "publisher": "Rudaw (Sorani)",
+   "quote": "ئەوقافی راپەڕین: لەبەر نەبوونی بودجەی پێویست پرۆژەی بانگدانی مەرکەزی راگیراوە",
+   "quote_language": "ckb",
+   "quote_gloss_en": "Raparin Endowments: the centralised adhan project has been halted for lack of the necessary budget.",
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  },
+  {
+   "authority_id": "c1",
+   "about": "authority_scope",
+   "source_url": "https://www.kurdistan24.net/en/story/370930",
+   "source_type": "secondary",
+   "publisher": "Kurdistan24",
+   "quote": "The project of standardizing the Islamic call to prayer (Adhan) needs to be studied in detail by the Ministry of Endowments and Religious Affairs before a decision is made, said an official from the Ministry on Saturday.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-11-22"
+  }
+ ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:50:47Z",
-  "authority_id": "c1",
-  "authority_name": "Ministry of Endowments and Religious Affairs, Kurdistan Regional Government (provincial Awqaf directorates)",
+  "computed_at_utc": "2026-11-30T03:59:30Z",
+  "authority_id": "a5",
+  "authority_name": "Kurdistan Region Ministry of Endowments and Religious Affairs",
   "parameters": {
    "fajr_angle": null,
    "isha_angle": null,
@@ -94,34 +96,34 @@
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Administers Kurdistan Region mosques and runs a centralised (simultaneous) adhan in Erbil, Zakho and Duhok; halted in Raparin for lack of budget. No published timetable or calculation parameters found."
+   "notes": "The ministry set new per-city adhan tables (2023) after a field-observation committee and runs a centralised adhan in Erbil, Duhok, Zakho and Akre; parameters not published online."
   },
   "tier": "T4",
   "reasons": [
-   "city-specific authority",
-   "no Fajr/Isha parameters"
+   "inherits a5 from the country (T4)"
   ],
   "flags": [
-   "Qwen edge case: regional_authority"
+   "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable"
   ],
   "notes": [],
   "claims": [
    {
-    "source_url": "https://rudaw.net/sorani/kurdistan/1005202515",
+    "source_url": "https://rudaw.net/sorani/kurdistan/300320235",
     "domain": "rudaw.net",
     "source_type": "secondary",
-    "about": "usage",
-    "authority_id": "c1",
+    "about": "authority_scope",
+    "authority_id": "a5",
     "status": "verified",
     "reasons": [],
     "supports": []
    },
    {
-    "source_url": "https://www.kurdistan24.net/en/story/370930",
-    "domain": "kurdistan24.net",
-    "source_type": "secondary",
-    "about": "authority_scope",
-    "authority_id": "c1",
+    "source_url": "https://www.sistani.org/arabic/archive/26953/",
+    "domain": "sistani.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
     "status": "verified",
     "reasons": [],
     "supports": []
@@ -134,6 +136,7 @@
   "needs_human": true,
   "flags": [
    "Qwen edge case: regional_authority",
+   "Qwen edge case: city_timetable",
    "Qwen: contested (authorities: Sunni Endowment (sunniaffairs.gov.iq) and Shia Endowment sites did not resolve from here; no timetable or method of theirs was read.; authorities: Dar al-Ifta (a2) is kept as a Sunni community fatwa body: its site has fatwas and moon-sighting notices but no timetable, and ar.wikipedia says it was abolished as an institution in 1976 (the Mufti post remained).; authorities: No evidence )"
   ]
  }

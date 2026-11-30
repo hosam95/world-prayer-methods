@@ -5,59 +5,71 @@
  "new_authority": null,
  "differs_from_country": false,
  "edge_cases": [
-  "sectarian_split"
+  "sectarian_split",
+  "city_timetable"
  ],
  "claims": [
   {
    "authority_id": "a1",
-   "about": "usage",
-   "source_url": "https://imam-us.org/prayer-time-apps",
-   "source_type": "secondary",
-   "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
-   "quote": "I.M.A.M. adopts the prayer timings established by the Office of the Supreme Religious Authority (Marja’iyya) in Najaf al-Ashraf. These accurate calculations are accessible through the Astronomical Research Center (https://english.nojumi.org/) (A.R.C.), an affiliate of the Marja’iyya office.",
-   "quote_language": "en",
-   "quote_gloss_en": null,
+   "about": "authority_scope",
+   "source_url": "https://www.sistani.org/arabic/archive/26953/",
+   "source_type": "primary",
+   "publisher": "Office of al-Sistani (sistani.org)",
+   "quote": "الأوقات الشرعية لشهر رمضان المبارك في مدينة الحلة وضواحيها",
+   "quote_language": "ar",
+   "quote_gloss_en": "Legal (prayer) times for Ramadan in the city of Al Hillah: one of the office's per-city 1447 AH tables listed on sistani.org.",
    "supports": {},
-   "retrieved_at": "2026-11-22"
+   "retrieved_at": "2026-11-30"
+  },
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://www.sistani.org/files-new/Imsakyat/1447h//Ims-Hilla-1447h.pdf",
+   "source_type": "primary",
+   "publisher": "Office of al-Sistani (sistani.org)",
+   "quote": "أفق مدينة الحلّة",
+   "quote_language": "ar",
+   "quote_gloss_en": "On the horizon of the city of Al Hillah (Ramadan 1447/2026 table with daily Imsak, Fajr, sunrise, Dhuhr, Maghrib, midnight rows).",
+   "supports": {},
+   "retrieved_at": "2026-11-30"
   },
   {
    "authority_id": "a1",
    "about": "parameters",
-   "source_url": "https://imam-us.org/prayer-time-apps",
-   "source_type": "secondary",
-   "publisher": "IMAM Foundation (US office of the Marja'iyya in Najaf)",
-   "quote": "The standard utilized by the Office in Najaf al-Ashraf determines the onset of dawn based on the widely accepted astronomical calculation of an 18-degree angle. Because establishing the exact entry of prayer time remains the personal responsibility of each individual believer (mukallaf), those who wish to practice religious precaution (ihtiyat) may choose to delay their Fajr prayer by approximately 15 minutes. This adjustment corresponds to a 16-degree angle, which is the calculation method adopted by certain other Islamic astronomical centers.",
+   "source_url": "https://english.nojumi.org/prayertimes",
+   "source_type": "primary",
+   "publisher": "Astronomical Research Center (nojumi.org), affiliate of the Sistani office",
+   "quote": "Dawn angle 18 Maghrib angle 4.5",
    "quote_language": "en",
-   "quote_gloss_en": null,
+   "quote_gloss_en": "Default dawn angle 18, Maghrib angle 4.5 in the centre's prayer-time calculator.",
    "supports": {
     "fajr_angle": 18,
-    "offsets_min": {
-     "fajr": 15
-    }
+    "maghrib_angle": 4.5
    },
-   "retrieved_at": "2026-11-22"
+   "retrieved_at": "2026-11-30"
   },
   {
-   "authority_id": "a1",
+   "authority_id": "a3",
    "about": "usage",
-   "source_url": "https://apps.apple.com/us/app/id1497907678",
+   "source_url": "https://rudaw.net/english/middleeast/iraq/28032024",
    "source_type": "secondary",
-   "publisher": "Mawaqit al-Basra app (App Store listing; Hakimiya mosque, Basra)",
-   "quote": "ويهتم ببيان الأوقات الشرعية لمدينة البصرة وضواحيها استناداً إلى (جدول الأوقات الشرعية في مدينة النجف الأشرف ومدن عراقية أخرى) المستخرج من القرص الليزري (التقويم الفلكي الإسلامي) الذي أنتجه (مركز البحوث الفلكية) التابع لمكتب سماحة السيد السيستاني (دام ظله) بعد طرح الفارق بين مدينتي البصرة والنجف وفق ما حدده الجدول.",
-   "quote_language": "ar",
-   "quote_gloss_en": "It gives the legal times for Basra and its suburbs based on the 'table of legal times in Najaf al-Ashraf and other Iraqi cities' from the Islamic astronomical calendar produced by the Astronomical Research Center of Sayyid Sistani's office, after subtracting the Basra-Najaf difference given in the table.",
+   "publisher": "Rudaw",
+   "quote": "Difference in Shiite and Sunni prayer times is a common occurrence across Iraq, and the two sects often observe the month on different days.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
    "supports": {},
-   "retrieved_at": "2026-11-22"
+   "retrieved_at": "2026-11-30"
   }
  ],
  "findings": [],
  "qwen_judgment": {
-  "confidence": "high",
-  "reasoning": "Shia-majority city (Babil governorate): mosques are expected to follow the Najaf Marja'iyya (a1) times; Sunni minority would follow the Sunni Endowment / a2.",
+  "confidence": "medium",
+  "reasoning": "Federal Iraq (Babil Governorate), not Kurdistan. The Sistani office publishes its own per-city table for Al Hillah (sistani.org 1447 list), so Shia followers use a1's city table; Sunni mosques fall under the Sunni Endowment (a3), whose times were not found.",
   "doubts": [
-   "a1 parameters beyond Fajr 18 deg (+15 min optional precaution) are unverified: Isha, Maghrib (sunset and Maghrib listed separately), Asr; nojumi.org is JavaScript-rendered.",
-   "Sunni side: a2 (Dar al-Ifta) has no timetable; the Sunni Endowment (Diwan al-Waqf al-Sunni) is reported to publish a timetable, but no static page with its parameters was found (doaj.org abstract blocked by Cloudflare)."
+   "The Sunni side (a3 Sunni Endowment / a2 Dar al-Ifta) publishes no timetable or parameters that could be found; Sunni mosque times for this city are unknown.",
+   "The Sistani tables have no Asr or Isha rows; those parameters are not published by a1.",
+   "Governorate and the Shia-majority character of the city are general knowledge, not quoted from a source here."
   ],
-  "contested": false
+  "contested": true
  }
 }

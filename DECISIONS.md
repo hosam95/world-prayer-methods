@@ -321,3 +321,16 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **No primary text:** Iran (the methodology page is behind a browser check and empty in the archive) and
     Afghanistan (images only).
   Totals: T1 92, T3 119, T4 1,326.
+- **D-036** City re-checks after round B (same method as D-026; saved worklist `citygroups.redo2.jsonl`). 71
+  grouped cities were re-checked in Azerbaijan, Bangladesh, Nigeria, Palestine and Russia, plus all 16 Iraqi
+  cities one by one, because their answers used old ids. Results:
+  - Abuja follows the National Mosque's table.
+  - Zaria is a split city (headquarters of the Shia Islamic Movement).
+  - The Bangladesh cities follow the Islamic Foundation's district schedules.
+  - Azerbaijan follows the Caucasus Muslims Board's selector; the West Bank follows the approved national
+    calendar.
+  - Krasnodar gets a regional muftiate (no timetable).
+  - Iraq: the Kurdistan cities follow the KRG's centralised adhan. The federal cities are community splits:
+    Sistani's per-city tables for Shia mosques (20 cities listed on sistani.org); the Sunni side is unknown,
+    since the Sunni Endowment publishes nothing readable.
+  No tier changed (these countries have no national body stating a method). Totals: T1 92, T3 119, T4 1,326.

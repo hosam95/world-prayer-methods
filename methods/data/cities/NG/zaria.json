@@ -7,58 +7,133 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-10-27T12:00:17Z"
+  "split_at_utc": "2026-11-30T03:58:49Z"
  },
- "group": "NG.g01",
+ "group": "NG.g06",
  "schema_errors": [],
  "qwen": {
   "city_id": "NG/zaria",
-  "applies": "national",
-  "authority_id": "a1",
-  "new_authority": null,
-  "differs_from_country": false,
-  "edge_cases": [],
+  "applies": "community_split",
+  "authority_id": "a2",
+  "new_authority": {
+   "id": "c1",
+   "name": "Islamic Movement in Nigeria (IMN), Shia",
+   "name_original": null,
+   "type": "community_org",
+   "scope": "community",
+   "regions": [],
+   "cities": [
+    "NG/zaria"
+   ],
+   "community": "Shia",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "No IMN prayer timetable or method found; Shia (Ja'fari) practice usually delays Maghrib after sunset, unverified for Zaria."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "sectarian_split"
+  ],
   "claims": [
    {
-    "authority_id": "a1",
+    "authority_id": "a2",
     "about": "authority_scope",
-    "source_url": "https://prayertimesnigeria.com/",
+    "source_url": "https://nscia.com.ng/history/",
     "source_type": "primary",
-    "publisher": "Prayer Times Nigeria",
-    "quote": "Accurate prayer times for all 774 LGAs across Nigeria.",
+    "publisher": "Nigerian Supreme Council for Islamic Affairs",
+    "quote": "The Nigerian Supreme Council for Islamic Affairs (NSCIA) is the apex Islamic authority in Nigeria.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://nscia.com.ng/history/",
+    "source_type": "primary",
+    "publisher": "Nigerian Supreme Council for Islamic Affairs",
+    "quote": "The organisation is, inter alia, responsible for the official announcement of commencement and termination of the Ramadan fast or moon sighting in Nigeria.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-30"
    },
    {
     "authority_id": "a1",
     "about": "parameters",
-    "source_url": "https://prayertimesnigeria.com/about",
-    "source_type": "primary",
-    "publisher": "Prayer Times Nigeria",
-    "quote": "It is designed around Nigeria's commonly used Maliki practice, with a focus on accuracy, reliability, and everyday ease of use.",
+    "source_url": "https://play.google.com/store/apps/details?id=com.prayertimesnigeria.app",
+    "source_type": "secondary",
+    "publisher": "Google Play listing of the Prayer Times Nigeria app",
+    "quote": "Get daily prayer times calculated for Nigeria using the Maliki standard method, with support for manual time adjustments.",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://en.wikishia.net/view/Zaria",
+    "source_type": "secondary",
+    "publisher": "WikiShia (encyclopedia)",
+    "quote": "Zaria is the most important Shi'a city in Nigeria and the center for the leadership of Nigeria's Islamic Movement .",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-30"
    }
   ],
   "qwen_judgment": {
-   "confidence": "medium",
-   "reasoning": "Single time zone, low latitude, and no regional or city authority with its own timetable was found, so the national authority applies as researched.",
+   "confidence": "low",
+   "reasoning": "Sunni majority follows the country situation, but Zaria is the headquarters of Nigeria's Shia Islamic Movement, whose community may keep different (Ja'fari) prayer times.",
    "doubts": [
-    "No regional, state, emirate or city authority publishing its own prayer timetable was found (searched Sultanate of Sokoto/NSCIA, JNI, Kano Hisbah, MUSWEN for the south-west); absence of evidence, not proof.",
-    "The country authority a1 is a community timetable publisher, not an official body; whether northern emirates (Sultanate of Sokoto) and southern Muslim bodies use different times is unverified."
+    "NSCIA (a2) publishes no prayer-time method; no Fajr/Isha angles, Asr rule or offsets known for this city.",
+    "No state/emirate (e.g. Sultanate Council, Kano Emirate, JNI) timetable was found in a short search; one may exist offline or locally.",
+    "No IMN timetable found; whether the Zaria Shia community uses different Maghrib/Isha times is unverified (needs deeper check)."
    ],
    "contested": false
   }
  },
- "earlier_claims": [],
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "authority_scope",
+   "source_url": "https://prayertimesnigeria.com/",
+   "source_type": "primary",
+   "publisher": "Prayer Times Nigeria",
+   "quote": "Accurate prayer times for all 774 LGAs across Nigeria.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  },
+  {
+   "authority_id": "a1",
+   "about": "parameters",
+   "source_url": "https://prayertimesnigeria.com/about",
+   "source_type": "primary",
+   "publisher": "Prayer Times Nigeria",
+   "quote": "It is designed around Nigeria's commonly used Maliki practice, with a focus on accuracy, reliability, and everyday ease of use.",
+   "quote_language": "en",
+   "quote_gloss_en": null,
+   "supports": {},
+   "retrieved_at": "2026-10-27"
+  }
+ ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:50:50Z",
-  "authority_id": "a1",
-  "authority_name": "Prayer Times Nigeria (prayertimesnigeria.com), private timetable website/app",
+  "computed_at_utc": "2026-11-30T03:59:33Z",
+  "authority_id": "c1",
+  "authority_name": "Islamic Movement in Nigeria (IMN), Shia",
   "parameters": {
    "fajr_angle": null,
    "isha_angle": null,
@@ -68,15 +143,58 @@
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Only readable text: the Play Store listing says 'Maliki standard method' with manual adjustments; no angles, Asr shadow rule, offsets or high-latitude rule stated. The site is a JavaScript app (not readable by plain HTTP, also not in the Wayback copy)."
+   "notes": "No IMN prayer timetable or method found; Shia (Ja'fari) practice usually delays Maghrib after sunset, unverified for Zaria."
   },
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T4)"
+   "city-specific authority",
+   "no Fajr/Isha parameters"
   ],
-  "flags": [],
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ],
   "notes": [],
   "claims": [
+   {
+    "source_url": "https://nscia.com.ng/history/",
+    "domain": "nscia.com.ng",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://nscia.com.ng/history/",
+    "domain": "nscia.com.ng",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://play.google.com/store/apps/details?id=com.prayertimesnigeria.app",
+    "domain": "google.com",
+    "source_type": "secondary",
+    "about": "parameters",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://en.wikishia.net/view/Zaria",
+    "domain": "wikishia.net",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
    {
     "source_url": "https://prayertimesnigeria.com/",
     "domain": "prayertimesnigeria.com",
@@ -107,6 +225,8 @@
   "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
-  "flags": []
+  "flags": [
+   "Qwen edge case: sectarian_split"
+  ]
  }
 }

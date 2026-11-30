@@ -7,45 +7,85 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-11-23T01:55:17Z"
+  "split_at_utc": "2026-11-30T03:58:49Z"
  },
- "group": "RU.g05",
+ "group": "RU.g07",
  "schema_errors": [],
  "qwen": {
   "city_id": "RU/krasnodar",
-  "applies": "national",
-  "authority_id": "a1",
-  "new_authority": null,
-  "differs_from_country": false,
-  "edge_cases": [],
+  "applies": "unknown",
+  "authority_id": null,
+  "new_authority": {
+   "id": "c1",
+   "name": "Muftiate of the Republic of Adygea and Krasnodar Krai",
+   "name_original": "Духовное управление мусульман Республики Адыгея и Краснодарского края",
+   "type": "religious_council",
+   "scope": "region",
+   "regions": [
+    "Republic of Adygea",
+    "Krasnodar Krai"
+   ],
+   "cities": [],
+   "community": "Sunni",
+   "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Regional muftiate seated in Maikop whose remit covers Krasnodar Krai; no website or prayer timetable of its own found (2 searches)."
+   },
+   "official_timetable_url": null
+  },
+  "differs_from_country": true,
+  "edge_cases": [
+   "regional_authority"
+  ],
   "claims": [
    {
-    "authority_id": "a1",
-    "about": "timetable",
-    "source_url": "https://dumrf.ru/",
-    "source_type": "primary",
-    "publisher": "DUM RF (dumrf.ru home page)",
-    "quote": "Время намазов на сегодня",
-    "quote_language": "ru",
-    "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+    "authority_id": "c1",
+    "about": "authority_scope",
+    "source_url": "https://www.caucasianknot.org/articles/43462",
+    "source_type": "secondary",
+    "publisher": "Caucasian Knot",
+    "quote": "According to the Muftiate, believers from different regions of Adygea and the Krasnodar Territory and guests of the region come to Eid al-Fitr.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
     "supports": {},
-    "retrieved_at": "2026-11-23"
+    "retrieved_at": "2026-11-30"
    }
   ],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "No regional muftiate timetable or rule was found for this city; the national DUM RF (a1) is assumed by default.",
+   "reasoning": "Krasnodar falls under the joint Muftiate of Adygea and Krasnodar Krai (c1), which publishes no timetable found; none of a1-a4 has a stated scope covering Krasnodar.",
    "doubts": [
-    "DUM RF publishes no method or high-latitude rule found; its home page shows a daily line for Moscow only. AlAdhan's 16/15 'Spiritual Administration of Muslims of Russia' method has no located source."
+    "No primary timetable or method for Krasnodar found; c1's own site not located.",
+    "Whether c1 belongs to DUM RF (a1) or another centralized body was not established."
    ],
    "contested": false
   }
  },
- "earlier_claims": [],
+ "earlier_claims": [
+  {
+   "authority_id": "a1",
+   "about": "timetable",
+   "source_url": "https://dumrf.ru/",
+   "source_type": "primary",
+   "publisher": "DUM RF (dumrf.ru home page)",
+   "quote": "Время намазов на сегодня",
+   "quote_language": "ru",
+   "quote_gloss_en": "Prayer times for today (the DUM RF home page shows a daily line for Moscow only; on 23 Nov 2026: Fajr 06:07, Shuruq 08:16, Zuhr 12:21, Asr 13:51, Maghrib 16:15, Isha 18:03).",
+   "supports": {},
+   "retrieved_at": "2026-11-23"
+  }
+ ],
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:50:52Z",
-  "authority_id": "a1",
-  "authority_name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
+  "computed_at_utc": "2026-11-30T03:59:35Z",
+  "authority_id": "c1",
+  "authority_name": "Muftiate of the Republic of Adygea and Krasnodar Krai",
   "parameters": {
    "fajr_angle": null,
    "isha_angle": null,
@@ -55,15 +95,28 @@
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "Timetable = one daily line for Moscow on the dumrf.ru home page."
+   "notes": "Regional muftiate seated in Maikop whose remit covers Krasnodar Krai; no website or prayer timetable of its own found (2 searches)."
   },
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T4)"
+   "city-specific authority",
+   "no Fajr/Isha parameters"
   ],
-  "flags": [],
+  "flags": [
+   "Qwen edge case: regional_authority"
+  ],
   "notes": [],
   "claims": [
+   {
+    "source_url": "https://www.caucasianknot.org/articles/43462",
+    "domain": "caucasianknot.org",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "c1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
    {
     "source_url": "https://dumrf.ru/",
     "domain": "dumrf.ru",
@@ -81,6 +134,7 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
+   "Qwen edge case: regional_authority",
    "Qwen: contested (authorities: DUM RF national scope is not shown by any primary text, so scope changed to community. Its only timetable is a daily Moscow line on dumrf.ru; no method page found.; authorities: TsDUM (cdum.ru) publishes server-rendered 2026 tables for 20 cities (Moscow checked) but states no method; scope city_list kept.; authorities: Moscow and Saint Petersburg: DUM RF and TsDUM both publish; the ow)"
   ]
  }

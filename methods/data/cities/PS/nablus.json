@@ -7,9 +7,9 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-10-27T12:00:17Z"
+  "split_at_utc": "2026-11-30T03:58:49Z"
  },
- "group": "PS.g01",
+ "group": "PS.g03",
  "schema_errors": [],
  "qwen": {
   "city_id": "PS/nablus",
@@ -18,19 +18,44 @@
   "new_authority": null,
   "differs_from_country": false,
   "edge_cases": [],
-  "claims": [],
+  "claims": [
+   {
+    "authority_id": "a1",
+    "about": "usage",
+    "source_url": "https://fatwa.najah.edu/ar/question/ref-910844/",
+    "source_type": "secondary",
+    "publisher": "An-Najah National University fatwa service",
+    "quote": "وبالنسبة إلى التقويم الذي يسير عليه المؤذنون في فلسطين، فهو معتمد من دار الإفتاء الفلسطينية ووزارة الأوقاف والشؤون الدينية، وقد وضع من قبل لجان شرعية متخصصة بالاستعانة بأهل الخبرة",
+    "quote_language": "ar",
+    "quote_gloss_en": "The calendar the muezzins in Palestine follow is approved by the Palestinian Dar al-Ifta and the Ministry of Awqaf and Religious Affairs, and was drawn up by specialised sharia committees with the help of experts.",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://fatwa.najah.edu/ar/question/ref-910844/",
+    "source_type": "secondary",
+    "publisher": "An-Najah National University fatwa service",
+    "quote": "فإن توقيت الفجر المعمول به في فلسطين والمعروف يتوقيت المسجد الأقصى توقيت صحيح وهو يشمل كل مدن فلسطين مع مراعاة فروق الدقائق بين المدن",
+    "quote_language": "ar",
+    "quote_gloss_en": "The Fajr time in use in Palestine, known as the Al-Aqsa Mosque timing, is correct and covers all cities of Palestine, allowing for the minute differences between cities.",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   }
+  ],
   "qwen_judgment": {
    "confidence": "medium",
-   "reasoning": "Nablus is a West Bank city under the Palestinian Ministry of Awqaf (a1); no regional or city authority found.",
+   "reasoning": "Nablus is a West Bank city covered by the national calendar approved by the Ministry of Awqaf (a1) and Dar al-Ifta (a3) for all cities with minute differences; no regional or city authority found.",
    "doubts": [
-    "The ministry's own method/timetable is unverified (its site shows only one live widget, no city or parameters)."
+    "The national calendar's parameters and a primary city table are not published online (see a1 notes)."
    ],
    "contested": false
   }
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:50:51Z",
+  "computed_at_utc": "2026-11-30T03:59:34Z",
   "authority_id": "a1",
   "authority_name": "Ministry of Awqaf and Religious Affairs (State of Palestine, Ramallah)",
   "parameters": {
@@ -50,7 +75,28 @@
   ],
   "flags": [],
   "notes": [],
-  "claims": []
+  "claims": [
+   {
+    "source_url": "https://fatwa.najah.edu/ar/question/ref-910844/",
+    "domain": "najah.edu",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://fatwa.najah.edu/ar/question/ref-910844/",
+    "domain": "najah.edu",
+    "source_type": "secondary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   }
+  ]
  },
  "overall_judgment": {
   "agreement": "contested",

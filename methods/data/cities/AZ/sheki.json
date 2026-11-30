@@ -7,9 +7,9 @@
   "dir": "data\\runs\\claude-citygroup",
   "attempts": 1,
   "secs": null,
-  "split_at_utc": "2026-10-27T12:00:17Z"
+  "split_at_utc": "2026-11-30T03:58:49Z"
  },
- "group": "AZ.g01",
+ "group": "AZ.g03",
  "schema_errors": [],
  "qwen": {
   "city_id": "AZ/sheki",
@@ -27,9 +27,9 @@
     "publisher": "Qafqaz Müsəlmanları İdarəsi (qafqazislam.com)",
     "quote": "Şamaxı Şəki Şəmkir",
     "quote_language": "az",
-    "quote_gloss_en": "City selector of the QMİ prayer timetable (NAMAZ TƏQVİMİ) listing this city among the cities with their own timetable.",
+    "quote_gloss_en": "City selector of the QMİ prayer timetable (NAMAZ TƏQVİMİ) listing this city/district among those with their own monthly table.",
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-11-30"
    },
    {
     "authority_id": "a1",
@@ -39,25 +39,37 @@
     "publisher": "Qafqaz Müsəlmanları İdarəsi (qafqazislam.com)",
     "quote": "Qeyd: Mübarək Ramazan ayının xüsusi təqvimi Bakı və Abşeron şəri vaxt ölçüsünə uyğun tərtib edilmişdir. Digər bölgələr Mübarək Ramazan ayının təqvimini qafqazislam.com saytında yerləşdirilən ənənəvi namaz vaxtları ilə tənzimləsinlər.",
     "quote_language": "az",
-    "quote_gloss_en": "Note: the special Ramadan calendar is compiled according to the Baku and Absheron sharia time standard. Other regions should adjust using the regular prayer times published on qafqazislam.com.",
+    "quote_gloss_en": "Note: the special Ramadan calendar is compiled for Baku and Absheron; other regions should adjust using the regular prayer times published on qafqazislam.com.",
     "supports": {},
-    "retrieved_at": "2026-10-27"
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a2",
+    "about": "usage",
+    "source_url": "https://www.forum18.org/archive.php?article_id=2183",
+    "source_type": "secondary",
+    "publisher": "Forum 18",
+    "quote": "The Baku-area Sunni Muslim complained that the state-imposed Muslim calendar can impose a difference of up to an hour on their five-times a day prayers.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-30"
    }
   ],
   "qwen_judgment": {
    "confidence": "high",
-   "reasoning": "QMİ (a1) publishes its own prayer timetable for this city/district; no regional authority, separate time zone or differing community timetable found.",
+   "reasoning": "QMİ (a1) publishes its own monthly timetable for this city/district; no regional authority, separate time zone or differing official timetable found.",
    "doubts": [
-    "QMİ calculation parameters are not published (see country record).",
-    "İslam Evi (a2) publishes alternative times for all districts for its community.",
-    "Sheki region has a larger Sunni share; no separate Sunni timetable found."
+    "QMİ calculation parameters are not published; the country record infers them from the Baku table (see a1 notes).",
+    "İslam Evi (a2) publishes different (MWL-like, Maghrib at sunset) times for all districts for its Sunni community; differences up to about an hour are reported.",
+    "Sheki region has a larger Sunni share; İslam Evi times may be followed locally, no separate official Sunni timetable found."
    ],
    "contested": false
   }
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:50:37Z",
+  "computed_at_utc": "2026-11-30T03:59:20Z",
   "authority_id": "a1",
   "authority_name": "Caucasus Muslims Board (Qafqaz Müsəlmanları İdarəsi, QMİ)",
   "parameters": {
@@ -94,6 +106,16 @@
     "source_type": "primary",
     "about": "usage",
     "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://www.forum18.org/archive.php?article_id=2183",
+    "domain": "forum18.org",
+    "source_type": "secondary",
+    "about": "usage",
+    "authority_id": "a2",
     "status": "verified",
     "reasons": [],
     "supports": []
