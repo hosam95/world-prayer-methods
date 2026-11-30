@@ -19,7 +19,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Summer rule for Russia's north: only DUM RT states one (Isha = sunset+1h30, sahur end = sunrise-2h, Tatarstan only). Murmansk, Norilsk, Vorkuta, Salekhard have no rule; Salekhard's TsDUM table has glitch rows in June and Asr = Dhuhr in December.
 - Dagestan (Makhachkala) follows a Shafi'i observation-based table (islamdag.ru); the source is secondary and the Minbar article was unreadable.
 
-## ID (41 cities, T1, minor_issues)
+## ID (41 cities, T3, minor_issues)
 - Fajr 20 deg vs the debated -19/-18 deg: Kemenag reaffirmed -20 in Dec 2020 (nu.or.id) while the Dec 2025 Kompas piece records dissenting findings from -18 to -13 (ID.json finding).
 - Isha 18 deg and the 2-minute ihtiyat rest on a regional Kemenag reprint (Mimika) and salat.id; no Kemenag RI primary page was loaded.
 - Whether the elevation table (Maghrib +, sunrise -, 0 to +6 min) should be applied to hill towns such as Bandung, Cipanas, Tarogong, Malang.
@@ -156,7 +156,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Which Libyan Awqaf body applies to the eastern cities (Benghazi, Bayda, Marj, Tubruq) and to Sabha? Sources: menas.co.uk and shafaq.com (secondary press), no primary.
 - Method for Libya: Egyptian (prayertimes.cc) vs Qatari (timesprayer.com); both secondary. The awqaf.gov.ly widget times could be fitted to a method if the owner wants.
 
-## MA (10 cities, T1, minor_issues)
+## MA (10 cities, T3, minor_issues)
 - Morocco Fajr/Isha: 19/17 (AlAdhan, calendriermaroc) vs 18/18 (aw9atsalat) vs Isha 18 (heure-de-priere): needs an official ministry source. Unsourced hint: Dhuhr/Maghrib +5 min (ITL).
 - Find the current official habous.gov.ma timetable URL (the ones on file are 404) for a T1 timetable fit.
 
@@ -175,7 +175,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Run the timetable/fit job on calendar_page4.asp (Muscat, Salalah, Sohar rows) so the owner sees the angles/Isha interval the ministry actually follows.
 - Decide Fajr (18.5 vs 19.5 vs fitted) and the Isha rule once the official table is fitted; the 90-minute figure is not supported by the ministry table.
 
-## SA (10 cities, T1, minor_issues)
+## SA (10 cities, T3, minor_issues)
 - Should the Ramadan 120-minute Isha rule be a parameter? Source: al-madina.com/ampArticle/727314 (2021 ministry circular).
 - Shia practice in the Eastern Province (Dammam, Al-Ahsa): the Sistani quote ties Maghrib to loss of the eastern redness; owner decides whether a community split is wanted.
 - A primary statement of the Umm al-Qura angles is still missing (ITL says 18, others 18.5).
@@ -335,7 +335,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 ## CM (4 cities, T4, minor_issues)
 - No sourced method for Cameroon; decide a default.
 
-## EH (4 cities, T1, minor_issues)
+## EH (4 cities, T3, minor_issues)
 - Do you accept applying the Moroccan Ministry's method to Western Sahara cities (disputed territory; the Ministry lists them by name)?
 - Should a T1 fit against the Ministry's Laayoune/Dakhla rows replace the bladi.net secondary values?
 

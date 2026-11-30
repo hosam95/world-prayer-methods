@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.2.2 (2026-11-30): correction of the T1 tier
+
+**Correction.** Releases 0.2.0 and 0.2.1 listed 92 T1 cities as "reproduced with the parameters the authority
+states". For 63 of them (Indonesia, Saudi Arabia, Morocco, Western Sahara) the authority's official timetable
+is indeed reproduced, but the Fajr/Isha values come only from secondary sources (apps, blogs, aggregators):
+the authority itself does not state them. An independent review found this (D-037).
+
+- T1 now needs the official table reproduced AND every Fajr/Isha value stated by the authority itself AND a
+  complete method: **T1 29** (Turkey 21, Bosnia 7, Karachi 1), T2 0, **T3 182**, T4 1,326. Cities whose official
+  table is reproduced by secondary values keep that information: `official_timetable_fit.reproduced_within_2_min`
+  and the CSV column `official_timetable_reproduced`.
+- T2 corroboration must come from independent domains: apps, calculators and app stores do not count.
+- A fit counts as an official timetable only when the table is on the authority's own site
+  (`source_is_authority_own`). Copies on app sites are evidence only.
+- `parameter_provenance` now says `stated_primary`, `stated_secondary`, `filled` or `unsourced`. Before,
+  numbers were `stated` whenever any claim supported them. New CSV column `secondary_parameters`.
+- Open owner questions are collected in `methods/data/review/owner_questions_2026-11-30.md`. The review report
+  is `methods/data/review/review_2026-11-30.md`.
+
 ## 0.2.1 (2026-11-30): more archived evidence
 
 - Internet Archive (D-025): a second round of Save Page Now requests saved 180 more cited pages. Now 743 of

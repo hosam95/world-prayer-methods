@@ -138,13 +138,23 @@ class Tiers(unittest.TestCase):
 
     def test_t3_downgraded_primary_does_not_count(self):
         claims = [verified(claim(url="https://aladhan.com/x", **BOTH)), verified(claim(url="https://other.org/b", **BOTH))]
-        self.assertEqual(authority_tier(AUTH, claims)[0], "T2")   # other.org stays primary
+        self.assertEqual(authority_tier(AUTH, claims)[0], "T3")   # D-037: aladhan.com is not an independent domain
+        claims = [verified(claim(url="https://third.org/x", **BOTH)), verified(claim(url="https://other.org/b", **BOTH))]
+        self.assertEqual(authority_tier(AUTH, claims)[0], "T2")
         claims = [verified(claim(url="https://aladhan.com/x", **BOTH)),
                   verified(claim(url="https://praytimes.org/b", **BOTH))]
         self.assertEqual(authority_tier(AUTH, claims)[0], "T3")
 
     def test_t1_with_timetable(self):
-        self.assertEqual(authority_tier(AUTH, [verified(claim())], {"passed": True})[0], "T1")
+        self.assertEqual(authority_tier(AUTH, [verified(claim(**BOTH))], {"passed": True})[0], "T1")
+
+    def test_t1_needs_the_values_stated_by_a_primary_claim(self):   # D-037
+        claims = [verified(claim()), verified(claim(url="https://app.org/a", source_type="secondary", **BOTH))]
+        self.assertEqual(authority_tier(AUTH, claims, {"passed": True})[0], "T3")
+
+    def test_app_store_is_not_a_second_domain(self):   # D-037
+        claims = [verified(claim(**BOTH)), verified(claim(url="https://apps.apple.com/x", source_type="secondary", **BOTH))]
+        self.assertEqual(authority_tier(AUTH, claims)[0], "T3")
 
     def test_failed_timetable_is_not_t1(self):
         self.assertEqual(authority_tier(AUTH, [verified(claim())], {"passed": False})[0], "T3")

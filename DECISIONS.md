@@ -334,3 +334,32 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     Sistani's per-city tables for Shia mosques (20 cities listed on sistani.org); the Sunni side is unknown,
     since the Sunni Endowment publishes nothing readable.
   No tier changed (these countries have no national body stating a method). Totals: T1 92, T3 119, T4 1,326.
+
+## 2026-11-30: correction after the independent review
+
+- **D-037** An independent review (`methods/data/review/review_2026-11-30.md`) found that T1 never checked where
+  the values came from. Any verified primary claim, even one only about the timetable itself, plus a passing
+  timetable comparison was enough. So Indonesia, Saudi Arabia, Morocco and Western Sahara (63 cities) were T1 on
+  values that only apps and blogs state. Releases 0.2.0 and 0.2.1 called these "the parameters it states": that
+  was wrong. Rules from now on:
+  1. **T1** needs the authority's own published timetable reproduced within 2 min AND every Fajr/Isha value
+     stated by a verified primary claim AND a complete method (a Fajr and an Isha value). A table reproduced
+     only by secondary values gives T3, with the reason in `tier_reasons`; the release still reports the
+     match under `official_timetable_fit` and the CSV column `official_timetable_reproduced`.
+  2. **T2** needs a complete method and two *independent* domains. Apps, calculators, aggregators, app stores
+     and `.app` domains do not count (`checks.independent_domain`). This enforces what D-034 only stated.
+  3. **Official timetable:** a timetable comparison counts as official only when the table is on a domain
+     where the authority has a verified primary claim (`source_is_authority_own`). Copies on app or
+     aggregator sites (Bangladesh's kivabe.com, Kuwait's timesprayer.com) are fits, evidence only.
+  4. **Provenance:** in the release, numeric values are no longer `stated` by default. They are
+     `stated_primary`, `stated_secondary`, `filled` or `unsourced` (this fixes the city-authority bug, e.g.
+     Winnipeg).
+  Result: T1 29 (Turkey 21, Bosnia 7, Karachi 1), T2 0, T3 182, T4 1,326. D-032 stays: a passing official
+  timetable still outranks *disagreeing* secondary claims, which is why Morocco is T3, not T4.
+  Not fixed by code; listed for the owner or later work (`owner_questions_2026-11-30.md`):
+  - Seasonal rules (Saudi Ramadan Isha +120 min) cannot be recorded yet.
+  - Precaution minutes are handled differently per country.
+  - A T1 is checked at one city in one month, then applied country-wide.
+  - The 2-minute tolerance admits about 0.8°.
+  - The same body is recorded differently across countries (Jordan in PS, Morocco/Western Sahara).
+  - Some city-authority ids (`c1`) are reused within a country.

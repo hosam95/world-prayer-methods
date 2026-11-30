@@ -573,15 +573,16 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:59:12Z",
-  "country_tier": "T1",
+  "computed_at_utc": "2026-11-30T15:24:09Z",
+  "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T1",
+    "tier": "T3",
     "reasons": [
-     "official timetable reproduced",
-     "secondary claims disagreeing on ['fajr_angle', 'isha_angle'] are contradicted by the official timetable"
+     "secondary claims disagreeing on ['fajr_angle', 'isha_angle'] are contradicted by the official timetable",
+     "official timetable reproduced, but not with values the authority itself states",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
     "parameters": {
@@ -816,8 +817,8 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "agree_strong",
-  "certainty": "high",
+  "agreement": "disagree",
+  "certainty": "low",
   "needs_human": true,
   "flags": [
    "Qwen: contested (a1: No primary source from habous.gov.ma or the official gazette documents the calculation angles; a1: Fajr angle disputed among secondary sources: 19° (Aladhan, calendriermaroc) vs 18° (aw9atsalat); Isha 17° vs 18°; a1: Maghrib offset unverified: ITL hints at +5 min after sunset, but no retrieved source states it; a1: No evidence found on high-latitude rule or fixed precaution offsets (ihtiyat/ta)"

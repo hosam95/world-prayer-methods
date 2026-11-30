@@ -141,6 +141,16 @@ def is_secondary_domain(url):
     return d in SECONDARY_DOMAINS or any(d.endswith("." + s) for s in SECONDARY_DOMAINS)
 
 
+APP_HOSTS = {"apps.apple.com", "play.google.com", "itunes.apple.com", "apkpure.com", "www.apkpure.com"}
+
+
+def independent_domain(url):
+    """True for a domain that can corroborate a value (D-037): not a calculator/app/aggregator domain, not an
+    app store, not a `.app` domain."""
+    h, d = host_of(url), registrable_domain(url)
+    return not (is_secondary_domain(url) or h in APP_HOSTS or d.endswith(".app"))
+
+
 def looks_governmental(url):
     return bool(_GOV_HINT.search(host_of(url)))
 
@@ -541,20 +551,28 @@ def authority_tier(authority, claims, timetable_check=None):
         return "T4", reasons
     verified = [(c, v) for c, v in claims if v["status"] == "verified"]
     primary = [(c, v) for c, v in verified if effective_source_type(c, v) == "primary"]
-    if primary and timetable_check and timetable_check.get("passed"):
-        return "T1", ["official timetable reproduced"] + reasons
-    # T2 is about the method itself: every Fajr/Isha value the authority has must be stated by a verified
-    # primary claim and by claims on at least two domains (offsets or Asr school alone do not qualify).
+    # Both T1 and T2 are about the method itself (D-037): every Fajr/Isha value the authority has must be stated
+    # by a verified primary claim, and the method must be complete (a Fajr value and an Isha value).
     core = [k for k in ("fajr_angle", "isha_angle", "isha_interval_min") if params.get(k) is not None]
+    complete = params.get("fajr_angle") is not None and (
+        params.get("isha_angle") is not None or params.get("isha_interval_min") is not None)
     missing_primary, single_domain = [], []
     for k in core:
         backing = [(c, v) for c, v in verified if same_number((c.get("supports") or {}).get(k), params[k])]
         if not any(effective_source_type(c, v) == "primary" for c, v in backing):
             missing_primary.append(k)
-        if len({registrable_domain(c["source_url"]) for c, _ in backing}) < 2:
+        # corroboration must come from independent domains: apps, calculators and app stores do not count
+        if len({registrable_domain(c["source_url"]) for c, _ in backing if independent_domain(c["source_url"])}) < 2:
             single_domain.append(k)
-    if not missing_primary and not single_domain:
-        return "T2", [f"{', '.join(core)} each stated by a verified primary claim and on two domains"] + reasons
+    passed = bool(timetable_check and timetable_check.get("passed"))
+    if passed and complete and not missing_primary:
+        return "T1", ["official timetable reproduced with values the authority states"] + reasons
+    if passed:
+        reasons.append("official timetable reproduced, but not with values the authority itself states")
+    if not complete:
+        reasons.append("method incomplete (needs a Fajr value and an Isha value)")
+    if complete and not missing_primary and not single_domain:
+        return "T2", [f"{', '.join(core)} each stated by a verified primary claim and on two independent domains"] + reasons
     if not verified:
         reasons.append("no verified claim")
     elif not primary:

@@ -21,6 +21,8 @@ TIMETABLE = ({"supports": {}, "source_type": "primary", "source_url": "https://g
 class TimetableOutranks(unittest.TestCase):
     def test_secondary_disagreement_dropped_when_timetable_passes(self):
         claims = [claim(19, 17, "secondary", "https://a.com"), claim(18, 18, "secondary", "https://b.com"), TIMETABLE]
+        self.assertEqual(authority_tier(AUTH, claims, {"passed": True})[0], "T3")   # D-037: values only secondary
+        claims = [claim(19, 17, "primary", "https://gov.example/m"), claim(18, 18, "secondary", "https://b.com"), TIMETABLE]
         self.assertEqual(authority_tier(AUTH, claims, {"passed": True})[0], "T1")
 
     def test_secondary_disagreement_counts_without_timetable(self):

@@ -815,9 +815,16 @@ def run_t1(doc, cities, effective=None, judged=None):
                     src = u
                     break
             src = src or timetable_url(doc, auth)
-        base = {"computed_at_utc": now_utc(), "source_url": src,
+        # D-037: the table counts as the authority's own only when it sits on a domain where the authority has a
+        # verified primary claim (an app or aggregator copy is evidence of a fit, never an official timetable)
+        own = {K.registrable_domain(c["source_url"]) for c, v in (judged or [])
+               if c.get("authority_id") == aid and v["status"] == "verified" and K.effective_source_type(c, v) == "primary"}
+        src_own = bool(src) and K.registrable_domain(src) in own and K.independent_domain(src)
+        base = {"computed_at_utc": now_utc(), "source_url": src, "source_is_authority_own": src_own,
                 "city_id": q.get("city_id"), "place_name": q.get("place_name")}
         reasons = []
+        if src and not src_own:
+            reasons.append("timetable source is not on the authority's own site (a copy: fit is evidence only)")
         if part["schema_errors"]:
             reasons.append("timetable extraction has schema errors")
         if auth is None:

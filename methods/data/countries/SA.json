@@ -509,14 +509,16 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:59:15Z",
-  "country_tier": "T1",
+  "computed_at_utc": "2026-11-30T15:24:12Z",
+  "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T1",
+    "tier": "T3",
     "reasons": [
-     "official timetable reproduced"
+     "official timetable reproduced, but not with values the authority itself states",
+     "no verified primary claim states ['fajr_angle', 'isha_interval_min']",
+     "only one domain states ['fajr_angle', 'isha_interval_min']"
     ],
     "scope": "national",
     "parameters": {
@@ -742,8 +744,8 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "agree_strong",
-  "certainty": "high",
+  "agreement": "disagree",
+  "certainty": "low",
   "needs_human": true,
   "flags": [
    "Qwen: contested (a1: No primary (official) source could be cited for any parameter value.; a1: The Ramadan Isha 120-minute rule is only attested in the PrayTimes table row and an unverified search snippet, not in a quoted claim.; a1: Asr school (standard) is backed only by a single search snippet from prayertimeshub.com.; a1: ITL's method-info lists Fajr 18° for Umm al-Qura, which conflicts with the 18.5° found he)"

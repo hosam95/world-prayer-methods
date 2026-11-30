@@ -23,22 +23,25 @@ PARAMS = ("fajr_angle", "isha_angle", "isha_interval_min", "maghrib_angle", "mag
 
 
 def provenance(params, country_auth, claims, authority_id):
-    """Provenance per parameter that has a value. Numbers: checked against the quotes (D-011). Asr school,
-    offsets and high-latitude rule: `stated` only when a verified claim of the authority says it supports them."""
+    """Provenance per parameter that has a value (D-037): `stated_primary` when a verified claim from the
+    authority's own source supports it, `stated_secondary` when only verified secondary claims (apps, blogs,
+    aggregators, other bodies) do, `filled` (D-008), else `unsourced`."""
     filled = (country_auth or {}).get("parameters_filled") or {}
-    unsupported = set((country_auth or {}).get("parameters_unsupported") or [])
-    backed = {k for c in claims if c.get("authority_id") == authority_id and c["status"] == "verified"
-              for k in c.get("supports") or []}
+    mine = [c for c in claims if c.get("authority_id") == authority_id and c["status"] == "verified"]
+    by_primary = {k for c in mine if c.get("source_type") == "primary" for k in c.get("supports") or []}
+    by_any = {k for c in mine for k in c.get("supports") or []}
     out = {}
     for k in PARAMS:
         if (params or {}).get(k) is None:
             continue
         if k in filled:
             out[k] = "filled"
-        elif k in unsupported or (k not in K.PARAM_NUMBERS and k not in backed):
-            out[k] = "unsourced"
+        elif k in by_primary:
+            out[k] = "stated_primary"
+        elif k in by_any:
+            out[k] = "stated_secondary"
         else:
-            out[k] = "stated"
+            out[k] = "unsourced"
     return out
 
 
@@ -60,7 +63,9 @@ def fit_summary(iso2, authority_id):
     if not t or not t.get("fit"):
         return None
     f = t["fit"]
-    return {"city_id": t.get("city_id"), "source_url": t.get("source_url"), "t1_passed": bool(t.get("passed")),
+    return {"city_id": t.get("city_id"), "source_url": t.get("source_url"),
+            "source_is_authority_own": bool(t.get("source_is_authority_own")),
+            "reproduced_within_2_min": bool(t.get("passed")),
             "fajr_angle": (f.get("fajr") or {}).get("angle"), "isha_angle": (f.get("isha_angle") or {}).get("angle"),
             "isha_after_maghrib_min": (f.get("isha_after_maghrib") or {}).get("minutes"),
             "asr_school": (f.get("asr") or {}).get("school"),
@@ -108,13 +113,15 @@ def write(version):
     meta = {"name": "World Prayer Methods", "version": version, "generated_at_utc": M.now_utc(),
             "cities": len(recs), "by_tier": by_tier,
             "licence": "Data CC BY 4.0; quotes and third-party data keep their own terms (LICENSE)",
-            "tiers": {"T1": "official timetable reproduced with the stated parameters (within 2 min)",
-                      "T2": "every Fajr/Isha value stated by a verified primary claim and on two domains",
-                      "T3": "weaker evidence (secondary, single domain, unverified)",
+            "tiers": {"T1": "the authority's own published timetable is reproduced within 2 min by Fajr/Isha values the authority itself states (D-037)",
+                      "T2": "every Fajr/Isha value stated by the authority itself (verified primary claim) and on two independent domains; apps and calculators do not count",
+                      "T3": "weaker evidence: values stated only by secondary sources, one domain, or an incomplete method; see official_timetable_fit for cities whose official table the values reproduce",
                       "T4": "claims disagree, no Fajr/Isha parameters, or no national authority"},
-            "provenance": {"stated": "a verified claim states the value",
+            "provenance": {"stated_primary": "a verified quote from the authority's own source states the value",
+                           "stated_secondary": "only verified secondary quotes (apps, blogs, aggregators, other bodies) state the value",
                            "filled": "null in the answer, filled from verified primary claims (D-008)",
                            "unsourced": "no verified claim states the value (D-011, D-024); the agent's answer only, do not rely on it"},
+            "correction": "Releases 0.2.0 and 0.2.1 labelled T1 cities whose values were stated only by secondary sources as 'stated parameters'; corrected in 0.2.2 (D-037).",
             "warning": "Records practice with sources; issues no religious ruling. T3/T4 cities are uncertain.",
             "archive": "evidence links carry an Internet Archive snapshot (archive_url) and how many of the verified quotes were found in it (D-025)",
             "decisions": "DECISIONS.md"}
@@ -122,8 +129,8 @@ def write(version):
     with open(base + ".json", "w", encoding="utf-8", newline="\n") as f:
         json.dump({"meta": meta, "cities": recs}, f, ensure_ascii=False, indent=1)
     cols = ["city_id", "city", "country", "iso2", "lat", "lon", "tz", "tier", "country_tier", "authority",
-            "authority_scope"] + [k for k in PARAMS] + ["unsourced_parameters", "evidence_urls", "needs_review",
-                                                         "fit_fajr", "fit_isha", "city_note"]
+            "authority_scope"] + [k for k in PARAMS] + ["unsourced_parameters", "secondary_parameters", "evidence_urls", "needs_review",
+                                                         "official_timetable_reproduced", "fit_fajr", "fit_isha", "city_note"]
     with open(base + ".csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=cols, lineterminator="\n")
         w.writeheader()
@@ -134,7 +141,9 @@ def write(version):
                         "unsourced_parameters": " ".join(k for k, v in r["parameter_provenance"].items() if v == "unsourced"),
                         "evidence_urls": " ".join(e["url"] for e in r["evidence"]),
                         "needs_review": "yes" if r["needs_review"] else "no",
-                        "fit_fajr": fit.get("fajr_angle"), "fit_isha": fit.get("isha_angle")})
+                        "fit_fajr": fit.get("fajr_angle"), "fit_isha": fit.get("isha_angle"),
+                        "secondary_parameters": " ".join(k for k, v in r["parameter_provenance"].items() if v == "stated_secondary"),
+                        "official_timetable_reproduced": "yes" if fit.get("reproduced_within_2_min") and fit.get("source_is_authority_own") else "no"})
     print(f"wrote {base}.json and .csv: {len(recs)} cities, {by_tier}")
 
 

@@ -6,7 +6,7 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
 
 ## Status (2026-11-29)
 
-1,537 cities in 237 countries judged. Tiers: T1 22 (Turkey, Karachi), T3 189, T4 1,326. All 237 countries reviewed
+1,537 cities in 237 countries judged. Tiers: T1 29 (Turkey, Bosnia, Karachi), T3 182, T4 1,326 (release 0.2.2, D-037). All 237 countries reviewed
 (`methods/data/review/summary.md`).
 
 ## Next

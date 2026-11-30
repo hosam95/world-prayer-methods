@@ -664,14 +664,15 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T03:59:09Z",
-  "country_tier": "T1",
+  "computed_at_utc": "2026-11-30T15:24:05Z",
+  "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
    "a1": {
-    "tier": "T1",
+    "tier": "T3",
     "reasons": [
-     "official timetable reproduced"
+     "official timetable reproduced, but not with values the authority itself states",
+     "no verified primary claim states ['fajr_angle', 'isha_angle']"
     ],
     "scope": "national",
     "parameters": {
@@ -952,8 +953,8 @@
   ]
  },
  "overall_judgment": {
-  "agreement": "agree_strong",
-  "certainty": "high",
+  "agreement": "disagree",
+  "certainty": "low",
   "needs_human": true,
   "flags": [
    "Qwen: contested (a1: No primary kemenag.go.id page stating the Isha 18° angle could be loaded (bimasislam page is a JS app; kalteng.kemenag.go.id news page fetch failed twice).; a1: The exact ±2 minute ihtiyat values come from a regional BHRD reprint of the criteria, not a nationally published regulation; individual BHRs may apply the elevation correction table differently.; a1: No high-latitude rule found or need)"
