@@ -1,0 +1,52 @@
+{
+  "authority_id": "a3",
+  "parameters": {
+    "fajr_angle": null,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": null,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Back-calculation (Claude, own solar code, lat 9.06 N lon 7.49 E, UTC+1) of the mosque's timetable for 2026-11-29 (Fajr 5:08, Sunrise 6:29, Zuhr 12:18, Asr 3:39, Maghrib 6:08, Isha 7:20): Fajr at sun altitude -19.4, Isha at -17.7, Asr shadow ratio 1.01 (standard), Maghrib at -1.0 (about sunset +1 min). This matches the Egyptian General Authority of Survey pattern (19.5/17.5) used by many generic sites; it is an inference from one day, not a stated method. The mosque states it follows the Maliki madhab (no text states the Asr shadow rule). Iqamah is shown 10 min after each adhan time."
+  },
+  "official_timetable_url": "https://abujanationalmosque.org/",
+  "claims": [
+    {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://abujanationalmosque.org/",
+      "source_type": "primary",
+      "publisher": "Abuja National Mosque",
+      "quote": "Today's Prayer Times",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://abujanationalmosque.org/about-us/",
+      "source_type": "primary",
+      "publisher": "Abuja National Mosque",
+      "quote": "The prayer and worship as lead in the Mosque are primarily in accordance with the Maliki Madhab",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "low",
+    "reasoning": "The mosque publishes a dated, server-rendered daily timetable for Abuja but states no angles or offsets; values are back-calculated only.",
+    "doubts": [
+      "No stated Fajr/Isha angle, Asr rule or offsets; the back-calculated 19.5/17.5 pattern and standard Asr come from one day (2026-11-29) and should be confirmed on more dates.",
+      "The timetable is likely produced by the website theme or a third-party calculation, not necessarily set by the mosque's scholars.",
+      "Page shows only today's row; an archived copy is needed for the timetable comparison."
+    ],
+    "contested": false
+  }
+}

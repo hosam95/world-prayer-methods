@@ -1,0 +1,66 @@
+{
+ "authority_id": "a2",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": "standard",
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "İslam Evi states Asr begins at 1x shadow, Maghrib at sunset and Isha's preferred time lasts until midnight; no angles stated. INFERENCE ONLY: its Baku table (default city on islamevi.az/salat-times), November 2026, matches 18 deg Fajr / 17 deg Isha with Maghrib at sunset (1 Nov 05:38 / 19:05 / 17:38; 30 Nov 06:06 / 18:46 / 17:15 against my own computation), i.e. the MWL pattern. Its Maghrib is 14-16 min earlier and its Asr ~37-41 min earlier than QMİ's."
+ },
+ "official_timetable_url": "https://islamevi.az/salat-times",
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://islamevi.az/namaz",
+   "source_type": "primary",
+   "publisher": "İslam Evi (islamevi.az)",
+   "quote": "Zöhr namazının vaxtı günəşin zenit xəttini keçməsindən sonra hər şeyin kölgəsinin özü mislində olduğu vaxta qədərdir. Bundan sonra əsr namazının vaxtı başlayır.",
+   "quote_language": "az",
+   "quote_gloss_en": "The time of Zuhr lasts from the sun passing the zenith until every thing's shadow equals its own length. After that the time of Asr begins.",
+   "supports": {
+    "asr_school": "standard"
+   },
+   "retrieved_at": "2026-11-30"
+  },
+  {
+   "authority_id": "a2",
+   "about": "parameters",
+   "source_url": "https://islamevi.az/namaz",
+   "source_type": "primary",
+   "publisher": "İslam Evi (islamevi.az)",
+   "quote": "Günəş batdıqdan sonra məğrib namazının vaxtı başlayır və qırmızı üfüq itənə qədər davam edir. Sonra işa namazının vaxtı başlayır və ixtiyari vaxtı gecənin yarısına qədər davam edir.",
+   "quote_language": "az",
+   "quote_gloss_en": "After the sun sets the time of Maghrib begins and lasts until the red twilight disappears. Then the time of Isha begins and its preferred time lasts until midnight.",
+   "supports": {},
+   "retrieved_at": "2026-11-30"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://islamevi.az/salat-times",
+   "source_type": "primary",
+   "publisher": "İslam Evi (islamevi.az)",
+   "quote": "Azərbaycan Respublikasının şəhər və rayonları üçün namaz vaxtları(cədvəli, təqvimi) www.islamevi.az-da.",
+   "quote_language": "az",
+   "quote_gloss_en": "Prayer times (table, calendar) for the cities and districts of the Republic of Azerbaijan at www.islamevi.az.",
+   "supports": {},
+   "retrieved_at": "2026-11-30"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "İslam Evi states its Asr rule (1x shadow) and Maghrib at sunset, but no Fajr/Isha angle; its table matches 18/17 deg only by computation.",
+  "doubts": [
+   "Fajr/Isha angles not stated; 18/17 deg is inferred from the table.",
+   "İslam Evi states no madhhab or official status; Sunni identity is inferred.",
+   "The salat-times page shows Baku by default; the city name appears only in the selector, not beside the rows."
+  ],
+  "contested": false
+ }
+}

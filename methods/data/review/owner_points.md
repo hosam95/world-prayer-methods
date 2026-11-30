@@ -156,7 +156,7 @@ Questions the reviewers left for the owner, by country (largest first). Generate
 - Which Libyan Awqaf body applies to the eastern cities (Benghazi, Bayda, Marj, Tubruq) and to Sabha? Sources: menas.co.uk and shafaq.com (secondary press), no primary.
 - Method for Libya: Egyptian (prayertimes.cc) vs Qatari (timesprayer.com); both secondary. The awqaf.gov.ly widget times could be fitted to a method if the owner wants.
 
-## MA (10 cities, T4, minor_issues)
+## MA (10 cities, T1, minor_issues)
 - Morocco Fajr/Isha: 19/17 (AlAdhan, calendriermaroc) vs 18/18 (aw9atsalat) vs Isha 18 (heure-de-priere): needs an official ministry source. Unsourced hint: Dhuhr/Maghrib +5 min (ITL).
 - Find the current official habous.gov.ma timetable URL (the ones on file are 404) for a T1 timetable fit.
 

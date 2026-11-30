@@ -22,6 +22,19 @@
       "cities": [],
       "community": "Sunni",
       "official_timetable_url": null
+    },
+    {
+      "id": "a3",
+      "name": "Abuja National Mosque (ANM), Management Board",
+      "name_original": null,
+      "type": "official_timetable_publisher",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+        "NG/abuja"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://abujanationalmosque.org/"
     }
   ],
   "claims": [
@@ -60,9 +73,50 @@
       "quote_gloss_en": null,
       "supports": {},
       "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://abujanationalmosque.org/about-us/",
+      "source_type": "primary",
+      "publisher": "Abuja National Mosque",
+      "quote": "national institution and a symbol of unity for the Nigerian Muslim Ummah",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://abujanationalmosque.org/about-us/",
+      "source_type": "primary",
+      "publisher": "Abuja National Mosque",
+      "quote": "President-General of the Nigerian Supreme Council for Islamic Affairs to initiate action for the construction of the mosque.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://abujanationalmosque.org/",
+      "source_type": "primary",
+      "publisher": "Abuja National Mosque",
+      "quote": "Today's Prayer Times",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
     }
   ],
-  "city_exceptions": [],
+  "city_exceptions": [
+    {
+      "city_id": "NG/abuja",
+      "reason": "The Abuja National Mosque (NSCIA's address is the National Mosque Complex) publishes its own daily server-rendered timetable for Abuja with adhan and iqamah times."
+    }
+  ],
   "findings": [
     {
       "category": "edge_case",
@@ -70,19 +124,18 @@
       "source_url": "https://threadreaderapp.com/thread/1141376808899809280.html",
       "quote": "Timing committee , Timing chapter and Astro Qiblah calendars in Nigeria use 65 minutes after sunset.",
       "quote_language": "en",
-      "why": "Secondary (a 2019 X thread by @Simwal): unnamed Nigerian 'Timing committee' / 'Astro Qiblah' calendars reportedly set Isha at 65 minutes after sunset; no primary source for these groups was found."
+      "why": "Secondary (2019 X thread by @Simwal): unidentified Nigerian 'Timing committee'/'Astro Qiblah' calendars reportedly put Isha 65 min after sunset; differs from the ~72 min (Isha ~17.5 deg) shown by the Abuja National Mosque."
     }
   ],
   "qwen_judgment": {
     "confidence": "medium",
-    "reasoning": "NSCIA's own site calls it the apex Islamic authority in Nigeria (President-General: the Sultan of Sokoto), but it states its role only for moon sighting/Ramadan; no daily prayer timetable or method from NSCIA, JNI, the Sultanate Council or the Abuja National Mosque was found. a1 is a private site kept only because the old answer used it.",
+    "reasoning": "NSCIA calls itself the apex Islamic authority (Sultan of Sokoto as President-General) but publishes only moon-sighting decisions, no prayer timetable or method. The only institutional daily timetable found is the Abuja National Mosque's (NSCIA-linked, Maliki), which states no method.",
     "doubts": [
-      "No Nigerian religious body was found to publish a daily prayer timetable or calculation method; NSCIA (a2) is recorded as the national authority with null parameters.",
-      "a1 (prayertimesnigeria.com) is a private website/app, not a religious body; its site timed out again (connection failed), so only its Play Store listing could be read. Kept under id a1 per the id rule; scope changed to community.",
-      "Jama'atu Nasril Islam (JNI, north) and the League of Imams and Alfas in Yorubaland (south-west) act regionally, mainly on moon sighting; neither was found to publish prayer timetables, so they are not listed.",
-      "A secondary 2019 thread says unnamed Nigerian 'Timing committee' and 'Astro Qiblah' calendars put Isha at 65 minutes after sunset; these groups could not be identified (Astro-Quiblah Initiative is mentioned in a 2015 Daily Trust article on PressReader that could not be read).",
-      "North/south or Sokoto-emirate differences in local mosque practice remain unverified; no city exceptions recorded.",
-      "Hausa and Yoruba searches returned only news on Eid/moon sighting, no timetables."
+      "No Nigerian body (NSCIA, JNI, Sultanate Council, MUSWEN, NASFAT, Ansar-Ud-Deen) was found to publish a prayer-time method or national timetable after English, Hausa and Arabic searches; nscia.com.ng site search for 'prayer time' returns nothing.",
+      "a1 is a private Netlify JavaScript site (no server-rendered text even in the Wayback copy, live site times out); kept only under the id rule, not a religious body.",
+      "a3 (Abuja National Mosque) is a single mosque; its timetable is server-rendered but changes daily, so the timetable quote is generic and its numbers must be checked against an archived copy.",
+      "The ANM homepage timetable appears generated by its website theme; whether the mosque's Religious Affairs Committee chose the method is unknown.",
+      "North/south and Sokoto-emirate practice remain unverified; an unidentified 'Timing committee'/'Astro Qiblah' calendar tradition reportedly uses Isha = sunset + 65 min (secondary)."
     ],
     "contested": false
   }

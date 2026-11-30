@@ -9,16 +9,30 @@
     "asr_school": null,
     "high_latitude_rule": null,
     "offsets_min": null,
-    "notes": null
+    "notes": "Moscow table columns: Fajr, sunrise, Zuhr, Asr, Maghrib, Isha."
   },
-  "official_timetable_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
-  "claims": [],
+  "official_timetable_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+  "claims": [
+    {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+      "source_type": "primary",
+      "publisher": "TsDUM of Russia",
+      "quote": "Москва Январь Дата Фаджр Восход Зухр Аср Магриб Иша 1 Чт. 6:37 8:57 12:35 14:21 16:09 18:22",
+      "quote_language": "ru",
+      "quote_gloss_en": "Moscow, January: date, Fajr, sunrise, Zuhr, Asr, Maghrib, Isha; 1 Thu 6:37 8:57 12:35 14:21 16:09 18:22 (full-year 2026 table in server-rendered HTML).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    }
+  ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "low",
-    "reasoning": "TsDUM publishes timetables for many cities but no calculation parameters were found in text.",
+    "reasoning": "TsDUM publishes full-year 2026 tables (server-rendered) for 20 cities but no method text.",
     "doubts": [
-      "Method, angles and high-latitude rule (relevant for Salekhard 66.5N) unknown; timetables seem to be images/tables."
+      "Fajr/Isha method not stated; Moscow June rows (Fajr about 1h54 before sunrise, Isha about 1h44 after Maghrib) hint at a summer rule, not quoted.",
+      "Salekhard high-latitude handling unknown."
     ],
     "contested": false
   }

@@ -7,7 +7,7 @@
     "dir": "data\\runs\\claude-authority",
     "attempts": 1,
     "secs": null,
-    "split_at_utc": "2026-10-13T08:27:22Z"
+    "split_at_utc": "2026-11-30T03:23:31Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -18,11 +18,11 @@
       "name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
       "name_original": "Духовное управление мусульман Российской Федерации",
       "type": "religious_council",
-      "scope": "national",
+      "scope": "community",
       "regions": [],
       "cities": [],
-      "community": "Sunni",
-      "official_timetable_url": null
+      "community": "Sunni (centralized organisation of muftiates; one of several in Russia)",
+      "official_timetable_url": "https://dumrf.ru/"
      },
      {
       "id": "a2",
@@ -64,7 +64,7 @@
      },
      {
       "id": "a4",
-      "name": "Muftiate of the Republic of Dagestan",
+      "name": "Muftiate of the Republic of Dagestan (DUM RD)",
       "name_original": "Муфтият Республики Дагестан",
       "type": "religious_council",
       "scope": "region",
@@ -73,10 +73,22 @@
       ],
       "cities": [],
       "community": "Sunni (Shafi'i)",
-      "official_timetable_url": "https://islamdag.ru/vremya-namaza/mahachkala"
+      "official_timetable_url": "https://muftiyatrd.ru/"
      }
     ],
     "claims": [
+     {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://dumrf.ru/",
+      "source_type": "primary",
+      "publisher": "DUM RF",
+      "quote": "Время намазов на сегодня",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times for today (followed by the Hijri date and one line for Moscow: Fajr, Shuruq, Zuhr, Asr, Maghrib, Isha). DUM RF publishes only this daily Moscow line.",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+     },
      {
       "authority_id": "a1",
       "about": "authority_scope",
@@ -85,9 +97,9 @@
       "publisher": "DUM RF",
       "quote": "© Духовное управление мусульман Российской Федерации",
       "quote_language": "ru",
-      "quote_gloss_en": "(c) Spiritual Administration of Muslims of the Russian Federation (owner of dumrf.ru; no timetable on the site).",
+      "quote_gloss_en": "(c) Spiritual Administration of Muslims of the Russian Federation (site owner). Shows the organisation only; no national-scope statement found.",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-30"
      },
      {
       "authority_id": "a2",
@@ -115,6 +127,18 @@
      },
      {
       "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://cdum.ru/about/index.php",
+      "source_type": "primary",
+      "publisher": "TsDUM of Russia",
+      "quote": "Центральное духовное управление мусульман России (ЦДУМ России) – централизованная религиозная организация мусульман, объединяющая под своим началом региональные духовные управления мусульман и местные мусульманские религиозные организации (мечети и общины) России от Калининграда до Хабаровска.",
+      "quote_language": "ru",
+      "quote_gloss_en": "TsDUM of Russia is a centralized Muslim religious organisation uniting regional spiritual administrations and local mosques and communities of Russia from Kaliningrad to Khabarovsk.",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+     },
+     {
+      "authority_id": "a3",
       "about": "timetable",
       "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
       "source_type": "primary",
@@ -136,6 +160,42 @@
       "quote_gloss_en": "Timetables 2026 for Rostov-on-Don, Salekhard, Samara, Ulyanovsk, Khabarovsk, Cheboksary, Chelyabinsk.",
       "supports": {},
       "retrieved_at": "2026-10-13"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+      "source_type": "primary",
+      "publisher": "TsDUM of Russia",
+      "quote": "Москва Январь Дата Фаджр Восход Зухр Аср Магриб Иша 1 Чт. 6:37 8:57 12:35 14:21 16:09 18:22",
+      "quote_language": "ru",
+      "quote_gloss_en": "Moscow, January: date, Fajr, sunrise, Zuhr, Asr, Maghrib, Isha; 1 Thu 6:37 8:57 12:35 14:21 16:09 18:22 (full-year 2026 table in server-rendered HTML).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+     },
+     {
+      "authority_id": "a4",
+      "about": "timetable",
+      "source_url": "https://muftiyatrd.ru/",
+      "source_type": "primary",
+      "publisher": "Muftiate of the Republic of Dagestan",
+      "quote": "Время намаза",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer time (sidebar block on the Muftiate site; times for Makhachkala and 26 other Dagestan towns are loaded by script from /json/namaz/<town>.json, one row per day of year).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+     },
+     {
+      "authority_id": "a4",
+      "about": "authority_scope",
+      "source_url": "https://muftiyatrd.ru/",
+      "source_type": "primary",
+      "publisher": "Muftiate of the Republic of Dagestan",
+      "quote": "Муфтий РД Председатель Муфтията РД",
+      "quote_language": "ru",
+      "quote_gloss_en": "Mufti of the RD; Chairman of the Muftiate of the RD (navigation of the Muftiate own site).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
      },
      {
       "authority_id": "a4",
@@ -161,19 +221,34 @@
      },
      {
       "city_id": "RU/ufa",
-      "reason": "Ufa is the seat of TsDUM, which publishes its own Ufa timetable (DUM of Bashkortostan also exists, not researched)."
+      "reason": "Ufa is the seat of TsDUM, which publishes its own Ufa timetable; the separate DUM of Bashkortostan was not found online."
+     },
+     {
+      "city_id": "RU/moskva-moscow",
+      "reason": "Two bodies publish Moscow times: DUM RF (daily line on dumrf.ru) and TsDUM (annual table on cdum.ru), and they differ."
      }
     ],
-    "findings": [],
+    "findings": [
+     {
+      "category": "other",
+      "country": "RU",
+      "source_url": "https://muslim.ru/en/articles/138/42792/",
+      "quote": "The joint work resulted in a harmonised methodology that has been endorsed by the Imams of the various Spiritual Directorates.",
+      "quote_language": "en",
+      "why": "DUM RF portal reports a unified Far East prayer-time methodology (IslamApp, DUM of Primorsky Krai); relevant to Khabarovsk and Yakutsk, parameters not published."
+     }
+    ],
     "qwen_judgment": {
      "confidence": "medium",
-     "reasoning": "Several independent muftiates publish timetables; only DUM RT states its method on its own site. No DUM RF timetable or method page was found.",
+     "reasoning": "Russia has no single national prayer-time authority: DUM RF and TsDUM are both federation-wide centralized organisations, and regional muftiates (Tatarstan, Dagestan) publish their own tables. Only DUM RT states rules on its own page.",
      "doubts": [
-      "No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.",
-      "TsDUM timetables are tables (likely images); method not stated on the page.",
-      "Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.",
-      "DUM of Bashkortostan and North Caucasus muftiates other than Dagestan not researched (budget).",
-      "dumrf.ru timed out for Python urllib in one test (curl worked)."
+      "DUM RF national scope is not shown by any primary text, so scope changed to community. Its only timetable is a daily Moscow line on dumrf.ru; no method page found.",
+      "TsDUM (cdum.ru) publishes server-rendered 2026 tables for 20 cities (Moscow checked) but states no method; scope city_list kept.",
+      "Moscow and Saint Petersburg: DUM RF and TsDUM both publish; the owner must choose.",
+      "Dagestan: muftiyatrd.ru (primary) replaces islamdag.ru; its Makhachkala JSON has 365 undated rows (day-of-year index) and no method; minbar.su article still unreachable.",
+      "DUM of Bashkortostan and the Chechen muftiate: no website or timetable found; Grozny is not in the city list.",
+      "Northern cities (Murmansk, Norilsk, Vorkuta, Salekhard etc.) have no high-latitude rule from any body except DUM RT (Tatarstan only).",
+      "business-gazeta.ru and bigenc.ru refused connections in this run."
      ],
      "contested": true
     }
@@ -186,7 +261,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-13T08:27:23Z"
+     "split_at_utc": "2026-11-30T03:23:31Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -200,16 +275,30 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": null
+      "notes": "Timetable = one daily line for Moscow on the dumrf.ru home page."
      },
-     "official_timetable_url": null,
-     "claims": [],
+     "official_timetable_url": "https://dumrf.ru/",
+     "claims": [
+      {
+       "authority_id": "a1",
+       "about": "timetable",
+       "source_url": "https://dumrf.ru/",
+       "source_type": "primary",
+       "publisher": "DUM RF",
+       "quote": "Время намазов на сегодня",
+       "quote_language": "ru",
+       "quote_gloss_en": "Prayer times for today (followed by the Hijri date and one line for Moscow: Fajr, Shuruq, Zuhr, Asr, Maghrib, Isha). DUM RF publishes only this daily Moscow line.",
+       "supports": {},
+       "retrieved_at": "2026-11-30"
+      }
+     ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "No primary or secondary source stating DUM RF's calculation parameters was found.",
+      "reasoning": "DUM RF publishes only a daily Moscow line; no Fajr/Isha angles, Asr school or high-latitude rule are stated on its sites.",
       "doubts": [
-       "Fajr/Isha angles, Asr school and high-latitude rule of DUM RF unknown; AlAdhan's 16/15 is not evidence."
+       "Fajr/Isha angles, Asr school, offsets and high-latitude rule unknown; AlAdhan 16/15 has no located DUM RF source.",
+       "dumrf.ru shows only today; no archive table for comparison."
       ],
       "contested": false
      }
@@ -337,7 +426,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-13T08:27:23Z"
+     "split_at_utc": "2026-11-30T03:23:31Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -351,16 +440,30 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": null
+      "notes": "Moscow table columns: Fajr, sunrise, Zuhr, Asr, Maghrib, Isha."
      },
-     "official_timetable_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
-     "claims": [],
+     "official_timetable_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+     "claims": [
+      {
+       "authority_id": "a3",
+       "about": "timetable",
+       "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+       "source_type": "primary",
+       "publisher": "TsDUM of Russia",
+       "quote": "Москва Январь Дата Фаджр Восход Зухр Аср Магриб Иша 1 Чт. 6:37 8:57 12:35 14:21 16:09 18:22",
+       "quote_language": "ru",
+       "quote_gloss_en": "Moscow, January: date, Fajr, sunrise, Zuhr, Asr, Maghrib, Isha; 1 Thu 6:37 8:57 12:35 14:21 16:09 18:22 (full-year 2026 table in server-rendered HTML).",
+       "supports": {},
+       "retrieved_at": "2026-11-30"
+      }
+     ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "TsDUM publishes timetables for many cities but no calculation parameters were found in text.",
+      "reasoning": "TsDUM publishes full-year 2026 tables (server-rendered) for 20 cities but no method text.",
       "doubts": [
-       "Method, angles and high-latitude rule (relevant for Salekhard 66.5N) unknown; timetables seem to be images/tables."
+       "Fajr/Isha method not stated; Moscow June rows (Fajr about 1h54 before sunrise, Isha about 1h44 after Maghrib) hint at a summer rule, not quoted.",
+       "Salekhard high-latitude handling unknown."
       ],
       "contested": false
      }
@@ -372,7 +475,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-10-13T08:27:23Z"
+     "split_at_utc": "2026-11-30T03:23:31Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -386,16 +489,30 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": null
+      "notes": "Makhachkala data: https://muftiyatrd.ru/json/namaz/mahashkala.json (365 rows, keys namaz_1, voshod, namaz_2..namaz_5, indexed by day of year)."
      },
-     "official_timetable_url": "https://islamdag.ru/vremya-namaza/mahachkala",
-     "claims": [],
+     "official_timetable_url": "https://muftiyatrd.ru/",
+     "claims": [
+      {
+       "authority_id": "a4",
+       "about": "timetable",
+       "source_url": "https://muftiyatrd.ru/",
+       "source_type": "primary",
+       "publisher": "Muftiate of the Republic of Dagestan",
+       "quote": "Время намаза",
+       "quote_language": "ru",
+       "quote_gloss_en": "Prayer time (sidebar block on the Muftiate site; times for Makhachkala and 26 other Dagestan towns are loaded by script from /json/namaz/<town>.json, one row per day of year).",
+       "supports": {},
+       "retrieved_at": "2026-11-30"
+      }
+     ],
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "No parameters found; a 2021 Minbar article (PDF, unread) discusses how the Dagestan muftiate set prayer times.",
+      "reasoning": "The Muftiate publishes daily times for 27 Dagestan towns from JSON files but states no method.",
       "doubts": [
-       "Angles/Asr unknown; minbar.su article 894 may contain them but is a PDF the checker cannot read."
+       "Angles, Asr school (Shafi'i expected, not quoted) and offsets unknown.",
+       "minbar.su article 894 on the Muftiate commission was unreachable again."
       ],
       "contested": false
      }
@@ -593,11 +710,11 @@
     "name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
     "name_original": "Духовное управление мусульман Российской Федерации",
     "type": "religious_council",
-    "scope": "national",
+    "scope": "community",
     "regions": [],
     "cities": [],
-    "community": "Sunni",
-    "official_timetable_url": null,
+    "community": "Sunni (centralized organisation of muftiates; one of several in Russia)",
+    "official_timetable_url": "https://dumrf.ru/",
     "parameters": {
      "fajr_angle": null,
      "isha_angle": null,
@@ -607,7 +724,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "Timetable = one daily line for Moscow on the dumrf.ru home page."
     }
    },
    {
@@ -667,12 +784,12 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "Moscow table columns: Fajr, sunrise, Zuhr, Asr, Maghrib, Isha."
     }
    },
    {
     "id": "a4",
-    "name": "Muftiate of the Republic of Dagestan",
+    "name": "Muftiate of the Republic of Dagestan (DUM RD)",
     "name_original": "Муфтият Республики Дагестан",
     "type": "religious_council",
     "scope": "region",
@@ -681,7 +798,7 @@
     ],
     "cities": [],
     "community": "Sunni (Shafi'i)",
-    "official_timetable_url": "https://islamdag.ru/vremya-namaza/mahachkala",
+    "official_timetable_url": "https://muftiyatrd.ru/",
     "parameters": {
      "fajr_angle": null,
      "isha_angle": null,
@@ -691,11 +808,23 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "Makhachkala data: https://muftiyatrd.ru/json/namaz/mahashkala.json (365 rows, keys namaz_1, voshod, namaz_2..namaz_5, indexed by day of year)."
     }
    }
   ],
   "claims": [
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://dumrf.ru/",
+    "source_type": "primary",
+    "publisher": "DUM RF",
+    "quote": "Время намазов на сегодня",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times for today (followed by the Hijri date and one line for Moscow: Fajr, Shuruq, Zuhr, Asr, Maghrib, Isha). DUM RF publishes only this daily Moscow line.",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   },
    {
     "authority_id": "a1",
     "about": "authority_scope",
@@ -704,9 +833,9 @@
     "publisher": "DUM RF",
     "quote": "© Духовное управление мусульман Российской Федерации",
     "quote_language": "ru",
-    "quote_gloss_en": "(c) Spiritual Administration of Muslims of the Russian Federation (owner of dumrf.ru; no timetable on the site).",
+    "quote_gloss_en": "(c) Spiritual Administration of Muslims of the Russian Federation (site owner). Shows the organisation only; no national-scope statement found.",
     "supports": {},
-    "retrieved_at": "2026-10-13"
+    "retrieved_at": "2026-11-30"
    },
    {
     "authority_id": "a2",
@@ -734,6 +863,18 @@
    },
    {
     "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://cdum.ru/about/index.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia",
+    "quote": "Центральное духовное управление мусульман России (ЦДУМ России) – централизованная религиозная организация мусульман, объединяющая под своим началом региональные духовные управления мусульман и местные мусульманские религиозные организации (мечети и общины) России от Калининграда до Хабаровска.",
+    "quote_language": "ru",
+    "quote_gloss_en": "TsDUM of Russia is a centralized Muslim religious organisation uniting regional spiritual administrations and local mosques and communities of Russia from Kaliningrad to Khabarovsk.",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a3",
     "about": "timetable",
     "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
     "source_type": "primary",
@@ -757,6 +898,42 @@
     "retrieved_at": "2026-10-13"
    },
    {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia",
+    "quote": "Москва Январь Дата Фаджр Восход Зухр Аср Магриб Иша 1 Чт. 6:37 8:57 12:35 14:21 16:09 18:22",
+    "quote_language": "ru",
+    "quote_gloss_en": "Moscow, January: date, Fajr, sunrise, Zuhr, Asr, Maghrib, Isha; 1 Thu 6:37 8:57 12:35 14:21 16:09 18:22 (full-year 2026 table in server-rendered HTML).",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a4",
+    "about": "timetable",
+    "source_url": "https://muftiyatrd.ru/",
+    "source_type": "primary",
+    "publisher": "Muftiate of the Republic of Dagestan",
+    "quote": "Время намаза",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer time (sidebar block on the Muftiate site; times for Makhachkala and 26 other Dagestan towns are loaded by script from /json/namaz/<town>.json, one row per day of year).",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a4",
+    "about": "authority_scope",
+    "source_url": "https://muftiyatrd.ru/",
+    "source_type": "primary",
+    "publisher": "Muftiate of the Republic of Dagestan",
+    "quote": "Муфтий РД Председатель Муфтията РД",
+    "quote_language": "ru",
+    "quote_gloss_en": "Mufti of the RD; Chairman of the Muftiate of the RD (navigation of the Muftiate own site).",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   },
+   {
     "authority_id": "a4",
     "about": "timetable",
     "source_url": "https://islamdag.ru/vremya-namaza/mahachkala",
@@ -767,6 +944,18 @@
     "quote_gloss_en": "Prayer time in Makhachkala | Islam in Dagestan.",
     "supports": {},
     "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a1",
+    "about": "timetable",
+    "source_url": "https://dumrf.ru/",
+    "source_type": "primary",
+    "publisher": "DUM RF",
+    "quote": "Время намазов на сегодня",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer times for today (followed by the Hijri date and one line for Moscow: Fajr, Shuruq, Zuhr, Asr, Maghrib, Isha). DUM RF publishes only this daily Moscow line.",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
    },
    {
     "authority_id": "a2",
@@ -845,6 +1034,30 @@
     "quote_gloss_en": "The new/classical timetable no longer uses the customary 1.5-hour interval for the night prayer and instead contains astronomical calculations.",
     "supports": {},
     "retrieved_at": "2026-10-13"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+    "source_type": "primary",
+    "publisher": "TsDUM of Russia",
+    "quote": "Москва Январь Дата Фаджр Восход Зухр Аср Магриб Иша 1 Чт. 6:37 8:57 12:35 14:21 16:09 18:22",
+    "quote_language": "ru",
+    "quote_gloss_en": "Moscow, January: date, Fajr, sunrise, Zuhr, Asr, Maghrib, Isha; 1 Thu 6:37 8:57 12:35 14:21 16:09 18:22 (full-year 2026 table in server-rendered HTML).",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
+   },
+   {
+    "authority_id": "a4",
+    "about": "timetable",
+    "source_url": "https://muftiyatrd.ru/",
+    "source_type": "primary",
+    "publisher": "Muftiate of the Republic of Dagestan",
+    "quote": "Время намаза",
+    "quote_language": "ru",
+    "quote_gloss_en": "Prayer time (sidebar block on the Muftiate site; times for Makhachkala and 26 other Dagestan towns are loaded by script from /json/namaz/<town>.json, one row per day of year).",
+    "supports": {},
+    "retrieved_at": "2026-11-30"
    }
   ],
   "city_exceptions": [
@@ -858,47 +1071,67 @@
    },
    {
     "city_id": "RU/ufa",
-    "reason": "Ufa is the seat of TsDUM, which publishes its own Ufa timetable (DUM of Bashkortostan also exists, not researched)."
+    "reason": "Ufa is the seat of TsDUM, which publishes its own Ufa timetable; the separate DUM of Bashkortostan was not found online."
+   },
+   {
+    "city_id": "RU/moskva-moscow",
+    "reason": "Two bodies publish Moscow times: DUM RF (daily line on dumrf.ru) and TsDUM (annual table on cdum.ru), and they differ."
    }
   ],
-  "findings": [],
+  "findings": [
+   {
+    "category": "other",
+    "country": "RU",
+    "source_url": "https://muslim.ru/en/articles/138/42792/",
+    "quote": "The joint work resulted in a harmonised methodology that has been endorsed by the Imams of the various Spiritual Directorates.",
+    "quote_language": "en",
+    "why": "DUM RF portal reports a unified Far East prayer-time methodology (IslamApp, DUM of Primorsky Krai); relevant to Khabarovsk and Yakutsk, parameters not published."
+   }
+  ],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "authorities: Several independent muftiates publish timetables; only DUM RT states its method on its own site. No DUM RF timetable or method page was found. | a1: No primary or secondary source stating DUM RF's calculation parameters was found. | a2: DUM RT's own page states Hanafi Asr, sunset Maghrib and the summer fallbacks (Isha 1h30 after sunset, sahur ends 2h before sunrise), but no depression angles. | a3: TsDUM publishes timetables for many cities but no calculation parameters were found in text. | a4: No parameters found; a 2021 Minbar article (PDF, unread) discusses how the Dagestan muftiate set prayer times.",
+   "reasoning": "authorities: Russia has no single national prayer-time authority: DUM RF and TsDUM are both federation-wide centralized organisations, and regional muftiates (Tatarstan, Dagestan) publish their own tables. Only DUM RT states rules on its own page. | a1: DUM RF publishes only a daily Moscow line; no Fajr/Isha angles, Asr school or high-latitude rule are stated on its sites. | a2: DUM RT's own page states Hanafi Asr, sunset Maghrib and the summer fallbacks (Isha 1h30 after sunset, sahur ends 2h before sunrise), but no depression angles. | a3: TsDUM publishes full-year 2026 tables (server-rendered) for 20 cities but no method text. | a4: The Muftiate publishes daily times for 27 Dagestan towns from JSON files but states no method.",
    "doubts": [
-    "No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.",
-    "TsDUM timetables are tables (likely images); method not stated on the page.",
-    "Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.",
-    "DUM of Bashkortostan and North Caucasus muftiates other than Dagestan not researched (budget).",
-    "dumrf.ru timed out for Python urllib in one test (curl worked).",
-    "Fajr/Isha angles, Asr school and high-latitude rule of DUM RF unknown; AlAdhan's 16/15 is not evidence.",
+    "DUM RF national scope is not shown by any primary text, so scope changed to community. Its only timetable is a daily Moscow line on dumrf.ru; no method page found.",
+    "TsDUM (cdum.ru) publishes server-rendered 2026 tables for 20 cities (Moscow checked) but states no method; scope city_list kept.",
+    "Moscow and Saint Petersburg: DUM RF and TsDUM both publish; the owner must choose.",
+    "Dagestan: muftiyatrd.ru (primary) replaces islamdag.ru; its Makhachkala JSON has 365 undated rows (day-of-year index) and no method; minbar.su article still unreachable.",
+    "DUM of Bashkortostan and the Chechen muftiate: no website or timetable found; Grozny is not in the city list.",
+    "Northern cities (Murmansk, Norilsk, Vorkuta, Salekhard etc.) have no high-latitude rule from any body except DUM RT (Tatarstan only).",
+    "business-gazeta.ru and bigenc.ru refused connections in this run.",
+    "Fajr/Isha angles, Asr school, offsets and high-latitude rule unknown; AlAdhan 16/15 has no located DUM RF source.",
+    "dumrf.ru shows only today; no archive table for comparison.",
     "Fajr and Isha depression angles used outside summer not stated.",
     "Exact dates when the summer rule switches on/off not stated (a news report mentions changes in May and August).",
     "Rule is stated for Tatarstan ('our region') only.",
-    "Method, angles and high-latitude rule (relevant for Salekhard 66.5N) unknown; timetables seem to be images/tables.",
-    "Angles/Asr unknown; minbar.su article 894 may contain them but is a PDF the checker cannot read."
+    "Fajr/Isha method not stated; Moscow June rows (Fajr about 1h54 before sunrise, Isha about 1h44 after Maghrib) hint at a summer rule, not quoted.",
+    "Salekhard high-latitude handling unknown.",
+    "Angles, Asr school (Shafi'i expected, not quoted) and offsets unknown.",
+    "minbar.su article 894 on the Muftiate commission was unreachable again."
    ],
    "contested": true,
    "contested_doubts": [
-    "authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.",
-    "authorities: TsDUM timetables are tables (likely images); method not stated on the page.",
-    "authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.",
-    "authorities: DUM of Bashkortostan and North Caucasus muftiates other than Dagestan not researched (budget).",
-    "authorities: dumrf.ru timed out for Python urllib in one test (curl worked)."
+    "authorities: DUM RF national scope is not shown by any primary text, so scope changed to community. Its only timetable is a daily Moscow line on dumrf.ru; no method page found.",
+    "authorities: TsDUM (cdum.ru) publishes server-rendered 2026 tables for 20 cities (Moscow checked) but states no method; scope city_list kept.",
+    "authorities: Moscow and Saint Petersburg: DUM RF and TsDUM both publish; the owner must choose.",
+    "authorities: Dagestan: muftiyatrd.ru (primary) replaces islamdag.ru; its Makhachkala JSON has 365 undated rows (day-of-year index) and no method; minbar.su article still unreachable.",
+    "authorities: DUM of Bashkortostan and the Chechen muftiate: no website or timetable found; Grozny is not in the city list.",
+    "authorities: Northern cities (Murmansk, Norilsk, Vorkuta, Salekhard etc.) have no high-latitude rule from any body except DUM RT (Tatarstan only).",
+    "authorities: business-gazeta.ru and bigenc.ru refused connections in this run."
    ]
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T18:52:17Z",
+  "computed_at_utc": "2026-11-30T03:24:21Z",
   "country_tier": "T4",
-  "country_tier_reason": "weakest national authority (a1)",
+  "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 region (T4), a3 city_list (T4), a4 region (T4)",
   "authorities": {
    "a1": {
     "tier": "T4",
     "reasons": [
      "no Fajr/Isha parameters"
     ],
-    "scope": "national",
+    "scope": "community",
     "parameters": {
      "fajr_angle": null,
      "isha_angle": null,
@@ -908,7 +1141,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "Timetable = one daily line for Moscow on the dumrf.ru home page."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -950,7 +1183,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "Moscow table columns: Fajr, sunrise, Zuhr, Asr, Maghrib, Isha."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -971,7 +1204,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": null
+     "notes": "Makhachkala data: https://muftiyatrd.ru/json/namaz/mahashkala.json (365 rows, keys namaz_1, voshod, namaz_2..namaz_5, indexed by day of year)."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -979,11 +1212,21 @@
    }
   },
   "claim_status_counts": {
-   "verified": 62,
+   "verified": 69,
    "rejected": 1,
    "unreadable": 3
   },
   "claims": [
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
    {
     "source_url": "https://dumrf.ru/upravlenie",
     "domain": "dumrf.ru",
@@ -1015,6 +1258,16 @@
     "supports": []
    },
    {
+    "source_url": "https://cdum.ru/about/index.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
     "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
     "domain": "cdum.ru",
     "source_type": "primary",
@@ -1030,6 +1283,36 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+    "domain": "cdum.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://muftiyatrd.ru/",
+    "domain": "muftiyatrd.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://muftiyatrd.ru/",
+    "domain": "muftiyatrd.ru",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a4",
     "status": "verified",
     "reasons": [],
     "supports": []
@@ -1040,6 +1323,16 @@
     "source_type": "secondary",
     "about": "timetable",
     "authority_id": "a4",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://dumrf.ru/",
+    "domain": "dumrf.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a1",
     "status": "verified",
     "reasons": [],
     "supports": []
@@ -1111,15 +1404,24 @@
     "supports": []
    },
    {
-    "source_url": "https://dumrf.ru/",
-    "domain": "dumrf.ru",
+    "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+    "domain": "cdum.ru",
     "source_type": "primary",
-    "about": "usage",
-    "authority_id": "a1",
+    "about": "timetable",
+    "authority_id": "a3",
     "status": "verified",
     "reasons": [],
-    "supports": [],
-    "from_city": "RU/apatity"
+    "supports": []
+   },
+   {
+    "source_url": "https://muftiyatrd.ru/",
+    "domain": "muftiyatrd.ru",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a4",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
    },
    {
     "source_url": "https://islam-astrakhan.ru/",
@@ -1719,7 +2021,7 @@
   "certainty": "low",
   "needs_human": true,
   "flags": [
-   "Qwen: contested (authorities: No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.; authorities: TsDUM timetables are tables (likely images); method not stated on the page.; authorities: Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.; auth)"
+   "Qwen: contested (authorities: DUM RF national scope is not shown by any primary text, so scope changed to community. Its only timetable is a daily Moscow line on dumrf.ru; no method page found.; authorities: TsDUM (cdum.ru) publishes server-rendered 2026 tables for 20 cities (Moscow checked) but states no method; scope city_list kept.; authorities: Moscow and Saint Petersburg: DUM RF and TsDUM both publish; the ow)"
   ]
  }
 }

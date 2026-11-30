@@ -276,3 +276,26 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   reasons. A disagreeing *primary* claim still makes the authority T4 (tests in `test_tier_timetable.py`).
   This is a rule about weighing evidence, not a religious ruling: the times themselves come from the ministry.
   Morocco's 10 cities become T1, and no other authority changed tier. Totals: T1 92, T3 129, T4 1,316.
+- **D-033** Round B re-research of the largest T4 countries: China, Russia, Nigeria, Bangladesh, Iraq, Palestine,
+  Azerbaijan (330 cities). The common result: none of their bodies states Fajr/Isha angles on a page we can read,
+  so all stay T4. Records are now more accurate:
+  - **China:** the China Islamic Association publishes only a date calendar. An unofficial nationwide county
+    table (islam.org.hk, 15°/15°, its compiler earlier wrote 18°/18°) and a Xining mosque are recorded.
+    Timetables circulate on WeChat or as images.
+  - **Russia:** DUM RF becomes `community`, since no primary text says it is national. The Tatarstan muftiate
+    states a summer Isha rule (sunset + 1h30). Moscow is flagged, because DUM RF and TsDUM differ there. The far
+    north has no stated high-latitude rule outside Tatarstan.
+  - **Nigeria:** NSCIA states only its moon-sighting role. The Abuja National Mosque is added, with a daily
+    table that fits about 19.5°/17.5° (evidence only).
+  - **Bangladesh:** the Foundation's own notices are quoted. Its current daily schedule seems to have dropped
+    the 2015 precaution minutes (owner point).
+  - **Iraq:** Sistani's office states Fajr 18° and Maghrib 4.5° (primary) and publishes readable per-city
+    Ramadan tables without Asr/Isha. The Sunni and Shia Endowments and the Kurdistan ministry are added. Iraqi
+    city answers refer to old ids and need a re-check.
+  - **Palestine:** four bodies are recorded, and one approved fixed calendar ("Al-Aqsa timing") is reported but
+    not found. Jerusalem's body is an owner point.
+  - **Azerbaijan:** the Caucasus Muslims Board's table fits about 16°/14.5° with a Ja'fari Maghrib, but it is
+    stated nowhere and published only as images. A Sunni community (İslam Evi) with a different table is
+    recorded.
+  Where a 4-prayer table could count for T1 (Iran's Institute of Geophysics, Iraq's Sistani tables): owner
+  question.

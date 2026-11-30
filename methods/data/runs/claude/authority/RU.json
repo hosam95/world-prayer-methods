@@ -6,11 +6,11 @@
       "name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
       "name_original": "Духовное управление мусульман Российской Федерации",
       "type": "religious_council",
-      "scope": "national",
+      "scope": "community",
       "regions": [],
       "cities": [],
-      "community": "Sunni",
-      "official_timetable_url": null
+      "community": "Sunni (centralized organisation of muftiates; one of several in Russia)",
+      "official_timetable_url": "https://dumrf.ru/"
     },
     {
       "id": "a2",
@@ -52,7 +52,7 @@
     },
     {
       "id": "a4",
-      "name": "Muftiate of the Republic of Dagestan",
+      "name": "Muftiate of the Republic of Dagestan (DUM RD)",
       "name_original": "Муфтият Республики Дагестан",
       "type": "religious_council",
       "scope": "region",
@@ -61,10 +61,22 @@
       ],
       "cities": [],
       "community": "Sunni (Shafi'i)",
-      "official_timetable_url": "https://islamdag.ru/vremya-namaza/mahachkala"
+      "official_timetable_url": "https://muftiyatrd.ru/"
     }
   ],
   "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://dumrf.ru/",
+      "source_type": "primary",
+      "publisher": "DUM RF",
+      "quote": "Время намазов на сегодня",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times for today (followed by the Hijri date and one line for Moscow: Fajr, Shuruq, Zuhr, Asr, Maghrib, Isha). DUM RF publishes only this daily Moscow line.",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    },
     {
       "authority_id": "a1",
       "about": "authority_scope",
@@ -73,9 +85,9 @@
       "publisher": "DUM RF",
       "quote": "© Духовное управление мусульман Российской Федерации",
       "quote_language": "ru",
-      "quote_gloss_en": "(c) Spiritual Administration of Muslims of the Russian Federation (owner of dumrf.ru; no timetable on the site).",
+      "quote_gloss_en": "(c) Spiritual Administration of Muslims of the Russian Federation (site owner). Shows the organisation only; no national-scope statement found.",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-30"
     },
     {
       "authority_id": "a2",
@@ -103,6 +115,18 @@
     },
     {
       "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://cdum.ru/about/index.php",
+      "source_type": "primary",
+      "publisher": "TsDUM of Russia",
+      "quote": "Центральное духовное управление мусульман России (ЦДУМ России) – централизованная религиозная организация мусульман, объединяющая под своим началом региональные духовные управления мусульман и местные мусульманские религиозные организации (мечети и общины) России от Калининграда до Хабаровска.",
+      "quote_language": "ru",
+      "quote_gloss_en": "TsDUM of Russia is a centralized Muslim religious organisation uniting regional spiritual administrations and local mosques and communities of Russia from Kaliningrad to Khabarovsk.",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    },
+    {
+      "authority_id": "a3",
       "about": "timetable",
       "source_url": "https://cdum.ru/time-namaz/ufa2014/Ufa2015.php",
       "source_type": "primary",
@@ -124,6 +148,42 @@
       "quote_gloss_en": "Timetables 2026 for Rostov-on-Don, Salekhard, Samara, Ulyanovsk, Khabarovsk, Cheboksary, Chelyabinsk.",
       "supports": {},
       "retrieved_at": "2026-10-13"
+    },
+    {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+      "source_type": "primary",
+      "publisher": "TsDUM of Russia",
+      "quote": "Москва Январь Дата Фаджр Восход Зухр Аср Магриб Иша 1 Чт. 6:37 8:57 12:35 14:21 16:09 18:22",
+      "quote_language": "ru",
+      "quote_gloss_en": "Moscow, January: date, Fajr, sunrise, Zuhr, Asr, Maghrib, Isha; 1 Thu 6:37 8:57 12:35 14:21 16:09 18:22 (full-year 2026 table in server-rendered HTML).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    },
+    {
+      "authority_id": "a4",
+      "about": "timetable",
+      "source_url": "https://muftiyatrd.ru/",
+      "source_type": "primary",
+      "publisher": "Muftiate of the Republic of Dagestan",
+      "quote": "Время намаза",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer time (sidebar block on the Muftiate site; times for Makhachkala and 26 other Dagestan towns are loaded by script from /json/namaz/<town>.json, one row per day of year).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    },
+    {
+      "authority_id": "a4",
+      "about": "authority_scope",
+      "source_url": "https://muftiyatrd.ru/",
+      "source_type": "primary",
+      "publisher": "Muftiate of the Republic of Dagestan",
+      "quote": "Муфтий РД Председатель Муфтията РД",
+      "quote_language": "ru",
+      "quote_gloss_en": "Mufti of the RD; Chairman of the Muftiate of the RD (navigation of the Muftiate own site).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
     },
     {
       "authority_id": "a4",
@@ -149,19 +209,34 @@
     },
     {
       "city_id": "RU/ufa",
-      "reason": "Ufa is the seat of TsDUM, which publishes its own Ufa timetable (DUM of Bashkortostan also exists, not researched)."
+      "reason": "Ufa is the seat of TsDUM, which publishes its own Ufa timetable; the separate DUM of Bashkortostan was not found online."
+    },
+    {
+      "city_id": "RU/moskva-moscow",
+      "reason": "Two bodies publish Moscow times: DUM RF (daily line on dumrf.ru) and TsDUM (annual table on cdum.ru), and they differ."
     }
   ],
-  "findings": [],
+  "findings": [
+    {
+      "category": "other",
+      "country": "RU",
+      "source_url": "https://muslim.ru/en/articles/138/42792/",
+      "quote": "The joint work resulted in a harmonised methodology that has been endorsed by the Imams of the various Spiritual Directorates.",
+      "quote_language": "en",
+      "why": "DUM RF portal reports a unified Far East prayer-time methodology (IslamApp, DUM of Primorsky Krai); relevant to Khabarovsk and Yakutsk, parameters not published."
+    }
+  ],
   "qwen_judgment": {
     "confidence": "medium",
-    "reasoning": "Several independent muftiates publish timetables; only DUM RT states its method on its own site. No DUM RF timetable or method page was found.",
+    "reasoning": "Russia has no single national prayer-time authority: DUM RF and TsDUM are both federation-wide centralized organisations, and regional muftiates (Tatarstan, Dagestan) publish their own tables. Only DUM RT states rules on its own page.",
     "doubts": [
-      "No DUM RF timetable or methodology page found; AlAdhan's 'Spiritual Administration of Muslims of Russia' 16/15 method has no located source.",
-      "TsDUM timetables are tables (likely images); method not stated on the page.",
-      "Northern cities (Murmansk, Norilsk, Salekhard, Vorkuta) have no authority-specific high-latitude rule found; only TsDUM lists Salekhard.",
-      "DUM of Bashkortostan and North Caucasus muftiates other than Dagestan not researched (budget).",
-      "dumrf.ru timed out for Python urllib in one test (curl worked)."
+      "DUM RF national scope is not shown by any primary text, so scope changed to community. Its only timetable is a daily Moscow line on dumrf.ru; no method page found.",
+      "TsDUM (cdum.ru) publishes server-rendered 2026 tables for 20 cities (Moscow checked) but states no method; scope city_list kept.",
+      "Moscow and Saint Petersburg: DUM RF and TsDUM both publish; the owner must choose.",
+      "Dagestan: muftiyatrd.ru (primary) replaces islamdag.ru; its Makhachkala JSON has 365 undated rows (day-of-year index) and no method; minbar.su article still unreachable.",
+      "DUM of Bashkortostan and the Chechen muftiate: no website or timetable found; Grozny is not in the city list.",
+      "Northern cities (Murmansk, Norilsk, Vorkuta, Salekhard etc.) have no high-latitude rule from any body except DUM RT (Tatarstan only).",
+      "business-gazeta.ru and bigenc.ru refused connections in this run."
     ],
     "contested": true
   }

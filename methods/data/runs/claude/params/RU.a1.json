@@ -9,16 +9,30 @@
     "asr_school": null,
     "high_latitude_rule": null,
     "offsets_min": null,
-    "notes": null
+    "notes": "Timetable = one daily line for Moscow on the dumrf.ru home page."
   },
-  "official_timetable_url": null,
-  "claims": [],
+  "official_timetable_url": "https://dumrf.ru/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://dumrf.ru/",
+      "source_type": "primary",
+      "publisher": "DUM RF",
+      "quote": "Время намазов на сегодня",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times for today (followed by the Hijri date and one line for Moscow: Fajr, Shuruq, Zuhr, Asr, Maghrib, Isha). DUM RF publishes only this daily Moscow line.",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    }
+  ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "low",
-    "reasoning": "No primary or secondary source stating DUM RF's calculation parameters was found.",
+    "reasoning": "DUM RF publishes only a daily Moscow line; no Fajr/Isha angles, Asr school or high-latitude rule are stated on its sites.",
     "doubts": [
-      "Fajr/Isha angles, Asr school and high-latitude rule of DUM RF unknown; AlAdhan's 16/15 is not evidence."
+      "Fajr/Isha angles, Asr school, offsets and high-latitude rule unknown; AlAdhan 16/15 has no located DUM RF source.",
+      "dumrf.ru shows only today; no archive table for comparison."
     ],
     "contested": false
   }

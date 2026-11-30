@@ -9,16 +9,30 @@
     "asr_school": null,
     "high_latitude_rule": null,
     "offsets_min": null,
-    "notes": null
+    "notes": "Makhachkala data: https://muftiyatrd.ru/json/namaz/mahashkala.json (365 rows, keys namaz_1, voshod, namaz_2..namaz_5, indexed by day of year)."
   },
-  "official_timetable_url": "https://islamdag.ru/vremya-namaza/mahachkala",
-  "claims": [],
+  "official_timetable_url": "https://muftiyatrd.ru/",
+  "claims": [
+    {
+      "authority_id": "a4",
+      "about": "timetable",
+      "source_url": "https://muftiyatrd.ru/",
+      "source_type": "primary",
+      "publisher": "Muftiate of the Republic of Dagestan",
+      "quote": "Время намаза",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer time (sidebar block on the Muftiate site; times for Makhachkala and 26 other Dagestan towns are loaded by script from /json/namaz/<town>.json, one row per day of year).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    }
+  ],
   "findings": [],
   "qwen_judgment": {
     "confidence": "low",
-    "reasoning": "No parameters found; a 2021 Minbar article (PDF, unread) discusses how the Dagestan muftiate set prayer times.",
+    "reasoning": "The Muftiate publishes daily times for 27 Dagestan towns from JSON files but states no method.",
     "doubts": [
-      "Angles/Asr unknown; minbar.su article 894 may contain them but is a PDF the checker cannot read."
+      "Angles, Asr school (Shafi'i expected, not quoted) and offsets unknown.",
+      "minbar.su article 894 on the Muftiate commission was unreachable again."
     ],
     "contested": false
   }

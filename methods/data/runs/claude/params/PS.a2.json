@@ -1,0 +1,53 @@
+{
+ "authority_id": "a2",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "No method statement. The Gaza ministry site palwakf.ps shows the day's five times in a server-rendered footer (no date or place name). On 2026-11-30 it showed 5:49 / 12:31 / 3:20 / 5:42 / 7:02, one hour ahead of Gaza winter time (UTC+2); read at UTC+3 they match Gaza with Fajr near 19.5 deg, Dhuhr at solar noon, standard Asr, Maghrib sunset + about 3 min, Isha near 17.5 deg (resembling the Egyptian method). This is an inference from one day, not a stated parameter. Ramadan 2023: first Fajr adhan 60 min before the official one (press report of a ministry decision). Aggregator method claims (timesprayer.com Umm al-Qura; al-adkar.com MWL) are not the ministry's and were dropped."
+ },
+ "official_timetable_url": "https://www.palwakf.ps/ar/index.php",
+ "claims": [
+  {
+   "authority_id": "a2",
+   "about": "usage",
+   "source_url": "https://www.motqdmon.com/2023/03/582.html",
+   "source_type": "secondary",
+   "publisher": "Al-Motaqaddemon (Gaza news site)",
+   "quote": "أصدرت وزارة الأوقاف والشؤون الدينية في غزة، اليوم الاثنين 20 مارس 2023م، قراراً يقضي برفع الأذان الأول للفجر قبل 60 دقيقة من الأذان الرسمي خلال شهر رمضان 2023.",
+   "quote_language": "ar",
+   "quote_gloss_en": "The Ministry of Awqaf and Religious Affairs in Gaza issued on Monday 20 March 2023 a decision to raise the first Fajr adhan 60 minutes before the official adhan during Ramadan 2023.",
+   "supports": {},
+   "retrieved_at": "2026-11-30"
+  },
+  {
+   "authority_id": "a2",
+   "about": "timetable",
+   "source_url": "https://www.palwakf.ps/ar/index.php",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf and Religious Affairs (Gaza, palwakf.ps)",
+   "quote": "أوقاف خان يونس تحيي ذكرى المولد النبوي بجملة من الأنشطة الدعوية",
+   "quote_language": "ar",
+   "quote_gloss_en": "Khan Yunis Awqaf (a Gaza Strip directorate of this ministry) marks the Prophet's birthday with da'wa activities: a news item on the palwakf.ps home page, showing the site is the Gaza-based ministry; its footer shows the day's prayer times.",
+   "supports": {},
+   "retrieved_at": "2026-11-30"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "No stated parameters; only a daily footer widget whose values on one day look like Fajr 19.5 / Isha 17.5 with standard Asr, shown with a one-hour time-zone error.",
+  "doubts": [
+   "Fajr/Isha angles are inferred, not stated; a dated official table is needed to confirm.",
+   "Footer times appear to be in UTC+3 while Gaza is on UTC+2 in winter.",
+   "No dated multi-day timetable with a place name was found.",
+   "The site seems not updated since October 2023 (war); whether the footer reflects current ministry practice is unknown."
+  ],
+  "contested": false
+ }
+}

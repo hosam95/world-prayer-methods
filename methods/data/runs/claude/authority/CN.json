@@ -11,6 +11,30 @@
       "cities": [],
       "community": "Muslims of all ethnic groups in China (Hui, Uyghur and others)",
       "official_timetable_url": null
+    },
+    {
+      "id": "a2",
+      "name": "Islam Light (islam.org.hk) national prayer timetable for about 2,500 Chinese counties",
+      "name_original": "伊斯兰之光 全国礼拜时刻表",
+      "type": "other",
+      "scope": "community",
+      "regions": [],
+      "cities": [],
+      "community": "Chinese-speaking (mainly Hui) Muslims; unofficial compiled timetable",
+      "official_timetable_url": "http://www.islam.org.hk/tools/lb/lbskbsy.htm"
+    },
+    {
+      "id": "a3",
+      "name": "Dongguan Grand Mosque, Xining",
+      "name_original": "西宁市东关清真大寺",
+      "type": "other",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+        "CN/xining"
+      ],
+      "community": "Muslims of Xining (Hui)",
+      "official_timetable_url": null
     }
   ],
   "claims": [
@@ -24,19 +48,85 @@
       "quote_language": "zh",
       "quote_gloss_en": "The China Islamic Association is the patriotic religious organisation and Islamic religious-affairs body of Muslims of all ethnic groups in China.",
       "supports": {},
-      "retrieved_at": "2026-10-13"
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "http://www.chinaislam.net.cn/web/calendar/content_6047.shtml",
+      "source_type": "primary",
+      "publisher": "China Islamic Association",
+      "quote": "2026年公历、农历、伊斯兰教历对照历表",
+      "quote_language": "zh",
+      "quote_gloss_en": "2026 Gregorian / Chinese lunar / Islamic calendar concordance table (the CIA's yearly calendar; the image, marked as compiled by the CIA, lists dates and Islamic festivals but no prayer times).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a1",
+      "about": "usage",
+      "source_url": "http://blog.sina.com.cn/s/blog_686fc05d0102yq7o.html",
+      "source_type": "secondary",
+      "publisher": "愙一斋 (Sina blog)",
+      "quote": "我国地域广阔，目前各地大多没有按经纬度计算的当地礼拜时刻表。",
+      "quote_language": "zh",
+      "quote_gloss_en": "China is vast; at present most places have no local prayer timetable computed from latitude and longitude.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "authority_scope",
+      "source_url": "http://www.islam.org.hk/tools/lb/lbskbsy.htm",
+      "source_type": "primary",
+      "publisher": "伊斯兰之光 (islam.org.hk)",
+      "quote": "供各省市区2500县市旗地点选用",
+      "quote_language": "zh",
+      "quote_gloss_en": "For use at about 2,500 county/city/banner locations in all provinces and regions.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a2",
+      "about": "usage",
+      "source_url": "http://blog.sina.com.cn/s/blog_686fc05d0102yqac.html",
+      "source_type": "secondary",
+      "publisher": "愙一斋 (Sina blog)",
+      "quote": "笔者编制的全国礼拜时刻表，可供全国各省市2400多个县市使用。",
+      "quote_language": "zh",
+      "quote_gloss_en": "The national prayer timetable compiled by the author can be used in more than 2,400 counties and cities across China.",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+    },
+    {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "http://m.xn.bendibao.com/news/13362.shtm",
+      "source_type": "secondary",
+      "publisher": "西宁本地宝 (Xining local news site)",
+      "quote": "图源：西宁市东关清真大寺",
+      "quote_language": "zh",
+      "quote_gloss_en": "Image source: Dongguan Grand Mosque, Xining (caption under the Nov and Dec 2023 monthly prayer timetables shown as images).",
+      "supports": {},
+      "retrieved_at": "2026-11-29"
     }
   ],
-  "city_exceptions": [],
+  "city_exceptions": [
+    {
+      "city_id": "CN/xining",
+      "reason": "Dongguan Grand Mosque publishes its own monthly five-prayer timetable (as images on a local news site); method unknown."
+    }
+  ],
   "findings": [],
   "qwen_judgment": {
-    "confidence": "low",
-    "reasoning": "The China Islamic Association is the national Muslim body, but no prayer timetable or calculation method published by it, or by any regional Hui/Uyghur association or mosque, was found.",
+    "confidence": "medium",
+    "reasoning": "The CIA's own site shows it publishes only a yearly Gregorian/lunar/Hijri calendar, no prayer times; no provincial association or Niujie timetable was found. The only nationwide timetable found is an unofficial community one on islam.org.hk, and one mosque (Xining Dongguan) publishes its own timetable images.",
     "doubts": [
-      "No page of chinaislam.net.cn (incl. its Islamic calendar page /web/calendar/list.shtml) shows prayer times or a method.",
-      "Regional bodies (e.g. Xinjiang, Ningxia, Gansu Islamic associations) and large mosques may publish their own timetables; none found, so regional variation is unknown, not ruled out.",
-      "Xinjiang cities (Urumqi, Kashgar, Yingxia) officially use Beijing time while many Uyghurs use local Urumqi time; which clock local timetables use is unknown.",
-      "Highest major-city latitude 47.3 (Qiqihar, Hegang): any high-latitude rule is unknown."
+      "No primary source shows any Chinese body (CIA, Xinjiang/Ningxia/Gansu/Beijing associations, Niujie mosque) publishing a computed timetable or method; mosque timetables appear to circulate as images/WeChat posts, not indexed web text.",
+      "a2 (islam.org.hk) is an unofficial community site; that its table was compiled by the Sina blog author 愙一斋 is inferred (both describe a national table for 2,400-2,500 counties), not stated.",
+      "The blog's statement that most places have no lat/long-computed timetable is dated and secondary.",
+      "Xinjiang: whether local timetables use Beijing time (UTC+8) or Xinjiang time (UTC+6) remains unknown.",
+      "The iHadis Karachi sentence was dropped: it is template text of an app site, not evidence of Chinese practice."
     ],
     "contested": true
   }

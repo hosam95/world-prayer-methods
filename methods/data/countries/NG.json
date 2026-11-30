@@ -7,7 +7,7 @@
     "dir": "data\\runs\\claude-authority",
     "attempts": 1,
     "secs": null,
-    "split_at_utc": "2026-11-29T09:25:49Z"
+    "split_at_utc": "2026-11-30T03:23:31Z"
    },
    "schema_errors": [],
    "qwen": {
@@ -34,6 +34,19 @@
       "cities": [],
       "community": "Sunni",
       "official_timetable_url": null
+     },
+     {
+      "id": "a3",
+      "name": "Abuja National Mosque (ANM), Management Board",
+      "name_original": null,
+      "type": "official_timetable_publisher",
+      "scope": "city_list",
+      "regions": [],
+      "cities": [
+       "NG/abuja"
+      ],
+      "community": "Sunni",
+      "official_timetable_url": "https://abujanationalmosque.org/"
      }
     ],
     "claims": [
@@ -72,9 +85,50 @@
       "quote_gloss_en": null,
       "supports": {},
       "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a3",
+      "about": "authority_scope",
+      "source_url": "https://abujanationalmosque.org/about-us/",
+      "source_type": "primary",
+      "publisher": "Abuja National Mosque",
+      "quote": "national institution and a symbol of unity for the Nigerian Muslim Ummah",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a3",
+      "about": "usage",
+      "source_url": "https://abujanationalmosque.org/about-us/",
+      "source_type": "primary",
+      "publisher": "Abuja National Mosque",
+      "quote": "President-General of the Nigerian Supreme Council for Islamic Affairs to initiate action for the construction of the mosque.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
+     },
+     {
+      "authority_id": "a3",
+      "about": "timetable",
+      "source_url": "https://abujanationalmosque.org/",
+      "source_type": "primary",
+      "publisher": "Abuja National Mosque",
+      "quote": "Today's Prayer Times",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-11-29"
      }
     ],
-    "city_exceptions": [],
+    "city_exceptions": [
+     {
+      "city_id": "NG/abuja",
+      "reason": "The Abuja National Mosque (NSCIA's address is the National Mosque Complex) publishes its own daily server-rendered timetable for Abuja with adhan and iqamah times."
+     }
+    ],
     "findings": [
      {
       "category": "edge_case",
@@ -82,19 +136,18 @@
       "source_url": "https://threadreaderapp.com/thread/1141376808899809280.html",
       "quote": "Timing committee , Timing chapter and Astro Qiblah calendars in Nigeria use 65 minutes after sunset.",
       "quote_language": "en",
-      "why": "Secondary (a 2019 X thread by @Simwal): unnamed Nigerian 'Timing committee' / 'Astro Qiblah' calendars reportedly set Isha at 65 minutes after sunset; no primary source for these groups was found."
+      "why": "Secondary (2019 X thread by @Simwal): unidentified Nigerian 'Timing committee'/'Astro Qiblah' calendars reportedly put Isha 65 min after sunset; differs from the ~72 min (Isha ~17.5 deg) shown by the Abuja National Mosque."
      }
     ],
     "qwen_judgment": {
      "confidence": "medium",
-     "reasoning": "NSCIA's own site calls it the apex Islamic authority in Nigeria (President-General: the Sultan of Sokoto), but it states its role only for moon sighting/Ramadan; no daily prayer timetable or method from NSCIA, JNI, the Sultanate Council or the Abuja National Mosque was found. a1 is a private site kept only because the old answer used it.",
+     "reasoning": "NSCIA calls itself the apex Islamic authority (Sultan of Sokoto as President-General) but publishes only moon-sighting decisions, no prayer timetable or method. The only institutional daily timetable found is the Abuja National Mosque's (NSCIA-linked, Maliki), which states no method.",
      "doubts": [
-      "No Nigerian religious body was found to publish a daily prayer timetable or calculation method; NSCIA (a2) is recorded as the national authority with null parameters.",
-      "a1 (prayertimesnigeria.com) is a private website/app, not a religious body; its site timed out again (connection failed), so only its Play Store listing could be read. Kept under id a1 per the id rule; scope changed to community.",
-      "Jama'atu Nasril Islam (JNI, north) and the League of Imams and Alfas in Yorubaland (south-west) act regionally, mainly on moon sighting; neither was found to publish prayer timetables, so they are not listed.",
-      "A secondary 2019 thread says unnamed Nigerian 'Timing committee' and 'Astro Qiblah' calendars put Isha at 65 minutes after sunset; these groups could not be identified (Astro-Quiblah Initiative is mentioned in a 2015 Daily Trust article on PressReader that could not be read).",
-      "North/south or Sokoto-emirate differences in local mosque practice remain unverified; no city exceptions recorded.",
-      "Hausa and Yoruba searches returned only news on Eid/moon sighting, no timetables."
+      "No Nigerian body (NSCIA, JNI, Sultanate Council, MUSWEN, NASFAT, Ansar-Ud-Deen) was found to publish a prayer-time method or national timetable after English, Hausa and Arabic searches; nscia.com.ng site search for 'prayer time' returns nothing.",
+      "a1 is a private Netlify JavaScript site (no server-rendered text even in the Wayback copy, live site times out); kept only under the id rule, not a religious body.",
+      "a3 (Abuja National Mosque) is a single mosque; its timetable is server-rendered but changes daily, so the timetable quote is generic and its numbers must be checked against an archived copy.",
+      "The ANM homepage timetable appears generated by its website theme; whether the mosque's Religious Affairs Committee chose the method is unknown.",
+      "North/south and Sokoto-emirate practice remain unverified; an unidentified 'Timing committee'/'Astro Qiblah' calendar tradition reportedly uses Isha = sunset + 65 min (secondary)."
      ],
      "contested": false
     }
@@ -132,7 +185,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-11-29T09:25:50Z"
+     "split_at_utc": "2026-11-30T03:23:31Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -146,7 +199,7 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "Only text readable: the Play Store listing says 'Maliki standard method' with manual adjustments; no angles, Asr shadow rule, offsets or high-latitude rule are stated. Asr not filled (earlier 'standard' was an inference)."
+      "notes": "Only readable text: the Play Store listing says 'Maliki standard method' with manual adjustments; no angles, Asr shadow rule, offsets or high-latitude rule stated. The site is a JavaScript app (not readable by plain HTTP, also not in the Wayback copy)."
      },
      "official_timetable_url": "https://prayertimesnigeria.com/",
      "claims": [
@@ -166,10 +219,10 @@
      "findings": [],
      "qwen_judgment": {
       "confidence": "low",
-      "reasoning": "Private site; its own pages are unreachable and the app listing names only a 'Maliki standard method' without parameters.",
+      "reasoning": "Private site; its own pages are unreadable without JavaScript and the app listing names only a 'Maliki standard method'.",
       "doubts": [
        "Fajr, Isha, Asr school and offsets unknown.",
-       "prayertimesnigeria.com timed out; its methodology page could not be read."
+       "Not a religious body."
       ],
       "contested": false
      }
@@ -220,7 +273,7 @@
      "dir": "data\\runs\\claude-params",
      "attempts": 1,
      "secs": null,
-     "split_at_utc": "2026-11-29T09:16:08Z"
+     "split_at_utc": "2026-11-30T03:23:31Z"
     },
     "schema_errors": [],
     "qwen": {
@@ -234,7 +287,7 @@
       "asr_school": null,
       "high_latitude_rule": null,
       "offsets_min": null,
-      "notes": "NSCIA publishes no prayer-time method or daily timetable on its site; its stated role is moon sighting and Ramadan announcements. Max latitude 13 N, so no high-latitude rule is needed."
+      "notes": "NSCIA publishes no prayer-time method or daily timetable; its stated role is moon sighting and Ramadan announcements. Its address is the National Mosque Complex, Abuja (see a3 for the mosque's timetable). Max latitude 13 N, so no high-latitude rule is needed."
      },
      "official_timetable_url": null,
      "claims": [
@@ -258,15 +311,76 @@
        "source_url": "https://threadreaderapp.com/thread/1141376808899809280.html",
        "quote": "Timing committee , Timing chapter and Astro Qiblah calendars in Nigeria use 65 minutes after sunset.",
        "quote_language": "en",
-       "why": "Secondary (a 2019 X thread by @Simwal): unnamed Nigerian 'Timing committee' / 'Astro Qiblah' calendars reportedly set Isha at 65 minutes after sunset; no primary source for these groups was found."
+       "why": "Secondary (2019 X thread by @Simwal): unidentified Nigerian 'Timing committee'/'Astro Qiblah' calendars reportedly put Isha 65 min after sunset; differs from the ~72 min (Isha ~17.5 deg) shown by the Abuja National Mosque."
       }
      ],
      "qwen_judgment": {
       "confidence": "low",
       "reasoning": "The national body is documented but states no prayer-time parameters.",
       "doubts": [
-       "Fajr, Isha, Asr school and offsets unknown; Maliki fiqh (Asr shadow 1x) is common in Nigeria but no NSCIA text states it.",
-       "Unverified secondary claim: Nigerian 'Timing committee'/'Astro Qiblah' calendars use Isha 65 min after sunset (see finding)."
+       "Fajr, Isha, Asr school and offsets unknown; no NSCIA text on prayer-time calculation found (site search empty)."
+      ],
+      "contested": false
+     }
+    },
+    "earlier_claims": []
+   },
+   "a3": {
+    "run": {
+     "dir": "data\\runs\\claude-params",
+     "attempts": 1,
+     "secs": null,
+     "split_at_utc": "2026-11-30T03:23:31Z"
+    },
+    "schema_errors": [],
+    "qwen": {
+     "authority_id": "a3",
+     "parameters": {
+      "fajr_angle": null,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "maghrib_angle": null,
+      "maghrib_interval_min": null,
+      "asr_school": null,
+      "high_latitude_rule": null,
+      "offsets_min": null,
+      "notes": "Back-calculation (Claude, own solar code, lat 9.06 N lon 7.49 E, UTC+1) of the mosque's timetable for 2026-11-29 (Fajr 5:08, Sunrise 6:29, Zuhr 12:18, Asr 3:39, Maghrib 6:08, Isha 7:20): Fajr at sun altitude -19.4, Isha at -17.7, Asr shadow ratio 1.01 (standard), Maghrib at -1.0 (about sunset +1 min). This matches the Egyptian General Authority of Survey pattern (19.5/17.5) used by many generic sites; it is an inference from one day, not a stated method. The mosque states it follows the Maliki madhab (no text states the Asr shadow rule). Iqamah is shown 10 min after each adhan time."
+     },
+     "official_timetable_url": "https://abujanationalmosque.org/",
+     "claims": [
+      {
+       "authority_id": "a3",
+       "about": "timetable",
+       "source_url": "https://abujanationalmosque.org/",
+       "source_type": "primary",
+       "publisher": "Abuja National Mosque",
+       "quote": "Today's Prayer Times",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      },
+      {
+       "authority_id": "a3",
+       "about": "usage",
+       "source_url": "https://abujanationalmosque.org/about-us/",
+       "source_type": "primary",
+       "publisher": "Abuja National Mosque",
+       "quote": "The prayer and worship as lead in the Mosque are primarily in accordance with the Maliki Madhab",
+       "quote_language": "en",
+       "quote_gloss_en": null,
+       "supports": {},
+       "retrieved_at": "2026-11-29"
+      }
+     ],
+     "findings": [],
+     "qwen_judgment": {
+      "confidence": "low",
+      "reasoning": "The mosque publishes a dated, server-rendered daily timetable for Abuja but states no angles or offsets; values are back-calculated only.",
+      "doubts": [
+       "No stated Fajr/Isha angle, Asr rule or offsets; the back-calculated 19.5/17.5 pattern and standard Asr come from one day (2026-11-29) and should be confirmed on more dates.",
+       "The timetable is likely produced by the website theme or a third-party calculation, not necessarily set by the mosque's scholars.",
+       "Page shows only today's row; an archived copy is needed for the timetable comparison."
       ],
       "contested": false
      }
@@ -300,7 +414,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "Only text readable: the Play Store listing says 'Maliki standard method' with manual adjustments; no angles, Asr shadow rule, offsets or high-latitude rule are stated. Asr not filled (earlier 'standard' was an inference)."
+     "notes": "Only readable text: the Play Store listing says 'Maliki standard method' with manual adjustments; no angles, Asr shadow rule, offsets or high-latitude rule stated. The site is a JavaScript app (not readable by plain HTTP, also not in the Wayback copy)."
     }
    },
    {
@@ -322,7 +436,31 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "NSCIA publishes no prayer-time method or daily timetable on its site; its stated role is moon sighting and Ramadan announcements. Max latitude 13 N, so no high-latitude rule is needed."
+     "notes": "NSCIA publishes no prayer-time method or daily timetable; its stated role is moon sighting and Ramadan announcements. Its address is the National Mosque Complex, Abuja (see a3 for the mosque's timetable). Max latitude 13 N, so no high-latitude rule is needed."
+    }
+   },
+   {
+    "id": "a3",
+    "name": "Abuja National Mosque (ANM), Management Board",
+    "name_original": null,
+    "type": "official_timetable_publisher",
+    "scope": "city_list",
+    "regions": [],
+    "cities": [
+     "NG/abuja"
+    ],
+    "community": "Sunni",
+    "official_timetable_url": "https://abujanationalmosque.org/",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Back-calculation (Claude, own solar code, lat 9.06 N lon 7.49 E, UTC+1) of the mosque's timetable for 2026-11-29 (Fajr 5:08, Sunrise 6:29, Zuhr 12:18, Asr 3:39, Maghrib 6:08, Isha 7:20): Fajr at sun altitude -19.4, Isha at -17.7, Asr shadow ratio 1.01 (standard), Maghrib at -1.0 (about sunset +1 min). This matches the Egyptian General Authority of Survey pattern (19.5/17.5) used by many generic sites; it is an inference from one day, not a stated method. The mosque states it follows the Maliki madhab (no text states the Asr shadow rule). Iqamah is shown 10 min after each adhan time."
     }
    }
   ],
@@ -364,6 +502,42 @@
     "retrieved_at": "2026-11-29"
    },
    {
+    "authority_id": "a3",
+    "about": "authority_scope",
+    "source_url": "https://abujanationalmosque.org/about-us/",
+    "source_type": "primary",
+    "publisher": "Abuja National Mosque",
+    "quote": "national institution and a symbol of unity for the Nigerian Muslim Ummah",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "usage",
+    "source_url": "https://abujanationalmosque.org/about-us/",
+    "source_type": "primary",
+    "publisher": "Abuja National Mosque",
+    "quote": "President-General of the Nigerian Supreme Council for Islamic Affairs to initiate action for the construction of the mosque.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://abujanationalmosque.org/",
+    "source_type": "primary",
+    "publisher": "Abuja National Mosque",
+    "quote": "Today's Prayer Times",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
     "authority_id": "a1",
     "about": "parameters",
     "source_url": "https://play.google.com/store/apps/details?id=com.prayertimesnigeria.app",
@@ -382,6 +556,30 @@
     "source_type": "primary",
     "publisher": "Nigerian Supreme Council for Islamic Affairs",
     "quote": "The organisation is, inter alia, responsible for the official announcement of commencement and termination of the Ramadan fast or moon sighting in Nigeria.",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "timetable",
+    "source_url": "https://abujanationalmosque.org/",
+    "source_type": "primary",
+    "publisher": "Abuja National Mosque",
+    "quote": "Today's Prayer Times",
+    "quote_language": "en",
+    "quote_gloss_en": null,
+    "supports": {},
+    "retrieved_at": "2026-11-29"
+   },
+   {
+    "authority_id": "a3",
+    "about": "usage",
+    "source_url": "https://abujanationalmosque.org/about-us/",
+    "source_type": "primary",
+    "publisher": "Abuja National Mosque",
+    "quote": "The prayer and worship as lead in the Mosque are primarily in accordance with the Maliki Madhab",
     "quote_language": "en",
     "quote_gloss_en": null,
     "supports": {},
@@ -442,7 +640,12 @@
     "from_earlier_run": true
    }
   ],
-  "city_exceptions": [],
+  "city_exceptions": [
+   {
+    "city_id": "NG/abuja",
+    "reason": "The Abuja National Mosque (NSCIA's address is the National Mosque Complex) publishes its own daily server-rendered timetable for Abuja with adhan and iqamah times."
+   }
+  ],
   "findings": [
    {
     "category": "edge_case",
@@ -450,30 +653,31 @@
     "source_url": "https://threadreaderapp.com/thread/1141376808899809280.html",
     "quote": "Timing committee , Timing chapter and Astro Qiblah calendars in Nigeria use 65 minutes after sunset.",
     "quote_language": "en",
-    "why": "Secondary (a 2019 X thread by @Simwal): unnamed Nigerian 'Timing committee' / 'Astro Qiblah' calendars reportedly set Isha at 65 minutes after sunset; no primary source for these groups was found."
+    "why": "Secondary (2019 X thread by @Simwal): unidentified Nigerian 'Timing committee'/'Astro Qiblah' calendars reportedly put Isha 65 min after sunset; differs from the ~72 min (Isha ~17.5 deg) shown by the Abuja National Mosque."
    }
   ],
   "qwen_judgment": {
    "confidence": "low",
-   "reasoning": "authorities: NSCIA's own site calls it the apex Islamic authority in Nigeria (President-General: the Sultan of Sokoto), but it states its role only for moon sighting/Ramadan; no daily prayer timetable or method from NSCIA, JNI, the Sultanate Council or the Abuja National Mosque was found. a1 is a private site kept only because the old answer used it. | a1: Private site; its own pages are unreachable and the app listing names only a 'Maliki standard method' without parameters. | a2: The national body is documented but states no prayer-time parameters.",
+   "reasoning": "authorities: NSCIA calls itself the apex Islamic authority (Sultan of Sokoto as President-General) but publishes only moon-sighting decisions, no prayer timetable or method. The only institutional daily timetable found is the Abuja National Mosque's (NSCIA-linked, Maliki), which states no method. | a1: Private site; its own pages are unreadable without JavaScript and the app listing names only a 'Maliki standard method'. | a2: The national body is documented but states no prayer-time parameters. | a3: The mosque publishes a dated, server-rendered daily timetable for Abuja but states no angles or offsets; values are back-calculated only.",
    "doubts": [
-    "No Nigerian religious body was found to publish a daily prayer timetable or calculation method; NSCIA (a2) is recorded as the national authority with null parameters.",
-    "a1 (prayertimesnigeria.com) is a private website/app, not a religious body; its site timed out again (connection failed), so only its Play Store listing could be read. Kept under id a1 per the id rule; scope changed to community.",
-    "Jama'atu Nasril Islam (JNI, north) and the League of Imams and Alfas in Yorubaland (south-west) act regionally, mainly on moon sighting; neither was found to publish prayer timetables, so they are not listed.",
-    "A secondary 2019 thread says unnamed Nigerian 'Timing committee' and 'Astro Qiblah' calendars put Isha at 65 minutes after sunset; these groups could not be identified (Astro-Quiblah Initiative is mentioned in a 2015 Daily Trust article on PressReader that could not be read).",
-    "North/south or Sokoto-emirate differences in local mosque practice remain unverified; no city exceptions recorded.",
-    "Hausa and Yoruba searches returned only news on Eid/moon sighting, no timetables.",
+    "No Nigerian body (NSCIA, JNI, Sultanate Council, MUSWEN, NASFAT, Ansar-Ud-Deen) was found to publish a prayer-time method or national timetable after English, Hausa and Arabic searches; nscia.com.ng site search for 'prayer time' returns nothing.",
+    "a1 is a private Netlify JavaScript site (no server-rendered text even in the Wayback copy, live site times out); kept only under the id rule, not a religious body.",
+    "a3 (Abuja National Mosque) is a single mosque; its timetable is server-rendered but changes daily, so the timetable quote is generic and its numbers must be checked against an archived copy.",
+    "The ANM homepage timetable appears generated by its website theme; whether the mosque's Religious Affairs Committee chose the method is unknown.",
+    "North/south and Sokoto-emirate practice remain unverified; an unidentified 'Timing committee'/'Astro Qiblah' calendar tradition reportedly uses Isha = sunset + 65 min (secondary).",
     "Fajr, Isha, Asr school and offsets unknown.",
-    "prayertimesnigeria.com timed out; its methodology page could not be read.",
-    "Fajr, Isha, Asr school and offsets unknown; Maliki fiqh (Asr shadow 1x) is common in Nigeria but no NSCIA text states it.",
-    "Unverified secondary claim: Nigerian 'Timing committee'/'Astro Qiblah' calendars use Isha 65 min after sunset (see finding)."
+    "Not a religious body.",
+    "Fajr, Isha, Asr school and offsets unknown; no NSCIA text on prayer-time calculation found (site search empty).",
+    "No stated Fajr/Isha angle, Asr rule or offsets; the back-calculated 19.5/17.5 pattern and standard Asr come from one day (2026-11-29) and should be confirmed on more dates.",
+    "The timetable is likely produced by the website theme or a third-party calculation, not necessarily set by the mosque's scholars.",
+    "Page shows only today's row; an archived copy is needed for the timetable comparison."
    ],
    "contested": false,
    "contested_doubts": []
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T18:52:15Z",
+  "computed_at_utc": "2026-11-30T03:24:17Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a2)",
   "authorities": {
@@ -492,7 +696,7 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "Only text readable: the Play Store listing says 'Maliki standard method' with manual adjustments; no angles, Asr shadow rule, offsets or high-latitude rule are stated. Asr not filled (earlier 'standard' was an inference)."
+     "notes": "Only readable text: the Play Store listing says 'Maliki standard method' with manual adjustments; no angles, Asr shadow rule, offsets or high-latitude rule stated. The site is a JavaScript app (not readable by plain HTTP, also not in the Wayback copy)."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -513,7 +717,28 @@
      "asr_school": null,
      "high_latitude_rule": null,
      "offsets_min": null,
-     "notes": "NSCIA publishes no prayer-time method or daily timetable on its site; its stated role is moon sighting and Ramadan announcements. Max latitude 13 N, so no high-latitude rule is needed."
+     "notes": "NSCIA publishes no prayer-time method or daily timetable; its stated role is moon sighting and Ramadan announcements. Its address is the National Mosque Complex, Abuja (see a3 for the mosque's timetable). Max latitude 13 N, so no high-latitude rule is needed."
+    },
+    "parameters_filled": {},
+    "parameters_unsupported": [],
+    "aladhan_equivalent": null
+   },
+   "a3": {
+    "tier": "T4",
+    "reasons": [
+     "no Fajr/Isha parameters"
+    ],
+    "scope": "city_list",
+    "parameters": {
+     "fajr_angle": null,
+     "isha_angle": null,
+     "isha_interval_min": null,
+     "maghrib_angle": null,
+     "maghrib_interval_min": null,
+     "asr_school": null,
+     "high_latitude_rule": null,
+     "offsets_min": null,
+     "notes": "Back-calculation (Claude, own solar code, lat 9.06 N lon 7.49 E, UTC+1) of the mosque's timetable for 2026-11-29 (Fajr 5:08, Sunrise 6:29, Zuhr 12:18, Asr 3:39, Maghrib 6:08, Isha 7:20): Fajr at sun altitude -19.4, Isha at -17.7, Asr shadow ratio 1.01 (standard), Maghrib at -1.0 (about sunset +1 min). This matches the Egyptian General Authority of Survey pattern (19.5/17.5) used by many generic sites; it is an inference from one day, not a stated method. The mosque states it follows the Maliki madhab (no text states the Asr shadow rule). Iqamah is shown 10 min after each adhan time."
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
@@ -521,7 +746,7 @@
    }
   },
   "claim_status_counts": {
-   "verified": 5,
+   "verified": 10,
    "unreadable": 4
   },
   "claims": [
@@ -556,6 +781,36 @@
     "supports": []
    },
    {
+    "source_url": "https://abujanationalmosque.org/about-us/",
+    "domain": "abujanationalmosque.org",
+    "source_type": "primary",
+    "about": "authority_scope",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://abujanationalmosque.org/about-us/",
+    "domain": "abujanationalmosque.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://abujanationalmosque.org/",
+    "domain": "abujanationalmosque.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
     "source_url": "https://play.google.com/store/apps/details?id=com.prayertimesnigeria.app",
     "domain": "google.com",
     "source_type": "secondary",
@@ -571,6 +826,26 @@
     "source_type": "primary",
     "about": "usage",
     "authority_id": "a2",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://abujanationalmosque.org/",
+    "domain": "abujanationalmosque.org",
+    "source_type": "primary",
+    "about": "timetable",
+    "authority_id": "a3",
+    "status": "verified",
+    "reasons": [],
+    "supports": []
+   },
+   {
+    "source_url": "https://abujanationalmosque.org/about-us/",
+    "domain": "abujanationalmosque.org",
+    "source_type": "primary",
+    "about": "usage",
+    "authority_id": "a3",
     "status": "verified",
     "reasons": [],
     "supports": []

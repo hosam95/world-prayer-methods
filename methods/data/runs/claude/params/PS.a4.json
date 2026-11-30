@@ -1,0 +1,39 @@
+{
+ "authority_id": "a4",
+ "parameters": {
+  "fajr_angle": null,
+  "isha_angle": null,
+  "isha_interval_min": null,
+  "maghrib_angle": null,
+  "maghrib_interval_min": null,
+  "asr_school": null,
+  "high_latitude_rule": null,
+  "offsets_min": null,
+  "notes": "Jordan's own method belongs to the JO record (not re-researched here). awqaf.gov.jo/ar/Pages/PrayerTime lists Al-Quds (option 33) in its city selector, but Al-Quds rows load only by ASP.NET postback; the default plain-HTTP rows are for Amman."
+ },
+ "official_timetable_url": "https://awqaf.gov.jo/ar/Pages/PrayerTime",
+ "claims": [
+  {
+   "authority_id": "a4",
+   "about": "timetable",
+   "source_url": "https://awqaf.gov.jo/ar/Pages/PrayerTime",
+   "source_type": "primary",
+   "publisher": "Ministry of Awqaf, Islamic Affairs and Holy Places (Jordan)",
+   "quote": "الرويشد القدس",
+   "quote_language": "ar",
+   "quote_gloss_en": "The last two entries of the city selector on the Jordanian ministry's prayer-times page: Ruwaished, Al-Quds (Jerusalem).",
+   "supports": {},
+   "retrieved_at": "2026-11-30"
+  }
+ ],
+ "findings": [],
+ "qwen_judgment": {
+  "confidence": "low",
+  "reasoning": "Jordan's ministry offers Al-Quds on its prayer-times page, but its use in Jerusalem versus the Palestinian calendar is unconfirmed.",
+  "doubts": [
+   "Whether Jerusalem mosques follow Jordan's table or the Palestinian 'Al-Aqsa timing' is unresolved.",
+   "Al-Quds rows are not reachable by plain GET."
+  ],
+  "contested": true
+ }
+}

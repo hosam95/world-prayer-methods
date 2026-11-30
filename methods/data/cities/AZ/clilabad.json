@@ -56,7 +56,7 @@
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T18:52:23Z",
+  "computed_at_utc": "2026-11-30T03:24:27Z",
   "authority_id": "a1",
   "authority_name": "Caucasus Muslims Board (Qafqaz Müsəlmanları İdarəsi, QMİ)",
   "parameters": {
@@ -68,7 +68,7 @@
    "asr_school": null,
    "high_latitude_rule": null,
    "offsets_min": null,
-   "notes": "QMİ's own site (qafqazislam.com, sections 123/124) publishes the daily and Ramadan timetables but contains no statement of the calculation method (no angles, offsets or high-latitude rule found). Observations from two secondary sites that explicitly mirror the QMİ calendar (metbuat.az/namaz: 'vaxtlar QMİ rəsmi namaz təqvimi əsasındadır'; namaz.minber.az/baki): published QMİ times are consistently ≈12 min LATER than 18°-based imsak (fajr), ≈12 min LATER than sunset (maghrib), and İşa is exactly 61 min after the published Məğrib on every day checked (e.g. Bakı 13.10.2026: Məğrib 18:17, İşa 19:18; Gəncə: 18:31, 19:32), while Əsr is ≈45 min later than standard 1x-shadow asr (Bakı 16:20 vs 15:35 standard), consistent with a Hanafi 2x-shadow choice. These patterns are unconfirmed by any primary QMİ source. Ramadan special calendar is compiled for Baku/Abşeron time only (primary quote in claims). No Ramadan change to Isha interval observed (61-min gap holds in Oct; Ramadan page not fetchable). No high-latitude rule needed/published (max |latitude| 41.2)."
+   "notes": "QMİ states no angles, offsets or method anywhere I found (site, fatwas, news; az/ru/fa searches). INFERENCE ONLY, owner decides: QMİ's own Baku table for November 2026 (JPEG https://qafqazislam.com/teqvim/2026/Baki/11.jpg; columns İmsak vaxtı, Sübh azanı, Gün çıxır, Zöhr azanı, Əsr azanı, Gün batır, Məğrib azanı, İşa azanı, Gecə yarısı) compared with my own astronomical computation for Baku (40.41N 49.87E, UTC+4): İmsak = Sübh azanı - 5 min every day; Sübh azanı fits a ~16 deg depression (1 Nov 05:49 vs 05:49; 30 Nov 06:18 vs 06:17); 'Gün batır' equals astronomical sunset (17:37, 17:15); Məğrib azanı is 14-16 min after that sunset (17:52, 17:31), about a 3.5-4 deg depression, i.e. a Ja'fari (Shia) Maghrib convention; İşa azanı fits ~14-15 deg (18:53, 18:35); Əsr azanı fits the 2x-shadow time (15:56 vs 15:57; 15:34 vs 15:35); Gecə yarısı is the midpoint of sunset and Sübh (Ja'fari midnight). The earlier note 'Isha = Maghrib + 61 min' is wrong: the gap grows from 61 to 64 min over November. Ramadan: Report.az quotes imsak 06.04 and iftar 18.20 for 1 Ramadan 2026 (19 Feb 2026, Baku); computed sunset that day is 18:20, so the Ramadan iftar appears to be at sunset, not at the later Məğrib azanı. Metbuat.az's 'Məğrib' column copies QMİ's Məğrib azanı (17:31 on 30 Nov) although its own explanatory text says Maghrib starts at sunset. No high-latitude rule needed (max lat 41.2)."
   },
   "tier": "T4",
   "reasons": [
@@ -103,6 +103,8 @@
   "agreement": "contested",
   "certainty": "low",
   "needs_human": true,
-  "flags": []
+  "flags": [
+   "Qwen: contested (authorities: QMİ's monthly timetable exists only as JPEG images (e.g. https://qafqazislam.com/teqvim/2026/Baki/11.jpg via print_teqvim.php?sheher=1&il=2026&ay=11); qafqazislam.com has no text version.; authorities: The fatwa quotes come from Report.az news coverage, not from a page on qafqazislam.com.; authorities: İslam Evi's Sunni identity is inferred from its fiqh texts (Asr at 1x shadow, Maghr)"
+  ]
  }
 }

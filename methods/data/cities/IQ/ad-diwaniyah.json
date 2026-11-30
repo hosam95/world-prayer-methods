@@ -75,30 +75,23 @@
  },
  "earlier_claims": [],
  "script_judgment": {
-  "computed_at_utc": "2026-11-29T18:52:32Z",
+  "computed_at_utc": "2026-11-30T03:24:37Z",
   "authority_id": "a1",
-  "authority_name": "Office of the Supreme Religious Authority (Marja'iyya) in Najaf al-Ashraf, publishing prayer times via the Astronomical Research Center (A.R.C.)",
+  "authority_name": "Office of Grand Ayatollah al-Sistani (Supreme Shia Marja'iyya), Najaf, with its Astronomical Research Center (A.R.C., nojumi.org)",
   "parameters": {
    "fajr_angle": 18,
    "isha_angle": null,
    "isha_interval_min": null,
-   "maghrib_angle": null,
+   "maghrib_angle": 4.5,
    "maghrib_interval_min": null,
    "asr_school": null,
    "high_latitude_rule": null,
-   "offsets_min": {
-    "fajr": 15,
-    "sunrise": 0,
-    "dhuhr": 0,
-    "asr": 0,
-    "maghrib": 0,
-    "isha": 0
-   },
-   "notes": "The 15-minute Fajr value is an optional religious precaution (ihtiyat) that makes the time LATER (+15), described by the US office of the same Marja'iyya as 'approximately 15 minutes', equivalent to a 16-degree angle. Isha angle/interval, Maghrib rule, Asr school, and high-latitude rule could not be verified within budget: nojumi.org (the authority's own site, English and Arabic) is JavaScript-rendered and only page titles could be retrieved; no static methodology page or PDF calendar was found. The Arabic timetable UI lists غروب (sunset) and المغرب (Maghrib) as separate rows, suggesting Maghrib is computed after sunset, but no value was stated."
+   "offsets_min": null,
+   "notes": "Fajr 18 and Maghrib 4.5 deg are the default parameters on the A.R.C. (nojumi.org) prayer-time tool. The office's 1447 AH city timetables list Imsak (10 min before Fajr), Fajr, sunrise, Dhuhr, Maghrib and Shar'i midnight (midpoint sunset-Fajr); they have no Asr or Isha row. A 15-minute later Fajr is described (imam-us.org; Baghdad PDF footnote; nojumi 'a few minutes precaution') as an optional precaution for those not satisfied with the common view, so it is not stored as an offset. Own check of the Baghdad 1447 PDF: Fajr matches 18 deg to the minute; Maghrib is within about 1-2 min of a 4-4.5 deg depression."
   },
   "tier": "T4",
   "reasons": [
-   "inherits a1 from the country (T3)",
+   "inherits a1 from the country (T2)",
    "a1 is community scope and does not list this city: capped at the country tier (T4)"
   ],
   "flags": [
@@ -151,7 +144,7 @@
   "flags": [
    "Qwen edge case: sectarian_split",
    "a city claim was rejected (quote not in source)",
-   "Qwen: contested (authorities: nojumi.org prayer-times pages are JavaScript-rendered, so no verbatim quote could be taken from the primary Shia source itself.; authorities: It is unverified whether Dar al-Ifta al-Iraqiyya (h-iftaa.com) actually publishes a prayer timetable; no such page was found on its site.; authorities: It is unclear whether Iraq's government waqf bodies (e.g., Iraqi Sunni Waqf Directorate) publ)"
+   "Qwen: contested (authorities: Sunni Endowment (sunniaffairs.gov.iq) and Shia Endowment sites did not resolve from here; no timetable or method of theirs was read.; authorities: Dar al-Ifta (a2) is kept as a Sunni community fatwa body: its site has fatwas and moon-sighting notices but no timetable, and ar.wikipedia says it was abolished as an institution in 1976 (the Mufti post remained).; authorities: No evidence )"
   ]
  }
 }

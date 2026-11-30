@@ -1,0 +1,93 @@
+{
+  "authority_id": "a1",
+  "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": null,
+    "isha_interval_min": null,
+    "maghrib_angle": 4.5,
+    "maghrib_interval_min": null,
+    "asr_school": null,
+    "high_latitude_rule": null,
+    "offsets_min": null,
+    "notes": "Fajr 18 and Maghrib 4.5 deg are the default parameters on the A.R.C. (nojumi.org) prayer-time tool. The office's 1447 AH city timetables list Imsak (10 min before Fajr), Fajr, sunrise, Dhuhr, Maghrib and Shar'i midnight (midpoint sunset-Fajr); they have no Asr or Isha row. A 15-minute later Fajr is described (imam-us.org; Baghdad PDF footnote; nojumi 'a few minutes precaution') as an optional precaution for those not satisfied with the common view, so it is not stored as an offset. Own check of the Baghdad 1447 PDF: Fajr matches 18 deg to the minute; Maghrib is within about 1-2 min of a 4-4.5 deg depression."
+  },
+  "official_timetable_url": "https://www.sistani.org/arabic/archive/26953/",
+  "claims": [
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://english.nojumi.org/prayertimes",
+      "source_type": "primary",
+      "publisher": "Astronomical Research Center (nojumi.org), affiliate of the Sistani office",
+      "quote": "Dawn angle 18 Maghrib angle 4.5",
+      "quote_language": "en",
+      "quote_gloss_en": "Default dawn angle 18, Maghrib angle 4.5 in the prayer-time calculator.",
+      "supports": {
+        "fajr_angle": 18,
+        "maghrib_angle": 4.5
+      },
+      "retrieved_at": "2026-11-30"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://imam-us.org/prayer-time-apps",
+      "source_type": "secondary",
+      "publisher": "I.M.A.M. Foundation",
+      "quote": "The standard utilized by the Office in Najaf al-Ashraf determines the onset of dawn based on the widely accepted astronomical calculation of an 18-degree angle. Because establishing the exact entry of prayer time remains the personal responsibility of each individual believer (mukallaf), those who wish to practice religious precaution (ihtiyat) may choose to delay their Fajr prayer by approximately 15 minutes. This adjustment corresponds to a 16-degree angle, which is the calculation method adopted by certain other Islamic astronomical centers.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {
+        "fajr_angle": 18
+      },
+      "retrieved_at": "2026-11-30"
+    },
+    {
+      "authority_id": "a1",
+      "about": "parameters",
+      "source_url": "https://english.nojumi.org/prayertimes",
+      "source_type": "primary",
+      "publisher": "Astronomical Research Center (nojumi.org)",
+      "quote": "شايسته است براى اذان صبح چند دقیقه احتیاط شود",
+      "quote_language": "fa",
+      "quote_gloss_en": "It is advisable to take a few minutes of precaution for the Fajr adhan.",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.sistani.org/files-new/Imsakyat/1447h//Ims-Baghdad-1447h.pdf",
+      "source_type": "primary",
+      "publisher": "Office of al-Sistani (sistani.org)",
+      "quote": "أفق مدينة بغداد",
+      "quote_language": "ar",
+      "quote_gloss_en": "On the horizon of the city of Baghdad (Ramadan 1447/2026 Baghdad timetable with dated daily rows).",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    },
+    {
+      "authority_id": "a1",
+      "about": "timetable",
+      "source_url": "https://www.sistani.org/arabic/archive/26953/",
+      "source_type": "primary",
+      "publisher": "Office of al-Sistani (sistani.org)",
+      "quote": "الأوقات الشرعية لشهر رمضان المبارك في مدينة بغداد وضواحيها",
+      "quote_language": "ar",
+      "quote_gloss_en": "Ramadan legal times for the city of Baghdad and its surroundings.",
+      "supports": {},
+      "retrieved_at": "2026-11-30"
+    }
+  ],
+  "findings": [],
+  "qwen_judgment": {
+    "confidence": "medium",
+    "reasoning": "Fajr 18 and Maghrib 4.5 come from the office's own astronomical center tool (primary) and agree with the Baghdad 1447 timetable; Isha and Asr are not published in its tables.",
+    "doubts": [
+      "Isha and Asr: the office's tables have no Isha or Asr rows, so no value is published.",
+      "High-latitude rule not stated (Iraq max lat 37.2 deg, not needed in practice).",
+      "The nojumi tool is hosted from Qom; its Maghrib 4.5 default is 1-2 minutes later than the Baghdad PDF (closer to 4 deg)."
+    ],
+    "contested": false
+  }
+}
