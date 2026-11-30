@@ -1,5 +1,27 @@
 # Changelog
 
+## 0.2.0 (2026-11-30): official timetables and archived evidence
+
+- Tiers: T1 92 cities (was 22), T3 119, T4 1,326. New at T1, each because the authority's own published
+  timetable is reproduced within 2 minutes by the parameters it states: Indonesia (41), Morocco (10), Saudi
+  Arabia (8), Bosnia (7), Western Sahara (4) (D-027, D-031, D-032).
+- Rule changes:
+  - An authority's own timetable that passes the comparison outranks secondary claims stating other values;
+    a disagreeing primary claim still blocks it (D-032).
+  - The row check reads tables that print hour and minute in separate columns (D-031).
+- Internet Archive (D-025): each evidence link carries `archive_url`, a Wayback snapshot (58% of links so
+  far), and `archive_quotes_found`, how many verified quotes were found in that copy (94% overall). More
+  snapshots are being requested.
+- Re-research (D-026 to D-035):
+  - Cities in eight countries with new authority records were re-checked, and 55 Indian cities against the
+    regional bodies.
+  - Pakistan's Fiqh-e-Jafaria convention is recorded.
+  - China, Russia, Nigeria, Bangladesh, Iraq, Palestine and Azerbaijan were re-researched, as were the T3
+    authorities. None of the large T4 countries' bodies states angles on a readable page, so they stay T4.
+  - Algeria drops to T4: its Isha value rested on an app, and an astronomers' statement contradicts it.
+- New owner questions: whether a table without Asr/Isha (Iran, Iraq's Sistani tables) can count for T1;
+  Jerusalem's body; Moscow's two muftiates; Algeria's Isha; Bangladesh's precaution minutes.
+
 ## 0.1.0 (2026-11-29): first release
 
 One record per city for 1,537 major cities in 237 countries: the authority that sets the prayer times, its
