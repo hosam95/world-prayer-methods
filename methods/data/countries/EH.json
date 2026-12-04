@@ -511,7 +511,191 @@
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
-    "aladhan_equivalent": null
+    "aladhan_equivalent": null,
+    "standing": "S3",
+    "standing_reasons": [
+     "only self-description or reputation",
+     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+    ],
+    "reproduction": "R3",
+    "reproduction_reasons": [
+     "fit over 1 month(s) and 7 rows (R2 needs 3 months and 5 rows)"
+    ],
+    "grade": "C",
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://www.habous.gov.ma/data/horaires-2026-11.js"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "up",
+      "offsets_min": {
+       "sunrise": -3,
+       "dhuhr": 5,
+       "maghrib": 4,
+       "asr": 0
+      },
+      "fajr_angle": 19,
+      "isha_angle": 17,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "stated_secondary",
+      "isha_angle": "stated_secondary",
+      "asr_school": "stated_secondary",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [
+      "stated offsets_min {'fajr': 0, 'sunrise': -3, 'dhuhr': 5, 'asr': 0, 'maghrib': 5, 'isha': 0} disagrees with the table beyond 1 min ({'maghrib': -2}); the fitted {'sunrise': -3, 'dhuhr': 5, 'maghrib': 4, 'asr': 0} is used"
+     ],
+     "tolerance_min": 1,
+     "rows": 7,
+     "cities": [
+      "EH/laayoune-el-aaiun"
+     ],
+     "months": [
+      "2026-11"
+     ],
+     "seasons": [
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -1,
+      "per_prayer": {
+       "asr": {
+        "n": 7,
+        "worst": 1,
+        "mean_abs": 0.29
+       },
+       "dhuhr": {
+        "n": 7,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "fajr": {
+        "n": 7,
+        "worst": -1,
+        "mean_abs": 0.86
+       },
+       "isha": {
+        "n": 7,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "maghrib": {
+        "n": 7,
+        "worst": -1,
+        "mean_abs": 0.43
+       },
+       "sunrise": {
+        "n": 7,
+        "worst": 1,
+        "mean_abs": 0.43
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-11": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.29
+        }
+       },
+       "dhuhr": {
+        "2026-11": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "2026-11": {
+         "n": 7,
+         "worst": -1,
+         "mean_abs": 0.86
+        }
+       },
+       "isha": {
+        "2026-11": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "maghrib": {
+        "2026-11": {
+         "n": 7,
+         "worst": -1,
+         "mean_abs": 0.43
+        }
+       },
+       "sunrise": {
+        "2026-11": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.43
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "EH/laayoune-el-aaiun": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.29
+        }
+       },
+       "dhuhr": {
+        "EH/laayoune-el-aaiun": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "EH/laayoune-el-aaiun": {
+         "n": 7,
+         "worst": -1,
+         "mean_abs": 0.86
+        }
+       },
+       "isha": {
+        "EH/laayoune-el-aaiun": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "maghrib": {
+        "EH/laayoune-el-aaiun": {
+         "n": 7,
+         "worst": -1,
+         "mean_abs": 0.43
+        }
+       },
+       "sunrise": {
+        "EH/laayoune-el-aaiun": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.43
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    }
    }
   },
   "claim_status_counts": {
@@ -725,7 +909,11 @@
     "supports": [],
     "from_city": "EH/smara"
    }
-  ]
+  ],
+  "standing": "S3",
+  "reproduction": "R3",
+  "grade": "C",
+  "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {
   "agreement": "disagree",

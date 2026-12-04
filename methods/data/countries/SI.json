@@ -495,7 +495,18 @@
     "parameters_unsupported": [
      "isha_interval_min"
     ],
-    "aladhan_equivalent": null
+    "aladhan_equivalent": null,
+    "standing": "S3",
+    "standing_reasons": [
+     "only self-description or reputation",
+     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+    ],
+    "reproduction": "R4",
+    "reproduction_reasons": [
+     "no usable model"
+    ],
+    "grade": "C",
+    "model": null
    },
    "a2": {
     "tier": "T4",
@@ -516,7 +527,221 @@
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
-    "aladhan_equivalent": null
+    "aladhan_equivalent": null,
+    "standing": "S3",
+    "standing_reasons": [
+     "only self-description or reputation",
+     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+    ],
+    "reproduction": "R4",
+    "reproduction_reasons": [
+     "the fitted model misses the table by -12 min (tolerance 1)",
+     "no usable model"
+    ],
+    "grade": "C",
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://www.smskupnost.si/wp-content/uploads/2026/01/Vaktije_2026.pdf"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "up",
+      "offsets_min": {
+       "sunrise": -6,
+       "dhuhr": 1,
+       "maghrib": 5,
+       "asr": 0
+      },
+      "fajr_angle": 19.8,
+      "isha_angle": 15.6,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 7,
+     "cities": [
+      "SI/ljubljana"
+     ],
+     "months": [
+      "2026-07",
+      "2026-08"
+     ],
+     "seasons": [
+      "JJA"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -12,
+      "per_prayer": {
+       "asr": {
+        "n": 7,
+        "worst": -1,
+        "mean_abs": 0.43
+       },
+       "dhuhr": {
+        "n": 7,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "fajr": {
+        "n": 7,
+        "worst": -12,
+        "mean_abs": 8.0
+       },
+       "isha": {
+        "n": 7,
+        "worst": 5,
+        "mean_abs": 2.57
+       },
+       "maghrib": {
+        "n": 7,
+        "worst": -1,
+        "mean_abs": 0.29
+       },
+       "sunrise": {
+        "n": 7,
+        "worst": 0,
+        "mean_abs": 0.0
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-07": {
+         "n": 4,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-08": {
+         "n": 3,
+         "worst": -1,
+         "mean_abs": 0.67
+        }
+       },
+       "dhuhr": {
+        "2026-07": {
+         "n": 4,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-08": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "2026-07": {
+         "n": 4,
+         "worst": -12,
+         "mean_abs": 8.75
+        },
+        "2026-08": {
+         "n": 3,
+         "worst": 8,
+         "mean_abs": 7.0
+        }
+       },
+       "isha": {
+        "2026-07": {
+         "n": 4,
+         "worst": -4,
+         "mean_abs": 2.0
+        },
+        "2026-08": {
+         "n": 3,
+         "worst": 5,
+         "mean_abs": 3.33
+        }
+       },
+       "maghrib": {
+        "2026-07": {
+         "n": 4,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-08": {
+         "n": 3,
+         "worst": 1,
+         "mean_abs": 0.33
+        }
+       },
+       "sunrise": {
+        "2026-07": {
+         "n": 4,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-08": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "SI/ljubljana": {
+         "n": 7,
+         "worst": -1,
+         "mean_abs": 0.43
+        }
+       },
+       "dhuhr": {
+        "SI/ljubljana": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "SI/ljubljana": {
+         "n": 7,
+         "worst": -12,
+         "mean_abs": 8.0
+        }
+       },
+       "isha": {
+        "SI/ljubljana": {
+         "n": 7,
+         "worst": 5,
+         "mean_abs": 2.57
+        }
+       },
+       "maghrib": {
+        "SI/ljubljana": {
+         "n": 7,
+         "worst": -1,
+         "mean_abs": 0.29
+        }
+       },
+       "sunrise": {
+        "SI/ljubljana": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    }
    }
   },
   "claim_status_counts": {
@@ -641,7 +866,11 @@
     "supports": [],
     "from_city": "SI/ljubljana"
    }
-  ]
+  ],
+  "standing": "S4",
+  "reproduction": "R4",
+  "grade": "D",
+  "grade_reason": "no national timing source"
  },
  "overall_judgment": {
   "agreement": "contested",

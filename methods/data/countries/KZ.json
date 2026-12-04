@@ -694,7 +694,220 @@
     },
     "parameters_filled": {},
     "parameters_unsupported": [],
-    "aladhan_equivalent": null
+    "aladhan_equivalent": null,
+    "standing": "S3",
+    "standing_reasons": [
+     "only self-description or reputation",
+     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+    ],
+    "reproduction": "R3",
+    "reproduction_reasons": [
+     "fit over 2 month(s) and 7 rows (R2 needs 3 months and 5 rows)"
+    ],
+    "grade": "C",
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://api.muftyat.kz/prayer-times/2026/43.635379/51.169135"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": -3,
+       "dhuhr": 3,
+       "maghrib": 3,
+       "asr": 3
+      },
+      "fajr_angle": 15,
+      "isha_angle": 15,
+      "isha_interval_min": null,
+      "asr_school": "hanafi",
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "stated_by_computer",
+      "isha_angle": "stated_by_computer",
+      "asr_school": "stated_by_computer",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 7,
+     "cities": [
+      "KZ/aktau"
+     ],
+     "months": [
+      "2026-01",
+      "2026-02"
+     ],
+     "seasons": [
+      "DJF"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": 1,
+      "per_prayer": {
+       "asr": {
+        "n": 7,
+        "worst": 1,
+        "mean_abs": 0.14
+       },
+       "dhuhr": {
+        "n": 7,
+        "worst": 1,
+        "mean_abs": 0.14
+       },
+       "fajr": {
+        "n": 7,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "isha": {
+        "n": 7,
+        "worst": 1,
+        "mean_abs": 0.14
+       },
+       "maghrib": {
+        "n": 7,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "sunrise": {
+        "n": 7,
+        "worst": 0,
+        "mean_abs": 0.0
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-01": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.2
+        },
+        "2026-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "dhuhr": {
+        "2026-01": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 2,
+         "worst": 1,
+         "mean_abs": 0.5
+        }
+       },
+       "fajr": {
+        "2026-01": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "isha": {
+        "2026-01": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.2
+        },
+        "2026-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "maghrib": {
+        "2026-01": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "sunrise": {
+        "2026-01": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "KZ/aktau": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.14
+        }
+       },
+       "dhuhr": {
+        "KZ/aktau": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.14
+        }
+       },
+       "fajr": {
+        "KZ/aktau": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "isha": {
+        "KZ/aktau": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.14
+        }
+       },
+       "maghrib": {
+        "KZ/aktau": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "sunrise": {
+        "KZ/aktau": {
+         "n": 7,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    }
    }
   },
   "claim_status_counts": {
@@ -1075,7 +1288,11 @@
     "supports": [],
     "from_city": "KZ/ust-kamenogorsk"
    }
-  ]
+  ],
+  "standing": "S3",
+  "reproduction": "R3",
+  "grade": "C",
+  "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {
   "agreement": "disagree",

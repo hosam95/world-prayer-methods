@@ -18,6 +18,8 @@ Stages (run in this order; each one is resumable):
     split --stage city           -> data/cities/<ISO2>/<slug>.json
     fetch --go                 downloads every cited source page once (~1 request/s) into data/sources/
     validate                   quote checks, tiers, script_judgment and overall_judgment written into the files
+    grade                      standing (S1-S4), reproduction (R1-R4), grade (A-D) and the fitted model, next to
+                               each tier (0.3.0, D-038/D-039); creates data/sources_timing/<ISO2>.json when missing
     report                     data/city_certainty.csv and data/summary.json
     status                     progress of every stage
 
@@ -36,6 +38,7 @@ from datetime import datetime, timezone
 from html.parser import HTMLParser
 
 import checks as K
+import fit as F
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.normpath(os.path.join(HERE, ".."))
@@ -53,6 +56,8 @@ CITIES = os.path.join(DATA, "cities")
 SOURCES = os.path.join(DATA, "sources")
 TIMETABLES = os.path.join(DATA, "timetables")
 CITYGROUPS = os.path.join(DATA, "citygroups")
+SOURCES_TIMING = os.path.join(DATA, "sources_timing")   # timing sources per country (0.3.0)
+TABLES = os.path.join(TIMETABLES, "tables")              # multi-city tables, local only (D-038.4, .gitignore)
 FETCH_LOG = os.path.join(SOURCES, "fetch_log.jsonl")
 
 # Wave 1: Muslim-majority countries (rule D of the city list) plus the home countries of methods AlAdhan has
@@ -620,6 +625,10 @@ def all_claims():
             for x in q.get("authorities") or []:
                 if x.get("official_timetable_url"):
                     yield path, {"source_url": x["official_timetable_url"]}
+    for path in sorted(glob.glob(os.path.join(SOURCES_TIMING, "*.json"))):   # claims under timing-source roles
+        for src in (read_json(path) or {}).get("sources") or []:
+            for c in role_claims(src):
+                yield path, c
 
 
 def _get_requests(session, url):
@@ -1029,6 +1038,256 @@ def cmd_validate(a):
           f"findings of {len(rows)} (data/findings.jsonl)")
 
 
+# ---------------------------------------------------------------- grade (0.3.0: standing x reproduction, D-038, D-039)
+
+def timing_source_from_authority(x):
+    """A country authority imported as a timing source (plan step 1). Its id is kept so city answers stay valid.
+    Nothing is inferred: type and roles stay empty until research fills them (D-040)."""
+    level = {"national": "country", "region": "region", "city_list": "city"}.get(
+        x.get("scope"), "city" if x.get("cities") else "country")
+    return {"id": x["id"], "name": x["name"], "name_original": x.get("name_original"), "type": None,
+            "authority_type": x.get("type"), "authority_scope": x.get("scope"),
+            "scope": {"level": level, "regions": x.get("regions") or [], "cities": x.get("cities") or [],
+                      "community": x.get("community")},
+            "roles": {r: [] for r in K.TIMING_ROLES},
+            "valid_from": None, "valid_to": None, "superseded_by": None, "seasonal": [],
+            "imported_from": "authority"}
+
+
+def timing_sources(doc):
+    """data/sources_timing/<ISO2>.json, created from the country's authorities when missing. Authorities added
+    later are appended; an existing source is never changed (research edits these files)."""
+    path = os.path.join(SOURCES_TIMING, f"{doc['iso2']}.json")
+    rec = read_json(path) or {"iso2": doc["iso2"], "sources": [],
+                              "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; "
+                                      "see prompts/params.md. Imported sources carry no type or roles yet."}
+    for e in K.validate_timing_sources(rec):
+        print(f"{doc['iso2']} sources_timing: {e}")
+    have = {s["id"] for s in rec["sources"]}
+    new = [timing_source_from_authority(x) for x in doc["qwen"]["authorities"] if x["id"] not in have]
+    if new or not os.path.exists(path):
+        rec["sources"] += new
+        write_json(path, rec)
+    return {s["id"]: s for s in rec["sources"]}
+
+
+def role_claims(source):
+    """Claims stored under the source's roles, tagged with the source id and their role."""
+    return [dict(c, authority_id=source["id"], role=r) for r in K.TIMING_ROLES
+            for c in (source.get("roles") or {}).get(r) or []]
+
+
+def own_domains(claims):
+    """Domains where the source has a verified primary claim (D-037.3): its own site."""
+    return {K.registrable_domain(c["source_url"]) for c, v in claims if v["status"] == "verified"
+            and K.effective_source_type(c, v) == "primary" and K.independent_domain(c["source_url"])}
+
+
+def table_rows(doc, aid, cities, own):
+    """Usable rows of every table of one source: the legacy single-city extraction (parts.timetable) and the
+    multi-city tables in data/timetables/tables/ (local only, D-038.4). Text rows must be found in the cached
+    page (as for T1); OCR rows need two agreeing transcriptions (K.usable_rows). Each row gets coordinates,
+    `own` (the table is on the source's own domain) and `rounds`. Returns (rows, source urls)."""
+    tables = []
+    part = (doc["parts"].get("timetable") or {}).get(aid)
+    check = timetable_check(doc["iso2"], aid)
+    if part and not part["schema_errors"] and check and check.get("source_url"):
+        q = part["qwen"]
+        tables.append({"source_url": check["source_url"], "transcription": "text", "rounds": False,
+                       "rows": [dict(r, city_id=q.get("city_id")) for r in q.get("rows") or []]})
+    for path in sorted(glob.glob(os.path.join(TABLES, f"{doc['iso2']}.*.json"))):
+        t = read_json(path)
+        if t and t.get("source_id") == aid:
+            tables.append(t)
+    rows, urls = [], set()
+    for t in tables:
+        pages = {}
+        for r in K.usable_rows(t):
+            url = r.get("source_url") or t.get("source_url")
+            if not url:
+                continue
+            if (t.get("transcription") or "text") == "text":
+                if url not in pages:
+                    pages[url] = load_page(url)
+                pg = pages[url]
+                if not pg or not pg["ok"] or not K.row_in_text(r, pg["text"]):
+                    continue
+            c = cities.get(r.get("city_id")) or {}
+            where = {k: r.get(k, c.get(k)) for k in ("lat", "lon", "tz")}
+            if None in where.values():
+                continue
+            rows.append(dict(r, **where, own=K.registrable_domain(url) in own and K.independent_domain(url),
+                             rounds=bool(t.get("rounds")), source_url=url))
+            urls.add(url)
+    return rows, sorted(urls)
+
+
+def stated_values(params, claims):
+    """Values of the authority's parameters that verified claims state, and who states each (plan step 5):
+    a primary sanction claim -> stated_by_sanctioner, another primary claim -> stated_by_computer (the existing
+    authority records name the producing body, D-040), a secondary claim -> stated_secondary."""
+    rank = ("stated_by_computer", "stated_by_sanctioner", "stated_secondary")
+    values, by = {}, {}
+    for k in F.STATED_KEYS:
+        v = (params or {}).get(k)
+        if v is None:
+            continue
+        for c, ver in claims:
+            sv = (c.get("supports") or {}).get(k)
+            if ver["status"] != "verified" or sv is None:
+                continue
+            if k in K.PARAM_NUMBERS and not K.same_number(sv, v):
+                continue
+            if k == "asr_school" and sv != v:
+                continue
+            if K.effective_source_type(c, ver) != "primary":
+                who = "stated_secondary"
+            else:
+                who = "stated_by_sanctioner" if c.get("evidence_kind") == "sanction" or c.get("role") == "sanctions" \
+                    else "stated_by_computer"
+            if k not in by or rank.index(who) < rank.index(by[k]):
+                values[k], by[k] = v, who
+    return values, by
+
+
+def stated_by_source(stated_by):
+    """A complete method (a Fajr and an Isha value) stated by the source itself, not only by apps or blogs (R3)."""
+    own = {k for k, v in stated_by.items() if v != "stated_secondary"}
+    return "fajr_angle" in own and bool(own & {"isha_angle", "isha_interval_min"})
+
+
+def model_block(fitres, rows, stated, stated_by, tol, source, urls):
+    """The release's `model`: parameters with provenance, residuals, seasonal rules and validity."""
+    validity = {k: source.get(k) for k in ("valid_from", "valid_to", "superseded_by")}
+    common = {"validity": validity, "table_sources": urls,
+              "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+              "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)"}
+    if fitres:
+        params, prov, flags = F.with_provenance(fitres, rows, stated, stated_by, tol)
+        res = F.residuals(params, rows)
+        return dict(common, parameters=params, provenance=prov, flags=flags, tolerance_min=tol,
+                    rows=fitres["rows"], cities=fitres["cities"], months=fitres["months"], seasons=fitres["seasons"],
+                    own_table=all(r["own"] for r in rows), seasonal=params.get("seasonal") or [],
+                    residuals={k: res[k] for k in ("worst", "per_prayer", "per_month", "per_city")},
+                    out_of_sample=fitres["out_of_sample"])
+    if stated.get("fajr_angle") is not None and (stated.get("isha_angle") is not None
+                                                 or stated.get("isha_interval_min") is not None):
+        return dict(common, parameters=dict(stated, seasonal=source.get("seasonal") or []),
+                    provenance=dict(stated_by), flags=[], tolerance_min=None, rows=0, residuals=None,
+                    seasonal=source.get("seasonal") or [], note="stated method only; not checked against a table")
+    return None
+
+
+GRADE_ORDER = list(K.GRADES)
+
+
+def grade_country(doc, cities):
+    """Standing, reproduction, grade and model per authority, written next to its tier; the country's own grade
+    is its weakest national authority's (as country_tier). Returns the context the cities need."""
+    sources = timing_sources(doc)
+    judged, effective = country_evidence(doc)
+    sj = doc["script_judgment"]
+    ctx = {}
+    for x in doc["qwen"]["authorities"]:
+        aid, src = x["id"], sources[x["id"]]
+        claims = effective[aid]["claims"] + judge_claims(role_claims(src))
+        own = own_domains(claims)
+        s, s_why = K.standing_grade(src, claims, own)
+        rows, urls = table_rows(doc, aid, cities, own)
+        fitres = F.fit_model(rows, src.get("seasonal")) if rows else None
+        stated, stated_by = stated_values(effective[aid]["parameters"], claims)
+        complete = stated_by_source(stated_by)
+        r, r_why, tol = K.reproduction_grade(fitres, rows, complete)
+        model = model_block(fitres, rows, stated, stated_by, tol, src, urls)
+        g = K.combined_grade(s, r)
+        sj["authorities"][aid].update(standing=s, standing_reasons=s_why, reproduction=r, reproduction_reasons=r_why,
+                                      grade=g, model=model)
+        ctx[aid] = {"source": src, "claims": claims, "own": own}
+    auths = sj["authorities"]
+    country_cities = {f"{doc['iso2']}/{os.path.basename(p)[:-5]}" for p in glob.glob(os.path.join(CITIES, doc["iso2"], "*.json"))}
+    national = [x["id"] for x in doc["qwen"]["authorities"] if x["scope"] == "national"
+                or (country_cities and country_cities <= set(x.get("cities") or []))]
+    if national:
+        k = max(national, key=lambda a: (GRADE_ORDER.index(auths[a]["grade"]), auths[a]["standing"], auths[a]["reproduction"]))
+        sj.update(standing=auths[k]["standing"], reproduction=auths[k]["reproduction"], grade=auths[k]["grade"],
+                  grade_reason=f"weakest national timing source ({', '.join(national)})")
+    else:
+        sj.update(standing="S4", reproduction="R4", grade="D", grade_reason="no national timing source")
+    return ctx
+
+
+def grade_city(doc, cdoc, ctx):
+    """Standing, reproduction and grade of one city, next to its tier. A divided or unknown city is S4 (D) and
+    lists every candidate source; a country source inherits its reproduction and is re-graded for standing with
+    the city's own claims added, capped at the country's standing when its scope does not list the city."""
+    q, sj, csj = doc["qwen"], doc["script_judgment"], cdoc["script_judgment"]
+    aid = sj.get("authority_id")
+    judged = judge_claims((q.get("claims") or []) + (doc.get("earlier_claims") or []))
+    out = {}
+    if q.get("applies") in ("unknown", "community_split") or not aid:
+        cand = [a for a, c in ctx.items() if K.covers_city(cdoc_auth(cdoc, a), doc["city_id"])
+                or cdoc_auth(cdoc, a).get("scope") == "community"]
+        a_r = (csj["authorities"].get(aid) or {}).get("reproduction", "R4") if aid in ctx else "R4"
+        out = {"standing": "S4", "standing_reasons": [f"applies = {q.get('applies')}: several sources may be followed "
+                                                      "and their shares are not measured" if aid else "no source identified"],
+               "reproduction": a_r, "reproduction_reasons": ["of the source the city answer names"] if aid in ctx else [],
+               "timing_source_ids": sorted(set(cand) | ({aid} if aid in ctx else set()))}
+    elif q.get("new_authority"):
+        na = q["new_authority"]
+        mine = [(c, v) for c, v in judged if c.get("authority_id") == na["id"]]
+        s, s_why = K.standing_grade({"id": na["id"]}, mine, own_domains(mine))
+        complete = stated_by_source(stated_values(na.get("parameters"), mine)[1])
+        r, r_why, _ = K.reproduction_grade(None, [], complete)
+        out = {"standing": s, "standing_reasons": ["city-specific source"] + s_why, "reproduction": r,
+               "reproduction_reasons": r_why, "timing_source_ids": [f"city:{na['id']}"]}
+    else:
+        c = ctx[aid]
+        mine = [(cl, v) for cl, v in judged if cl.get("authority_id") == aid]
+        s, s_why = K.standing_grade(c["source"], c["claims"] + mine, c["own"])
+        country_s = csj.get("standing", "S4")
+        if not K.covers_city(cdoc_auth(cdoc, aid), doc["city_id"]) and country_s > s:
+            s_why = s_why + [f"{aid} is {cdoc_auth(cdoc, aid).get('scope')} scope and does not list this city: "
+                             f"capped at the country standing ({country_s})"]
+            s = country_s
+        a = csj["authorities"][aid]
+        out = {"standing": s, "standing_reasons": s_why, "reproduction": a["reproduction"],
+               "reproduction_reasons": [f"inherits {aid}"] + a["reproduction_reasons"], "timing_source_ids": [aid]}
+    out["grade"] = K.combined_grade(out["standing"], out["reproduction"])
+    sj.update(out)
+
+
+def cdoc_auth(cdoc, aid):
+    return next((x for x in cdoc["qwen"]["authorities"] if x["id"] == aid), {})
+
+
+def cmd_grade(a):
+    """Standing x reproduction for every judged country and city (run after validate). Tiers are not touched."""
+    cities = load_cities()
+    ctxs, before = {}, {}
+    for path in sorted(glob.glob(os.path.join(COUNTRIES, "*.json"))):
+        doc = read_json(path)
+        if not doc.get("script_judgment") or not doc.get("qwen") or doc.get("schema_errors"):
+            continue
+        ctxs[doc["iso2"]] = grade_country(doc, cities)
+        write_json(path, doc)
+    counts = {}
+    for path in sorted(glob.glob(os.path.join(CITIES, "*", "*.json"))):
+        doc = read_json(path)
+        cdoc = read_json(country_file(doc["city_id"].split("/")[0]))
+        if not doc.get("script_judgment") or doc.get("schema_errors") or cdoc["iso2"] not in ctxs:
+            continue
+        grade_city(doc, cdoc, ctxs[cdoc["iso2"]])
+        write_json(path, doc)
+        sj = doc["script_judgment"]
+        for k in ("grade", "standing", "reproduction"):
+            counts.setdefault(k, {}).setdefault(sj[k], 0)
+            counts[k][sj[k]] += 1
+        before.setdefault(sj["tier"], {}).setdefault(sj["grade"], 0)
+        before[sj["tier"]][sj["grade"]] += 1
+    print(json.dumps({k: dict(sorted(v.items())) for k, v in counts.items()}))
+    print("tier -> grade: " + json.dumps({t: dict(sorted(v.items())) for t, v in sorted(before.items())}))
+
+
 # ---------------------------------------------------------------- report
 
 def cmd_report(a):
@@ -1052,7 +1311,9 @@ def cmd_report(a):
                "authority": (sj or {}).get("authority_name") or "",
                "fajr": p.get("fajr_angle", ""), "isha": p.get("isha_angle") or (
                    f"{p['isha_interval_min']} min" if p.get("isha_interval_min") else ""),
-               "tier": (sj or {}).get("tier", ""), "agreement": (oj or {}).get("agreement", ""),
+               "tier": (sj or {}).get("tier", ""), "grade": (sj or {}).get("grade", ""),
+               "standing": (sj or {}).get("standing", ""), "reproduction": (sj or {}).get("reproduction", ""),
+               "agreement": (oj or {}).get("agreement", ""),
                "certainty": (oj or {}).get("certainty", ""),
                "needs_human": "" if not oj else ("yes" if oj["needs_human"] else "no"),
                "flags": "; ".join((oj or {}).get("flags") or []), "notes": "; ".join((sj or {}).get("notes") or [])}
@@ -1070,6 +1331,7 @@ def cmd_report(a):
     summary = {"generated_at_utc": now_utc(), "cities": len(rows), "judged": len(judged),
                "uncertain": len(uncertain),
                "by_tier": {t: sum(1 for r in judged if r["tier"] == t) for t in ("T1", "T2", "T3", "T4")},
+               "by_grade": {g: sum(1 for r in judged if r["grade"] == g) for g in K.GRADES},
                "by_agreement": {g: sum(1 for r in judged if r["agreement"] == g)
                                 for g in ("agree_strong", "agree_weak", "disagree", "contested")},
                "by_status": {s: sum(1 for r in rows if r["status"] == s)
@@ -1189,6 +1451,7 @@ def cmd_run_no_qwen(a, waves):
         pending[st] = len(pending_ids(st, countries))
     cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))   # pages cited by new answers
     cmd_validate(a)
+    cmd_grade(a)
     cmd_report(a)
     cmd_status(a)
     print(f"pending in wave(s) {sorted(waves)}: " + ", ".join(f"{st} {n}" for st, n in pending.items()))
@@ -1234,6 +1497,7 @@ def cmd_run(a):
         cmd_split(argparse.Namespace(stage=st, run=None))
     cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))
     cmd_validate(a)
+    cmd_grade(a)
     cmd_report(a)
     cmd_status(a)
 
@@ -1270,6 +1534,7 @@ def main():
     p.add_argument("--max-calls", type=int, default=0); p.add_argument("--refetch-failed", action="store_true")
     p.set_defaults(fn=cmd_fetch)
     sub.add_parser("validate").set_defaults(fn=cmd_validate)
+    sub.add_parser("grade").set_defaults(fn=cmd_grade)
     sub.add_parser("report").set_defaults(fn=cmd_report)
     sub.add_parser("status").set_defaults(fn=cmd_status)
     sub.add_parser("import-agents").set_defaults(fn=cmd_import_agents)

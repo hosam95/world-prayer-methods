@@ -391,3 +391,48 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Still waiting on the owner: mosque sampling (Mawaqit and mosque websites, a bulk fetch), Jordan's 17.9 MB
     PDF, and the religious questions (column-to-event mapping, printed precautions, defaults in divided cities,
     app defaults for S4 cities). The plan is `methods/data/review/plan_0.3.0.md`.
+
+
+## 2026-12-04: 0.3.0 phase A, grading and fitting in code
+
+- **D-040** Design choices made while implementing phase A of `methods/data/review/plan_0.3.0.md` (`methods.py
+  grade`, `fit.py`, `checks.standing_grade` / `reproduction_grade` / `combined_grade`). All are defaults the owner
+  can change; none decides a religious point.
+  1. **Evidence kinds.** Claims get an optional `evidence_kind` (`sanction`, `operational`, `usage`, `method`,
+     `table`). Nothing is inferred from existing claims (not from `about`, not from the domain): an untyped
+     verified claim counts only toward S3. A sanction counts only as a verified *primary* claim (the sanctioning
+     body's own text, review 3.5); that the body is "recognised" is left to the researcher who types the claim.
+  2. **Usage independence** is approximated by domain until roles record lineage: a usage claim must be on an
+     independent domain (`checks.independent_domain`) that is not one of the source's own (domains of its
+     verified primary claims).
+  3. **Timing-source import.** `grade` creates `data/sources_timing/<ISO2>.json` from the country authorities,
+     ids kept, with `type` null and empty roles (no type is inferred from the old authority type), and appends
+     authorities added later; it never edits an existing source. City-specific authorities (`new_authority`,
+     ids such as `c1` that repeat within a country) are not imported; they are graded from the city file as
+     `city:<id>`.
+  4. **R2 "several months"** = 3 or more calendar months and 5 or more rows; seasons for R1 are the four
+     meteorological quarters (a spread measure only). The 2-minute tolerance applies only when the table record
+     says `rounds: true`; legacy tables use 1 minute.
+  5. **R3 stated method** needs a Fajr and an Isha value stated by the source's own verified primary claims;
+     values stated only by apps or blogs are no model (R4). A fit of a copy of the table (not on the source's own
+     domain, D-037.3) within tolerance is R3, never R1 or R2.
+  6. **The model** fits Fajr and Isha by angle with no offset (the angle absorbs it), or Isha as minutes after
+     Maghrib; offsets are whole minutes, at most 10, on sunrise, Dhuhr, Asr and Maghrib; rounding is nearest, up
+     or down; high latitudes use praycalc's angle_based default. Seasonal rules are given by the source record,
+     never discovered (a rule whose value is null gets the value fitted inside its window). Out-of-sample:
+     fit on each city alone, test on the others; R1 needs every test within tolerance.
+  7. **Provenance.** A stated value replaces the fitted one when no prayer it affects gets worse than the
+     tolerance (or the fit itself); otherwise the fitted value stays and `model.flags` records the mismatch.
+     A verified primary claim of an imported authority counts as `stated_by_computer` (the authority records name
+     the producing body); a primary `sanction` claim or one under `roles.sanctions` is `stated_by_sanctioner`.
+  8. **Cities.** A divided or unknown city (`applies` = `unknown` or `community_split`) is S4 and lists every
+     candidate source; the release gives it no single model. A city inherits its source's reproduction; its
+     standing adds the city's own claims and is capped at the country's standing when the source's scope does not
+     list the city (as D-009 for tiers). The country grade is its weakest national source's.
+  9. **Tables stay local**: new tables live in `methods/data/timetables/tables/` (gitignored); the release keeps
+     only the model, residuals and source URLs. Legacy rows in `parts.timetable` still load. `row_in_text` now
+     matches the columns a row has, so tables without Asr or Isha columns can be checked.
+  Result on the current data (no research has typed any evidence yet, so no city is above S3): A 0, B 32,
+  C 755, D 750. T1: Turkey (21) B (S3, R2: Ankara over Jan-Mar within 1 min); Bosnia (7) C, because the Takvim
+  misses one July sunrise by 2 min at the 1-minute tolerance (T1 allowed 2); Karachi C, because its table covers
+  one month (October). Phase B (more months and cities) is what moves them.

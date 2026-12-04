@@ -10,9 +10,10 @@ into "solid" and "the owner must look". **It decides nothing**: methods are appr
 
 ```
 CityData/methods/
-├── methods.py               CLI: run [--no-qwen] | batches | worklist | split | fetch | validate | report | status | import-agents
-├── checks.py                pure rules: schemas, quote-in-page check, tiers, judgments, city flags, T1 rules
+├── methods.py               CLI: run [--no-qwen] | batches | worklist | split | fetch | validate | grade | report | status | import-agents
+├── checks.py                pure rules: schemas, quote-in-page check, tiers, judgments, city flags, T1 rules, S/R grades
 ├── praycalc.py              prayer times from a method's parameters (PrayTimes algorithm), for the T1 check
+├── fit.py                   one timetable model fitted across rows of several cities (0.3.0 grades)
 ├── tests/                   python -m unittest discover -s CityData/methods/tests (calculator also vs the shards)
 ├── prompts/authority.md     Qwen job 1, per country: who publishes the official times (scope, exceptions)
 ├── prompts/params.md        Qwen job 2, per authority: its parameters, with quotes
@@ -31,6 +32,8 @@ CityData/methods/
     │                                            `qwen` view, script and overall judgments
     ├── cities/<ISO2>/<slug>.json                the same per city (ids as in the sampled shards)
     ├── timetables/<ISO2>.<authority>.json       T1 comparison: rows verified, differences, suggested offsets
+    ├── timetables/tables/<ISO2>.<source>.*.json multi-city tables (rows, transcription); local only, gitignored (D-038.4)
+    ├── sources_timing/<ISO2>.json               timing sources: roles with claims, type, scope, validity, seasonal rules
     ├── sources/meta/<key>.json                  per cited URL: final URL, HTTP status, sha256, retrieval time
     ├── sources/raw/<key>.<html|pdf>.gz          page exactly as downloaded (kept)
     ├── sources/text/<key>.txt                   extracted text (incl. title and description meta tags)
@@ -110,6 +113,43 @@ reproduce it: the Fajr and Isha angles (or the Isha interval after Maghrib), the
 offsets and the Asr school, each with the worst remaining difference. It is stored as `fit` in
 `data/timetables/<ISO2>.<authority>.json`. A fit is evidence for the owner ("the official timetable fits Fajr
 18.0°, Isha 15.8°, sunrise -7"), never a parameter and never a tier, because no source states those values.
+
+## Grades: standing x reproduction (0.3.0)
+
+From 0.3.0 the headline of each city is a grade with two axes (D-038, D-039; design in
+`data/review/methodology_review_2026-11-30.md` section 3). `python methods.py grade` (after `validate`; `run
+--no-qwen` does both) writes `standing`, `reproduction` and `grade`, with their reasons, next to the tier in every
+country and city `script_judgment`, and a `model` per authority. Tiers are not changed.
+
+* **Timing sources** (`data/sources_timing/<ISO2>.json`) are the bodies that compute, sanction, publish or are
+  followed for a schedule. `grade` imports each country authority once, keeping its id; research then fills
+  `type`, `roles` (claims under `computes`, `sanctions`, `publishes`, `followed_by`), `valid_from`/`valid_to`/
+  `superseded_by` and `seasonal` rules. A claim's `evidence_kind` (`sanction`, `operational`, `usage`, `method`,
+  `table`; see `prompts/params.md`) says what it proves. Claims without it prove nothing about standing.
+* **Standing** (`checks.standing_grade`): **S1** a sanction (verified primary claim) and operational evidence;
+  **S2** one of them plus a usage claim from an independent domain (not the source's own, not an app); **S3** any
+  other verified claim (self-description or reputation); **S4** no source, no verified claim, a superseded source,
+  or a divided city (`applies` = `unknown` or `community_split`; every candidate source is listed). A city
+  inherits its source's standing with its own claims added, capped at the country's when the source's scope does
+  not list it.
+* **Reproduction** (`checks.reproduction_grade`): `fit.fit_model` fits one model to every usable row of the
+  source's tables: the Fajr and Isha angles or an Isha interval, the Asr school, whole-minute offsets (at most 10)
+  on sunrise, Dhuhr, Asr and Maghrib, the rounding, and the source's `seasonal[]` rules (date windows, never
+  discovered by the fit). Residuals are kept per prayer, month and city; with two or more cities it is also fitted
+  on each city alone and tested on the others. **R1** every residual within 1 min (2 where the table says
+  `rounds: true`) at 2+ cities x 3+ seasons of the source's own table, the seasonal windows covered and every
+  out-of-sample test within tolerance; **R2** the same at one city over 3+ months (5+ rows); **R3** a shorter fit,
+  a fit of a copy, or a complete method stated by the source's own claims but not checked; **R4** nothing usable.
+* **Grade**: **A** S1-S2 and R1-R2; **B** S1-S2 and R3, or S3 and R1-R2; **C** S3 and R3, or R4; **D** S4.
+* **Model provenance**: a stated value replaces the fitted one only when the table is still reproduced with it;
+  it is then `stated_by_computer`, `stated_by_sanctioner` or `stated_secondary`, otherwise `fitted`. A stated value
+  that misses the table is flagged in `model.flags`, never downgraded. Column-to-event mapping and printed
+  precautions are recorded as printed and marked provisional.
+* **Tables**: the legacy single-city rows (`parts.timetable`) still load. New tables go in
+  `data/timetables/tables/<ISO2>.<source>.<name>.json`: `{"source_id", "source_url", "rounds",
+  "transcription": "text" | {"method": "ocr", "transcribers": [id1, id2]}, "rows": [{"date", "city_id" (or
+  "lat", "lon", "tz"), "fajr", ..., "isha", "source_url"?}]}`; an OCR row holds `"ocr": [{times by id1}, {times
+  by id2}]` and is used only when both agree. Text rows must be found in the cached page, as for T1.
 
 ## City checks: grouped, then deep
 

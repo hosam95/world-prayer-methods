@@ -1,4 +1,5 @@
-"""Release export: one record per city with its authority, parameters, evidence and tier.
+"""Release export: one record per city with its grade (standing x reproduction, model), authority, parameters,
+evidence and tier.
 
     python export.py 0.1.0        -> release/world-prayer-methods-<version>.json and .csv
 
@@ -6,6 +7,10 @@ Reads only the judged files (run `methods.py validate` first). Every parameter c
 `stated` (a verified claim states it), `filled` (null in the answer, filled from verified primary claims, D-008),
 `unsourced` (the agent's value with no verified claim, D-011). Fits of official timetables are evidence, never
 parameters, and appear separately. See DECISIONS.md D-024.
+
+From 0.3.0 the headline is `grade` (A-D) = `standing` (S1-S4) x `reproduction` (R1-R4), with the `model` that
+regenerates the source's table and the city's `timing_sources` (D-038, D-039, D-040; run `methods.py grade`
+after `validate`). Tables themselves are never exported (D-038.4).
 """
 import csv
 import json
@@ -72,6 +77,23 @@ def fit_summary(iso2, authority_id):
             "offsets_min": {k: (f.get(k) or {}).get("offset_min") for k in ("sunrise", "dhuhr", "maghrib")}}
 
 
+def timing_sources_of(sj, csj, sources):
+    """The city's timing sources with their grades: the one it follows, or every candidate in a divided city."""
+    out = []
+    for sid in sj.get("timing_source_ids") or []:
+        src, a = sources.get(sid) or {}, (csj.get("authorities") or {}).get(sid) or {}
+        out.append({"id": sid, "name": src.get("name") or (sj.get("authority_name") if sid.startswith("city:") else None),
+                    "type": src.get("type"), "scope": src.get("scope") or ({"level": "city"} if sid.startswith("city:") else None),
+                    "standing": a.get("standing"), "reproduction": a.get("reproduction"), "grade": a.get("grade"),
+                    **{k: src.get(k) for k in ("valid_from", "valid_to", "superseded_by")}})
+    return out
+
+
+def q_divided(sj):
+    """A divided or unknown city (S4 with several candidate sources) gets no single model."""
+    return sj.get("standing") == "S4" and len(sj.get("timing_source_ids") or []) != 1
+
+
 def build():
     cities, aladhan = M.load_cities(), M.load_aladhan()
     corrections = M.read_json(os.path.join(M.ROOT, "city_corrections.json"), {})
@@ -86,9 +108,15 @@ def build():
         q_auths = {x["id"]: x for x in (cdoc.get("qwen") or {}).get("authorities") or []}
         params = {k: v for k, v in (sj.get("parameters") or {}).items() if k in PARAMS}
         corr = corrections.get(cid) or {}
+        sources = {x["id"]: x for x in (M.read_json(os.path.join(M.SOURCES_TIMING, f"{iso2}.json")) or {}).get("sources") or []}
         records.append({
             "city_id": cid, "city": corr.get("name") or c["city"], "city_note": corr.get("note"),
             "country": c["country"], "iso2": iso2, "lat": c["lat"], "lon": c["lon"], "tz": c["tz"],
+            "standing": sj.get("standing"), "standing_reasons": sj.get("standing_reasons") or [],
+            "reproduction": sj.get("reproduction"), "reproduction_reasons": sj.get("reproduction_reasons") or [],
+            "grade": sj.get("grade"),
+            "model": (cauth or {}).get("model") if aid and not q_divided(sj) else None,
+            "timing_sources": timing_sources_of(sj, csj, sources),
             "tier": sj.get("tier"), "tier_reasons": sj.get("reasons") or [],
             "country_tier": csj.get("country_tier"), "country_tier_reason": csj.get("country_tier_reason"),
             "authority_id": aid, "authority": sj.get("authority_name"),
@@ -110,8 +138,21 @@ def write(version):
     recs = build()
     os.makedirs(OUT, exist_ok=True)
     by_tier = {t: sum(r["tier"] == t for r in recs) for t in ("T1", "T2", "T3", "T4")}
+    by_grade = {g: sum(r["grade"] == g for r in recs) for g in K.GRADES}
     meta = {"name": "World Prayer Methods", "version": version, "generated_at_utc": M.now_utc(),
-            "cities": len(recs), "by_tier": by_tier,
+            "cities": len(recs), "by_grade": by_grade, "by_tier": by_tier,
+            "headline": "grade = standing x reproduction (D-038, D-039); tier and parameter provenance stay as columns",
+            "standing": {"S1": "the schedule is sanctioned (decree, fatwa, resolution naming it) and operational evidence shows it is used (unified adhan, state-run mosques)",
+                         "S2": "a sanction or operational evidence, plus a usage claim from an independent source",
+                         "S3": "a plausible producer with only self-description or reputation",
+                         "S4": "no identified source, or several followed with no measure of their shares (divided city)"},
+            "reproduction": {"R1": "a model regenerates the source's own table within 1 min (2 where the table rounds) at 2+ cities x 3+ seasons, validated out of sample",
+                             "R2": "the same at one city over 3+ months",
+                             "R3": "a stated method not checked against the table, a fit of fewer months, or a fit of a copy",
+                             "R4": "no usable model"},
+            "grades": {"A": "S1-S2 and R1-R2", "B": "S1-S2 and R3, or S3 and R1-R2", "C": "S3 and R3, or R4", "D": "S4"},
+            "model": "parameters that regenerate the table, each with provenance stated_by_computer, stated_by_sanctioner, stated_secondary or fitted; fitted values are descriptions of the table, never stated values (D-038.2). Residuals are printed minus model in minutes. Column-to-event mapping and printed precautions are provisional (owner questions). Tables themselves are not redistributed (D-038.4).",
+            "timing_sources": "the source the city follows, or every candidate source in a divided city, with its own grade and validity",
             "licence": "Data CC BY 4.0; quotes and third-party data keep their own terms (LICENSE)",
             "tiers": {"T1": "the authority's own published timetable is reproduced within 2 min by Fajr/Isha values the authority itself states (D-037)",
                       "T2": "every Fajr/Isha value stated by the authority itself (verified primary claim) and on two independent domains; apps and calculators do not count",
@@ -128,7 +169,9 @@ def write(version):
     base = os.path.join(OUT, f"world-prayer-methods-{version}")
     with open(base + ".json", "w", encoding="utf-8", newline="\n") as f:
         json.dump({"meta": meta, "cities": recs}, f, ensure_ascii=False, indent=1)
-    cols = ["city_id", "city", "country", "iso2", "lat", "lon", "tz", "tier", "country_tier", "authority",
+    cols = ["city_id", "city", "country", "iso2", "lat", "lon", "tz", "grade", "standing", "reproduction",
+            "model_fajr", "model_isha", "model_asr_school", "model_worst_residual_min", "model_fitted_parameters",
+            "timing_source_ids", "tier", "country_tier", "authority",
             "authority_scope"] + [k for k in PARAMS] + ["unsourced_parameters", "secondary_parameters", "evidence_urls", "needs_review",
                                                          "official_timetable_reproduced", "fit_fajr", "fit_isha", "city_note"]
     with open(base + ".csv", "w", encoding="utf-8", newline="") as f:
@@ -136,15 +179,22 @@ def write(version):
         w.writeheader()
         for r in recs:
             p, fit = r["parameters"], r["official_timetable_fit"] or {}
+            mp, mprov = (r["model"] or {}).get("parameters") or {}, (r["model"] or {}).get("provenance") or {}
+            isha = mp.get("isha_angle") if mp.get("isha_angle") is not None else (
+                f"{mp['isha_interval_min']} min" if mp.get("isha_interval_min") is not None else None)
             w.writerow({**{k: r[k] for k in cols if k in r},
                         **{k: (json.dumps(p[k]) if k == "offsets_min" and p.get(k) else p.get(k)) for k in PARAMS},
                         "unsourced_parameters": " ".join(k for k, v in r["parameter_provenance"].items() if v == "unsourced"),
                         "evidence_urls": " ".join(e["url"] for e in r["evidence"]),
                         "needs_review": "yes" if r["needs_review"] else "no",
                         "fit_fajr": fit.get("fajr_angle"), "fit_isha": fit.get("isha_angle"),
+                        "model_fajr": mp.get("fajr_angle"), "model_isha": isha, "model_asr_school": mp.get("asr_school"),
+                        "model_worst_residual_min": ((r["model"] or {}).get("residuals") or {}).get("worst"),
+                        "model_fitted_parameters": " ".join(k for k, v in mprov.items() if v == "fitted"),
+                        "timing_source_ids": " ".join(t["id"] for t in r["timing_sources"]),
                         "secondary_parameters": " ".join(k for k, v in r["parameter_provenance"].items() if v == "stated_secondary"),
                         "official_timetable_reproduced": "yes" if fit.get("reproduced_within_2_min") and fit.get("source_is_authority_own") else "no"})
-    print(f"wrote {base}.json and .csv: {len(recs)} cities, {by_tier}")
+    print(f"wrote {base}.json and .csv: {len(recs)} cities, {by_grade}, {by_tier}")
 
 
 if __name__ == "__main__":

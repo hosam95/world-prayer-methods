@@ -7,6 +7,7 @@ sorts countries and cities into "evidence is solid" and "the owner must look".
 """
 import re
 import unicodedata
+from datetime import date
 
 # ---------------------------------------------------------------- vocabulary
 
@@ -16,6 +17,8 @@ AUTHORITY_TYPES = ("ministry", "fatwa_body", "official_timetable_publisher", "re
                    "community_org", "other")
 SCOPES = ("national", "region", "city_list", "community")
 CLAIM_ABOUT = ("parameters", "authority_scope", "usage", "timetable")
+# Optional claim field (0.3.0, D-040): what kind of evidence of standing a claim is. Missing means none is inferred.
+EVIDENCE_KINDS = ("sanction", "operational", "usage", "method", "table")
 CITY_APPLIES = ("national", "regional", "city_specific", "community_split", "unknown")
 EDGE_CASES = ("high_latitude", "polar", "timezone_differs", "sectarian_split", "city_timetable",
               "regional_authority", "disputed_territory", "diaspora", "other")
@@ -249,6 +252,8 @@ def check_claim(errors, path, c, authority_ids):
     if not isinstance(url, str) or not re.match(r"^https?://", url or ""):
         _err(errors, f"{path}.source_url", "must be an http(s) URL")
     _check_enum(errors, f"{path}.source_type", c.get("source_type"), SOURCE_TYPES)
+    if c.get("evidence_kind") is not None:
+        _check_enum(errors, f"{path}.evidence_kind", c.get("evidence_kind"), EVIDENCE_KINDS)
     _check_str(errors, f"{path}.publisher", c.get("publisher"))
     _check_str(errors, f"{path}.quote", c.get("quote"))
     if isinstance(c.get("quote"), str) and len(c["quote"]) > 1200:
@@ -697,15 +702,18 @@ def _time_pattern(hhmm, sep=r"[:.]"):
 
 
 def row_in_text(row, page_text, max_gap=80):
-    """True when the row's six times occur in the page in prayer order, each within max_gap characters of
+    """True when the row's times (six, or those the table has) occur in the page in prayer order, each within max_gap characters of
     the previous one (a printed row of the table). Eastern digits are normalised; 'HH.MM', unpadded hours and
     12-hour clocks are accepted."""
     t = normalize_text(page_text)
-    pattern = (".{0,%d}?" % max_gap).join(_time_pattern(row[k]) for k in T1_PRAYERS)
+    keys = [k for k in T1_PRAYERS if row.get(k)]      # a table without some columns (no Asr/Isha) matches on the rest
+    if not keys:
+        return False
+    pattern = (".{0,%d}?" % max_gap).join(_time_pattern(row[k]) for k in keys)
     if re.search(pattern, t, re.S):
         return True
     # hour and minute in separate columns (Bosnian takvim): the six times must follow each other with only spaces between (D-031)
-    spaced = r"[ \t]{1,12}".join(_time_pattern(row[k], r"[ \t]+") for k in T1_PRAYERS)
+    spaced = r"[ \t]{1,12}".join(_time_pattern(row[k], r"[ \t]+") for k in keys)
     return re.search(spaced, t) is not None
 
 
@@ -769,3 +777,177 @@ def city_flags(city, authority_params, aladhan_params, edge_cases):
         if e in ("sectarian_split", "disputed_territory", "city_timetable", "regional_authority", "polar", "other"):
             flags.append(f"Qwen edge case: {e}")
     return flags, notes
+
+
+# ---------------------------------------------------------------- standing x reproduction (0.3.0, D-038, D-039)
+
+TIMING_SOURCE_TYPES = ("state_religious", "state_technical", "chartered_traditional", "scholarly_or_madhhab",
+                       "community", "convention")
+TIMING_ROLES = ("computes", "sanctions", "publishes", "followed_by")
+R_TOLERANCE = 1               # minutes, every compared prayer (D-039)
+R_TOLERANCE_ROUNDED = 2       # where the table says it rounds or truncates beyond the minute (`rounds: true`)
+R1_MIN_CITIES = 2
+R1_MIN_SEASONS = 3
+R2_MIN_MONTHS = 3             # "several months" (D-040)
+R_MIN_ROWS = 5                # as T1_MIN_ROWS
+GRADES = ("A", "B", "C", "D")
+
+
+def usable_rows(table):
+    """Rows of a table record that may be fitted (D-038.3). `transcription` is "text" (read from page text) or
+    {"method": "ocr", "transcribers": [id1, id2]}; an OCR row holds `ocr`: [{times by id1}, {times by id2}] and is
+    used only when both give the same time for every prayer. Rows of an OCR table without two distinct
+    transcribers are not used. Returns the rows with the agreed times filled in."""
+    t = table.get("transcription") or "text"
+    if t == "text":
+        return [r for r in table.get("rows") or [] if r.get("date")]
+    if not isinstance(t, dict) or t.get("method") != "ocr" or len(set(t.get("transcribers") or [])) < 2:
+        return []
+    out = []
+    for r in table.get("rows") or []:
+        ocr = r.get("ocr") or []
+        if len(ocr) < 2 or not r.get("date"):
+            continue
+        a, b = ocr[0], ocr[1]
+        keys = [k for k in T1_PRAYERS if a.get(k) or b.get(k)]
+        if keys and all(a.get(k) == b.get(k) for k in keys):
+            out.append(dict({k: v for k, v in r.items() if k != "ocr"}, **{k: a[k] for k in keys}))
+    return out
+
+
+def validate_timing_sources(rec):
+    """Schema errors of a data/sources_timing/<ISO2>.json record (types, roles, claims, validity dates)."""
+    errors = []
+    for i, src in enumerate(rec.get("sources") or []):
+        path = f"sources[{i}]"
+        _check_str(errors, f"{path}.id", src.get("id"))
+        _check_enum(errors, f"{path}.type", src.get("type"), TIMING_SOURCE_TYPES, nullable=True)
+        if (src.get("scope") or {}).get("level") not in ("country", "region", "city"):
+            _err(errors, f"{path}.scope.level", "must be country, region or city")
+        roles = src.get("roles") or {}
+        if set(roles) - set(TIMING_ROLES):
+            _err(errors, f"{path}.roles", f"keys must be among {list(TIMING_ROLES)}")
+        for r, claims in roles.items():
+            for j, c in enumerate(claims or []):
+                check_claim(errors, f"{path}.roles.{r}[{j}]", dict(c, authority_id=None), set())
+        for k in ("valid_from", "valid_to"):
+            if src.get(k) is not None and not re.match(r"^\d{4}(-\d\d){0,2}$", str(src[k])):
+                _err(errors, f"{path}.{k}", "must be YYYY, YYYY-MM or YYYY-MM-DD")
+        for j, rule in enumerate(src.get("seasonal") or []):
+            if not rule.get("windows") or any(not (_DATE.match(str(w.get("from"))) and _DATE.match(str(w.get("to"))))
+                                              for w in rule["windows"]):
+                _err(errors, f"{path}.seasonal[{j}].windows", "needs [{from, to}] dates YYYY-MM-DD")
+    return errors
+
+
+def _kind(claims, kind, primary=None):
+    out = []
+    for c, v in claims:
+        if v["status"] != "verified" or c.get("evidence_kind") != kind:
+            continue
+        if primary is True and effective_source_type(c, v) != "primary":
+            continue
+        out.append((c, v))
+    return out
+
+
+def standing_grade(source, claims, own_domains=(), today=None):
+    """Standing S1-S4 of one timing source for a city (review section 3.3), from verified claims only.
+
+    source: the timing-source record (None when the city has no identified source or is divided).
+    claims: [(claim, verification)] about this source, each optionally with `evidence_kind`.
+    own_domains: registrable domains of the source itself; a usage claim there is self-description.
+    today: "YYYY-MM-DD" for the validity check (default: today); a source whose valid_to is past is history.
+      S1  a sanction (verified primary claim, the sanctioning body's own text) AND operational evidence
+      S2  a sanction or operational evidence, plus a usage claim from an independent domain
+      S3  a plausible producer with only self-description or reputation: any other verified claim
+      S4  no identified source, a divided city, a superseded source, or no verified claim
+    Claims without evidence_kind count only toward S3: nothing is inferred (D-040).
+    Returns (grade, reasons)."""
+    if source is None:
+        return "S4", ["no identified timing source, or several followed with no measure of shares"]
+    today = today or date.today().isoformat()
+    if source.get("valid_to") and str(source["valid_to"]) < today:
+        return "S4", [f"superseded on {source['valid_to']} (history, not the current schedule)"]
+    sanction = _kind(claims, "sanction", primary=True)
+    operational = _kind(claims, "operational")
+    usage = [(c, v) for c, v in _kind(claims, "usage") if independent_domain(c["source_url"])
+             and registrable_domain(c["source_url"]) not in set(own_domains)]
+    verified = [(c, v) for c, v in claims if v["status"] == "verified"]
+    if sanction and operational:
+        return "S1", ["sanctioned and operational evidence"]
+    if (sanction or operational) and usage:
+        return "S2", [("sanctioned" if sanction else "operational evidence") + " and an independent usage claim"]
+    if verified:
+        reasons = ["only self-description or reputation"]
+        if not any(c.get("evidence_kind") for c, _ in verified):
+            reasons.append("no claim carries an evidence_kind (sanction, operational or usage not yet researched)")
+        elif sanction or operational:
+            reasons.append("no independent usage claim")
+        return "S3", reasons
+    return "S4", ["no verified claim about the source"]
+
+
+def reproduction_grade(fit, rows, stated_method=False):
+    """Reproduction R1-R4 (review section 3.3, D-039 tolerances).
+
+    fit: fit.fit_model() result on `rows`, or None. rows: the fitted rows, each with `own` (from the source's own
+    table, D-037.3) and `rounds` (the table rounds or truncates beyond the minute). stated_method: a complete
+    method (a Fajr and an Isha value) stated by verified primary claims of the source, not only by apps or blogs.
+      R1  every residual within tolerance at >= 2 cities x >= 3 seasons of the source's own table, the windows
+          of every seasonal rule covered, and every out-of-sample test within tolerance
+      R2  every residual within tolerance at one city over >= R2_MIN_MONTHS months (>= R_MIN_ROWS rows)
+      R3  a stated method only; or a fit of fewer months or rows; or a fit of a copy of the table
+      R4  no usable model
+    Returns (grade, reasons, tolerance)."""
+    tol = R_TOLERANCE_ROUNDED if any(r.get("rounds") for r in rows or []) else R_TOLERANCE
+    reasons = []
+    worst = (fit or {}).get("residuals", {}).get("worst")
+    if fit and worst is not None:
+        within = abs(worst) <= tol
+        own = all(r.get("own") for r in rows)
+        if not within:
+            reasons.append(f"the fitted model misses the table by {worst} min (tolerance {tol})")
+        elif not own:
+            reasons.append("fit of a copy, not of the source's own table")
+        else:
+            cities, seasons, months = fit.get("cities") or [], fit.get("seasons") or [], fit.get("months") or []
+            rules = (fit.get("model") or {}).get("seasonal") or []
+            uncovered = [s.get("name") or "rule" for s in rules
+                         if not any(any(w["from"] <= r["date"] <= w["to"] for w in s.get("windows") or []) for r in rows)]
+            oos = fit.get("out_of_sample") or []
+            oos_bad = [o["train"] for o in oos if o.get("test_worst") is None or abs(o["test_worst"]) > tol]
+            if len(cities) >= R1_MIN_CITIES and len(seasons) >= R1_MIN_SEASONS and not uncovered and oos and not oos_bad:
+                return "R1", [f"own table reproduced within {tol} min at {len(cities)} cities x {len(seasons)} seasons, "
+                              "validated out of sample"], tol
+            if len(cities) >= R1_MIN_CITIES:
+                if len(seasons) < R1_MIN_SEASONS:
+                    reasons.append(f"{len(seasons)} season(s); R1 needs {R1_MIN_SEASONS}")
+                if uncovered:
+                    reasons.append(f"no rows inside the seasonal windows of {uncovered}")
+                if oos_bad:
+                    reasons.append(f"out-of-sample test beyond {tol} min when trained on {oos_bad}")
+            if len(months) >= R2_MIN_MONTHS and fit.get("rows", 0) >= R_MIN_ROWS:
+                return "R2", [f"own table reproduced within {tol} min over {len(months)} months"] + reasons, tol
+            reasons.append(f"fit over {len(months)} month(s) and {fit.get('rows')} rows (R2 needs "
+                           f"{R2_MIN_MONTHS} months and {R_MIN_ROWS} rows)")
+            return "R3", reasons, tol
+    if stated_method:
+        return "R3", reasons + ["a stated method, not reproduced from the source's own table"], tol
+    if fit and worst is not None and abs(worst) <= tol:
+        return "R3", reasons, tol
+    return "R4", reasons + ["no usable model"], tol
+
+
+def combined_grade(standing, reproduction):
+    """A = S1-S2 and R1-R2; B = S1-S2 and R3, or S3 and R1-R2; C = S3 and R3, or R4; D = S4 (plan step 4)."""
+    if standing == "S4":
+        return "D"
+    if reproduction == "R4":
+        return "C"
+    strong_s, strong_r = standing in ("S1", "S2"), reproduction in ("R1", "R2")
+    if strong_s and strong_r:
+        return "A"
+    if strong_s or strong_r:
+        return "B"
+    return "C"
