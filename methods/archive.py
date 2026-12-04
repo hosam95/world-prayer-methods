@@ -109,7 +109,7 @@ def cmd_check(a):
 def cmd_save(a):
     pages = cited_pages()
     todo = [u for u, m in pages.items() if not is_fresh(M.read_json(record_path(u)), m)
-            and not (M.read_json(record_path(u)) or {}).get("save_error_final")]
+            and (a.retry_final or not (M.read_json(record_path(u)) or {}).get("save_error_final"))]
     print(f"{len(todo)} cited pages without a snapshot within {FRESH_DAYS} days of our fetch (cap {a.max or 'none'})")
     if not a.go:
         print("dry run; add --go to submit them to Save Page Now")
@@ -219,6 +219,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("check"); p.add_argument("--recheck", action="store_true"); p.set_defaults(fn=cmd_check)
     p = sub.add_parser("save"); p.add_argument("--go", action="store_true"); p.add_argument("--max", type=int, default=0)
+    p.add_argument("--retry-final", action="store_true", help="also retry pages that failed twice (e.g. on a daily cap)")
     p.set_defaults(fn=cmd_save)
     p = sub.add_parser("verify"); p.add_argument("--recheck", action="store_true"); p.set_defaults(fn=cmd_verify)
     sub.add_parser("status").set_defaults(fn=cmd_status)

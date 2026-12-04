@@ -363,3 +363,31 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - The 2-minute tolerance admits about 0.8°.
   - The same body is recorded differently across countries (Jordan in PS, Morocco/Western Sahara).
   - Some city-authority ids (`c1`) are reused within a country.
+
+
+## 2026-12-04: two grades for 0.3.0 (owner decisions on the methodology review)
+
+- **D-038** *(owner)* After the methodology review (`methods/data/review/methodology_review_2026-11-30.md`), the
+  owner decided:
+  1. **Standing x reproduction** replaces the single tier as the headline grade from 0.3.0. *Standing* (S1-S4):
+     is this the schedule the city actually follows (sanction by decree, fatwa or resolution; operational
+     evidence such as a unified adhan or state-run mosques; usage claims). *Reproduction* (R1-R4): does a
+     calculation model regenerate that schedule. T1-T4 and the `stated_*` provenance stay as columns.
+  2. **Fitted values are allowed**, always labelled `fitted` with their residuals, never shown as stated. This
+     supersedes D-000c and D-014 for the reproduction model only; claims still need a URL and a verbatim quote.
+  3. **OCR is allowed** for tables that exist only as images or PDFs, with two independent transcriptions of
+     at least 14 dated rows; only rows where they agree are used.
+  4. **Tables are not redistributed.** The dataset keeps links, archive snapshots, fits and residuals; table
+     copies stay local, like cached pages (D-003).
+- **D-039** Defaults chosen for the non-religious open points of the review (changeable by the owner):
+  - **R1 tolerance:** every compared prayer within 1 min (2 min where the table rounds or truncates) at 2 or
+    more cities x 3 or more seasons, a Ramadan month included where a seasonal rule exists. R2: the same at one
+    city over several months. R3: a stated method not checked against the table, or a one-month fit. R4: no
+    usable model.
+  - **Validity:** superseded methods (Turkey before 1983, Umm al-Qura Fajr before Dec 2008, Kedah before 2020,
+    Syria before 2025) are recorded as history (`valid_to`, `superseded_by`), not as current alternatives.
+  - **Independence** is judged by lineage (which body computes the times), not by domain; a faithful copy of
+    the table is a copy, never corroboration.
+  - Still waiting on the owner: mosque sampling (Mawaqit and mosque websites, a bulk fetch), Jordan's 17.9 MB
+    PDF, and the religious questions (column-to-event mapping, printed precautions, defaults in divided cities,
+    app defaults for S4 cities). The plan is `methods/data/review/plan_0.3.0.md`.

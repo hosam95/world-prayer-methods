@@ -32,3 +32,6 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
    Russia (DUM RF: only an image calendar) and Ukraine (PDFs extract column by column) have none.
 9. Pakistan Shia (D-028): recorded as convention a6 (Leva/Qum 16°/14°, Maghrib 4°, secondary only); no Pakistani
    Shia body publishes a method. Open: a printed jantri from a Shia institution; city answers name a6 at next check.
+10. **0.3.0: standing x reproduction** (D-038, D-039), adopted 2026-12-04. Plan:
+    `methods/data/review/plan_0.3.0.md`. Phase A (schema, grading, fitting) first, then B (upgrade known
+    tables) and C (approved tables not yet read).
