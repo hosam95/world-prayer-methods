@@ -560,6 +560,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   4. **Bandung's height** is now 704 m from BPS (official statistics), replacing Wikipedia's 768 m. Indonesia
      stays R2.
 
+  5. Follow-up the same day:
+     - **Iraq a3 (Sunni Endowment):** the Baghdad Ramadan 1444 imsakiya was read twice independently, and the
+       two readings agree on all 30 rows. It fits within 1 min: Fajr 18.2, Isha 17.0, standard Asr. One city
+       and one month, so R3.
+     - **Iraq a1 (Sistani):** the 2-min miss is not a change of method between 2016 and 2026. It is probably the
+       office's own reference points per city, which are unknown. Our coordinates are not tuned (D-042.4).
+     - **Pakistan:** no usage evidence found for Banuri Town or Dawat-e-Islami in 6 searches.
   New owner questions:
   - Banuri prints zawal, not Dhuhr;
   - Dawat-e-Islami prints both Hanafi and Shafi Asr and Isha;
