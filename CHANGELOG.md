@@ -1,5 +1,52 @@
 # Changelog
 
+## 0.3.0 (2026-12-07): standing x reproduction grades
+
+Each city now answers two questions (D-038, D-039):
+- **Standing (S1-S4):** do people follow this schedule?
+- **Reproduction (R1-R4):** can an app regenerate it?
+
+They combine into a grade from **A** to **D**. The tier (T1-T4) and the parameter provenance are kept as
+columns.
+
+- **Grades:**
+  - A: 101 cities;
+  - B: 61;
+  - C: 625;
+  - D: 750 (divided cities, or no known source).
+
+  Before research added any sanction, usage or table evidence, the same rules gave A 0, B 32.
+- **A by country:**
+  - Egypt 21 and Turkey 21;
+  - Algeria, Malaysia, Morocco and Oman, 10 each;
+  - Saudi Arabia 8;
+  - Bosnia 7;
+  - Kuwait 4.
+- **B by country:**
+  - Indonesia 41;
+  - Syria 10;
+  - Qatar 6;
+  - Palestine (Gaza) 3;
+  - Kota Bharu (Malaysia) 1.
+- **New fields:** `standing`, `reproduction` and `grade`, each with its reasons, plus a `model` block per city.
+  The model block holds the fitted or stated parameters with their provenance, residuals per prayer, month
+  and city, out-of-sample tests, seasonal rules and validity. Divided cities also list their candidate
+  `timing_sources`. The CSV has matching columns.
+- **Timing sources** (`methods/data/sources_timing/`): the bodies that compute, sanction, publish or are
+  followed for each schedule, with typed evidence. Research covered 16 countries in phases B and C.
+- **Multi-city fits** of the sources' own tables, with out-of-sample tests:
+  - **Text tables:** every row is found in the cached page.
+  - **Scanned tables:** read twice, independently, and a row is used only where both readings agree.
+
+  The tables themselves stay local and are not redistributed (D-038.4).
+- **Engine conventions:**
+  - Diyanet takes the sun's position once per date (D-041).
+  - An elevation term applies where a table maker corrects for height, as Indonesia's Kemenag does (D-043).
+  - A source can publish another body's schedule: Kuwait's ministry publishes the Al-Ojairi calendar (D-042).
+  - A city that the national model does not reproduce is capped at R3 (D-042).
+- **Open owner questions:** in `methods/data/review/owner_questions_2026-12-07.md`. Printed columns and printed
+  precaution minutes are recorded as printed and marked provisional.
+
 ## 0.2.2 (2026-11-30): correction of the T1 tier
 
 **Correction.** Releases 0.2.0 and 0.2.1 listed 92 T1 cities as "reproduced with the parameters the authority

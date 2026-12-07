@@ -34,4 +34,13 @@ authority sets the times, its parameters, and how strong the evidence is. Each s
    Shia body publishes a method. Open: a printed jantri from a Shia institution; city answers name a6 at next check.
 10. **0.3.0: standing x reproduction** (D-038, D-039), adopted 2026-12-04. Plan:
     `methods/data/review/plan_0.3.0.md`. Phase A (schema, grading, fitting) first, then B (upgrade known
-    tables) and C (approved tables not yet read).
+    tables) and C (approved tables not yet read). **Done 2026-12-07** (D-040 to D-043): A 101, B 61, C 625,
+    D 750.
+11. **After 0.3.0:**
+    - Phase D: the divided countries (Pakistan, India, federal Iraq, Nigeria, Lebanon), with each producer
+      named as a timing source.
+    - Phase E: mosque sampling, which needs owner approval.
+    - The approved large tables: Jordan, SZGMC Al Ain, Qatar.
+    - Better elevation sources (BPS, HCP).
+    - Typing the evidence of Qatar's sanctions.
+    - The KRG table images.

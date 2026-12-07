@@ -2,8 +2,14 @@
 
 A sourced dataset of the prayer-time calculation method used in every major city of the world: which authority
 sets the times, its parameters (Fajr/Isha angles, Asr school, offsets, high-latitude rule) and how strong the
-evidence is (tiers T1-T4, every claim with a URL and a verbatim quote). The tooling records practice; it never
-issues religious rulings.
+evidence is. Every claim has a URL and a verbatim quote. The tooling records practice; it never issues religious
+rulings.
+
+From 0.3.0, each city has a grade from A to D, built on two axes:
+- **standing (S1-S4):** do people follow this schedule?
+- **reproduction (R1-R4):** can an app regenerate it from a fitted or stated model?
+
+The older evidence tiers (T1-T4) remain as a column.
 
 - `methods/`: the method validation pipeline and its results (start with [methods/README.md](methods/README.md);
   per-city results in `methods/data/city_certainty.csv`, review in `methods/data/review/`).
@@ -114,6 +120,10 @@ refuses coordinates outside valid ranges. (Timerein and Smara are flagged but co
 * A response is validated before it is cached, the manifest is saved when a run stops, and `Retry-After` dates parse.
 
 ## Open points for the owner
+
+The current list of religious questions and approvals is
+[methods/data/review/owner_questions_2026-12-07.md](methods/data/review/owner_questions_2026-12-07.md) (and the
+earlier `owner_questions_2026-11-30.md`). Two older points:
 
 * Jerusalem appears under Israel and Palestine with different time zones (Asia/Jerusalem vs Asia/Hebron, whose
   DST dates differ). Which zone applies is a decision, not a data question.
