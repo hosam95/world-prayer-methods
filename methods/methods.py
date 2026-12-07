@@ -709,6 +709,9 @@ def table_page_urls():
     out = []
     for path in sorted(glob.glob(os.path.join(TABLES, "*.json"))):
         t = read_json(path) or {}
+        for e in (t.get("elevations") or {}).values():   # cited elevations (D-043)
+            if e.get("source_url") and e["source_url"] not in out:
+                out.append(e["source_url"])
         if (t.get("transcription") or "text") != "text":
             continue
         for r in t.get("rows") or []:
@@ -1097,6 +1100,18 @@ def own_domains(claims):
             and K.effective_source_type(c, v) == "primary" and K.independent_domain(c["source_url"])}
 
 
+def table_elevations(t):
+    """{place: metres} from a table's `elevations` ({city_id or "lat,lon": {"m", "source_url", "quote"}}, D-043).
+    An elevation counts only when its quote is found in the cached page and states the number."""
+    out = {}
+    for place, e in (t.get("elevations") or {}).items():
+        pg = load_page(e.get("source_url") or "")
+        if (pg and pg["ok"] and e.get("quote") and K.quote_in_text(e["quote"], pg["text"])
+                and str(e.get("m")) in e["quote"].replace(",", "").replace(".", "")):
+            out[place] = float(e["m"])
+    return out
+
+
 def table_rows(doc, aid, cities, own):
     """Usable rows of every table of one source: the legacy single-city extraction (parts.timetable) and the
     multi-city tables in data/timetables/tables/ (local only, D-038.4). Text rows must be found in the cached
@@ -1117,6 +1132,7 @@ def table_rows(doc, aid, cities, own):
     rows, urls = [], set()
     for t in tables:
         pages = {}
+        elev = table_elevations(t)
         for r in K.usable_rows(t):
             url = r.get("source_url") or t.get("source_url")
             if not url:
@@ -1131,6 +1147,9 @@ def table_rows(doc, aid, cities, own):
             where = {k: r.get(k, c.get(k)) for k in ("lat", "lon", "tz")}
             if None in where.values():
                 continue
+            key = r.get("city_id") or f"{where['lat']},{where['lon']}"
+            if key in elev and "elevation_m" not in r:
+                where["elevation_m"] = elev[key]
             rows.append(dict(r, **where, own=K.registrable_domain(url) in own and K.independent_domain(url),
                              rounds=bool(t.get("rounds")), source_url=url))
             urls.add(url)
@@ -1180,6 +1199,9 @@ def model_block(fitres, rows, stated, stated_by, tol, source, urls):
     if fitres:
         params, prov, flags = F.with_provenance(fitres, rows, stated, stated_by, tol)
         res = F.residuals(params, rows)
+        if params.get("horizon") == "elevation":   # an app needs each place's height (D-043)
+            common["elevations_m"] = {r.get("city_id") or f"{r['lat']},{r['lon']}": r.get("elevation_m")
+                                      for r in rows}
         return dict(common, parameters=params, provenance=prov, flags=flags, tolerance_min=tol,
                     rows=fitres["rows"], cities=fitres["cities"], months=fitres["months"], seasons=fitres["seasons"],
                     own_table=all(r["own"] for r in rows), seasonal=params.get("seasonal") or [],

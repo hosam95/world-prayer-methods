@@ -1,0 +1,53 @@
+# Open questions for the owner (2026-12-07, release 0.3.0)
+
+New since `owner_questions_2026-11-30.md` (which stays open). They come from the table research of phases B and C
+(D-041, D-042). Claude decides none of them. Until they are answered, the tables are recorded as printed and the
+release marks these points *provisional*.
+
+## Religious rulings
+
+### Which printed column is the prayer time
+1. **Turkey (Diyanet).** Outside Ramadan, mosques give the Fajr adhan about one hour before sunrise. The table
+   prints İmsak, which is earlier. Is Fajr the printed İmsak or the adhan time?
+2. **Gaza (ministry).** The table prints two Fajr columns, a first and a second adhan. Which one is Fajr?
+3. **Bangladesh (Islamic Foundation).** The Ramadan tables print the end of Sehri, taken at the district's eastern
+   edge, and the Fajr adhan, taken at its western edge. Which is Fajr? Should a district table apply to a city
+   inside the district?
+4. **Algeria (ministry).** Some calendars print a first adhan before Fajr. Which column is Fajr?
+
+### Precaution minutes printed into the times
+These minutes are recorded as printed. Should the dataset keep them as part of the method, or give base times
+with the precaution listed separately?
+
+5. **Oman:** +5 min on Dhuhr, Asr and Maghrib.
+6. **Algeria:** margins of +1 to +4 min.
+7. **Syria (2026 calendar):** Maghrib +2 min.
+8. **Qatar (Calendar House):** a Maghrib margin. Qatar's Awqaf widget is also 1 min earlier than the Calendar
+   House on Dhuhr and Asr.
+9. **Indonesia (Kemenag):** its stated 2-minute ihtiyat.
+10. **Malaysia (JAKIM):** its precaution minutes.
+11. **UAE:** a high-rise correction (earlier Fajr and later Maghrib on upper floors). Should the dataset carry it?
+
+### Which source is the default
+12. **Indonesia:** Kemenag, or Muhammadiyah for its followers?
+13. **UAE:** do the Sheikh Zayed Grand Mosque Centre's Abu Dhabi tables stand for the federal Awqaf's times?
+14. **Malaysia, Kelantan:** JAKIM's Kelantan zone puts Isha 2–3 min earlier (17.1° against 18.1° elsewhere). Is
+    this Kelantan's own rule?
+
+### Data the owner may know
+15. **Bosnia (Takvim):** south of Sarajevo (Trebinje, Mostar, Neum), the printed local differences have the
+    opposite sign to the astronomy. Are they a printing error, or meant?
+16. **Iraq (KRG):** in Ramadan, Isha's iqama is delayed 15–20 min after the adhan. This is not recorded, because
+    the iqama is not the adhan time. Agreed?
+
+## Downloads (each needs your approval; none were fetched)
+17. **UAE, SZGMC 1446 calendar:** 13.7 MB. It adds Al Ain as a second UAE city. Other SZGMC files are 16–45 MB.
+18. **Qatar, Calendar House PDFs:** 130 MB and 168 MB.
+19. **Jordan, annual calendar PDF:** 17.9 MB (already asked).
+20. **Kuwait, ministry app package:** for its table data.
+21. **Mosque sampling** (phase E, and the shares in divided cities in phase D): a bulk fetch.
+
+## Sources a script cannot read
+22. **Iraq (KRG ministry):** its table appears only as images on social media, and gov.krd refuses scripts (403).
+    Someone who can reach the ministry's Ramadan imsakiya images could supply them for OCR.
+23. **UAE (Awqaf, IACAD):** their times sit behind form posts and keyed APIs. Is an enquiry to them acceptable?

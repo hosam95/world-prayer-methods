@@ -507,3 +507,21 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   read (gov.krd returns 403), so it stays C.
   More owner questions: Bangladesh prints the Sehri end (eastern edge of the district) and the Fajr adhan
   (western edge) separately; which is Fajr, and whether a district table applies to a city inside it.
+
+- **D-043** Elevation (closes D-041.8). `praycalc` takes an optional `elevation_m` and widens the sunrise and
+  Maghrib depression by 0.0347*sqrt(h) deg, the usual dip of the horizon. A table gives each place a cited
+  height in `elevations` ({place: {m, source_url, quote}}). The height counts only when its quote is found in
+  the fetched page and states the number. The fit tries `horizon: sea_level` and `elevation`, prefers sea level
+  on ties, and never fits a height: fitting one per city would overfit. Out-of-sample tests keep the full fit's
+  horizon, because one city at one height cannot tell the two conventions apart. The model block lists the
+  heights an app needs (`elevations_m`).
+  Results:
+  - **Indonesia (Kemenag) corrects for height.** With Bandung's 768 m (id.wikipedia), Bandung's 25 rows rejoin
+    the table, and the fit picks `elevation` with every city within 1 min. Single-city tests trained at Banda
+    Aceh, Bandung or Medan miss by 2 min. Their heights are the weakest figures (a rounded mean, a city
+    reference, an airfield), and Kemenag's own reference heights are unknown. Kemenag is therefore R2 (it was
+    R1 without Bandung). Its grade stays B, since its standing is S3.
+  - **Morocco (Habous):** with heights, Rabat and Oujda fit within 1 min but Agadir worsens. The score ties, so
+    the fit keeps sea level, and Morocco stays R2 (A).
+  All the heights come from Wikipedia: no official or station figure was found as text, and neither table maker
+  states the height it uses. Better sources (BPS, HCP, the makers themselves) would raise confidence.

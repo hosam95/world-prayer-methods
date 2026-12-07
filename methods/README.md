@@ -130,6 +130,8 @@ country and city `script_judgment`, and a `model` per authority. Tiers are not c
   it is graded on both sources' claims and on that body's tables (D-042). Sources added by research and not named
   by any city answer are graded too, under `script_judgment.timing_sources`, for the record; cities do not use
   them.
+* **Elevation** (D-043): a table may give cited heights per place (`elevations`); the fit then also tries
+  sunrise and Maghrib at those heights (`horizon: elevation`), preferring sea level on ties.
 * **Standing** (`checks.standing_grade`): **S1** a sanction (verified primary claim) and operational evidence;
   **S2** one of them plus a usage claim from an independent domain (not the source's own, not an app); **S3** any
   other verified claim (self-description or reputation); **S4** no source, no verified claim, a superseded source,

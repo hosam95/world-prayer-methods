@@ -11,6 +11,12 @@ from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 RISE_SET_ANGLE = 0.833          # refraction + solar semi-diameter, sea level
+
+
+def rise_set_angle(elevation_m=None):
+    """Sun's depression at sunrise/sunset; an observer at height h metres sees 0.0347*sqrt(h) deg further
+    (the PrayTimes/Meeus dip of the horizon). Used only when a table's place carries a cited elevation (D-043)."""
+    return RISE_SET_ANGLE + (0.0347 * elevation_m ** 0.5 if elevation_m else 0)
 PRAYERS = ("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha")
 
 
@@ -91,14 +97,15 @@ def compute(d, lat, lon, tz, params, high_lat="angle_based"):
     if p.get("sun_epoch") == "day_start":   # the sun's position taken once per date, at day start (Diyanet, D-041)
         t = {k: (v if k == "dhuhr" else 0) for k, v in t.items()}
     factor = 2 if p.get("asr_school") == "hanafi" else 1
+    rs = rise_set_angle(p.get("elevation_m"))
     raw = {
         "fajr": day.sun_angle_time(fajr_a, t["fajr"], ccw=True) if fajr_a is not None else float("nan"),
-        "sunrise": day.sun_angle_time(RISE_SET_ANGLE, t["sunrise"], ccw=True),
+        "sunrise": day.sun_angle_time(rs, t["sunrise"], ccw=True),
         "dhuhr": day.mid_day(t["dhuhr"]),
         "asr": day.asr_time(factor, t["asr"]),
-        "sunset": day.sun_angle_time(RISE_SET_ANGLE, t["sunset"]),
+        "sunset": day.sun_angle_time(rs, t["sunset"]),
         "maghrib": (day.sun_angle_time(p["maghrib_angle"], t["maghrib"]) if p.get("maghrib_angle") is not None
-                    else day.sun_angle_time(RISE_SET_ANGLE, t["maghrib"])),
+                    else day.sun_angle_time(rs, t["maghrib"])),
         "isha": day.sun_angle_time(isha_a, t["isha"]) if isha_a is not None else float("nan"),
     }
     zone = utc_offset_hours(d, tz)

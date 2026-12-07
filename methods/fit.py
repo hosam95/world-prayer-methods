@@ -14,6 +14,8 @@ The model:
     rounding                        nearest, up or down (how the table turns seconds into minutes)
     sun_epoch                       event (the sun's position at each time) or day_start (once per date,
                                     Diyanet's convention); a calculation convention, not a religious choice
+    horizon                         sea_level, or elevation: sunrise and Maghrib use each row's cited
+                                    `elevation_m` (D-043); tried only when rows carry one, sea_level on ties
     seasonal                        rules with date windows, applied on top (e.g. Ramadan Isha 120 min after
                                     Maghrib); given by the caller, never discovered, so the fit cannot invent one
 The high-latitude adjustment is praycalc's angle_based default.
@@ -28,6 +30,7 @@ ISHA_INTERVALS = range(60, 151)                      # minutes after Maghrib
 MAX_OFFSET = 10                                      # minutes; offsets are kept small (overfitting, plan risks)
 OFFSET_PRAYERS = ("sunrise", "dhuhr", "asr", "maghrib")
 ROUNDINGS = ("nearest", "up", "down")
+HORIZONS = ("sea_level", "elevation")               # D-043; sea_level preferred on ties
 SUN_EPOCHS = ("event", "day_start")                 # when the sun's position is taken (D-041); event preferred on ties
 _BIAS = {"nearest": 0.0, "up": 0.5, "down": -0.5}   # mean shift of each rounding, for the least-squares tie-break
 
@@ -71,7 +74,10 @@ def params_for(model, day):
 
 def predict(model, row):
     """{prayer: minutes after midnight, rounded as the table rounds, or None}."""
-    c = P.compute(row["date"], row["lat"], row["lon"], row["tz"], params_for(model, row["date"]))
+    p = params_for(model, row["date"])
+    if model.get("horizon") == "elevation":
+        p["elevation_m"] = row.get("elevation_m")
+    c = P.compute(row["date"], row["lat"], row["lon"], row["tz"], p)
     mode = model.get("rounding", "nearest")
     return {k: None if c[k] is None else round_minutes(c[k], mode) % 1440 for k in PRAYERS}
 
@@ -121,16 +127,22 @@ def _best(candidates):
     return v, s[0]
 
 
-def _fit_base(rows):
-    """Fit fajr, isha, asr, offsets, rounding and the sun epoch on rows outside seasonal windows."""
-    fits = [_fit_epoch(rows, e) for e in SUN_EPOCHS]
+def _fit_base(rows, horizon=None):
+    """Fit fajr, isha, asr, offsets, rounding and the sun epoch on rows outside seasonal windows. `horizon`
+    fixes the height convention (out-of-sample tests use the full fit's, D-043)."""
+    horizons = (horizon,) if horizon else HORIZONS if any(r.get("elevation_m") for r in rows) else HORIZONS[:1]
+    fits = [_fit_epoch(rows, e, h) for e in SUN_EPOCHS for h in horizons]
     return min(fits, key=lambda f: f[0])[1]
 
 
-def _fit_epoch(rows, epoch):
-    """(score, model) with the sun's position taken at each event ("event") or once per date ("day_start")."""
+def _fit_epoch(rows, epoch, horizon="sea_level"):
+    """(score, model) with the sun's position taken at each event ("event") or once per date ("day_start"), and
+    sunrise/Maghrib at sea level or at each row's cited elevation."""
     ep = {} if epoch == "event" else {"sun_epoch": epoch}
-    base = {s: [P.compute(r["date"], r["lat"], r["lon"], r["tz"], dict(ep, asr_school=s)) for r in rows]
+
+    def el(r):
+        return {"elevation_m": r.get("elevation_m")} if horizon == "elevation" else {}
+    base = {s: [P.compute(r["date"], r["lat"], r["lon"], r["tz"], dict(ep, asr_school=s, **el(r))) for r in rows]
             for s in ("standard", "hanafi")}
     by_angle = {a: [P.compute(r["date"], r["lat"], r["lon"], r["tz"], dict(ep, fajr_angle=a, isha_angle=a))
                     for r in rows] for a in ANGLES}
@@ -142,7 +154,7 @@ def _fit_epoch(rows, epoch):
     best = None
     for mode in ROUNDINGS:
         m = {"rounding": mode, "offsets_min": {}, "fajr_angle": None, "isha_angle": None,
-             "isha_interval_min": None, "asr_school": None, "sun_epoch": epoch}
+             "isha_interval_min": None, "asr_school": None, "sun_epoch": epoch, "horizon": horizon}
         worst = {}
         cand = [(a, _score(pairs("fajr", by_angle[a]), mode)) for a in ANGLES if pairs("fajr", by_angle[a])]
         if cand:
@@ -167,7 +179,7 @@ def _fit_epoch(rows, epoch):
         if cand:
             (kind, val), worst["isha"] = _best(cand)
             m["isha_angle" if kind == "angle" else "isha_interval_min"] = val
-        total = (max(worst.values()) if worst else 0, sum(worst.values()), epoch != "event")
+        total = (max(worst.values()) if worst else 0, sum(worst.values()), epoch != "event", horizon != "sea_level")
         if best is None or total < best[0]:
             best = (total, m)
     return best
@@ -207,18 +219,19 @@ def fit_model(rows, seasonal=None):
            "months": sorted({r["date"][:7] for r in rows}), "seasons": sorted({season(r["date"]) for r in rows}),
            "out_of_sample": []}
     if len(places) >= 2:
-        out["out_of_sample"] = out_of_sample(rows, seasonal)
+        out["out_of_sample"] = out_of_sample(rows, seasonal, model.get("horizon"))
     return out
 
 
-def out_of_sample(rows, seasonal=None):
-    """Fit on one city's rows, test on every other city's rows; one entry per training city."""
+def out_of_sample(rows, seasonal=None, horizon=None):
+    """Fit on one city's rows, test on every other city's rows; one entry per training city. The horizon
+    convention is the full fit's: one city at one height cannot tell the conventions apart (D-043)."""
     out = []
     for place in sorted({_place_key(r) for r in rows}):
         train = [r for r in rows if _place_key(r) == place]
         test = [r for r in rows if _place_key(r) != place]
         plain = [r for r in train if not any(_in_window(r["date"], s) for s in seasonal or [])] or train
-        m = dict(_fit_base(plain), seasonal=seasonal or [])
+        m = dict(_fit_base(plain, horizon), seasonal=seasonal or [])
         res = residuals(m, test)
         out.append({"train": place, "test_rows": len(test), "test_worst": res["worst"],
                     "per_prayer": {k: v["worst"] for k, v in res["per_prayer"].items()}})
