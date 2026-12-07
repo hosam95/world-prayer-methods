@@ -606,7 +606,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T06:47:53Z",
+  "computed_at_utc": "2026-12-07T13:20:59Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -633,185 +633,251 @@
     "standing": "S3",
     "standing_reasons": [
      "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "no independent usage claim"
     ],
     "reproduction": "R3",
     "reproduction_reasons": [
-     "fit of a copy, not of the source's own table"
+     "2 season(s); R1 needs 3",
+     "fit over 2 month(s) and 210 rows (R2 needs 3 months and 5 rows)"
     ],
     "grade": "C",
     "model": {
      "validity": {
-      "valid_from": null,
+      "valid_from": "2025-02-27",
       "valid_to": null,
       "superseded_by": null
      },
      "table_sources": [
-      "https://kivabe.com/namaz/en/?zilla=1"
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-islamicfoundation/2026/0/220f8a17-efac-41d8-9d2b-df90b08892b1.pdf",
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-islamicfoundation/2026/0/2589aeaf-3058-4ceb-9d7b-2e5c914a4c3e.pdf",
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-islamicfoundation/2026/0/25a54fa2-70e2-4db9-a44e-98702e5cd1b9.pdf",
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-islamicfoundation/2026/0/7b1ace4b-0fff-44ea-99b6-6daa32b98de3.pdf",
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-islamicfoundation/2026/0/b3ce0f25-57f3-48cf-b039-2660a9412c72.pdf"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
-      "rounding": "down",
+      "rounding": "up",
       "offsets_min": {
-       "sunrise": 1,
-       "dhuhr": 5,
-       "maghrib": 5,
-       "asr": 1
+       "maghrib": 1
       },
-      "fajr_angle": 17.2,
-      "isha_angle": 18.6,
+      "fajr_angle": 17.7,
+      "isha_angle": null,
       "isha_interval_min": null,
-      "asr_school": "hanafi",
+      "asr_school": null,
       "sun_epoch": "event",
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
      "provenance": {
       "fajr_angle": "fitted",
-      "isha_angle": "fitted",
-      "asr_school": "fitted",
       "offsets_min": "fitted",
       "rounding": "fitted"
      },
      "flags": [],
-     "tolerance_min": 1,
-     "rows": 7,
+     "tolerance_min": 2,
+     "rows": 210,
      "cities": [
-      "BD/dhaka"
+      "BD/chapainawabganj",
+      "BD/chattogram",
+      "BD/dhaka",
+      "BD/kutubdia",
+      "BD/rajshahi",
+      "BD/rangpur",
+      "BD/sylhet"
      ],
      "months": [
-      "2026-10"
+      "2026-02",
+      "2026-03"
      ],
      "seasons": [
-      "SON"
+      "DJF",
+      "MAM"
      ],
-     "own_table": false,
+     "own_table": true,
      "seasonal": [],
      "residuals": {
-      "worst": -1,
+      "worst": 1,
       "per_prayer": {
-       "asr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
-       },
-       "dhuhr": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.43
-       },
        "fajr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
-       },
-       "isha": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 210,
+        "worst": 1,
+        "mean_abs": 0.42
        },
        "maghrib": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.43
-       },
-       "sunrise": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.71
+        "n": 210,
+        "worst": 1,
+        "mean_abs": 0.4
        }
       },
       "per_month": {
-       "asr": {
-        "2026-10": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
-        }
-       },
-       "dhuhr": {
-        "2026-10": {
-         "n": 7,
-         "worst": -1,
-         "mean_abs": 0.43
-        }
-       },
        "fajr": {
-        "2026-10": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
-        }
-       },
-       "isha": {
-        "2026-10": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-02": {
+         "n": 70,
+         "worst": 1,
+         "mean_abs": 0.47
+        },
+        "2026-03": {
+         "n": 140,
+         "worst": 1,
+         "mean_abs": 0.4
         }
        },
        "maghrib": {
-        "2026-10": {
-         "n": 7,
-         "worst": -1,
-         "mean_abs": 0.43
-        }
-       },
-       "sunrise": {
-        "2026-10": {
-         "n": 7,
-         "worst": -1,
-         "mean_abs": 0.71
+        "2026-02": {
+         "n": 70,
+         "worst": 1,
+         "mean_abs": 0.39
+        },
+        "2026-03": {
+         "n": 140,
+         "worst": 1,
+         "mean_abs": 0.4
         }
        }
       },
       "per_city": {
-       "asr": {
-        "BD/dhaka": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
-        }
-       },
-       "dhuhr": {
-        "BD/dhaka": {
-         "n": 7,
-         "worst": -1,
-         "mean_abs": 0.43
-        }
-       },
        "fajr": {
+        "BD/chapainawabganj": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.63
+        },
+        "BD/chattogram": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.17
+        },
         "BD/dhaka": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
-        }
-       },
-       "isha": {
-        "BD/dhaka": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.8
+        },
+        "BD/kutubdia": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.93
+        },
+        "BD/rajshahi": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.07
+        },
+        "BD/rangpur": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.07
+        },
+        "BD/sylhet": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.3
         }
        },
        "maghrib": {
-        "BD/dhaka": {
-         "n": 7,
+        "BD/chapainawabganj": {
+         "n": 30,
          "worst": -1,
-         "mean_abs": 0.43
-        }
-       },
-       "sunrise": {
+         "mean_abs": 0.37
+        },
+        "BD/chattogram": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.23
+        },
         "BD/dhaka": {
-         "n": 7,
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "BD/kutubdia": {
+         "n": 30,
          "worst": -1,
-         "mean_abs": 0.71
+         "mean_abs": 0.8
+        },
+        "BD/rajshahi": {
+         "n": 30,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "BD/rangpur": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.07
+        },
+        "BD/sylhet": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.3
         }
        }
       }
      },
-     "out_of_sample": []
+     "out_of_sample": [
+      {
+       "train": "BD/chapainawabganj",
+       "test_rows": 180,
+       "test_worst": 2,
+       "per_prayer": {
+        "fajr": 2,
+        "maghrib": 1
+       }
+      },
+      {
+       "train": "BD/chattogram",
+       "test_rows": 180,
+       "test_worst": -2,
+       "per_prayer": {
+        "fajr": -2,
+        "maghrib": -2
+       }
+      },
+      {
+       "train": "BD/dhaka",
+       "test_rows": 180,
+       "test_worst": -2,
+       "per_prayer": {
+        "fajr": -2,
+        "maghrib": -2
+       }
+      },
+      {
+       "train": "BD/kutubdia",
+       "test_rows": 180,
+       "test_worst": 2,
+       "per_prayer": {
+        "fajr": 2,
+        "maghrib": 2
+       }
+      },
+      {
+       "train": "BD/rajshahi",
+       "test_rows": 180,
+       "test_worst": 2,
+       "per_prayer": {
+        "fajr": 2,
+        "maghrib": 1
+       }
+      },
+      {
+       "train": "BD/rangpur",
+       "test_rows": 180,
+       "test_worst": 2,
+       "per_prayer": {
+        "fajr": 2,
+        "maghrib": 1
+       }
+      },
+      {
+       "train": "BD/sylhet",
+       "test_rows": 180,
+       "test_worst": 2,
+       "per_prayer": {
+        "fajr": 2,
+        "maghrib": 2
+       }
+      }
+     ]
     }
    }
   },

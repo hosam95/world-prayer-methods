@@ -467,3 +467,43 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   Result: A 67, B 65, C 655, D 750 (was A 0, B 32 before research). Egypt (Survey) and Saudi Arabia (KACST) reach
   R1 and grade A; Turkey, Bosnia and Morocco A at R2; Indonesia (Kemenag) R1 but S3, so B; Syria S1 R3, B;
   Palestine: only Gaza's ministry tables (R2), the West Bank perpetual calendar was not found as a table.
+
+## 2026-12-07: phase C round 2
+
+- **D-042** Results of the round 2 table jobs (DZ, MY, OM, KW, QA, AE; Bangladesh and Iraq were stopped at the
+  usage limit and rerun later) and the rules they needed:
+  1. **A source can publish another body's schedule.** Kuwait's ministry (a1, the source the city answers name)
+     gives its times "according to the computation of the Al-Ojairi Scientific Center" (its own app; the
+     cabinet made Al-Ojairi's calendar official in 2006). A source now sets `schedule_of: "<id>"`, backed by a
+     claim in its roles. It is graded on both sources' claims and on that body's tables, which replace its own
+     legacy copy (as D-041.7). Kuwait moves from C to A (S2, R2).
+  2. **Research-added sources are graded too**, under `script_judgment.timing_sources`, so a producer found by
+     research is visible even when no city answer names it. Cities still use only the sources their answers
+     name.
+  3. **A city the national model misses does not inherit its grade.** JAKIM's Kelantan zone (Kota Bharu) fits
+     Isha 17.1 deg, against 18.1 in every other zone. One national model cannot carry it, and its rows are held
+     outside the table. A table now lists such cities in `not_reproduced`, and they are capped at R3 with the
+     reason. Kota Bharu: S1 R3, B. Ipoh (zone PRK02, with two reference points and no rule for which prayer uses
+     which) has no rows and still inherits, which is the general rule for cities without rows.
+  4. **No tuning of places to fit a table.** Oman's Muscat rows would fit slightly better with a shifted
+     coordinate; the dataset coordinate is kept, and Oman stays R2.
+  5. **Missing `evidence_kind` counts for nothing**, as D-040 says: Qatar's Calendar House has sanction claims
+     without a kind, so it stays S3 (B). Not inferred by the coordinator; the next research pass can type them.
+  6. **The UAE's grade follows its weakest national source.** The Sheikh Zayed Grand Mosque Centre's Abu Dhabi
+     tables give a4 R2 (B), but the federal Awqaf (a2) has no fetchable table (POST-only and keyed APIs), so
+     the country stays C.
+  7. **Derived rows** (Qatar's per-town differences from Doha) stay out of the fit, as D-041.6.
+  New owner questions (recorded as printed, provisional): Oman's +5 min on Dhuhr, Asr and Maghrib; Algeria's
+  +1 to +4 min margins and its first adhan; Qatar's printed Maghrib margin and the Awqaf widget being 1 min
+  earlier on Dhuhr and Asr; whether SZGMC's tables are what Awqaf uses; the UAE high-rise correction; Kelantan's
+  earlier Isha; Malaysia's precaution minutes.
+  Result: A 101, B 61, C 625, D 750 (round 1: A 67, B 65). New A: Algeria (S1 R1), Malaysia (S1 R1; Kota Bharu
+  B), Oman (S2 R2), Kuwait (S2 R2). Qatar B by city, C by country; UAE C.
+  Rerun after the reset: **Bangladesh** C (S3 R3). Only the Islamic Foundation's Ramadan 1447 district tables
+  exist as its own publication (7 districts, 210 rows, fit within 1 min, rounded), which is 2 months and 2
+  seasons; no operational or usage evidence was found. Its 2025 decision to drop the old +3 min precautions is
+  recorded as `valid_from`. **Iraq** stays D by country (divided, phase D). The KRG ministry (a5) is S2 from
+  reports of its unified adhan and its instructions to mosques, but R4: its table is not on a page a script can
+  read (gov.krd returns 403), so it stays C.
+  More owner questions: Bangladesh prints the Sehri end (eastern edge of the district) and the Fajr adhan
+  (western edge) separately; which is Fajr, and whether a district table applies to a city inside it.

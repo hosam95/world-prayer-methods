@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "Office of Grand Ayatollah al-Sistani (Supreme Shia Marja'iyya), Najaf, with its Astronomical Research Center (A.R.C., nojumi.org)",
    "name_original": "مكتب سماحة المرجع الديني الأعلى السيد علي الحسيني السيستاني / مركز البحوث والدراسات الفلكية",
-   "type": null,
+   "type": "scholarly_or_madhhab",
    "authority_type": "religious_council",
    "authority_scope": "community",
    "scope": {
@@ -15,16 +15,82 @@
     "community": "Shia (Twelver, followers of al-Sistani)"
    },
    "roles": {
-    "computes": [],
+    "computes": [
+     {
+      "source_url": "https://english.nojumi.org/prayertimes",
+      "quote": "Dawn angle 18 Maghrib angle 4.5",
+      "quote_language": "en",
+      "quote_gloss_en": "Default parameters of the prayer-time calculator of the Astronomical Research Center (nojumi.org), affiliated with the marja's office.",
+      "source_type": "primary",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 18,
+       "maghrib_angle": 4.5
+      },
+      "publisher": "A.R.C. (nojumi.org)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "method"
+     },
+     {
+      "source_url": "https://www.sistani.org/files-new/Imsakyat/1447h/Ims-Erbil-1447h.pdf",
+      "quote": "تحديد وقت صلاة الفجر في هذا الجدول وفق رأي المشهور",
+      "quote_language": "ar",
+      "quote_gloss_en": "Fajr in this table follows the well-known (mashhur) view (footnote of the office's Erbil Ramadan 1447 table).",
+      "source_type": "primary",
+      "about": "parameters",
+      "supports": {},
+      "publisher": "Office of al-Sistani",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "method"
+     }
+    ],
     "sanctions": [],
-    "publishes": [],
+    "publishes": [
+     {
+      "source_url": "https://www.sistani.org/arabic/archive/26953/",
+      "quote": "الأوقات الشرعية لشهر رمضان المبارك في مدينة اربيل وضواحيها",
+      "quote_language": "ar",
+      "quote_gloss_en": "Legal times for Ramadan in Erbil and its surroundings: one of the office's per-city 1447 AH tables (PDF).",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Office of al-Sistani",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     },
+     {
+      "source_url": "https://www.sistani.org/files-new/Imsakyat/1447h/Ims-Erbil-1447h.pdf",
+      "quote": "ينبغي للصائمين الكرام مراعاة الاحتياط بالإمساك في الوقت المحدد له",
+      "quote_language": "ar",
+      "quote_gloss_en": "Footnote: fasters should observe the precaution of imsak at its stated time (the imsak column precedes the Fajr column by 10 min).",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Office of al-Sistani",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     },
+     {
+      "source_url": "https://www.almerja.com/more.php?idm=292190",
+      "quote": "أصدر مكتب سماحة آية الله العظمى السيد علي الحسيني السيستاني",
+      "quote_language": "ar",
+      "quote_gloss_en": "The office of Grand Ayatollah al-Sistani issued (the Ramadan 1447 imsakiyas for the governorates); news republication.",
+      "source_type": "secondary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "almerja.com",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
-   "imported_from": "authority"
+   "imported_from": "authority",
+   "research_note": "2026-12-07 (phase C, KRG focus): claims re-verified on the live pages. Phase D producer: recorded as a timing source only, not graded here. The office's per-city Ramadan tables (Imsak, Fajr, sunrise, Dhuhr, Maghrib, midnight; no Asr or Isha column) exist as PDFs; a draft transcription of Baghdad/Basra/Erbil/Najaf (1437, 1443, 1447) is in data/runs/claude/scratch/tables_IQ/IQ.a1.sistani_ramadan_1437_1447.json, unreviewed and not saved as a table."
   },
   {
    "id": "a2",
@@ -105,7 +171,7 @@
    "id": "a5",
    "name": "Kurdistan Region Ministry of Endowments and Religious Affairs",
    "name_original": "وەزارەتی ئەوقاف و کاروباری ئایینی هەرێمی کوردستان",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "ministry",
    "authority_scope": "region",
    "scope": {
@@ -117,16 +183,176 @@
     "community": null
    },
    "roles": {
-    "computes": [],
+    "computes": [
+     {
+      "source_url": "https://rudaw.net/sorani/kurdistan/300320235",
+      "quote": "وەزارەتەکە خشتەیەکی نوێی بانگدانی بە هەریەک لە: سلێمانی، هەڵەبجە، سۆران و گەرمیان داوە پێش پەسەندکردنی",
+      "quote_language": "ckb",
+      "quote_gloss_en": "The ministry gave a new adhan timetable to each of Sulaymaniyah, Halabja, Soran and Garmiyan before approving it (Rudaw, 30 Mar 2023; a ministry committee was formed to re-set the adhan times because some adhans were given too early).",
+      "source_type": "secondary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Rudaw (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     },
+     {
+      "source_url": "https://rudaw.net/sorani/kurdistan/300320235",
+      "quote": "خشتە تازەکە لە مانگی رەمەزان وەک تێست بڵاوکراوەتەوە",
+      "quote_language": "ckb",
+      "quote_gloss_en": "The new timetable was published as a trial in Ramadan (2023); a comprehensive timetable for the whole Region was to be published officially after Ramadan.",
+      "source_type": "secondary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Rudaw (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     }
+    ],
     "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "publishes": [
+     {
+      "source_url": "https://rudaw.net/sorani/kurdistan/300320235",
+      "quote": "لە هەولێر و دهۆک تاوەکو ئێستا لەسەر خشتەی کۆن دەڕۆین",
+      "quote_language": "ckb",
+      "quote_gloss_en": "In Erbil and Duhok we are still on the old timetable (ministry official, 30 Mar 2023): the ministry's timetables are per governorate and were being replaced in 2023.",
+      "source_type": "secondary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Rudaw (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     }
+    ],
+    "followed_by": [
+     {
+      "source_url": "https://www.kurdistan24.net/ckb/story/826850",
+      "quote": "پابەندبوونی تەواو بە ئیمساكیە و خشتەكانی كاتی بانگدان",
+      "quote_language": "ckb",
+      "quote_gloss_en": "Ministry Ramadan instruction no. 2 (text reprinted by Kurdistan24, 26 Feb 2025): full adherence to the imsakiya and the adhan-time timetables in all mosques of the Region and all media.",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Kurdistan24 (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://www.kurdistan24.net/ckb/story/826850",
+      "quote": "ماوەی نێوان ئیمساك و بانگدانی بەیانی بەپێی خشتەی ئیمساكیەی پارێزگاكەوە دەبێت",
+      "quote_language": "ckb",
+      "quote_gloss_en": "Instruction no. 4: the interval between imsak and the dawn adhan follows each governorate's imsakiya timetable.",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Kurdistan24 (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://www.kurdistan24.net/ckb/story/826850",
+      "quote": "پابەندبوون بەبانگی ڕێكخراو لەو شوێنانەی كە پڕۆژەی بانگی تێدا جێ بەجێكراوە",
+      "quote_language": "ckb",
+      "quote_gloss_en": "Instruction no. 10: adherence to the organised (centralised) adhan where the adhan project has been implemented.",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Kurdistan24 (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://www.shafaq.com/ar/كوردســتانيات/ا-وقاف-كوردستان-تصدر-10-ا-رشادات-لتنظيم-العبادات-في-رمضان",
+      "quote": "مشددةً على ضرورة الالتزام التام بمواقيت الصلاة والإمساكية المعتمدة في جميع مساجد الإقليم ووسائل الإعلام الرسمية",
+      "quote_language": "ar",
+      "quote_gloss_en": "The ministry stressed full adherence to the approved prayer times and imsakiya in all mosques of the Region and official media (Shafaq News, 26 Feb 2025).",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Shafaq News (Arabic)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://www.shafaq.com/ar/كوردســتانيات/ا-وقاف-كوردستان-تصدر-10-ا-رشادات-لتنظيم-العبادات-في-رمضان",
+      "quote": "مع ضرورة الالتزام بالأذان الموحد في الأماكن التي تم فيها تنفيذ مشروع الأذان المركزي",
+      "quote_language": "ar",
+      "quote_gloss_en": "...and adherence to the unified adhan where the central adhan project has been implemented.",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Shafaq News (Arabic)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://rudaw.net/sorani/kurdistan/1005202515",
+      "quote": "بەڕێوەبەری ئەوقافی هەولێر رایگەیاند، لە تەواوی هەولێر، زاخۆ و دهۆک بانگدان کراوەتە مەرکەزی",
+      "quote_language": "ckb",
+      "quote_gloss_en": "The Erbil endowments director said the adhan has been centralised throughout Erbil, Zakho and Duhok (Rudaw, 10 May 2025).",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Rudaw (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://rudaw.net/sorani/kurdistan/1005202515",
+      "quote": "لە پڕۆژەی بانگدانی ناوەندی، هەر شارێک ستۆدیۆیەکی تایبەت بەخۆی دەبێت",
+      "quote_language": "ckb",
+      "quote_gloss_en": "In the central adhan project each city has its own studio (each city's adhan keeps its own time).",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Rudaw (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://rudaw.net/sorani/categories/localnews/1865308",
+      "quote": "دوای هەولێر ئێستا هەمان سیستم لە پارێزگاکانی سلێمانی، دهۆک، زاخۆ و ئیدارەی راپەڕینیش جێبەجێ دەکرێت بۆ ئەوەی بانگدان بە شێوەیەکی یەکگرتوو بێت",
+      "quote_language": "ckb",
+      "quote_gloss_en": "After Erbil, the same system is now being applied in Sulaymaniyah, Duhok, Zakho and the Raparin administration so that the adhan is unified (Rudaw, 20 Jul 2026, reporting the ministry's supervisor of muezzins).",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Rudaw (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://www.kurdistan24.net/ckb/story/930489",
+      "quote": "پرۆسەی گۆڕانکاری لە بانگبێژان و رێکخستنەوەی کاری بانگدان لە هەولێر دەستی پێکردووە",
+      "quote_language": "ckb",
+      "quote_gloss_en": "Ministry spokesman: the reorganisation of muezzins and of the adhan has started in Erbil, then Zakho, Duhok, Raparin, Sulaymaniyah and all towns (Kurdistan24, 5 Aug 2026).",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Kurdistan24 (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://www.kurdistan24.net/ckb/story/930489",
+      "quote": "زیاتر لە ساڵێکیشە پرۆسەی بانگدان لە تەواوی شارەکان ڕێکخراوەتەوە و لە ڕێگەی چەند بانگبێژێکەوە بانگ دەدرێت",
+      "quote_language": "ckb",
+      "quote_gloss_en": "Outlet's own statement: for more than a year the adhan has been reorganised in all cities and is given by a few (central) muezzins. Says the centralised adhan is in use; it does not name the timetable itself.",
+      "source_type": "secondary",
+      "about": "usage",
+      "supports": {},
+      "publisher": "Kurdistan24 (Sorani)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "usage"
+     }
+    ]
    },
-   "valid_from": null,
+   "valid_from": "2023",
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
-   "imported_from": "authority"
+   "imported_from": "authority",
+   "research_note": "2026-12-07 (phase C): the ministry sets per-governorate adhan/imsakiya timetables; new tables were trialled in Ramadan 2023 (Sulaymaniyah, Halabja, Soran, Garmiyan) with Erbil and Duhok to follow, so valid_from 2023 is approximate and the pre-2023 tables (old) are not recorded separately. The ministry's own timetable was NOT found as text, image or PDF: gov.krd/moera (ministry site: publications, instructions, news, site search) has no prayer table and answers 403 to plain GET, so no primary claim (sanction) could be recorded; the Wayback Machine was offline. Its Ramadan instructions are known only from reprints (Kurdistan24, Shafaq). Copies of unknown lineage were not used: the npm package kurdistan-prayer-times (2022, pre-2023 tables), the Bang/Katakani Bang apps, and the mosque-clock maker al-awail.com, whose KRG city pages (e.g. 'Sulaymaniyah (سليمانية و ئیدارەی راپەرین)') say 'مواقيت الصلاة المعتمدة رسمياً' but name no body and show only the current week. Shafaq also reports that in Ramadan the Isha prayer (iqama) is delayed 15-20 min after the adhan; that is not an adhan-time rule and is not stored as seasonal."
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."

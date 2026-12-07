@@ -674,7 +674,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T06:48:01Z",
+  "computed_at_utc": "2026-12-07T13:21:08Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -699,24 +699,30 @@
     "parameters_filled": {},
     "parameters_unsupported": [],
     "aladhan_equivalent": null,
-    "standing": "S3",
+    "standing": "S1",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "sanctioned and operational evidence"
     ],
-    "reproduction": "R2",
+    "reproduction": "R1",
     "reproduction_reasons": [
-     "own table reproduced within 1 min over 7 months"
+     "own table reproduced within 2 min at 8 cities x 4 seasons, validated out of sample"
     ],
-    "grade": "B",
+    "grade": "A",
     "model": {
      "validity": {
-      "valid_from": null,
+      "valid_from": "2019-11",
       "valid_to": null,
       "superseded_by": null
      },
      "table_sources": [
-      "https://www.muftiwp.gov.my/images/falak/takwim/jadual-waktu-solat/KL-dan-Putrajaya/JADUAL-WAKTU-SOLAT-WPKLPTJ-2026.pdf"
+      "https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=year&zone=JHR02",
+      "https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=year&zone=KDH01",
+      "https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=year&zone=MLK01",
+      "https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=year&zone=NGS03",
+      "https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=year&zone=PNG01",
+      "https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=year&zone=SBH07",
+      "https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=year&zone=SWK08",
+      "https://www.e-solat.gov.my/index.php?r=esolatApi/takwimsolat&period=year&zone=WLY01"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
@@ -725,11 +731,11 @@
       "offsets_min": {
        "sunrise": -1,
        "dhuhr": 2,
-       "maghrib": 2,
-       "asr": 2
+       "maghrib": 1,
+       "asr": 1
       },
-      "fajr_angle": 17.6,
-      "isha_angle": 18.4,
+      "fajr_angle": 18,
+      "isha_angle": 18,
       "isha_interval_min": null,
       "asr_school": "standard",
       "sun_epoch": "event",
@@ -737,27 +743,36 @@
       "high_latitude": "angle_based (praycalc default)"
      },
      "provenance": {
-      "fajr_angle": "fitted",
-      "isha_angle": "fitted",
+      "fajr_angle": "stated_by_computer",
+      "isha_angle": "stated_by_computer",
       "asr_school": "stated_secondary",
       "offsets_min": "fitted",
       "rounding": "fitted"
      },
-     "flags": [
-      "stated fajr_angle 18 disagrees with the table beyond 1 min ({'fajr': 3}); the fitted 17.6 is used",
-      "stated isha_angle 18 disagrees with the table beyond 1 min ({'isha': 3}); the fitted 18.4 is used"
-     ],
-     "tolerance_min": 1,
-     "rows": 7,
+     "flags": [],
+     "tolerance_min": 2,
+     "rows": 252,
      "cities": [
-      "MY/kuala-lumpur"
+      "6.250,100.192",
+      "MY/george-town",
+      "MY/johor-bahru",
+      "MY/kota-kinabalu",
+      "MY/kuala-lumpur",
+      "MY/kuching",
+      "MY/malacca-city",
+      "MY/seremban"
      ],
      "months": [
       "2026-01",
+      "2026-02",
       "2026-03",
+      "2026-04",
       "2026-05",
+      "2026-06",
       "2026-07",
+      "2026-08",
       "2026-09",
+      "2026-10",
       "2026-11",
       "2026-12"
      ],
@@ -770,309 +785,767 @@
      "own_table": true,
      "seasonal": [],
      "residuals": {
-      "worst": 1,
+      "worst": 2,
       "per_prayer": {
        "asr": {
-        "n": 7,
-        "worst": 1,
-        "mean_abs": 0.86
+        "n": 224,
+        "worst": -1,
+        "mean_abs": 0.48
        },
        "dhuhr": {
-        "n": 7,
-        "worst": 1,
-        "mean_abs": 0.57
+        "n": 224,
+        "worst": -1,
+        "mean_abs": 0.37
        },
        "fajr": {
-        "n": 7,
-        "worst": 1,
-        "mean_abs": 0.71
+        "n": 224,
+        "worst": 2,
+        "mean_abs": 0.56
        },
        "isha": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.57
+        "n": 224,
+        "worst": 1,
+        "mean_abs": 0.52
        },
        "maghrib": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.43
+        "n": 224,
+        "worst": 1,
+        "mean_abs": 0.41
        },
        "sunrise": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 168,
+        "worst": 1,
+        "mean_abs": 0.51
        }
       },
       "per_month": {
        "asr": {
         "2026-01": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-02": {
+         "n": 32,
+         "worst": -1,
+         "mean_abs": 0.53
         },
         "2026-03": {
-         "n": 1,
-         "worst": 1,
-         "mean_abs": 1.0
+         "n": 32,
+         "worst": -1,
+         "mean_abs": 0.47
+        },
+        "2026-04": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.38
         },
         "2026-05": {
-         "n": 1,
+         "n": 16,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.56
+        },
+        "2026-06": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.44
         },
         "2026-07": {
-         "n": 1,
+         "n": 16,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.44
+        },
+        "2026-08": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.62
         },
         "2026-09": {
-         "n": 1,
-         "worst": 1,
-         "mean_abs": 1.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.75
+        },
+        "2026-10": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.5
         },
         "2026-11": {
-         "n": 1,
+         "n": 16,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.31
         },
         "2026-12": {
-         "n": 1,
+         "n": 16,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.44
         }
        },
        "dhuhr": {
         "2026-01": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.56
+        },
+        "2026-02": {
+         "n": 32,
+         "worst": -1,
+         "mean_abs": 0.38
         },
         "2026-03": {
-         "n": 1,
-         "worst": 1,
-         "mean_abs": 1.0
+         "n": 32,
+         "worst": -1,
+         "mean_abs": 0.38
+        },
+        "2026-04": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.12
         },
         "2026-05": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.31
+        },
+        "2026-06": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.5
         },
         "2026-07": {
-         "n": 1,
-         "worst": 1,
-         "mean_abs": 1.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-08": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.5
         },
         "2026-09": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-10": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.44
         },
         "2026-11": {
-         "n": 1,
-         "worst": 1,
-         "mean_abs": 1.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.5
         },
         "2026-12": {
-         "n": 1,
-         "worst": 1,
-         "mean_abs": 1.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.25
         }
        },
        "fajr": {
         "2026-01": {
-         "n": 1,
+         "n": 16,
          "worst": 1,
-         "mean_abs": 1.0
+         "mean_abs": 0.69
+        },
+        "2026-02": {
+         "n": 32,
+         "worst": 1,
+         "mean_abs": 0.62
         },
         "2026-03": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 32,
+         "worst": 1,
+         "mean_abs": 0.38
+        },
+        "2026-04": {
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.44
         },
         "2026-05": {
-         "n": 1,
-         "worst": -1,
-         "mean_abs": 1.0
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.56
+        },
+        "2026-06": {
+         "n": 16,
+         "worst": 2,
+         "mean_abs": 0.62
         },
         "2026-07": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": 2,
+         "mean_abs": 0.81
+        },
+        "2026-08": {
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.62
         },
         "2026-09": {
-         "n": 1,
-         "worst": -1,
-         "mean_abs": 1.0
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.44
+        },
+        "2026-10": {
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.38
         },
         "2026-11": {
-         "n": 1,
+         "n": 16,
          "worst": 1,
-         "mean_abs": 1.0
+         "mean_abs": 0.56
         },
         "2026-12": {
-         "n": 1,
+         "n": 16,
          "worst": 1,
-         "mean_abs": 1.0
+         "mean_abs": 0.75
         }
        },
        "isha": {
         "2026-01": {
-         "n": 1,
-         "worst": -1,
-         "mean_abs": 1.0
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "2026-02": {
+         "n": 32,
+         "worst": 1,
+         "mean_abs": 0.53
         },
         "2026-03": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 32,
+         "worst": 1,
+         "mean_abs": 0.44
+        },
+        "2026-04": {
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.56
         },
         "2026-05": {
-         "n": 1,
+         "n": 16,
          "worst": 1,
-         "mean_abs": 1.0
+         "mean_abs": 0.38
+        },
+        "2026-06": {
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.5
         },
         "2026-07": {
-         "n": 1,
+         "n": 16,
          "worst": 1,
-         "mean_abs": 1.0
+         "mean_abs": 0.44
+        },
+        "2026-08": {
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.56
         },
         "2026-09": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.56
+        },
+        "2026-10": {
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.69
         },
         "2026-11": {
-         "n": 1,
-         "worst": -1,
-         "mean_abs": 1.0
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.56
         },
         "2026-12": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.56
         }
        },
        "maghrib": {
         "2026-01": {
-         "n": 1,
+         "n": 16,
+         "worst": 1,
+         "mean_abs": 0.38
+        },
+        "2026-02": {
+         "n": 32,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.5
         },
         "2026-03": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 32,
+         "worst": -1,
+         "mean_abs": 0.34
+        },
+        "2026-04": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.44
         },
         "2026-05": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-06": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.38
         },
         "2026-07": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.44
+        },
+        "2026-08": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.31
         },
         "2026-09": {
-         "n": 1,
+         "n": 16,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.38
+        },
+        "2026-10": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.44
         },
         "2026-11": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.5
         },
         "2026-12": {
-         "n": 1,
+         "n": 16,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.5
         }
        },
        "sunrise": {
         "2026-01": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "2026-02": {
+         "n": 24,
+         "worst": 1,
+         "mean_abs": 0.5
         },
         "2026-03": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 24,
+         "worst": 1,
+         "mean_abs": 0.29
+        },
+        "2026-04": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.42
         },
         "2026-05": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "2026-06": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.75
         },
         "2026-07": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.58
+        },
+        "2026-08": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.33
         },
         "2026-09": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.33
+        },
+        "2026-10": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.67
         },
         "2026-11": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.58
         },
         "2026-12": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.67
         }
        }
       },
       "per_city": {
        "asr": {
+        "MY/george-town": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.46
+        },
+        "MY/johor-bahru": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "MY/kota-kinabalu": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.54
+        },
         "MY/kuala-lumpur": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.86
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "MY/kuching": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.46
+        },
+        "MY/malacca-city": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "MY/seremban": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.32
+        },
+        "null": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.54
         }
        },
        "dhuhr": {
+        "MY/george-town": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.43
+        },
+        "MY/johor-bahru": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.36
+        },
+        "MY/kota-kinabalu": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.46
+        },
         "MY/kuala-lumpur": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.57
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.43
+        },
+        "MY/kuching": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.43
+        },
+        "MY/malacca-city": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.36
+        },
+        "MY/seremban": {
+         "n": 28,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "null": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
         }
        },
        "fajr": {
-        "MY/kuala-lumpur": {
-         "n": 7,
+        "MY/george-town": {
+         "n": 28,
          "worst": 1,
-         "mean_abs": 0.71
+         "mean_abs": 0.75
+        },
+        "MY/johor-bahru": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.39
+        },
+        "MY/kota-kinabalu": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.39
+        },
+        "MY/kuala-lumpur": {
+         "n": 28,
+         "worst": 2,
+         "mean_abs": 0.61
+        },
+        "MY/kuching": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.46
+        },
+        "MY/malacca-city": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.46
+        },
+        "MY/seremban": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.96
+        },
+        "null": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.46
         }
        },
        "isha": {
-        "MY/kuala-lumpur": {
-         "n": 7,
-         "worst": -1,
+        "MY/george-town": {
+         "n": 28,
+         "worst": 1,
          "mean_abs": 0.57
+        },
+        "MY/johor-bahru": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.43
+        },
+        "MY/kota-kinabalu": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.61
+        },
+        "MY/kuala-lumpur": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.46
+        },
+        "MY/kuching": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.32
+        },
+        "MY/malacca-city": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.46
+        },
+        "MY/seremban": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.82
+        },
+        "null": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.46
         }
        },
        "maghrib": {
-        "MY/kuala-lumpur": {
-         "n": 7,
+        "MY/george-town": {
+         "n": 28,
          "worst": -1,
-         "mean_abs": 0.43
+         "mean_abs": 0.36
+        },
+        "MY/johor-bahru": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.61
+        },
+        "MY/kota-kinabalu": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.39
+        },
+        "MY/kuala-lumpur": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.36
+        },
+        "MY/kuching": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.57
+        },
+        "MY/malacca-city": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.32
+        },
+        "MY/seremban": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.14
+        },
+        "null": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
         }
        },
        "sunrise": {
+        "MY/johor-bahru": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.46
+        },
+        "MY/kota-kinabalu": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.39
+        },
         "MY/kuala-lumpur": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.46
+        },
+        "MY/kuching": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "MY/malacca-city": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.54
+        },
+        "MY/seremban": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.68
         }
        }
       }
      },
-     "out_of_sample": []
+     "out_of_sample": [
+      {
+       "train": "6.250,100.192",
+       "test_rows": 224,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": -1,
+        "dhuhr": -1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "MY/george-town",
+       "test_rows": 224,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": -1,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "MY/johor-bahru",
+       "test_rows": 224,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "MY/kota-kinabalu",
+       "test_rows": 224,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "MY/kuala-lumpur",
+       "test_rows": 196,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": -1,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": 1,
+        "maghrib": -1,
+        "sunrise": 1
+       }
+      },
+      {
+       "train": "MY/kuching",
+       "test_rows": 224,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "MY/malacca-city",
+       "test_rows": 224,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "MY/seremban",
+       "test_rows": 224,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": -1,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": 1,
+        "sunrise": 2
+       }
+      }
+     ],
+     "not_reproduced": {
+      "MY/kota-bharu": "JAKIM zone KTN01 fits Isha 17.1 deg against 18.1 for every other zone (Isha 2-3 min earlier all year); rows in runs/claude/scratch/tables_MY/MY.a1.esolat_KTN01_excluded_rows.json"
+     }
     }
    }
   },
@@ -1378,9 +1851,9 @@
     "from_city": "MY/seremban"
    }
   ],
-  "standing": "S3",
-  "reproduction": "R2",
-  "grade": "B",
+  "standing": "S1",
+  "reproduction": "R1",
+  "grade": "A",
   "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {

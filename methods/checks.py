@@ -856,6 +856,11 @@ def validate_timing_sources(rec):
             if not rule.get("windows") or any(not (_DATE.match(str(w.get("from"))) and _DATE.match(str(w.get("to"))))
                                               for w in rule["windows"]):
                 _err(errors, f"{path}.seasonal[{j}].windows", "needs [{from, to}] dates YYYY-MM-DD")
+    ids = {s.get("id") for s in rec.get("sources") or []}
+    for i, src in enumerate(rec.get("sources") or []):
+        so = src.get("schedule_of")
+        if so is not None and (so not in ids or so == src.get("id")):
+            _err(errors, f"sources[{i}].schedule_of", "must be the id of another source in this file")
     return errors
 
 

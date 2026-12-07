@@ -450,7 +450,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T06:48:01Z",
+  "computed_at_utc": "2026-12-07T13:21:09Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -474,37 +474,51 @@
     "parameters_filled": {},
     "parameters_unsupported": [],
     "aladhan_equivalent": null,
-    "standing": "S3",
+    "standing": "S2",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "operational evidence and an independent usage claim"
     ],
-    "reproduction": "R3",
+    "reproduction": "R2",
     "reproduction_reasons": [
-     "fit over 1 month(s) and 1 rows (R2 needs 3 months and 5 rows)"
+     "own table reproduced within 1 min over 5 months",
+     "out-of-sample test beyond 1 min when trained on ['OM/masqat-muscat', 'OM/salalah', 'OM/sohar']"
     ],
-    "grade": "C",
+    "grade": "A",
     "model": {
      "validity": {
-      "valid_from": null,
+      "valid_from": "2021",
       "valid_to": null,
       "superseded_by": null
      },
      "table_sources": [
-      "https://www.mara.gov.om/arabic/calendar_page4.asp"
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=12&CityID=0",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=12&CityID=52",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=12&CityID=56",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=2&CityID=0",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=2&CityID=52",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=2&CityID=56",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=3&CityID=0",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=3&CityID=52",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=3&CityID=56",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=6&CityID=0",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=6&CityID=52",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=6&CityID=56",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=9&CityID=0",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=9&CityID=52",
+      "https://www.mara.gov.om/arabic/calendar_page2.asp?year=2026&month=9&CityID=56"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
       "rounding": "nearest",
       "offsets_min": {
-       "sunrise": 1,
-       "dhuhr": 6,
-       "maghrib": 6,
+       "sunrise": 0,
+       "dhuhr": 5,
+       "maghrib": 5,
        "asr": 5
       },
-      "fajr_angle": 17.8,
-      "isha_angle": 18.2,
+      "fajr_angle": 18.0,
+      "isha_angle": 18.1,
       "isha_interval_min": null,
       "asr_school": "standard",
       "sun_epoch": "event",
@@ -520,142 +534,371 @@
      },
      "flags": [],
      "tolerance_min": 1,
-     "rows": 1,
+     "rows": 450,
      "cities": [
-      "OM/masqat-muscat"
+      "OM/masqat-muscat",
+      "OM/salalah",
+      "OM/sohar"
      ],
      "months": [
-      "2026-10"
+      "2026-02",
+      "2026-03",
+      "2026-06",
+      "2026-09",
+      "2026-12"
      ],
      "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
       "SON"
      ],
      "own_table": true,
      "seasonal": [],
      "residuals": {
-      "worst": 0,
+      "worst": 1,
       "per_prayer": {
        "asr": {
-        "n": 1,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 450,
+        "worst": 1,
+        "mean_abs": 0.28
        },
        "dhuhr": {
-        "n": 1,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 450,
+        "worst": 1,
+        "mean_abs": 0.3
        },
        "fajr": {
-        "n": 1,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 450,
+        "worst": 1,
+        "mean_abs": 0.26
        },
        "isha": {
-        "n": 1,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 450,
+        "worst": -1,
+        "mean_abs": 0.49
        },
        "maghrib": {
-        "n": 1,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 450,
+        "worst": 1,
+        "mean_abs": 0.39
        },
        "sunrise": {
-        "n": 1,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 450,
+        "worst": 1,
+        "mean_abs": 0.24
        }
       },
       "per_month": {
        "asr": {
-        "2026-10": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-02": {
+         "n": 84,
+         "worst": 1,
+         "mean_abs": 0.29
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.23
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.26
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.34
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.3
         }
        },
        "dhuhr": {
-        "2026-10": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-02": {
+         "n": 84,
+         "worst": 1,
+         "mean_abs": 0.3
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.23
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.28
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.32
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.37
         }
        },
        "fajr": {
-        "2026-10": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-02": {
+         "n": 84,
+         "worst": 1,
+         "mean_abs": 0.23
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.31
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.22
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.27
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.26
         }
        },
        "isha": {
-        "2026-10": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-02": {
+         "n": 84,
+         "worst": -1,
+         "mean_abs": 0.51
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": -1,
+         "mean_abs": 0.48
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -1,
+         "mean_abs": 0.54
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.34
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.57
         }
        },
        "maghrib": {
-        "2026-10": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-02": {
+         "n": 84,
+         "worst": 1,
+         "mean_abs": 0.3
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.31
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.26
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.4
         }
        },
        "sunrise": {
-        "2026-10": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-02": {
+         "n": 84,
+         "worst": 1,
+         "mean_abs": 0.24
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.14
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.32
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.23
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.25
         }
        }
       },
       "per_city": {
        "asr": {
         "OM/masqat-muscat": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.57
+        },
+        "OM/salalah": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.14
+        },
+        "OM/sohar": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.14
         }
        },
        "dhuhr": {
         "OM/masqat-muscat": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.65
+        },
+        "OM/salalah": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.13
+        },
+        "OM/sohar": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.11
         }
        },
        "fajr": {
         "OM/masqat-muscat": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.69
+        },
+        "OM/salalah": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "OM/sohar": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.05
         }
        },
        "isha": {
         "OM/masqat-muscat": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.23
+        },
+        "OM/salalah": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.57
+        },
+        "OM/sohar": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.67
         }
        },
        "maghrib": {
         "OM/masqat-muscat": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.51
+        },
+        "OM/salalah": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.31
+        },
+        "OM/sohar": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.34
         }
        },
        "sunrise": {
         "OM/masqat-muscat": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.61
+        },
+        "OM/salalah": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.05
+        },
+        "OM/sohar": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.04
         }
        }
       }
      },
-     "out_of_sample": []
+     "out_of_sample": [
+      {
+       "train": "OM/masqat-muscat",
+       "test_rows": 300,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": -2,
+        "dhuhr": -2,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": -2,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "OM/salalah",
+       "test_rows": 300,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 2,
+        "maghrib": 1,
+        "sunrise": 1
+       }
+      },
+      {
+       "train": "OM/sohar",
+       "test_rows": 300,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 2,
+        "maghrib": 1,
+        "sunrise": 1
+       }
+      }
+     ]
     }
    }
   },
@@ -883,9 +1126,9 @@
     "from_city": "OM/sohar"
    }
   ],
-  "standing": "S3",
-  "reproduction": "R3",
-  "grade": "C",
+  "standing": "S2",
+  "reproduction": "R2",
+  "grade": "A",
   "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {

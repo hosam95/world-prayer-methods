@@ -125,7 +125,11 @@ country and city `script_judgment`, and a `model` per authority. Tiers are not c
   followed for a schedule. `grade` imports each country authority once, keeping its id; research then fills
   `type`, `roles` (claims under `computes`, `sanctions`, `publishes`, `followed_by`), `valid_from`/`valid_to`/
   `superseded_by` and `seasonal` rules. A claim's `evidence_kind` (`sanction`, `operational`, `usage`, `method`,
-  `table`; see `prompts/params.md`) says what it proves. Claims without it prove nothing about standing.
+  `table`; see `prompts/params.md`) says what it proves. Claims without it prove nothing about standing. A
+  source that publishes another body's schedule sets `schedule_of: "<id>"` (with a claim saying so in its roles):
+  it is graded on both sources' claims and on that body's tables (D-042). Sources added by research and not named
+  by any city answer are graded too, under `script_judgment.timing_sources`, for the record; cities do not use
+  them.
 * **Standing** (`checks.standing_grade`): **S1** a sanction (verified primary claim) and operational evidence;
   **S2** one of them plus a usage claim from an independent domain (not the source's own, not an app); **S3** any
   other verified claim (self-description or reputation); **S4** no source, no verified claim, a superseded source,

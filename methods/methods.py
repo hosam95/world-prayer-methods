@@ -1203,20 +1203,46 @@ def grade_country(doc, cities):
     judged, effective = country_evidence(doc)
     sj = doc["script_judgment"]
     ctx = {}
-    for x in doc["qwen"]["authorities"]:
-        aid, src = x["id"], sources[x["id"]]
-        claims = effective[aid]["claims"] + judge_claims(role_claims(src))
+    auth_ids = [x["id"] for x in doc["qwen"]["authorities"]]
+    extra = sorted(set(sources) - set(auth_ids))
+    sj.pop("timing_sources", None)
+    for aid in auth_ids + extra:
+        src = sources[aid]
+        params = effective[aid]["parameters"] if aid in effective else {}
+        claims = (effective[aid]["claims"] if aid in effective else []) + judge_claims(role_claims(src))
+        ids = [aid]
+        # a source that publishes another body's schedule (schedule_of, D-042) shares its claims and tables
+        so = src.get("schedule_of")
+        if so in sources and so != aid:
+            claims = claims + judge_claims(role_claims(sources[so]))
+            ids.append(so)
         own = own_domains(claims)
         s, s_why = K.standing_grade(src, claims, own)
-        rows, urls = table_rows(doc, aid, cities, own)
-        fitres = F.fit_model(rows, src.get("seasonal")) if rows else None
-        stated, stated_by = stated_values(effective[aid]["parameters"], claims)
+        rows, urls = [], set()
+        for i in reversed(ids):   # the schedule's own tables first; they replace a legacy copy (D-041.7)
+            rr, uu = table_rows(doc, i, cities, own)
+            if rows and i == aid and not any(os.path.basename(p).startswith(f"{doc['iso2']}.{aid}.")
+                                             for p in glob.glob(os.path.join(TABLES, "*.json"))):
+                continue
+            rows, urls = rows + rr, urls | set(uu)
+        fitres = F.fit_model(rows, src.get("seasonal") or (sources[so].get("seasonal") if len(ids) > 1 else None))             if rows else None
+        stated, stated_by = stated_values(params, claims)
         complete = stated_by_source(stated_by)
         r, r_why, tol = K.reproduction_grade(fitres, rows, complete)
-        model = model_block(fitres, rows, stated, stated_by, tol, src, urls)
+        if len(ids) > 1:
+            s_why, r_why = s_why + [f"publishes the schedule of {so}"], r_why + [f"tables of {so}"]
+        model = model_block(fitres, rows, stated, stated_by, tol, src, sorted(urls))
+        missed = not_reproduced(doc["iso2"], ids)
+        if model is not None and missed:
+            model["not_reproduced"] = missed
         g = K.combined_grade(s, r)
-        sj["authorities"][aid].update(standing=s, standing_reasons=s_why, reproduction=r, reproduction_reasons=r_why,
-                                      grade=g, model=model)
+        out = dict(standing=s, standing_reasons=s_why, reproduction=r, reproduction_reasons=r_why, grade=g,
+                   model=model)
+        if aid in effective:
+            sj["authorities"][aid].update(out)
+        else:   # added by research, not by the city answers: graded for the record, not used by cities
+            sj.setdefault("timing_sources", {})[aid] = dict(out, name=src.get("name"))
+            continue
         ctx[aid] = {"source": src, "claims": claims, "own": own}
     auths = sj["authorities"]
     country_cities = {f"{doc['iso2']}/{os.path.basename(p)[:-5]}" for p in glob.glob(os.path.join(CITIES, doc["iso2"], "*.json"))}
@@ -1229,6 +1255,18 @@ def grade_country(doc, cities):
     else:
         sj.update(standing="S4", reproduction="R4", grade="D", grade_reason="no national timing source")
     return ctx
+
+
+def not_reproduced(iso2, ids):
+    """Cities whose own rows in a source's table the source's model does not reproduce (table field
+    `not_reproduced`: [{"city_id", "why"}], D-042). Such a city does not inherit the source's reproduction."""
+    out = {}
+    for path in sorted(glob.glob(os.path.join(TABLES, f"{iso2}.*.json"))):
+        t = read_json(path) or {}
+        if t.get("source_id") in ids:
+            for x in t.get("not_reproduced") or []:
+                out[x["city_id"]] = x.get("why", "")
+    return out
 
 
 def grade_city(doc, cdoc, ctx):
@@ -1267,6 +1305,10 @@ def grade_city(doc, cdoc, ctx):
         a = csj["authorities"][aid]
         out = {"standing": s, "standing_reasons": s_why, "reproduction": a["reproduction"],
                "reproduction_reasons": [f"inherits {aid}"] + a["reproduction_reasons"], "timing_source_ids": [aid]}
+        why = ((a.get("model") or {}).get("not_reproduced") or {}).get(doc["city_id"])
+        if why is not None and out["reproduction"] < "R3":
+            out.update(reproduction="R3", reproduction_reasons=[f"{aid}'s model does not reproduce this city's own "
+                                                                f"rows: {why}"])
     out["grade"] = K.combined_grade(out["standing"], out["reproduction"])
     sj.update(out)
 
