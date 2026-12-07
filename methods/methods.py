@@ -704,10 +704,24 @@ def fetch_one(session, url):
     return meta
 
 
+def table_page_urls():
+    """Pages of the text tables in data/timetables/tables/: their rows are checked against these pages (D-041)."""
+    out = []
+    for path in sorted(glob.glob(os.path.join(TABLES, "*.json"))):
+        t = read_json(path) or {}
+        if (t.get("transcription") or "text") != "text":
+            continue
+        for r in t.get("rows") or []:
+            u = r.get("source_url") or t.get("source_url")
+            if u and u not in out:
+                out.append(u)
+    return out
+
+
 def cmd_fetch(a):
     urls = []
-    for _, c in all_claims():
-        u = (c.get("source_url") or "").strip()
+    for u in [c.get("source_url") for _, c in all_claims()] + table_page_urls():
+        u = (u or "").strip()
         if not u or u in urls:
             continue
         m = read_json(source_meta_path(u))
@@ -1089,16 +1103,17 @@ def table_rows(doc, aid, cities, own):
     page (as for T1); OCR rows need two agreeing transcriptions (K.usable_rows). Each row gets coordinates,
     `own` (the table is on the source's own domain) and `rounds`. Returns (rows, source urls)."""
     tables = []
-    part = (doc["parts"].get("timetable") or {}).get(aid)
-    check = timetable_check(doc["iso2"], aid)
-    if part and not part["schema_errors"] and check and check.get("source_url"):
-        q = part["qwen"]
-        tables.append({"source_url": check["source_url"], "transcription": "text", "rounds": False,
-                       "rows": [dict(r, city_id=q.get("city_id")) for r in q.get("rows") or []]})
     for path in sorted(glob.glob(os.path.join(TABLES, f"{doc['iso2']}.*.json"))):
         t = read_json(path)
         if t and t.get("source_id") == aid:
             tables.append(t)
+    part = (doc["parts"].get("timetable") or {}).get(aid)
+    check = timetable_check(doc["iso2"], aid)
+    # the legacy single-city extraction counts only until a researched table exists for the source (D-041)
+    if not tables and part and not part["schema_errors"] and check and check.get("source_url"):
+        q = part["qwen"]
+        tables.append({"source_url": check["source_url"], "transcription": "text", "rounds": False,
+                       "rows": [dict(r, city_id=q.get("city_id")) for r in q.get("rows") or []]})
     rows, urls = [], set()
     for t in tables:
         pages = {}

@@ -12,6 +12,8 @@ The model:
     asr_school                      standard or hanafi
     offsets_min                     whole minutes on sunrise, dhuhr, asr and maghrib, |offset| <= MAX_OFFSET
     rounding                        nearest, up or down (how the table turns seconds into minutes)
+    sun_epoch                       event (the sun's position at each time) or day_start (once per date,
+                                    Diyanet's convention); a calculation convention, not a religious choice
     seasonal                        rules with date windows, applied on top (e.g. Ramadan Isha 120 min after
                                     Maghrib); given by the caller, never discovered, so the fit cannot invent one
 The high-latitude adjustment is praycalc's angle_based default.
@@ -26,6 +28,7 @@ ISHA_INTERVALS = range(60, 151)                      # minutes after Maghrib
 MAX_OFFSET = 10                                      # minutes; offsets are kept small (overfitting, plan risks)
 OFFSET_PRAYERS = ("sunrise", "dhuhr", "asr", "maghrib")
 ROUNDINGS = ("nearest", "up", "down")
+SUN_EPOCHS = ("event", "day_start")                 # when the sun's position is taken (D-041); event preferred on ties
 _BIAS = {"nearest": 0.0, "up": 0.5, "down": -0.5}   # mean shift of each rounding, for the least-squares tie-break
 
 
@@ -54,6 +57,7 @@ def params_for(model, day):
     """praycalc parameters of the model on one date (seasonal rules applied)."""
     p = {"fajr_angle": model.get("fajr_angle"), "isha_angle": model.get("isha_angle"),
          "isha_interval_min": model.get("isha_interval_min"), "asr_school": model.get("asr_school"),
+         "sun_epoch": model.get("sun_epoch"),
          "offsets_min": dict(model.get("offsets_min") or {})}
     for rule in model.get("seasonal") or []:
         if not _in_window(day, rule):
@@ -118,10 +122,17 @@ def _best(candidates):
 
 
 def _fit_base(rows):
-    """Fit fajr, isha, asr, offsets and rounding on rows outside seasonal windows."""
-    base = {s: [P.compute(r["date"], r["lat"], r["lon"], r["tz"], {"asr_school": s}) for r in rows]
+    """Fit fajr, isha, asr, offsets, rounding and the sun epoch on rows outside seasonal windows."""
+    fits = [_fit_epoch(rows, e) for e in SUN_EPOCHS]
+    return min(fits, key=lambda f: f[0])[1]
+
+
+def _fit_epoch(rows, epoch):
+    """(score, model) with the sun's position taken at each event ("event") or once per date ("day_start")."""
+    ep = {} if epoch == "event" else {"sun_epoch": epoch}
+    base = {s: [P.compute(r["date"], r["lat"], r["lon"], r["tz"], dict(ep, asr_school=s)) for r in rows]
             for s in ("standard", "hanafi")}
-    by_angle = {a: [P.compute(r["date"], r["lat"], r["lon"], r["tz"], {"fajr_angle": a, "isha_angle": a})
+    by_angle = {a: [P.compute(r["date"], r["lat"], r["lon"], r["tz"], dict(ep, fajr_angle=a, isha_angle=a))
                     for r in rows] for a in ANGLES}
 
     def pairs(prayer, comp):
@@ -131,7 +142,7 @@ def _fit_base(rows):
     best = None
     for mode in ROUNDINGS:
         m = {"rounding": mode, "offsets_min": {}, "fajr_angle": None, "isha_angle": None,
-             "isha_interval_min": None, "asr_school": None}
+             "isha_interval_min": None, "asr_school": None, "sun_epoch": epoch}
         worst = {}
         cand = [(a, _score(pairs("fajr", by_angle[a]), mode)) for a in ANGLES if pairs("fajr", by_angle[a])]
         if cand:
@@ -156,10 +167,10 @@ def _fit_base(rows):
         if cand:
             (kind, val), worst["isha"] = _best(cand)
             m["isha_angle" if kind == "angle" else "isha_interval_min"] = val
-        total = (max(worst.values()) if worst else 0, sum(worst.values()))
+        total = (max(worst.values()) if worst else 0, sum(worst.values()), epoch != "event")
         if best is None or total < best[0]:
             best = (total, m)
-    return best[1]
+    return best
 
 
 def _place_key(r):

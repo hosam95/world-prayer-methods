@@ -74,7 +74,8 @@ def utc_offset_hours(d, tz):
 def compute(d, lat, lon, tz, params, high_lat="angle_based"):
     """Times for one date as {prayer: minutes after local midnight (float, unrounded) or None}.
 
-    params: checks.py parameter dict. asr_school None means standard. high_lat: "angle_based" (AlAdhan's
+    params: checks.py parameter dict; optional sun_epoch "event" (default: the sun's position at each time) or
+    "day_start" (once per date, as Diyanet computes). asr_school None means standard. high_lat: "angle_based" (AlAdhan's
     default) or "none". None means the time does not exist with these parameters (for example sunrise on a
     polar day); T1 checks only use dates where the official timetable has all six times.
     """
@@ -87,6 +88,8 @@ def compute(d, lat, lon, tz, params, high_lat="angle_based"):
     # initial guesses in hours, as PrayTimes; one refinement pass with day portions
     t = {"fajr": 5, "sunrise": 6, "dhuhr": 12, "asr": 13, "sunset": 18, "maghrib": 18, "isha": 18}
     t = {k: v / 24 for k, v in t.items()}
+    if p.get("sun_epoch") == "day_start":   # the sun's position taken once per date, at day start (Diyanet, D-041)
+        t = {k: (v if k == "dhuhr" else 0) for k, v in t.items()}
     factor = 2 if p.get("asr_school") == "hanafi" else 1
     raw = {
         "fajr": day.sun_angle_time(fajr_a, t["fajr"], ccw=True) if fajr_a is not None else float("nan"),

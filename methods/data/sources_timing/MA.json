@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "Ministry of Habous and Islamic Affairs (Morocco)",
    "name_original": "وزارة الأوقاف والشؤون الإسلامية / Ministère des Habous et des Affaires Islamiques",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "ministry",
    "authority_scope": "national",
    "scope": {
@@ -15,16 +15,80 @@
     "community": "Sunni (Maliki)"
    },
    "roles": {
-    "computes": [],
+    "computes": [
+     {
+      "source_url": "https://www.habous.gov.ma/",
+      "quote": "مواقيت الصلاة حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer times according to the official time of the Kingdom of Morocco (GMT) [heading of the ministry's prayer-time widget, fed by data/horaires-YYYY-MM.js]",
+      "source_type": "primary",
+      "publisher": "Ministry of Habous and Islamic Affairs",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
     "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "publishes": [
+     {
+      "source_url": "https://www.habous.gov.ma/",
+      "quote": "مواقيت الصلاة حسب التوقيت الرسمي للمملكة المغربية (GMT)",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer times according to the official time of the Kingdom of Morocco (GMT) [heading of the ministry's prayer-time widget, fed by data/horaires-YYYY-MM.js]",
+      "source_type": "primary",
+      "publisher": "Ministry of Habous and Islamic Affairs",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "followed_by": [
+     {
+      "source_url": "https://al3omk.com/1141552.html",
+      "quote": "وجه وزير الأوقاف والشؤون الإسلامية أحمد التوفيق مذكرة إلى مناديب الشؤون الإسلامية",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Minister of Habous sent a memo to the delegates of Islamic affairs [requiring all religious officiants (imams, muezzins, preachers) of ministry mosques to keep the fixed rules] (Al3omk, 28 Feb 2026). Does not name the timetable.",
+      "source_type": "secondary",
+      "publisher": "Al3omk (al3omk.com)",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://al3omk.com/1141552.html",
+      "quote": "وغياب غطاء الرأس، وعدم رفع الأذان في وقته",
+      "quote_language": "ar",
+      "quote_gloss_en": "[violations recorded by the scholarly council in the ministry's supervision of officiants include] ... not raising the adhan at its time. Timing of the adhan is supervised; the article does not say which table defines 'its time'.",
+      "source_type": "secondary",
+      "publisher": "Al3omk (al3omk.com)",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.hespress.com/32262-32262.html",
+      "quote": "ينسخون البرنامج الشهري عن هذا الموقع الرسمي لوزارة تعتبر الوصية على التدبير اليومي للشأن الديني للمغاربة، ويوزعونه على معارفهم أو يعلقونه في أماكن الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "[many people] copy the monthly programme from this official site of the ministry in charge of the daily management of Moroccans' religious affairs, and distribute it or hang it in places of prayer (Hespress, 25 May 2010).",
+      "source_type": "secondary",
+      "publisher": "Hespress",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "usage",
+      "retrieved_at": "2026-12-04"
+     }
+    ]
    },
    "valid_from": null,
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
-   "imported_from": "authority"
+   "imported_from": "authority",
+   "research_note": "Phase B (2026-12-04). Single national producer: the ministry computes and publishes monthly tables for ~190 localities (data/horaires-YYYY-MM.js; formerly /prieres/horaire_hijri_2.php and horaire-api.php). No other active producer found; apps (bladi.net, aw9atsalat, AlAdhan method 21) copy or approximate it. No primary text stating the method, no ministry document naming the timetable as binding for mosques, and no seasonal (Ramadan) rule: Ramadan 1447 rows (10 and 19 Mar 2026) fit the year-round model. The table's clock follows legal time: UTC+1 until 2026-09-19 except Ramadan (UTC+0 from 15 Feb to 21 Mar 2026), UTC+0 (GMT) from 2026-09-20."
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."

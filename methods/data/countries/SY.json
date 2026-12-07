@@ -367,7 +367,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T15:24:13Z",
+  "computed_at_utc": "2026-12-07T06:48:04Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -391,17 +391,326 @@
     "parameters_filled": {},
     "parameters_unsupported": [],
     "aladhan_equivalent": null,
-    "standing": "S3",
+    "standing": "S1",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "sanctioned and operational evidence"
     ],
-    "reproduction": "R4",
+    "reproduction": "R3",
     "reproduction_reasons": [
-     "no usable model"
+     "2 season(s); R1 needs 3",
+     "out-of-sample test beyond 1 min when trained on ['SY/aleppo', 'SY/deir-ez-zor', 'SY/dimashq-damascus']",
+     "fit over 2 month(s) and 85 rows (R2 needs 3 months and 5 rows)"
     ],
-    "grade": "C",
-    "model": null
+    "grade": "B",
+    "model": {
+     "validity": {
+      "valid_from": "2025-02-28",
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://t.me/SyMOfE/6574",
+      "https://t.me/SyMOfE/6578",
+      "https://t.me/SyMOfE/6581"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": 0,
+       "dhuhr": 0,
+       "maghrib": 2,
+       "asr": 1
+      },
+      "fajr_angle": 18.0,
+      "isha_angle": 17.1,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "sun_epoch": "event",
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 85,
+     "cities": [
+      "SY/aleppo",
+      "SY/deir-ez-zor",
+      "SY/dimashq-damascus"
+     ],
+     "months": [
+      "2026-02",
+      "2026-03"
+     ],
+     "seasons": [
+      "DJF",
+      "MAM"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -1,
+      "per_prayer": {
+       "asr": {
+        "n": 85,
+        "worst": -1,
+        "mean_abs": 0.31
+       },
+       "dhuhr": {
+        "n": 85,
+        "worst": 1,
+        "mean_abs": 0.51
+       },
+       "fajr": {
+        "n": 85,
+        "worst": -1,
+        "mean_abs": 0.48
+       },
+       "isha": {
+        "n": 85,
+        "worst": 1,
+        "mean_abs": 0.28
+       },
+       "maghrib": {
+        "n": 85,
+        "worst": 1,
+        "mean_abs": 0.49
+       },
+       "sunrise": {
+        "n": 85,
+        "worst": -1,
+        "mean_abs": 0.6
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-02": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.37
+        },
+        "2026-03": {
+         "n": 55,
+         "worst": -1,
+         "mean_abs": 0.27
+        }
+       },
+       "dhuhr": {
+        "2026-02": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.6
+        },
+        "2026-03": {
+         "n": 55,
+         "worst": 1,
+         "mean_abs": 0.45
+        }
+       },
+       "fajr": {
+        "2026-02": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.47
+        },
+        "2026-03": {
+         "n": 55,
+         "worst": -1,
+         "mean_abs": 0.49
+        }
+       },
+       "isha": {
+        "2026-02": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.37
+        },
+        "2026-03": {
+         "n": 55,
+         "worst": 1,
+         "mean_abs": 0.24
+        }
+       },
+       "maghrib": {
+        "2026-02": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.53
+        },
+        "2026-03": {
+         "n": 55,
+         "worst": 1,
+         "mean_abs": 0.47
+        }
+       },
+       "sunrise": {
+        "2026-02": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.63
+        },
+        "2026-03": {
+         "n": 55,
+         "worst": -1,
+         "mean_abs": 0.58
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "SY/aleppo": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.32
+        },
+        "SY/deir-ez-zor": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.28
+        },
+        "SY/dimashq-damascus": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.32
+        }
+       },
+       "dhuhr": {
+        "SY/aleppo": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "SY/deir-ez-zor": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.52
+        },
+        "SY/dimashq-damascus": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.5
+        }
+       },
+       "fajr": {
+        "SY/aleppo": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "SY/deir-ez-zor": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.55
+        },
+        "SY/dimashq-damascus": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.39
+        }
+       },
+       "isha": {
+        "SY/aleppo": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.29
+        },
+        "SY/deir-ez-zor": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.28
+        },
+        "SY/dimashq-damascus": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.29
+        }
+       },
+       "maghrib": {
+        "SY/aleppo": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "SY/deir-ez-zor": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.48
+        },
+        "SY/dimashq-damascus": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
+        }
+       },
+       "sunrise": {
+        "SY/aleppo": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.68
+        },
+        "SY/deir-ez-zor": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.62
+        },
+        "SY/dimashq-damascus": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "SY/aleppo",
+       "test_rows": 57,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": -1,
+        "dhuhr": 1,
+        "fajr": 2,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "SY/deir-ez-zor",
+       "test_rows": 56,
+       "test_worst": -3,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": -1,
+        "fajr": 2,
+        "isha": -3,
+        "maghrib": -1,
+        "sunrise": 1
+       }
+      },
+      {
+       "train": "SY/dimashq-damascus",
+       "test_rows": 57,
+       "test_worst": 3,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": 3,
+        "maghrib": -1,
+        "sunrise": 1
+       }
+      }
+     ]
+    }
    }
   },
   "claim_status_counts": {
@@ -553,9 +862,9 @@
     "from_city": "SY/raqqa"
    }
   ],
-  "standing": "S3",
-  "reproduction": "R4",
-  "grade": "C",
+  "standing": "S1",
+  "reproduction": "R3",
+  "grade": "B",
   "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {

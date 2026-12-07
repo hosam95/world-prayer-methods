@@ -778,7 +778,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T15:24:12Z",
+  "computed_at_utc": "2026-12-07T06:48:03Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T3)",
   "authorities": {
@@ -835,6 +835,7 @@
       "isha_angle": 17,
       "isha_interval_min": null,
       "asr_school": "standard",
+      "sun_epoch": "event",
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
@@ -1030,28 +1031,27 @@
      "parameters": {
       "rounding": "nearest",
       "offsets_min": {
-       "sunrise": -8,
+       "sunrise": -7,
        "dhuhr": 5,
-       "maghrib": 9,
-       "asr": 5
+       "maghrib": 7,
+       "asr": 4
       },
       "fajr_angle": 18,
-      "isha_angle": 16.2,
+      "isha_angle": 16,
       "isha_interval_min": null,
       "asr_school": "standard",
+      "sun_epoch": "day_start",
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
      "provenance": {
       "fajr_angle": "stated_secondary",
-      "isha_angle": "fitted",
+      "isha_angle": "stated_by_computer",
       "asr_school": "fitted",
       "offsets_min": "fitted",
       "rounding": "fitted"
      },
-     "flags": [
-      "stated isha_angle 16 disagrees with the table beyond 1 min ({'isha': 3}); the fitted 16.2 is used"
-     ],
+     "flags": [],
      "tolerance_min": 1,
      "rows": 7,
      "cities": [
@@ -1070,8 +1070,8 @@
       "per_prayer": {
        "asr": {
         "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "worst": -1,
+        "mean_abs": 0.14
        },
        "dhuhr": {
         "n": 7,
@@ -1080,13 +1080,13 @@
        },
        "fajr": {
         "n": 7,
-        "worst": -1,
-        "mean_abs": 0.29
+        "worst": 0,
+        "mean_abs": 0.0
        },
        "isha": {
         "n": 7,
-        "worst": 1,
-        "mean_abs": 0.14
+        "worst": 0,
+        "mean_abs": 0.0
        },
        "maghrib": {
         "n": 7,
@@ -1095,16 +1095,16 @@
        },
        "sunrise": {
         "n": 7,
-        "worst": 1,
-        "mean_abs": 0.43
+        "worst": 0,
+        "mean_abs": 0.0
        }
       },
       "per_month": {
        "asr": {
         "2026-10": {
          "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "worst": -1,
+         "mean_abs": 0.14
         }
        },
        "dhuhr": {
@@ -1117,15 +1117,15 @@
        "fajr": {
         "2026-10": {
          "n": 7,
-         "worst": -1,
-         "mean_abs": 0.29
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "isha": {
         "2026-10": {
          "n": 7,
-         "worst": 1,
-         "mean_abs": 0.14
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "maghrib": {
@@ -1138,8 +1138,8 @@
        "sunrise": {
         "2026-10": {
          "n": 7,
-         "worst": 1,
-         "mean_abs": 0.43
+         "worst": 0,
+         "mean_abs": 0.0
         }
        }
       },
@@ -1147,8 +1147,8 @@
        "asr": {
         "SE/stockholm": {
          "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "worst": -1,
+         "mean_abs": 0.14
         }
        },
        "dhuhr": {
@@ -1161,15 +1161,15 @@
        "fajr": {
         "SE/stockholm": {
          "n": 7,
-         "worst": -1,
-         "mean_abs": 0.29
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "isha": {
         "SE/stockholm": {
          "n": 7,
-         "worst": 1,
-         "mean_abs": 0.14
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "maghrib": {
@@ -1182,8 +1182,8 @@
        "sunrise": {
         "SE/stockholm": {
          "n": 7,
-         "worst": 1,
-         "mean_abs": 0.43
+         "worst": 0,
+         "mean_abs": 0.0
         }
        }
       }

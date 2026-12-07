@@ -383,7 +383,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T15:24:02Z",
+  "computed_at_utc": "2026-12-07T06:47:53Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4)",
   "authorities": {
@@ -461,17 +461,18 @@
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
-      "rounding": "nearest",
+      "rounding": "up",
       "offsets_min": {
-       "sunrise": 0,
+       "sunrise": -1,
        "dhuhr": 1,
        "maghrib": 0,
-       "asr": 1
+       "asr": 0
       },
-      "fajr_angle": 18.0,
-      "isha_angle": 17.1,
+      "fajr_angle": 18.1,
+      "isha_angle": 17.0,
       "isha_interval_min": null,
       "asr_school": "standard",
+      "sun_epoch": "day_start",
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
@@ -502,41 +503,41 @@
       "per_prayer": {
        "asr": {
         "n": 7,
-        "worst": -1,
-        "mean_abs": 0.29
+        "worst": 0,
+        "mean_abs": 0.0
        },
        "dhuhr": {
         "n": 7,
-        "worst": 1,
-        "mean_abs": 0.14
+        "worst": -1,
+        "mean_abs": 0.43
        },
        "fajr": {
         "n": 7,
-        "worst": 1,
-        "mean_abs": 0.29
+        "worst": 0,
+        "mean_abs": 0.0
        },
        "isha": {
         "n": 7,
-        "worst": -1,
+        "worst": 1,
         "mean_abs": 0.14
        },
        "maghrib": {
         "n": 7,
-        "worst": 1,
-        "mean_abs": 0.29
+        "worst": 0,
+        "mean_abs": 0.0
        },
        "sunrise": {
         "n": 7,
         "worst": 1,
-        "mean_abs": 0.14
+        "mean_abs": 0.29
        }
       },
       "per_month": {
        "asr": {
         "2026-10": {
          "n": 6,
-         "worst": -1,
-         "mean_abs": 0.33
+         "worst": 0,
+         "mean_abs": 0.0
         },
         "2026-11": {
          "n": 1,
@@ -547,8 +548,8 @@
        "dhuhr": {
         "2026-10": {
          "n": 6,
-         "worst": 1,
-         "mean_abs": 0.17
+         "worst": -1,
+         "mean_abs": 0.5
         },
         "2026-11": {
          "n": 1,
@@ -559,8 +560,8 @@
        "fajr": {
         "2026-10": {
          "n": 6,
-         "worst": 1,
-         "mean_abs": 0.33
+         "worst": 0,
+         "mean_abs": 0.0
         },
         "2026-11": {
          "n": 1,
@@ -571,20 +572,20 @@
        "isha": {
         "2026-10": {
          "n": 6,
-         "worst": -1,
-         "mean_abs": 0.17
+         "worst": 0,
+         "mean_abs": 0.0
         },
         "2026-11": {
          "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+         "worst": 1,
+         "mean_abs": 1.0
         }
        },
        "maghrib": {
         "2026-10": {
          "n": 6,
-         "worst": 1,
-         "mean_abs": 0.33
+         "worst": 0,
+         "mean_abs": 0.0
         },
         "2026-11": {
          "n": 1,
@@ -596,7 +597,7 @@
         "2026-10": {
          "n": 6,
          "worst": 1,
-         "mean_abs": 0.17
+         "mean_abs": 0.33
         },
         "2026-11": {
          "n": 1,
@@ -609,43 +610,43 @@
        "asr": {
         "BR/sao-paulo": {
          "n": 7,
-         "worst": -1,
-         "mean_abs": 0.29
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "dhuhr": {
         "BR/sao-paulo": {
          "n": 7,
-         "worst": 1,
-         "mean_abs": 0.14
+         "worst": -1,
+         "mean_abs": 0.43
         }
        },
        "fajr": {
         "BR/sao-paulo": {
          "n": 7,
-         "worst": 1,
-         "mean_abs": 0.29
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "isha": {
         "BR/sao-paulo": {
          "n": 7,
-         "worst": -1,
+         "worst": 1,
          "mean_abs": 0.14
         }
        },
        "maghrib": {
         "BR/sao-paulo": {
          "n": 7,
-         "worst": 1,
-         "mean_abs": 0.29
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "sunrise": {
         "BR/sao-paulo": {
          "n": 7,
          "worst": 1,
-         "mean_abs": 0.14
+         "mean_abs": 0.29
         }
        }
       }

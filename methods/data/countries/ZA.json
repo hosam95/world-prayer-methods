@@ -930,7 +930,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T15:24:16Z",
+  "computed_at_utc": "2026-12-07T06:48:07Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 city_list (T4), a3 community (T3)",
   "authorities": {
@@ -987,6 +987,7 @@
       "isha_angle": 14.8,
       "isha_interval_min": null,
       "asr_school": "standard",
+      "sun_epoch": "event",
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
@@ -1218,7 +1219,7 @@
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
-      "rounding": "nearest",
+      "rounding": "down",
       "offsets_min": {
        "fajr": 0,
        "sunrise": 0,
@@ -1228,22 +1229,21 @@
        "isha": 0
       },
       "fajr_angle": 18,
-      "isha_angle": 16.8,
+      "isha_angle": 17,
       "isha_interval_min": null,
       "asr_school": "hanafi",
+      "sun_epoch": "day_start",
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
      "provenance": {
       "fajr_angle": "stated_by_computer",
-      "isha_angle": "fitted",
+      "isha_angle": "stated_by_computer",
       "asr_school": "fitted",
       "offsets_min": "stated_by_computer",
       "rounding": "fitted"
      },
-     "flags": [
-      "stated isha_angle 17 disagrees with the table beyond 1 min ({'isha': -2}); the fitted 16.8 is used"
-     ],
+     "flags": [],
      "tolerance_min": 1,
      "rows": 7,
      "cities": [
@@ -1262,18 +1262,18 @@
       "per_prayer": {
        "asr": {
         "n": 7,
-        "worst": -1,
-        "mean_abs": 0.71
+        "worst": 0,
+        "mean_abs": 0.0
        },
        "dhuhr": {
         "n": 7,
         "worst": -1,
-        "mean_abs": 0.86
+        "mean_abs": 0.71
        },
        "fajr": {
         "n": 7,
         "worst": -1,
-        "mean_abs": 0.86
+        "mean_abs": 0.57
        },
        "isha": {
         "n": 7,
@@ -1282,35 +1282,35 @@
        },
        "maghrib": {
         "n": 7,
-        "worst": -1,
-        "mean_abs": 1.0
+        "worst": 0,
+        "mean_abs": 0.0
        },
        "sunrise": {
         "n": 7,
         "worst": -1,
-        "mean_abs": 0.71
+        "mean_abs": 0.14
        }
       },
       "per_month": {
        "asr": {
         "2026-11": {
          "n": 7,
-         "worst": -1,
-         "mean_abs": 0.71
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "dhuhr": {
         "2026-11": {
          "n": 7,
          "worst": -1,
-         "mean_abs": 0.86
+         "mean_abs": 0.71
         }
        },
        "fajr": {
         "2026-11": {
          "n": 7,
          "worst": -1,
-         "mean_abs": 0.86
+         "mean_abs": 0.57
         }
        },
        "isha": {
@@ -1323,15 +1323,15 @@
        "maghrib": {
         "2026-11": {
          "n": 7,
-         "worst": -1,
-         "mean_abs": 1.0
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "sunrise": {
         "2026-11": {
          "n": 7,
          "worst": -1,
-         "mean_abs": 0.71
+         "mean_abs": 0.14
         }
        }
       },
@@ -1339,22 +1339,22 @@
        "asr": {
         "ZA/johannesburg": {
          "n": 7,
-         "worst": -1,
-         "mean_abs": 0.71
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "dhuhr": {
         "ZA/johannesburg": {
          "n": 7,
          "worst": -1,
-         "mean_abs": 0.86
+         "mean_abs": 0.71
         }
        },
        "fajr": {
         "ZA/johannesburg": {
          "n": 7,
          "worst": -1,
-         "mean_abs": 0.86
+         "mean_abs": 0.57
         }
        },
        "isha": {
@@ -1367,15 +1367,15 @@
        "maghrib": {
         "ZA/johannesburg": {
          "n": 7,
-         "worst": -1,
-         "mean_abs": 1.0
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "sunrise": {
         "ZA/johannesburg": {
          "n": 7,
          "worst": -1,
-         "mean_abs": 0.71
+         "mean_abs": 0.14
         }
        }
       }

@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "Egyptian General Authority of Survey",
    "name_original": "الهيئة المصرية العامة للمساحة",
-   "type": null,
+   "type": "state_technical",
    "authority_type": "official_timetable_publisher",
    "authority_scope": "national",
    "scope": {
@@ -15,22 +15,176 @@
     "community": null
    },
    "roles": {
-    "computes": [],
-    "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "computes": [
+     {
+      "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+      "quote": "وتتحمل الإدارة العامة للجيودسيا والحساب بالهيئة المصرية العامة مسئولية حساب مواقيت الصلاة الخمس يومياً",
+      "quote_language": "ar",
+      "quote_gloss_en": "The General Directorate of Geodesy and Computation of the Egyptian General [Survey] Authority is responsible for computing the five daily prayer times.",
+      "source_type": "primary",
+      "publisher": "Egyptian General Authority of Survey, prayer-times page",
+      "about": "authority_scope",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+      "quote": "وأن زاوية انخفاض الشمس تحت الأفق المعمول بها حاليًّا 19.5°، علمًا بأن الجهة التنفيذية المسئولة عن حساب مواقيت الصلاة ونشرها في المحافظات هي هيئة المساحة المصرية",
+      "quote_language": "ar",
+      "quote_gloss_en": "...and that the solar depression angle currently applied is 19.5°, noting that the executive body responsible for computing the prayer times and publishing them in the governorates is the Egyptian Survey Authority. (from the question as summarised in fatwa 4021)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 4021",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 19.5
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+      "quote": "فهاتان القيمتان (17.5° للعشاء، 19.5° للفجر) تمثلان الواقع بصورة كاملة",
+      "quote_language": "ar",
+      "quote_gloss_en": "These two values (17.5° for Isha, 19.5° for Fajr) fully represent reality. (Prof. Mervat Awad, Cairo University, Al-Azhar magazine 1997, quoted with approval in fatwa 4021)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 4021 (quoting an Al-Azhar magazine article)",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 19.5,
+       "isha_angle": 17.5
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "sanctions": [
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+      "quote": "التوقيتُ الحاليُّ وهو توقيت الهيئة المصرية العامة للمساحة صحيحٌ قطعًا ويَجبُ الأخذُ به",
+      "quote_language": "ar",
+      "quote_gloss_en": "The current timing, which is the timing of the Egyptian General Authority of Survey, is certainly correct and must be followed. (Dar al-Ifta fatwa 4021, 20 Mar 2017, Mufti Shawki Allam)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 4021",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "sanction",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13253",
+      "quote": "يجب عليكم شرعًا اتباع التقويم الذي تصدره هيئة المساحة المصرية في تحديد أوقات الصلوات",
+      "quote_language": "ar",
+      "quote_gloss_en": "You are religiously obliged to follow the calendar issued by the Egyptian Survey Authority in determining the prayer times. (fatwa 3012, 15 Jun 2015, answering Awqaf mosques in Esna, Luxor)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 3012",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "sanction",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "publishes": [
+     {
+      "source_url": "https://www.esa.gov.eg/praytimes.aspx",
+      "quote": "اضغط هنا لعرض المواقيت شهريا",
+      "quote_language": "ar",
+      "quote_gloss_en": "Click here to show the times monthly (the Survey's own daily all-city and monthly prayer-time pages)",
+      "source_type": "primary",
+      "publisher": "Egyptian General Authority of Survey, prayer-times page",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "followed_by": [
+     {
+      "source_url": "https://www.elwatannews.com/news/details/4135484",
+      "quote": "الالتزام فى آذاني المغرب والفجر بما ورد من مواقيت من هيئة المساحة المصرية، فقط ومراعاة فارق التوقيت بين محافظات الدولة المختلفة.",
+      "quote_language": "ar",
+      "quote_gloss_en": "[Ministry of Awqaf instruction 1 to imams and staff for Ramadan:] adhere, in the Maghrib and Fajr adhans, to the times issued by the Egyptian Survey Authority only, taking account of the time difference between governorates. (El-Watan, 28 Apr 2019)",
+      "source_type": "secondary",
+      "publisher": "El-Watan News",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.elwatannews.com/news/details/1221848",
+      "quote": "إن الوزارة نظمت التوقيت لكل محافظة مع هيئة المساحة المصرية",
+      "quote_language": "ar",
+      "quote_gloss_en": "[Awqaf undersecretary for Dakahlia:] the Ministry organised the timing for each governorate with the Egyptian Survey Authority. (El-Watan, 11 Jun 2016)",
+      "source_type": "secondary",
+      "publisher": "El-Watan News",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.dostor.org/5503926",
+      "quote": "التزاماً تاماً بالمواعيد المقررة من وزارة الأوقاف والمنظمة وفقاً للتقويم المحلي لهيئة المساحة",
+      "quote_language": "ar",
+      "quote_gloss_en": "[Beheira's mosques show] full adherence to the times set by the Ministry of Awqaf, organised according to the Survey Authority's local calendar. (Al-Dostor)",
+      "source_type": "secondary",
+      "publisher": "Al-Dostor",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "usage",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.elwatannews.com/news/details/5739037",
+      "quote": "مشروع الأذان الموحد أطلقته الوزارة، في عام 2019، وهو المشروع الذي يعتمد في الأذان على الصوت الموحد لمؤذن واحد، حسب التوقيت المحلي لكل محافظة على حدة",
+      "quote_language": "ar",
+      "quote_gloss_en": "The unified adhan project was launched by the [Awqaf] Ministry in 2019: one muezzin's voice for the adhan, according to the local time of each governorate separately. (El-Watan, 10 Oct 2021; does not name the Survey)",
+      "source_type": "secondary",
+      "publisher": "El-Watan News",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.albawabhnews.com/4518609",
+      "quote": "ليصل إجمالي ما تم إنجازه من تشغيل وتفعيل وحدات الأذان الموحد على صعيد مساجد القاهرة الكبرى حتى تاريخه 4352 مسجدًا",
+      "quote_language": "ar",
+      "quote_gloss_en": "...bringing the total of unified-adhan units activated in Greater Cairo mosques to 4,352 mosques to date. (Al-Bawaba News, 5 Feb 2022; does not name the Survey)",
+      "source_type": "secondary",
+      "publisher": "Al-Bawaba News",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/24180",
+      "quote": "وتقوم فكرة الأذان الموحد على مشروعُ توحيدِ الأذان في مساجد مصر والذي شَرَعَت وزارة الأوقاف في تطبيقِهِ على المساجد الكبرى",
+      "quote_language": "ar",
+      "quote_gloss_en": "The unified adhan is the project to unify the adhan in Egypt's mosques, which the Ministry of Awqaf has begun applying in the major mosques. (Dar al-Ifta fatwa 8777, 7 Oct 2025; permits it; does not name the Survey)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 8777",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     }
+    ]
    },
    "valid_from": null,
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
-   "imported_from": "authority"
+   "imported_from": "authority",
+   "research_note": "Phase B (2026-12-04): the Survey computes (General Directorate of Geodesy and Computation); Dar al-Ifta sanctions its calendar by fatwas 3012 (2015) and 4021 (2017); Awqaf instructs imams to follow it (2019 Ramadan instruction) and runs the unified adhan (from 2019, 4,352 Greater Cairo mosques by Feb 2022). No seasonal rule: Ramadan rows (2023-03-23) fit the same model. valid_from left null: the Survey has computed the times since at least 1935 (19.5° letter, review section 4) but no primary start text was fetched."
   },
   {
    "id": "a2",
    "name": "Egyptian Dar al-Ifta (Egyptian Fatwa Authority)",
    "name_original": "دار الإفتاء المصرية",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "fatwa_body",
    "authority_scope": "city_list",
    "scope": {
@@ -58,16 +212,85 @@
     "community": null
    },
    "roles": {
-    "computes": [],
-    "sanctions": [],
-    "publishes": [],
+    "computes": [
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+      "quote": "وأن زاوية انخفاض الشمس تحت الأفق المعمول بها حاليًّا 19.5°، علمًا بأن الجهة التنفيذية المسئولة عن حساب مواقيت الصلاة ونشرها في المحافظات هي هيئة المساحة المصرية",
+      "quote_language": "ar",
+      "quote_gloss_en": "...and that the solar depression angle currently applied is 19.5°, noting that the executive body responsible for computing the prayer times and publishing them in the governorates is the Egyptian Survey Authority. (from the question as summarised in fatwa 4021)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 4021",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 19.5
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+      "quote": "فهاتان القيمتان (17.5° للعشاء، 19.5° للفجر) تمثلان الواقع بصورة كاملة",
+      "quote_language": "ar",
+      "quote_gloss_en": "These two values (17.5° for Isha, 19.5° for Fajr) fully represent reality. (Prof. Mervat Awad, Cairo University, Al-Azhar magazine 1997, quoted with approval in fatwa 4021)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 4021 (quoting an Al-Azhar magazine article)",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 19.5,
+       "isha_angle": 17.5
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "sanctions": [
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13816",
+      "quote": "التوقيتُ الحاليُّ وهو توقيت الهيئة المصرية العامة للمساحة صحيحٌ قطعًا ويَجبُ الأخذُ به",
+      "quote_language": "ar",
+      "quote_gloss_en": "The current timing, which is the timing of the Egyptian General Authority of Survey, is certainly correct and must be followed. (Dar al-Ifta fatwa 4021, 20 Mar 2017, Mufti Shawki Allam)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 4021",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "sanction",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.dar-alifta.org/ar/fatwa/details/13253",
+      "quote": "يجب عليكم شرعًا اتباع التقويم الذي تصدره هيئة المساحة المصرية في تحديد أوقات الصلوات",
+      "quote_language": "ar",
+      "quote_gloss_en": "You are religiously obliged to follow the calendar issued by the Egyptian Survey Authority in determining the prayer times. (fatwa 3012, 15 Jun 2015, answering Awqaf mosques in Esna, Luxor)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, fatwa 3012",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "sanction",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "publishes": [
+     {
+      "source_url": "https://www.dar-alifta.org/ar/prayer",
+      "quote": "مواقيت الصلاة خلال الشهر",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer times during the month (heading of Dar al-Ifta's monthly table; times identical to esa.gov.eg on 2026-12-04)",
+      "source_type": "primary",
+      "publisher": "Dar al-Ifta al-Misriyyah, prayer-times page",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
-   "imported_from": "authority"
+   "imported_from": "authority",
+   "research_note": "Phase B (2026-12-04): Dar al-Ifta publishes the Survey's times on dar-alifta.org/ar/prayer (identical on the dates compared) and sanctions them; the sanction claims are duplicated from a1 because they are Dar al-Ifta's own text about the calendar it republishes. Dar al-Ifta does not compute the times."
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."

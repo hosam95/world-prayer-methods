@@ -129,8 +129,26 @@ def host_of(url):
     return m.group(1).lower().rstrip(".") if m else ""
 
 
+ARCHIVE_COPY = re.compile(r"^https?://web\.archive\.org/web/\d{4,14}[a-z_]*/(.+)$", re.I)
+
+
+def unwrap_archive(url):
+    """'https://web.archive.org/web/2026..id_/https://x.gov/p' -> 'https://x.gov/p': an archived copy of a page
+    belongs to the page's own site (D-041). Other URLs are returned unchanged."""
+    m = ARCHIVE_COPY.match((url or "").strip())
+    if not m:
+        return url
+    inner = m.group(1)
+    return inner if re.match(r"^[a-z][a-z0-9+.-]*://", inner, re.I) else "http://" + inner
+
+
 def registrable_domain(url):
-    """Approximate eTLD+1: 'https://www.diyanet.gov.tr/x' -> 'diyanet.gov.tr', 'https://a.b.org' -> 'b.org'."""
+    """Approximate eTLD+1: 'https://www.diyanet.gov.tr/x' -> 'diyanet.gov.tr', 'https://a.b.org' -> 'b.org'.
+    Archived copies count as the original site; a Telegram channel counts as its own site ('t.me/channel')."""
+    url = unwrap_archive(url)
+    if host_of(url) in ("t.me", "telegram.me"):
+        m = re.match(r"^[a-z]+://[^/]+/(?:s/)?([A-Za-z0-9_]+)", url.strip(), re.I)
+        return "t.me/" + m.group(1).lower() if m else "t.me"
     labels = [x for x in host_of(url).split(".") if x]
     if labels and labels[0] == "www":
         labels = labels[1:]
@@ -698,7 +716,8 @@ def _time_pattern(hhmm, sep=r"[:.]"):
     sep=r"[ \t]+" matches tables that print hour and minute in separate columns ("5  35")."""
     h, m = int(hhmm[:2]), hhmm[3:5]
     hours = {f"{h:02d}", str(h)} | ({f"{h - 12:02d}", str(h - 12)} if h > 12 else set())
-    return r"(?<!\d)(?:" + "|".join(sorted(hours, key=len, reverse=True)) + r")" + sep + m + r"(?!\d)"
+    mins = "(?:" + m + "|" + m[1] + ")" if m[0] == "0" else m   # some tables print 5:3 for 05:03 (D-041)
+    return r"(?<!\d)(?:" + "|".join(sorted(hours, key=len, reverse=True)) + r")" + sep + mins + r"(?!\d)"
 
 
 def row_in_text(row, page_text, max_gap=80):

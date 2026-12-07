@@ -509,7 +509,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-11-30T15:24:12Z",
+  "computed_at_utc": "2026-12-07T06:48:03Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -535,24 +535,40 @@
     "parameters_filled": {},
     "parameters_unsupported": [],
     "aladhan_equivalent": null,
-    "standing": "S3",
+    "standing": "S2",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "operational evidence and an independent usage claim"
     ],
-    "reproduction": "R3",
+    "reproduction": "R1",
     "reproduction_reasons": [
-     "fit over 1 month(s) and 7 rows (R2 needs 3 months and 5 rows)"
+     "own table reproduced within 1 min at 3 cities x 4 seasons, validated out of sample"
     ],
-    "grade": "C",
+    "grade": "A",
     "model": {
      "validity": {
-      "valid_from": null,
+      "valid_from": "2008-12",
       "valid_to": null,
       "superseded_by": null
      },
      "table_sources": [
-      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=11&lat=24.67&lon=46.69&zone=3"
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=1&lat=21.426666&lon=39.831666&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=1&lat=26.44&lon=50.1&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=1&lat=28.4&lon=36.58&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=10&lat=21.426666&lon=39.831666&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=10&lat=26.44&lon=50.1&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=10&lat=28.4&lon=36.58&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=2&lat=21.426666&lon=39.831666&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=2&lat=26.44&lon=50.1&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=2&lat=28.4&lon=36.58&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=3&lat=21.426666&lon=39.831666&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=3&lat=26.44&lon=50.1&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=3&lat=28.4&lon=36.58&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=4&lat=21.426666&lon=39.831666&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=4&lat=26.44&lon=50.1&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=4&lat=28.4&lon=36.58&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=7&lat=21.426666&lon=39.831666&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=7&lat=26.44&lon=50.1&zone=3",
+      "https://umqserv.kacst.gov.sa/api/v1/Prayer/GetPrayerByMonth?lang=ar&format=24&yg=2026&mg=7&lat=28.4&lon=36.58&zone=3"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
@@ -568,7 +584,48 @@
       "isha_angle": null,
       "isha_interval_min": 90,
       "asr_school": "standard",
-      "seasonal": [],
+      "sun_epoch": "event",
+      "seasonal": [
+       {
+        "name": "Ramadan: Isha 120 min after Maghrib",
+        "isha_interval_min": 120,
+        "windows": [
+         {
+          "from": "2026-02-18",
+          "to": "2026-03-19"
+         }
+        ],
+        "windows_note": "Ramadan 1447 by the API's own Umm al-Qura dates (1 Ramadan = 2026-02-18, 30 Ramadan = 2026-03-19); in the KACST table Isha = Maghrib + 120 on every Ramadan row at Makkah, Tabuk and Dammam, and + 90 on 29 Shaban and 1 Shawwal. Other years need their own Ramadan window.",
+        "claims": [
+         {
+          "source_url": "https://www.al-madina.com/ampArticle/727314",
+          "quote": "جاء فيه التأكيد على أئمة المساجد ومؤذنيها بالالتزام بأن تكون المدة بين صلاتي المغرب والعشاء في شهر رمضان (ساعتين) حسب توقيت أم القرى.",
+          "quote_language": "ar",
+          "quote_gloss_en": "It instructed mosque imams and muezzins that the interval between Maghrib and Isha in Ramadan be two hours, according to Umm al-Qura timing.",
+          "source_type": "secondary",
+          "publisher": "Al-Madina newspaper (SPA wire, Riyadh, 12 Apr 2021), reporting a Ministry of Islamic Affairs circular",
+          "about": "usage",
+          "supports": {},
+          "retrieved_at": "2026-12-04",
+          "evidence_kind": "operational"
+         },
+         {
+          "source_url": "https://praytimes.org/docs/calculation",
+          "quote": "Umm al-Qura University, Makkah 18.5 90 minutes after Maghrib, 120 minutes during Ramadan",
+          "quote_language": "en",
+          "quote_gloss_en": null,
+          "source_type": "secondary",
+          "publisher": "PrayTimes.org documentation",
+          "about": "parameters",
+          "supports": {
+           "isha_interval_min": 120
+          },
+          "retrieved_at": "2026-12-04",
+          "evidence_kind": "method"
+         }
+        ]
+       }
+      ],
       "high_latitude": "angle_based (praycalc default)"
      },
      "provenance": {
@@ -580,142 +637,442 @@
      },
      "flags": [],
      "tolerance_min": 1,
-     "rows": 7,
+     "rows": 87,
      "cities": [
-      "SA/ar-riyad-riyadh"
+      "SA/dammam",
+      "SA/mecca",
+      "SA/tabuk"
      ],
      "months": [
-      "2026-11"
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-07",
+      "2026-10"
      ],
      "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
       "SON"
      ],
      "own_table": true,
-     "seasonal": [],
+     "seasonal": [
+      {
+       "name": "Ramadan: Isha 120 min after Maghrib",
+       "isha_interval_min": 120,
+       "windows": [
+        {
+         "from": "2026-02-18",
+         "to": "2026-03-19"
+        }
+       ],
+       "windows_note": "Ramadan 1447 by the API's own Umm al-Qura dates (1 Ramadan = 2026-02-18, 30 Ramadan = 2026-03-19); in the KACST table Isha = Maghrib + 120 on every Ramadan row at Makkah, Tabuk and Dammam, and + 90 on 29 Shaban and 1 Shawwal. Other years need their own Ramadan window.",
+       "claims": [
+        {
+         "source_url": "https://www.al-madina.com/ampArticle/727314",
+         "quote": "جاء فيه التأكيد على أئمة المساجد ومؤذنيها بالالتزام بأن تكون المدة بين صلاتي المغرب والعشاء في شهر رمضان (ساعتين) حسب توقيت أم القرى.",
+         "quote_language": "ar",
+         "quote_gloss_en": "It instructed mosque imams and muezzins that the interval between Maghrib and Isha in Ramadan be two hours, according to Umm al-Qura timing.",
+         "source_type": "secondary",
+         "publisher": "Al-Madina newspaper (SPA wire, Riyadh, 12 Apr 2021), reporting a Ministry of Islamic Affairs circular",
+         "about": "usage",
+         "supports": {},
+         "retrieved_at": "2026-12-04",
+         "evidence_kind": "operational"
+        },
+        {
+         "source_url": "https://praytimes.org/docs/calculation",
+         "quote": "Umm al-Qura University, Makkah 18.5 90 minutes after Maghrib, 120 minutes during Ramadan",
+         "quote_language": "en",
+         "quote_gloss_en": null,
+         "source_type": "secondary",
+         "publisher": "PrayTimes.org documentation",
+         "about": "parameters",
+         "supports": {
+          "isha_interval_min": 120
+         },
+         "retrieved_at": "2026-12-04",
+         "evidence_kind": "method"
+        }
+       ]
+      }
+     ],
      "residuals": {
-      "worst": 1,
+      "worst": -1,
       "per_prayer": {
        "asr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 87,
+        "worst": 1,
+        "mean_abs": 0.15
        },
        "dhuhr": {
-        "n": 7,
-        "worst": 1,
-        "mean_abs": 0.29
+        "n": 87,
+        "worst": -1,
+        "mean_abs": 0.01
        },
        "fajr": {
-        "n": 7,
-        "worst": 1,
-        "mean_abs": 0.57
+        "n": 87,
+        "worst": -1,
+        "mean_abs": 0.52
        },
        "isha": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 87,
+        "worst": -1,
+        "mean_abs": 0.06
        },
        "maghrib": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 87,
+        "worst": -1,
+        "mean_abs": 0.06
        },
        "sunrise": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 87,
+        "worst": 1,
+        "mean_abs": 0.07
        }
       },
       "per_month": {
        "asr": {
-        "2026-11": {
-         "n": 7,
+        "2026-01": {
+         "n": 12,
          "worst": 0,
          "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 21,
+         "worst": 1,
+         "mean_abs": 0.24
+        },
+        "2026-03": {
+         "n": 18,
+         "worst": 1,
+         "mean_abs": 0.11
+        },
+        "2026-04": {
+         "n": 12,
+         "worst": -1,
+         "mean_abs": 0.08
+        },
+        "2026-07": {
+         "n": 12,
+         "worst": -1,
+         "mean_abs": 0.08
+        },
+        "2026-10": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.33
         }
        },
        "dhuhr": {
-        "2026-11": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.29
+        "2026-01": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 21,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-03": {
+         "n": 18,
+         "worst": -1,
+         "mean_abs": 0.06
+        },
+        "2026-04": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "fajr": {
-        "2026-11": {
-         "n": 7,
+        "2026-01": {
+         "n": 12,
+         "worst": -1,
+         "mean_abs": 0.08
+        },
+        "2026-02": {
+         "n": 21,
+         "worst": -1,
+         "mean_abs": 0.48
+        },
+        "2026-03": {
+         "n": 18,
+         "worst": -1,
+         "mean_abs": 0.72
+        },
+        "2026-04": {
+         "n": 12,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-07": {
+         "n": 12,
          "worst": 1,
-         "mean_abs": 0.57
+         "mean_abs": 0.33
+        },
+        "2026-10": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.42
         }
        },
        "isha": {
-        "2026-11": {
-         "n": 7,
+        "2026-01": {
+         "n": 12,
          "worst": 0,
          "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 21,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "2026-03": {
+         "n": 18,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.25
         }
        },
        "maghrib": {
-        "2026-11": {
-         "n": 7,
+        "2026-01": {
+         "n": 12,
          "worst": 0,
          "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 21,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "2026-03": {
+         "n": 18,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.25
         }
        },
        "sunrise": {
-        "2026-11": {
-         "n": 7,
+        "2026-01": {
+         "n": 12,
+         "worst": 1,
+         "mean_abs": 0.08
+        },
+        "2026-02": {
+         "n": 21,
+         "worst": 1,
+         "mean_abs": 0.14
+        },
+        "2026-03": {
+         "n": 18,
+         "worst": -1,
+         "mean_abs": 0.06
+        },
+        "2026-04": {
+         "n": 12,
          "worst": 0,
          "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 12,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 12,
+         "worst": -1,
+         "mean_abs": 0.08
         }
        }
       },
       "per_city": {
        "asr": {
-        "SA/ar-riyad-riyadh": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "SA/dammam": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.17
+        },
+        "SA/mecca": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.1
+        },
+        "SA/tabuk": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.17
         }
        },
        "dhuhr": {
-        "SA/ar-riyad-riyadh": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.29
+        "SA/dammam": {
+         "n": 29,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "SA/mecca": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "SA/tabuk": {
+         "n": 29,
+         "worst": 0,
+         "mean_abs": 0.0
         }
        },
        "fajr": {
-        "SA/ar-riyad-riyadh": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.57
+        "SA/dammam": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.52
+        },
+        "SA/mecca": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.45
+        },
+        "SA/tabuk": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.59
         }
        },
        "isha": {
-        "SA/ar-riyad-riyadh": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "SA/dammam": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.07
+        },
+        "SA/mecca": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.03
+        },
+        "SA/tabuk": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.07
         }
        },
        "maghrib": {
-        "SA/ar-riyad-riyadh": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "SA/dammam": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.07
+        },
+        "SA/mecca": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.03
+        },
+        "SA/tabuk": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.07
         }
        },
        "sunrise": {
-        "SA/ar-riyad-riyadh": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "SA/dammam": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.07
+        },
+        "SA/mecca": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.03
+        },
+        "SA/tabuk": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.1
         }
        }
       }
      },
-     "out_of_sample": []
+     "out_of_sample": [
+      {
+       "train": "SA/dammam",
+       "test_rows": 58,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": 1
+       }
+      },
+      {
+       "train": "SA/mecca",
+       "test_rows": 58,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 0,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": -1,
+        "sunrise": 1
+       }
+      },
+      {
+       "train": "SA/tabuk",
+       "test_rows": 58,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": -1,
+        "sunrise": 1
+       }
+      }
+     ]
     }
    }
   },
@@ -924,9 +1281,9 @@
     "from_city": "SA/medina"
    }
   ],
-  "standing": "S3",
-  "reproduction": "R3",
-  "grade": "C",
+  "standing": "S2",
+  "reproduction": "R1",
+  "grade": "A",
   "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {

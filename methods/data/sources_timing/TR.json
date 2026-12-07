@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "Presidency of Religious Affairs (T.C. Diyanet İşleri Başkanlığı)",
    "name_original": "T.C. Diyanet İşleri Başkanlığı",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "ministry",
    "authority_scope": "national",
    "scope": {
@@ -15,16 +15,322 @@
     "community": "Sunni"
    },
    "roles": {
-    "computes": [],
-    "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "computes": [
+     {
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9206/ankara-icin-namaz-vakti",
+      "quote": "Ankara için namaz vakitleri, Diyanet İşleri Başkanlığı tarafından astronomik hesaplamalara ve fıkhi esaslara göre her gün güncel olarak hesaplanmaktadır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "The prayer times for Ankara are calculated daily by the Presidency of Religious Affairs according to astronomical calculations and fiqh principles.",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı (namazvakitleri.diyanet.gov.tr)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://awqatsalah.diyanet.gov.tr/index.html",
+      "quote": "Bu servis; Diyanet İşleri Başkanlığı Din İşleri Yüksek Kurulunca, İslam'ın kuralları çerçevesinde sınırları tayin edilen, Namaz Vakitlerinin Vakit Hesaplama Uzmanı ve Astronomlar tarafından ilim ve bilimin ışığında hesaplanan zamanları Dünya Müslümanlarının hizmetine sunmak amacıyla hazırlanmıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "This service offers the prayer times whose limits are set by Diyanet's High Board of Religious Affairs within Islamic rules and which are calculated by Diyanet's time-calculation experts and astronomers.",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı (awqatsalah.diyanet.gov.tr API)",
+      "about": "authority_scope",
+      "supports": {},
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "quote": "Buna göre güneş doğuş-batışta 7 dakika temkin uygulanmakta ve güneşin doğuşundan 7 dakika öncesi sabah namazının son vakti, güneşin batışından 7 dakika sonrası da akşam namazı vaktinin başlangıcı olarak belirlenmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "A 7-minute temkin is applied at sunrise and sunset: 7 min before sunrise is the end of Fajr, 7 min after sunset the start of Maghrib.",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -7,
+        "maghrib": 7
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "quote": "ikindi vaktinde 4 dakikalık bir temkin yeterli görülmekte, öğle vaktinde ise hem temkin hem de mekruh vakit sebebiyle, güneşin tam tepede olduğu vakitten 5 dakika geçtikten sonra öğle namazı vakti başlatılmaktadır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "4 min temkin for Asr; Dhuhr starts 5 min after the sun's zenith.",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "asr": 4,
+        "dhuhr": 5
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "quote": "İmsak ve yatsı vakitlerinde ise herhangi bir temkin uygulaması yoktur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "No temkin on imsak and Isha.",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "fajr": 0,
+        "isha": 0
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.takvim.com.tr/Guncel/2013/07/17/diyanetten-imsak-vakti-aciklamasi-1374068706",
+      "quote": "Başkanlık takvimlerinde yatsı vakti için güneşin 17º ufkun altına inişinin, imsak vakti için ise güneşin ufka 18º yaklaşması ölçüsünün esas kabul edildiği",
+      "quote_language": "tr",
+      "quote_gloss_en": "In the Presidency's calendars the sun's descent to 17° below the horizon is the criterion for Isha, and its approach to 18° below the horizon for imsak (Diyanet statement quoted by Takvim, 17 July 2013).",
+      "source_type": "secondary",
+      "publisher": "Takvim newspaper, 2013-07-17, quoting a Diyanet statement",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 18,
+       "isha_angle": 17
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.istiklal.com.tr/islam/namaz-vakitleriyle-34-yil-once-oynandi-873653h",
+      "quote": "Türkiye’de Osmanlıdan beri aynı şekilde hazırlanan takvimler, Diyanet İşleri Başkanlığınca alınan bir kararla 1 Ocak 1983 günü değiştirildi.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Calendars prepared the same way since the Ottomans were changed on 1 January 1983 by a decision of the Presidency of Religious Affairs. (Partisan outlet critical of the change; the date itself is not disputed.)",
+      "source_type": "secondary",
+      "publisher": "İstiklal newspaper, 2025-02-28",
+      "about": "parameters",
+      "supports": {},
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.istiklal.com.tr/islam/namaz-vakitleriyle-34-yil-once-oynandi-873653h",
+      "quote": "1982 ve daha önceki yıllarda, takvimlerde bildirilen imsak vakitleri için uygulanan ve “-19” derece olan güneşin ufkun altındaki yükseklik açısı, 1983 senesinden itibaren, “-18” derece olarak esas alındı.",
+      "quote_language": "tr",
+      "quote_gloss_en": "The imsak sun depression of -19° used in calendars up to 1982 was taken as -18° from 1983.",
+      "source_type": "secondary",
+      "publisher": "İstiklal newspaper, 2025-02-28",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.takvim.com.tr/Guncel/2013/07/17/diyanetten-imsak-vakti-aciklamasi-1374068706",
+      "quote": "Ancak Başkanlığımız, 1982 yılında imsak vaktinden temkini kaldırdığı sırada İslamın kolaylaştırma ilkesi doğrultusunda 19º yerine bilimsel bir kriter olan 18º'yi benimsemiştir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Diyanet statement (quoted by Takvim, 2013): when the Presidency removed the temkin from imsak in 1982 it adopted 18°, a scientific criterion, instead of 19°.",
+      "source_type": "secondary",
+      "publisher": "Takvim newspaper, 2013-07-17, quoting a Diyanet statement",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "sanctions": [
+     {
+      "source_url": "https://vakithesaplama.diyanet.gov.tr/temkin.php",
+      "quote": "Geçmişte ihtiyat gerekçesiyle belli bir dönem gereğinden fazla uygulanmış olan temkin 1982 yılında Din İşleri Yüksek Kurulu tarafından alınan kararla mutedil hale getirilmiş ve bu karar 1983 yılından itibaren uygulanmaya başlamıştır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Temkin, applied excessively for a period in the past out of caution, was made moderate by a 1982 decision of the High Board of Religious Affairs, applied from 1983.",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı - Vakit Hesaplama (reporting the Din İşleri Yüksek Kurulu decision)",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "sanction",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.633.pdf",
+      "quote": "İlgili birim, kurum ve kuruluşlarla işbirliği yaparak namaz vakitleri ile dinî gün ve geceleri tespit ve ilan etmek, bunun için gerekli çalışmaları yürütmek.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Law 633 art. 5(h) (as re-enacted 29/5/2025, Law 7549): a duty of the High Board of Religious Affairs is to determine and announce prayer times and religious days and nights, in cooperation with the relevant units and institutions.",
+      "source_type": "primary",
+      "publisher": "Mevzuat Bilgi Sistemi (T.C. Cumhurbaşkanlığı), Law 633 on the Presidency of Religious Affairs",
+      "about": "authority_scope",
+      "supports": {},
+      "evidence_kind": "sanction",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "publishes": [
+     {
+      "source_url": "https://namazvakitleri.diyanet.gov.tr/tr-TR/9206/ankara-icin-namaz-vakti",
+      "quote": "Ankara İçin Yıllık Namaz Vakti",
+      "quote_language": "tr",
+      "quote_gloss_en": "Section heading of the yearly prayer-time table for Ankara on Diyanet's site.",
+      "source_type": "primary",
+      "publisher": "T.C. Diyanet İşleri Başkanlığı (namazvakitleri.diyanet.gov.tr)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "followed_by": [
+     {
+      "source_url": "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.633.pdf",
+      "quote": "İslam Dininin inançları, ibadet ve ahlak esasları ile ilgili işleri yürütmek, din konusunda toplumu aydınlatmak ve ibadet yerlerini yönetmek üzere; Cumhurbaşkanlığına bağlı Diyanet İşleri Başkanlığı kurulmuştur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Law 633 art. 1: the Presidency of Religious Affairs is established, attached to the Presidency of the Republic, to run affairs of Islamic belief, worship and ethics, enlighten society on religion and administer places of worship (state-run mosques).",
+      "source_type": "primary",
+      "publisher": "Mevzuat Bilgi Sistemi (T.C. Cumhurbaşkanlığı), Law 633",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://webdosyasp.diyanet.gov.tr/muftuluk/UserFiles/sakarya/Ilceler/akyazi/UserFiles/Files/cami hizmetlerinde verimliliğin artırılması 2_0f061b57-eb27-46ce-805f-19392cee1151.pdf",
+      "quote": "Sabah ezanı, Diyanet takvimine uygun olarak güneŞin doğmasından bir saat önce, Ramazan ayında ise imsak vaktinde okunacaktır.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Diyanet circular to mosques: the dawn adhan is to be read in accordance with the Diyanet calendar, one hour before sunrise, and in Ramadan at the imsak time. (Text as extracted from the scanned PDF, including 'güneŞin'.)",
+      "source_type": "primary",
+      "publisher": "T.C. Cumhurbaşkanlığı Diyanet İşleri Başkanlığı circular on mosque services, hosted by Akyazı müftülüğü (webdosyasp.diyanet.gov.tr)",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "operational",
+      "retrieved_at": "2026-12-04"
+     }
+    ]
    },
-   "valid_from": null,
+   "valid_from": "1983-01-01",
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
-   "imported_from": "authority"
+   "imported_from": "authority",
+   "valid_from_note": "Current method in force since 1 Jan 1983: Diyanet's own temkin page says the 1982 Din İşleri Yüksek Kurulu decision made temkin moderate and was applied from 1983; İstiklal (partisan, critical) gives the date 1 Jan 1983 and says imsak moved from -19° to -18°; a 2013 Diyanet statement quoted by Takvim says the Presidency adopted 18° instead of 19° in 1982. Pre-1983 Diyanet calendars (Ottoman lineage, -19° imsak and larger temkin) are not recorded as a separate source: same producer, superseded, and not followed by Diyanet mosques today.",
+   "notes": "Table 2026 (Ankara, Van, Istanbul, Edirne) is reproduced by 18°/17°, standard Asr, offsets sunrise -7, Dhuhr +5, Asr +4, Maghrib +7, nearest-minute rounding: the stated temkin values exactly. Ramadan rows need no seasonal rule. Residual 2 min in 7 of 672 cells (Maghrib/Isha, Aug-Oct); the evening times match ~90% exactly if the sun's declination is taken at 0 h of the date instead of at the event, i.e. a producer ephemeris convention, not a seasonal rule. Operational: a Diyanet circular says the dawn adhan follows the Diyanet calendar but is read one hour before sunrise outside Ramadan and at imsak in Ramadan."
+  },
+  {
+   "id": "s2",
+   "name": "Fazilet Takvimi (Fazilet Neşriyat)",
+   "name_original": "Fazilet Takvimi",
+   "type": "scholarly_or_madhhab",
+   "scope": {
+    "level": "country",
+    "regions": [],
+    "cities": [],
+    "community": null
+   },
+   "roles": {
+    "computes": [
+     {
+      "source_url": "https://www.fazilettakvimi.com/tr/hakkimizda/vakitler-nasil-hesaplaniyor/",
+      "quote": "Asırlardır İslam âlimleri ve astronomlarının kullandığı esaslar ile hesaplanan namaz vakitlerinde her şehir için şu adımlar izlenir:",
+      "quote_language": "tr",
+      "quote_gloss_en": "For prayer times computed on the principles used for centuries by Islamic scholars and astronomers, the following steps are followed for each city:",
+      "source_type": "primary",
+      "publisher": "Fazilet Neşriyat (fazilettakvimi.com)",
+      "about": "authority_scope",
+      "supports": {},
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.fazilettakvimi.com/tr/hakkimizda/vakitler-nasil-hesaplaniyor/",
+      "quote": "İmsak −19° Güneş −1° Bayram (İşrak) +5° Öğle İkindi Akşam −1° Yatsı −17°",
+      "quote_language": "tr",
+      "quote_gloss_en": "Diagram labels: İmsak -19°, Güneş (sunrise) -1°, Bayram (İşrak) +5°, Öğle, İkindi, Akşam -1°, Yatsı -17° (sun altitude for each time).",
+      "source_type": "primary",
+      "publisher": "Fazilet Neşriyat (fazilettakvimi.com)",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 19,
+       "isha_angle": 17
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.fazilettakvimi.com/tr/hakkimizda/vakitler-nasil-hesaplaniyor/",
+      "quote": "Şehrin doğu-batı-kuzey-güney noktaları tespit edilerek arazi yayılımını kapsayacak şekilde sabit temkinin kullanılması.",
+      "quote_language": "tr",
+      "quote_gloss_en": "A fixed temkin is used, set from the city's east, west, north and south points to cover its spread.",
+      "source_type": "primary",
+      "publisher": "Fazilet Neşriyat (fazilettakvimi.com)",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.fazilettakvimi.com/tr/hakkimizda/vakitler-nasil-hesaplaniyor/",
+      "quote": "Hesaplanan şehrin yüksekliği ve insanların meskûn olarak yaşadıkları en yüksek yer (bina vb.) tespit edilerek hesaba ilave edilmesi.",
+      "quote_language": "tr",
+      "quote_gloss_en": "The city's elevation and the highest inhabited point (buildings etc.) are determined and added to the calculation.",
+      "source_type": "primary",
+      "publisher": "Fazilet Neşriyat (fazilettakvimi.com)",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.istiklal.com.tr/islam/namaz-vakitlerinde-temkin-nedir-fikhi-olcunun-onemi-1078437h",
+      "quote": "Asırlardır İslâm dünyasında kullanılan temkinli vakitler, Türkiye’de de 1982 yılına kadar Diyanet dâhil bütün takvimlerde yer almıştır. Günümüzde ise Fazilet Takvimi, bu uygulamayı sürdürmektedir.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Temkin-inclusive times were in all Turkish calendars, Diyanet's included, until 1982; today Fazilet Takvimi continues this practice. (Partisan outlet; no share claim.)",
+      "source_type": "secondary",
+      "publisher": "İstiklal newspaper",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "sanctions": [],
+    "publishes": [
+     {
+      "source_url": "https://www.fazilettakvimi.com/",
+      "quote": "210 ülkede 8.000’den fazla şehre hitap eden namaz vakitleri portföyü",
+      "quote_language": "tr",
+      "quote_gloss_en": "A prayer-times portfolio serving more than 8,000 cities in 210 countries.",
+      "source_type": "primary",
+      "publisher": "Fazilet Neşriyat (fazilettakvimi.com)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     },
+     {
+      "source_url": "https://www.fazilettakvimi.com/",
+      "quote": "1973’ten beri en muteber eserlerden seçilen bilgilerle hazırlanan Fazilet Takvimi, ilmî bir heyetin tetkikinden geçerek okurlarına sunulur.",
+      "quote_language": "tr",
+      "quote_gloss_en": "Prepared since 1973 from the most reliable works, Fazilet Takvimi is reviewed by a scholarly board before publication.",
+      "source_type": "primary",
+      "publisher": "Fazilet Neşriyat (fazilettakvimi.com)",
+      "about": "authority_scope",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-04"
+     }
+    ],
+    "followed_by": []
+   },
+   "valid_from": "1973",
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research",
+   "notes": "Private almanac and app (Fazilet Neşriyat, Istanbul), recorded as a separate producer with no share claim. States imsak -19°, yatsı -17°, a fixed temkin per city from its east/west/north/south extent, and elevation. Type chosen as scholarly_or_madhhab on its own words ('ilmî bir heyetin tetkikinden geçer'); its affiliation was not researched. No table fetched or fitted. Its times are not followed by Diyanet mosques."
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."

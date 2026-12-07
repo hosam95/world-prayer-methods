@@ -436,3 +436,34 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   C 755, D 750. T1: Turkey (21) B (S3, R2: Ankara over Jan-Mar within 1 min); Bosnia (7) C, because the Takvim
   misses one July sunrise by 2 min at the 1-minute tolerance (T1 allowed 2); Karachi C, because its table covers
   one month (October). Phase B (more months and cities) is what moves them.
+
+
+## 2026-12-07: phase B and C round 1, engine conventions
+
+- **D-041** Results of the first 8 table jobs (TR, BA, EG, MA, SA, ID, SY, PS; brief
+  `methods/prompts/agent_brief_tables.md`) and the engine changes they showed:
+  1. **Sun epoch.** Diyanet evaluates the sun's position once per date (day start), not at each prayer's time.
+     `praycalc` takes `sun_epoch: "day_start"`; the fit tries both conventions and prefers `event` on ties. A
+     calculation convention, not a religious choice.
+  2. **Unpadded minutes.** Some tables print 5:3 for 05:03 (Egypt's Survey); the row matcher accepts it.
+  3. **Archived copies** (`web.archive.org/web/<ts>id_/<url>`) belong to the original site; a Telegram channel
+     counts as its own site (`t.me/<channel>`), not as `t.me`.
+  4. **Table pages are fetched** with the cited pages (`methods.py fetch` now includes the row URLs of text
+     tables), so their rows can be checked like T1 rows.
+  5. **Rounding tables.** Bosnia's Takvim and Morocco's ministry tables print whole minutes with fixed safety
+     margins; their `rounds: true` is accepted (2-minute tolerance, D-039).
+  6. **Derived rows are not printed rows.** Bosnia prints only Sarajevo; other places are Sarajevo plus a printed
+     difference. Such derived rows do not count toward R1 for now.
+  7. **Researched tables replace the old extraction.** Once a source has a table in `data/timetables/tables/`,
+     the legacy single-city extraction (`parts.timetable`) no longer enters its fit: mixing Saudi Arabia's old 7
+     Riyadh rows into KACST's 71 new ones pushed one Maghrib to 2 min.
+  8. **Not yet modelled: elevation.** Morocco (Oujda) and Indonesia (Bandung, about 700 m) shift sunrise and
+     Maghrib by height. Fitting a per-city shift would overfit, so those rows are held back until praycalc has an
+     elevation term with a cited elevation per place.
+  New owner questions (religious, recorded as printed, provisional): Diyanet's mosque Fajr adhan is one hour
+  before sunrise outside Ramadan, not the printed İmsak; Syria's 2026 Maghrib +2 min; Gaza prints two Fajr
+  columns (first and second adhan); Kemenag's printed 2-minute ihtiyat; Bosnia's Takvim local differences have
+  the opposite sign to astronomy south of Sarajevo (Trebinje, Mostar, Neum); Kemenag or Muhammadiyah as default.
+  Result: A 67, B 65, C 655, D 750 (was A 0, B 32 before research). Egypt (Survey) and Saudi Arabia (KACST) reach
+  R1 and grade A; Turkey, Bosnia and Morocco A at R2; Indonesia (Kemenag) R1 but S3, so B; Syria S1 R3, B;
+  Palestine: only Gaza's ministry tables (R2), the West Bank perpetual calendar was not found as a table.
