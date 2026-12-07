@@ -995,7 +995,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T14:38:47Z",
+  "computed_at_utc": "2026-12-07T15:43:29Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4), a3 region (T4), a4 region (T4), a5 city_list (T4)",
   "authorities": {
@@ -1056,12 +1056,258 @@
      "only self-description or reputation",
      "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
     ],
-    "reproduction": "R4",
+    "reproduction": "R3",
     "reproduction_reasons": [
-     "no usable model"
+     "1 season(s); R1 needs 3",
+     "out-of-sample test beyond 1 min when trained on ['IN/bareilly', 'IN/bengaluru', 'IN/chennai']",
+     "fit over 1 month(s) and 120 rows (R2 needs 3 months and 5 rows)"
     ],
     "grade": "C",
-    "model": null
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://web.archive.org/web/20261129183834id_/https://www.dawateislami.net/prayer-times/world/india/bareilly-prayer-times",
+      "https://web.archive.org/web/20261129183907id_/https://www.dawateislami.net/prayer-times/world/india/bengaluru-prayer-times",
+      "https://web.archive.org/web/20261129184117id_/https://www.dawateislami.net/prayer-times/world/india/chennai-prayer-times",
+      "https://web.archive.org/web/20261129184520id_/https://www.dawateislami.net/prayer-times/world/india/kolkata-prayer-times"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": -1,
+       "dhuhr": 0,
+       "maghrib": 1
+      },
+      "fajr_angle": 18.1,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "asr_school": null,
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 120,
+     "cities": [
+      "IN/bareilly",
+      "IN/bengaluru",
+      "IN/chennai",
+      "IN/kolkata"
+     ],
+     "months": [
+      "2026-11"
+     ],
+     "seasons": [
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -1,
+      "per_prayer": {
+       "dhuhr": {
+        "n": 120,
+        "worst": -1,
+        "mean_abs": 0.47
+       },
+       "fajr": {
+        "n": 120,
+        "worst": -1,
+        "mean_abs": 0.2
+       },
+       "maghrib": {
+        "n": 120,
+        "worst": -1,
+        "mean_abs": 0.45
+       },
+       "sunrise": {
+        "n": 120,
+        "worst": 1,
+        "mean_abs": 0.39
+       }
+      },
+      "per_month": {
+       "dhuhr": {
+        "2026-11": {
+         "n": 120,
+         "worst": -1,
+         "mean_abs": 0.47
+        }
+       },
+       "fajr": {
+        "2026-11": {
+         "n": 120,
+         "worst": -1,
+         "mean_abs": 0.2
+        }
+       },
+       "maghrib": {
+        "2026-11": {
+         "n": 120,
+         "worst": -1,
+         "mean_abs": 0.45
+        }
+       },
+       "sunrise": {
+        "2026-11": {
+         "n": 120,
+         "worst": 1,
+         "mean_abs": 0.39
+        }
+       }
+      },
+      "per_city": {
+       "dhuhr": {
+        "IN/bareilly": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.53
+        },
+        "IN/bengaluru": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.43
+        },
+        "IN/chennai": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.57
+        },
+        "IN/kolkata": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.33
+        }
+       },
+       "fajr": {
+        "IN/bareilly": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.17
+        },
+        "IN/bengaluru": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.07
+        },
+        "IN/chennai": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.07
+        },
+        "IN/kolkata": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.5
+        }
+       },
+       "maghrib": {
+        "IN/bareilly": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.73
+        },
+        "IN/bengaluru": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.8
+        },
+        "IN/chennai": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.27
+        },
+        "IN/kolkata": {
+         "n": 30,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "sunrise": {
+        "IN/bareilly": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.53
+        },
+        "IN/bengaluru": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.53
+        },
+        "IN/chennai": {
+         "n": 30,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "IN/kolkata": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.5
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "IN/bareilly",
+       "test_rows": 90,
+       "test_worst": 3,
+       "per_prayer": {
+        "dhuhr": 0,
+        "fajr": -1,
+        "maghrib": 3,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "IN/bengaluru",
+       "test_rows": 90,
+       "test_worst": 2,
+       "per_prayer": {
+        "dhuhr": 1,
+        "fajr": -1,
+        "maghrib": -2,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "IN/chennai",
+       "test_rows": 90,
+       "test_worst": 2,
+       "per_prayer": {
+        "dhuhr": 1,
+        "fajr": -1,
+        "maghrib": 2,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "IN/kolkata",
+       "test_rows": 90,
+       "test_worst": 1,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": 1,
+        "maghrib": -1,
+        "sunrise": 1
+       }
+      }
+     ]
+    }
    },
    "a3": {
     "tier": "T4",

@@ -90,7 +90,7 @@
    "superseded_by": null,
    "seasonal": [],
    "imported_from": "authority",
-   "research_note": "2026-12-07 (phase C, KRG focus): claims re-verified on the live pages. Phase D producer: recorded as a timing source only, not graded here. The office's per-city Ramadan tables (Imsak, Fajr, sunrise, Dhuhr, Maghrib, midnight; no Asr or Isha column) exist as PDFs; a draft transcription of Baghdad/Basra/Erbil/Najaf (1437, 1443, 1447) is in data/runs/claude/scratch/tables_IQ/IQ.a1.sistani_ramadan_1437_1447.json, unreviewed and not saved as a table."
+   "research_note": "2026-12-07 (phase C, KRG focus): claims re-verified on the live pages. Phase D producer: recorded as a timing source only, not graded here. The office's per-city Ramadan tables (Imsak, Fajr, sunrise, Dhuhr, Maghrib, midnight; no Asr or Isha column) exist as PDFs; a draft transcription of Baghdad/Basra/Erbil/Najaf (1437, 1443, 1447) is in data/runs/claude/scratch/tables_IQ/IQ.a1.sistani_ramadan_1437_1447.json, unreviewed and not saved as a table. | 2026-12-07 phase D resume: no per-city coordinates are printed in the 1437/1443/1447 PDFs or on nojumi.org (map-click tool, no city list). Each 1447 PDF prints the sunset time on 18 Feb 2026 for its city (Baghdad 5:49, Najaf 5:51, Basra 5:39, Erbil 5:47 pm); praycalc at our city coordinates gives the same minutes (within 1 min), so the 2-min Fajr/sunrise misses are not explained by different coordinates."
   },
   {
    "id": "a2",
@@ -145,6 +145,30 @@
       "publisher": "964media",
       "retrieved_at": "2026-12-07",
       "evidence_kind": "table"
+     },
+     {
+      "source_url": "https://dws.gov.iq/assets/index-DbFdmfS7.js",
+      "quote_language": "ar",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Sunni Endowment Diwan (dws.gov.iq site script)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table",
+      "quote": "مواقيت الصلاة الرسمية لليوم",
+      "quote_gloss_en": "Today's official prayer times: heading of the prayer-time widget on the Diwan's own site (dws.gov.iq is a script-rendered page; the text is in its script bundle)."
+     },
+     {
+      "source_url": "https://dws.gov.iq/assets/index-DbFdmfS7.js",
+      "quote_language": "und",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Sunni Endowment Diwan (dws.gov.iq site script)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table",
+      "quote": "zC=\"https://eldwanapp.jeeteak.com/api\"",
+      "quote_gloss_en": "The site script's API base URL; with PRAYER_TIMES:\"/prayer-times\" this is where the widget's times come from (table IQ.a3.dws_web_2026_baghdad.json)."
      }
     ],
     "followed_by": []
@@ -154,7 +178,7 @@
    "superseded_by": null,
    "seasonal": [],
    "imported_from": "authority",
-   "research_note": "2026-12-07 (phase D, stopped early): the Diwan's own site (sunniaffairs.gov.iq) does not resolve; its Ramadan 1444 imsakiya was found only as a news-republished image (964media). One transcription made (scratch phaseD/sunni1444_read1.txt); the second independent reading was not done, so no table is saved. Not graded beyond this claim."
+   "research_note": "2026-12-07 (phase D, stopped early): the Diwan's own site (sunniaffairs.gov.iq) does not resolve; its Ramadan 1444 imsakiya was found only as a news-republished image (964media). One transcription made (scratch phaseD/sunni1444_read1.txt); the second independent reading was not done, so no table is saved. Not graded beyond this claim. | 2026-12-07 phase D resume: the Diwan's site is dws.gov.iq (not sunniaffairs.gov.iq); its 'official prayer times of today' widget is fed by eldwanapp.jeeteak.com/api/prayer-times (date parameter, no city); 24 rows of 2026 saved as IQ.a3.dws_web_2026_baghdad.json (fit at Baghdad: Fajr 18, Isha 17, standard Asr, offsets sunrise -1, dhuhr +5, asr +3, maghrib +3, worst 1 min, 4 seasons). No sanction, operational or usage claim found yet."
   },
   {
    "id": "a4",

@@ -573,3 +573,24 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - al-Manar's Maghrib and Fadlallah's "redness gone" column come after sunset;
   - Nigeria: Isha at sunset + 65 min (Astro-Qiblah) or about 17.5 deg (Abuja);
   - India: the Samastha column mapping.
+
+- **D-045** Phase D round 2 and the evening jobs (after the 15:30 reset). Two tables are held back, and they stay
+  in scratch:
+  1. **A place chosen by the fit is not a printed place.** The Iraqi Sunni Endowment's web widget (dws.gov.iq)
+     gives one set of times with no city. Assigning it to Baghdad because Baghdad fits best would make the fit
+     prove itself. The table waits until a page or script states the place. The Endowment's twice-read Baghdad
+     imsakiya, which does state its place, stays.
+  2. **Rows from before a source's `valid_from` are history.** In 2025 Bangladesh's Islamic Foundation dropped
+     the +3 min precautions. Its 2024 Ramadan table belongs to the old rules, so it is not mixed into the
+     current model (D-039).
+  3. **Results:**
+     - **UAE Awqaf (a2):** its own Abu Dhabi table for 2015-2017 (178 rows, Wayback). Fajr fits different angles
+       in different years, so it is not reproduced and stays R4. Six misprinted Maghrib cells are kept as
+       printed.
+     - **India, Dawat-e-Islami (a2):** a table for 5 cities in Nov and Dec 2026. The Wayback rows for November
+       are not yet matched, so it is R3 for now.
+     - **Syria:** no non-Ramadan ministry table exists online, so it stays S1 R3.
+     - **Pakistan, Lebanon and Nigeria:** no new producer tables and no usage evidence. Lebanon and Nigeria
+       found further producers only as print or social media.
+     - **Sistani's 2-min miss:** the office's own printed sunsets match our coordinates, so the cause is not the
+       place. It may be the office's rounding or refraction convention, which is still open.
