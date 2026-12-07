@@ -1990,7 +1990,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T13:37:54Z",
+  "computed_at_utc": "2026-12-07T14:21:58Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -2017,7 +2017,7 @@
     "standing": "S3",
     "standing_reasons": [
      "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "no independent usage claim"
     ],
     "reproduction": "R4",
     "reproduction_reasons": [
@@ -2156,14 +2156,13 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R3",
+    "reproduction": "R1",
     "reproduction_reasons": [
-     "fit over 1 month(s) and 7 rows (R2 needs 3 months and 5 rows)"
+     "own table reproduced within 1 min at 2 cities x 4 seasons, validated out of sample"
     ],
-    "grade": "C",
+    "grade": "B",
     "model": {
      "validity": {
       "valid_from": null,
@@ -2171,7 +2170,14 @@
       "superseded_by": null
      },
      "table_sources": [
-      "https://www.banuri.edu.pk/namaz-times"
+      "https://www.banuri.edu.pk/namaz-times?country=110-Pakistan&city=7487-Karachi%20-%20&method=1&month=12-%D8%AF%D8%B3%D9%85%D8%A8%D8%B1&time_method=1",
+      "https://www.banuri.edu.pk/namaz-times?country=110-Pakistan&city=7487-Karachi%20-%20&method=1&month=3-%D9%85%D8%A7%D8%B1%DA%86&time_method=1",
+      "https://www.banuri.edu.pk/namaz-times?country=110-Pakistan&city=7487-Karachi%20-%20&method=1&month=6-%D8%AC%D9%88%D9%86&time_method=1",
+      "https://www.banuri.edu.pk/namaz-times?country=110-Pakistan&city=7487-Karachi%20-%20&method=1&month=9-%D8%B3%D8%AA%D9%85%D8%A8%D8%B1&time_method=1",
+      "https://www.banuri.edu.pk/namaz-times?country=110-Pakistan&city=7494-Peshawar%20-%20&method=1&month=12-%D8%AF%D8%B3%D9%85%D8%A8%D8%B1&time_method=1",
+      "https://www.banuri.edu.pk/namaz-times?country=110-Pakistan&city=7494-Peshawar%20-%20&method=1&month=3-%D9%85%D8%A7%D8%B1%DA%86&time_method=1",
+      "https://www.banuri.edu.pk/namaz-times?country=110-Pakistan&city=7494-Peshawar%20-%20&method=1&month=6-%D8%AC%D9%88%D9%86&time_method=1",
+      "https://www.banuri.edu.pk/namaz-times?country=110-Pakistan&city=7494-Peshawar%20-%20&method=1&month=9-%D8%B3%D8%AA%D9%85%D8%A8%D8%B1&time_method=1"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
@@ -2179,7 +2185,6 @@
       "rounding": "nearest",
       "offsets_min": {
        "sunrise": 0,
-       "dhuhr": 0,
        "maghrib": 0,
        "asr": 0
       },
@@ -2189,6 +2194,7 @@
       "asr_school": "hanafi",
       "sun_epoch": "event",
       "horizon": "sea_level",
+      "maghrib_angle": null,
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
@@ -2201,142 +2207,255 @@
      },
      "flags": [],
      "tolerance_min": 1,
-     "rows": 7,
+     "rows": 40,
      "cities": [
-      "PK/karachi"
+      "PK/karachi",
+      "PK/peshawar"
      ],
      "months": [
-      "2026-10"
+      "2026-03",
+      "2026-06",
+      "2026-09",
+      "2026-12"
      ],
      "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
       "SON"
      ],
      "own_table": true,
      "seasonal": [],
      "residuals": {
-      "worst": 1,
+      "worst": -1,
       "per_prayer": {
        "asr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
-       },
-       "dhuhr": {
-        "n": 7,
-        "worst": 1,
-        "mean_abs": 0.14
+        "n": 40,
+        "worst": -1,
+        "mean_abs": 0.05
        },
        "fajr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 40,
+        "worst": -1,
+        "mean_abs": 0.17
        },
        "isha": {
-        "n": 7,
-        "worst": 1,
-        "mean_abs": 0.14
+        "n": 40,
+        "worst": -1,
+        "mean_abs": 0.38
        },
        "maghrib": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 40,
+        "worst": -1,
+        "mean_abs": 0.2
        },
        "sunrise": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 40,
+        "worst": -1,
+        "mean_abs": 0.23
        }
       },
       "per_month": {
        "asr": {
-        "2026-10": {
-         "n": 7,
+        "2026-03": {
+         "n": 10,
          "worst": 0,
          "mean_abs": 0.0
-        }
-       },
-       "dhuhr": {
-        "2026-10": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.14
+        },
+        "2026-06": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "2026-09": {
+         "n": 10,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.1
         }
        },
        "fajr": {
-        "2026-10": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.3
+        },
+        "2026-06": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-09": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "2026-12": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.1
         }
        },
        "isha": {
-        "2026-10": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.14
+        "2026-03": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "2026-06": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-09": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.3
+        },
+        "2026-12": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.6
         }
        },
        "maghrib": {
-        "2026-10": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "2026-06": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-09": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.3
+        },
+        "2026-12": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.2
         }
        },
        "sunrise": {
-        "2026-10": {
-         "n": 7,
+        "2026-03": {
+         "n": 10,
          "worst": 0,
          "mean_abs": 0.0
+        },
+        "2026-06": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-09": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "2026-12": {
+         "n": 10,
+         "worst": -1,
+         "mean_abs": 0.6
         }
        }
       },
       "per_city": {
        "asr": {
         "PK/karachi": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
-        }
-       },
-       "dhuhr": {
-        "PK/karachi": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.14
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.05
+        },
+        "PK/peshawar": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.05
         }
        },
        "fajr": {
         "PK/karachi": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "PK/peshawar": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.1
         }
        },
        "isha": {
         "PK/karachi": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 0.14
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.35
+        },
+        "PK/peshawar": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.4
         }
        },
        "maghrib": {
         "PK/karachi": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.15
+        },
+        "PK/peshawar": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.25
         }
        },
        "sunrise": {
         "PK/karachi": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "PK/peshawar": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.25
         }
        }
       }
      },
-     "out_of_sample": []
+     "out_of_sample": [
+      {
+       "train": "PK/karachi",
+       "test_rows": 20,
+       "test_worst": 1,
+       "per_prayer": {
+        "asr": -1,
+        "fajr": 1,
+        "isha": -1,
+        "maghrib": -1,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "PK/peshawar",
+       "test_rows": 20,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": -1,
+        "fajr": -1,
+        "isha": 1,
+        "maghrib": -1,
+        "sunrise": -1
+       }
+      }
+     ]
     }
    },
    "a5": {
@@ -2361,15 +2480,344 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R4",
+    "reproduction": "R1",
     "reproduction_reasons": [
-     "no usable model"
+     "own table reproduced within 1 min at 2 cities x 3 seasons, validated out of sample"
     ],
-    "grade": "C",
-    "model": null
+    "grade": "B",
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://web.archive.org/web/20260314082051id_/https://www.dawateislami.net/prayer-times/world/pakistan/karachi-prayer-times",
+      "https://web.archive.org/web/20260417183501id_/https://www.dawateislami.net/prayer-times/world/pakistan/islamabad-prayer-times",
+      "https://web.archive.org/web/20260617011243id_/https://www.dawateislami.net/prayer-times/world/pakistan/karachi-prayer-times/",
+      "https://www.dawateislami.net/prayer-times/world/pakistan/karachi-prayer-times/"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": -2,
+       "dhuhr": 0,
+       "maghrib": 1,
+       "asr": 1
+      },
+      "fajr_angle": 18.2,
+      "isha_angle": 18.0,
+      "isha_interval_min": null,
+      "asr_school": "hanafi",
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 20,
+     "cities": [
+      "PK/islamabad",
+      "PK/karachi"
+     ],
+     "months": [
+      "2026-03",
+      "2026-04",
+      "2026-06",
+      "2026-12"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -1,
+      "per_prayer": {
+       "asr": {
+        "n": 20,
+        "worst": 1,
+        "mean_abs": 0.05
+       },
+       "dhuhr": {
+        "n": 20,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "fajr": {
+        "n": 20,
+        "worst": -1,
+        "mean_abs": 0.2
+       },
+       "isha": {
+        "n": 20,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "maghrib": {
+        "n": 20,
+        "worst": 1,
+        "mean_abs": 0.4
+       },
+       "sunrise": {
+        "n": 20,
+        "worst": -1,
+        "mean_abs": 0.25
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-03": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.2
+        },
+        "2026-06": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "dhuhr": {
+        "2026-03": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-06": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "2026-03": {
+         "n": 5,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "2026-04": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.2
+        },
+        "2026-06": {
+         "n": 5,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-12": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "isha": {
+        "2026-03": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-06": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "maghrib": {
+        "2026-03": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.2
+        },
+        "2026-04": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2026-06": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.4
+        },
+        "2026-12": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "sunrise": {
+        "2026-03": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 5,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-06": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "PK/islamabad": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.2
+        },
+        "PK/karachi": {
+         "n": 15,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "dhuhr": {
+        "PK/islamabad": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "PK/karachi": {
+         "n": 15,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "PK/islamabad": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.2
+        },
+        "PK/karachi": {
+         "n": 15,
+         "worst": -1,
+         "mean_abs": 0.2
+        }
+       },
+       "isha": {
+        "PK/islamabad": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "PK/karachi": {
+         "n": 15,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "maghrib": {
+        "PK/islamabad": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "PK/karachi": {
+         "n": 15,
+         "worst": 1,
+         "mean_abs": 0.2
+        }
+       },
+       "sunrise": {
+        "PK/islamabad": {
+         "n": 5,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "PK/karachi": {
+         "n": 15,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "PK/islamabad",
+       "test_rows": 15,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": 0,
+        "dhuhr": 0,
+        "fajr": -1,
+        "isha": 0,
+        "maghrib": -1,
+        "sunrise": 1
+       }
+      },
+      {
+       "train": "PK/karachi",
+       "test_rows": 5,
+       "test_worst": 1,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 0,
+        "fajr": 1,
+        "isha": 0,
+        "maghrib": 1,
+        "sunrise": -1
+       }
+      }
+     ]
+    }
    },
    "a6": {
     "tier": "T3",

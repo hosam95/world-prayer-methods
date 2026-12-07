@@ -51,3 +51,14 @@ with the precaution listed separately?
 22. **Iraq (KRG ministry):** its table appears only as images on social media, and gov.krd refuses scripts (403).
     Someone who can reach the ministry's Ramadan imsakiya images could supply them for OCR.
 23. **UAE (Awqaf, IACAD):** their times sit behind form posts and keyed APIs. Is an enquiry to them acceptable?
+
+## Added by phase D (D-044)
+24. **Pakistan, Banuri Town:** the table prints zawal, not Dhuhr, and Banuri's fatwa puts Dhuhr 5 min after
+    zawal. Should Dhuhr be zawal + 5?
+25. **Pakistan and India, Dawat-e-Islami:** the pages print both Hanafi and Shafi Asr and Isha columns. Only the
+    Hanafi pair is fitted. Is that right?
+26. **Lebanon:** al-Manar's Maghrib is about 19–20 min after sunset (a sun angle of 4.5°). Fadlallah's office
+    prints a separate "redness gone" column. Which column is Maghrib for each?
+27. **Nigeria:** Astro-Qiblah sets Isha at sunset + 65 min; the Abuja National Mosque uses about 17.5°.
+28. **India, Samastha Kerala:** "Subhi" is taken as Fajr and the plain "Asr" column as Asr; the Hanafi Asr column
+    is not fitted. Is this mapping right?

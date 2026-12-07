@@ -30,7 +30,7 @@
    "id": "a2",
    "name": "Nigerian Supreme Council for Islamic Affairs (NSCIA)",
    "name_original": null,
-   "type": null,
+   "type": "religious_council",
    "authority_type": "religious_council",
    "authority_scope": "national",
    "scope": {
@@ -55,7 +55,7 @@
    "id": "a3",
    "name": "Abuja National Mosque (ANM), Management Board",
    "name_original": null,
-   "type": null,
+   "type": "community",
    "authority_type": "official_timetable_publisher",
    "authority_scope": "city_list",
    "scope": {
@@ -69,7 +69,20 @@
    "roles": {
     "computes": [],
     "sanctions": [],
-    "publishes": [],
+    "publishes": [
+     {
+      "source_url": "https://abujanationalmosque.org/",
+      "quote": "Today's Prayer Times",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-07",
+      "publisher": "Abuja National Mosque"
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,
@@ -77,6 +90,47 @@
    "superseded_by": null,
    "seasonal": [],
    "imported_from": "authority"
+  },
+  {
+   "id": "s1",
+   "name": "Astro-Qiblah Initiative (Zaria/Kaduna; chair Malam Salihu S. Abubakar, ABU Zaria, per Daily Trust 2015), calendar producer",
+   "name_original": null,
+   "type": "community",
+   "authority_type": null,
+   "authority_scope": null,
+   "scope": {
+    "level": "country",
+    "regions": [],
+    "cities": [],
+    "community": "Nigerian Muslims (northern; reach not measured)"
+   },
+   "roles": {
+    "computes": [
+     {
+      "source_url": "https://threadreaderapp.com/thread/1141376808899809280.html",
+      "quote": "Timing committee , Timing chapter and Astro Qiblah calendars in Nigeria use 65 minutes after sunset.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "source_type": "secondary",
+      "about": "parameters",
+      "supports": {
+       "isha_interval_min": 65
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-07",
+      "publisher": "Thread Reader copy of a 2019 X thread by @Simwal"
+     }
+    ],
+    "sanctions": [],
+    "publishes": [],
+    "followed_by": []
+   },
+   "valid_from": null,
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research",
+   "note": "Producer found via a secondary thread only; its own calendar not found online. The Daily Trust 2015 report (pressreader.com/nigeria/daily-trust/20151009/282183649879494) describing it is 403 to plain GET, so no claim from it is recorded. 'Timing committee' and 'Timing chapter' in the same quote are unidentified producers."
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."

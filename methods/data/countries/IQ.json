@@ -1134,7 +1134,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T13:37:50Z",
+  "computed_at_utc": "2026-12-07T14:21:54Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T4), a3 community (T4), a4 community (T4), a5 region (T4)",
   "authorities": {
@@ -1164,10 +1164,324 @@
     ],
     "reproduction": "R4",
     "reproduction_reasons": [
+     "the fitted model misses the table by 2 min (tolerance 1)",
      "no usable model"
     ],
     "grade": "C",
-    "model": null
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://www.sistani.org/files-new/Imsakyat/1437h/Ims-Baghdad-1437h.pdf",
+      "https://www.sistani.org/files-new/Imsakyat/1437h/Ims-Basrah-1437h.pdf",
+      "https://www.sistani.org/files-new/Imsakyat/1437h/Ims-Erbil-1437h.pdf",
+      "https://www.sistani.org/files-new/Imsakyat/1437h/Ims-Najaf-1437h.pdf",
+      "https://www.sistani.org/files-new/Imsakyat/1447h/Ims-Baghdad-1447h.pdf",
+      "https://www.sistani.org/files-new/Imsakyat/1447h/Ims-Basrah-1447h.pdf",
+      "https://www.sistani.org/files-new/Imsakyat/1447h/Ims-Erbil-1447h.pdf",
+      "https://www.sistani.org/files-new/Imsakyat/1447h/Ims-Najaf-1447h.pdf"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": 0,
+       "dhuhr": 0,
+       "maghrib": 0
+      },
+      "fajr_angle": 18,
+      "isha_angle": null,
+      "isha_interval_min": null,
+      "asr_school": null,
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": 4.0,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "stated_by_computer",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 236,
+     "cities": [
+      "IQ/al-najaf",
+      "IQ/baghdad-baghdad",
+      "IQ/basra",
+      "IQ/erbil"
+     ],
+     "months": [
+      "2016-06",
+      "2016-07",
+      "2026-02",
+      "2026-03"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": 2,
+      "per_prayer": {
+       "dhuhr": {
+        "n": 236,
+        "worst": -1,
+        "mean_abs": 0.3
+       },
+       "fajr": {
+        "n": 236,
+        "worst": 2,
+        "mean_abs": 0.35
+       },
+       "maghrib": {
+        "n": 236,
+        "worst": 2,
+        "mean_abs": 0.51
+       },
+       "sunrise": {
+        "n": 236,
+        "worst": -2,
+        "mean_abs": 0.55
+       }
+      },
+      "per_month": {
+       "dhuhr": {
+        "2016-06": {
+         "n": 96,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "2016-07": {
+         "n": 20,
+         "worst": 1,
+         "mean_abs": 0.35
+        },
+        "2026-02": {
+         "n": 40,
+         "worst": 1,
+         "mean_abs": 0.23
+        },
+        "2026-03": {
+         "n": 80,
+         "worst": 1,
+         "mean_abs": 0.21
+        }
+       },
+       "fajr": {
+        "2016-06": {
+         "n": 96,
+         "worst": 2,
+         "mean_abs": 0.33
+        },
+        "2016-07": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.35
+        },
+        "2026-02": {
+         "n": 40,
+         "worst": -1,
+         "mean_abs": 0.28
+        },
+        "2026-03": {
+         "n": 80,
+         "worst": -1,
+         "mean_abs": 0.4
+        }
+       },
+       "maghrib": {
+        "2016-06": {
+         "n": 96,
+         "worst": -1,
+         "mean_abs": 0.52
+        },
+        "2016-07": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.3
+        },
+        "2026-02": {
+         "n": 40,
+         "worst": 2,
+         "mean_abs": 0.8
+        },
+        "2026-03": {
+         "n": 80,
+         "worst": 1,
+         "mean_abs": 0.4
+        }
+       },
+       "sunrise": {
+        "2016-06": {
+         "n": 96,
+         "worst": 2,
+         "mean_abs": 0.42
+        },
+        "2016-07": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "2026-02": {
+         "n": 40,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-03": {
+         "n": 80,
+         "worst": -2,
+         "mean_abs": 0.76
+        }
+       }
+      },
+      "per_city": {
+       "dhuhr": {
+        "IQ/al-najaf": {
+         "n": 59,
+         "worst": -1,
+         "mean_abs": 0.07
+        },
+        "IQ/baghdad-baghdad": {
+         "n": 59,
+         "worst": 1,
+         "mean_abs": 0.15
+        },
+        "IQ/basra": {
+         "n": 59,
+         "worst": 1,
+         "mean_abs": 0.46
+        },
+        "IQ/erbil": {
+         "n": 59,
+         "worst": 1,
+         "mean_abs": 0.53
+        }
+       },
+       "fajr": {
+        "IQ/al-najaf": {
+         "n": 59,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "IQ/baghdad-baghdad": {
+         "n": 59,
+         "worst": 1,
+         "mean_abs": 0.14
+        },
+        "IQ/basra": {
+         "n": 59,
+         "worst": 1,
+         "mean_abs": 0.41
+        },
+        "IQ/erbil": {
+         "n": 59,
+         "worst": 2,
+         "mean_abs": 0.64
+        }
+       },
+       "maghrib": {
+        "IQ/al-najaf": {
+         "n": 59,
+         "worst": -1,
+         "mean_abs": 0.15
+        },
+        "IQ/baghdad-baghdad": {
+         "n": 59,
+         "worst": -1,
+         "mean_abs": 0.53
+        },
+        "IQ/basra": {
+         "n": 59,
+         "worst": 2,
+         "mean_abs": 0.59
+        },
+        "IQ/erbil": {
+         "n": 59,
+         "worst": -1,
+         "mean_abs": 0.76
+        }
+       },
+       "sunrise": {
+        "IQ/al-najaf": {
+         "n": 59,
+         "worst": -1,
+         "mean_abs": 0.05
+        },
+        "IQ/baghdad-baghdad": {
+         "n": 59,
+         "worst": -2,
+         "mean_abs": 0.9
+        },
+        "IQ/basra": {
+         "n": 59,
+         "worst": 1,
+         "mean_abs": 0.31
+        },
+        "IQ/erbil": {
+         "n": 59,
+         "worst": 2,
+         "mean_abs": 0.93
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "IQ/al-najaf",
+       "test_rows": 177,
+       "test_worst": 2,
+       "per_prayer": {
+        "dhuhr": 1,
+        "fajr": 2,
+        "maghrib": 2,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "IQ/baghdad-baghdad",
+       "test_rows": 177,
+       "test_worst": 2,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": 2,
+        "maghrib": 2,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "IQ/basra",
+       "test_rows": 177,
+       "test_worst": 3,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": 3,
+        "maghrib": -2,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "IQ/erbil",
+       "test_rows": 177,
+       "test_worst": -2,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": -1,
+        "maghrib": 2,
+        "sunrise": -2
+       }
+      }
+     ]
+    }
    },
    "a2": {
     "tier": "T4",
@@ -1223,8 +1537,7 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
     "reproduction": "R4",
     "reproduction_reasons": [

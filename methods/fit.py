@@ -27,6 +27,7 @@ import praycalc as P
 PRAYERS = P.PRAYERS
 ANGLES = [t / 10 for t in range(100, 221)]          # 10.0 .. 22.0 degrees
 ISHA_INTERVALS = range(60, 151)                      # minutes after Maghrib
+MAGHRIB_ANGLES = [t / 10 for t in range(10, 81)]    # 1.0 .. 8.0 deg below the horizon (D-044); offset preferred on ties
 MAX_OFFSET = 10                                      # minutes; offsets are kept small (overfitting, plan risks)
 OFFSET_PRAYERS = ("sunrise", "dhuhr", "asr", "maghrib")
 ROUNDINGS = ("nearest", "up", "down")
@@ -60,7 +61,7 @@ def params_for(model, day):
     """praycalc parameters of the model on one date (seasonal rules applied)."""
     p = {"fajr_angle": model.get("fajr_angle"), "isha_angle": model.get("isha_angle"),
          "isha_interval_min": model.get("isha_interval_min"), "asr_school": model.get("asr_school"),
-         "sun_epoch": model.get("sun_epoch"),
+         "sun_epoch": model.get("sun_epoch"), "maghrib_angle": model.get("maghrib_angle"),
          "offsets_min": dict(model.get("offsets_min") or {})}
     for rule in model.get("seasonal") or []:
         if not _in_window(day, rule):
@@ -147,6 +148,12 @@ def _fit_epoch(rows, epoch, horizon="sea_level"):
     by_angle = {a: [P.compute(r["date"], r["lat"], r["lon"], r["tz"], dict(ep, fajr_angle=a, isha_angle=a))
                     for r in rows] for a in ANGLES}
 
+    class _Lazy(dict):
+        def __missing__(self, a):
+            self[a] = [P.compute(r["date"], r["lat"], r["lon"], r["tz"], dict(ep, maghrib_angle=a)) for r in rows]
+            return self[a]
+    by_mag = _Lazy()
+
     def pairs(prayer, comp):
         return [(_official(r, prayer), c[prayer]) for r, c in zip(rows, comp)
                 if _official(r, prayer) is not None and c[prayer] is not None]
@@ -154,7 +161,8 @@ def _fit_epoch(rows, epoch, horizon="sea_level"):
     best = None
     for mode in ROUNDINGS:
         m = {"rounding": mode, "offsets_min": {}, "fajr_angle": None, "isha_angle": None,
-             "isha_interval_min": None, "asr_school": None, "sun_epoch": epoch, "horizon": horizon}
+             "isha_interval_min": None, "asr_school": None, "sun_epoch": epoch, "horizon": horizon,
+             "maghrib_angle": None}
         worst = {}
         cand = [(a, _score(pairs("fajr", by_angle[a]), mode)) for a in ANGLES if pairs("fajr", by_angle[a])]
         if cand:
@@ -163,6 +171,12 @@ def _fit_epoch(rows, epoch, horizon="sea_level"):
             pp = pairs(k, base["standard"])
             if pp:
                 m["offsets_min"][k], worst[k] = _best([(o, _score(pp, mode, o)) for o in range(-MAX_OFFSET, MAX_OFFSET + 1)])
+        if worst.get("maghrib", 0) > 1:   # Maghrib as a sun depression (Shia convention), tried only when needed
+            cand = [(a, _score(pairs("maghrib", by_mag[a]), mode)) for a in MAGHRIB_ANGLES if pairs("maghrib", by_mag[a])]
+            if cand:
+                a, w = _best(cand)
+                if w < worst["maghrib"]:
+                    m["maghrib_angle"], m["offsets_min"]["maghrib"], worst["maghrib"] = a, 0, w
         asr = []
         for s in ("standard", "hanafi"):
             pp = pairs("asr", base[s])

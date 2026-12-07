@@ -1,0 +1,40 @@
+# Brief: phase D, divided countries (after 0.3.0)
+
+You are a research subagent. Repo: `F:\Projects\world-prayer-methods` (work in `methods`). You get one country
+`XX` where cities follow several timetable producers. The goal is not to choose one. Name every producer that
+large numbers of mosques follow, and grade each one on its own: its standing (S) and its reproduction (R).
+
+## Read first
+- `methods/prompts/agent_brief_tables.md`. Its rules, file formats, tools, budget and final reply all apply,
+  except where this brief differs.
+- `methods/README.md`, the "Grades" section. Note `schedule_of` and the `timing_sources` grading of sources that
+  research adds.
+- `methods/data/review/plan_0.3.0.md`, "Later", phase D.
+- Your country's records: `data/countries/XX.json`, `data/sources_timing/XX.json` and the city answers in
+  `data/cities/XX/`.
+
+## Differences from the tables brief
+1. **Map the producers.** Search in the community's own languages, such as Urdu, Hindi, Arabic, Hausa or
+   French: naqsha, nizam-ul-awqat, jantri, taqwim, imsakiya, lokaci. For each producer, record:
+   - who computes the schedule;
+   - which community or school follows it (Barelvi, Deobandi, Ahl-e-Hadith, Shia; Sunni or Shia endowment;
+     Tijaniyya and so on);
+   - its geographic reach.
+
+   Record this as facts with quotes. Never rank the producers, and never say which one is correct.
+2. **Sources.** Add each producer to `data/sources_timing/XX.json`. Use `imported_from: "research"`, a new id
+   `sN`, a `type` (usually `scholarly_or_madhhab` or `community`), and a scope (`level` with `regions`,
+   `cities` or `community`). Use the existing `aN` source when the city answers already name that producer.
+3. **Evidence of following.** Find evidence that mosques follow a producer: a federation instructing its member
+   mosques, a large mosque network that publishes the producer's times, or a news report on which timetable
+   mosques use. These are `operational` or `usage` claims. A producer describing itself is not evidence.
+4. **Tables.** Get each producer's own table, for its main city plus one far city where one exists, over 3 or
+   more seasons. Get one table per producer before getting a second for any of them.
+5. **Cities stay S4.** Do not edit city files. Shares of mosques are measured in phase E, not here.
+6. **Budget.** About 30 searches and 45 fetches. Stop when the budget is spent and report what remains.
+
+## Final reply (short)
+- each producer: id, type, community, reach, the roles and kinds of its claims, and its table (cities, months,
+  rows, fit, worst residual);
+- the expected S and R for each producer;
+- up to 4 open points.

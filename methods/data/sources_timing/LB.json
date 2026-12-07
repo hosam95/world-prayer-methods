@@ -25,6 +25,96 @@
    "superseded_by": null,
    "seasonal": [],
    "imported_from": "authority"
+  },
+  {
+   "id": "s2",
+   "name": "al-Manar monthly city calendars 'according to the opinion of Imam Khamenei' (Hezbollah-affiliated al-Manar TV)",
+   "name_original": "تقويم مدينة ... طبقاً لرأي سماحة الإمام الخامنئي (قناة المنار)",
+   "type": "community",
+   "authority_type": null,
+   "authority_scope": null,
+   "scope": {
+    "level": "country",
+    "regions": [],
+    "cities": [],
+    "community": "Shia (followers of Ayatollah Khamenei)"
+   },
+   "roles": {
+    "computes": [],
+    "sanctions": [],
+    "publishes": [
+     {
+      "source_url": "https://www.almanar.com.lb/static/calendars/2026/beirut-7.pdf",
+      "quote": "تقويم مدينة بيروت لشهر تموز 2026",
+      "quote_language": "ar",
+      "quote_gloss_en": "Beirut calendar for July 2026; header states it follows the opinion of Imam Khamenei. Seven city PDFs per month: Beirut, Tyre, Baalbek, Saida, Hermel, Tripoli, Nabatieh-Bint Jbeil.",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "al-Manar TV (Lebanese Media Group)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     },
+     {
+      "source_url": "https://www.almanar.com.lb/salat/",
+      "quote": "مواقيت الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "al-Manar prayer-times page linking the monthly city PDFs (static/calendars/2026/<city>-<m>.pdf).",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "al-Manar TV",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     }
+    ],
+    "followed_by": []
+   },
+   "valid_from": null,
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research",
+   "note_research": "Phase D producer. Computer not identified (PDF author metadata: Khodr al-Dirani). Link to the Khamenei office's Lebanon representative not yet evidenced. No following (operational/usage) evidence yet. Fit result: {\"model\": {\"rounding\": \"nearest\", \"offsets_min\": {\"sunrise\": 0, \"dhuhr\": 0, \"maghrib\": 10, \"asr\": 0}, \"fajr_angle\": 16.0, \"isha_angle\": 15.0, \"isha_interval_min\": null, \"asr_school\": \"standard\", \"sun_epoch\": \"event\", \"horizon\": \"sea_level\", \"seasonal\": [], \"high_latitude\": \"angle_based (praycalc default)\"}, \"worst\": 11, \"oos\": [[\"34.394,36.385\", 11], [\"LB/bayrut-beirut\", 11], [\"LB/tripoli\", 11], ["
+  },
+  {
+   "id": "s3",
+   "name": "Office of Sayyid Muhammad Husayn Fadlallah (Bayynat) prayer-time service",
+   "name_original": "مواقيت الصلاة - بينات، العلامة المرجع السيد محمد حسين فضل الله",
+   "type": "scholarly_or_madhhab",
+   "authority_type": null,
+   "authority_scope": null,
+   "scope": {
+    "level": "country",
+    "regions": [],
+    "cities": [],
+    "community": "Shia (followers of Sayyid Fadlallah)"
+   },
+   "roles": {
+    "computes": [],
+    "sanctions": [],
+    "publishes": [
+     {
+      "source_url": "https://www.bayynat.org.lb/prayer-time",
+      "quote": "تحتسب أوائل الشهور الهجرية تلقائي وفقا للمدينة التي تختارها",
+      "quote_language": "ar",
+      "quote_gloss_en": "Prayer-time calculator for any city; columns الإمساك, الفجر, الشروق, الظهر, العصر, المغرب, غياب الحمرة, العشاء, منتصف الليل (version 2.00 beta).",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Bayynat (Fadlallah office)",
+      "retrieved_at": "2026-12-07",
+      "evidence_kind": "table"
+     }
+    ],
+    "followed_by": []
+   },
+   "valid_from": null,
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research",
+   "note_research": "Phase D producer; the city answers named it as c1. Table not saved: the webservice (MawakitAlSalatWebService.ashx) ignores date/coordinate parameters and returns only Beirut from today, so no GET-verifiable rows for other months. Beirut 2026-12-07: Imsak 04:51, Fajr 05:01, sunrise 06:28, Dhuhr 11:29, Asr 14:11, Maghrib 16:30, redness gone 16:43, Isha 17:58 (differs from al-Manar s2: Fajr 05:11, Maghrib 16:49, Isha 17:43)."
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."

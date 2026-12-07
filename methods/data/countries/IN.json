@@ -995,7 +995,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T13:37:50Z",
+  "computed_at_utc": "2026-12-07T14:21:54Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4), a3 region (T4), a4 region (T4), a5 city_list (T4)",
   "authorities": {
@@ -1085,15 +1085,636 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R4",
+    "reproduction": "R1",
     "reproduction_reasons": [
-     "no usable model"
+     "own table reproduced within 1 min at 3 cities x 4 seasons, validated out of sample"
     ],
-    "grade": "C",
-    "model": null
+    "grade": "B",
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://www.musthafadarimikaripur.com/assets/files/A3/Kozhikode%20South_A3.pdf",
+      "https://www.musthafadarimikaripur.com/assets/files/A3/Manjeshwaram_A3.pdf",
+      "https://www.musthafadarimikaripur.com/assets/files/A3/Thiruvananthapuram_A3.pdf"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": 0,
+       "dhuhr": 3,
+       "maghrib": 3,
+       "asr": 2
+      },
+      "fajr_angle": 19.8,
+      "isha_angle": 18.5,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 725,
+     "cities": [
+      "12.718,74.886",
+      "IN/kozhikode",
+      "IN/thiruvananthapuram"
+     ],
+     "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2028-02"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -1,
+      "per_prayer": {
+       "asr": {
+        "n": 725,
+        "worst": 1,
+        "mean_abs": 0.4
+       },
+       "dhuhr": {
+        "n": 725,
+        "worst": 1,
+        "mean_abs": 0.33
+       },
+       "fajr": {
+        "n": 725,
+        "worst": -1,
+        "mean_abs": 0.29
+       },
+       "isha": {
+        "n": 725,
+        "worst": -1,
+        "mean_abs": 0.23
+       },
+       "maghrib": {
+        "n": 725,
+        "worst": 1,
+        "mean_abs": 0.4
+       },
+       "sunrise": {
+        "n": 725,
+        "worst": 1,
+        "mean_abs": 0.33
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-01": {
+         "n": 63,
+         "worst": 1,
+         "mean_abs": 0.24
+        },
+        "2026-02": {
+         "n": 73,
+         "worst": 1,
+         "mean_abs": 0.29
+        },
+        "2026-03": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.06
+        },
+        "2026-04": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.53
+        },
+        "2026-05": {
+         "n": 64,
+         "worst": 1,
+         "mean_abs": 0.73
+        },
+        "2026-06": {
+         "n": 76,
+         "worst": 1,
+         "mean_abs": 0.58
+        },
+        "2026-07": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.42
+        },
+        "2026-08": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "2026-09": {
+         "n": 82,
+         "worst": 1,
+         "mean_abs": 0.49
+        },
+        "2026-10": {
+         "n": 81,
+         "worst": 1,
+         "mean_abs": 0.28
+        },
+        "2026-11": {
+         "n": 64,
+         "worst": 1,
+         "mean_abs": 0.16
+        },
+        "2028-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "dhuhr": {
+        "2026-01": {
+         "n": 63,
+         "worst": 1,
+         "mean_abs": 0.38
+        },
+        "2026-02": {
+         "n": 73,
+         "worst": 1,
+         "mean_abs": 0.3
+        },
+        "2026-03": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.11
+        },
+        "2026-04": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.11
+        },
+        "2026-05": {
+         "n": 64,
+         "worst": 1,
+         "mean_abs": 0.33
+        },
+        "2026-06": {
+         "n": 76,
+         "worst": 1,
+         "mean_abs": 0.54
+        },
+        "2026-07": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.43
+        },
+        "2026-08": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.24
+        },
+        "2026-09": {
+         "n": 82,
+         "worst": 1,
+         "mean_abs": 0.34
+        },
+        "2026-10": {
+         "n": 81,
+         "worst": 1,
+         "mean_abs": 0.28
+        },
+        "2026-11": {
+         "n": 64,
+         "worst": 1,
+         "mean_abs": 0.34
+        },
+        "2028-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "2026-01": {
+         "n": 63,
+         "worst": -1,
+         "mean_abs": 0.3
+        },
+        "2026-02": {
+         "n": 73,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-03": {
+         "n": 36,
+         "worst": -1,
+         "mean_abs": 0.39
+        },
+        "2026-04": {
+         "n": 36,
+         "worst": -1,
+         "mean_abs": 0.39
+        },
+        "2026-05": {
+         "n": 64,
+         "worst": -1,
+         "mean_abs": 0.09
+        },
+        "2026-06": {
+         "n": 76,
+         "worst": 1,
+         "mean_abs": 0.17
+        },
+        "2026-07": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.42
+        },
+        "2026-08": {
+         "n": 74,
+         "worst": -1,
+         "mean_abs": 0.09
+        },
+        "2026-09": {
+         "n": 82,
+         "worst": -1,
+         "mean_abs": 0.59
+        },
+        "2026-10": {
+         "n": 81,
+         "worst": -1,
+         "mean_abs": 0.3
+        },
+        "2026-11": {
+         "n": 64,
+         "worst": -1,
+         "mean_abs": 0.16
+        },
+        "2028-02": {
+         "n": 2,
+         "worst": -1,
+         "mean_abs": 0.5
+        }
+       },
+       "isha": {
+        "2026-01": {
+         "n": 63,
+         "worst": -1,
+         "mean_abs": 0.24
+        },
+        "2026-02": {
+         "n": 73,
+         "worst": -1,
+         "mean_abs": 0.04
+        },
+        "2026-03": {
+         "n": 36,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.11
+        },
+        "2026-05": {
+         "n": 64,
+         "worst": -1,
+         "mean_abs": 0.12
+        },
+        "2026-06": {
+         "n": 76,
+         "worst": -1,
+         "mean_abs": 0.36
+        },
+        "2026-07": {
+         "n": 74,
+         "worst": -1,
+         "mean_abs": 0.38
+        },
+        "2026-08": {
+         "n": 74,
+         "worst": -1,
+         "mean_abs": 0.18
+        },
+        "2026-09": {
+         "n": 82,
+         "worst": 1,
+         "mean_abs": 0.43
+        },
+        "2026-10": {
+         "n": 81,
+         "worst": 1,
+         "mean_abs": 0.32
+        },
+        "2026-11": {
+         "n": 64,
+         "worst": -1,
+         "mean_abs": 0.11
+        },
+        "2028-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "maghrib": {
+        "2026-01": {
+         "n": 63,
+         "worst": 1,
+         "mean_abs": 0.22
+        },
+        "2026-02": {
+         "n": 73,
+         "worst": 1,
+         "mean_abs": 0.19
+        },
+        "2026-03": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.39
+        },
+        "2026-04": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.11
+        },
+        "2026-05": {
+         "n": 64,
+         "worst": 1,
+         "mean_abs": 0.52
+        },
+        "2026-06": {
+         "n": 76,
+         "worst": 1,
+         "mean_abs": 0.58
+        },
+        "2026-07": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.47
+        },
+        "2026-08": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.42
+        },
+        "2026-09": {
+         "n": 82,
+         "worst": 1,
+         "mean_abs": 0.61
+        },
+        "2026-10": {
+         "n": 81,
+         "worst": 1,
+         "mean_abs": 0.44
+        },
+        "2026-11": {
+         "n": 64,
+         "worst": 1,
+         "mean_abs": 0.22
+        },
+        "2028-02": {
+         "n": 2,
+         "worst": 1,
+         "mean_abs": 0.5
+        }
+       },
+       "sunrise": {
+        "2026-01": {
+         "n": 63,
+         "worst": 1,
+         "mean_abs": 0.17
+        },
+        "2026-02": {
+         "n": 73,
+         "worst": 1,
+         "mean_abs": 0.44
+        },
+        "2026-03": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.25
+        },
+        "2026-04": {
+         "n": 36,
+         "worst": 1,
+         "mean_abs": 0.33
+        },
+        "2026-05": {
+         "n": 64,
+         "worst": 1,
+         "mean_abs": 0.23
+        },
+        "2026-06": {
+         "n": 76,
+         "worst": 1,
+         "mean_abs": 0.43
+        },
+        "2026-07": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.64
+        },
+        "2026-08": {
+         "n": 74,
+         "worst": 1,
+         "mean_abs": 0.31
+        },
+        "2026-09": {
+         "n": 82,
+         "worst": 1,
+         "mean_abs": 0.15
+        },
+        "2026-10": {
+         "n": 81,
+         "worst": 1,
+         "mean_abs": 0.17
+        },
+        "2026-11": {
+         "n": 64,
+         "worst": 1,
+         "mean_abs": 0.52
+        },
+        "2028-02": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "IN/kozhikode": {
+         "n": 244,
+         "worst": 1,
+         "mean_abs": 0.34
+        },
+        "IN/thiruvananthapuram": {
+         "n": 248,
+         "worst": 1,
+         "mean_abs": 0.49
+        },
+        "null": {
+         "n": 233,
+         "worst": 1,
+         "mean_abs": 0.36
+        }
+       },
+       "dhuhr": {
+        "IN/kozhikode": {
+         "n": 244,
+         "worst": 1,
+         "mean_abs": 0.34
+        },
+        "IN/thiruvananthapuram": {
+         "n": 248,
+         "worst": 1,
+         "mean_abs": 0.36
+        },
+        "null": {
+         "n": 233,
+         "worst": 1,
+         "mean_abs": 0.29
+        }
+       },
+       "fajr": {
+        "IN/kozhikode": {
+         "n": 244,
+         "worst": -1,
+         "mean_abs": 0.28
+        },
+        "IN/thiruvananthapuram": {
+         "n": 248,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "null": {
+         "n": 233,
+         "worst": -1,
+         "mean_abs": 0.34
+        }
+       },
+       "isha": {
+        "IN/kozhikode": {
+         "n": 244,
+         "worst": -1,
+         "mean_abs": 0.21
+        },
+        "IN/thiruvananthapuram": {
+         "n": 248,
+         "worst": -1,
+         "mean_abs": 0.22
+        },
+        "null": {
+         "n": 233,
+         "worst": -1,
+         "mean_abs": 0.26
+        }
+       },
+       "maghrib": {
+        "IN/kozhikode": {
+         "n": 244,
+         "worst": 1,
+         "mean_abs": 0.39
+        },
+        "IN/thiruvananthapuram": {
+         "n": 248,
+         "worst": 1,
+         "mean_abs": 0.46
+        },
+        "null": {
+         "n": 233,
+         "worst": 1,
+         "mean_abs": 0.36
+        }
+       },
+       "sunrise": {
+        "IN/kozhikode": {
+         "n": 244,
+         "worst": 1,
+         "mean_abs": 0.29
+        },
+        "IN/thiruvananthapuram": {
+         "n": 248,
+         "worst": 1,
+         "mean_abs": 0.37
+        },
+        "null": {
+         "n": 233,
+         "worst": 1,
+         "mean_abs": 0.34
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "12.718,74.886",
+       "test_rows": 492,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": 1,
+        "sunrise": 1
+       }
+      },
+      {
+       "train": "IN/kozhikode",
+       "test_rows": 481,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": 1,
+        "sunrise": 1
+       }
+      },
+      {
+       "train": "IN/thiruvananthapuram",
+       "test_rows": 477,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": 1,
+        "sunrise": 1
+       }
+      }
+     ]
+    }
    },
    "a4": {
     "tier": "T4",

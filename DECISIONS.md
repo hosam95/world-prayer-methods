@@ -525,3 +525,44 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     the fit keeps sea level, and Morocco stays R2 (A).
   All the heights come from Wikipedia: no official or station figure was found as text, and neither table maker
   states the height it uses. Better sources (BPS, HCP, the makers themselves) would raise confidence.
+
+## 2026-12-07: phase D round 1 (divided countries)
+
+- **D-044** Phase D, first pass (brief `methods/prompts/agent_brief_phase_d.md`). Each producer in a divided
+  country is named as a timing source and graded on its own. Cities stay S4 until the shares of mosques are
+  measured (phase E). Agents were stopped early at the usage limit; each left a `RESUME.md` in its scratch folder.
+  1. **Maghrib as a sun depression.** Shia tables put Maghrib when the sun is a few degrees below the horizon,
+     beyond the 10-min offset cap. The fit now tries a Maghrib angle (1.0 to 8.0 deg) only when an offset
+     misses by more than 1 min, and prefers the offset on ties. This is a calculation convention: which
+     moment is Maghrib stays the owner's question, and the table is recorded as printed.
+  2. **Results:**
+
+     | Country | Producer | Grade | Fit |
+     |---|---|---|---|
+     | Pakistan | a4, Jamia Banuri Town (Deobandi) | S3 R1, B | 18/18 Hanafi |
+     | Pakistan | a5, Dawat-e-Islami (Barelvi) | S3 R1, B | 18.2/18 Hanafi |
+     | India | a3, Samastha Kerala table (Darimi) | S3 R1, B | 19.8/18.5 |
+     | Lebanon | s2, al-Manar calendars (following Khamenei) | S3 R1, B | 16/15, Maghrib angle 4.5 |
+     | Nigeria | a3, Abuja National Mosque | S3 R2, B | 19.5/17.5, one city |
+     | Iraq | a1, Sistani office's Ramadan tables | R4 | best fit misses by 2 min on Fajr and sunrise; no Asr or Isha printed |
+
+     Not tabled yet:
+     - India: Deoband and Dawat-e-Islami;
+     - Lebanon: Fadlallah's service (it serves only today's Beirut times) and Dar al-Fatwa (its site is under
+       construction);
+     - Iraq: the Sunni Endowment (one OCR reading so far) and the Shia Endowment (its site cannot be reached);
+     - Nigeria: Astro-Qiblah, whose calendar is not found online.
+
+     No producer has usage or operational evidence yet, so all stay S3.
+  3. **Qatar.** The Awqaf ministry publishes the Calendar House's schedule (`schedule_of`, D-042). Its sanction
+     claims are the House's own account, not the deciding body's text, so they stay untyped. Qatar is B by
+     country (S3 R2).
+  4. **Bandung's height** is now 704 m from BPS (official statistics), replacing Wikipedia's 768 m. Indonesia
+     stays R2.
+
+  New owner questions:
+  - Banuri prints zawal, not Dhuhr;
+  - Dawat-e-Islami prints both Hanafi and Shafi Asr and Isha;
+  - al-Manar's Maghrib and Fadlallah's "redness gone" column come after sunset;
+  - Nigeria: Isha at sunset + 65 min (Astro-Qiblah) or about 17.5 deg (Abuja);
+  - India: the Samastha column mapping.

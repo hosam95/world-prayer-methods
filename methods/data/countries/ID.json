@@ -664,7 +664,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T13:37:49Z",
+  "computed_at_utc": "2026-12-07T14:21:53Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -703,7 +703,7 @@
     "reproduction": "R2",
     "reproduction_reasons": [
      "own table reproduced within 1 min over 5 months",
-     "out-of-sample test beyond 1 min when trained on ['5.554,95.317', 'ID/bandung', 'ID/medan']"
+     "out-of-sample test beyond 1 min when trained on ['5.554,95.317', 'ID/bandung', 'ID/jakarta', 'ID/makassar', 'ID/medan', 'ID/surabaya']"
     ],
     "grade": "B",
     "model": {
@@ -758,7 +758,7 @@
       "ID/makassar": 15.0,
       "5.55359,95.31715": 1.0,
       "-2.54472,140.69912": 8.0,
-      "ID/bandung": 768.0
+      "ID/bandung": 704.0
      },
      "parameters": {
       "rounding": "nearest",
@@ -774,6 +774,7 @@
       "asr_school": "standard",
       "sun_epoch": "event",
       "horizon": "elevation",
+      "maghrib_angle": null,
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
@@ -841,12 +842,12 @@
        "maghrib": {
         "n": 175,
         "worst": -1,
-        "mean_abs": 0.31
+        "mean_abs": 0.33
        },
        "sunrise": {
         "n": 175,
         "worst": 1,
-        "mean_abs": 0.3
+        "mean_abs": 0.31
        }
       },
       "per_month": {
@@ -962,7 +963,7 @@
         "2026-02": {
          "n": 35,
          "worst": -1,
-         "mean_abs": 0.31
+         "mean_abs": 0.34
         },
         "2026-03": {
          "n": 35,
@@ -977,12 +978,12 @@
         "2026-09": {
          "n": 35,
          "worst": -1,
-         "mean_abs": 0.43
+         "mean_abs": 0.46
         },
         "2026-12": {
          "n": 35,
          "worst": -1,
-         "mean_abs": 0.29
+         "mean_abs": 0.34
         }
        },
        "sunrise": {
@@ -999,17 +1000,17 @@
         "2026-06": {
          "n": 35,
          "worst": 1,
-         "mean_abs": 0.37
+         "mean_abs": 0.4
         },
         "2026-09": {
          "n": 35,
          "worst": 1,
-         "mean_abs": 0.31
+         "mean_abs": 0.34
         },
         "2026-12": {
          "n": 35,
          "worst": 1,
-         "mean_abs": 0.29
+         "mean_abs": 0.31
         }
        }
       },
@@ -1146,7 +1147,7 @@
         "ID/bandung": {
          "n": 25,
          "worst": 1,
-         "mean_abs": 0.36
+         "mean_abs": 0.52
         },
         "ID/jakarta": {
          "n": 25,
@@ -1178,7 +1179,7 @@
         "ID/bandung": {
          "n": 25,
          "worst": -1,
-         "mean_abs": 0.48
+         "mean_abs": 0.6
         },
         "ID/jakarta": {
          "n": 25,
@@ -1240,9 +1241,9 @@
        "test_rows": 150,
        "test_worst": 2,
        "per_prayer": {
-        "asr": -1,
+        "asr": 1,
         "dhuhr": -1,
-        "fajr": 1,
+        "fajr": -1,
         "isha": -1,
         "maghrib": -2,
         "sunrise": 2
@@ -1251,27 +1252,27 @@
       {
        "train": "ID/jakarta",
        "test_rows": 150,
-       "test_worst": -1,
+       "test_worst": -2,
        "per_prayer": {
         "asr": 1,
         "dhuhr": -1,
         "fajr": -1,
         "isha": -1,
         "maghrib": 1,
-        "sunrise": -1
+        "sunrise": -2
        }
       },
       {
        "train": "ID/makassar",
        "test_rows": 150,
-       "test_worst": -1,
+       "test_worst": -2,
        "per_prayer": {
         "asr": 1,
         "dhuhr": -1,
         "fajr": -1,
         "isha": -1,
         "maghrib": 1,
-        "sunrise": -1
+        "sunrise": -2
        }
       },
       {
@@ -1290,14 +1291,14 @@
       {
        "train": "ID/surabaya",
        "test_rows": 150,
-       "test_worst": -1,
+       "test_worst": -2,
        "per_prayer": {
         "asr": 1,
         "dhuhr": -1,
         "fajr": -1,
         "isha": -1,
         "maghrib": 1,
-        "sunrise": -1
+        "sunrise": -2
        }
       }
      ]
@@ -1557,10 +1558,6 @@
     "from_city": "ID/bandung"
    }
   ],
-  "standing": "S3",
-  "reproduction": "R2",
-  "grade": "B",
-  "grade_reason": "weakest national timing source (a1)",
   "timing_sources": {
    "s2": {
     "standing": "S3",
@@ -1604,6 +1601,7 @@
       "asr_school": "standard",
       "sun_epoch": "event",
       "horizon": "sea_level",
+      "maghrib_angle": null,
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
@@ -1977,7 +1975,11 @@
     },
     "name": "Muhammadiyah, Majelis Tarjih dan Tajdid (Central Board, PP Muhammadiyah)"
    }
-  }
+  },
+  "standing": "S3",
+  "reproduction": "R2",
+  "grade": "B",
+  "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {
   "agreement": "disagree",
