@@ -995,7 +995,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-07T15:43:29Z",
+  "computed_at_utc": "2026-12-10T14:08:11Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4), a3 region (T4), a4 region (T4), a5 city_list (T4)",
   "authorities": {
@@ -1058,9 +1058,9 @@
     ],
     "reproduction": "R3",
     "reproduction_reasons": [
-     "1 season(s); R1 needs 3",
+     "2 season(s); R1 needs 3",
      "out-of-sample test beyond 1 min when trained on ['IN/bareilly', 'IN/bengaluru', 'IN/chennai']",
-     "fit over 1 month(s) and 120 rows (R2 needs 3 months and 5 rows)"
+     "fit over 2 month(s) and 244 rows (R2 needs 3 months and 5 rows)"
     ],
     "grade": "C",
     "model": {
@@ -1073,7 +1073,11 @@
       "https://web.archive.org/web/20261129183834id_/https://www.dawateislami.net/prayer-times/world/india/bareilly-prayer-times",
       "https://web.archive.org/web/20261129183907id_/https://www.dawateislami.net/prayer-times/world/india/bengaluru-prayer-times",
       "https://web.archive.org/web/20261129184117id_/https://www.dawateislami.net/prayer-times/world/india/chennai-prayer-times",
-      "https://web.archive.org/web/20261129184520id_/https://www.dawateislami.net/prayer-times/world/india/kolkata-prayer-times"
+      "https://web.archive.org/web/20261129184520id_/https://www.dawateislami.net/prayer-times/world/india/kolkata-prayer-times",
+      "https://www.dawateislami.net/prayer-times/world/india/bareilly-prayer-times",
+      "https://www.dawateislami.net/prayer-times/world/india/bengaluru-prayer-times",
+      "https://www.dawateislami.net/prayer-times/world/india/chennai-prayer-times",
+      "https://www.dawateislami.net/prayer-times/world/india/kolkata-prayer-times"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
@@ -1101,7 +1105,7 @@
      },
      "flags": [],
      "tolerance_min": 1,
-     "rows": 120,
+     "rows": 244,
      "cities": [
       "IN/bareilly",
       "IN/bengaluru",
@@ -1109,9 +1113,11 @@
       "IN/kolkata"
      ],
      "months": [
-      "2026-11"
+      "2026-11",
+      "2026-12"
      ],
      "seasons": [
+      "DJF",
       "SON"
      ],
      "own_table": true,
@@ -1120,22 +1126,22 @@
       "worst": -1,
       "per_prayer": {
        "dhuhr": {
-        "n": 120,
+        "n": 244,
         "worst": -1,
-        "mean_abs": 0.47
+        "mean_abs": 0.49
        },
        "fajr": {
-        "n": 120,
+        "n": 244,
         "worst": -1,
-        "mean_abs": 0.2
+        "mean_abs": 0.19
        },
        "maghrib": {
-        "n": 120,
+        "n": 244,
         "worst": -1,
-        "mean_abs": 0.45
+        "mean_abs": 0.42
        },
        "sunrise": {
-        "n": 120,
+        "n": 244,
         "worst": 1,
         "mean_abs": 0.39
        }
@@ -1146,6 +1152,11 @@
          "n": 120,
          "worst": -1,
          "mean_abs": 0.47
+        },
+        "2026-12": {
+         "n": 124,
+         "worst": -1,
+         "mean_abs": 0.51
         }
        },
        "fajr": {
@@ -1153,6 +1164,11 @@
          "n": 120,
          "worst": -1,
          "mean_abs": 0.2
+        },
+        "2026-12": {
+         "n": 124,
+         "worst": -1,
+         "mean_abs": 0.19
         }
        },
        "maghrib": {
@@ -1160,6 +1176,11 @@
          "n": 120,
          "worst": -1,
          "mean_abs": 0.45
+        },
+        "2026-12": {
+         "n": 124,
+         "worst": -1,
+         "mean_abs": 0.4
         }
        },
        "sunrise": {
@@ -1167,96 +1188,101 @@
          "n": 120,
          "worst": 1,
          "mean_abs": 0.39
+        },
+        "2026-12": {
+         "n": 124,
+         "worst": 1,
+         "mean_abs": 0.38
         }
        }
       },
       "per_city": {
        "dhuhr": {
         "IN/bareilly": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.53
+         "mean_abs": 0.52
         },
         "IN/bengaluru": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.43
+         "mean_abs": 0.46
         },
         "IN/chennai": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.57
+         "mean_abs": 0.52
         },
         "IN/kolkata": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.33
+         "mean_abs": 0.44
         }
        },
        "fajr": {
         "IN/bareilly": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.17
+         "mean_abs": 0.18
         },
         "IN/bengaluru": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.07
+         "mean_abs": 0.03
         },
         "IN/chennai": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.07
+         "mean_abs": 0.05
         },
         "IN/kolkata": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.5
+         "mean_abs": 0.51
         }
        },
        "maghrib": {
         "IN/bareilly": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.73
+         "mean_abs": 0.69
         },
         "IN/bengaluru": {
-         "n": 30,
+         "n": 61,
          "worst": 1,
-         "mean_abs": 0.8
+         "mean_abs": 0.75
         },
         "IN/chennai": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.27
+         "mean_abs": 0.25
         },
         "IN/kolkata": {
-         "n": 30,
+         "n": 61,
          "worst": 0,
          "mean_abs": 0.0
         }
        },
        "sunrise": {
         "IN/bareilly": {
-         "n": 30,
+         "n": 61,
          "worst": 1,
-         "mean_abs": 0.53
+         "mean_abs": 0.54
         },
         "IN/bengaluru": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.53
+         "mean_abs": 0.52
         },
         "IN/chennai": {
-         "n": 30,
+         "n": 61,
          "worst": 0,
          "mean_abs": 0.0
         },
         "IN/kolkata": {
-         "n": 30,
+         "n": 61,
          "worst": -1,
-         "mean_abs": 0.5
+         "mean_abs": 0.48
         }
        }
       }
@@ -1264,18 +1290,18 @@
      "out_of_sample": [
       {
        "train": "IN/bareilly",
-       "test_rows": 90,
-       "test_worst": 3,
+       "test_rows": 183,
+       "test_worst": -2,
        "per_prayer": {
-        "dhuhr": 0,
+        "dhuhr": 1,
         "fajr": -1,
-        "maghrib": 3,
-        "sunrise": -1
+        "maghrib": 2,
+        "sunrise": -2
        }
       },
       {
        "train": "IN/bengaluru",
-       "test_rows": 90,
+       "test_rows": 183,
        "test_worst": 2,
        "per_prayer": {
         "dhuhr": 1,
@@ -1286,7 +1312,7 @@
       },
       {
        "train": "IN/chennai",
-       "test_rows": 90,
+       "test_rows": 183,
        "test_worst": 2,
        "per_prayer": {
         "dhuhr": 1,
@@ -1297,7 +1323,7 @@
       },
       {
        "train": "IN/kolkata",
-       "test_rows": 90,
+       "test_rows": 183,
        "test_worst": 1,
        "per_prayer": {
         "dhuhr": -1,
@@ -2028,8 +2054,8 @@
    }
   },
   "claim_status_counts": {
-   "verified": 64,
-   "rejected": 11
+   "verified": 69,
+   "rejected": 6
   },
   "claims": [
    {
@@ -2361,10 +2387,8 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a2",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ],
+    "status": "verified",
+    "reasons": [],
     "supports": [],
     "from_city": "IN/bahraich"
    },
@@ -2385,10 +2409,8 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a2",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ],
+    "status": "verified",
+    "reasons": [],
     "supports": [],
     "from_city": "IN/ballia"
    },
@@ -2409,10 +2431,8 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a2",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ],
+    "status": "verified",
+    "reasons": [],
     "supports": [],
     "from_city": "IN/bareilly"
    },
@@ -2422,10 +2442,8 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a2",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ],
+    "status": "verified",
+    "reasons": [],
     "supports": [],
     "from_city": "IN/bengaluru"
    },
@@ -2435,10 +2453,8 @@
     "source_type": "primary",
     "about": "timetable",
     "authority_id": "a2",
-    "status": "rejected",
-    "reasons": [
-     "quote not found in page"
-    ],
+    "status": "verified",
+    "reasons": [],
     "supports": [],
     "from_city": "IN/bengaluru"
    },

@@ -594,3 +594,9 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
        found further producers only as print or social media.
      - **Sistani's 2-min miss:** the office's own printed sunsets match our coordinates, so the cause is not the
        place. It may be the office's rounding or refraction convention, which is still open.
+
+- **D-046** (2026-12-10) `dawateislami.net` joins `DEFAULT_UA_DOMAINS` (D-000d). With our own agent, its city
+  pages redirect to a generic page, so 14 cached pages held no times. Those pages were re-fetched with curl's
+  default agent, and all 244 rows of India's Dawat-e-Islami table now check out. It stays R3: it covers only Nov
+  and Dec 2026, and its out-of-sample tests reach 2 min. A January fetch would add a third month. The diagnosis
+  was done by the local Qwen worker and checked by Claude; Qwen changed no rows.

@@ -66,7 +66,7 @@ WAVE1_EXTRA = {"PT", "SG"}
 USER_AGENT = "GamePause-SalahEvents-MethodValidation/1.0 (prayer-time method research; contact via github.com/hosam95/Game-Pause)"
 # Sites that refuse USER_AGENT but serve curl's default agent (owner decision, issue #9). Fetched with curl and
 # no -A, so they get curl's own agent; TLS verification is unchanged.
-DEFAULT_UA_DOMAINS = {"wifaqululama.co.uk", "centralmosque.co.uk", "musthafadarimikaripur.com"}
+DEFAULT_UA_DOMAINS = {"wifaqululama.co.uk", "centralmosque.co.uk", "musthafadarimikaripur.com", "dawateislami.net"}
 MIN_INTERVAL = 1.0           # seconds between any two fetches
 MAX_BYTES = 15 * 1024 * 1024
 
