@@ -600,3 +600,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   default agent, and all 244 rows of India's Dawat-e-Islami table now check out. It stays R3: it covers only Nov
   and Dec 2026, and its out-of-sample tests reach 2 min. A January fetch would add a third month. The diagnosis
   was done by the local Qwen worker and checked by Claude; Qwen changed no rows.
+
+- **D-047** (2026-12-10) **Lebanon, Dar al-Fatwa (a1).** Its own homepage had a Beirut prayer-times widget, and
+  archived Wayback copies exist from 2017 to 2025. The widget is the site's own: server-rendered, with no
+  third-party script or iframe. 30 captures were read. A capture date is not a printed date, so the 15 captures
+  whose widget prints no date are held back, under the same rule as a place a source does not print (D-045). The
+  15 dated rows (2018-2022, 12 months, all seasons) fit Fajr 19.5, Isha 17.6, standard Asr, no offsets, worst 1
+  min: S3 R2, so B, and 3 more Lebanese cities move to B. With the undated rows included, the fit missed by up
+  to 50 min. The local Qwen worker found the captures and built the table; Claude reviewed it and made the
+  holds.
+  Result: A 101, B 66, C 620, D 750.
