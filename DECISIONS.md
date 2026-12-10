@@ -631,3 +631,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   move from C to B. The API prints an "imsak" column later than its "fajr"; this is recorded as printed and is
   owner question 30.
   Result: A 101, B 76, C 610, D 750.
+
+- **D-050** (2026-12-10) **Kyrgyzstan, Muftiate (a1).** muftiyat.kg documents a public calendar API
+  (/kg/api/v1/calendar/{location}/?start=&end=), and its calendar page shows the same times. The local Qwen
+  worker built 244 rows for Bishkek (location 1) and Osh (location 2) for March, June, September and December
+  2026. They fit Fajr 18.1, Isha 15.9, Hanafi Asr, Maghrib = sunset + 7 min, worst 1 min. The out-of-sample test
+  trained on Osh misses Bishkek's Isha by 2 min, so R2. The coordinator moved Sputnik's quote from usage to
+  publishes: Sputnik co-prepared the times with the Muftiate, so it is not an independent usage witness.
+  Standing stays S3, and the grade is B; 10 cities move from C to B. The fixed +7 min after sunset is recorded
+  as printed and is owner question 31.
+  Result: A 101, B 86, C 600, D 750.

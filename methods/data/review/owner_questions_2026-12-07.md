@@ -70,3 +70,6 @@ with the precaution listed separately?
 30. **Kazakhstan (D-049).** The Muftiate's API prints "imsak" about 10 min after "fajr" (Almaty, 1 Jan 2026: fajr
     05:59, imsak 06:09). We record both as printed and fit "fajr". Which column marks the start of Fajr prayer
     in Kazakh practice, and should Imsak be modelled separately?
+
+31. **Kyrgyzstan (D-050).** The Muftiate's Maghrib is always sunset + 7 min. We model it as a printed offset.
+    Is it a stated precaution (ihtiyat) of the Muftiate, and should the dataset show it as such?

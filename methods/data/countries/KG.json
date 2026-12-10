@@ -391,7 +391,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-10T17:52:48Z",
+  "computed_at_utc": "2026-12-10T18:10:19Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -418,14 +418,14 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R3",
+    "reproduction": "R2",
     "reproduction_reasons": [
-     "fit over 1 month(s) and 5 rows (R2 needs 3 months and 5 rows)"
+     "own table reproduced within 1 min over 4 months",
+     "out-of-sample test beyond 1 min when trained on ['KG/osh']"
     ],
-    "grade": "C",
+    "grade": "B",
     "model": {
      "validity": {
       "valid_from": null,
@@ -433,14 +433,21 @@
       "superseded_by": null
      },
      "table_sources": [
-      "https://muftiyat.kg/ru/api/v1/calendar/1/?start=01-10-2026&end=05-10-2026"
+      "https://muftiyat.kg/kg/api/v1/calendar/1/?start=01-03-2026&end=31-03-2026",
+      "https://muftiyat.kg/kg/api/v1/calendar/1/?start=01-06-2026&end=30-06-2026",
+      "https://muftiyat.kg/kg/api/v1/calendar/1/?start=01-09-2026&end=30-09-2026",
+      "https://muftiyat.kg/kg/api/v1/calendar/1/?start=01-12-2026&end=31-12-2026",
+      "https://muftiyat.kg/kg/api/v1/calendar/2/?start=01-03-2026&end=31-03-2026",
+      "https://muftiyat.kg/kg/api/v1/calendar/2/?start=01-06-2026&end=30-06-2026",
+      "https://muftiyat.kg/kg/api/v1/calendar/2/?start=01-09-2026&end=30-09-2026",
+      "https://muftiyat.kg/kg/api/v1/calendar/2/?start=01-12-2026&end=31-12-2026"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
-      "rounding": "up",
+      "rounding": "nearest",
       "offsets_min": {
-       "sunrise": -1,
+       "sunrise": 0,
        "dhuhr": 0,
        "maghrib": 7,
        "asr": 1
@@ -449,7 +456,7 @@
       "isha_angle": 16,
       "isha_interval_min": null,
       "asr_school": "hanafi",
-      "sun_epoch": "event",
+      "sun_epoch": "day_start",
       "horizon": "sea_level",
       "maghrib_angle": null,
       "seasonal": [],
@@ -464,14 +471,21 @@
      },
      "flags": [],
      "tolerance_min": 1,
-     "rows": 5,
+     "rows": 244,
      "cities": [
-      "KG/bishkek"
+      "KG/bishkek",
+      "KG/osh"
      ],
      "months": [
-      "2026-10"
+      "2026-03",
+      "2026-06",
+      "2026-09",
+      "2026-12"
      ],
      "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
       "SON"
      ],
      "own_table": true,
@@ -480,126 +494,273 @@
       "worst": -1,
       "per_prayer": {
        "asr": {
-        "n": 5,
+        "n": 244,
         "worst": 1,
-        "mean_abs": 0.2
+        "mean_abs": 0.41
        },
        "dhuhr": {
-        "n": 5,
-        "worst": -1,
-        "mean_abs": 0.6
+        "n": 244,
+        "worst": 1,
+        "mean_abs": 0.11
        },
        "fajr": {
-        "n": 5,
+        "n": 244,
         "worst": -1,
-        "mean_abs": 1.0
+        "mean_abs": 0.47
        },
        "isha": {
-        "n": 5,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 244,
+        "worst": -1,
+        "mean_abs": 0.48
        },
        "maghrib": {
-        "n": 5,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 244,
+        "worst": -1,
+        "mean_abs": 0.47
        },
        "sunrise": {
-        "n": 5,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 244,
+        "worst": -1,
+        "mean_abs": 0.45
        }
       },
       "per_month": {
        "asr": {
-        "2026-10": {
-         "n": 5,
+        "2026-03": {
+         "n": 62,
          "worst": 1,
-         "mean_abs": 0.2
+         "mean_abs": 0.66
+        },
+        "2026-06": {
+         "n": 60,
+         "worst": 1,
+         "mean_abs": 0.43
+        },
+        "2026-09": {
+         "n": 60,
+         "worst": 1,
+         "mean_abs": 0.1
+        },
+        "2026-12": {
+         "n": 62,
+         "worst": 1,
+         "mean_abs": 0.42
         }
        },
        "dhuhr": {
-        "2026-10": {
-         "n": 5,
+        "2026-03": {
+         "n": 62,
+         "worst": 1,
+         "mean_abs": 0.11
+        },
+        "2026-06": {
+         "n": 60,
          "worst": -1,
-         "mean_abs": 0.6
+         "mean_abs": 0.05
+        },
+        "2026-09": {
+         "n": 60,
+         "worst": 1,
+         "mean_abs": 0.13
+        },
+        "2026-12": {
+         "n": 62,
+         "worst": -1,
+         "mean_abs": 0.13
         }
        },
        "fajr": {
-        "2026-10": {
-         "n": 5,
+        "2026-03": {
+         "n": 62,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.85
+        },
+        "2026-06": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "2026-09": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.23
+        },
+        "2026-12": {
+         "n": 62,
+         "worst": -1,
+         "mean_abs": 0.39
         }
        },
        "isha": {
-        "2026-10": {
-         "n": 5,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 62,
+         "worst": -1,
+         "mean_abs": 0.23
+        },
+        "2026-06": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.32
+        },
+        "2026-09": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.87
+        },
+        "2026-12": {
+         "n": 62,
+         "worst": -1,
+         "mean_abs": 0.53
         }
        },
        "maghrib": {
-        "2026-10": {
-         "n": 5,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 62,
+         "worst": -1,
+         "mean_abs": 0.23
+        },
+        "2026-06": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-09": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.88
+        },
+        "2026-12": {
+         "n": 62,
+         "worst": -1,
+         "mean_abs": 0.44
         }
        },
        "sunrise": {
-        "2026-10": {
-         "n": 5,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 62,
+         "worst": -1,
+         "mean_abs": 0.82
+        },
+        "2026-06": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.48
+        },
+        "2026-09": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-12": {
+         "n": 62,
+         "worst": -1,
+         "mean_abs": 0.24
         }
        }
       },
       "per_city": {
        "asr": {
         "KG/bishkek": {
-         "n": 5,
+         "n": 122,
          "worst": 1,
-         "mean_abs": 0.2
+         "mean_abs": 0.38
+        },
+        "KG/osh": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.43
         }
        },
        "dhuhr": {
         "KG/bishkek": {
-         "n": 5,
-         "worst": -1,
-         "mean_abs": 0.6
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.16
+        },
+        "KG/osh": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.06
         }
        },
        "fajr": {
         "KG/bishkek": {
-         "n": 5,
+         "n": 122,
          "worst": -1,
-         "mean_abs": 1.0
+         "mean_abs": 0.51
+        },
+        "KG/osh": {
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.43
         }
        },
        "isha": {
         "KG/bishkek": {
-         "n": 5,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.47
+        },
+        "KG/osh": {
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.5
         }
        },
        "maghrib": {
         "KG/bishkek": {
-         "n": 5,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.45
+        },
+        "KG/osh": {
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.48
         }
        },
        "sunrise": {
         "KG/bishkek": {
-         "n": 5,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.43
+        },
+        "KG/osh": {
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.48
         }
        }
       }
      },
-     "out_of_sample": []
+     "out_of_sample": [
+      {
+       "train": "KG/bishkek",
+       "test_rows": 122,
+       "test_worst": -1,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": -1,
+        "isha": 1,
+        "maghrib": -1,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "KG/osh",
+       "test_rows": 122,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": -1,
+        "dhuhr": -1,
+        "fajr": 1,
+        "isha": 2,
+        "maghrib": -1,
+        "sunrise": 1
+       }
+      }
+     ]
     }
    }
   },
@@ -792,8 +953,8 @@
    }
   ],
   "standing": "S3",
-  "reproduction": "R3",
-  "grade": "C",
+  "reproduction": "R2",
+  "grade": "B",
   "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {
