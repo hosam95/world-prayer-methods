@@ -310,7 +310,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-10T21:55:34Z",
+  "computed_at_utc": "2026-12-10T22:35:26Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -336,15 +336,485 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R4",
+    "reproduction": "R2",
     "reproduction_reasons": [
-     "no usable model"
+     "own table reproduced within 2 min over 10 months"
     ],
-    "grade": "C",
-    "model": null
+    "grade": "B",
+    "model": {
+     "validity": {
+      "valid_from": "2026",
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-01-01",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-01-15",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-02-05",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-02-19",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-02-28",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-03-10",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-04-15",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-06-01",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-06-15",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-06-30",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-07-15",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-08-15",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-09-15",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-10-15",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-12-01",
+      "https://namaz.kmsh.al/api/namaz/today?country=AL&city=al-654-tirane-11203&date=2026-12-15"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": -7,
+       "dhuhr": 5,
+       "maghrib": 7,
+       "asr": 4
+      },
+      "fajr_angle": 18.0,
+      "isha_angle": 17.0,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "sun_epoch": "day_start",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 2,
+     "rows": 16,
+     "cities": [
+      "AL/tirane-tirana"
+     ],
+     "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-12"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -1,
+      "per_prayer": {
+       "asr": {
+        "n": 16,
+        "worst": -1,
+        "mean_abs": 0.06
+       },
+       "dhuhr": {
+        "n": 16,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "fajr": {
+        "n": 16,
+        "worst": -1,
+        "mean_abs": 0.12
+       },
+       "isha": {
+        "n": 16,
+        "worst": 0,
+        "mean_abs": 0.0
+       },
+       "maghrib": {
+        "n": 16,
+        "worst": -1,
+        "mean_abs": 0.06
+       },
+       "sunrise": {
+        "n": 16,
+        "worst": -1,
+        "mean_abs": 0.06
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-01": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 1,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-06": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-08": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-09": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "dhuhr": {
+        "2026-01": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-06": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-08": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-09": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "2026-01": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 1,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-06": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-08": {
+         "n": 1,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2026-09": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "isha": {
+        "2026-01": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-06": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-08": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-09": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "maghrib": {
+        "2026-01": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-06": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-08": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-09": {
+         "n": 1,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-10": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "sunrise": {
+        "2026-01": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-04": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-06": {
+         "n": 3,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-07": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-08": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-09": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 2,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "AL/tirane-tirana": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.06
+        }
+       },
+       "dhuhr": {
+        "AL/tirane-tirana": {
+         "n": 16,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "fajr": {
+        "AL/tirane-tirana": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.12
+        }
+       },
+       "isha": {
+        "AL/tirane-tirana": {
+         "n": 16,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "maghrib": {
+        "AL/tirane-tirana": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.06
+        }
+       },
+       "sunrise": {
+        "AL/tirane-tirana": {
+         "n": 16,
+         "worst": -1,
+         "mean_abs": 0.06
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    }
    }
   },
   "claim_status_counts": {
@@ -426,8 +896,8 @@
    }
   ],
   "standing": "S3",
-  "reproduction": "R4",
-  "grade": "C",
+  "reproduction": "R2",
+  "grade": "B",
   "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {

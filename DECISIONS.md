@@ -707,3 +707,15 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   (owner question 34). The fit misses by 6 min, worst case, even at the stated point, so R4 and grade C. A
   per-prayer temkin in the Ottoman manner may explain the miss; it is not modelled. BIK's daily widget prints no
   city and has served 2020 data, so it is unused.
+
+- **D-057** (2026-12-11) **Albania, Muslim Community KMSH (a1).** KMSH's Kalendari 2026, a text PDF, prints Tirana
+  plus differences for other cities, and states its reference point as Tirana, 41°20' N 19°49' E. pypdf reads the
+  PDF column by column, so the local Qwen worker took its 16 rows over 10 months from KMSH's own API page
+  (namaz.kmsh.al), which prints the date, city and times; on every date sampled, its values equal the PDF's. The
+  fit is Fajr 18, Isha 17, standard Asr, sunrise -7, Dhuhr +5, Asr +4, Maghrib +7. This is exactly Turkey's
+  Diyanet method with its temkins, and the API credits "Diyanet (KMSH)". So KMSH publishes a Diyanet-computed
+  schedule. The table rounds, so the tolerance is 2 min: R2, S3, grade B, and 8 cities move to B. Open points:
+  - the API's own pages for other cities differ from Tirana plus the printed differences in summer, and which one
+    mosques use is not stated;
+  - no sanction or independent usage evidence was found.
+  Result: A 111, B 104, C 572, D 750.
