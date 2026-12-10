@@ -50,3 +50,7 @@ large numbers of mosques follow, and grade each one on its own: its standing (S)
 - **LY (added 2026-12-10, D-055):** awqaf.gov.ly's 22-city widget (Cloudflare; needs a browser fetch with the owner's
   OK). ifta.ly: a page that prints the year and city next to the API times. Benghazi Awqaf imsakiya images: OCR
   with two readings.
+
+- **SD (added 2026-12-10):** no producer page was reachable from here. ministryawqaf.org has expired; meteosudan.sd
+  has no prayer section; suna-sd.net returns 403; the Fiqh Academy has no site. A source page would need to come
+  from the owner or a browser fetch. Qwen's notes are in the 2026-12-10 coordinator log.
