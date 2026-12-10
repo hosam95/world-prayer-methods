@@ -673,3 +673,16 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - The Ministry republishes the same times through its widget and imsakiya PDFs; not fetched (Phase D queue).
   - Every time is printed as "starting from" (ابتداء من), recorded as printed (owner question 32).
   Result: A 111, B 96, C 580, D 750.
+
+- **D-054** (2026-12-10) **Tajikistan, Council of Ulema (a1).** The Council's site (shuroiulamo.tj/ru/namaz/ntime/)
+  prints a monthly table for Dushanbe. The local Qwen worker built 334 rows covering January to November 2026, and
+  the coordinator made two corrections.
+  1. The worker had shifted the printed columns one place. They are remapped to the printed order: Fajr, Zuhr,
+     Asr, "sunset, prayer makruh", Maghrib, Isha (there is no sunrise column).
+  2. Its "sanction" and "usage" quotes concern the Eid date and the Eid prayer time, not the daily table. They are
+     moved to a note on the source, so standing comes only from the site's own statements and a credit line on
+     vaqtinamoz.asia.
+  The table is not astronomical start times as printed: Zuhr is 12:40 every day, Isha is Maghrib + 90 min, and
+  Fajr and Asr drift up to 20-25 min against astronomy. So there is no usable model, R4, grade C. Whether it is a
+  congregation schedule is owner question 33. Other towns are printed as whole-minute differences from Dushanbe
+  and are not turned into rows.

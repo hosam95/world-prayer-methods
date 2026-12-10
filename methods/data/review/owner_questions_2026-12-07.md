@@ -76,3 +76,7 @@ with the precaution listed separately?
 
 32. **Tunisia (D-053).** INM prints each time as "ابتداء من" ("starting from"). The fit shows Dhuhr +7 and Maghrib
     +3 min. Are these stated precautions of the Ministry or the Mufti? We record them as fitted offsets.
+
+33. **Tajikistan (D-054).** The Council of Ulema's Dushanbe table has Zuhr 12:40 every day, Isha = Maghrib + 90 min,
+    and Fajr and Asr times that drift 7-25 min against astronomy. Is this a congregation (jamaat) schedule rather
+    than prayer-time starts? If so, should the dataset model it as a separate kind of table?
