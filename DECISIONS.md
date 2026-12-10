@@ -719,3 +719,11 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     mosques use is not stated;
   - no sanction or independent usage evidence was found.
   Result: A 111, B 104, C 572, D 750.
+
+- **D-058** (2026-12-11) **Palestine, Dar al-Ifta (a3).** Dar al-Ifta's 2012 calendar is a text PDF for al-Quds, and
+  it prints offsets for the other cities. The local Qwen worker added two primary claims from it, kinds table and
+  method, and saved 48 rows. None of the rows pass the row check: pypdf reads the PDF column by column, and hours
+  are printed only when they change. So the pipeline leaves them out and the grade is unchanged. The table is
+  kept, with a text_note, for a later two-reader transcription. The PDF says its times are in winter time (UTC+2)
+  all year. On that basis the rows fit Fajr 18.1, Isha 17.9, standard Asr, sunrise -3, Maghrib +6, worst 2 min.
+  This fit is a lead, not a grade. The 2013-2021 "taqweem" PDFs carry no prayer times.
