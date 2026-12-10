@@ -662,3 +662,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   made: R4, grade C. The image URLs are in the Phase D queue: teqvim/2026/{Baki,Gence,Naxcivan}/<month>.jpg,
   each under 1 MB. The printed columns (İmsak, Sübh azanı, Gün çıxır, Zöhr, Əsr, Gün batır, Məğrib azanı, İşa,
   Gecə yarısı) are recorded as printed for the owner.
+
+- **D-053** (2026-12-10) **Tunisia, National Institute of Meteorology (a1).** INM's page meteo.tn/ar/heures-prieres
+  draws on its own API, meteo.tn/horaire_gouvernorat/<date>/<governorate>/<delegation>. The local Qwen worker
+  built 18 rows for Tunis, Bizerte and Gabes over 6 months of 2026, Ramadan included. They fit Fajr 18.1, Isha
+  18.1, standard Asr, Dhuhr +7, Maghrib +3, worst 1 min, and the out-of-sample test also holds within 1 min, so
+  R1. No sanction or usage text was found, so S3 and source grade B, and 10 cities move to B. The country stays
+  C because the Ministry of Religious Affairs (a2), also national, has no table yet (weakest source rule). Open
+  points:
+  - The Ministry republishes the same times through its widget and imsakiya PDFs; not fetched (Phase D queue).
+  - Every time is printed as "starting from" (ابتداء من), recorded as printed (owner question 32).
+  Result: A 111, B 96, C 580, D 750.

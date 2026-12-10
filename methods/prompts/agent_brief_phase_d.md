@@ -42,3 +42,7 @@ large numbers of mosques follow, and grade each one on its own: its standing (S)
 - **AZ a1 (added 2026-12-10, D-052):** OCR, needing two readings, of qafqazislam.com teqvim/2026/Baki/11.jpg,
   Baki/12.jpg, Gence/11.jpg and Naxcivan/11.jpg, plus earlier months (the same path with other months and years).
   Each file is under 1 MB.
+
+- **TN a2 (added 2026-12-10, D-053):** the Ministry of Religious Affairs (affaires-religieuses.tn) widget or API, and
+  the imsakiya announcement actualites/282737257 (Google Drive PDFs; ask before downloading). The aim is to link a2
+  to INM's tables, with schedule_of only if the Ministry's page says it publishes INM's times.

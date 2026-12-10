@@ -73,3 +73,6 @@ with the precaution listed separately?
 
 31. **Kyrgyzstan (D-050).** The Muftiate's Maghrib is always sunset + 7 min. We model it as a printed offset.
     Is it a stated precaution (ihtiyat) of the Muftiate, and should the dataset show it as such?
+
+32. **Tunisia (D-053).** INM prints each time as "ابتداء من" ("starting from"). The fit shows Dhuhr +7 and Maghrib
+    +3 min. Are these stated precautions of the Ministry or the Mufti? We record them as fitted offsets.
