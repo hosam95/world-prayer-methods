@@ -474,7 +474,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-10T20:48:05Z",
+  "computed_at_utc": "2026-12-10T21:55:49Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -507,15 +507,535 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
     "reproduction": "R4",
     "reproduction_reasons": [
+     "the fitted model misses the table by 6 min (tolerance 1)",
      "no usable model"
     ],
     "grade": "C",
-    "model": null
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://dituriaislame.com/wp-content/uploads/2026/01/takvimi2026vaktet.pdf"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": -6,
+       "dhuhr": 4,
+       "maghrib": 8,
+       "asr": 6
+      },
+      "fajr_angle": 18.8,
+      "isha_angle": 18.1,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [
+      "stated offsets_min {'fajr': 0, 'sunrise': -6, 'dhuhr': 0, 'asr': 0, 'maghrib': 6, 'isha': 0} disagrees with the table beyond 1 min ({'dhuhr': 6, 'asr': 12, 'maghrib': 4}); the fitted {'sunrise': -6, 'dhuhr': 4, 'maghrib': 8, 'asr': 6} is used"
+     ],
+     "tolerance_min": 1,
+     "rows": 44,
+     "cities": [
+      "XK/prishtina-pristina"
+     ],
+     "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": 6,
+      "per_prayer": {
+       "asr": {
+        "n": 44,
+        "worst": 6,
+        "mean_abs": 2.77
+       },
+       "dhuhr": {
+        "n": 44,
+        "worst": 2,
+        "mean_abs": 0.93
+       },
+       "fajr": {
+        "n": 44,
+        "worst": 2,
+        "mean_abs": 0.82
+       },
+       "isha": {
+        "n": 44,
+        "worst": 6,
+        "mean_abs": 3.8
+       },
+       "maghrib": {
+        "n": 44,
+        "worst": -2,
+        "mean_abs": 0.68
+       },
+       "sunrise": {
+        "n": 44,
+        "worst": -4,
+        "mean_abs": 1.82
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-01": {
+         "n": 4,
+         "worst": 5,
+         "mean_abs": 2.75
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 2,
+         "mean_abs": 2.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": -2,
+         "mean_abs": 2.0
+        },
+        "2026-04": {
+         "n": 4,
+         "worst": -5,
+         "mean_abs": 3.75
+        },
+        "2026-05": {
+         "n": 4,
+         "worst": -5,
+         "mean_abs": 3.5
+        },
+        "2026-06": {
+         "n": 4,
+         "worst": -4,
+         "mean_abs": 2.75
+        },
+        "2026-07": {
+         "n": 4,
+         "worst": -3,
+         "mean_abs": 2.75
+        },
+        "2026-08": {
+         "n": 4,
+         "worst": -3,
+         "mean_abs": 1.75
+        },
+        "2026-09": {
+         "n": 4,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-10": {
+         "n": 4,
+         "worst": 4,
+         "mean_abs": 2.75
+        },
+        "2026-11": {
+         "n": 4,
+         "worst": 4,
+         "mean_abs": 3.75
+        },
+        "2026-12": {
+         "n": 4,
+         "worst": 6,
+         "mean_abs": 4.75
+        }
+       },
+       "dhuhr": {
+        "2026-01": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 0.75
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 2,
+         "mean_abs": 1.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2026-04": {
+         "n": 4,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-05": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.25
+        },
+        "2026-06": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.0
+        },
+        "2026-07": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.25
+        },
+        "2026-08": {
+         "n": 4,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-09": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "2026-10": {
+         "n": 4,
+         "worst": -1,
+         "mean_abs": 0.75
+        },
+        "2026-11": {
+         "n": 4,
+         "worst": 2,
+         "mean_abs": 1.25
+        },
+        "2026-12": {
+         "n": 4,
+         "worst": 2,
+         "mean_abs": 1.75
+        }
+       },
+       "fajr": {
+        "2026-01": {
+         "n": 4,
+         "worst": 2,
+         "mean_abs": 0.75
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 1,
+         "mean_abs": 0.33
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2026-04": {
+         "n": 4,
+         "worst": 2,
+         "mean_abs": 1.0
+        },
+        "2026-05": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 0.75
+        },
+        "2026-06": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 0.75
+        },
+        "2026-07": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.0
+        },
+        "2026-08": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.0
+        },
+        "2026-09": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 0.75
+        },
+        "2026-10": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.25
+        },
+        "2026-11": {
+         "n": 4,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-12": {
+         "n": 4,
+         "worst": 2,
+         "mean_abs": 1.0
+        }
+       },
+       "isha": {
+        "2026-01": {
+         "n": 4,
+         "worst": 5,
+         "mean_abs": 4.5
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 6,
+         "mean_abs": 4.33
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 4,
+         "mean_abs": 4.0
+        },
+        "2026-04": {
+         "n": 4,
+         "worst": 3,
+         "mean_abs": 2.5
+        },
+        "2026-05": {
+         "n": 4,
+         "worst": -3,
+         "mean_abs": 2.25
+        },
+        "2026-06": {
+         "n": 4,
+         "worst": -6,
+         "mean_abs": 4.5
+        },
+        "2026-07": {
+         "n": 4,
+         "worst": -3,
+         "mean_abs": 2.25
+        },
+        "2026-08": {
+         "n": 4,
+         "worst": 4,
+         "mean_abs": 2.75
+        },
+        "2026-09": {
+         "n": 4,
+         "worst": 6,
+         "mean_abs": 5.25
+        },
+        "2026-10": {
+         "n": 4,
+         "worst": 5,
+         "mean_abs": 4.75
+        },
+        "2026-11": {
+         "n": 4,
+         "worst": 4,
+         "mean_abs": 3.75
+        },
+        "2026-12": {
+         "n": 4,
+         "worst": 6,
+         "mean_abs": 5.0
+        }
+       },
+       "maghrib": {
+        "2026-01": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 0.25
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": -1,
+         "mean_abs": 0.67
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-04": {
+         "n": 4,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-05": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.0
+        },
+        "2026-06": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.25
+        },
+        "2026-07": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.0
+        },
+        "2026-08": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "2026-09": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 0.75
+        },
+        "2026-10": {
+         "n": 4,
+         "worst": 2,
+         "mean_abs": 1.0
+        },
+        "2026-11": {
+         "n": 4,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-12": {
+         "n": 4,
+         "worst": 2,
+         "mean_abs": 1.0
+        }
+       },
+       "sunrise": {
+        "2026-01": {
+         "n": 4,
+         "worst": 3,
+         "mean_abs": 2.75
+        },
+        "2026-02": {
+         "n": 3,
+         "worst": 2,
+         "mean_abs": 2.0
+        },
+        "2026-03": {
+         "n": 1,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-04": {
+         "n": 4,
+         "worst": -1,
+         "mean_abs": 0.75
+        },
+        "2026-05": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.25
+        },
+        "2026-06": {
+         "n": 4,
+         "worst": -3,
+         "mean_abs": 1.75
+        },
+        "2026-07": {
+         "n": 4,
+         "worst": -4,
+         "mean_abs": 3.0
+        },
+        "2026-08": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.75
+        },
+        "2026-09": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 2.0
+        },
+        "2026-10": {
+         "n": 4,
+         "worst": -2,
+         "mean_abs": 1.0
+        },
+        "2026-11": {
+         "n": 4,
+         "worst": 3,
+         "mean_abs": 1.5
+        },
+        "2026-12": {
+         "n": 4,
+         "worst": 3,
+         "mean_abs": 2.5
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "XK/prishtina-pristina": {
+         "n": 44,
+         "worst": 6,
+         "mean_abs": 2.77
+        }
+       },
+       "dhuhr": {
+        "XK/prishtina-pristina": {
+         "n": 44,
+         "worst": 2,
+         "mean_abs": 0.93
+        }
+       },
+       "fajr": {
+        "XK/prishtina-pristina": {
+         "n": 44,
+         "worst": 2,
+         "mean_abs": 0.82
+        }
+       },
+       "isha": {
+        "XK/prishtina-pristina": {
+         "n": 44,
+         "worst": 6,
+         "mean_abs": 3.8
+        }
+       },
+       "maghrib": {
+        "XK/prishtina-pristina": {
+         "n": 44,
+         "worst": -2,
+         "mean_abs": 0.68
+        }
+       },
+       "sunrise": {
+        "XK/prishtina-pristina": {
+         "n": 44,
+         "worst": -4,
+         "mean_abs": 1.82
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    }
    }
   },
   "claim_status_counts": {

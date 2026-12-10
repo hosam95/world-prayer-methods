@@ -695,3 +695,15 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   and the city from a label inside the site's script bundle, not from the page text. The table is kept in
   runs/claude/scratch/qwen_ly/. The grade is unchanged. Benghazi Awqaf imsakiyas exist only as images and are
   queued for two-reader OCR in Phase D.
+
+- **D-056** (2026-12-10) **Kosovo, Islamic Community (a1).** BIK's 2026 Takvim is a text PDF of 247 KB
+  (dituriaislame.com). The local Qwen worker built 44 Prishtina rows covering all 12 months. Four target days
+  were lost because pypdf merged two columns. The columns are mapped by printed label, provisionally: Imsaku is
+  fajr, and Sabahu is kept as printed. The PDF states its method: times are "calculated and set" for 42.5°N 21°E,
+  temkin is 1.5° (6 min), and the irtifa observations were made at Deçan. These are added as primary "method"
+  claims, with empty supports because the location and the sign of the temkin for each prayer are not keys we
+  model. The PDF also says the calendar is "prepared and approved by the Presidency" and is an official document
+  for religious practice. This is the producer approving its own calendar, recorded without an evidence kind
+  (owner question 34). The fit misses by 6 min, worst case, even at the stated point, so R4 and grade C. A
+  per-prayer temkin in the Ottoman manner may explain the miss; it is not modelled. BIK's daily widget prints no
+  city and has served 2020 data, so it is unused.

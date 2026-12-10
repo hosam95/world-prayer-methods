@@ -80,3 +80,8 @@ with the precaution listed separately?
 33. **Tajikistan (D-054).** The Council of Ulema's Dushanbe table has Zuhr 12:40 every day, Isha = Maghrib + 90 min,
     and Fajr and Asr times that drift 7-25 min against astronomy. Is this a congregation (jamaat) schedule rather
     than prayer-time starts? If so, should the dataset model it as a separate kind of table?
+
+34. **Kosovo (D-056).** BIK's Takvim states it is "prepared and approved by the Presidency" of the Islamic Community
+    and is an official document for religious practice. Should a national Islamic community's approval of its own
+    calendar count as sanction (S1-S2)? This also bears on the Muftiates of KZ, KG and UZ. Separately, the
+    Takvim's Imsaku and Sabahu columns: which marks the start of Fajr prayer?
