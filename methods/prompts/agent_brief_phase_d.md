@@ -38,3 +38,7 @@ large numbers of mosques follow, and grade each one on its own: its standing (S)
   rows, fit, worst residual);
 - the expected S and R for each producer;
 - up to 4 open points.
+
+- **AZ a1 (added 2026-12-10, D-052):** OCR, needing two readings, of qafqazislam.com teqvim/2026/Baki/11.jpg,
+  Baki/12.jpg, Gence/11.jpg and Naxcivan/11.jpg, plus earlier months (the same path with other months and years).
+  Each file is under 1 MB.

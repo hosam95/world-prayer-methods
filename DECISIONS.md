@@ -652,3 +652,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   10 cities move from C to A. The coordinator removed a second, "usage" copy of the operational quote, so that
   one sentence is not counted twice. The page prints afternoon times in 12-hour form without AM/PM; the
   conversion is confirmed by the fit.
+
+- **D-052** (2026-12-10) **Azerbaijan, Caucasian Muslims Board (a1).** Standing S2 (it was S3). The Board's own
+  Ramadan page tells other regions to use the times on its site (operational evidence), and metbuat.az says its
+  times follow the Board's official calendar (independent usage). The Board's fatwa against other calendars is
+  quoted only through Report.az, so there is no primary sanction text. The Board publishes its monthly namaz
+  calendar only as JPEG images on qafqazislam.com (qmi.az has been dead since about 2013). An OCR table needs two
+  readings that agree, and with no subagents this session there is only one possible reader, so no table was
+  made: R4, grade C. The image URLs are in the Phase D queue: teqvim/2026/{Baki,Gence,Naxcivan}/<month>.jpg,
+  each under 1 MB. The printed columns (İmsak, Sübh azanı, Gün çıxır, Zöhr, Əsr, Gün batır, Məğrib azanı, İşa,
+  Gecə yarısı) are recorded as printed for the owner.
