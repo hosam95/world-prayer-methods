@@ -46,3 +46,7 @@ large numbers of mosques follow, and grade each one on its own: its standing (S)
 - **TN a2 (added 2026-12-10, D-053):** the Ministry of Religious Affairs (affaires-religieuses.tn) widget or API, and
   the imsakiya announcement actualites/282737257 (Google Drive PDFs; ask before downloading). The aim is to link a2
   to INM's tables, with schedule_of only if the Ministry's page says it publishes INM's times.
+
+- **LY (added 2026-12-10, D-055):** awqaf.gov.ly's 22-city widget (Cloudflare; needs a browser fetch with the owner's
+  OK). ifta.ly: a page that prints the year and city next to the API times. Benghazi Awqaf imsakiya images: OCR
+  with two readings.

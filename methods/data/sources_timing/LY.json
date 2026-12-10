@@ -34,7 +34,60 @@
    "superseded_by": null,
    "seasonal": [],
    "imported_from": "authority"
+  },
+  {
+   "id": "s2",
+   "name": "Libyan Dar al-Ifta prayer times (Tripoli)",
+   "name_original": "دار الإفتاء الليبية - مواقيت الصلاة",
+   "type": "state_religious",
+   "authority_type": null,
+   "authority_scope": null,
+   "scope": {
+    "level": "city",
+    "regions": [],
+    "cities": [
+     "LY/tarabulus-tripoli"
+    ],
+    "community": "Sunni"
+   },
+   "roles": {
+    "computes": [],
+    "sanctions": [],
+    "publishes": [
+     {
+      "source_url": "https://api.ifta.ly/api/v1/prayer-time",
+      "quote": "\"fajr\":\"06:28:00\",\"sunrise\":\"07:58:00\",\"dhuhr\":\"13:03:00\"",
+      "quote_language": "en",
+      "quote_gloss_en": "API JSON row for 10 December: fajr 06:28, sunrise 07:58, dhuhr 13:03 (imsak/fajr/sunrise/dhuhr/asr/maghrib/isha keys, HH:MM:SS). Rolling 8-day window; printed day/month carry no year or city name.",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Libyan Dar al-Ifta",
+      "retrieved_at": "2026-12-10",
+      "evidence_kind": "table"
+     },
+     {
+      "source_url": "https://ifta.ly/",
+      "quote": "مواقيت الصلاة",
+      "quote_language": "ar",
+      "quote_gloss_en": "'Prayer times' - main-menu item linking to the homepage prayer-times section, whose widget loads the api.ifta.ly API; site i18n labels the widget 'حسب التوقيت لمدينة طرابلس' ('according to the time of the city of Tripoli', inside the JS bundle, not in plain page text).",
+      "source_type": "primary",
+      "about": "timetable",
+      "supports": {},
+      "publisher": "Libyan Dar al-Ifta",
+      "retrieved_at": "2026-12-10",
+      "evidence_kind": "table"
+     }
+    ],
+    "followed_by": []
+   },
+   "valid_from": null,
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research",
+   "note_research": "Phase C (standing x reproduction), 2026-12-10. Producer's own live API: the ifta.ly homepage widget fetches it (widget JS on the site calls api.ifta.ly/api/v1/prayer-time); response is one city (Tripoli per the widget i18n label) for a rolling 8-day window, whole minutes. No sanction/operational/usage evidence found yet, so standing is self-description only. a1 (awqaf.gov.ly) unreachable from this machine: Cloudflare 'Just a moment' 403 on every path incl. the widget's POST /wp-admin/admin-ajax.php (site verified live 2026-09-22 by the authority run); its 22-city widget (Tripoli, Benghazi, Sabha, ...) therefore has no GET-verifiable rows. lnmc.ly suspended; awqaf.ly is the Misrata office portal with no prayer times; Benghazi Awqaf Office Facebook imsakiyas are images (not transcribed). Fit: 8 rows, Tripoli only, DJF only - 1 season, so no out-of-sample test possible."
   }
  ],
- "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."
+ "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet. Resume 2026-12-10 (phase C): added s2 (Dar al-Ifta API, Tripoli, table LY.s2.ifta_api_tripoli_202612.json); a1 left untouched - site blocked by Cloudflare challenge, no quote verifiable from here."
 }

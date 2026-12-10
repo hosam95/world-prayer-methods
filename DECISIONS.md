@@ -686,3 +686,12 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   Fajr and Asr drift up to 20-25 min against astronomy. So there is no usable model, R4, grade C. Whether it is a
   congregation schedule is owner question 33. Other towns are printed as whole-minute differences from Dushanbe
   and are not turned into rows.
+
+- **D-055** (2026-12-10) **Libya.** The Authority of Awqaf (a1) runs a 22-city widget on awqaf.gov.ly, but the site
+  sits behind a Cloudflare challenge, so a1 is unchanged. The local Qwen worker added Libyan Dar al-Ifta as a
+  research source (s2): its site ifta.ly links to "مواقيت الصلاة", backed by api.ifta.ly/api/v1/prayer-time.
+  It also built 8 Tripoli rows from that API, which fit within 1 min. The coordinator held the table back, under
+  the same rule as D-045: the API prints neither the year nor the city. The year came from the retrieval date,
+  and the city from a label inside the site's script bundle, not from the page text. The table is kept in
+  runs/claude/scratch/qwen_ly/. The grade is unchanged. Benghazi Awqaf imsakiyas exist only as images and are
+  queued for two-reader OCR in Phase D.
