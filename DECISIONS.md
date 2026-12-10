@@ -610,3 +610,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   to 50 min. The local Qwen worker found the captures and built the table; Claude reviewed it and made the
   holds.
   Result: A 101, B 66, C 620, D 750.
+
+- **D-048** (2026-12-10) **Uzbekistan, Muslim Board (a1).** The Qwen worker built a Tashkent table from the
+  Board's own muslim.uz homepage header, using Wayback captures that print the date: 22 rows over 17 months,
+  2025-2026. It held back 3 rows from mid-2026 that missed its fit by 3-5 min. The coordinator restored them,
+  because rows are never dropped to make a fit pass. With all rows the fit is Fajr 15.5, Isha 15.1, Hanafi Asr,
+  worst residual 3 min, so a1 is R4. A change in the Board's method in mid-2026 is possible but not shown; it is
+  an open question for the owner (owner_questions item 29), and no `valid_from` split is made without a source.
+  Standing rises from S3 to S2: the Board's post on its prayer-time bot is operational evidence, and
+  namoz-vaqti.uz is an independent usage claim. The country stays C. Quote caveat: the homepage quote is that
+  day's times, so a later fetch will not match it; the cached copy is the evidence.

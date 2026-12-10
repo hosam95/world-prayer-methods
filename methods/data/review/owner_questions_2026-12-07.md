@@ -62,3 +62,7 @@ with the precaution listed separately?
 27. **Nigeria:** Astro-Qiblah sets Isha at sunset + 65 min; the Abuja National Mosque uses about 17.5°.
 28. **India, Samastha Kerala:** "Subhi" is taken as Fajr and the plain "Asr" column as Asr; the Hanafi Asr column
     is not fitted. Is this mapping right?
+
+29. **Uzbekistan (D-048).** The Muslim Board's Tashkent header fits Fajr 15.5 and Isha 15.1 (Hanafi Asr) through
+    mid-2026, but 3 dated rows from July, September and December 2026 differ by 3-5 min. Is there an
+    announcement of a changed method? If you know of one, we can set `valid_from` and grade the new method.
