@@ -641,3 +641,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   Standing stays S3, and the grade is B; 10 cities move from C to B. The fixed +7 min after sunset is recorded
   as printed and is owner question 31.
   Result: A 101, B 86, C 600, D 750.
+
+- **D-051** (2026-12-10) **Jordan, Ministry of Awqaf (a1).** The Iftaa Board's Resolution 250 (2018, aliftaa.jo)
+  says the Ministry issues a detailed annual calendar for the Kingdom. It says this calendar rests on committee
+  studies, that following it validates acts of worship, and that mu'adhdhins keep to it: sanction and
+  operational evidence, so S1. The local Qwen worker built 90 rows for Amman, over 27 months from 2021 to 2026,
+  from Wayback copies of the Ministry's own prayer-times page; the live site was unreachable from here. Only
+  the default city (Amman) is archived, because the selector uses POST. The rows fit Fajr 18, Isha 18, standard
+  Asr, sunrise -6, Maghrib +7 min, worst 1 min. With one city there is no out-of-sample test, so R2 and grade A;
+  10 cities move from C to A. The coordinator removed a second, "usage" copy of the operational quote, so that
+  one sentence is not counted twice. The page prints afternoon times in 12-hour form without AM/PM; the
+  conversion is confirmed by the fit.
