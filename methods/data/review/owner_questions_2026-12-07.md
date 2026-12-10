@@ -66,3 +66,7 @@ with the precaution listed separately?
 29. **Uzbekistan (D-048).** The Muslim Board's Tashkent header fits Fajr 15.5 and Isha 15.1 (Hanafi Asr) through
     mid-2026, but 3 dated rows from July, September and December 2026 differ by 3-5 min. Is there an
     announcement of a changed method? If you know of one, we can set `valid_from` and grade the new method.
+
+30. **Kazakhstan (D-049).** The Muftiate's API prints "imsak" about 10 min after "fajr" (Almaty, 1 Jan 2026: fajr
+    05:59, imsak 06:09). We record both as printed and fit "fajr". Which column marks the start of Fajr prayer
+    in Kazakh practice, and should Imsak be modelled separately?

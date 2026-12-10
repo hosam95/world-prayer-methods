@@ -620,3 +620,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   Standing rises from S3 to S2: the Board's post on its prayer-time bot is operational evidence, and
   namoz-vaqti.uz is an independent usage claim. The country stays C. Quote caveat: the homepage quote is that
   day's times, so a later fetch will not match it; the cached copy is the evidence.
+
+- **D-049** (2026-12-10) **Kazakhstan, Muftiate (a1).** The Muftiate's site muftyat.kz/namaz_times gets its
+  times from its own API (api.muftyat.kz/prayer-times/<year>/<lat>/<lng>, plain GET). The page states the times
+  are "calculated with the ҚМДБ methodology". The coordinates used are the Muftiate's own, from the city list on
+  its page (Almaty id 72; Aktobe). The local Qwen worker built 96 rows: Almaty and Aktobe, the 1st and 15th of
+  each month, 2025-2026. They fit Fajr 15, Isha 15, Hanafi Asr, worst 1 min. The out-of-sample test misses by
+  2 min (city-specific margins), so R2. The followed_by claim, a 2023 order unifying worship in all mosques,
+  does not name the timetable, so the grader treats the standing as self-description, S3. Grade B; 10 cities
+  move from C to B. The API prints an "imsak" column later than its "fajr"; this is recorded as printed and is
+  owner question 30.
+  Result: A 101, B 76, C 610, D 750.
