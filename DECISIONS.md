@@ -727,3 +727,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   kept, with a text_note, for a later two-reader transcription. The PDF says its times are in winter time (UTC+2)
   all year. On that basis the rows fit Fajr 18.1, Isha 17.9, standard Asr, sunrise -3, Maghrib +6, worst 2 min.
   This fit is a lead, not a grade. The 2013-2021 "taqweem" PDFs carry no prayer times.
+
+- **D-059** (2026-12-11) **Singapore, MUIS (a1).** MUIS publishes its timetable as an open dataset on data.gov.sg
+  (datastore API, plain GET). The local Qwen worker built 730 rows covering every day of 2025-2026. The coordinator
+  made two corrections:
+  - The worker had added a seasonal rule (Asr -1 min, 3-23 March 2026) fitted to the data. It is removed: seasonal
+    rules must be stated by a source. The pattern is kept in a note.
+  - An "operational" claim, "administration and management of mosques", does not name the timetable, so it is not
+    counted.
+  With every row, the best fit (Fajr 19.9, Isha 18.2, standard Asr, small offsets) misses by 2 min: R4, S3,
+  grade C. MUIS's stated method appears only in PDFs on muis.gov.sg/resources/islamic-calendar, now in the
+  Phase D queue.

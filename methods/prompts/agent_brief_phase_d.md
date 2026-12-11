@@ -54,3 +54,6 @@ large numbers of mosques follow, and grade each one on its own: its standing (S)
 - **SD (added 2026-12-10):** no producer page was reachable from here. ministryawqaf.org has expired; meteosudan.sd
   has no prayer section; suna-sd.net returns 403; the Fiqh Academy has no site. A source page would need to come
   from the owner or a browser fetch. Qwen's notes are in the 2026-12-10 coordinator log.
+
+- **SG (added 2026-12-11, D-059):** the MUIS islamic-calendar PDFs: a stated method, and any text saying mosques
+  use the timetable. Find out why Asr runs 2 min early on 10 days in March 2026.

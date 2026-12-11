@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "Majlis Ugama Islam Singapura (Islamic Religious Council of Singapore, MUIS)",
    "name_original": "Majlis Ugama Islam Singapura",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "religious_council",
    "authority_scope": "national",
    "scope": {
@@ -20,15 +20,113 @@
    "roles": {
     "computes": [],
     "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "publishes": [
+     {
+      "about": "timetable",
+      "source_url": "https://data.gov.sg/datasets/d_a6a206cba471fe04b62dd886ef5eaf22/view",
+      "source_type": "primary",
+      "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+      "quote": "This dataset provides the official Muslim prayer times in Singapore, consolidated from all available published timetables. It is updated annually following the release of the new Muslim prayer timetable.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-11",
+      "note": "MUIS's own description of its consolidated open dataset on data.gov.sg (publisher field of the dataset page: 'MUIS ( Majlis Ugama Islam Singapura )'). MUIS calling the data official is not usage evidence, hence kind 'table'."
+     },
+     {
+      "about": "timetable",
+      "source_url": "https://data.gov.sg/datasets/d_d441e7242e78efc566024dd5b0d9829c/view",
+      "source_type": "primary",
+      "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+      "quote": "Prayer times for muslim prayers in Singapore for 2026",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-11",
+      "note": "MUIS dataset page for the 2026 yearly timetable; the API response of this resource is the source of the 2026 rows in SG.a1.datagov_2025_2026.json."
+     },
+     {
+      "about": "timetable",
+      "source_url": "https://data.gov.sg/datasets/d_a6a206cba471fe04b62dd886ef5eaf22/view",
+      "source_type": "primary",
+      "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+      "quote": "Note that from 2026-01-01 onwards, timings are provided in 24 hour format.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-11",
+      "note": "Explains why the 2025 API prints unpadded 12-hour times without AM/PM while the 2026 API prints padded 24-hour times."
+     },
+     {
+      "about": "timetable",
+      "source_url": "https://data.gov.sg/datasets/d_e81ea2337599b674c4f645c1af93e0dc/view",
+      "source_type": "primary",
+      "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+      "quote": "Prayer times for muslim prayers in Singapore for 2025",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-11",
+      "note": "MUIS dataset page for the 2025 yearly timetable; the API response of this resource is the source of the 2025 rows in SG.a1.datagov_2025_2026.json."
+     }
+    ],
+    "followed_by": [
+     {
+      "about": "authority_scope",
+      "source_url": "https://www.muis.gov.sg/about-us/roles-and-functions/",
+      "source_type": "primary",
+      "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+      "quote": "Construction, development, administration and management of mosques",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "evidence_kind": null,
+      "retrieved_at": "2026-12-11",
+      "note": "MUIS's own statement that administering mosques is among its principal functions (state-run mosques, an operational example in params.md). Question for the owner: the page does not explicitly say these mosques use MUIS's prayer timetable; no MUIS page found that ties the taqvim to mosque practice, and no independent news usage claim found either. Downgrade to plain self-description if that is too generous.",
+      "coordinator_note": "D-059: says MUIS administers mosques, not that they use its timetable; not counted."
+     },
+     {
+      "about": "authority_scope",
+      "source_url": "https://www.muis.gov.sg/about-us/roles-and-functions/",
+      "source_type": "primary",
+      "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+      "quote": "Majlis Ugama Islam Singapura (MUIS), also known as the Islamic Religious Council of Singapore, was established as a statutory body in 1968 when the Administration of Muslim Law Act (AMLA) came into effect.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "retrieved_at": "2026-12-11",
+      "note": "Statutory basis of MUIS (AMLA). No evidence_kind: statutory status is not a sanction of the timetable. AMLA text not checked for a prayer-times provision (sso.agc.gov.sg fetch returned 404 for the guessed URL)."
+     }
+    ]
    },
    "valid_from": null,
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
-   "imported_from": "authority"
+   "imported_from": "authority",
+   "unsourced_pattern_note": {
+    "why": "D-059: removed from seasonal by the coordinator; seasonal rules must be stated by a source, not fitted.",
+    "removed": [
+     {
+      "name": "asr-2026-03-03-to-03-23",
+      "windows": [
+       {
+        "from": "2026-03-03",
+        "to": "2026-03-23"
+       }
+      ],
+      "offset_min": {
+       "asr": -1
+      },
+      "note": "Data-driven: in the 2026 dataset MUIS's printed Asar runs ~1 min earlier than the year-round model over 3-23 March 2026 (10 days at -2 min); from 24 March it returns to normal. No such shift in March 2025 (Ramadan 1446) or February 2026 (first half of Ramadan 1447), so no Ramadan explanation fits; cause unknown. With this rule every one of the 730 rows is within 1 min."
+     }
+    ]
+   }
   }
  ],
- "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."
+ "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet. Open points for SG: (1) no MUIS text found stating the calculation method (fitted model suggests Fajr ~20 deg, Isha ~18 deg, standard Asr, but nothing primary states it; the MUIS prayer-timetable PDFs on muis.gov.sg/resources/islamic-calendar/ were not transcribed per the brief - report URL+size to the owner); (2) no MUIS text found saying mosques follow its taqvim, and no independent news usage claim found - followed_by holds only MUIS's own mosque-administration statement."
 }
