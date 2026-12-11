@@ -383,7 +383,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-11T01:35:04Z",
+  "computed_at_utc": "2026-12-11T04:24:13Z",
   "country_tier": "T3",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -409,14 +409,13 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R3",
+    "reproduction": "R2",
     "reproduction_reasons": [
-     "fit over 1 month(s) and 7 rows (R2 needs 3 months and 5 rows)"
+     "own table reproduced within 1 min over 4 months"
     ],
-    "grade": "C",
+    "grade": "B",
     "model": {
      "validity": {
       "valid_from": null,
@@ -424,20 +423,23 @@
       "superseded_by": null
      },
      "table_sources": [
-      "https://www.monteislam.com/vaktija"
+      "https://web.archive.org/web/20261130042233id_/https://www.monteislam.com/vaktija",
+      "https://www.monteislam.com/vaktija?mjesto=podgorica&godina=2026&mjesec=3",
+      "https://www.monteislam.com/vaktija?mjesto=podgorica&godina=2026&mjesec=6",
+      "https://www.monteislam.com/vaktija?mjesto=podgorica&godina=2026&mjesec=9"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
-      "rounding": "nearest",
+      "rounding": "up",
       "offsets_min": {
        "sunrise": -8,
        "dhuhr": 1,
-       "maghrib": 8,
-       "asr": 0
+       "maghrib": 7,
+       "asr": -1
       },
-      "fajr_angle": 19.5,
-      "isha_angle": 17.8,
+      "fajr_angle": 19.4,
+      "isha_angle": 17.7,
       "isha_interval_min": null,
       "asr_school": "standard",
       "sun_epoch": "event",
@@ -447,147 +449,243 @@
       "high_latitude": "angle_based (praycalc default)"
      },
      "provenance": {
-      "fajr_angle": "stated_by_computer",
+      "fajr_angle": "fitted",
       "isha_angle": "fitted",
       "asr_school": "stated_by_computer",
       "offsets_min": "fitted",
       "rounding": "fitted"
      },
      "flags": [
-      "stated isha_angle 17.5 disagrees with the table beyond 1 min ({'isha': 2}); the fitted 17.8 is used"
+      "stated fajr_angle 19.5 disagrees with the table beyond 1 min ({'fajr': 2}); the fitted 19.4 is used",
+      "stated isha_angle 17.5 disagrees with the table beyond 1 min ({'isha': 2}); the fitted 17.7 is used"
      ],
      "tolerance_min": 1,
-     "rows": 7,
+     "rows": 121,
      "cities": [
       "ME/podgorica"
      ],
      "months": [
-      "2026-10"
+      "2026-03",
+      "2026-06",
+      "2026-09",
+      "2026-11"
      ],
      "seasons": [
+      "JJA",
+      "MAM",
       "SON"
      ],
      "own_table": true,
      "seasonal": [],
      "residuals": {
-      "worst": 1,
+      "worst": -1,
       "per_prayer": {
        "asr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 121,
+        "worst": 1,
+        "mean_abs": 0.45
        },
        "dhuhr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 121,
+        "worst": -1,
+        "mean_abs": 0.45
        },
        "fajr": {
-        "n": 7,
-        "worst": 1,
-        "mean_abs": 1.0
+        "n": 121,
+        "worst": -1,
+        "mean_abs": 0.2
        },
        "isha": {
-        "n": 7,
+        "n": 121,
         "worst": 1,
-        "mean_abs": 0.14
+        "mean_abs": 0.37
        },
        "maghrib": {
-        "n": 7,
+        "n": 121,
         "worst": 1,
-        "mean_abs": 0.14
+        "mean_abs": 0.58
        },
        "sunrise": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 121,
+        "worst": -1,
+        "mean_abs": 0.56
        }
       },
       "per_month": {
        "asr": {
-        "2026-10": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.55
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.4
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.4
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.47
         }
        },
        "dhuhr": {
-        "2026-10": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.55
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.53
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.3
         }
        },
        "fajr": {
-        "2026-10": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 1.0
+        "2026-03": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.47
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.03
         }
        },
        "isha": {
-        "2026-10": {
-         "n": 7,
+        "2026-03": {
+         "n": 31,
          "worst": 1,
-         "mean_abs": 0.14
+         "mean_abs": 0.55
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.47
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.1
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.37
         }
        },
        "maghrib": {
-        "2026-10": {
-         "n": 7,
+        "2026-03": {
+         "n": 31,
          "worst": 1,
-         "mean_abs": 0.14
+         "mean_abs": 0.71
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.4
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.57
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.63
         }
        },
        "sunrise": {
-        "2026-10": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.61
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.57
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.57
         }
        }
       },
       "per_city": {
        "asr": {
         "ME/podgorica": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 121,
+         "worst": 1,
+         "mean_abs": 0.45
         }
        },
        "dhuhr": {
         "ME/podgorica": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 121,
+         "worst": -1,
+         "mean_abs": 0.45
         }
        },
        "fajr": {
         "ME/podgorica": {
-         "n": 7,
-         "worst": 1,
-         "mean_abs": 1.0
+         "n": 121,
+         "worst": -1,
+         "mean_abs": 0.2
         }
        },
        "isha": {
         "ME/podgorica": {
-         "n": 7,
+         "n": 121,
          "worst": 1,
-         "mean_abs": 0.14
+         "mean_abs": 0.37
         }
        },
        "maghrib": {
         "ME/podgorica": {
-         "n": 7,
+         "n": 121,
          "worst": 1,
-         "mean_abs": 0.14
+         "mean_abs": 0.58
         }
        },
        "sunrise": {
         "ME/podgorica": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 121,
+         "worst": -1,
+         "mean_abs": 0.56
         }
        }
       }
@@ -682,8 +780,8 @@
    }
   ],
   "standing": "S3",
-  "reproduction": "R3",
-  "grade": "C",
+  "reproduction": "R2",
+  "grade": "B",
   "grade_reason": "weakest national timing source (a1)"
  },
  "overall_judgment": {

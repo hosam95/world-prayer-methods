@@ -57,3 +57,16 @@ large numbers of mosques follow, and grade each one on its own: its standing (S)
 
 - **SG (added 2026-12-11, D-059):** the MUIS islamic-calendar PDFs: a stated method, and any text saying mosques
   use the timetable. Find out why Asr runs 2 min early on 10 days in March 2026.
+- **TM a5 (added 2026-12-11, D-063):** OCR, needing two readings, of the Ramadan suhoor/iftar images on
+  turkmenportal.com/images/uploads/images/news/2023/03/15/ (Ashgabat, 732 KB; Dasoguz and three other velayats in
+  the same folder). Also Wayback copies of the 404 atavatan-turkmenistan.com 2022 PDFs
+  (wp-content/uploads/2022/03/ASGABAT-WE-AHAL-WELAYATY.pdf). The images do not name the issuer.
+- **MK a1 (added 2026-12-11, D-064):** OCR, needing two readings, of the BFI 2025 Imsakija image
+  bfi.mk/wp-content/uploads/2025/03/imsakije.jpg (394 KB). Also look for the printed Takvim (2023 onward) and any
+  public endpoint behind BFI's "Takvimi" app.
+- **BN a1 (added 2026-12-11, D-062):** MORA's Taqwim 2026 PDF (19.7 MB; needs the owner's download approval):
+  mora.gov.bn/wp-content/uploads/2026/11/TAQWIM-2026-%C2%A9PDI2025.pdf. It may state the method and its role.
+- **AF a1 (added 2026-12-11, D-065):** OCR, needing two readings, of the ministry's permanent Kabul tables
+  mohia.gov.af inline-images/1_2.jpg (Dari, 1.0 MB) and 2_2.jpg (Pashto, 0.7 MB). They are permanent tables for Kabul
+  and its districts; the dates in them need a printed calendar key. A Ja'fari sehri/iftar page also exists
+  (dr/اوقات-افطاری-و-سحری-جعفری).

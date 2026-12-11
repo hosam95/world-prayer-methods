@@ -751,3 +751,97 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - An "operational" quote about a planned campaign to introduce the calendar is not counted.
   - islam.gov.bh returns 403 to our fetcher. Adding it to DEFAULT_UA_DOMAINS was blocked by the permission check,
     so that waits for the owner. Until then the PDF is not cached, the rows do not count, and Bahrain stays C.
+
+- **D-061** (2026-12-11) **Montenegro.** Researched by a Claude subagent and checked by the coordinator. The Islamic
+  Community's portal (monteislam.com/vaktija) prints monthly tables for Podgorica: 152 text rows from 2026-03, 06,
+  09 and 12 (live pages) and 2026-11 (Wayback). The rows that are cached and count cover 4 months. The page states
+  its method: Fajr 19.5, Isha 17.5, standard Asr, and that the times match the official printed takvim, which was
+  not found online. The fit is Fajr 19.4, Isha 17.7, standard Asr, with unstated offsets (sunrise -8, Dhuhr +1,
+  Asr -1, Maghrib +7), worst 1 min. The other 11 towns are Podgorica plus fixed minutes, so they are left out. The
+  body naming its own takvim as authoritative is recorded with no evidence_kind (owner question 34). No independent
+  usage was found. Result: S3 R2, grade B.
+
+- **D-062** (2026-12-11) **Brunei.** Researched by a Claude subagent and checked by the coordinator. MORA's own
+  data endpoint behind its homepage widget gives all 365 days of 2026 for the national table: 365 text rows, one
+  JSON response. The rows print a date but no place. The place comes from MORA's printed rule on its archived
+  prayer-time page: one national table, add 3 min for Belait and 1 min for Tutong. Bandar Seri Begawan (Brunei-Muara)
+  therefore takes the base times; this is cited, not inferred (owner question 35).
+  - Three records whose Gregorian date contradicts their own printed Hijri date, and whose times copy another day,
+    are kept under `held_rows` with that reason. The dates are not reliably printed (D-045), so this is not D-048
+    filtering.
+  - Six cells that are not times at all (e.g. '69.11', '741', or an Asr equal to Maghrib) are kept as
+    `<field>_printed`.
+  - Every other row is kept, including Zohor 12.06 on 2026-12-14 (neighbours 12.15-12.16) and Syuruk 6.14 on
+    2026-08-11. The minimax fit therefore misses by 5 min: R4. Without those two cells it would be Fajr 20, Isha 18,
+    standard Asr, worst 2 min. Whether they are misprints is owner question 35.
+  - Standing has only MORA's own table and place-rule claims: S3, grade C. MORA's 19.7 MB Taqwim 2026 PDF was not
+    fetched (download approval needed). The mufti.gov.bn widget shows different times (a mosque plugin) and is not a
+    source.
+
+- **D-063** (2026-12-11) **Turkmenistan.** Researched by a Claude subagent. The Muftiate has no website, and no
+  year-round daily table was found online. The only Turkmen tables are Ramadan suhoor/iftar images per velayat on
+  turkmenportal.com (queued for Phase D OCR). Sources: a5 (Muftiate) is state_religious, with a secondary table
+  claim; Turkmenportal is added as s1, a reposting outlet that does not name the issuer. The subagent marked as
+  operational a government-site quote that the state operator sends the Muftiate-approved fasting schedule by SMS.
+  The coordinator removed the kind: distributing a Ramadan schedule is not mosques using the daily table (owner
+  question 37). Turkmenistan stays C/D with no table.
+
+- **D-064** (2026-12-11) **North Macedonia.** Researched by a Claude subagent. The Islamic Religious Community (BFI)
+  is chartered_traditional and has 6 primary claims. One is a computes claim: the Takvim is used to calculate the
+  five times. Four are publishes claims of kind table: the 2023 Takvim, which is available at muftiates and
+  mosques; the Ulema association's Imsakija; and the live widget. BFI's statement that the Takvim and Imsakija are
+  its "exclusive competence" is recorded with no kind (owner question 34). The only text times, the bfi.mk widget,
+  print the place but no date, so no rows are taken (D-045). The two widget readings disagree with each other, by
+  up to 24 min at Dhuhr, so the page may be cached. They are kept in scratch only. The Imsakija image is queued for
+  Phase D. North Macedonia is unchanged: S3, no table.
+
+- **D-065** (2026-12-11) **Afghanistan.** Researched by a Claude subagent. The Ministry of Hajj and Religious Affairs
+  (mohia.gov.af) is now state_religious, with 4 primary claims of kind table: a Ramadan 1447 page saying it prepares
+  and distributes sehri/iftar tables "based on religious information and astronomical calculation", which states no
+  values and is about Ramadan; and three permanent Kabul table pages. Every table is an image or a scanned PDF, so
+  no rows are taken; the two permanent-table images are queued for Phase D OCR. Bakhtar returned 403 and
+  afghanistan.af computes its own times (not a reposting). One scanned PDF of 10.1 MB was fetched before its size
+  was known, slightly over the 10 MB limit; it stays in the gitignored scratch folder. Afghanistan is unchanged.
+
+- **D-066** (2026-12-11) **Bangladesh: the Foundation's earlier permanent table.** Researched by a Claude subagent.
+  The Islamic Foundation's old portal had a perpetual Dhaka schedule (text PDF, 6 days a month, archived
+  2020-04-24). It is now recorded as s1, the same producer's earlier edition. Its footnote states +3 min on Fajr,
+  Dhuhr and Maghrib, and a district rule. Following the Syria precedent, s1 is history (valid_to 2025-02-27,
+  superseded_by a1). The reason is that the committee decision already cited on a1 dropped the precautions for
+  Sehri, the Fajr adhan and Iftar. Whether Dhuhr, Asr and Isha also changed is owner question 38.
+  - The table, BD.s1.permanent_dhaka.json, has 71 rows. The PDF prints no year, so the rows are dated 2026 as
+    IN.a3 is. One "30 February" row is held as a non-date. None of the rows count yet, because `row_in_text` does
+    not accept this PDF's layout: "h-mm" times with sunrise printed last. Widening the checker for a declared
+    printed column order is left for later, and gains no grade now. Even with every row, one cell (24 June Maghrib
+    "5-53" between 6-51 and 6-53) makes the fit miss by 44 min. That cell is kept (D-048).
+  - Without that cell the fit would be Fajr 17.6, Isha 18.5, Hanafi Asr, worst 2 min.
+  Bangladesh a1 is unchanged: S3 R3, grade C.
+
+- **D-067** (2026-12-11) **Nigeria.** Researched by a Claude subagent. No printed text table was found for NSCIA
+  (a2) or any other national producer.
+  - a1 (prayertimesnigeria.com) states its method in its own JS bundle (Wayback copy): MWL, Fajr 18, Isha 17,
+    Shafi'i Asr. This is a primary method claim. The site computes in the browser, so no page text holds rows, and
+    it stays R4.
+  - NSCIA's 2022 homepage widget relayed AlAdhan method=3 (MWL) for seven cities. This is a method claim and a
+    table claim under publishes, not computes. The widget is gone, but no source dates its removal, so no valid_to
+    is set.
+  - Every NSCIA and Sultanate result about timing was moon sighting or Eid, so none is used.
+  Nigeria is unchanged.
+
+- **D-068** (2026-12-11) **North Macedonia: the 2025 Imsakija image is transcribed but held back (D-045).** A
+  Claude subagent read BFI's Ramadan 2025 Imsakija (bfi.mk, JPEG) twice, from the full image and from fresh 2x
+  crops. The two readings agree in every cell: 29 rows, 1-29 March 2025, with the dates printed.
+  - No city is printed for the table. The subagent took it as Skopje because the side box gives minute differences
+    for 16 towns but none for Skopje, and the footer address is in Shkup. That is an inference, not a printed place,
+    so the coordinator moved the table to scratch (claude_mk_ocr/) instead of tables/ (owner question 40).
+  - As printed, Sabahu is always sunrise - 30 min. Imsaku fits Fajr 19.0 and Isha 17.9 with standard Asr and
+    offsets of sunrise -4, Dhuhr +7, Asr +4 and Maghrib +6, worst 1 min. The same Imsaku/Sabahu question is open
+    for Kosovo (owner question 34).
+
+- **D-069** (2026-12-11) **Maldives.** Researched by the local Qwen worker. The Ministry of Islamic Affairs
+  (islamicaffairs.gov.mv) answers 403 to every path. The Wayback index of the domain has no prayer-times page, and
+  the official app bundles static data, so there is no table. a1 is state_religious. The worker added two claims,
+  the ministry's announcement and an edition.mv report, that it standardised the interval between adhan and iqama
+  in all mosques. These are about congregation timing, not the daily table, so the coordinator removed their kinds.
+  Process note: the worker also tried a browser-impersonating client (curl_cffi) against the 403. That is outside
+  the spec, which says plain requests, and it failed. Future specs say no impersonation. The Maldives is unchanged.

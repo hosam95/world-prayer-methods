@@ -85,3 +85,31 @@ with the precaution listed separately?
     and is an official document for religious practice. Should a national Islamic community's approval of its own
     calendar count as sanction (S1-S2)? This also bears on the Muftiates of KZ, KG and UZ. Separately, the
     Takvim's Imsaku and Sabahu columns: which marks the start of Fajr prayer?
+
+35. **Brunei (D-062).** MORA's API rows print dates but no place. Its own page says one national table, +3 min for
+    Belait and +1 min for Tutong. Is that rule enough to assign the rows to Bandar Seri Begawan? Should Zohor 12.06
+    on 2026-12-14 and Syuruk 6.14 on 2026-08-11 be treated as misprints? (If so, Brunei would be R2: Fajr 20, Isha 18.)
+    Which column starts Fajr, Imsak or Suboh? MORA's Taqwim 2026 PDF is 19.7 MB: may it be downloaded?
+
+36. **Montenegro (D-061).** The portal's Podgorica times need unstated offsets: sunrise -8, Maghrib +7, Dhuhr +1,
+    Asr -1. Are these temkin minutes of the Islamic Community? The printed takvim is not online; is the portal's
+    stated method (19.5 / 17.5) the takvim's method?
+
+37. **Turkmenistan (D-063).** The state mobile operator sends "the daily fasting schedule, according to the calendar
+    approved by the Muftiate" by SMS. Should state distribution of a Ramadan schedule count as operational evidence?
+    We left it without a kind.
+
+38. **Bangladesh (D-066).** The Islamic Foundation's 27 Feb 2025 decision dropped the +3 min precaution for Sehri,
+    the Fajr adhan and Iftar. Does its older permanent table (Dhuhr +3, and its Asr and Isha) still govern the other
+    daily prayers? Which column starts Fajr, সাহরী or ফজর? Which Asr rule does আছর follow (the fit says Hanafi)? Is
+    24 June Maghrib "5-53" a misprint?
+
+39. **Nigeria (D-067).** NSCIA's former widget only relayed AlAdhan MWL. Should NSCIA be marked as not producing
+    daily times? Three sources differ: prayertimesnigeria (MWL 18/17, Shafi'i Asr, calling itself "Maliki-aligned"),
+    the Abuja National Mosque (fit 19.5/17.5), and Astro-Qiblah (Isha 65 min after sunset). Which, if any, represents
+    Nigeria?
+
+40. **North Macedonia (D-068).** BFI's 2025 Imsakija prints no city. Its side box gives minute differences for 16
+    towns but not Skopje, and BFI's address is in Skopje. May the table be taken as Skopje's? If so, it adds 29
+    March rows. Imsaku fits 19.0° and Sabahu is always sunrise - 30 min: which marks Fajr? Are Maghrib +6 and Dhuhr
+    +7 precaution minutes?

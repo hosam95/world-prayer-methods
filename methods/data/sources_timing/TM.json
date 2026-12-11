@@ -55,7 +55,7 @@
    "id": "a3",
    "name": "T.C. Diyanet İşleri Başkanlığı (Presidency of Religious Affairs of Türkiye), publishes its own timetables for Turkmen cities",
    "name_original": "T.C. Diyanet İşleri Başkanlığı",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "ministry",
    "authority_scope": "community",
    "scope": {
@@ -80,7 +80,7 @@
    "id": "a4",
    "name": "Namaz wagty (mobile app, Google Play package com.akyolnm), not an authority",
    "name_original": "Namaz wagty",
-   "type": null,
+   "type": "community",
    "authority_type": "other",
    "authority_scope": "community",
    "scope": {
@@ -105,7 +105,7 @@
    "id": "a5",
    "name": "Muftiate of Turkmenistan (head of the country's Muslim clergy)",
    "name_original": "Türkmenistanyň Müftiligi",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "religious_council",
    "authority_scope": "national",
    "scope": {
@@ -117,14 +117,91 @@
    "roles": {
     "computes": [],
     "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "publishes": [
+     {
+      "source_url": "https://turkmenportal.com/en/blog/35702/turkmenistan-prepares-to-meet-ramadan",
+      "quote": "The beginning of the month of Ramadan is determined by the main mufti of Turkmenistan, and a calendar (schedule) of fasting is published.",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "source_type": "secondary",
+      "publisher": "Turkmenportal (private news portal, Ashgabat)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-11"
+     }
+    ],
+    "followed_by": [
+     {
+      "source_url": "https://turkmenistan.gov.tm/en/post/61949/oraza-new-service-mobile-operator-turkmenistan",
+      "quote": "With the help of a free USSD command, users will be able to receive mailings of the daily fasting schedule, according to the calendar approved by the Muftiate of Turkmenistan.",
+      "quote_language": "en",
+      "quote_gloss_en": "State news portal: the state mobile operator Altyn Asyr (TM CELL) sends the daily Oraza (Ramadan) fasting schedule per velayat, per the Muftiate-approved calendar. About the Ramadan suhoor/iftar schedule only, not a year-round prayer table.",
+      "source_type": "secondary",
+      "publisher": "turkmenistan.gov.tm (state news agency TDH portal); same text on afghanistan.tmembassy.gov.tm/en/news/95290",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": null,
+      "retrieved_at": "2026-12-11",
+      "kind_note": "Coordinator (D-063): SMS distribution of the Muftiate-approved Ramadan fasting schedule by the state operator is dissemination, not use of the daily prayer table by mosques; kind left empty pending owner question 37."
+     }
+    ]
    },
    "valid_from": null,
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
    "imported_from": "authority"
+  },
+  {
+   "id": "s1",
+   "name": "Turkmenportal (news portal, Ashgabat), reposts per-velayat Ramadan suhoor/iftar schedules as images; the issuer is not named in its printed text",
+   "name_original": "Turkmenportal",
+   "type": null,
+   "authority_type": "other",
+   "authority_scope": "national",
+   "scope": {
+    "level": "country",
+    "regions": [],
+    "cities": [],
+    "community": null
+   },
+   "roles": {
+    "computes": [],
+    "sanctions": [],
+    "publishes": [
+     {
+      "source_url": "https://turkmenportal.com/ru/articles/1552",
+      "quote": "Расписание сухуров и ифтаров в пост Рамадан 2023 года (для Ашхабада и Ахалского велаята)",
+      "quote_language": "ru",
+      "quote_gloss_en": "Schedule of suhoors and iftars during the Ramadan fast 2023 (for Ashgabat and Ahal velayat). The table itself is an image (Ramadan kalendar 2023 Ashgabat.jpg, 732 KB); the page does not say who issued it.",
+      "source_type": "secondary",
+      "publisher": "Turkmenportal",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-11"
+     },
+     {
+      "source_url": "https://turkmenportal.com/en/blog/35702/turkmenistan-prepares-to-meet-ramadan",
+      "quote": "Ramadan calendar of suhoor time and iftar time for Turkmenistan (2021)",
+      "quote_language": "en",
+      "quote_gloss_en": "Download link for the 2021 Ramadan suhoor/iftar calendar (file not fetched).",
+      "source_type": "secondary",
+      "publisher": "Turkmenportal",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-11"
+     }
+    ],
+    "followed_by": []
+   },
+   "valid_from": null,
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research"
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."
