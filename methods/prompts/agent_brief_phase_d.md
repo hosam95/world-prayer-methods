@@ -70,3 +70,6 @@ large numbers of mosques follow, and grade each one on its own: its standing (S)
   mohia.gov.af inline-images/1_2.jpg (Dari, 1.0 MB) and 2_2.jpg (Pashto, 0.7 MB). They are permanent tables for Kabul
   and its districts; the dates in them need a printed calendar key. A Ja'fari sehri/iftar page also exists
   (dr/اوقات-افطاری-و-سحری-جعفری).
+- **SO a2 (added 2026-12-11, D-072):** the Somaliland ministry's 2025-03-04 gallery photos
+  (govsomaliland.org/uploads/files/2025/03/2025-03-04-05-47-2*.jpg, 15 images, sizes unknown). They may show the
+  Ramadan 2025 Hargeisa timetable; check the size first, then do two-reader OCR.

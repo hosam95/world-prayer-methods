@@ -863,3 +863,31 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   not the Muftiate. Much of the table follows fixed rules: Ertir namazy = imsak + 40, Öýle fixed at 13:30,
   Ikindi = iftar - 100, Ýassy = iftar + 80, iftar about 13.5 min after sunset. The fit misses by 19 min: s1 is R4,
   grade C. Turkmenistan's authorities are unchanged.
+
+- **D-072** (2026-12-11) **Somalia.** Researched by a Claude subagent. No printed text table was found.
+  - The federal ministry (a1) answers 403, and its archived prayer-times category is a maintenance page.
+  - The Somaliland ministry (a2, state_religious) reported that the minister handed the Ramadan 2025 prayer
+    timetable ("Jadwalka Salaadaha") to Hargeisa's imams. This is kept as operational: a full prayer timetable
+    given to mosque imams, unlike Turkmenistan's SMS fasting schedule for the public (D-063) and unlike the Eid
+    and Ramadan-start rule. The coordinator treats it as an interpretation, owner question 43.
+  - A 2020 item on "unifying the call to prayers" names no calendar, so it has no kind.
+  The 2025 timetable may exist only in gallery photos on that page, which are queued for Phase D OCR. Somalia is
+  unchanged.
+
+- **D-073** (2026-12-11) **Yemen and Senegal.**
+  - *Yemen*, by a Claude subagent. Both authorities are recorded neutrally as state_religious: a1, the Aden
+    ministry (yemenawqaf.org), and a2, the Sanaa authority (awqaf.ye).
+    - a1 prints a monthly Aden table "prepared by" a named astronomer, with the printed coordinates: 61 text rows
+      for Nov (Wayback) and Dec 2026 (live). It fits Fajr 16.4, Isha 17.0, standard Asr, Dhuhr +2, worst 1 min.
+      Its 12-hour times without ص/م are converted to 24-hour.
+    - a2 gives one homepage row for Sanaa (Wayback).
+    - Other cities and months need a Livewire POST, and awqaf.ye refused connections. Each body describing its
+      own table as the official reference is recorded with no kind (owner question 34).
+  - *Senegal*, by the local Qwen worker. CERFI's monthly Dakar PDFs (text layer) give 184 rows over 6 months. The
+    sheets print no year, so the rows are dated as a perpetual table, as IN.a3 is. They fit Fajr 18,
+    Isha = Maghrib + 62, standard Asr, worst -5 min on Fajr at the equinoxes: R4. No seasonal rule is added (owner
+    question 44). The coordinator made two corrections:
+    - valid_from 2011-06-29 is removed. The sheets cite a 2011 imams' seminar as the source of the times, not an
+      effective date.
+    - CERFI's own printed iqama guidance ("Début de la prière dans les Mosquées après l'appel ...") is not counted
+      as operational.

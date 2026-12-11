@@ -121,3 +121,13 @@ with the precaution listed separately?
 42. **Turkmenistan (D-071).** In the 2023 Ashgabat Ramadan image, is "Ertir namazy" (imsak + 40) the Fajr start or
     a recommended prayer time? Are the fixed Öýle 13:30, Ikindi = iftar - 100 and Ýassy = iftar + 80 intended
     congregation times? Is iftar at about sunset + 13.5 min a precaution? The image does not name its issuer.
+
+43. **Somalia (D-072).** The Somaliland ministry handed its Ramadan prayer timetable to Hargeisa's imams. Should
+    that count as operational evidence (we kept it so), given there is no explicit instruction to follow it?
+
+44. **Senegal (D-073).** CERFI's Dakar Fajar column matches no single angle: it is 5 min early at the equinoxes and
+    5 min late at the solstices against 18°. The sheets cite a 2011 "Séminaire des Imams" as their source. Is the
+    seminar's rule known? Suba (Fajar + 15) and Guêwé (Timis + 60) are fixed intervals: are they prayer starts or
+    recommended times?
+45. **Yemen (D-073).** Sanaa's homepage row fits Dhuhr and Maghrib +10 min. Is that a precaution or an elevation
+    effect (about 2,250 m)? Do the Aden ministry's times include precaution minutes?
