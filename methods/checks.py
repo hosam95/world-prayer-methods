@@ -733,7 +733,11 @@ def row_in_text(row, page_text, max_gap=80):
         return True
     # hour and minute in separate columns (Bosnian takvim): the six times must follow each other with only spaces between (D-031)
     spaced = r"[ \t]{1,12}".join(_time_pattern(row[k], r"[ \t]+") for k in keys)
-    return re.search(spaced, t) is not None
+    if re.search(spaced, t) is not None:
+        return True
+    # a right-to-left table extracted in visual order: the same printed row, times in exact reverse prayer order (D-060)
+    rtl = (".{0,%d}?" % max_gap).join(_time_pattern(row[k]) for k in reversed(keys))
+    return len(keys) >= 4 and re.search(rtl, t, re.S) is not None
 
 
 def t1_summary(diffs, rows_verified, school_stated, school_best):

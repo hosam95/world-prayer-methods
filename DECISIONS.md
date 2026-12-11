@@ -738,3 +738,16 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   With every row, the best fit (Fajr 19.9, Isha 18.2, standard Asr, small offsets) misses by 2 min: R4, S3,
   grade C. MUIS's stated method appears only in PDFs on muis.gov.sg/resources/islamic-calendar, now in the
   Phase D queue.
+
+- **D-060** (2026-12-11) **Right-to-left text rows; Bahrain.** `checks.row_in_text` now also accepts a row whose times
+  (at least four) occur in exact reverse prayer order. A right-to-left table extracted in visual order is the same
+  printed row, so the evidence is as strong as a forward match; scrambled orders still fail (tests in
+  test_d060.py). Bahrain: the Supreme Council's 1442 AH calendar (islam.gov.bh, text PDF) gives 354 rows, and the
+  local Qwen worker added the ministry as research source s1. Its page on almajles.gov.bh states the method: Isha
+  at Maghrib + 90 min instead of 18°, and two reference locations. The rows fit Fajr 18, Isha Maghrib + 90/91, and
+  standard Asr, worst 1 min. The coordinator made three corrections:
+  - The worker had labelled the rows as a two-reader OCR table, with invented "claude-BH" transcriber ids. Both
+    readings were the same pypdf text, so the table is now "text", checked under the new rule.
+  - An "operational" quote about a planned campaign to introduce the calendar is not counted.
+  - islam.gov.bh returns 403 to our fetcher. Adding it to DEFAULT_UA_DOMAINS was blocked by the permission check,
+    so that waits for the owner. Until then the PDF is not cached, the rows do not count, and Bahrain stays C.
