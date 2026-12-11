@@ -1121,7 +1121,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-11T04:24:18Z",
+  "computed_at_utc": "2026-12-11T04:31:51Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2, a5)",
   "authorities": {
@@ -1952,6 +1952,10 @@
     "from_city": "TM/turkmenbashy"
    }
   ],
+  "standing": "S3",
+  "reproduction": "R4",
+  "grade": "C",
+  "grade_reason": "weakest national timing source (a1, a2, a5)",
   "timing_sources": {
    "s1": {
     "standing": "S3",
@@ -1960,17 +1964,219 @@
     ],
     "reproduction": "R4",
     "reproduction_reasons": [
+     "the fitted model misses the table by 19 min (tolerance 1)",
      "no usable model"
     ],
     "grade": "C",
-    "model": null,
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://turkmenportal.com/images/uploads/images/news/2023/03/15/Ramadan%20kalendar%202023%20Ashgabat.jpg"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "up",
+      "offsets_min": {
+       "sunrise": -2,
+       "dhuhr": 10,
+       "maghrib": 0,
+       "asr": 10
+      },
+      "fajr_angle": 14.6,
+      "isha_angle": null,
+      "isha_interval_min": 93,
+      "asr_school": "hanafi",
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": 3.3,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_interval_min": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 29,
+     "cities": [
+      "TM/asgabat-ashgabat"
+     ],
+     "months": [
+      "2023-03",
+      "2023-04"
+     ],
+     "seasons": [
+      "MAM"
+     ],
+     "own_table": false,
+     "seasonal": [],
+     "residuals": {
+      "worst": 19,
+      "per_prayer": {
+       "asr": {
+        "n": 29,
+        "worst": 19,
+        "mean_abs": 14.0
+       },
+       "dhuhr": {
+        "n": 29,
+        "worst": 14,
+        "mean_abs": 10.41
+       },
+       "fajr": {
+        "n": 29,
+        "worst": 3,
+        "mean_abs": 1.24
+       },
+       "isha": {
+        "n": 29,
+        "worst": -13,
+        "mean_abs": 12.9
+       },
+       "maghrib": {
+        "n": 29,
+        "worst": 1,
+        "mean_abs": 0.1
+       },
+       "sunrise": {
+        "n": 29,
+        "worst": -1,
+        "mean_abs": 0.41
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2023-03": {
+         "n": 9,
+         "worst": 12,
+         "mean_abs": 10.56
+        },
+        "2023-04": {
+         "n": 20,
+         "worst": 19,
+         "mean_abs": 15.55
+        }
+       },
+       "dhuhr": {
+        "2023-03": {
+         "n": 9,
+         "worst": 9,
+         "mean_abs": 7.56
+        },
+        "2023-04": {
+         "n": 20,
+         "worst": 14,
+         "mean_abs": 11.7
+        }
+       },
+       "fajr": {
+        "2023-03": {
+         "n": 9,
+         "worst": -2,
+         "mean_abs": 1.56
+        },
+        "2023-04": {
+         "n": 20,
+         "worst": 3,
+         "mean_abs": 1.1
+        }
+       },
+       "isha": {
+        "2023-03": {
+         "n": 9,
+         "worst": -13,
+         "mean_abs": 12.89
+        },
+        "2023-04": {
+         "n": 20,
+         "worst": -13,
+         "mean_abs": 12.9
+        }
+       },
+       "maghrib": {
+        "2023-03": {
+         "n": 9,
+         "worst": 1,
+         "mean_abs": 0.11
+        },
+        "2023-04": {
+         "n": 20,
+         "worst": 1,
+         "mean_abs": 0.1
+        }
+       },
+       "sunrise": {
+        "2023-03": {
+         "n": 9,
+         "worst": -1,
+         "mean_abs": 0.56
+        },
+        "2023-04": {
+         "n": 20,
+         "worst": -1,
+         "mean_abs": 0.35
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "TM/asgabat-ashgabat": {
+         "n": 29,
+         "worst": 19,
+         "mean_abs": 14.0
+        }
+       },
+       "dhuhr": {
+        "TM/asgabat-ashgabat": {
+         "n": 29,
+         "worst": 14,
+         "mean_abs": 10.41
+        }
+       },
+       "fajr": {
+        "TM/asgabat-ashgabat": {
+         "n": 29,
+         "worst": 3,
+         "mean_abs": 1.24
+        }
+       },
+       "isha": {
+        "TM/asgabat-ashgabat": {
+         "n": 29,
+         "worst": -13,
+         "mean_abs": 12.9
+        }
+       },
+       "maghrib": {
+        "TM/asgabat-ashgabat": {
+         "n": 29,
+         "worst": 1,
+         "mean_abs": 0.1
+        }
+       },
+       "sunrise": {
+        "TM/asgabat-ashgabat": {
+         "n": 29,
+         "worst": -1,
+         "mean_abs": 0.41
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    },
     "name": "Turkmenportal (news portal, Ashgabat), reposts per-velayat Ramadan suhoor/iftar schedules as images; the issuer is not named in its printed text"
    }
-  },
-  "standing": "S3",
-  "reproduction": "R4",
-  "grade": "C",
-  "grade_reason": "weakest national timing source (a1, a2, a5)"
+  }
  },
  "overall_judgment": {
   "agreement": "contested",

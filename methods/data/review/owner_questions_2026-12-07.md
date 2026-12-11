@@ -113,3 +113,11 @@ with the precaution listed separately?
     towns but not Skopje, and BFI's address is in Skopje. May the table be taken as Skopje's? If so, it adds 29
     March rows. Imsaku fits 19.0° and Sabahu is always sunrise - 30 min: which marks Fajr? Are Maghrib +6 and Dhuhr
     +7 precaution minutes?
+
+41. **Afghanistan (D-070).** The Kabul permanent table: confirm the 4 cells settled by a third look (5 Asad Isha
+    8:32, 7 Qaws Isha 6:12, 5 Jadi Isha 6:24, 9 Dalw Asr 3:43). Is Maghrib +4 min a precaution? The fit implies
+    Hanafi Asr, but the sheet does not say. Asr is printed flat at 4:35 for 1-13 Sawr. Is that a printing choice?
+
+42. **Turkmenistan (D-071).** In the 2023 Ashgabat Ramadan image, is "Ertir namazy" (imsak + 40) the Fajr start or
+    a recommended prayer time? Are the fixed Öýle 13:30, Ikindi = iftar - 100 and Ýassy = iftar + 80 intended
+    congregation times? Is iftar at about sunset + 13.5 min a precaution? The image does not name its issuer.

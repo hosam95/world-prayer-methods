@@ -845,3 +845,21 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   in all mosques. These are about congregation timing, not the daily table, so the coordinator removed their kinds.
   Process note: the worker also tried a browser-impersonating client (curl_cffi) against the 403. That is outside
   the spec, which says plain requests, and it failed. Future specs say no impersonation. The Maldives is unchanged.
+
+- **D-070** (2026-12-11) **Afghanistan: the ministry's permanent Kabul table, transcribed.** A Claude subagent read
+  mohia.gov.af's Dari image twice and used the Pashto copy for third looks: 365 rows. The readings disagree on 4 of
+  2,190 cells, and those rows keep both readings and stay out of the fit until confirmed (owner question 41).
+  - The sheet prints Solar Hijri day and month with no year. Each printed day is used once and dated in 2026 by
+    the standard calendar, as IN.a3 is. Times are printed in 12-hour form without am/pm; +12 h is applied to Asr,
+    Maghrib and Isha.
+  - The place is printed as Kabul centre, out to 20 km.
+  - The fit is Fajr 17.9, Isha 18.3, Hanafi Asr, Dhuhr +1, Maghrib +4, nearest rounding, worst -5 min (Asr printed
+    flat at 4:35 for 1-13 Sawr in both readings). The sheet states no method.
+  Result: S3 R4, grade C, unchanged.
+
+- **D-071** (2026-12-11) **Turkmenistan: the Turkmenportal Ramadan 2023 Ashgabat image, transcribed.** A Claude
+  subagent read it twice, with no disagreements: 29 rows, 23 March to 20 April 2023. The dates and the place
+  ("Aşgabat şäheri we Ahal welaýaty") are printed. No issuer is printed, so the rows go under research source s1,
+  not the Muftiate. Much of the table follows fixed rules: Ertir namazy = imsak + 40, Öýle fixed at 13:30,
+  Ikindi = iftar - 100, Ýassy = iftar + 80, iftar about 13.5 min after sunset. The fit misses by 19 min: s1 is R4,
+  grade C. Turkmenistan's authorities are unchanged.
