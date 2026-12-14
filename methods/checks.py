@@ -720,7 +720,7 @@ def _time_pattern(hhmm, sep=r"[:.]"):
     return r"(?<!\d)(?:" + "|".join(sorted(hours, key=len, reverse=True)) + r")" + sep + mins + r"(?!\d)"
 
 
-def row_in_text(row, page_text, max_gap=80):
+def row_in_text(row, page_text, max_gap=80, printed_order=None):
     """True when the row's times (six, or those the table has) occur in the page in prayer order, each within max_gap characters of
     the previous one (a printed row of the table). Eastern digits are normalised; 'HH.MM', unpadded hours and
     12-hour clocks are accepted."""
@@ -737,7 +737,16 @@ def row_in_text(row, page_text, max_gap=80):
         return True
     # a right-to-left table extracted in visual order: the same printed row, times in exact reverse prayer order (D-060)
     rtl = (".{0,%d}?" % max_gap).join(_time_pattern(row[k]) for k in reversed(keys))
-    return len(keys) >= 4 and re.search(rtl, t, re.S) is not None
+    if len(keys) >= 4 and re.search(rtl, t, re.S) is not None:
+        return True
+    # a table whose columns are printed in another order (e.g. sunrise last), declared by the table file as
+    # `printed_order`, with "h-mm" accepted as a separator: the same printed row read in its own order (D-074)
+    if printed_order:
+        order = [k for k in printed_order if k in keys]
+        if len(order) >= 4 and len(order) == len(keys):
+            declared = (".{0,%d}?" % max_gap).join(_time_pattern(row[k], r"[:.\-]") for k in order)
+            return re.search(declared, t, re.S) is not None
+    return False
 
 
 def t1_summary(diffs, rows_verified, school_stated, school_best):

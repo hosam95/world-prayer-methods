@@ -257,7 +257,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-11T04:56:59Z",
+  "computed_at_utc": "2026-12-14T08:58:38Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -283,15 +283,499 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R4",
+    "reproduction": "R3",
     "reproduction_reasons": [
-     "no usable model"
+     "1 season(s); R1 needs 3",
+     "out-of-sample test beyond 1 min when trained on ['MR/atar', 'MR/kaedi', 'MR/kiffa', 'MR/nema', 'MR/nouadhibou', 'MR/nouakchott', 'MR/zouerat']",
+     "fit over 2 month(s) and 197 rows (R2 needs 3 months and 5 rows)"
     ],
     "grade": "C",
-    "model": null
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://web.archive.org/web/20240711135731id_/http://www.affairesislamiques.gov.mr/sites/default/files/sites/default/files/%D8%A5%D9%85%D8%B3%D9%83%D8%A7%D9%8A%D8%A9%20%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84...pdf"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "up",
+      "offsets_min": {
+       "sunrise": -2,
+       "dhuhr": 0,
+       "maghrib": 2,
+       "asr": 0
+      },
+      "fajr_angle": 19.5,
+      "isha_angle": 17.4,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "sun_epoch": "day_start",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 197,
+     "cities": [
+      "MR/atar",
+      "MR/kaedi",
+      "MR/kiffa",
+      "MR/nema",
+      "MR/nouadhibou",
+      "MR/nouakchott",
+      "MR/zouerat"
+     ],
+     "months": [
+      "2024-03",
+      "2024-04"
+     ],
+     "seasons": [
+      "MAM"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": 1,
+      "per_prayer": {
+       "asr": {
+        "n": 197,
+        "worst": -1,
+        "mean_abs": 0.3
+       },
+       "dhuhr": {
+        "n": 197,
+        "worst": -1,
+        "mean_abs": 0.26
+       },
+       "fajr": {
+        "n": 197,
+        "worst": 1,
+        "mean_abs": 0.05
+       },
+       "isha": {
+        "n": 197,
+        "worst": -1,
+        "mean_abs": 0.03
+       },
+       "maghrib": {
+        "n": 197,
+        "worst": 1,
+        "mean_abs": 0.43
+       },
+       "sunrise": {
+        "n": 197,
+        "worst": 1,
+        "mean_abs": 0.61
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2024-03": {
+         "n": 137,
+         "worst": -1,
+         "mean_abs": 0.31
+        },
+        "2024-04": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.3
+        }
+       },
+       "dhuhr": {
+        "2024-03": {
+         "n": 137,
+         "worst": -1,
+         "mean_abs": 0.26
+        },
+        "2024-04": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.27
+        }
+       },
+       "fajr": {
+        "2024-03": {
+         "n": 137,
+         "worst": 1,
+         "mean_abs": 0.05
+        },
+        "2024-04": {
+         "n": 60,
+         "worst": 1,
+         "mean_abs": 0.05
+        }
+       },
+       "isha": {
+        "2024-03": {
+         "n": 137,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "2024-04": {
+         "n": 60,
+         "worst": -1,
+         "mean_abs": 0.03
+        }
+       },
+       "maghrib": {
+        "2024-03": {
+         "n": 137,
+         "worst": 1,
+         "mean_abs": 0.41
+        },
+        "2024-04": {
+         "n": 60,
+         "worst": 1,
+         "mean_abs": 0.47
+        }
+       },
+       "sunrise": {
+        "2024-03": {
+         "n": 137,
+         "worst": 1,
+         "mean_abs": 0.61
+        },
+        "2024-04": {
+         "n": 60,
+         "worst": 1,
+         "mean_abs": 0.62
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "MR/atar": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.29
+        },
+        "MR/kaedi": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.22
+        },
+        "MR/kiffa": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "MR/nema": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "MR/nouadhibou": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "MR/nouakchott": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.26
+        },
+        "MR/zouerat": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.29
+        }
+       },
+       "dhuhr": {
+        "MR/atar": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "MR/kaedi": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.3
+        },
+        "MR/kiffa": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.37
+        },
+        "MR/nema": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.23
+        },
+        "MR/nouadhibou": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.26
+        },
+        "MR/nouakchott": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.19
+        },
+        "MR/zouerat": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.25
+        }
+       },
+       "fajr": {
+        "MR/atar": {
+         "n": 28,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "MR/kaedi": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.04
+        },
+        "MR/kiffa": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "MR/nema": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "MR/nouadhibou": {
+         "n": 27,
+         "worst": 1,
+         "mean_abs": 0.07
+        },
+        "MR/nouakchott": {
+         "n": 27,
+         "worst": 1,
+         "mean_abs": 0.11
+        },
+        "MR/zouerat": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.07
+        }
+       },
+       "isha": {
+        "MR/atar": {
+         "n": 28,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "MR/kaedi": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.04
+        },
+        "MR/kiffa": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "MR/nema": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "MR/nouadhibou": {
+         "n": 27,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "MR/nouakchott": {
+         "n": 27,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "MR/zouerat": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.04
+        }
+       },
+       "maghrib": {
+        "MR/atar": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.43
+        },
+        "MR/kaedi": {
+         "n": 27,
+         "worst": 1,
+         "mean_abs": 0.3
+        },
+        "MR/kiffa": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.4
+        },
+        "MR/nema": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.4
+        },
+        "MR/nouadhibou": {
+         "n": 27,
+         "worst": 1,
+         "mean_abs": 0.48
+        },
+        "MR/nouakchott": {
+         "n": 27,
+         "worst": 1,
+         "mean_abs": 0.56
+        },
+        "MR/zouerat": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.43
+        }
+       },
+       "sunrise": {
+        "MR/atar": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.54
+        },
+        "MR/kaedi": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.63
+        },
+        "MR/kiffa": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.57
+        },
+        "MR/nema": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.57
+        },
+        "MR/nouadhibou": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.52
+        },
+        "MR/nouakchott": {
+         "n": 27,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "MR/zouerat": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.5
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "MR/atar",
+       "test_rows": 169,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": -1,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "MR/kaedi",
+       "test_rows": 170,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": -1,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "MR/kiffa",
+       "test_rows": 167,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": -1,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "MR/nema",
+       "test_rows": 167,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": -1,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "MR/nouadhibou",
+       "test_rows": 170,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": 1,
+        "dhuhr": 1,
+        "fajr": -1,
+        "isha": 1,
+        "maghrib": -1,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "MR/nouakchott",
+       "test_rows": 170,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": -1,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": 1,
+        "sunrise": -2
+       }
+      },
+      {
+       "train": "MR/zouerat",
+       "test_rows": 169,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": -1,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": 2
+       }
+      }
+     ]
+    }
    }
   },
   "claim_status_counts": {
@@ -343,7 +827,7 @@
    }
   ],
   "standing": "S3",
-  "reproduction": "R4",
+  "reproduction": "R3",
   "grade": "C",
   "grade_reason": "weakest national timing source (a1)"
  },

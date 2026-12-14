@@ -891,3 +891,66 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
       effective date.
     - CERFI's own printed iqama guidance ("Début de la prière dans les Mosquées après l'appel ...") is not counted
       as operational.
+
+- **D-074** (2026-12-14) **A declared printed column order in `row_in_text`.** A table file may set `printed_order`,
+  the order in which its columns are printed (for example sunrise last). When it does, `row_in_text` also accepts
+  the row's times in exactly that order, with "h-mm" allowed as the hour-minute separator. The order must cover
+  every time the row has, and at least four. This is the same printed row read in its own order, so the evidence
+  is as strong as the forward match. Other orders and wrong values still fail (test_d074.py, mutation-checked).
+  Bangladesh s1 (D-066) declares its order, and all 71 rows now match the archived PDF.
+
+- **D-075** (2026-12-14) **Azerbaijan: the Caucasus Muslims Office teqvim images, transcribed.** A Claude subagent
+  read 6 monthly JPEGs from qafqazislam.com twice, using different crops and scales: Baku in Mar, Jun, Sep and
+  Dec 2026, and Ganja and Nakhchivan in Nov 2026. That gives 182 rows with no disagreements in 1,638 cells. Every
+  sheet prints its city, month and year.
+  - Columns as printed: Sübh azanı is fajr and Məğrib azanı is maghrib (provisional). İmsak, Gün batır (sunset)
+    and Gecə yarısı (midnight) are kept as printed columns.
+  - The fit is Fajr 16, Isha 15, Maghrib 3.5°, Hanafi Asr, worst 2 min. Trained on Baku, it misses Ganja and
+    Nakhchivan by at most 1 min.
+  - Under the strict 1-min tolerance, a1 is R4: S2 R4, grade C. The sheets state no method (owner question 46).
+
+- **D-076** (2026-12-14) **China.** Researched by a Claude subagent. No producer serves its times as text that a
+  plain GET reaches, so there is no table yet.
+  - a1, the China Islamic Association, is state_religious. Its site carries calendars only, with no prayer times.
+  - a2, islam.org.hk, is community. Its own notes state the method: Fajr and Isha 15°, Hanafi Asr,
+    sunrise/sunset at 0.83°, Dhuhr at solar noon + 5, Maghrib at sunset + 5, Fajr ending at sunrise - 5, and
+    coverage of about 2,500 counties. These are primary method claims. The compiler's blog adds a summer
+    high-latitude rule (1/7 of the night, simplified to ±70 min), recorded as a secondary claim with no seasonal
+    entry, because no dated window is stated. a2's generator returns broken output and has no archived copies.
+  - a3, the Dongguan Grand Mosque in Xining, publishes image tables only (via bendibao); they are queued for OCR.
+  - The compiler's article in the CIA's magazine (2002) is co-publishing, not sanction.
+  Expected: a2 R3 (a complete stated method), the others R4. Owner question 47.
+
+- **D-077** (2026-12-14) **Pakistan, phase D (Shia and the ministry).** Researched by the local Qwen worker.
+  - MoRA (a1) publishes only a monthly Hijri-Gregorian date calendar and moon-sighting news, with no prayer
+    timetable. The worker's table claim for the date calendar is left without a kind.
+  - a6 (Fiqh-e-Jafaria): no producer was identified. A secondary method claim (urdupoint) says Karachi's Shia
+    times follow the Leva Institute, Qum convention: 16° / 14°, Maghrib 4°.
+  - Ahl-e-Hadith has no producer of its own.
+  - Leads for the owner: a Karachi imambargah site that prints unattributed Fiqh Jafria times, and Idara
+    Zanjani's Barah Imamia Jantri (a 32 MB image PDF, sunrise and sunset only).
+  - The worker's web search was mostly unusable this run, so producer discovery was limited.
+  Pakistan's grades are unchanged.
+  Addendum (2026-12-14): the two Xining "timetable" images turned out to be screenshots of a WeChat info card for
+  the mosque, with no prayer times, so there is nothing to transcribe. The real tables seem to be reachable only
+  through WeChat or behind a bot challenge, which we do not bypass.
+
+- **D-078** (2026-12-14) **Singapore follow-up.** The local Qwen worker read all 18 PDFs on MUIS's islamic-calendar
+  page; 17 have a text layer, and the 2026 calendar is scanned. None states a method (angles, Asr school or
+  precaution minutes), and none says mosques use the timetable. Two table claims, for the 2025 and 2026 prayer
+  timetables, are added under publishes. Nothing explains why Asr runs 2 min early on 10 days in March 2026.
+  Singapore is unchanged at R4 and C. The owner may want to ask MUIS directly.
+
+- **D-079** (2026-12-14) **Mauritania.** Researched by a Claude subagent. The Ministry of Islamic Affairs (a1) is
+  state_religious.
+  - Its 2024 Ramadan imsakiya, a text PDF (Wayback), credits a named astronomer of the National Crescent Committee.
+    It gives 210 rows for 7 wilayas, 11 Mar to 9 Apr 2024, and 197 of them pass the row check. The 13 rows whose
+    PDF text splits a cell are kept with the others and simply not counted; the coordinator moved them back from
+    `held_rows`.
+  - The fit is Fajr 19.5, Isha 17.4, standard Asr, sunrise -2, Maghrib = sunset + 2, worst 1 min. Out of sample,
+    the worst is 2 min.
+  - Ramadan alone is one season. The homepage widget gives no day, so its times cannot be dated (D-045).
+  - Imsakiyas from other years fail the row check or are over 10 MB (2023 about 12 MB, 2022 about 47 MB).
+  - The ministry's 2022 text calling the times "adopted by the ministry" is recorded with no kind (owner
+    question 34). Its 2024 correction note on Maghrib versus sunset is a method claim without values (owner
+    question 48).

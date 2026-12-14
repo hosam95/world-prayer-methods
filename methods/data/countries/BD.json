@@ -606,7 +606,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-11T04:56:52Z",
+  "computed_at_utc": "2026-12-14T08:58:31Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1)",
   "authorities": {
@@ -1066,10 +1066,529 @@
     ],
     "reproduction": "R4",
     "reproduction_reasons": [
+     "the fitted model misses the table by -44 min (tolerance 2)",
      "no usable model"
     ],
     "grade": "D",
-    "model": null,
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": "2025-02-27",
+      "superseded_by": "a1"
+     },
+     "table_sources": [
+      "https://web.archive.org/web/20200424211525id_/http://www.islamicfoundation.gov.bd//sites/default/files/files/islamicfoundation.portal.gov.bd/page/e64eafb0_5067_44ac_aa4e_a2e2545a454b/Calender_permanent%20fr%20Sahri%20&%20Iftar%20(1).pdf"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "down",
+      "offsets_min": {
+       "sunrise": 1,
+       "dhuhr": 5,
+       "maghrib": -10,
+       "asr": 1
+      },
+      "fajr_angle": 17.5,
+      "isha_angle": 18.6,
+      "isha_interval_min": null,
+      "asr_school": "hanafi",
+      "sun_epoch": "day_start",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 2,
+     "rows": 71,
+     "cities": [
+      "BD/dhaka"
+     ],
+     "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -44,
+      "per_prayer": {
+       "asr": {
+        "n": 71,
+        "worst": -1,
+        "mean_abs": 0.3
+       },
+       "dhuhr": {
+        "n": 71,
+        "worst": 1,
+        "mean_abs": 0.32
+       },
+       "fajr": {
+        "n": 71,
+        "worst": 2,
+        "mean_abs": 0.77
+       },
+       "isha": {
+        "n": 71,
+        "worst": 2,
+        "mean_abs": 0.8
+       },
+       "maghrib": {
+        "n": 71,
+        "worst": -44,
+        "mean_abs": 15.27
+       },
+       "sunrise": {
+        "n": 71,
+        "worst": -2,
+        "mean_abs": 0.61
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-01": {
+         "n": 6,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-02": {
+         "n": 5,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-03": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.17
+        },
+        "2026-04": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-05": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.17
+        },
+        "2026-06": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.67
+        },
+        "2026-07": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.67
+        },
+        "2026-08": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-09": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-10": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-11": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.17
+        },
+        "2026-12": {
+         "n": 6,
+         "worst": 0,
+         "mean_abs": 0.0
+        }
+       },
+       "dhuhr": {
+        "2026-01": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.17
+        },
+        "2026-02": {
+         "n": 5,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-03": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-04": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.17
+        },
+        "2026-05": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-06": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.17
+        },
+        "2026-07": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-08": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.67
+        },
+        "2026-09": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-10": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-11": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-12": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        }
+       },
+       "fajr": {
+        "2026-01": {
+         "n": 6,
+         "worst": 2,
+         "mean_abs": 1.17
+        },
+        "2026-02": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 0.6
+        },
+        "2026-03": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.33
+        },
+        "2026-04": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.67
+        },
+        "2026-05": {
+         "n": 6,
+         "worst": -2,
+         "mean_abs": 1.17
+        },
+        "2026-06": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.83
+        },
+        "2026-07": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-08": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.17
+        },
+        "2026-09": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "2026-10": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2026-11": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2026-12": {
+         "n": 6,
+         "worst": 2,
+         "mean_abs": 1.17
+        }
+       },
+       "isha": {
+        "2026-01": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.17
+        },
+        "2026-02": {
+         "n": 5,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2026-03": {
+         "n": 6,
+         "worst": 2,
+         "mean_abs": 0.67
+        },
+        "2026-04": {
+         "n": 6,
+         "worst": 2,
+         "mean_abs": 1.33
+        },
+        "2026-05": {
+         "n": 6,
+         "worst": 2,
+         "mean_abs": 1.5
+        },
+        "2026-06": {
+         "n": 6,
+         "worst": 2,
+         "mean_abs": 1.0
+        },
+        "2026-07": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "2026-08": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-09": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.83
+        },
+        "2026-10": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.83
+        },
+        "2026-11": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-12": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.17
+        }
+       },
+       "maghrib": {
+        "2026-01": {
+         "n": 6,
+         "worst": 16,
+         "mean_abs": 15.33
+        },
+        "2026-02": {
+         "n": 5,
+         "worst": 16,
+         "mean_abs": 15.2
+        },
+        "2026-03": {
+         "n": 6,
+         "worst": 15,
+         "mean_abs": 14.83
+        },
+        "2026-04": {
+         "n": 6,
+         "worst": 16,
+         "mean_abs": 15.5
+        },
+        "2026-05": {
+         "n": 6,
+         "worst": 16,
+         "mean_abs": 16.0
+        },
+        "2026-06": {
+         "n": 6,
+         "worst": -44,
+         "mean_abs": 20.17
+        },
+        "2026-07": {
+         "n": 6,
+         "worst": 16,
+         "mean_abs": 15.33
+        },
+        "2026-08": {
+         "n": 6,
+         "worst": 15,
+         "mean_abs": 14.17
+        },
+        "2026-09": {
+         "n": 6,
+         "worst": 14,
+         "mean_abs": 14.0
+        },
+        "2026-10": {
+         "n": 6,
+         "worst": 14,
+         "mean_abs": 14.0
+        },
+        "2026-11": {
+         "n": 6,
+         "worst": 15,
+         "mean_abs": 14.17
+        },
+        "2026-12": {
+         "n": 6,
+         "worst": 15,
+         "mean_abs": 14.5
+        }
+       },
+       "sunrise": {
+        "2026-01": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.17
+        },
+        "2026-02": {
+         "n": 5,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-03": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.83
+        },
+        "2026-04": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-05": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 1.0
+        },
+        "2026-06": {
+         "n": 6,
+         "worst": -2,
+         "mean_abs": 0.83
+        },
+        "2026-07": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-08": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.67
+        },
+        "2026-09": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-10": {
+         "n": 6,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-11": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "2026-12": {
+         "n": 6,
+         "worst": 1,
+         "mean_abs": 0.67
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "BD/dhaka": {
+         "n": 71,
+         "worst": -1,
+         "mean_abs": 0.3
+        }
+       },
+       "dhuhr": {
+        "BD/dhaka": {
+         "n": 71,
+         "worst": 1,
+         "mean_abs": 0.32
+        }
+       },
+       "fajr": {
+        "BD/dhaka": {
+         "n": 71,
+         "worst": 2,
+         "mean_abs": 0.77
+        }
+       },
+       "isha": {
+        "BD/dhaka": {
+         "n": 71,
+         "worst": 2,
+         "mean_abs": 0.8
+        }
+       },
+       "maghrib": {
+        "BD/dhaka": {
+         "n": 71,
+         "worst": -44,
+         "mean_abs": 15.27
+        }
+       },
+       "sunrise": {
+        "BD/dhaka": {
+         "n": 71,
+         "worst": -2,
+         "mean_abs": 0.61
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    },
     "name": "Islamic Foundation Bangladesh, permanent prayer and fasting schedule for Dhaka (+3 min precaution edition)"
    }
   },

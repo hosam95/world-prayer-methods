@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "China Islamic Association",
    "name_original": "中国伊斯兰教协会",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "religious_council",
    "authority_scope": "national",
    "scope": {
@@ -30,7 +30,7 @@
    "id": "a2",
    "name": "Islam Light (islam.org.hk) national prayer timetable for about 2,500 Chinese counties",
    "name_original": "伊斯兰之光 全国礼拜时刻表",
-   "type": null,
+   "type": "community",
    "authority_type": "other",
    "authority_scope": "community",
    "scope": {
@@ -40,9 +40,150 @@
     "community": "Chinese-speaking (mainly Hui) Muslims; unofficial compiled timetable"
    },
    "roles": {
-    "computes": [],
+    "computes": [
+     {
+      "source_url": "http://www.islam.org.hk/tools/lb/lbskbsy.htm",
+      "quote": "广泛吸收国外礼拜时刻计算的先进成果，日出、日中、日没及晡礼时刻都有准确的天文计算。依据卡拉奇大学《全球礼拜时刻表》对礼拜入时出时及封斋开斋时刻给出合理的提早延后时间值。",
+      "quote_language": "zh",
+      "quote_gloss_en": "The national timetable draws on foreign prayer-time calculation; sunrise, noon, sunset and Asr are computed astronomically; following Karachi University's 'Prayer Times Table for the whole world' it gives earlier/later margins for the start and end of prayers and for the fast.",
+      "source_type": "primary",
+      "publisher": "伊斯兰之光 (islam.org.hk, Hong Kong-hosted site)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://www.islam.org.hk/tools/lb/lbskbsy.htm",
+      "quote": "对各省区2460个县市地点的经纬度进行反复核对，保证数据准确。对乡镇地点也按方向、距离给出时刻调整数值。",
+      "quote_language": "zh",
+      "quote_gloss_en": "Coordinates of 2,460 county/city locations were checked repeatedly; adjustments by direction and distance are given for townships.",
+      "source_type": "primary",
+      "publisher": "伊斯兰之光 (islam.org.hk, Hong Kong-hosted site)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://www.islam.org.hk/tools/lb/run.asp",
+      "quote": "4.晨礼入、宵礼入按太阳位于地平线下15度计算。俯角15度是国外依据多地观测数据制定的标准，也是国内九个城市时刻表返算的平均数据，符合国内实践经验。封斋按晨礼入时刻提早10分钟。",
+      "quote_language": "zh",
+      "quote_gloss_en": "Note 4 printed under every generated table: Fajr start and Isha start are computed with the sun 15 degrees below the horizon (a foreign standard from observations, and the average back-computed from nine Chinese cities' timetables); the fast begins 10 minutes before Fajr.",
+      "source_type": "primary",
+      "publisher": "伊斯兰之光 (islam.org.hk, Hong Kong-hosted site)",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 15,
+       "isha_angle": 15
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://www.islam.org.hk/tools/lb/run.asp",
+      "quote": "2.晡礼入按日中原影加二倍物长计算。执行加一倍者：夏季减70分钟，冬季减30分钟，春秋减50分钟。",
+      "quote_language": "zh",
+      "quote_gloss_en": "Note 2: Asr start is computed as the noon shadow plus twice the object length (Hanafi); those who use one length subtract 70 min in summer, 30 min in winter, 50 min in spring/autumn.",
+      "source_type": "primary",
+      "publisher": "伊斯兰之光 (islam.org.hk, Hong Kong-hosted site)",
+      "about": "parameters",
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://www.islam.org.hk/tools/lb/run.asp",
+      "quote": "1.日中为当地正午时刻，随经度及日期变化。晌礼入按日中时刻后延5分钟。",
+      "quote_language": "zh",
+      "quote_gloss_en": "Note 1: the 日中 column is local solar noon; Dhuhr starts 5 minutes after the printed 日中 time (instruction to the reader; the printed column itself is noon).",
+      "source_type": "primary",
+      "publisher": "伊斯兰之光 (islam.org.hk, Hong Kong-hosted site)",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "dhuhr": 5
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://www.islam.org.hk/tools/lb/run.asp",
+      "quote": "3.日出、日没按太阳位于地平线下0.83度计算，晨礼出按日出提早5分钟，昏礼入及开斋按日没后延5分钟。",
+      "quote_language": "zh",
+      "quote_gloss_en": "Note 3: sunrise and sunset use the sun 0.83 degrees below the horizon; Fajr ends 5 minutes before the printed sunrise; Maghrib and iftar begin 5 minutes after the printed sunset (instructions to the reader; the printed columns are the astronomical times).",
+      "source_type": "primary",
+      "publisher": "伊斯兰之光 (islam.org.hk, Hong Kong-hosted site)",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -5,
+        "maghrib": 5
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://blog.sina.com.cn/s/blog_686fc05d0102yqac.html",
+      "quote": "这种高纬地区，夏季晨礼、宵礼时刻可采用七分之一夜长法。为简化计算，从日出时刻提早70 分钟作为晨礼及封斋时刻，从日没时刻延迟70 分钟作为宵礼时刻。其它月份按时刻表正常进行。",
+      "quote_language": "zh",
+      "quote_gloss_en": "For high-latitude places (Inner Mongolia and north Heilongjiang, 49-53N; and north of 46N), in summer Fajr and Isha may use the one-seventh-of-the-night method; simplified as Fajr/fast = sunrise - 70 min and Isha = sunset + 70 min; other months follow the table normally. (No dates and no latitude window are given beyond 'summer'.)",
+      "source_type": "secondary",
+      "publisher": "愙一斋 (Sina blog of the inferred compiler, signed 高嵩)",
+      "about": "parameters",
+      "supports": {
+       "high_latitude_rule": "one-seventh of the night in summer at high latitudes, simplified as sunrise minus 70 min and sunset plus 70 min"
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://blog.sina.com.cn/s/blog_686fc05d0102yqac.html",
+      "quote": "我国新编礼拜时刻表，采用北美标准俯角15度，比较符合实际，便于推广应用。",
+      "quote_language": "zh",
+      "quote_gloss_en": "China's newly compiled prayer timetable uses the North American 15-degree depression standard.",
+      "source_type": "secondary",
+      "publisher": "愙一斋 (Sina blog of the inferred compiler, signed 高嵩)",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 15,
+       "isha_angle": 15
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://blog.sina.com.cn/s/blog_686fc05d0102yqac.html",
+      "quote": "笔者编制的全国礼拜时刻表，可供全国各省市2400多个县市使用。",
+      "quote_language": "zh",
+      "quote_gloss_en": "The national prayer timetable compiled by the author can be used in more than 2,400 counties and cities of all provinces (the compiler's own description; not usage evidence).",
+      "source_type": "secondary",
+      "publisher": "愙一斋 (Sina blog of the inferred compiler, signed 高嵩)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     }
+    ],
     "sanctions": [],
-    "publishes": [],
+    "publishes": [
+     {
+      "source_url": "http://www.islam.org.hk/tools/lb/lbskbsy.htm",
+      "quote": "供各省市区2500县市旗地点选用",
+      "quote_language": "zh",
+      "quote_gloss_en": "For use at about 2,500 county/city/banner locations in all provinces and regions (the islam.org.hk generator page).",
+      "source_type": "primary",
+      "publisher": "伊斯兰之光 (islam.org.hk, Hong Kong-hosted site)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,
@@ -55,7 +196,7 @@
    "id": "a3",
    "name": "Dongguan Grand Mosque, Xining",
    "name_original": "西宁市东关清真大寺",
-   "type": null,
+   "type": "community",
    "authority_type": "other",
    "authority_scope": "city_list",
    "scope": {
@@ -69,7 +210,32 @@
    "roles": {
     "computes": [],
     "sanctions": [],
-    "publishes": [],
+    "publishes": [
+     {
+      "source_url": "http://m.xn.bendibao.com/news/13362.shtm",
+      "quote": "图源：西宁市东关清真大寺",
+      "quote_language": "zh",
+      "quote_gloss_en": "Image source: Dongguan Grand Mosque, Xining (caption under the November and December 2023 monthly prayer-time tables, which are images).",
+      "source_type": "secondary",
+      "publisher": "西宁本地宝 (bendibao.com local news)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "source_url": "http://m.xn.bendibao.com/news/16937.shtm",
+      "quote": "2025西宁东关清真大寺乃麻子最新时间表",
+      "quote_language": "zh",
+      "quote_gloss_en": "2025 latest namaz timetable of the Dongguan Grand Mosque, Xining (the table itself is an image).",
+      "source_type": "secondary",
+      "publisher": "西宁本地宝 (bendibao.com local news)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,

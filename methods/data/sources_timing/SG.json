@@ -72,6 +72,32 @@
       "evidence_kind": "table",
       "retrieved_at": "2026-12-11",
       "note": "MUIS dataset page for the 2025 yearly timetable; the API response of this resource is the source of the 2025 rows in SG.a1.datagov_2025_2026.json."
+     },
+     {
+      "about": "timetable",
+      "source_url": "https://isomer-user-content.by.gov.sg/48/f989baef-c5eb-440e-b3bb-874626a0664e/Prayer%20timetable%202026.pdf",
+      "source_type": "primary",
+      "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+      "quote": "PRAYER TIMES FOR SINGAPORE ... YEAR 2026",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14",
+      "note": "MUIS's own yearly prayer timetable PDF (586,357 bytes, text layer), linked from https://www.muis.gov.sg/resources/islamic-calendar/. Fetched 2026-12-14: the PDF carries only the daily table (Subuh/Syuruk/Zohor/Asar/Maghrib/Isyak) and no footnote stating the calculation method (no angles, Asr school or ihtiyat minutes) and no text on mosque use. Quote spans the page header with the omitted table body."
+     },
+     {
+      "about": "timetable",
+      "source_url": "https://isomer-user-content.by.gov.sg/48/fd9dda10-fd78-42bb-8226-a6524f850d7a/Prayer%20Timetable%202025.pdf",
+      "source_type": "primary",
+      "publisher": "Majlis Ugama Islam Singapura (MUIS)",
+      "quote": "PRAYER TIMES FOR SINGAPORE ... YEAR 2025",
+      "quote_language": "en",
+      "quote_gloss_en": null,
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14",
+      "note": "MUIS's yearly prayer timetable PDF for 2025 (585,679 bytes, text layer), same page. Same finding: table only, no stated method, no mosque-use text. Matching 2024 and 2027 editions also exist on that page (517,671 and 599,903 bytes, both with text layers and the same table-only content)."
      }
     ],
     "followed_by": [
@@ -128,5 +154,5 @@
    }
   }
  ],
- "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet. Open points for SG: (1) no MUIS text found stating the calculation method (fitted model suggests Fajr ~20 deg, Isha ~18 deg, standard Asr, but nothing primary states it; the MUIS prayer-timetable PDFs on muis.gov.sg/resources/islamic-calendar/ were not transcribed per the brief - report URL+size to the owner); (2) no MUIS text found saying mosques follow its taqvim, and no independent news usage claim found - followed_by holds only MUIS's own mosque-administration statement."
+ "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet. Open points for SG: (1) no MUIS text found stating the calculation method (fitted model suggests Fajr ~20 deg, Isha ~18 deg, standard Asr, but nothing primary states it; the MUIS prayer-timetable PDFs on muis.gov.sg/resources/islamic-calendar/ were not transcribed per the brief - report URL+size to the owner); (2) no MUIS text found saying mosques follow its taqvim, and no independent news usage claim found - followed_by holds only MUIS's own mosque-administration statement. Update 2026-12-14 (follow-up, scratch qwen_sg2): all 18 PDFs linked from https://www.muis.gov.sg/resources/islamic-calendar/ were fetched (each under 10 MB; sizes in scratch pdf_sizes.json). 17 have text layers; 'Muis Calendar 2026.pdf' (4,542,000 bytes, https://isomer-user-content.by.gov.sg/48/a15fa771-aa25-4b91-8406-5678b8003c38/Muis%20Calendar%202026.pdf) is scanned (no text layer) and was not read. None of the readable PDFs states a calculation method (no Fajr/Isha angles, Asr school, ihtiyat or correction minutes), and none says mosques use the taqvim; the prayer-timetable and imsakiah PDFs are tables plus devotional text only. The Ramadan 1447 imsakiah gives no reason for the ~2-min-early Asar over 10 days in March 2026 seen in the data.gov.sg data. Open points (1) and (2) therefore stand: MUIS publishes no stated method or mosque-use instruction in these PDFs; the owner may want to ask MUIS directly."
 }

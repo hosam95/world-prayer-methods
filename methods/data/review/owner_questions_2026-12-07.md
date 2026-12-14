@@ -131,3 +131,17 @@ with the precaution listed separately?
     recommended times?
 45. **Yemen (D-073).** Sanaa's homepage row fits Dhuhr and Maghrib +10 min. Is that a precaution or an elevation
     effect (about 2,250 m)? Do the Aden ministry's times include precaution minutes?
+
+46. **Azerbaijan (D-075).** The Caucasus Muslims Office's teqvim prints İmsak and Sübh azanı (5 min apart), and
+    Gün batır and Məğrib azanı (14-16 min apart). Which columns are the Fajr and Maghrib events? The fit gives
+    Fajr 16 / Isha 15 / Maghrib 3.5° with Hanafi Asr, which looks like a mix of Ja'fari angles and Hanafi Asr. It
+    reproduces within 2 min, not 1. Is a 2-min tolerance acceptable for image tables?
+
+47. **China (D-076).** islam.org.hk prints solar noon (日中), sunrise and sunset, and tells readers to add 5 min for
+    Dhuhr and Maghrib and to end Fajr 5 min before sunrise. Should the printed columns or the instructed times be
+    the events? Is the China Islamic Association best typed state_religious or chartered_traditional?
+
+48. **Mauritania (D-079).** The ministry's imsakiya prints sunset (الغروب) and Maghrib (المغرب = sunset + 2). Its
+    2024 note corrects how Maghrib is shown against iftar. Which column is the Maghrib event? Are Fajr = imsak + 5
+    and the 2-min sunrise/Maghrib margins precautions? May the 2023 (about 12 MB) and 2022 (about 47 MB)
+    imsakiyas be downloaded?
