@@ -1052,3 +1052,22 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   time or date format print as "H:MM" or "YYYY-MM-DD", from the 1900 serial system. This is the spreadsheet
   counterpart of `pdf_to_text`: the cached text of the producer's own file is what `row_in_text` checks. Tests are
   in test_xlsx_text.py. With this, Dubai's IACAD rows (D-086) can be checked.
+
+- **D-089** (2026-12-14) **Niger.** The local Qwen worker found no producer online. ANP, Le Sahel and ORTN print no
+  prayer tables, and the CIN only announces religious dates. Every Niamey table online is an aggregator. Niger is
+  unchanged; it may need offline evidence.
+
+- **D-090** (2026-12-14) **Russia: summer and high-latitude rules.** Researched by a Claude subagent; analysis
+  scripts are in scratch/claude_ru_summer/.
+  - DUM RT states its rule in its own news posts (2015, 2016). Above 48° N, Fajr and Isha "cannot be calculated"
+    for part of the year. The general rule takes the time of the nearest region on the same longitude below 48°.
+    For Kazan: Fajr 2 h before sunrise and Isha 1.5 h after sunset, 4 (or 5) May to 8 August. 5 primary method
+    claims are added to a2 (`high_latitude_rule` only where stated), with no seasonal entry (owner question 53).
+  - The 2026 Kazan rows agree with that: angles of about 18° / 15° outside summer, and Isha = Maghrib + 90 and
+    Fajr = sunrise - 121 inside the stated window.
+  - TsDUM states no rule. Its Moscow and Salekhard rows follow a reference-latitude rule. When the angle is not
+    reached, Fajr and Isha take the same share of the night as at 45° N, on the same longitude and date. On
+    polar-day dates, the whole Salekhard row is the 45° N row. That holds for 148 of 155 Salekhard days and 94 of
+    96 Moscow Fajr, within 2 min, and 44°, 46° and 48° fit worse. It does not fit Khabarovsk.
+  - This is an observed pattern, not a stated rule, so nothing is added to the data. It is directly relevant to
+    Game Pause's polar behaviour (README: high-latitude rules), and only the owner decides there.

@@ -168,3 +168,11 @@ with the precaution listed separately?
     no source states. Should it be researched from TsDUM directly? It is directly relevant to Game Pause's polar
     behaviour. Does islamdag.ru (founded by the "Put'" fund, publishing the Muftiate's times) count as the
     Muftiate's own table?
+
+53. **Russia, high latitudes (D-090).** DUM RT's own posts state a window (4/5 May to 8 Aug) with Fajr = sunrise - 2 h
+    and Isha = sunset + 1.5 h for Kazan, and a general rule of "the nearest region below 48° on the same
+    longitude". Should the dated window become a seasonal rule, and does the 2015/16 text still govern 2026? Which
+    is DUM RT's stated method, the fixed intervals or the nearest-region rule? TsDUM's tables follow an unstated
+    rule: a 45° N reference latitude, with Fajr and Isha as a share of the night. Should TsDUM be asked directly?
+    Should any of these inform Game Pause's polar handling? Does "parameters of Karachi and ISNA" support
+    18° / 15°?
