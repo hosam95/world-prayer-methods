@@ -1075,3 +1075,15 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-091** (2026-12-14) **Guinea.** The local Qwen worker found no producer table online. The SGAR site loads but
   carries no timetable; AGP has none; two news sites answer 403, which was not bypassed. The Ramadan "horaires"
   on Facebook have no producer named. Guinea is unchanged.
+
+- **D-092** (2026-12-14) **Burkina Faso.** A Claude subagent found FAIB's Ramadan tables for 2021–2026, with
+  printed city and dates. They are text PDFs on faib-calendrier-ramadan.guelya.com, a site marked
+  "Copyright © 2024 FAIB" and "Offert par GUELYA".
+  - The table has 240 rows: Ouagadougou for all six years, and Bobo-Dioulasso for 2021 and 2026.
+  - The only columns are Imsak and Iftar, kept as `imsak_printed` and `iftar_printed`. No prayer is mapped, so
+    nothing is fitted and the grade stays C.
+  - The times are printed as "5h 17 mn", which `row_in_text` does not read. Each row was matched to its exact
+    printed line instead, 240 of 240.
+  - FAIB's printed note on the gap from Imsak to Soubh (15 or 20 min) is recorded as a method claim with no
+    values.
+  - Open questions go to the owner (Q54): is Guelya FAIB's own channel, and is Iftar the Maghrib time?

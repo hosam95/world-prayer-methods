@@ -176,3 +176,8 @@ with the precaution listed separately?
     rule: a 45° N reference latitude, with Fajr and Isha as a share of the night. Should TsDUM be asked directly?
     Should any of these inform Game Pause's polar handling? Does "parameters of Karachi and ISNA" support
     18° / 15°?
+
+54. **Burkina Faso (D-092).** FAIB's Ramadan tables are hosted at faib-calendrier-ramadan.guelya.com, marked
+    "Copyright FAIB" and "Offert par GUELYA". Is Guelya FAIB's own channel (claims primary) or a reposting
+    outlet? Iftar is printed, not Maghrib. Should Iftar count as the Maghrib time, and should Fajr count as
+    Imsak + 15 min (20 min in 2022–23), as FAIB's printed note says?
