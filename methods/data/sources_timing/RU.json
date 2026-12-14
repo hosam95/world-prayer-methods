@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "Spiritual Administration of Muslims of the Russian Federation (DUM RF)",
    "name_original": "Духовное управление мусульман Российской Федерации",
-   "type": null,
+   "type": "community",
    "authority_type": "religious_council",
    "authority_scope": "community",
    "scope": {
@@ -17,7 +17,20 @@
    "roles": {
     "computes": [],
     "sanctions": [],
-    "publishes": [],
+    "publishes": [
+     {
+      "source_url": "https://dumrf.ru/",
+      "quote": "Время намазов на сегодня",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer times for today (then the Hijri day and month and one line for Moscow: Фаджр, Шурук, Зухр, Аср, Магриб, Иша). No Gregorian date or year is printed, so no dated rows can be taken (D-045).",
+      "source_type": "primary",
+      "publisher": "DUM RF",
+      "about": "timetable",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "table"
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,
@@ -30,7 +43,7 @@
    "id": "a2",
    "name": "Spiritual Administration of Muslims of the Republic of Tatarstan (DUM RT)",
    "name_original": "Духовное управление мусульман Республики Татарстан",
-   "type": null,
+   "type": "community",
    "authority_type": "religious_council",
    "authority_scope": "region",
    "scope": {
@@ -42,10 +55,115 @@
     "community": "Sunni (Hanafi)"
    },
    "roles": {
-    "computes": [],
-    "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "computes": [
+     {
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "quote": "Икенде намазы. Хәнәфи мәзһәбе буенча икенде намазының вакыты һәр нәрсәнең шәүләсе зәвәл вакытындагы шәүләсеннән тыш үз озынлыгына караганда ике тапкыр озынрак булу белән керә.",
+      "quote_language": "tt",
+      "quote_gloss_en": "Asr prayer: according to the Hanafi madhhab, Asr time enters when every object's shadow, apart from its shadow at zawal, is twice its own length.",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "about": "parameters",
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "method"
+     },
+     {
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "quote": "Ахшам намазы кояш тулысынча батып бетү белән керә.",
+      "quote_language": "tt",
+      "quote_gloss_en": "Maghrib enters when the sun has completely set.",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "about": "parameters",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "method"
+     },
+     {
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "quote": "Җәйге вакытларда безнең җирлектә шәфәкъ кызыллыгы бетмәү сәбәпле, ястү намазының вакыты шәфәкъ кызыллыгына карап түгел, ә исәпләү ярдәмендә билгеләнә, ягъни кояш батканнан соң, 1 сәгать 30 минут калдырып укыла.",
+      "quote_language": "tt",
+      "quote_gloss_en": "In summer, because the red twilight does not disappear in our region, Isha time is set not by the red twilight but by calculation: it is prayed 1 hour 30 minutes after sunset. (No dated window is printed; no seasonal rule is added.)",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "about": "parameters",
+      "supports": {
+       "high_latitude_rule": "summer: Isha = sunset + 1 h 30 min (no dated window printed)"
+      },
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "method"
+     },
+     {
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "quote": "Җәйге вакытларда безнең җирлектә шәфәкъ белән таң кушылу сәбәпле, сәхәр вакыты таң беленү белән түгел, ә исәпләү ярдәмендә билгеләнә, ягъни кояш чыкканчы 2 сәгать алдан тәмамлана.",
+      "quote_language": "tt",
+      "quote_gloss_en": "In summer, because twilight and dawn merge in our region, the end of sahur is set not by the dawn but by calculation: it ends 2 hours before sunrise. (No dated window is printed.)",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "about": "parameters",
+      "supports": {
+       "high_latitude_rule": "summer: end of sahur = sunrise - 2 h (no dated window printed)"
+      },
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "method"
+     }
+    ],
+    "sanctions": [
+     {
+      "source_url": "https://www.business-gazeta.ru/article/97951",
+      "quote": "Решение пленума ДУМ РТ вызвало в среде прихожан, привыкших жить по советской старинке, определенную настороженность. Ведь новое/классическое расписание намазов уже исключает привычный полуторачасовой интервал для ночной молитвы и вместо него содержит результаты астрономических вычислений.",
+      "quote_language": "ru",
+      "quote_gloss_en": "The DUM RT plenum's decision caused some wariness among parishioners used to the Soviet-era practice: the new/classical namaz schedule drops the habitual 1.5-hour interval for the night prayer and contains astronomical calculations instead. (2014 article written for BUSINESS Online by DUM RT's first deputy mufti Rustam Batyr: the body's own officer in an outside outlet, so recorded without a kind; it predates the current summer 1 h 30 min rule.)",
+      "source_type": "secondary",
+      "publisher": "BUSINESS Online (article by DUM RT first deputy mufti Rustam Batyr, 2014)",
+      "about": "usage",
+      "supports": {},
+      "retrieved_at": "2026-12-14"
+     }
+    ],
+    "publishes": [
+     {
+      "source_url": "https://dumrt.ru/ru/help-info/prayertime/",
+      "quote": "Скачать время намазов на 2026 год",
+      "quote_language": "ru",
+      "quote_gloss_en": "Download the prayer times for 2026 (yearly XLSX); the page's city selector loads a per-city CSV (e.g. Kazan.csv) with dated rows for 2026-2027.",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "about": "timetable",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "table"
+     }
+    ],
+    "followed_by": [
+     {
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "quote": "Мәчетләрдә укыла. Татарстан мәчетләрендә иртәнге намаз шушы вакытта укыла.",
+      "quote_language": "tt",
+      "quote_gloss_en": "'Prayed in mosques': in the mosques of Tatarstan the morning prayer is performed at this time (legend of the table's second Fajr column).",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "about": "usage",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "operational"
+     },
+     {
+      "source_url": "https://dumrt.ru/help-info/prayertime/",
+      "quote": "Өйлә намазы. Татарстан мәчетләрендә өйлә намазы шушы вакытта укыла.",
+      "quote_language": "tt",
+      "quote_gloss_en": "Zuhr prayer: in the mosques of Tatarstan the Zuhr prayer is performed at this time (legend of the Zuhr column, printed 12:00 every day of 2026).",
+      "source_type": "primary",
+      "publisher": "DUM RT",
+      "about": "usage",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "operational"
+     }
+    ]
    },
    "valid_from": null,
    "valid_to": null,
@@ -57,7 +175,7 @@
    "id": "a3",
    "name": "Central Spiritual Administration of Muslims of Russia (TsDUM)",
    "name_original": "Центральное духовное управление мусульман России",
-   "type": null,
+   "type": "community",
    "authority_type": "religious_council",
    "authority_scope": "city_list",
    "scope": {
@@ -83,7 +201,20 @@
    "roles": {
     "computes": [],
     "sanctions": [],
-    "publishes": [],
+    "publishes": [
+     {
+      "source_url": "https://cdum.ru/time-namaz/Moskva/index.php",
+      "quote": "Москва Январь Дата Фаджр Восход Зухр Аср Магриб Иша",
+      "quote_language": "ru",
+      "quote_gloss_en": "Moscow, January: Date, Fajr, Sunrise, Zuhr, Asr, Maghrib, Isha (one text table per month; the menu links it as 'Москва 2026'). Same layout for Khabarovsk, Salekhard and Astrakhan.",
+      "source_type": "primary",
+      "publisher": "TsDUM of Russia",
+      "about": "timetable",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "table"
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,
@@ -96,7 +227,7 @@
    "id": "a4",
    "name": "Muftiate of the Republic of Dagestan (DUM RD)",
    "name_original": "Муфтият Республики Дагестан",
-   "type": null,
+   "type": "community",
    "authority_type": "religious_council",
    "authority_scope": "region",
    "scope": {
@@ -108,10 +239,74 @@
     "community": "Sunni (Shafi'i)"
    },
    "roles": {
-    "computes": [],
-    "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "computes": [
+     {
+      "source_url": "https://www.minbar.su/jour/article/download/894/567",
+      "quote": "В 2013-2015 гг. было определено точное время наступления молитв для",
+      "quote_language": "ru",
+      "quote_gloss_en": "In 2013-2015 the exact onset times were determined for the first four prayers, and in 2015-2016 separate observations of the disappearance of the red twilight (the start of Isha) were made: the schedules rest on visual observation and astronomical calculation; no angles are stated.",
+      "source_type": "secondary",
+      "publisher": "Minbar. Islamic Studies 2021;14(1):164-172, M.Z. Magomedov (Dagestan Islamic University; head of the Muftiate of Dagestan's commission on prayer times, per the article)",
+      "about": "parameters",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "method"
+     }
+    ],
+    "sanctions": [
+     {
+      "source_url": "https://www.minbar.su/jour/article/download/894/567",
+      "quote": "были официально утверждены и рекомендованы Муфтиятом",
+      "quote_language": "ru",
+      "quote_gloss_en": "At the last of them [the 2015 and 2017 councils of Dagestan's ulama] the new namaz schedules, compiled from the study's data for all localities of the republic, were officially approved and recommended by the Muftiate for local communities. Secondary report by the commission head, not the Muftiate's own text; no kind.",
+      "source_type": "secondary",
+      "publisher": "Minbar. Islamic Studies 2021;14(1):164-172, M.Z. Magomedov (Dagestan Islamic University; head of the Muftiate of Dagestan's commission on prayer times, per the article)",
+      "about": "usage",
+      "supports": {},
+      "retrieved_at": "2026-12-14"
+     }
+    ],
+    "publishes": [
+     {
+      "source_url": "https://muftiyatrd.ru/",
+      "quote": "Время намаза",
+      "quote_language": "ru",
+      "quote_gloss_en": "'Prayer time' sidebar widget of the Muftiate's own site; its script reads /json/namaz/<place>.json (365 undated day-of-year entries per place, 27 places).",
+      "source_type": "primary",
+      "publisher": "Muftiate of the Republic of Dagestan",
+      "about": "timetable",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "table"
+     },
+     {
+      "source_url": "https://islamdag.ru/vremya-namaza/mahachkala",
+      "quote": "Время намаза в Махачкале",
+      "quote_language": "ru",
+      "quote_gloss_en": "Prayer time in Makhachkala: monthly table on islamdag.ru, a portal founded by the charitable fund 'Путь' (islamdag.ru/about); 152 of 153 sampled days equal the Muftiate's JSON. Co-publishing, not usage.",
+      "source_type": "secondary",
+      "publisher": "islamdag.ru (fund 'Путь')",
+      "about": "timetable",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": "table"
+     }
+    ],
+    "followed_by": [
+     {
+      "source_url": "https://www.minbar.su/jour/article/download/894/567",
+      "quote": "Таким образом, многочисленные встречи с имамами, учеными-алима ... и верующими Дагестана в конечном итоге стали причиной принятия ... имамов республики разработанного нами обновленного",
+      "quote_language": "ru",
+      "quote_gloss_en": "[the many meetings with imams, ulama and believers of Dagestan] in the end led most of the republic's imams to adopt the updated schedule we developed. The author headed the Muftiate's commission, so the statement is not from an independent author, though the journal is an outside outlet (owner to weigh).",
+      "source_type": "secondary",
+      "publisher": "Minbar. Islamic Studies 2021;14(1):164-172, M.Z. Magomedov (Dagestan Islamic University; head of the Muftiate of Dagestan's commission on prayer times, per the article)",
+      "about": "usage",
+      "supports": {},
+      "retrieved_at": "2026-12-14",
+      "evidence_kind": null,
+      "kind_note": "Coordinator (D-087): written by the head of the Muftiate's own commission, so not independent usage."
+     }
+    ]
    },
    "valid_from": null,
    "valid_to": null,

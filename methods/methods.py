@@ -565,6 +565,125 @@ def pdf_to_text(body):
         return None, f"PDF parse error: {e}"
 
 
+_XLSX_NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+
+
+def _xlsx_time_fmt(fmt):
+    """True if a custom number format code prints a time or date."""
+    code = re.sub(r'"[^"]*"', "", fmt)          # quoted literals and [h]:-style options are not letters here
+    code = re.sub(r"\[[^\]]*\]", "", code)
+    return "h" in code or "s" in code or "d" in code or "y" in code or ("m" in code and "h" in code)
+
+
+def _xlsx_format_cell(serial_text, fmt):
+    """Excel serial (1900 date system) -> "YYYY-MM-DD" and/or "H:MM" for a date/time format, else None."""
+    serial = float(serial_text)
+    from datetime import timedelta
+    date_part = time_part = None
+    has_date = "d" in fmt or "y" in fmt
+    has_time = "h" in fmt or ("s" in fmt and not has_date)
+    whole = int(serial)
+    frac = serial - whole
+    if has_date and whole > 0:
+        date_part = (datetime(1899, 12, 30) + timedelta(days=whole)).strftime("%Y-%m-%d")
+    if has_time:
+        minutes = round(frac * 1440)
+        time_part = f"{minutes // 60}:{minutes % 60:02d}"
+    if date_part and time_part:
+        return f"{date_part} {time_part}"
+    return date_part or time_part or None
+
+
+def xlsx_to_text(body):
+    """Text of an .xlsx workbook: one line per row, cell values in column order separated by a single space."""
+    import io
+    import zipfile
+    import xml.etree.ElementTree as ET
+    try:
+        z = zipfile.ZipFile(io.BytesIO(body))
+    except Exception as e:  # corrupt or not really an xlsx; the claim becomes "unreadable"
+        return None, f"xlsx parse error: {e}"
+    try:
+        names = set(z.namelist())
+        shared = []
+        if "xl/sharedStrings.xml" in names:
+            for si in ET.fromstring(z.read("xl/sharedStrings.xml")).iter(f"{_XLSX_NS}si"):
+                shared.append("".join(t.text or "" for t in si.iter(f"{_XLSX_NS}t")))
+        # cellXfs entries in order: cell style index -> number format code
+        fmt_codes = []
+        if "xl/styles.xml" in names:
+            sroot = ET.fromstring(z.read("xl/styles.xml"))
+            custom = {nf.get("numFmtId"): nf.get("formatCode") or "" for nf in sroot.iter(f"{_XLSX_NS}numFmt")}
+            builtin = {"14": "m/d/yyyy", "15": "d-mmm-yy", "16": "d-mmm", "17": "mmm-yy", "18": "h:mm AM/PM",
+                       "19": "h:mm:ss AM/PM", "20": "h:mm", "21": "h:mm:ss", "22": "m/d/yyyy h:mm",
+                       "45": "mm:ss", "46": "h:mm:ss", "47": "mm:ss.0"}
+            cellxfs = sroot.find(f"{_XLSX_NS}cellXfs")
+            for xf in (cellxfs if cellxfs is not None else []):
+                nid = xf.get("numFmtId") or "0"
+                fmt_codes.append(custom.get(nid) or builtin.get(nid) or "")
+
+        # sheets in workbook order
+        sheets = []
+        if "xl/workbook.xml" in names:
+            rels = {}
+            if "xl/_rels/workbook.xml.rels" in names:
+                for rel in ET.fromstring(z.read("xl/_rels/workbook.xml.rels")):
+                    rels[rel.get("Id")] = rel.get("Target") or ""
+            wroot = ET.fromstring(z.read("xl/workbook.xml"))
+            for sh in wroot.iter(f"{_XLSX_NS}sheet"):
+                rid = "".join(v for k, v in sh.attrib.items() if k.endswith("}id"))
+                target = rels.get(rid, "")
+                if target:
+                    target = target.lstrip("/")
+                    if not target.startswith("xl/"):
+                        target = "xl/" + target
+                sheets.append(target if target in names else "")
+        sheets = [s for s in sheets if s] or sorted(n for n in names
+                                                    if re.fullmatch(r"xl/worksheets/sheet\d+\.xml", n))
+
+        lines = []
+        for sheet in sheets:
+            root = ET.fromstring(z.read(sheet))
+            for row in root.iter(f"{_XLSX_NS}row"):
+                cells = []
+                for c in row.findall(f"{_XLSX_NS}c"):
+                    ref = c.get("r") or ""
+                    col = re.match(r"([A-Z]+)", ref)
+                    t = c.get("t") or ""
+                    v = c.find(f"{_XLSX_NS}v")
+                    val = None
+                    if t == "s" and v is not None:
+                        idx = int(v.text or "0")
+                        val = shared[idx] if 0 <= idx < len(shared) else ""
+                    elif t == "inlineStr":
+                        is_el = c.find(f"{_XLSX_NS}is")
+                        val = "".join(x.text or "" for x in (is_el.iter(f"{_XLSX_NS}t") if is_el is not None else []))
+                    elif t in ("b", "e"):
+                        val = (v.text or "") if v is not None else ""
+                    elif v is not None:
+                        raw = v.text or ""
+                        s_attr = c.get("s")
+                        fmt = fmt_codes[int(s_attr)] if s_attr and s_attr.isdigit() and int(s_attr) < len(fmt_codes) else ""
+                        if fmt and _xlsx_time_fmt(fmt):
+                            conv = _xlsx_format_cell(raw, fmt)
+                            val = conv if conv is not None else (raw[:-2] if raw.endswith(".0") else raw)
+                        else:
+                            val = raw[:-2] if raw.endswith(".0") else raw
+                    if val:
+                        cells.append((len(col.group(1)) if col else 0, ref, val))
+                if cells:
+                    def _order(item):
+                        letters, ref, _ = item
+                        idx = 0
+                        for ch in re.sub(r"\d", "", ref):
+                            idx = idx * 26 + (ord(ch) - 64)
+                        return (idx, item[1])
+                    lines.append(" ".join(v for _, _, v in sorted(cells, key=_order)))
+        return "\n".join(lines), None
+    except Exception as e:
+        return None, f"xlsx parse error: {e}"
+
+
 def source_key(url):
     return hashlib.sha1(url.strip().encode("utf-8")).hexdigest()[:16]
 
@@ -682,7 +801,14 @@ def fetch_one(session, url):
         if len(body) > MAX_BYTES:
             meta["error"] = "larger than 15 MB; not stored"
             return meta
-        ext = "pdf" if ("pdf" in meta["content_type"].lower() or body[:5] == b"%PDF-") else "html"
+        ctype = meta["content_type"].lower()
+        if "pdf" in ctype or body[:5] == b"%PDF-":
+            ext = "pdf"
+        elif ("spreadsheetml" in ctype or "officedocument.spreadsheet" in ctype
+              or (body[:2] == b"PK" and url.split("?")[0].split("#")[0].lower().endswith(".xlsx"))):
+            ext = "xlsx"
+        else:
+            ext = "html"
         raw_rel = f"sources/raw/{meta['key']}.{ext}.gz"
         atomic_write(os.path.join(DATA, raw_rel), gzip.compress(body), binary=True)
         meta["raw_file"] = raw_rel
@@ -691,6 +817,8 @@ def fetch_one(session, url):
             return meta
         if ext == "pdf":
             text, err = pdf_to_text(body)
+        elif ext == "xlsx":
+            text, err = xlsx_to_text(body)
         else:
             text, err = html_to_text(body.decode(enc or "utf-8", errors="replace")), None
         if text is None:

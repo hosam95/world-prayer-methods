@@ -161,3 +161,10 @@ with the precaution listed separately?
     appear in the dataset? Does the Institute's own report that the Leader approved following its council count
     as sanction? There is also a Calendar Center PDF on Fajr in "white nights" (248 KB, not fetched) that may bear
     on the polar rule in Game Pause.
+
+52. **Russia (D-087).** DUM RT prints Fajr and a mosque Fajr time, and Zuhr at 12:00 every day. Which column is the
+    Fajr event, and is 12:00 the Zuhr time? Its undated summer rules (Isha = sunset + 1 h 30 min, sahur ending
+    2 h before sunrise): should they get a seasonal window? TsDUM's Salekhard summer and polar rows follow a rule
+    no source states. Should it be researched from TsDUM directly? It is directly relevant to Game Pause's polar
+    behaviour. Does islamdag.ru (founded by the "Put'" fund, publishing the Muftiate's times) count as the
+    Muftiate's own table?

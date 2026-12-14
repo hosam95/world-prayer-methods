@@ -1015,3 +1015,40 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     - Mehr reports that most people follow IRIB's adhan (usage).
     - The Institute's own report that the Leader agreed its council's view be followed is recorded under
       sanctions with no kind (owner question 51).
+
+- **D-086** (2026-12-14) **UAE: Dubai's IACAD tables.** The local Qwen worker found IACAD's own yearly "Prayer
+  Timings - Dubai" xlsx files (Wayback copies, 2022 to mid-2025): 1,273 rows, 42 months.
+  - The files store Asr, Maghrib and Isha as 12-hour fractions. They are converted +12 h, which puts every row
+    back in prayer order.
+  - The fit is Fajr 18.2, Isha 18.1, standard Asr, small offsets, worst 1 min.
+  - iacad.gov.ae itself answers 403, which was not bypassed.
+  - The coordinator corrected the claims. emirates247's "data sourced from IACAD" is republishing, so it is moved
+    to publishes. Khaleej Times' report that IACAD will adopt a Shariah committee's calendar has no kind.
+  - The pipeline cannot read xlsx text yet, so these rows do not count until xlsx extraction is added.
+
+- **D-087** (2026-12-14) **Russia: three muftiates' tables.** Researched by a Claude subagent. Each producer is
+  recorded neutrally as community.
+  - DUM RT (a2, Tatarstan): its CSV for Kazan gives all of 2026, 365 rows. It prints Fajr and a mosque Fajr time,
+    and a fixed 12:00 Zuhr. Its own page states Hanafi Asr and summer rules: Isha = sunset + 1 h 30 min, and sahur
+    ending 2 h before sunrise. They have no dates, so no seasonal rule is added. Two operational claims say
+    Tatarstan mosques pray at the printed times.
+  - TsDUM (a3): its cdum.ru pages give 2026 for Moscow, Khabarovsk, Salekhard and Astrakhan, 1,460 rows. The year
+    is printed in the page's menu, and every weekday agrees. In Salekhard, 10 Fajr/Isha cells outside the day's
+    prayer order are kept as printed (D-084).
+  - Dagestan (a4): 153 Makhachkala rows from islamdag.ru, which is co-publishing (own: false). 152 of them equal the
+    Muftiate's own undated JSON.
+  - Fits:
+    - a4: Fajr 17.6, Isha 14.9, standard Asr, worst 1 min.
+    - a2 and a3: October to February fits within 1 min (a3 18.3/17.3, Hanafi), but April to August needs a summer
+      rule that no source states. Worst 59 min (a2) and 232 min (a3, Salekhard).
+  - The Minbar 2021 "usage" quote is by the head of the Muftiate's own commission, so it has no kind.
+  - Expected: all S3; a4 R3, a2 and a3 R4.
+  These tables show how Russian muftiates handle summer and polar latitudes, which bears on Game Pause's polar
+  rules (owner question 52).
+
+- **D-088** (2026-12-14) **xlsx text extraction.** Added `xlsx_to_text` to the fetch pipeline, written by the local
+  Qwen worker and reviewed by the coordinator. It uses only the standard library. An .xlsx (by content type, or a
+  zip whose URL ends in .xlsx) is stored as text with one line per sheet row, cells in column order. Cells with a
+  time or date format print as "H:MM" or "YYYY-MM-DD", from the 1900 serial system. This is the spreadsheet
+  counterpart of `pdf_to_text`: the cached text of the producer's own file is what `row_in_text` checks. Tests are
+  in test_xlsx_text.py. With this, Dubai's IACAD rows (D-086) can be checked.
