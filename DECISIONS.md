@@ -1071,3 +1071,7 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     96 Moscow Fajr, within 2 min, and 44°, 46° and 48° fit worse. It does not fit Khabarovsk.
   - This is an observed pattern, not a stated rule, so nothing is added to the data. It is directly relevant to
     Game Pause's polar behaviour (README: high-latitude rules), and only the owner decides there.
+
+- **D-091** (2026-12-14) **Guinea.** The local Qwen worker found no producer table online. The SGAR site loads but
+  carries no timetable; AGP has none; two news sites answer 403, which was not bypassed. The Ramadan "horaires"
+  on Facebook have no producer named. Guinea is unchanged.
