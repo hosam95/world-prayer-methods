@@ -1141,7 +1141,7 @@ def table_rows(doc, aid, cities, own):
                 if url not in pages:
                     pages[url] = load_page(url)
                 pg = pages[url]
-                if not pg or not pg["ok"] or not K.row_in_text(r, pg["text"], printed_order=t.get("printed_order")):
+                if not pg or not pg["ok"] or not K.row_in_text(r, pg["text"], printed_order=t.get("printed_order"), joined=bool(t.get("joined_times"))):
                     continue
             c = cities.get(r.get("city_id")) or {}
             where = {k: r.get(k, c.get(k)) for k in ("lat", "lon", "tz")}

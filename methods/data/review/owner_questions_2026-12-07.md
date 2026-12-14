@@ -145,3 +145,19 @@ with the precaution listed separately?
     2024 note corrects how Maghrib is shown against iftar. Which column is the Maghrib event? Are Fajr = imsak + 5
     and the 2-min sunrise/Maghrib margins precautions? May the 2023 (about 12 MB) and 2022 (about 47 MB)
     imsakiyas be downloaded?
+
+49. **Tunisia (D-081).** The ministry's widget prints day and month with no year, beside a printed Hijri date
+    (1448). May the Hijri date fix the Gregorian year so the rows count? Its times equal INM's exactly. Without a
+    ministry text naming INM, should the ministry be recorded as publishing INM's schedule (`schedule_of`)? May
+    the 1446 imsakiya PDFs (Google Drive) be downloaded?
+
+50. **Sri Lanka (D-082).** ACJU prints both Shafi'i and Hanafi Asr. Which is the main Asr for the dataset (we map
+    Shafi'i)? Is the 2025 Ramadan Maghrib +1 min instruction for Zone 01 still in force, and should it be a
+    seasonal rule? How should the printed height corrections for apartments be treated?
+
+51. **Iran (D-085).** The Institute of Geophysics' tables print اذان مغرب (4.5° below the horizon, about 17 min
+    after sunset) as well as sunset. Is the Maghrib adhan the Maghrib event? The tables have no Asr or Isha. A
+    fiqh institute advises waiting 8 min after the Fajr adhan, citing a precaution of the Leader. Should that
+    appear in the dataset? Does the Institute's own report that the Leader approved following its council count
+    as sanction? There is also a Calendar Center PDF on Fajr in "white nights" (248 KB, not fetched) that may bear
+    on the polar rule in Game Pause.

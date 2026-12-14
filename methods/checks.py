@@ -720,7 +720,7 @@ def _time_pattern(hhmm, sep=r"[:.]"):
     return r"(?<!\d)(?:" + "|".join(sorted(hours, key=len, reverse=True)) + r")" + sep + mins + r"(?!\d)"
 
 
-def row_in_text(row, page_text, max_gap=80, printed_order=None):
+def row_in_text(row, page_text, max_gap=80, printed_order=None, joined=False):
     """True when the row's times (six, or those the table has) occur in the page in prayer order, each within max_gap characters of
     the previous one (a printed row of the table). Eastern digits are normalised; 'HH.MM', unpadded hours and
     12-hour clocks are accepted."""
@@ -741,6 +741,18 @@ def row_in_text(row, page_text, max_gap=80, printed_order=None):
         return True
     # a table whose columns are printed in another order (e.g. sunrise last), declared by the table file as
     # `printed_order`, with "h-mm" accepted as a separator: the same printed row read in its own order (D-074)
+    # a PDF whose text layer runs a row's times together with no separator ("4:436:0712:11"), declared by the
+    # table file as `joined_times`: the same times in prayer order (or the declared order), each starting right
+    # where the previous one ends, at least four of them (D-085)
+    if joined and len(keys) >= 4:
+        def bare(hhmm):
+            return _time_pattern(hhmm)[len(r"(?<!\d)"):-len(r"(?!\d)")]
+        # printed_order may also name printed-only columns ("sunset_printed"), which then must match in place too
+        for seq in ([k for k in printed_order if row.get(k)] if printed_order else None, keys):
+            if seq and set(keys) <= set(seq) and all(re.fullmatch(r"\d{2}:\d{2}", str(row[k])) for k in seq):
+                chain = r"[ \t]?".join(bare(row[k]) for k in seq)
+                if re.search(r"(?<![\d:])" + chain + r"(?![:])", t) is not None:
+                    return True
     if printed_order:
         order = [k for k in printed_order if k in keys]
         if len(order) >= 4 and len(order) == len(keys):

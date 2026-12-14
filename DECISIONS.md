@@ -954,3 +954,64 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - The ministry's 2022 text calling the times "adopted by the ministry" is recorded with no kind (owner
     question 34). Its 2024 correction note on Maghrib versus sunset is a method claim without values (owner
     question 48).
+
+- **D-080** (2026-12-14) **Mali.** Researched by a Claude subagent; nothing changed. The HCIM and ministry domains
+  do not resolve, and Mali-Météo has no prayer page. Searches found only third-party calculators. Mawaqit pages for
+  single Bamako mosques exist, but they are mosque settings, not a national producer. They are left for phase E,
+  which measures what mosques use. Mali stays C.
+
+- **D-081** (2026-12-14) **Tunisia: the ministry's widget.** The local Qwen worker found that the Ministry of
+  Religious Affairs (a2, now state_religious) serves `getData/<city>`. It prints the five times with a day and
+  month ("11-DECEMBRE") and no year; the page prints only the Hijri date.
+  - Its two Tunis readings equal INM's API (a1) exactly on the same days. No ministry text names INM, so no
+    `schedule_of` is set (owner question 49).
+  - No dated rows are taken (D-045). The two readings are kept in scratch, not as an empty table.
+  - Three publishes claims of kind table are added: the widget row, its city list, and the 1446 imsakiya
+    announcement. The imsakiya's Google Drive PDFs were not downloaded.
+
+- **D-082** (2026-12-14) **Sri Lanka: ACJU zone tables.** Researched by a Claude subagent. The All Ceylon
+  Jamiyyathul Ulama (a1, scholarly_or_madhhab) publishes text PDFs per zone.
+  - Its perpetual sheets give 367 rows: Colombo over 6 months, Kandy, Jaffna, and the Galle/Matara zone (as
+    Galle) over 2 months each. They are dated 2026, as IN.a3 and BD.s1 are, and a printed 29 February is held as
+    undatable. A dated Ramadan 1448 sheet adds 38 Colombo rows (Feb-Mar 2027), equal to the perpetual times.
+  - The sheets print both ASR-SHAFIE and ASR-HANAFI. The Shafi'i column is mapped to asr and the Hanafi one kept
+    as printed; neither is labelled as the main one (owner question 50).
+  - The fit over 405 rows, 4 cities and 4 seasons is Fajr 19.8, Isha 18.1, standard Asr, Dhuhr and Asr +1, worst
+    1 min. Out of sample, the worst is 2 min; the zone reference points are not printed.
+  - ACJU's 2025 statement asking Zone 01 mosques to call the Ramadan Maghrib adhan 1 min after the calendar time
+    is kept as operational: it is the ulama body instructing mosques about its own calendar. It is not a seasonal
+    rule. The "in practice to this day" line has no kind (owner question 34).
+  - The Muslim Affairs department's widget differs (Fajr 04:58 against 4:51). It looks like a generic plugin and is
+    not recorded.
+
+- **D-083** (2026-12-14) **Libya follow-up.** The local Qwen worker checked ifta.ly again and found nothing usable.
+  Its API (api.ifta.ly/api/v1/prayer-time) returns day and month with no year or city and ignores parameters;
+  the homepage renders in the browser; and Wayback has no copies of the API. awqaf.gov.ly still answers with a
+  Cloudflare 403, not bypassed. The D-055 hold stands, and Libya is unchanged.
+
+- **D-084** (2026-12-14) **UAE: impossible Maghrib cells.** The Awqaf Abu Dhabi monthly table (a2) missed its fit
+  by 689 min. The cause is four Maghrib cells printed earlier than the same day's Asr (e.g. '06:23 ص'). Following
+  D-062, a cell that cannot be a time in its row is kept as `maghrib_printed` and not compared. This is not a fit
+  filter: the test is only the printed order of the day's own times. The two cells that are odd but possible
+  (2015-12-25 and 2016-01-11) stay as printed. Rule for future tables: a printed time that falls outside the
+  day's own prayer order is kept as `<field>_printed`. Everything else is compared as printed.
+
+- **D-085** (2026-12-14) **Joined times in PDF text; Iran.** Some PDF text layers run a row's times together
+  with no separator ("4:436:0712:1118:1518:3423:22"). A table file may declare `joined_times`. `row_in_text`
+  then accepts the row's times one directly after another (an optional single space allowed), in prayer order or
+  in the declared `printed_order`. The order may name printed-only columns (e.g. `sunset_printed`), which must then
+  match in place too. At least four times are needed, and the chain may not start inside a longer number
+  (test_d085.py, mutation-checked).
+  Iran, by a Claude subagent: the University of Tehran Institute of Geophysics' Calendar Center (a1, now
+  state_technical) publishes yearly text PDFs per city.
+  - Wayback copies give the full Solar Hijri year 1404 for Tehran, Mashhad, Tabriz, Shiraz and Ahvaz: 1,825 rows.
+    Dates are converted from 1 Farvardin 1404 = 2025-03-21, and every printed weekday agrees.
+  - The tables print no Asr or Isha. Sunset and midnight are kept as printed.
+  - The fit is Fajr 17.7, Maghrib 4.5° below the horizon, offsets 0, worst 1 min. Out of sample, the worst is
+    1 min for every training city.
+  - Claims:
+    - A 2010 Khabaronline article by a Calendar Center expert states 17.7° / 4.5° (secondary, method) and says
+      IRIB announces these times (operational).
+    - Mehr reports that most people follow IRIB's adhan (usage).
+    - The Institute's own report that the Leader agreed its council's view be followed is recorded under
+      sanctions with no kind (owner question 51).

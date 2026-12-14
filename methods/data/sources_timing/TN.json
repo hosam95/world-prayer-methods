@@ -56,7 +56,7 @@
    "id": "a2",
    "name": "Ministry of Religious Affairs",
    "name_original": "وزارة الشؤون الدينية",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "ministry",
    "authority_scope": "national",
    "scope": {
@@ -68,7 +68,44 @@
    "roles": {
     "computes": [],
     "sanctions": [],
-    "publishes": [],
+    "publishes": [
+     {
+      "about": "timetable",
+      "source_url": "https://web.archive.org/web/20261211045706id_/https://www.affaires-religieuses.tn/getData/1",
+      "source_type": "primary",
+      "publisher": "وزارة الشؤون الدينية (Ministère des Affaires Religieuses)",
+      "quote": "\"T_fajr\":\"5:49\",\"T_Dohr\":\"12:19\",\"T_Asr\":\"14:45\",\"T_Maghrib\":\"17:6\",\"T_Isha\":\"18:36\",\"ville_id\":1,\"date_priere\":\"11-DECEMBRE\"",
+      "quote_language": "fr",
+      "quote_gloss_en": "The Ministry's own widget API prints the day's times for ville_id 1 (Tunis, the widget's first city option on its pages): Fajr 5:49, Dhuhr 12:19, Asr 14:45, Maghrib 17:6, Isha 18:36, with the date printed as day and month only ('11-DECEMBRE'), no year. Archived copy: the live endpoint https://www.affaires-religieuses.tn/getData/1 prints the current day's row instead.",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "about": "timetable",
+      "source_url": "https://affaires-religieuses.tn/ar",
+      "source_type": "primary",
+      "publisher": "وزارة الشؤون الدينية (Ministère des Affaires Religieuses)",
+      "quote": "أوقات الصلاة تونس نابل قليبية زغوان بنزرت",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Ministry homepage's prayer-times widget ('أوقات الصلاة') lists the city options, the first being Tunis; the page's own script loads /getData/<option number> for the selected city and fills the five times (labels الفجر, الظهر, العصر, المغرب, العشاء), and prints the day's Hijri date above them. The widget prints no Gregorian date.",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     },
+     {
+      "about": "timetable",
+      "source_url": "https://affaires-religieuses.tn/ar/actualites/282737257",
+      "source_type": "primary",
+      "publisher": "وزارة الشؤون الدينية (Ministère des Affaires Religieuses)",
+      "quote": "وتضع وزارة الشؤون الدينية على ذمّتكم إمساكيّة شهر رمضان 1446 هـ، 2025 م",
+      "quote_language": "ar",
+      "quote_gloss_en": "The Ministry announces the imsakiya (Ramadan timetable) for Ramadan 1446 AH / 2025 CE; it is offered only as Google Drive PDF downloads (listed on the page, not fetched here).",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-14"
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,

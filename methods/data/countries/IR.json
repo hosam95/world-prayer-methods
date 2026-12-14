@@ -541,7 +541,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-14T08:58:36Z",
+  "computed_at_utc": "2026-12-14T09:30:02Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -566,42 +566,549 @@
     "parameters_filled": {},
     "parameters_unsupported": [],
     "aladhan_equivalent": null,
-    "standing": "S3",
+    "standing": "S2",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "operational evidence and an independent usage claim"
     ],
-    "reproduction": "R4",
+    "reproduction": "R1",
     "reproduction_reasons": [
-     "no usable model"
+     "own table reproduced within 1 min at 5 cities x 4 seasons, validated out of sample"
     ],
-    "grade": "C",
+    "grade": "A",
     "model": {
      "validity": {
       "valid_from": null,
       "valid_to": null,
       "superseded_by": null
      },
-     "table_sources": [],
+     "table_sources": [
+      "https://web.archive.org/web/20250427005154id_/https://calendar.ut.ac.ir/documents/2139738/46899016/Tabriz1404.pdf/7c2dcc84-20a6-c766-20c6-3914985186bb?t=1738732908369",
+      "https://web.archive.org/web/20250615151342id_/https://calendar.ut.ac.ir/documents/2139738/46899016/Shiraz1404.pdf/bbaa4773-8dbd-7959-f83c-631540b790c8?t=1738732907783",
+      "https://web.archive.org/web/20250615154317id_/https://calendar.ut.ac.ir/documents/2139738/46899016/Tehran1404.pdf/7e6f68c1-40fb-00a1-e45c-52a6a06b7b55",
+      "https://web.archive.org/web/20250615155242id_/https://calendar.ut.ac.ir/documents/2139738/46899016/Ahvaz1404.pdf/58aba7e5-bcb9-f7ca-0722-e3293646ed32",
+      "https://web.archive.org/web/20250615161420id_/https://calendar.ut.ac.ir/documents/2139738/46899016/Mashhad1404.pdf/793eb773-d94f-a43b-ccf0-cb29bb824f5f?t=1738732901341"
+     ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": 0,
+       "dhuhr": 0,
+       "maghrib": 0
+      },
       "fajr_angle": 17.7,
       "isha_angle": 14,
+      "isha_interval_min": null,
       "asr_school": "standard",
-      "seasonal": []
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": 4.5,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
      },
      "provenance": {
       "fajr_angle": "stated_secondary",
+      "offsets_min": "fitted",
+      "rounding": "fitted",
       "isha_angle": "stated_secondary",
       "asr_school": "stated_secondary"
      },
      "flags": [],
-     "tolerance_min": null,
-     "rows": 0,
-     "residuals": null,
+     "tolerance_min": 1,
+     "rows": 1825,
+     "cities": [
+      "IR/ahwaz",
+      "IR/mashhad",
+      "IR/shiraz",
+      "IR/tabriz",
+      "IR/tehran-tehran"
+     ],
+     "months": [
+      "2025-03",
+      "2025-04",
+      "2025-05",
+      "2025-06",
+      "2025-07",
+      "2025-08",
+      "2025-09",
+      "2025-10",
+      "2025-11",
+      "2025-12",
+      "2026-01",
+      "2026-02",
+      "2026-03"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
      "seasonal": [],
-     "note": "stated method only; not checked against a table"
+     "residuals": {
+      "worst": 1,
+      "per_prayer": {
+       "dhuhr": {
+        "n": 1825,
+        "worst": -1,
+        "mean_abs": 0.02
+       },
+       "fajr": {
+        "n": 1825,
+        "worst": 1,
+        "mean_abs": 0.03
+       },
+       "maghrib": {
+        "n": 1825,
+        "worst": 1,
+        "mean_abs": 0.02
+       },
+       "sunrise": {
+        "n": 1825,
+        "worst": -1,
+        "mean_abs": 0.02
+       }
+      },
+      "per_month": {
+       "dhuhr": {
+        "2025-03": {
+         "n": 55,
+         "worst": -1,
+         "mean_abs": 0.02
+        },
+        "2025-04": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "2025-05": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "2025-06": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "2025-07": {
+         "n": 155,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2025-08": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.01
+        },
+        "2025-09": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.03
+        },
+        "2025-10": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.03
+        },
+        "2025-11": {
+         "n": 150,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2025-12": {
+         "n": 155,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-01": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "2026-02": {
+         "n": 140,
+         "worst": -1,
+         "mean_abs": 0.04
+        },
+        "2026-03": {
+         "n": 100,
+         "worst": -1,
+         "mean_abs": 0.03
+        }
+       },
+       "fajr": {
+        "2025-03": {
+         "n": 55,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2025-04": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.04
+        },
+        "2025-05": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.04
+        },
+        "2025-06": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.05
+        },
+        "2025-07": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.11
+        },
+        "2025-08": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.04
+        },
+        "2025-09": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.01
+        },
+        "2025-10": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.01
+        },
+        "2025-11": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "2025-12": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "2026-01": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.02
+        },
+        "2026-02": {
+         "n": 140,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "2026-03": {
+         "n": 100,
+         "worst": -1,
+         "mean_abs": 0.02
+        }
+       },
+       "maghrib": {
+        "2025-03": {
+         "n": 55,
+         "worst": -1,
+         "mean_abs": 0.02
+        },
+        "2025-04": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "2025-05": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.01
+        },
+        "2025-06": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.03
+        },
+        "2025-07": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "2025-08": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.05
+        },
+        "2025-09": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "2025-10": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "2025-11": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.01
+        },
+        "2025-12": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.02
+        },
+        "2026-01": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "2026-02": {
+         "n": 140,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "2026-03": {
+         "n": 100,
+         "worst": -1,
+         "mean_abs": 0.02
+        }
+       },
+       "sunrise": {
+        "2025-03": {
+         "n": 55,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2025-04": {
+         "n": 150,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2025-05": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "2025-06": {
+         "n": 150,
+         "worst": -1,
+         "mean_abs": 0.05
+        },
+        "2025-07": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.02
+        },
+        "2025-08": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "2025-09": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.01
+        },
+        "2025-10": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.04
+        },
+        "2025-11": {
+         "n": 150,
+         "worst": 1,
+         "mean_abs": 0.04
+        },
+        "2025-12": {
+         "n": 155,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "2026-01": {
+         "n": 155,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "2026-02": {
+         "n": 140,
+         "worst": -1,
+         "mean_abs": 0.04
+        },
+        "2026-03": {
+         "n": 100,
+         "worst": -1,
+         "mean_abs": 0.02
+        }
+       }
+      },
+      "per_city": {
+       "dhuhr": {
+        "IR/ahwaz": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "IR/mashhad": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.02
+        },
+        "IR/shiraz": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "IR/tabriz": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.02
+        },
+        "IR/tehran-tehran": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.02
+        }
+       },
+       "fajr": {
+        "IR/ahwaz": {
+         "n": 365,
+         "worst": 1,
+         "mean_abs": 0.03
+        },
+        "IR/mashhad": {
+         "n": 365,
+         "worst": 1,
+         "mean_abs": 0.05
+        },
+        "IR/shiraz": {
+         "n": 365,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "IR/tabriz": {
+         "n": 365,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "IR/tehran-tehran": {
+         "n": 365,
+         "worst": 1,
+         "mean_abs": 0.03
+        }
+       },
+       "maghrib": {
+        "IR/ahwaz": {
+         "n": 365,
+         "worst": 1,
+         "mean_abs": 0.01
+        },
+        "IR/mashhad": {
+         "n": 365,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "IR/shiraz": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "IR/tabriz": {
+         "n": 365,
+         "worst": 1,
+         "mean_abs": 0.04
+        },
+        "IR/tehran-tehran": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.02
+        }
+       },
+       "sunrise": {
+        "IR/ahwaz": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "IR/mashhad": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.04
+        },
+        "IR/shiraz": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.01
+        },
+        "IR/tabriz": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.03
+        },
+        "IR/tehran-tehran": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.01
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "IR/ahwaz",
+       "test_rows": 1460,
+       "test_worst": 1,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": 1,
+        "maghrib": 1,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "IR/mashhad",
+       "test_rows": 1460,
+       "test_worst": 1,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": 1,
+        "maghrib": 1,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "IR/shiraz",
+       "test_rows": 1460,
+       "test_worst": 1,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": 1,
+        "maghrib": 1,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "IR/tabriz",
+       "test_rows": 1460,
+       "test_worst": 1,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": 1,
+        "maghrib": 1,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "IR/tehran-tehran",
+       "test_rows": 1460,
+       "test_worst": 1,
+       "per_prayer": {
+        "dhuhr": -1,
+        "fajr": 1,
+        "maghrib": 1,
+        "sunrise": -1
+       }
+      }
+     ]
     }
    },
    "a2": {
