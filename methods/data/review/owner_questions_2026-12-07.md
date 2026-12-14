@@ -181,3 +181,8 @@ with the precaution listed separately?
     "Copyright FAIB" and "Offert par GUELYA". Is Guelya FAIB's own channel (claims primary) or a reposting
     outlet? Iftar is printed, not Maghrib. Should Iftar count as the Maghrib time, and should Fajr count as
     Imsak + 15 min (20 min in 2022–23), as FAIB's printed note says?
+
+55. **Indonesia (D-097).** Is a monthly schedule that Kemenag mails to mosques "operational" evidence? The same
+    detik article quotes a mosque official saying it comes from "MUI atau Kemenag". A Kemenag journal article
+    says mosques in Pontianak and West Kalimantan still use H. Abdurrani Mahmud's 1970s perpetual schedule.
+    Should that be recorded as a regional exception?

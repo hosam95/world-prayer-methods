@@ -1110,3 +1110,15 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   fetched: govsomaliland.org answered HTTP 522 (its own server timing out), and the Wayback Machine holds none of
   them. The article's cover photo shows no timetable. They stay in the Phase D queue to retry later. Owner
   question 43 stays open.
+
+- **D-097** (2026-12-14) **Indonesia: S3 to S2, grade B to A** (country and all 41 cities). Done by a Claude
+  subagent and reviewed by the coordinator.
+  - Two independent claims were added to a1 (Kemenag):
+    - Operational: detikJabar d-6740793 says Kemenag sends the prayer schedule to mosques in every region each
+      month.
+    - Usage: the Ulul Albab journal (Unissula, 2019) calls Kemenag's times the public's guide across Indonesia.
+  - R2 stays: single-city out-of-sample tests miss by 2 min on sunrise and Maghrib, from Kemenag's unknown
+    reference heights (D-043).
+  - `city_certainty.csv` dates from 2026-12-04 and is only rewritten by `methods.py report`, so it is out of
+    date. It still showed Indonesia at R3.
+  - Owner question 55.
