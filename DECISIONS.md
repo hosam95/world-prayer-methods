@@ -1087,3 +1087,26 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - FAIB's printed note on the gap from Imsak to Soubh (15 or 20 min) is recorded as a method claim with no
     values.
   - Open questions go to the owner (Q54): is Guelya FAIB's own channel, and is Iftar the Maghrib time?
+
+- **D-093** (2026-12-14) **Sierra Leone.** A Claude subagent found no producer table online. Seven searches
+  found only aggregators, and nothing from the Muslim Congress, the United Council of Imams, the Supreme Islamic
+  Council or the Chief Imam's office. Sierra Leone is unchanged. As with Niger, it may need offline evidence or a
+  Ramadan 2027 newspaper imsakiya.
+
+- **D-094** (2026-12-14) **North Macedonia, recheck.** A Claude subagent re-read the BFI 2025 imsakija image.
+  - It is the image D-068 already read. Its only printed place is the footer address "Shkup 1000", so it still
+    gives no table under D-045, pending owner question 40. A spot check of 6 rows matched the earlier scratch
+    readings.
+  - The Skopje Muftiate's "Takvimi" app states no method and offers no public endpoint.
+  - New lead, not yet fetched: myftiniashkup.mk/wp-content/uploads/2023/03/Ditari-im-i-Ramazanit.pdf (2.0 MB),
+    which may print a place. It is added to the Phase D queue.
+
+- **D-095** (2026-12-14) **The Gambia.** The local Qwen worker found no table it could read. The GSIC posts a
+  monthly "GSIC Calendar for Prayer Times" (Greater Banjul, WCR, URR), but only as images on Facebook, which
+  refuses a plain GET (HTTP 400). gsic.gm, its radio and the national press print no table. The Gambia is
+  unchanged. The Facebook calendars are a lead if the owner can supply copies.
+
+- **D-096** (2026-12-14) **Somaliland, recheck.** The 15 photos in the ministry's 2025-03-04 gallery could not be
+  fetched: govsomaliland.org answered HTTP 522 (its own server timing out), and the Wayback Machine holds none of
+  them. The article's cover photo shows no timetable. They stay in the Phase D queue to retry later. Owner
+  question 43 stays open.

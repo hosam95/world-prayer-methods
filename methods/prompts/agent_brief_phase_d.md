@@ -61,7 +61,7 @@ large numbers of mosques follow, and grade each one on its own: its standing (S)
   turkmenportal.com/images/uploads/images/news/2023/03/15/ (Ashgabat, 732 KB; Dasoguz and three other velayats in
   the same folder). Also Wayback copies of the 404 atavatan-turkmenistan.com 2022 PDFs
   (wp-content/uploads/2022/03/ASGABAT-WE-AHAL-WELAYATY.pdf). The images do not name the issuer.
-- **MK a1 (added 2026-12-11, D-064):** OCR, needing two readings, of the BFI 2025 Imsakija image
+- **MK a1 (added 2026-12-11, D-064; D-094: the imsakije.jpg is done, but next fetch the Skopje Muftiate 2023 diary PDF myftiniashkup.mk/wp-content/uploads/2023/03/Ditari-im-i-Ramazanit.pdf, 2.0 MB):** OCR, needing two readings, of the BFI 2025 Imsakija image
   bfi.mk/wp-content/uploads/2025/03/imsakije.jpg (394 KB). Also look for the printed Takvim (2023 onward) and any
   public endpoint behind BFI's "Takvimi" app.
 - **BN a1 (added 2026-12-11, D-062):** MORA's Taqwim 2026 PDF (19.7 MB; needs the owner's download approval):
