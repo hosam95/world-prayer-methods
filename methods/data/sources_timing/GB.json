@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "London Unified Prayer Timetable (published by East London Mosque and other London mosques)",
    "name_original": null,
-   "type": null,
+   "type": "community",
    "authority_type": "community_org",
    "authority_scope": "city_list",
    "scope": {
@@ -17,12 +17,167 @@
     "community": "Sunni"
    },
    "roles": {
-    "computes": [],
+    "computes": [
+     {
+      "source_url": "https://londonsalahtimes.com/technical",
+      "quote": "The London Unified Prayer Timetable is calculated using standard astronomical formulas from Astronomical Algorithms by Jean Meeus (second edition 1998).",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "London Unified Prayer Timetable website (londonsalahtimes.com), the timetable's own site, linked from the East London Mosque page",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://londonsalahtimes.com/technical",
+      "quote": "The times for Fajr and ‘Ishā are based on the UK observations of Hizbul Ulama; they determined the times between Fajr and sunrise, and between sunset and ‘Ishā.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "London Unified Prayer Timetable website (londonsalahtimes.com)",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://londonsalahtimes.com/technical",
+      "quote": "Sunrise: 3 minutes earlier ‘Asr: 2 minutes later Sunset: 3 minutes later",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "London Unified Prayer Timetable website (londonsalahtimes.com)",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -3,
+        "asr": 2,
+        "maghrib": 3
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "quote": "The sunrise time is taken from His Majesty's Nautical Almanac Office (HMNAO), with 3 minutes taken off for safety to allow coverage of the whole M25 region.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "sunrise": -3
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "quote": "The time is taken from HMNAO, with 5 minutes added to ensure the sun has cleared its zenith.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "dhuhr": 5
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "quote": "The sunset time is taken from HMNAO, with 3 minutes added for safety to allow coverage of the whole M25 region.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "maghrib": 3
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "quote": "‘Asr is calculated with either one shadow length (non-Hanafi), or two shadow lengths (Hanafi) – known as Mithl 1 and Mithl 2 respectively. The times are taken from HMNAO.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "quote": "The daybreak time is based on the work of Hizbul Ulama.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     }
+    ],
     "sanctions": [],
-    "publishes": [],
-    "followed_by": []
+    "publishes": [
+     {
+      "source_url": "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained",
+      "quote": "Several Mosques and Islamic centres in London agreed to a common timetable for the start times for each prayer, known as the London Unified Prayer Timetable.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "East London Mosque",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": null,
+      "retrieved_at": "2026-12-18",
+      "worker_note": "Coordinator (D-111): the producer's own text, not evidence; evidence_kind cleared."
+     },
+     {
+      "source_url": "https://londonsalahtimes.com/",
+      "quote": "It was established in 2011 by several mosques and Islamic centres across London.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "London Unified Prayer Timetable website (londonsalahtimes.com)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-18"
+     }
+    ],
+    "followed_by": [
+     {
+      "source_url": "https://www.noorulislam.org.uk/prayer-times-explained/",
+      "quote": "The Noor Ul Islam Mosque provides detailed prayer times for the five daily Salah, following the London Unified Prayer Timetable.",
+      "quote_language": "en",
+      "source_type": "secondary",
+      "publisher": "Noor Ul Islam Mosque",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": "usage",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://islamchannel.tv/prayer-times/",
+      "quote": "This is the place to check prayer times in London today and for the current month, following the London Unified Prayer Timetable.",
+      "quote_language": "en",
+      "source_type": "secondary",
+      "publisher": "Islam Channel",
+      "about": "usage",
+      "supports": {},
+      "evidence_kind": null,
+      "retrieved_at": "2026-12-18",
+      "worker_note": "Coordinator (D-111): co-publishing, not evidence; evidence_kind cleared."
+     }
+    ]
    },
-   "valid_from": null,
+   "valid_from": "2011",
    "valid_to": null,
    "superseded_by": null,
    "seasonal": [],
@@ -102,6 +257,161 @@
    "superseded_by": null,
    "seasonal": [],
    "imported_from": "authority"
+  },
+  {
+   "id": "s1",
+   "name": "Wifaqul Ulama (Britain) - prayer-time method statements and monthly city timetables (PDF)",
+   "name_original": null,
+   "type": "scholarly_or_madhhab",
+   "authority_type": "religious_council",
+   "authority_scope": "community",
+   "scope": {
+    "level": "country",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni"
+   },
+   "roles": {
+    "computes": [
+     {
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "quote": "Fajr: 18 degrees is used to determine Subh-Sadiq (True Dawn).",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "about": "parameters",
+      "supports": {
+       "fajr_angle": 18
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "quote": "During times of perpetual twilight (when 18 degrees is not available) the principle methods employed are Aqrabul-Ayyam and Nisful-Layl.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "quote": "Ẓuhr: 4 minutes have been added to Istiwāʾ time to determine the start.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "dhuhr": 4
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "quote": "Maghrib (Iftaar): 5 minutes have been added to Astronomical sunset time to determine the start, accounting for refraction of light.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "about": "parameters",
+      "supports": {
+       "offsets_min": {
+        "maghrib": 5
+       }
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "quote": "ʿIshā: 15 degrees is used to determine the start for all locations which are at 48 degrees latitude or higher.",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "about": "parameters",
+      "supports": {
+       "isha_angle": 15
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://www.wifaqululama.co.uk/salahtimes/",
+      "quote": "At all locations which are at 48 degrees latitude or lower 18 degrees is used to detrmine the start time",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "Wifaqul Ulama (Britain)",
+      "about": "parameters",
+      "supports": {
+       "isha_angle": 18
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     }
+    ],
+    "sanctions": [],
+    "publishes": [],
+    "followed_by": []
+   },
+   "valid_from": null,
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research"
+  },
+  {
+   "id": "s2",
+   "name": "HNCO - UK Prayer Times (monthly HTML timetables for 158 UK towns and cities)",
+   "name_original": null,
+   "type": "community",
+   "authority_type": "community_org",
+   "authority_scope": "country",
+   "scope": {
+    "level": "country",
+    "regions": [],
+    "cities": [],
+    "community": "Sunni"
+   },
+   "roles": {
+    "computes": [
+     {
+      "source_url": "https://hnco.org.uk/prayer-times/uk/london/",
+      "quote": "Method: Moonsighting Committee",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "HNCO (hnco.org.uk)",
+      "about": "parameters",
+      "supports": {},
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     }
+    ],
+    "sanctions": [],
+    "publishes": [
+     {
+      "source_url": "https://hnco.org.uk/prayer-times/uk/london/",
+      "quote": "London prayer timetable for December 2026",
+      "quote_language": "en",
+      "source_type": "primary",
+      "publisher": "HNCO (hnco.org.uk)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-18"
+     }
+    ],
+    "followed_by": []
+   },
+   "valid_from": null,
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research"
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."

@@ -1025,7 +1025,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-18T14:59:14Z",
+  "computed_at_utc": "2026-12-18T19:25:49Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 city_list (T4), a2 community (T4), a3 community (T3), a4 community (T4)",
   "authorities": {
@@ -1058,15 +1058,668 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
     "reproduction": "R4",
     "reproduction_reasons": [
+     "the fitted model misses the table by -18 min (tolerance 2)",
      "no usable model"
     ],
     "grade": "C",
-    "model": null
+    "model": {
+     "validity": {
+      "valid_from": "2011",
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://www.eastlondonmosque.org.uk/prayer-times-and-calendar-explained"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "down",
+      "offsets_min": {
+       "fajr": 0,
+       "sunrise": -3,
+       "dhuhr": 5,
+       "asr": 0,
+       "maghrib": 3,
+       "isha": 0
+      },
+      "fajr_angle": 14.4,
+      "isha_angle": null,
+      "isha_interval_min": 84,
+      "asr_school": null,
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_interval_min": "fitted",
+      "offsets_min": "stated_by_computer",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 2,
+     "rows": 438,
+     "cities": [
+      "GB/london"
+     ],
+     "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12",
+      "2027-01",
+      "2027-05",
+      "2027-06",
+      "2027-07",
+      "2027-08",
+      "2027-10",
+      "2027-11",
+      "2027-12"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -18,
+      "per_prayer": {
+       "dhuhr": {
+        "n": 438,
+        "worst": 1,
+        "mean_abs": 0.61
+       },
+       "fajr": {
+        "n": 438,
+        "worst": 17,
+        "mean_abs": 7.28
+       },
+       "isha": {
+        "n": 438,
+        "worst": -18,
+        "mean_abs": 9.49
+       },
+       "maghrib": {
+        "n": 438,
+        "worst": 1,
+        "mean_abs": 0.65
+       },
+       "sunrise": {
+        "n": 438,
+        "worst": 1,
+        "mean_abs": 0.68
+       }
+      },
+      "per_month": {
+       "dhuhr": {
+        "2026-01": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.65
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.71
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.71
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.57
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.61
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.58
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.71
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.7
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.58
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.58
+        },
+        "2027-01": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.57
+        },
+        "2027-05": {
+         "n": 3,
+         "worst": 1,
+         "mean_abs": 0.33
+        },
+        "2027-06": {
+         "n": 18,
+         "worst": 1,
+         "mean_abs": 0.56
+        },
+        "2027-07": {
+         "n": 13,
+         "worst": 1,
+         "mean_abs": 0.54
+        },
+        "2027-08": {
+         "n": 1,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2027-10": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 0.5
+        },
+        "2027-11": {
+         "n": 13,
+         "worst": 1,
+         "mean_abs": 0.31
+        },
+        "2027-12": {
+         "n": 14,
+         "worst": 1,
+         "mean_abs": 0.64
+        }
+       },
+       "fajr": {
+        "2026-01": {
+         "n": 31,
+         "worst": -8,
+         "mean_abs": 3.19
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": -12,
+         "mean_abs": 9.96
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": -12,
+         "mean_abs": 9.77
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 11,
+         "mean_abs": 4.33
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": 17,
+         "mean_abs": 9.23
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -17,
+         "mean_abs": 13.67
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": 17,
+         "mean_abs": 7.19
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": 17,
+         "mean_abs": 8.23
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -4,
+         "mean_abs": 2.0
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": -10,
+         "mean_abs": 6.32
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": -11,
+         "mean_abs": 8.97
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": -7,
+         "mean_abs": 3.52
+        },
+        "2027-01": {
+         "n": 7,
+         "worst": -7,
+         "mean_abs": 2.14
+        },
+        "2027-05": {
+         "n": 3,
+         "worst": -5,
+         "mean_abs": 3.0
+        },
+        "2027-06": {
+         "n": 18,
+         "worst": -17,
+         "mean_abs": 14.11
+        },
+        "2027-07": {
+         "n": 13,
+         "worst": 15,
+         "mean_abs": 7.54
+        },
+        "2027-08": {
+         "n": 1,
+         "worst": 13,
+         "mean_abs": 13.0
+        },
+        "2027-10": {
+         "n": 4,
+         "worst": -9,
+         "mean_abs": 5.5
+        },
+        "2027-11": {
+         "n": 13,
+         "worst": -10,
+         "mean_abs": 8.69
+        },
+        "2027-12": {
+         "n": 14,
+         "worst": -6,
+         "mean_abs": 3.21
+        }
+       },
+       "isha": {
+        "2026-01": {
+         "n": 31,
+         "worst": 17,
+         "mean_abs": 16.48
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": 15,
+         "mean_abs": 9.96
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": 6,
+         "mean_abs": 2.23
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": -10,
+         "mean_abs": 5.97
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": -10,
+         "mean_abs": 8.23
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -8,
+         "mean_abs": 2.77
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": -18,
+         "mean_abs": 13.13
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": -17,
+         "mean_abs": 13.81
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -10,
+         "mean_abs": 5.9
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": 7,
+         "mean_abs": 3.42
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 17,
+         "mean_abs": 12.8
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": 17,
+         "mean_abs": 16.71
+        },
+        "2027-01": {
+         "n": 7,
+         "worst": 17,
+         "mean_abs": 16.29
+        },
+        "2027-05": {
+         "n": 3,
+         "worst": -7,
+         "mean_abs": 5.67
+        },
+        "2027-06": {
+         "n": 18,
+         "worst": -8,
+         "mean_abs": 2.72
+        },
+        "2027-07": {
+         "n": 13,
+         "worst": -17,
+         "mean_abs": 11.92
+        },
+        "2027-08": {
+         "n": 1,
+         "worst": -15,
+         "mean_abs": 15.0
+        },
+        "2027-10": {
+         "n": 4,
+         "worst": 7,
+         "mean_abs": 3.25
+        },
+        "2027-11": {
+         "n": 13,
+         "worst": 17,
+         "mean_abs": 12.54
+        },
+        "2027-12": {
+         "n": 14,
+         "worst": 17,
+         "mean_abs": 16.64
+        }
+       },
+       "maghrib": {
+        "2026-01": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.48
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.64
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.61
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.74
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.63
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.52
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.48
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.77
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.83
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.71
+        },
+        "2027-01": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.29
+        },
+        "2027-05": {
+         "n": 3,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2027-06": {
+         "n": 18,
+         "worst": 1,
+         "mean_abs": 0.61
+        },
+        "2027-07": {
+         "n": 13,
+         "worst": 1,
+         "mean_abs": 0.69
+        },
+        "2027-08": {
+         "n": 1,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2027-10": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2027-11": {
+         "n": 13,
+         "worst": 1,
+         "mean_abs": 0.69
+        },
+        "2027-12": {
+         "n": 14,
+         "worst": 1,
+         "mean_abs": 0.64
+        }
+       },
+       "sunrise": {
+        "2026-01": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.61
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.57
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.65
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.53
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.84
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.71
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.58
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.63
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.68
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.77
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.71
+        },
+        "2027-01": {
+         "n": 7,
+         "worst": 1,
+         "mean_abs": 0.43
+        },
+        "2027-05": {
+         "n": 3,
+         "worst": 1,
+         "mean_abs": 0.33
+        },
+        "2027-06": {
+         "n": 18,
+         "worst": 1,
+         "mean_abs": 0.78
+        },
+        "2027-07": {
+         "n": 13,
+         "worst": 1,
+         "mean_abs": 0.77
+        },
+        "2027-08": {
+         "n": 1,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2027-10": {
+         "n": 4,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2027-11": {
+         "n": 13,
+         "worst": 1,
+         "mean_abs": 1.0
+        },
+        "2027-12": {
+         "n": 14,
+         "worst": 1,
+         "mean_abs": 0.79
+        }
+       }
+      },
+      "per_city": {
+       "dhuhr": {
+        "GB/london": {
+         "n": 438,
+         "worst": 1,
+         "mean_abs": 0.61
+        }
+       },
+       "fajr": {
+        "GB/london": {
+         "n": 438,
+         "worst": 17,
+         "mean_abs": 7.28
+        }
+       },
+       "isha": {
+        "GB/london": {
+         "n": 438,
+         "worst": -18,
+         "mean_abs": 9.49
+        }
+       },
+       "maghrib": {
+        "GB/london": {
+         "n": 438,
+         "worst": 1,
+         "mean_abs": 0.65
+        }
+       },
+       "sunrise": {
+        "GB/london": {
+         "n": 438,
+         "worst": 1,
+         "mean_abs": 0.68
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    }
    },
    "a2": {
     "tier": "T4",
@@ -1492,6 +2145,34 @@
     "from_city": "GB/london"
    }
   ],
+  "timing_sources": {
+   "s1": {
+    "standing": "S3",
+    "standing_reasons": [
+     "only self-description or reputation"
+    ],
+    "reproduction": "R4",
+    "reproduction_reasons": [
+     "no usable model"
+    ],
+    "grade": "C",
+    "model": null,
+    "name": "Wifaqul Ulama (Britain) - prayer-time method statements and monthly city timetables (PDF)"
+   },
+   "s2": {
+    "standing": "S3",
+    "standing_reasons": [
+     "only self-description or reputation"
+    ],
+    "reproduction": "R4",
+    "reproduction_reasons": [
+     "no usable model"
+    ],
+    "grade": "C",
+    "model": null,
+    "name": "HNCO - UK Prayer Times (monthly HTML timetables for 158 UK towns and cities)"
+   }
+  },
   "standing": "S4",
   "reproduction": "R4",
   "grade": "D",

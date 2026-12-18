@@ -201,3 +201,27 @@ with the precaution listed separately?
     calendar?
 59. **Côte d'Ivoire (D-104).** Approve two-reader OCR of COSIM's calendar images: the cosim-ci.org current
     calendar (249 KB) and the 2025 Ramadan PNG (605 KB)?
+
+60. **Palestine (D-106).** Dar al-Ifta's 2024 notice approves the perpetual ("dahri") al-Aqsa timing. If someone
+    else computes it, is this a sanction (as recorded) or Dar al-Ifta's own table? Approve downloading one yearly
+    riznama PDF (2023: 11.8 MB) for a 4-city table? Or approve a two-reader re-transcription of the 2012 Jerusalem
+    PDF, whose text runs column by column?
+
+61. **Lebanon (D-107).** The al-Manar 2026 city calendars change their footer attribution between month groups.
+    Should s2 be split by period, with the representative's office as the producer of the October–December
+    sheets, or kept as one source?
+
+62. **United Kingdom (D-111).** Wifaqul Ulama states: Fajr 18°, with Aqrabul-Ayyam or Nisful-Layl in perpetual
+    twilight; Isha 15° at or above 48° latitude, 18° below. Like DUM RT's 48° rule (D-090), this is a sourced
+    high-latitude rule. Should either inform Game Pause's polar handling? Which Asr column (Mithl 1 or Mithl 2) do
+    London mosques follow? Who operates londonsalahtimes.com?
+
+63. **United States (D-112).** The Moonsighting Committee's API computes times for any coordinates sent and prints
+    only those coordinates. Should rows from such calculator APIs count as the producer's table for the city
+    whose coordinates were sent, or be held as calculator output, like the Iraqi DWS rows (D-098)?
+
+64. **Norway (D-115).** IRN's common timetable switches Asr from shadow ×2 (October–March) to shadow ×1
+    (April–September), and Maghrib is sunset + 5. Are these to be recorded as stated seasonal rules? In summer it
+    takes "the times of the nearest place and date with normal nights" (a secondary source), and Tromsø follows yet
+    another polar rule. Should any of this inform Game Pause? Is the 2022 declaration PDF a signed pledge or a
+    template?

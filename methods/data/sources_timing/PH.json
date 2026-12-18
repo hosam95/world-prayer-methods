@@ -5,7 +5,7 @@
    "id": "a1",
    "name": "Bangsamoro Darul Ifta'",
    "name_original": "Bangsamoro Darul Ifta'",
-   "type": null,
+   "type": "state_religious",
    "authority_type": "fatwa_body",
    "authority_scope": "region",
    "scope": {
@@ -19,7 +19,20 @@
    "roles": {
     "computes": [],
     "sanctions": [],
-    "publishes": [],
+    "publishes": [
+     {
+      "about": "timetable",
+      "source_url": "https://web.archive.org/web/20210117070554id_/https://bdi.bangsamoro.gov.ph/resource-centre/prayer-time-schedule-for-barmm/",
+      "source_type": "primary",
+      "publisher": "Bangsamoro Darul Ifta (archived BDI-BARMM official website page, retrieved 2021-01-17)",
+      "quote": "These are: Fajr, Dhuhr, Asr, Maghrib, Isha. The times of the prayer are determined by the position of the sun.",
+      "quote_language": "en",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-18",
+      "worker_note": "Coordinator (D-114): moved from computes to publishes; the page embeds IslamicFinder widgets, so BDI does not compute these times."
+     }
+    ],
     "followed_by": []
    },
    "valid_from": null,
@@ -29,5 +42,6 @@
    "imported_from": "authority"
   }
  ],
- "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."
+ "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet.",
+ "research_note_2026_12_18": "Phase C worker (qwen_ph): no producer publishes a daily prayer-time table for Cotabato/Marawi/Zamboanga/Manila online. Tried: ncmf.gov.ph (403 Cloudflare on plain GET, also via web_fetch; not worked around); bdi.bangsamoro.gov.ph live (maintenance page); its own archived 'Prayer Time Schedule for BARMM' page (web.archive.org 20210117070554) lists five IslamicFinder widgets per province with URL-declared angles 18/17 (the claim above records the table page; the widget URLs are IslamicFinder's, a third-party calculator the BDI embedded, not BDI-computed times); the BDI 'minute/s interval for every province' PDF (TIME-INTERVAL-BY-PROVINCE.pdf on www.rdi.bangsamoro.gov.ph, 2019) is not archived anywhere and the host no longer serves it; bangsamoro.gov.ph and mbhte.bangsamoro.gov.ph have no prayer-time tables in their archives or live pages; PNA/Mindanao Times and web search found no news reprint of a Philippine timetable; the only Ramadan/Eid items found concern dates, not the daily table. No table file saved (R4 stands); no seasonal rule added (none stated anywhere)."
 }

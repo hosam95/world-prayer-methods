@@ -1192,3 +1192,140 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     Facebook repost behind a login, and shabait.com answers 403. Ghana's bodies have no websites.
   - Nigeria: NSCIA, the Sultanate, JNI, ASQIN and Hisbah have no table online. Vanguard (403), the Nation (401)
     and Daily Post (410) were reported, not bypassed.
+
+- **D-106** (2026-12-18) **Palestine.** Done by the local Qwen worker and reviewed by the coordinator. Expected S3 to
+  S2 for a3; R4 stays.
+  - a3 (Palestinian Dar al-Ifta) gains two claims:
+    - sanction, primary: darifta.ps's own 2024-03-05 notice names the perpetual ("dahri") al-Aqsa timing as the
+      approved schedule for Fajr, Maghrib and the other times;
+    - usage, secondary: an An-Najah fatwa page says the muezzins follow the taqvim.
+  - Why no usable table:
+    - The yearly riznama PDFs for 2022–2026 are each over 10 MB, so none was fetched.
+    - The 2012 Jerusalem table's PDF text runs column by column, so none of its 48 rows passes `row_in_text`.
+  - For reference only, a fit on those rows read by position gives Fajr 18.1°, Isha 17.9°, worst 2 min, using the
+    calendar's fixed UTC+2 clock.
+  - Owner question 60.
+
+- **D-107** (2026-12-18) **Lebanon.** Done by the local Qwen worker and reviewed by the coordinator.
+  - The al-Manar table LB.s2 grows from 552 to 952 rows: Beirut, Saida, Tripoli and Tyre in 7 months of 2026,
+    all four seasons, all text PDFs, every row passing `row_in_text`.
+  - Fit: Fajr 16°, Isha 15°, standard Asr, no offsets. The worst miss is 2 min, on five October Maghrib days, which
+    are kept (D-048). All out-of-sample city tests are within 2 min.
+  - Attribution changes with the month. The October–December sheets print "according to the office of the
+    shari'i representative of Imam Khamenei", and the January/April/July sheets print a different "according to
+    the opinion of" line. This is recorded as claims; s2 is not split (owner question 61).
+  - New source s4, type community: the Islamic Maaref Network's Telegram channel, which posts daily times under
+    the same attribution.
+  - Lebanon stays B.
+
+- **D-108** (2026-12-18) **Kazakhstan; Jordan rechecked.** Done by the local Qwen worker and reviewed by the
+  coordinator.
+  - New table KZ.a1.muftyat_api_4cities_2025_2026, from the Muftiate's own API, which prints city and year: 192
+    rows for Almaty, Astana, Shymkent and Petropavl, on the 1st and 15th of each month of 2025–26, all passing
+    `row_in_text`. Imsak, sunset and midnight are kept as `_printed`.
+  - Fit: Fajr 15°, Isha 15°, Hanafi Asr, worst miss 1 min. Out of sample, every city misses by 2 min, because the
+    API's offsets differ by latitude band (±3 min below 48° N, ±5 min at or above); no text states this. It stays R2.
+  - The worker added a "usage" claim from vaqtinamoz.asia, which only says the QMDB publishes the times and
+    credits it as its data source. The coordinator cleared its evidence_kind, since co-publishing is not usage.
+    Kazakhstan stays S3, grade B.
+  - No summer or high-latitude rule is stated anywhere.
+  - Jordan was already A (S1 R2); awqaf.gov.jo still times out, so no second city was added.
+
+- **D-109** (2026-12-18) **Kyrgyzstan: R2 to R1 expected.** Done by the local Qwen worker and reviewed by the
+  coordinator.
+  - New table KG.a1.kmdb_api_2025_3cities: 1,095 rows for Bishkek, Osh and Karakol, every day of 2025, from the
+    Muftiyat's own documented API. Each response prints the place name; every row passes `row_in_text`.
+  - Fit: Fajr 18.1°, Isha 15.9°, Hanafi Asr, worst miss 1 min. All three out-of-sample tests are within 1 min.
+  - Karakol is not in major_cities.json, so its rows carry the town's standard coordinates (42.4908° N,
+    78.3936° E). Those come from a lookup, not from the fit (D-048). Adding Karakol to the city list is for the
+    owner.
+  - Standing stays S3: Sputnik only co-publishes, and the old vaqtinamoz claims no longer load (HTTP 520) but are
+    kept. Expected grade: B.
+
+- **D-110** (2026-12-18) **India.** Done by the local Qwen worker and reviewed by the coordinator.
+  - New table IN.a2.dei_web_dec2026_delhi_hyd_mum_lko: 124 rows from Dawat-e-Islami's live pages for December 2026,
+    covering Delhi, Hyderabad, Mumbai and Lucknow. All rows pass `row_in_text`. Delhi was missing from the old a2
+    table.
+  - One primary table claim was added for a2.
+  - Fit over both a2 tables: Fajr 18.2°, worst miss 1 min, out-of-sample worst 2 min. Both printed Asr columns
+    (Shafi and Hanafi) are kept unmapped.
+  - Two seasons only, so R3 is expected. A third season needs a re-fetch in March 2027.
+  - Nothing found for Deoband (403/406, reported, not bypassed), Nadwa, Jamia Nizamia, Imarat-e-Shariah or
+    Samastha. Search was degraded throughout the run.
+
+- **D-111** (2026-12-18) **United Kingdom; stated high-latitude rules.** Done by the local Qwen worker and reviewed
+  by the coordinator.
+  - a1 (London Unified Prayer Timetable, type community, valid_from 2011) gets method claims from the East London
+    Mosque and londonsalahtimes.com.
+  - New table GB.a1.london_unified_2026_2027: 730 rows for London over 24 months, all passing `row_in_text`, with
+    `printed_order` set because sunrise is printed before Fajr.
+  - Fit: the stated margins reproduce exactly, but Fajr and Isha miss by up to 18 min in a seasonal pattern. The
+    source describes them as observation-based (Hizbul Ulama), so this is reported, not fitted. R4 is expected.
+  - Standing: the East London Mosque's "several mosques agreed to a common timetable" is the producer's own text,
+    and Islam Channel only co-publishes. The coordinator cleared both evidence_kinds. Noor Ul Islam Mosque's
+    statement that it follows the timetable stays as usage. Expected S3, grade C (it was D).
+  - New source s1, Wifaqul Ulama, states its rules word for word:
+    - Fajr 18°; in perpetual twilight, Aqrabul-Ayyam (the nearest day with twilight) or Nisful-Layl (half the
+      night).
+    - Isha 15° at 48° latitude or higher, and 18° below.
+    - Dhuhr = istiwa' + 4 min; Maghrib = sunset + 5 min.
+  - These are the first verbatim high-latitude rules from a UK body. They bear on Game Pause's polar handling, which
+    stays the owner's decision (Q62).
+  - Wifaqul's PDFs print day numbers but no month, so D-045 blocks them.
+
+- **D-112** (2026-12-18) **United States.** Done by the local Qwen worker and reviewed by the coordinator.
+  - a2 (Moonsighting Committee, type community) gets primary method claims from how-we.html: seasonal Fajr and
+    Isha functions, Dhuhr +5, Maghrib +3, Asr factors. It also gets two table claims.
+  - New table US.a2.moonsighting_praytable_2026: 1,825 rows from its praytable.php API, all of 2026, for New York,
+    Chicago, Houston, Los Angeles and Dearborn. All rows pass `row_in_text`.
+  - The API prints only the coordinates the request sent, so these rows are calculator output at chosen points,
+    not a published table for a named place (D-045). They are kept, but give no evidence that anyone uses them.
+    Owner question 63.
+  - Fit: Dhuhr +5 and Maghrib +3 reproduce. Fajr and Isha follow seasonal functions that no single angle fits:
+    worst miss 11 min in sample, 24 min out of sample. So R4.
+  - No US mosque or independent text says it follows a2.
+
+- **D-113** (2026-12-18) **Germany.** Done by the local Qwen worker and reviewed by the coordinator. D to C
+  expected.
+  - a1 (Diyanet/DITIB, type community) gets table claims from Diyanet's own Berlin page and ditib.de, and two
+    standing claims:
+    - operational: the DITIB Yeni Camii mosque in Arnsberg says the current Diyanet calendar is authoritative;
+    - usage: AlmancaX says most mosque associations publish a Diyanet-compatible calendar.
+  - New table DE.a1.diyanet_yearly_2026: 156 rows for Berlin, Köln, Hamburg and München, on days 1, 10 and 20 of
+    every month plus Ramadan 1448 days. All rows pass `row_in_text`.
+  - Fit: from September to April, Fajr 18° and Isha 16° match within 1 min, with Diyanet's temkin offsets. From May
+    to August, Fajr and Isha follow a fixed share of the night, about 0.218 and 0.195, a rule no source states.
+    The worst miss is 24 min, so R4. The rows are kept and the pattern is not modelled (D-048).
+  - This is a third observed or stated high-latitude rule, after DUM RT and TsDUM (D-090) and Wifaqul Ulama
+    (D-111). It goes to owner question 62.
+
+- **D-114** (2026-12-18) **Philippines.** Done by the local Qwen worker and reviewed by the coordinator.
+  - a1 (Bangsamoro Darul Ifta) is typed state_religious, with one primary claim from its archived "Prayer Time
+    Schedule for BARMM" page. That page embeds IslamicFinder widgets set to 18° / 17° for five provinces.
+  - The coordinator moved the claim from computes to publishes: BDI shows a third party's times, it does not
+    compute them. The widget angles are not recorded as BDI's method.
+  - ncmf.gov.ph answered 403, which was reported, not bypassed. BDI's live site is under maintenance, and its 2019
+    province time-interval PDF is gone.
+  - No table, no change.
+
+- **D-115** (2026-12-18) **Norway; another high-latitude rule.** Done by the local Qwen worker and reviewed by the
+  coordinator.
+  - a1 (Islamsk Råd Norge, felles bønnetid, type community) gets these claims:
+    - sanction, primary: "all digital tables … printed material … and applications must follow the same master
+      data". IRN is an umbrella council instructing its member mosques (cf. D-082).
+    - operational, primary: the 2022 "Felles bønnetid" declaration PDF, in which signatories commit to follow the
+      agreement. Whether the PDF is a signed pledge or a blank form is owner question 64.
+    - usage, secondary: Utrop says the calendar is available at most mosques.
+    - method, secondary (unrollapp.com): about 16° Fajr and 15° Isha, and in summer the times of the nearest
+      place and date with normal nights.
+  - IRN's "mosques that sign can get an API licence" is its own offer, so the coordinator cleared its
+    evidence_kind.
+  - New table NO.a1.bonnetid_2026: 40 rows for Oslo, Bergen, Trondheim and Tromsø from the bonnetid.no API, which
+    prints date and kommune. All rows pass `row_in_text`.
+  - Outside summer, the rows match 16° / 15°, Dhuhr +5 and Maghrib +5 within 2 min. Three things break a single
+    model, so it stays R4:
+    - Asr switches from shadow ×2 (October–March) to shadow ×1 (April–September);
+    - May–August Fajr and Isha follow the nearest-place-and-date rule;
+    - Tromsø follows yet another polar rule.
+  - This is the fourth high-latitude rule recorded (after D-090, D-111 and D-113), and the first with a seasonal
+    Asr switch. Expected S1, grade C (it was D).
