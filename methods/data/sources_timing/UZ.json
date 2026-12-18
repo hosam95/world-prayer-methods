@@ -100,6 +100,59 @@
    "superseded_by": null,
    "seasonal": [],
    "imported_from": "authority"
+  },
+  {
+   "id": "s2",
+   "name": "islomiy.info prayer-times widget (Islam Online, islamonline.uz)",
+   "name_original": "Ўзбекистон мусулмонлари диний идораси (as printed on the widget)",
+   "type": "community",
+   "authority_type": null,
+   "authority_scope": null,
+   "scope": {
+    "level": "country",
+    "regions": [],
+    "cities": [],
+    "community": null
+   },
+   "roles": {
+    "computes": [],
+    "sanctions": [],
+    "publishes": [
+     {
+      "source_url": "https://islomiy.info/taqvim/gettable.php?GMT=25&type=2",
+      "quote": "NAMOZ VAQTLARI 2026 yil, Dekabr oyi Samarkand, O`zbekiston Hanafiy mazhabi asosida",
+      "quote_language": "uz",
+      "quote_gloss_en": "Prayer times, 2026, month of December, Samarkand, Uzbekistan, on the basis of the Hanafi madhhab.",
+      "source_type": "primary",
+      "publisher": "islomiy.info prayer-times widget (linked from islamonline.uz)",
+      "about": "timetable",
+      "supports": {},
+      "evidence_kind": "table",
+      "retrieved_at": "2026-12-18"
+     },
+     {
+      "source_url": "https://islomiy.info/taqvim/gettable.php?GMT=25&type=2",
+      "quote": "Hanafiy mazhabi asosida",
+      "quote_language": "uz",
+      "quote_gloss_en": "On the basis of the Hanafi madhhab.",
+      "source_type": "primary",
+      "publisher": "islomiy.info prayer-times widget (linked from islamonline.uz)",
+      "about": "parameters",
+      "supports": {
+       "asr_school": "hanafi"
+      },
+      "evidence_kind": "method",
+      "retrieved_at": "2026-12-18"
+     }
+    ],
+    "followed_by": []
+   },
+   "valid_from": null,
+   "valid_to": null,
+   "superseded_by": null,
+   "seasonal": [],
+   "imported_from": "research",
+   "note": "Widget service of islamonline.uz; prints its tables as 'Ўзбекистон мусулмонлари диний идораси ... Hanafiy mazhabi asosida' but no verified relation to the Muslim Board (a1) was found, and its December 2026 Tashkent/Samarkand/Nukus times differ from a1's (see table UZ.s2.islomiy_widget_2026_12.json, which does not reproduce with the dataset coordinates - the widget's own reference points are unknown). The Muslim Board's Samarkand regional office embeds the widget (sammuslim.uz, GMT=25&type=1); past months are only served without date or place (result.php), so only the current month is usable. No sanction or operational text found on muslim.uz (site search for 'тақвим' and 'taqvim' returned nothing on the timetable), so a1's standing stays S2."
   }
  ],
  "note": "Timing sources (plan 0.3.0 step 1). Roles hold claims with evidence_kind; see prompts/params.md. Imported sources carry no type or roles yet."

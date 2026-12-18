@@ -379,7 +379,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-14T15:53:12Z",
+  "computed_at_utc": "2026-12-18T14:59:23Z",
   "country_tier": "T4",
   "country_tier_reason": "weakest national authority (a1, a2)",
   "authorities": {
@@ -1424,6 +1424,300 @@
     "from_city": "UZ/toshkent-tashkent"
    }
   ],
+  "timing_sources": {
+   "s2": {
+    "standing": "S3",
+    "standing_reasons": [
+     "only self-description or reputation"
+    ],
+    "reproduction": "R4",
+    "reproduction_reasons": [
+     "the fitted model misses the table by -7 min (tolerance 1)",
+     "no usable model"
+    ],
+    "grade": "C",
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://islomiy.info/taqvim/gettable.php?GMT=21&type=2",
+      "https://islomiy.info/taqvim/gettable.php?GMT=25&type=2",
+      "https://islomiy.info/taqvim/gettable.php?GMT=26&type=2"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": 2,
+       "dhuhr": 1,
+       "maghrib": 4,
+       "asr": 1
+      },
+      "fajr_angle": 15.2,
+      "isha_angle": 15.7,
+      "isha_interval_min": null,
+      "asr_school": "hanafi",
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 93,
+     "cities": [
+      "UZ/nukus",
+      "UZ/samarqand",
+      "UZ/toshkent-tashkent"
+     ],
+     "months": [
+      "2026-12"
+     ],
+     "seasons": [
+      "DJF"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -7,
+      "per_prayer": {
+       "asr": {
+        "n": 93,
+        "worst": -7,
+        "mean_abs": 4.95
+       },
+       "dhuhr": {
+        "n": 93,
+        "worst": 3,
+        "mean_abs": 1.46
+       },
+       "fajr": {
+        "n": 93,
+        "worst": -2,
+        "mean_abs": 0.85
+       },
+       "isha": {
+        "n": 93,
+        "worst": 5,
+        "mean_abs": 3.09
+       },
+       "maghrib": {
+        "n": 93,
+        "worst": -7,
+        "mean_abs": 4.45
+       },
+       "sunrise": {
+        "n": 93,
+        "worst": 3,
+        "mean_abs": 2.32
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-12": {
+         "n": 93,
+         "worst": -7,
+         "mean_abs": 4.95
+        }
+       },
+       "dhuhr": {
+        "2026-12": {
+         "n": 93,
+         "worst": 3,
+         "mean_abs": 1.46
+        }
+       },
+       "fajr": {
+        "2026-12": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 0.85
+        }
+       },
+       "isha": {
+        "2026-12": {
+         "n": 93,
+         "worst": 5,
+         "mean_abs": 3.09
+        }
+       },
+       "maghrib": {
+        "2026-12": {
+         "n": 93,
+         "worst": -7,
+         "mean_abs": 4.45
+        }
+       },
+       "sunrise": {
+        "2026-12": {
+         "n": 93,
+         "worst": 3,
+         "mean_abs": 2.32
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "UZ/nukus": {
+         "n": 31,
+         "worst": 7,
+         "mean_abs": 6.77
+        },
+        "UZ/samarqand": {
+         "n": 31,
+         "worst": -7,
+         "mean_abs": 6.97
+        },
+        "UZ/toshkent-tashkent": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 1.1
+        }
+       },
+       "dhuhr": {
+        "UZ/nukus": {
+         "n": 31,
+         "worst": 3,
+         "mean_abs": 2.32
+        },
+        "UZ/samarqand": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 1.19
+        },
+        "UZ/toshkent-tashkent": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.87
+        }
+       },
+       "fajr": {
+        "UZ/nukus": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.13
+        },
+        "UZ/samarqand": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.9
+        },
+        "UZ/toshkent-tashkent": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 1.52
+        }
+       },
+       "isha": {
+        "UZ/nukus": {
+         "n": 31,
+         "worst": 5,
+         "mean_abs": 4.19
+        },
+        "UZ/samarqand": {
+         "n": 31,
+         "worst": -4,
+         "mean_abs": 3.97
+        },
+        "UZ/toshkent-tashkent": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 1.1
+        }
+       },
+       "maghrib": {
+        "UZ/nukus": {
+         "n": 31,
+         "worst": 7,
+         "mean_abs": 6.1
+        },
+        "UZ/samarqand": {
+         "n": 31,
+         "worst": -7,
+         "mean_abs": 6.19
+        },
+        "UZ/toshkent-tashkent": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 1.06
+        }
+       },
+       "sunrise": {
+        "UZ/nukus": {
+         "n": 31,
+         "worst": -3,
+         "mean_abs": 2.26
+        },
+        "UZ/samarqand": {
+         "n": 31,
+         "worst": 3,
+         "mean_abs": 2.97
+        },
+        "UZ/toshkent-tashkent": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 1.74
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "UZ/nukus",
+       "test_rows": 62,
+       "test_worst": -14,
+       "per_prayer": {
+        "asr": -14,
+        "dhuhr": -4,
+        "fajr": -2,
+        "isha": -8,
+        "maghrib": -13,
+        "sunrise": 5
+       }
+      },
+      {
+       "train": "UZ/samarqand",
+       "test_rows": 62,
+       "test_worst": 14,
+       "per_prayer": {
+        "asr": 14,
+        "dhuhr": 4,
+        "fajr": -3,
+        "isha": 9,
+        "maghrib": 13,
+        "sunrise": -6
+       }
+      },
+      {
+       "train": "UZ/toshkent-tashkent",
+       "test_rows": 62,
+       "test_worst": 8,
+       "per_prayer": {
+        "asr": 8,
+        "dhuhr": 4,
+        "fajr": 3,
+        "isha": 6,
+        "maghrib": 8,
+        "sunrise": 5
+       }
+      }
+     ]
+    },
+    "name": "islomiy.info prayer-times widget (Islam Online, islamonline.uz)"
+   }
+  },
   "standing": "S3",
   "reproduction": "R4",
   "grade": "C",

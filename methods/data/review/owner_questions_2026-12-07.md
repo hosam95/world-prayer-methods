@@ -186,3 +186,18 @@ with the precaution listed separately?
     detik article quotes a mosque official saying it comes from "MUI atau Kemenag". A Kemenag journal article
     says mosques in Pontianak and West Kalimantan still use H. Abdurrani Mahmud's 1970s perpetual schedule.
     Should that be recorded as a regional exception?
+
+56. **Sudan (D-099).** The Sudanese Islamic Fiqh Academy's council "authorised" the prayer-time tables for 2015
+    and 2017. Who computed them is not stated. Should this count as a sanction (as recorded), or as the Academy's
+    own table? Approve downloading its 2009 calendar PDFs (7.0 MB and 6.6 MB)?
+
+57. **Tajikistan (D-100).** The Islamic Center prints Dhuhr as a fixed 12:40 all year in Dushanbe. Should that
+    column count as a congregation time (kept as `dhuhr_printed` and left out of the fit), or as the computed
+    Dhuhr?
+
+58. **Djibouti (D-103).** Loi 190/AN/12 art. 5.2 makes the first Fajr call half an hour before the Fajr time.
+    Does that affect which column a future table's Fajr maps to? Should the decree and law claims sit on a1 (the
+    ministry) or on a new source for the Haut Conseil Islamique, which the decree tasks with publishing the
+    calendar?
+59. **Côte d'Ivoire (D-104).** Approve two-reader OCR of COSIM's calendar images: the cosim-ci.org current
+    calendar (249 KB) and the 2025 Ramadan PNG (605 KB)?

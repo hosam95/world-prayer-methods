@@ -1122,3 +1122,73 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - `city_certainty.csv` dates from 2026-12-04 and is only rewritten by `methods.py report`, so it is out of
     date. It still showed Indonesia at R3.
   - Owner question 55.
+
+- **D-098** (2026-12-18) **Iraq.** The local Qwen worker added no new data.
+  - It re-ran the existing fits: Sistani a1 is R4 (no Asr or Isha printed), Sunni a3 is R3 (one city, one
+    season), and the DWS API rows stay held, since the API prints no place (D-045).
+  - Its best lead, almashhad.com's all-governorates imsakiya for 2026-03-12, could not be reached without
+    JavaScript.
+  - Web search was degraded during the run: the local SearXNG was down, and DuckDuckGo rate-limited the worker.
+
+- **D-099** (2026-12-18) **Sudan.** Done by the local Qwen worker and reviewed by the coordinator.
+  - New source s1, the Sudanese Islamic Fiqh Academy: its archived pages record its council authorising the
+    prayer-time tables for 2015 and 2017. The pages don't say who computed them, so this is kept as a sanction,
+    not a self-approval (owner question 56).
+  - New source s2, almashhad al-Sudani: its 1447 Ramadan imsakiya for Khartoum gives 30 rows, which pass
+    `row_in_text`. The site names no producer.
+  - Fit: Fajr 18.7°, Isha 90 min after Maghrib, standard Asr, worst miss 1 min. That is one city in one Ramadan,
+    so Sudan stays C.
+  - The Academy's 2009 calendar PDFs (7.0 and 6.6 MB) were not fetched.
+
+- **D-100** (2026-12-18) **Tajikistan.** Done by the local Qwen worker and reviewed by the coordinator.
+  - New table TJ.a1.namaz_dushanbe_2025_2026: 427 rows for Dushanbe over 14 months and all four seasons, from
+    Wayback `id_` copies of the Islamic Center's own /tj/namaz/ page. All rows pass `row_in_text`.
+  - The 2026 rows match the older table exactly. The older table's API anchor no longer answers a plain GET.
+  - Dhuhr is printed as a fixed 12:40 all year. With everything else fitted, the worst miss is 26 min, so Tajikistan
+    stays R4 and grade C.
+  - Whether the fixed Dhuhr is a congregation time, which would be modelled as a printed-only column, is a
+    question for the owner (Q57). Standing is unchanged at S3.
+
+- **D-101** (2026-12-18) **Uzbekistan.** Done by the local Qwen worker and reviewed by the coordinator.
+  - New source s2, type community: the islomiy.info prayer-times widget, linked from islamonline.uz. Its table
+    gives 93 rows for Tashkent, Samarkand and Nukus in December 2026, all passing `row_in_text`, plus a primary
+    Hanafi-Asr method claim.
+  - The widget's header names the Muslim Board of Uzbekistan, but no link from the Board was verified. Its times
+    differ from a1's by 1–5 min.
+  - Fit: Fajr 15.2°, Isha 15.7°, Hanafi Asr, worst miss 7 min; out of sample, misses reach 14 min. So s2 is R4,
+    and Uzbekistan stays C.
+
+- **D-102** (2026-12-18) **Kosovo.** The local Qwen worker added no new data.
+  - bislame.net is dead. Its archived widget and bislame.com's API print no place (D-045).
+  - The 2026 takvim PDFs on dituriaislame.com hold only BIK's own approval statement, which owner question 34
+    covers. The existing XK.a1.takvimi_2026 table is unchanged.
+  - No media outlet reprints the takvim as text. Kosovo stays C.
+
+- **D-103** (2026-12-18) **Djibouti: S4 to S1 expected; R4 stays.** Done by the local Qwen worker and reviewed by
+  the coordinator. Source a1 (the Ministry of Muslim Affairs and Waqfs) is now type state_religious, with claims
+  quoted from the Journal officiel:
+  - Décret 2008-0260 art. 9 tasks the Haut Conseil Islamique with "publier un calendrier fixant les horaires de
+    prières" (sanction).
+  - Loi 190/AN/12 art. 5.1 says the capital's mosques call the adhan by the calendar the HCI publishes (sanction).
+  - Arts. 5.2 and 5.5 cover the two Fajr calls, the first half an hour early, and the Ramadan Souhour call by that
+    calendar (operational).
+  - No table is online: the ministry has only Facebook, and the lanation.dj widget prints no place. Grade C
+    expected (was D).
+  - Owner question 58 asks about the early Fajr call and whether these claims belong to a1 or to the HCI as its
+    own source.
+- **D-104** (2026-12-18) **Côte d'Ivoire.** Done by the local Qwen worker. Source a1 (COSIM) now has type
+  chartered_traditional (uncertain), with claims from 2010 abidjan.net articles and a COSIM Facebook post:
+  - computes: method claims, origin prayer.al-islam.com, with offsets for interior towns;
+  - publishes: table claims;
+  - usage: COSIM "informe les différentes mosquées" of the times.
+  - Its calendars exist only as images or PDFs, reported but not read (cosim-ci.org calendrier JPEG 249 KB; the
+    2025 Ramadan PNG 605 KB). It stays C.
+- **D-105** (2026-12-18) **Qwen round with no data change.**
+  - Lebanon: the round was cut short when almanar.com.lb and archive.org became unreachable, so the Saida PDFs
+    were not fetched. It stays B.
+  - Palestine: the worker timed out after finding Dar al-Ifta's publications page with yearly riznama and
+    imsakiya PDFs. That is a lead for the next round.
+  - Chad, Eritrea, Cameroon and Ghana: no producer table online. Chad's only dated 2026 calendar is a
+    Facebook repost behind a login, and shabait.com answers 403. Ghana's bodies have no websites.
+  - Nigeria: NSCIA, the Sultanate, JNI, ASQIN and Hisbah have no table online. Vanguard (403), the Nation (401)
+    and Daily Post (410) were reported, not bypassed.
