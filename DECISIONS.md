@@ -1329,3 +1329,149 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     - Tromsø follows yet another polar rule.
   - This is the fourth high-latitude rule recorded (after D-090, D-111 and D-113), and the first with a seasonal
     Asr switch. Expected S1, grade C (it was D).
+
+- **D-116** (2026-12-18) **Sweden: R1 expected; MWL's high-latitude decisions quoted.** Done by the local Qwen
+  worker and reviewed by the coordinator.
+  - a1 (Islam.nu, type community) gets three primary method claims from its own 2020 e-book:
+    - It follows the times of IslamicFinder, which are based on MWL's decisions and angles.
+    - MWL's 1986 fatwa: in the period without the signs, follow the nearest place where they are seen; it suggests
+      cities at latitude 45.
+    - MWL's 2009 fatwa: estimate Fajr and Isha instead of going to the nearest city.
+  - New table SE.a1.islam_nu_monthly_2026: 483 rows for Stockholm, Gothenburg and Umeå over six months, including
+    June. All rows pass `row_in_text`.
+  - Fit: Fajr 18°, Isha 17°, standard Asr, no offsets, worst miss 1 min, all out-of-sample tests within 1 min.
+  - The June rows fit only under the fitter's default high-latitude rule, angle-based (praycalc). That is the
+    IslamicFinder default, not the 45° rule or the 2009 estimation. So the data follows a calculator's default,
+    while the stated text cites MWL's decisions.
+  - The 45° of MWL's 1986 decision is the same latitude found in TsDUM's tables (D-090). This is the fifth
+    high-latitude finding, and it goes to owner question 62. Expected S3 R1, grade B.
+
+- **D-117** (2026-12-18) **Finland: a stated "1/5 of the night" summer rule.** Done by the local Qwen worker and
+  reviewed by the coordinator.
+  - a2 (Rukousaika.fi, type community) gets primary method claims from its own page:
+    - Its table is computed by the International Astronomical Center following MWL guidelines.
+    - Dawn angle 18°, night angle 17°.
+    - Summer "is based on the 1/5 of the night principle".
+    - Elevation 120 m, noon +2.
+    - The summer windows are printed (Fajr 19 April–24 August, Isha 22 April–21 August, ECFR) without a formula.
+      No seasonal entry was added.
+  - New table FI.a2.rukousaika_helsinki_2026: 365 rows. Asr, Dhuhr, Maghrib and sunrise match within 1 min.
+    Fajr misses by up to 38 min and Isha by up to 60 min, because the fitter has no 1/5-night rule, so R4.
+  - a1 (Ahmadiyya, ansar.fi) gets table claims. New table FI.a1.amj_finland_2026 has 3 × 365 rows for Helsinki,
+    Tampere and Oulu. It prints fixed summer values for Fajr, Maghrib and Isha, so R4.
+  - Germany's unstated summer shares (about 0.218 and 0.195 of the night, D-113) are close to 1/5. They may follow
+    the same rule.
+  - Adding a "fraction of the night" rule to the fitter would let these tables be tested against the stated rule.
+    That is a methodology change, kept for the owner (Q65). Expected S3 R4, grade C.
+
+- **D-118** (2026-12-18) **Canada; the Moonsighting Committee's stated latitude bands.** Done by the local Qwen
+  worker and reviewed by the coordinator.
+  - a2 (Moonsighting Committee, type community) gets primary method claims from its own how-we.html:
+    - Up to 55°: the more favourable of the 18° time and its latitude/season functions.
+    - 55–60°: Sab'u Lail, 1/7 of the night.
+    - Above 60°: "slide down to 60 degrees" and use 1/7 of the night in summer.
+    - Dhuhr +5; Maghrib +3 (Sunni) or +17 (Shia); Asr factors.
+  - New table CA.a2.moonsighting_praytable_2026: 1,460 calculator rows for Toronto, Montréal, Edmonton and
+    Vancouver. As with the US (D-112), the API prints only coordinates; owner question 63.
+  - New source s1, Al Rashid Mosque Edmonton (type community, city scope): its table CA.s1.alrashid_monthly_2026
+    has 92 rows over 3 seasons, with iqamah columns kept as `_printed`. Winter fits 18° / 17° within 3 min; May
+    follows a rule no source states. Worst miss 25 min, so R4.
+  - Nothing found for Toronto, Montréal, Vancouver or Inuvik. FCNA answered 403, which was not bypassed.
+  - This is the seventh high-latitude rule recorded, covering 1/7 of the night and latitude capping. It goes to
+    owner questions 62 and 65. Expected grade C.
+
+- **D-119** (2026-12-18) **France.** Done by the local Qwen worker and reviewed by the coordinator.
+  - a1 (Grande Mosquée de Paris, type community) gets a table claim from its own page, and secondary method claims
+    for 18° / 18° (Saphirnews 2012, Muslim Pro).
+  - a2 (Musulmans de France): a secondary 12° method claim. Its own domain now serves a casino page.
+  - a3 (CFCM): a self-description claim.
+  - The worker filed two usage claims, and the coordinator cleared both evidence_kinds:
+    - Saphirnews only says GMP and UOIF "establish" calendars, which is reputation;
+    - Muslim Pro only states GMP's method.
+  - No table: GMP publishes one image per season for Paris only, Lyon shows only today's times, and nothing was
+    found for Marseille or Lille. France stays at its current grade. Sampling mosques directly (phase E) may be the
+    only path.
+
+- **D-120** (2026-12-18) **Netherlands; Diyanet's one-third-of-the-night limit.** Done by the local Qwen worker and
+  reviewed by the coordinator.
+  - a1 (Diyanet / ISN, type community) gets table claims from diyanet.nl and Diyanet's Amsterdam page. It also gets
+    a secondary method claim from Hürriyet: Isha and Imsak are no later than one third of the shar'i night.
+  - New table NL.a1.diyanet_yearly_2026: 156 rows for Amsterdam, Rotterdam, Den Haag and Utrecht, all seasons.
+  - Fit: winter matches 18° / 16° plus temkin within 1 min. Summer Fajr and Isha shrink, with a worst miss of 25 min
+    out of sample. This is the same pattern as Germany (D-113), and could match the 1/3 limit or a 1/5 share; the
+    fitter cannot test either yet (Q65).
+  - The Mevlana Moskee "operational" claim computes by Diyanet's method through Aladhan, which is not use of ISN's
+    table. The coordinator cleared its evidence_kind.
+  - Expected S3 R4, grade C (it was D).
+
+- **D-121** (2026-12-18) **South Africa.** Done by the local Qwen worker and reviewed by the coordinator.
+  - a3 (Jamiatul Ulama SA, type scholarly_or_madhhab) gets a primary method claim of Fajr 18° and Isha 17° from
+    its salaah-times page, plus two table claims (its API declares "method": "MWL").
+  - New table ZA.a3.jusa_api_2025_2026: 487 rows for Cape Town, Johannesburg and Durban over 6 months and 4
+    seasons, from JUSA's own API. All rows pass `row_in_text`. The Shafi Asr is kept as `asr_shafi_printed`.
+  - Fit: Fajr 18.1°, Isha 17°, Hanafi Asr, no offsets, worst miss 2 min. The stated 18° / 17° gives a worst miss of
+    3 min. Out of sample, the worst miss is 4 min, so R3 or R2.
+  - No usage or sanction evidence found. Expected grade C (it was D).
+
+- **D-122** (2026-12-18) **Australia.** Done by the local Qwen worker and reviewed by the coordinator.
+  - a1 (Darulfatwa, type community) gets a primary method claim (its definition of twilight) and two table claims.
+  - New table AU.a1.darulfatwa_sydney_daily_2021_2026: 27 rows for Sydney, mostly from Wayback copies of its daily
+    page, covering 26 months and 4 seasons. All rows pass `row_in_text`.
+  - Fit: Fajr 18.9°, Isha 18.4°, worst miss 8 min, so R4. Dhuhr and Isha drift between 2024 and 2025, which no
+    source explains.
+  - Not used:
+    - Darulfatwa's other cities need JavaScript.
+    - The ICV API prints no year or city (D-045).
+    - PDFs reported only: Darulfatwa's 2023 Ramadan PDF (2.93 MB) and the LMA's 2026–27 calendar (5.15 MB).
+  - Expected grade C (it was D).
+
+- **D-123** (2026-12-18) **Brazil.** Done by the local Qwen worker and reviewed by the coordinator.
+  - a2 (Instituto Islâmico Brasileiro, type community) gets a method claim and two table claims.
+  - New table BR.a2.institutoislamico_monthly_api: 366 rows for São Paulo, Rio de Janeiro and Curitiba over 4
+    seasons. All rows pass `row_in_text`.
+  - Fit: Fajr 18°, Isha 17°, standard Asr, Dhuhr +1, worst miss 2 min.
+  - The coordinator found two problems:
+    - The API's JSON is in Aladhan's format (timings, date.gregorian, meta.method "Muslim World League"). The
+      institute very likely passes Aladhan's MWL calculation through, so the good fit shows that calculator, not
+      the institute's own method.
+    - The response prints no place; the city is only in the request URL. This is the calculator case of owner
+      question 63, so the table is kept but its standing as the producer's own table is for the owner.
+  - FAMBRAS, CDIAL, Mesquita Brasil and SBMRJ publish no dated table. Expected S3, with R1 if accepted. Grade C or B.
+
+- **D-124** (2026-12-18) **Argentina.** Done by the local Qwen worker and reviewed by the coordinator.
+  - a1 (CIRA, type community) gets a table claim.
+  - New source s2, Centro Cultural Islámico Rey Fahd (type community), gets two table claims.
+  - No table: both publish only PDFs or images. These were reported, not read: CIRA's November 2020 PDF (130 KB) and
+    2020 Ramadan PDF (1.16 MB), and Rey Fahd's Horarios-del-Salat.pdf (2.65 MB). The old HTML calendars print no
+    place or no year (D-045). No Córdoba table exists online.
+  - No grade change expected beyond typing.
+
+- **D-125** (2026-12-19) **Japan.** Done by the local Qwen worker and reviewed by the coordinator.
+  - a1 (Tokyo Camii, Diyanet, type community) gets 3 method claims and 3 table claims.
+  - New source s1, Kobe Muslim Mosque (community), gets a table claim. Its page prints no month or year (D-045).
+  - New table JP.a1.tokyocamii_monthly_2024_2025: 92 rows for Tokyo in 3 seasons, from Wayback `id_` copies. All
+    rows pass `row_in_text`.
+  - On all 13 Fridays the Dhuhr cell prints 12:45, which the page's own note gives as the Jumu'ah time. The
+    coordinator moved those cells to `jumuah_printed`, following D-084: kept, labelled by the source, and not fitted.
+  - Fit: Fajr 18.1°, Isha 16.9°, Hanafi Asr, no offsets, worst miss 1 min. One city, so R2 expected.
+  - Not read: Kobe's yearly PDF (6.7 MB) and Tokyo Camii's December 2026 PDF (479 KB). Sapporo needs a login;
+    Kamata Mosque answered 403.
+  - Expected S3 R2, grade B (it was D).
+
+- **D-126** (2026-12-19) **South Korea.** Done by the local Qwen worker. a1 (Korea Muslim Federation, type community)
+  gets a primary method claim, from a Wayback copy of its page: MWL, "no arbitrary corrections", Seoul 37.6° N /
+  127° E. It also gets three table claims, including that other regions differ by a few minutes. No table: the KMF
+  board answers 403, which was not bypassed, and its monthly posts are images.
+
+- **D-127** (2026-12-19) **Why rounds 2–3 barely moved the city totals** (A 168, B 71, C 553, D 745).
+  - In community_split countries the city answers record that several sources may be followed, with unmeasured
+    shares. The grader caps those cities at S4, grade D, whatever each source's own grade (see the Stockholm
+    city: "applies = community_split").
+  - The country grade is its weakest national authority's grade.
+  - So the improved sources show only at source level. Examples:
+    - SE a1 is S3 R1 B, with 3 cities and out of sample.
+    - NO a1 is S1.
+    - ZA a3 is S3 R2 B.
+    - DE a1 is S2, and KG a1 is R1.
+  - Whether a community_split country can be graded by its best-evidenced source, or by measured mosque shares
+    (phase E), is a methodology question for the owner (Q66).

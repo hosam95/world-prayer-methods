@@ -383,7 +383,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-18T19:25:45Z",
+  "computed_at_utc": "2026-12-18T22:47:52Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4)",
   "authorities": {
@@ -441,14 +441,13 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R3",
+    "reproduction": "R1",
     "reproduction_reasons": [
-     "fit over 2 month(s) and 7 rows (R2 needs 3 months and 5 rows)"
+     "own table reproduced within 2 min at 3 cities x 4 seasons, validated out of sample"
     ],
-    "grade": "C",
+    "grade": "B",
     "model": {
      "validity": {
       "valid_from": null,
@@ -456,23 +455,34 @@
       "superseded_by": null
      },
      "table_sources": [
-      "https://institutoislamico.org.br/horarios-salat"
+      "https://institutoislamico.org.br/api/prayer/times?city=Curitiba&country=BR&view=month&cal=gregorian&m=03&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=Curitiba&country=BR&view=month&cal=gregorian&m=06&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=Curitiba&country=BR&view=month&cal=gregorian&m=09&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=Curitiba&country=BR&view=month&cal=gregorian&m=12&y=2025",
+      "https://institutoislamico.org.br/api/prayer/times?city=Rio%20de%20Janeiro&country=BR&view=month&cal=gregorian&m=03&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=Rio%20de%20Janeiro&country=BR&view=month&cal=gregorian&m=06&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=Rio%20de%20Janeiro&country=BR&view=month&cal=gregorian&m=09&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=Rio%20de%20Janeiro&country=BR&view=month&cal=gregorian&m=12&y=2025",
+      "https://institutoislamico.org.br/api/prayer/times?city=S%C3%A3o%20Paulo&country=BR&view=month&cal=gregorian&m=03&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=S%C3%A3o%20Paulo&country=BR&view=month&cal=gregorian&m=06&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=S%C3%A3o%20Paulo&country=BR&view=month&cal=gregorian&m=09&y=2026",
+      "https://institutoislamico.org.br/api/prayer/times?city=S%C3%A3o%20Paulo&country=BR&view=month&cal=gregorian&m=12&y=2025"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
-      "rounding": "up",
+      "rounding": "nearest",
       "offsets_min": {
-       "sunrise": -1,
+       "sunrise": 0,
        "dhuhr": 1,
        "maghrib": 0,
        "asr": 0
       },
-      "fajr_angle": 18.1,
+      "fajr_angle": 18.0,
       "isha_angle": 17.0,
       "isha_interval_min": null,
       "asr_school": "standard",
-      "sun_epoch": "day_start",
+      "sun_epoch": "event",
       "horizon": "sea_level",
       "maghrib_angle": null,
       "seasonal": [],
@@ -486,174 +496,341 @@
       "rounding": "fitted"
      },
      "flags": [],
-     "tolerance_min": 1,
-     "rows": 7,
+     "tolerance_min": 2,
+     "rows": 366,
      "cities": [
+      "BR/curitiba",
+      "BR/rio-de-janeiro",
       "BR/sao-paulo"
      ],
      "months": [
-      "2026-10",
-      "2026-11"
+      "2025-12",
+      "2026-03",
+      "2026-06",
+      "2026-09"
      ],
      "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
       "SON"
      ],
      "own_table": true,
      "seasonal": [],
      "residuals": {
-      "worst": 1,
+      "worst": -2,
       "per_prayer": {
        "asr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 366,
+        "worst": -2,
+        "mean_abs": 0.55
        },
        "dhuhr": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.43
+        "n": 366,
+        "worst": 1,
+        "mean_abs": 0.3
        },
        "fajr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 366,
+        "worst": 1,
+        "mean_abs": 0.31
        },
        "isha": {
-        "n": 7,
+        "n": 366,
         "worst": 1,
-        "mean_abs": 0.14
+        "mean_abs": 0.31
        },
        "maghrib": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 366,
+        "worst": 1,
+        "mean_abs": 0.3
        },
        "sunrise": {
-        "n": 7,
+        "n": 366,
         "worst": 1,
-        "mean_abs": 0.29
+        "mean_abs": 0.33
        }
       },
       "per_month": {
        "asr": {
-        "2026-10": {
-         "n": 6,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2025-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.41
         },
-        "2026-11": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 0.98
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.39
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.4
         }
        },
        "dhuhr": {
-        "2026-10": {
-         "n": 6,
+        "2025-12": {
+         "n": 93,
          "worst": -1,
-         "mean_abs": 0.5
+         "mean_abs": 0.3
         },
-        "2026-11": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.29
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -1,
+         "mean_abs": 0.3
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.3
         }
        },
        "fajr": {
-        "2026-10": {
-         "n": 6,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2025-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.4
         },
-        "2026-11": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 93,
+         "worst": -1,
+         "mean_abs": 0.32
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -1,
+         "mean_abs": 0.26
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.27
         }
        },
        "isha": {
-        "2026-10": {
-         "n": 6,
-         "worst": 0,
-         "mean_abs": 0.0
-        },
-        "2026-11": {
-         "n": 1,
+        "2025-12": {
+         "n": 93,
          "worst": 1,
-         "mean_abs": 1.0
+         "mean_abs": 0.23
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": -1,
+         "mean_abs": 0.37
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.36
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.29
         }
        },
        "maghrib": {
-        "2026-10": {
-         "n": 6,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2025-12": {
+         "n": 93,
+         "worst": -1,
+         "mean_abs": 0.26
         },
-        "2026-11": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.27
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.37
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": -1,
+         "mean_abs": 0.29
         }
        },
        "sunrise": {
-        "2026-10": {
-         "n": 6,
+        "2025-12": {
+         "n": 93,
          "worst": 1,
-         "mean_abs": 0.33
+         "mean_abs": 0.4
         },
-        "2026-11": {
-         "n": 1,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2026-03": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.3
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -1,
+         "mean_abs": 0.27
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.34
         }
        }
       },
       "per_city": {
        "asr": {
+        "BR/curitiba": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.4
+        },
+        "BR/rio-de-janeiro": {
+         "n": 122,
+         "worst": -2,
+         "mean_abs": 0.78
+        },
         "BR/sao-paulo": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.46
         }
        },
        "dhuhr": {
-        "BR/sao-paulo": {
-         "n": 7,
+        "BR/curitiba": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "BR/rio-de-janeiro": {
+         "n": 122,
          "worst": -1,
-         "mean_abs": 0.43
+         "mean_abs": 0.78
+        },
+        "BR/sao-paulo": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.1
         }
        },
        "fajr": {
+        "BR/curitiba": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "BR/rio-de-janeiro": {
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.8
+        },
         "BR/sao-paulo": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.11
         }
        },
        "isha": {
-        "BR/sao-paulo": {
-         "n": 7,
+        "BR/curitiba": {
+         "n": 122,
          "worst": 1,
-         "mean_abs": 0.14
+         "mean_abs": 0.07
+        },
+        "BR/rio-de-janeiro": {
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.77
+        },
+        "BR/sao-paulo": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.09
         }
        },
        "maghrib": {
+        "BR/curitiba": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.02
+        },
+        "BR/rio-de-janeiro": {
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.75
+        },
         "BR/sao-paulo": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.11
         }
        },
        "sunrise": {
-        "BR/sao-paulo": {
-         "n": 7,
+        "BR/curitiba": {
+         "n": 122,
          "worst": 1,
-         "mean_abs": 0.29
+         "mean_abs": 0.05
+        },
+        "BR/rio-de-janeiro": {
+         "n": 122,
+         "worst": -1,
+         "mean_abs": 0.84
+        },
+        "BR/sao-paulo": {
+         "n": 122,
+         "worst": 1,
+         "mean_abs": 0.1
         }
        }
       }
      },
-     "out_of_sample": []
+     "out_of_sample": [
+      {
+       "train": "BR/curitiba",
+       "test_rows": 244,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": -2,
+        "dhuhr": -1,
+        "fajr": -1,
+        "isha": -1,
+        "maghrib": -1,
+        "sunrise": -1
+       }
+      },
+      {
+       "train": "BR/rio-de-janeiro",
+       "test_rows": 244,
+       "test_worst": 2,
+       "per_prayer": {
+        "asr": 2,
+        "dhuhr": 2,
+        "fajr": 2,
+        "isha": 1,
+        "maghrib": 2,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "BR/sao-paulo",
+       "test_rows": 244,
+       "test_worst": -2,
+       "per_prayer": {
+        "asr": -2,
+        "dhuhr": 1,
+        "fajr": 1,
+        "isha": 1,
+        "maghrib": 1,
+        "sunrise": 1
+       }
+      }
+     ]
     }
    }
   },

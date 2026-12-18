@@ -930,7 +930,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-18T19:26:03Z",
+  "computed_at_utc": "2026-12-18T22:48:12Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 city_list (T4), a3 community (T3)",
   "authorities": {
@@ -1201,14 +1201,14 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R3",
+    "reproduction": "R2",
     "reproduction_reasons": [
-     "fit over 1 month(s) and 7 rows (R2 needs 3 months and 5 rows)"
+     "own table reproduced within 2 min over 6 months",
+     "out-of-sample test beyond 2 min when trained on ['ZA/cape-town', 'ZA/durban', 'ZA/johannesburg']"
     ],
-    "grade": "C",
+    "grade": "B",
     "model": {
      "validity": {
       "valid_from": null,
@@ -1216,12 +1216,27 @@
       "superseded_by": null
      },
      "table_sources": [
-      "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=11"
+      "https://jamiatsa.org/api/salaah/monthly?city=Cape%20Town&year=2025&month=3",
+      "https://jamiatsa.org/api/salaah/monthly?city=Cape%20Town&year=2026&month=12",
+      "https://jamiatsa.org/api/salaah/monthly?city=Cape%20Town&year=2026&month=3",
+      "https://jamiatsa.org/api/salaah/monthly?city=Cape%20Town&year=2026&month=6",
+      "https://jamiatsa.org/api/salaah/monthly?city=Cape%20Town&year=2026&month=9",
+      "https://jamiatsa.org/api/salaah/monthly?city=Durban&year=2025&month=3",
+      "https://jamiatsa.org/api/salaah/monthly?city=Durban&year=2026&month=12",
+      "https://jamiatsa.org/api/salaah/monthly?city=Durban&year=2026&month=3",
+      "https://jamiatsa.org/api/salaah/monthly?city=Durban&year=2026&month=6",
+      "https://jamiatsa.org/api/salaah/monthly?city=Durban&year=2026&month=9",
+      "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2025&month=3",
+      "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=12",
+      "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=2",
+      "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=3",
+      "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=6",
+      "https://jamiatsa.org/api/salaah/monthly?city=Johannesburg&year=2026&month=9"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
      "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
      "parameters": {
-      "rounding": "down",
+      "rounding": "nearest",
       "offsets_min": {
        "fajr": 0,
        "sunrise": 0,
@@ -1230,161 +1245,423 @@
        "maghrib": 0,
        "isha": 0
       },
-      "fajr_angle": 18,
+      "fajr_angle": 18.1,
       "isha_angle": 17,
       "isha_interval_min": null,
       "asr_school": "hanafi",
-      "sun_epoch": "day_start",
+      "sun_epoch": "event",
       "horizon": "sea_level",
       "maghrib_angle": null,
       "seasonal": [],
       "high_latitude": "angle_based (praycalc default)"
      },
      "provenance": {
-      "fajr_angle": "stated_by_computer",
+      "fajr_angle": "fitted",
       "isha_angle": "stated_by_computer",
       "asr_school": "fitted",
       "offsets_min": "stated_by_computer",
       "rounding": "fitted"
      },
-     "flags": [],
-     "tolerance_min": 1,
-     "rows": 7,
+     "flags": [
+      "stated fajr_angle 18 disagrees with the table beyond 2 min ({'fajr': -3}); the fitted 18.1 is used"
+     ],
+     "tolerance_min": 2,
+     "rows": 487,
      "cities": [
+      "ZA/cape-town",
+      "ZA/durban",
       "ZA/johannesburg"
      ],
      "months": [
-      "2026-11"
+      "2025-03",
+      "2026-02",
+      "2026-03",
+      "2026-06",
+      "2026-09",
+      "2026-12"
      ],
      "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
       "SON"
      ],
      "own_table": true,
      "seasonal": [],
      "residuals": {
-      "worst": -1,
+      "worst": 2,
       "per_prayer": {
        "asr": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 487,
+        "worst": 2,
+        "mean_abs": 0.86
        },
        "dhuhr": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.71
+        "n": 487,
+        "worst": -2,
+        "mean_abs": 0.86
        },
        "fajr": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.57
+        "n": 487,
+        "worst": 2,
+        "mean_abs": 0.81
        },
        "isha": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 487,
+        "worst": 2,
+        "mean_abs": 0.69
        },
        "maghrib": {
-        "n": 7,
-        "worst": 0,
-        "mean_abs": 0.0
+        "n": 487,
+        "worst": 2,
+        "mean_abs": 0.78
        },
        "sunrise": {
-        "n": 7,
-        "worst": -1,
-        "mean_abs": 0.14
+        "n": 487,
+        "worst": -2,
+        "mean_abs": 0.88
        }
       },
       "per_month": {
        "asr": {
-        "2026-11": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2025-03": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 0.8
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.54
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 0.78
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -2,
+         "mean_abs": 1.19
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": -2,
+         "mean_abs": 0.96
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 1,
+         "mean_abs": 0.69
         }
        },
        "dhuhr": {
-        "2026-11": {
-         "n": 7,
+        "2025-03": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 0.83
+        },
+        "2026-02": {
+         "n": 28,
          "worst": -1,
-         "mean_abs": 0.71
+         "mean_abs": 0.75
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 0.83
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -2,
+         "mean_abs": 0.91
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.8
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 0.96
         }
        },
        "fajr": {
-        "2026-11": {
-         "n": 7,
+        "2025-03": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 0.8
+        },
+        "2026-02": {
+         "n": 28,
          "worst": -1,
-         "mean_abs": 0.57
+         "mean_abs": 0.54
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 0.91
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 2,
+         "mean_abs": 0.56
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 2,
+         "mean_abs": 0.71
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 1.16
         }
        },
        "isha": {
-        "2026-11": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2025-03": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 0.6
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.11
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 0.61
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -2,
+         "mean_abs": 1.03
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": -2,
+         "mean_abs": 0.82
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": -1,
+         "mean_abs": 0.58
         }
        },
        "maghrib": {
-        "2026-11": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+        "2025-03": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 0.67
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.07
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 0.66
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -2,
+         "mean_abs": 1.18
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": -2,
+         "mean_abs": 0.93
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 0.69
         }
        },
        "sunrise": {
-        "2026-11": {
-         "n": 7,
+        "2025-03": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 0.91
+        },
+        "2026-02": {
+         "n": 28,
          "worst": -1,
-         "mean_abs": 0.14
+         "mean_abs": 0.89
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 0.94
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.56
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 1,
+         "mean_abs": 0.8
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": -2,
+         "mean_abs": 1.16
         }
        }
       },
       "per_city": {
        "asr": {
+        "ZA/cape-town": {
+         "n": 153,
+         "worst": 2,
+         "mean_abs": 0.83
+        },
+        "ZA/durban": {
+         "n": 153,
+         "worst": -2,
+         "mean_abs": 1.12
+        },
         "ZA/johannesburg": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 181,
+         "worst": -2,
+         "mean_abs": 0.66
         }
        },
        "dhuhr": {
-        "ZA/johannesburg": {
-         "n": 7,
-         "worst": -1,
+        "ZA/cape-town": {
+         "n": 153,
+         "worst": 1,
          "mean_abs": 0.71
+        },
+        "ZA/durban": {
+         "n": 153,
+         "worst": -2,
+         "mean_abs": 1.14
+        },
+        "ZA/johannesburg": {
+         "n": 181,
+         "worst": -1,
+         "mean_abs": 0.75
         }
        },
        "fajr": {
+        "ZA/cape-town": {
+         "n": 153,
+         "worst": 2,
+         "mean_abs": 1.3
+        },
+        "ZA/durban": {
+         "n": 153,
+         "worst": -2,
+         "mean_abs": 0.84
+        },
         "ZA/johannesburg": {
-         "n": 7,
+         "n": 181,
          "worst": -1,
-         "mean_abs": 0.57
+         "mean_abs": 0.38
         }
        },
        "isha": {
+        "ZA/cape-town": {
+         "n": 153,
+         "worst": 2,
+         "mean_abs": 0.86
+        },
+        "ZA/durban": {
+         "n": 153,
+         "worst": -2,
+         "mean_abs": 0.78
+        },
         "ZA/johannesburg": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 181,
+         "worst": -2,
+         "mean_abs": 0.48
         }
        },
        "maghrib": {
+        "ZA/cape-town": {
+         "n": 153,
+         "worst": 2,
+         "mean_abs": 0.9
+        },
+        "ZA/durban": {
+         "n": 153,
+         "worst": -2,
+         "mean_abs": 0.99
+        },
         "ZA/johannesburg": {
-         "n": 7,
-         "worst": 0,
-         "mean_abs": 0.0
+         "n": 181,
+         "worst": -1,
+         "mean_abs": 0.5
         }
        },
        "sunrise": {
+        "ZA/cape-town": {
+         "n": 153,
+         "worst": 1,
+         "mean_abs": 0.67
+        },
+        "ZA/durban": {
+         "n": 153,
+         "worst": -2,
+         "mean_abs": 1.19
+        },
         "ZA/johannesburg": {
-         "n": 7,
+         "n": 181,
          "worst": -1,
-         "mean_abs": 0.14
+         "mean_abs": 0.78
         }
        }
       }
      },
-     "out_of_sample": []
+     "out_of_sample": [
+      {
+       "train": "ZA/cape-town",
+       "test_rows": 334,
+       "test_worst": -4,
+       "per_prayer": {
+        "asr": -3,
+        "dhuhr": -3,
+        "fajr": -4,
+        "isha": -2,
+        "maghrib": -3,
+        "sunrise": -3
+       }
+      },
+      {
+       "train": "ZA/durban",
+       "test_rows": 334,
+       "test_worst": 4,
+       "per_prayer": {
+        "asr": 3,
+        "dhuhr": 2,
+        "fajr": 4,
+        "isha": 3,
+        "maghrib": 3,
+        "sunrise": 2
+       }
+      },
+      {
+       "train": "ZA/johannesburg",
+       "test_rows": 306,
+       "test_worst": 3,
+       "per_prayer": {
+        "asr": 3,
+        "dhuhr": 2,
+        "fajr": 3,
+        "isha": 3,
+        "maghrib": 3,
+        "sunrise": 2
+       }
+      }
+     ]
     }
    }
   },

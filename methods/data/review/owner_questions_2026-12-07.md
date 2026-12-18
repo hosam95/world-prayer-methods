@@ -216,7 +216,7 @@ with the precaution listed separately?
     high-latitude rule. Should either inform Game Pause's polar handling? Which Asr column (Mithl 1 or Mithl 2) do
     London mosques follow? Who operates londonsalahtimes.com?
 
-63. **United States (D-112).** The Moonsighting Committee's API computes times for any coordinates sent and prints
+63. **United States (D-112); also Canada (D-118) and Brazil (D-123), whose API looks like an Aladhan pass-through.** The Moonsighting Committee's API computes times for any coordinates sent and prints
     only those coordinates. Should rows from such calculator APIs count as the producer's table for the city
     whose coordinates were sent, or be held as calculator output, like the Iraqi DWS rows (D-098)?
 
@@ -225,3 +225,12 @@ with the precaution listed separately?
     takes "the times of the nearest place and date with normal nights" (a secondary source), and Tromsø follows yet
     another polar rule. Should any of this inform Game Pause? Is the 2022 declaration PDF a signed pledge or a
     template?
+
+65. **Finland (D-117).** Rukousaika states "summer is based on the 1/5 of the night principle" (18° / 17°, IAC,
+    MWL guidelines). Germany's Diyanet tables look like about 1/5 too. Should the fitter get a
+    "fraction of the night" high-latitude option, so stated rules like this can be tested? Should the 1/5 rule
+    inform Game Pause? (See also Q62 and Q64.)
+
+66. **Community-split countries (D-127).** Cities in countries where several sources may be followed are capped at
+    S4 / D, even when a source is well evidenced (Sweden a1: R1, grade B; Norway a1: S1). Should such cities take
+    the grade of the best-evidenced source, show it next to the D, or wait for measured mosque shares (phase E)?

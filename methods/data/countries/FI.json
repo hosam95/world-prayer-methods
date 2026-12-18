@@ -398,7 +398,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-18T19:25:49Z",
+  "computed_at_utc": "2026-12-18T22:47:56Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T4), a2 community (T4), a3 community (T4)",
   "authorities": {
@@ -424,15 +424,373 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
     "reproduction": "R4",
     "reproduction_reasons": [
+     "the fitted model misses the table by -161 min (tolerance 2)",
      "no usable model"
     ],
     "grade": "C",
-    "model": null
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://ansar.fi/wp-content/uploads/prayer_times/2026/Helsinki.pdf",
+      "https://ansar.fi/wp-content/uploads/prayer_times/2026/Oulu.pdf",
+      "https://ansar.fi/wp-content/uploads/prayer_times/2026/Tampere.pdf"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "down",
+      "offsets_min": {
+       "maghrib": -10,
+       "asr": -2
+      },
+      "fajr_angle": null,
+      "isha_angle": 10.3,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 2,
+     "rows": 1095,
+     "cities": [
+      "FI/helsinki-helsingfors",
+      "FI/oulu",
+      "FI/tampere"
+     ],
+     "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": -161,
+      "per_prayer": {
+       "asr": {
+        "n": 1095,
+        "worst": -5,
+        "mean_abs": 1.97
+       },
+       "isha": {
+        "n": 1095,
+        "worst": -101,
+        "mean_abs": 17.06
+       },
+       "maghrib": {
+        "n": 1095,
+        "worst": -161,
+        "mean_abs": 31.27
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-01": {
+         "n": 93,
+         "worst": -3,
+         "mean_abs": 0.84
+        },
+        "2026-02": {
+         "n": 84,
+         "worst": -4,
+         "mean_abs": 2.32
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": -4,
+         "mean_abs": 1.91
+        },
+        "2026-04": {
+         "n": 90,
+         "worst": 2,
+         "mean_abs": 0.7
+        },
+        "2026-05": {
+         "n": 93,
+         "worst": 3,
+         "mean_abs": 2.14
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": 4,
+         "mean_abs": 2.78
+        },
+        "2026-07": {
+         "n": 93,
+         "worst": 4,
+         "mean_abs": 2.92
+        },
+        "2026-08": {
+         "n": 93,
+         "worst": 3,
+         "mean_abs": 1.63
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": -4,
+         "mean_abs": 1.36
+        },
+        "2026-10": {
+         "n": 93,
+         "worst": -5,
+         "mean_abs": 3.67
+        },
+        "2026-11": {
+         "n": 90,
+         "worst": -5,
+         "mean_abs": 2.34
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 2,
+         "mean_abs": 1.03
+        }
+       },
+       "isha": {
+        "2026-01": {
+         "n": 93,
+         "worst": 25,
+         "mean_abs": 7.06
+        },
+        "2026-02": {
+         "n": 84,
+         "worst": 15,
+         "mean_abs": 8.21
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 15,
+         "mean_abs": 9.04
+        },
+        "2026-04": {
+         "n": 90,
+         "worst": 14,
+         "mean_abs": 5.5
+        },
+        "2026-05": {
+         "n": 93,
+         "worst": -69,
+         "mean_abs": 21.03
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -101,
+         "mean_abs": 61.0
+        },
+        "2026-07": {
+         "n": 93,
+         "worst": -94,
+         "mean_abs": 44.09
+        },
+        "2026-08": {
+         "n": 93,
+         "worst": -30,
+         "mean_abs": 7.04
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 16,
+         "mean_abs": 8.61
+        },
+        "2026-10": {
+         "n": 93,
+         "worst": 16,
+         "mean_abs": 9.96
+        },
+        "2026-11": {
+         "n": 90,
+         "worst": 28,
+         "mean_abs": 6.87
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 37,
+         "mean_abs": 15.89
+        }
+       },
+       "maghrib": {
+        "2026-01": {
+         "n": 93,
+         "worst": 81,
+         "mean_abs": 21.99
+        },
+        "2026-02": {
+         "n": 84,
+         "worst": 13,
+         "mean_abs": 11.87
+        },
+        "2026-03": {
+         "n": 93,
+         "worst": 13,
+         "mean_abs": 12.1
+        },
+        "2026-04": {
+         "n": 90,
+         "worst": 14,
+         "mean_abs": 12.19
+        },
+        "2026-05": {
+         "n": 93,
+         "worst": -114,
+         "mean_abs": 37.28
+        },
+        "2026-06": {
+         "n": 90,
+         "worst": -161,
+         "mean_abs": 98.93
+        },
+        "2026-07": {
+         "n": 93,
+         "worst": -150,
+         "mean_abs": 70.86
+        },
+        "2026-08": {
+         "n": 93,
+         "worst": -51,
+         "mean_abs": 14.59
+        },
+        "2026-09": {
+         "n": 90,
+         "worst": 15,
+         "mean_abs": 13.78
+        },
+        "2026-10": {
+         "n": 93,
+         "worst": 14,
+         "mean_abs": 13.33
+        },
+        "2026-11": {
+         "n": 90,
+         "worst": 73,
+         "mean_abs": 21.26
+        },
+        "2026-12": {
+         "n": 93,
+         "worst": 98,
+         "mean_abs": 45.9
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": -4,
+         "mean_abs": 1.64
+        },
+        "FI/oulu": {
+         "n": 365,
+         "worst": -5,
+         "mean_abs": 2.33
+        },
+        "FI/tampere": {
+         "n": 365,
+         "worst": 4,
+         "mean_abs": 1.94
+        }
+       },
+       "isha": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": -42,
+         "mean_abs": 12.76
+        },
+        "FI/oulu": {
+         "n": 365,
+         "worst": -101,
+         "mean_abs": 23.47
+        },
+        "FI/tampere": {
+         "n": 365,
+         "worst": -58,
+         "mean_abs": 14.95
+        }
+       },
+       "maghrib": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": -70,
+         "mean_abs": 19.88
+        },
+        "FI/oulu": {
+         "n": 365,
+         "worst": -161,
+         "mean_abs": 47.24
+        },
+        "FI/tampere": {
+         "n": 365,
+         "worst": -91,
+         "mean_abs": 26.7
+        }
+       }
+      }
+     },
+     "out_of_sample": [
+      {
+       "train": "FI/helsinki-helsingfors",
+       "test_rows": 730,
+       "test_worst": -162,
+       "per_prayer": {
+        "asr": -5,
+        "isha": -101,
+        "maghrib": -162
+       }
+      },
+      {
+       "train": "FI/oulu",
+       "test_rows": 730,
+       "test_worst": -91,
+       "per_prayer": {
+        "asr": -4,
+        "isha": -57,
+        "maghrib": -91
+       }
+      },
+      {
+       "train": "FI/tampere",
+       "test_rows": 730,
+       "test_worst": -161,
+       "per_prayer": {
+        "asr": -5,
+        "isha": -101,
+        "maghrib": -161
+       }
+      }
+     ]
+    }
    },
    "a2": {
     "tier": "T4",
@@ -456,15 +814,533 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
     "reproduction": "R4",
     "reproduction_reasons": [
+     "the fitted model misses the table by 60 min (tolerance 2)",
      "no usable model"
     ],
     "grade": "C",
-    "model": null
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://www.rukousaika.fi/wp-content/uploads/2026/02/Helsinki-2026.pdf"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "up",
+      "offsets_min": {
+       "sunrise": -4,
+       "dhuhr": 2,
+       "maghrib": 0,
+       "asr": 0
+      },
+      "fajr_angle": 20.3,
+      "isha_angle": 17.2,
+      "isha_interval_min": null,
+      "asr_school": "standard",
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": 1.2,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 2,
+     "rows": 365,
+     "cities": [
+      "FI/helsinki-helsingfors"
+     ],
+     "months": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+     ],
+     "seasons": [
+      "DJF",
+      "JJA",
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": 60,
+      "per_prayer": {
+       "asr": {
+        "n": 365,
+        "worst": 2,
+        "mean_abs": 0.42
+       },
+       "dhuhr": {
+        "n": 365,
+        "worst": -1,
+        "mean_abs": 0.41
+       },
+       "fajr": {
+        "n": 365,
+        "worst": -38,
+        "mean_abs": 21.24
+       },
+       "isha": {
+        "n": 365,
+        "worst": 60,
+        "mean_abs": 10.52
+       },
+       "maghrib": {
+        "n": 365,
+        "worst": -1,
+        "mean_abs": 0.2
+       },
+       "sunrise": {
+        "n": 365,
+        "worst": -2,
+        "mean_abs": 0.64
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2026-01": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.81
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": 1,
+         "mean_abs": 0.64
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.29
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.2
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.42
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.52
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.5
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.29
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.3
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": 2,
+         "mean_abs": 0.87
+        }
+       },
+       "dhuhr": {
+        "2026-01": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.39
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.71
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.39
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.43
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.26
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.43
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.32
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.42
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.42
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.48
+        }
+       },
+       "fajr": {
+        "2026-01": {
+         "n": 31,
+         "worst": 19,
+         "mean_abs": 18.16
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": 19,
+         "mean_abs": 18.29
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": 28,
+         "mean_abs": 22.39
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 35,
+         "mean_abs": 25.17
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": -25,
+         "mean_abs": 16.97
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -21,
+         "mean_abs": 17.6
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": -32,
+         "mean_abs": 24.48
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": -38,
+         "mean_abs": 30.23
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": 34,
+         "mean_abs": 25.53
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": 21,
+         "mean_abs": 19.06
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 19,
+         "mean_abs": 18.2
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": 19,
+         "mean_abs": 18.58
+        }
+       },
+       "isha": {
+        "2026-01": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 2.0
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": -2,
+         "mean_abs": 1.89
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": -3,
+         "mean_abs": 2.0
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 60,
+         "mean_abs": 26.47
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": -46,
+         "mean_abs": 26.1
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -9,
+         "mean_abs": 3.07
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": -32,
+         "mean_abs": 15.58
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": -60,
+         "mean_abs": 38.39
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -4,
+         "mean_abs": 3.1
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": -3,
+         "mean_abs": 2.32
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": -3,
+         "mean_abs": 2.1
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": -3,
+         "mean_abs": 2.13
+        }
+       },
+       "maghrib": {
+        "2026-01": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.32
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.25
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.39
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.03
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.13
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.42
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.32
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.33
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.1
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": 0,
+         "mean_abs": 0.0
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.06
+        }
+       },
+       "sunrise": {
+        "2026-01": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 0.97
+        },
+        "2026-02": {
+         "n": 28,
+         "worst": -1,
+         "mean_abs": 0.18
+        },
+        "2026-03": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.23
+        },
+        "2026-04": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.13
+        },
+        "2026-05": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.52
+        },
+        "2026-06": {
+         "n": 30,
+         "worst": -2,
+         "mean_abs": 1.77
+        },
+        "2026-07": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 1.45
+        },
+        "2026-08": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.29
+        },
+        "2026-09": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.4
+        },
+        "2026-10": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.29
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.2
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": -2,
+         "mean_abs": 1.19
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": 2,
+         "mean_abs": 0.42
+        }
+       },
+       "dhuhr": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.41
+        }
+       },
+       "fajr": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": -38,
+         "mean_abs": 21.24
+        }
+       },
+       "isha": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": 60,
+         "mean_abs": 10.52
+        }
+       },
+       "maghrib": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": -1,
+         "mean_abs": 0.2
+        }
+       },
+       "sunrise": {
+        "FI/helsinki-helsingfors": {
+         "n": 365,
+         "worst": -2,
+         "mean_abs": 0.64
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    }
    },
    "a3": {
     "tier": "T4",
