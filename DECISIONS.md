@@ -1596,8 +1596,8 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-138** (2026-12-20) **`events.py` gives every listed city six adhan times on every date.**
   - Until now about 980 of the 1537 cities had no complete Fajr and Isha method for their best source, so an app would
     have been silent there. A missing time is a missing event.
-  - Each answer names its basis. Cities: 523 `model` (the source's measured model), 15 `stated`, 366 `country` (another
-    source of the country, `data/defaults.json`), 633 `convention` (a regional convention printed at
+  - Each answer names its basis. Cities: 523 `model` (the source's measured model), 15 `stated`, 393 `country` (another
+    source of the country, `data/defaults.json`), 606 `convention` (a regional convention printed at
     praytimes.org/docs/methods: Karachi for South Asia, Egypt for Africa, Umm al-Qura for Yemen, MWL elsewhere).
   - **A convention is not evidence of local practice.** It exists so that no prayer is missed. It changes no grade.
   - The source's high-latitude rule (D-128, D-133) and the mosque's adhan habits (D-129, D-136) are applied on top.
@@ -1612,3 +1612,6 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     does not state; Senegal, Fajr up to 5 min off.
   - Minutes for Russia's a3 are now taken as −2 (sunrise) and +2 (Dhuhr, Asr, Maghrib), the same in Moscow, Astrakhan and
     Khabarovsk. The pooled fit had been distorted by Salekhard's polar rows.
+  - Bangladesh uses the Islamic Foundation's permanent Dhaka schedule. Its Maghrib for 24 June (17:53, neighbours imply
+    18:53) is one hour off, so that single cell is left out of the fit. Libya rests on one official day, 2026-10-13; the
+    site now answers scripts with 403, so it was not read again.
