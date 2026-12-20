@@ -667,7 +667,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-18T22:47:52Z",
+  "computed_at_utc": "2026-12-20T06:53:01Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 community (T3), a2 community (T4)",
   "authorities": {
@@ -1677,15 +1677,20 @@
     "from_city": "CA/edmonton"
    }
   ],
+  "standing": "S4",
+  "reproduction": "R4",
+  "grade": "D",
+  "grade_reason": "no national timing source",
   "timing_sources": {
    "s1": {
     "standing": "S3",
     "standing_reasons": [
      "only self-description or reputation"
     ],
-    "reproduction": "R3",
+    "reproduction": "R4",
     "reproduction_reasons": [
-     "fit over 2 month(s) and 61 rows (R2 needs 3 months and 5 rows)"
+     "the fitted model misses the table by -25 min (tolerance 1)",
+     "no usable model"
     ],
     "grade": "C",
     "model": {
@@ -1696,6 +1701,7 @@
      },
      "table_sources": [
       "https://alrashidfoundation.ca/monthly-prayer/",
+      "https://web.archive.org/web/20260513124452id_/https://alrashidfoundation.ca/our-ecosystem/faith-worship/monthly-prayer/",
       "https://web.archive.org/web/20261129173136id_/https://alrashidfoundation.ca/our-ecosystem/faith-worship/monthly-prayer/"
      ],
      "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
@@ -1703,16 +1709,16 @@
      "parameters": {
       "rounding": "nearest",
       "offsets_min": {
-       "sunrise": -1,
+       "sunrise": 0,
        "dhuhr": 2,
        "maghrib": 4,
        "asr": 2
       },
-      "fajr_angle": 18.0,
-      "isha_angle": 17.3,
-      "isha_interval_min": null,
+      "fajr_angle": 16.5,
+      "isha_angle": null,
+      "isha_interval_min": 103,
       "asr_school": "standard",
-      "sun_epoch": "event",
+      "sun_epoch": "day_start",
       "horizon": "sea_level",
       "maghrib_angle": null,
       "seasonal": [],
@@ -1720,75 +1726,87 @@
      },
      "provenance": {
       "fajr_angle": "fitted",
-      "isha_angle": "fitted",
+      "isha_interval_min": "fitted",
       "asr_school": "fitted",
       "offsets_min": "fitted",
       "rounding": "fitted"
      },
      "flags": [],
      "tolerance_min": 1,
-     "rows": 61,
+     "rows": 92,
      "cities": [
       "CA/edmonton"
      ],
      "months": [
+      "2026-05",
       "2026-11",
       "2026-12"
      ],
      "seasons": [
       "DJF",
+      "MAM",
       "SON"
      ],
      "own_table": true,
      "seasonal": [],
      "residuals": {
-      "worst": -1,
+      "worst": -25,
       "per_prayer": {
        "asr": {
-        "n": 61,
-        "worst": 1,
-        "mean_abs": 0.38
+        "n": 92,
+        "worst": -1,
+        "mean_abs": 0.4
        },
        "dhuhr": {
-        "n": 61,
-        "worst": -1,
-        "mean_abs": 0.34
-       },
-       "fajr": {
-        "n": 61,
-        "worst": -1,
-        "mean_abs": 0.28
-       },
-       "isha": {
-        "n": 61,
-        "worst": 1,
-        "mean_abs": 0.54
-       },
-       "maghrib": {
-        "n": 61,
-        "worst": 1,
-        "mean_abs": 0.79
-       },
-       "sunrise": {
-        "n": 61,
+        "n": 92,
         "worst": -1,
         "mean_abs": 0.49
+       },
+       "fajr": {
+        "n": 92,
+        "worst": 12,
+        "mean_abs": 9.96
+       },
+       "isha": {
+        "n": 92,
+        "worst": -25,
+        "mean_abs": 21.21
+       },
+       "maghrib": {
+        "n": 92,
+        "worst": -1,
+        "mean_abs": 0.48
+       },
+       "sunrise": {
+        "n": 92,
+        "worst": -1,
+        "mean_abs": 0.33
        }
       },
       "per_month": {
        "asr": {
+        "2026-05": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.87
+        },
         "2026-11": {
          "n": 30,
-         "worst": 1,
-         "mean_abs": 0.4
+         "worst": -1,
+         "mean_abs": 0.17
         },
         "2026-12": {
          "n": 31,
          "worst": 1,
-         "mean_abs": 0.35
+         "mean_abs": 0.16
         }
        },
        "dhuhr": {
+        "2026-05": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.77
+        },
         "2026-11": {
          "n": 30,
          "worst": -1,
@@ -1801,95 +1819,115 @@
         }
        },
        "fajr": {
+        "2026-05": {
+         "n": 31,
+         "worst": 12,
+         "mean_abs": 9.1
+        },
         "2026-11": {
          "n": 30,
-         "worst": -1,
-         "mean_abs": 0.47
+         "worst": -11,
+         "mean_abs": 10.33
         },
         "2026-12": {
          "n": 31,
-         "worst": -1,
-         "mean_abs": 0.1
+         "worst": -11,
+         "mean_abs": 10.45
         }
        },
        "isha": {
+        "2026-05": {
+         "n": 31,
+         "worst": -25,
+         "mean_abs": 25.0
+        },
         "2026-11": {
          "n": 30,
-         "worst": 1,
-         "mean_abs": 0.6
+         "worst": 20,
+         "mean_abs": 15.53
         },
         "2026-12": {
          "n": 31,
-         "worst": 1,
-         "mean_abs": 0.48
+         "worst": 24,
+         "mean_abs": 22.9
         }
        },
        "maghrib": {
-        "2026-11": {
-         "n": 30,
-         "worst": 1,
+        "2026-05": {
+         "n": 31,
+         "worst": -1,
          "mean_abs": 1.0
         },
-        "2026-12": {
-         "n": 31,
-         "worst": 1,
-         "mean_abs": 0.58
-        }
-       },
-       "sunrise": {
         "2026-11": {
          "n": 30,
          "worst": -1,
-         "mean_abs": 0.43
+         "mean_abs": 0.27
         },
         "2026-12": {
          "n": 31,
          "worst": 1,
-         "mean_abs": 0.55
+         "mean_abs": 0.16
+        }
+       },
+       "sunrise": {
+        "2026-05": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.39
+        },
+        "2026-11": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.4
+        },
+        "2026-12": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.19
         }
        }
       },
       "per_city": {
        "asr": {
         "CA/edmonton": {
-         "n": 61,
-         "worst": 1,
-         "mean_abs": 0.38
+         "n": 92,
+         "worst": -1,
+         "mean_abs": 0.4
         }
        },
        "dhuhr": {
         "CA/edmonton": {
-         "n": 61,
+         "n": 92,
          "worst": -1,
-         "mean_abs": 0.34
+         "mean_abs": 0.49
         }
        },
        "fajr": {
         "CA/edmonton": {
-         "n": 61,
-         "worst": -1,
-         "mean_abs": 0.28
+         "n": 92,
+         "worst": 12,
+         "mean_abs": 9.96
         }
        },
        "isha": {
         "CA/edmonton": {
-         "n": 61,
-         "worst": 1,
-         "mean_abs": 0.54
+         "n": 92,
+         "worst": -25,
+         "mean_abs": 21.21
         }
        },
        "maghrib": {
         "CA/edmonton": {
-         "n": 61,
-         "worst": 1,
-         "mean_abs": 0.79
+         "n": 92,
+         "worst": -1,
+         "mean_abs": 0.48
         }
        },
        "sunrise": {
         "CA/edmonton": {
-         "n": 61,
+         "n": 92,
          "worst": -1,
-         "mean_abs": 0.49
+         "mean_abs": 0.33
         }
        }
       }
@@ -1898,11 +1936,7 @@
     },
     "name": "Al Rashid Mosque / The Al Rashid Foundation of Canada (Edmonton)"
    }
-  },
-  "standing": "S4",
-  "reproduction": "R4",
-  "grade": "D",
-  "grade_reason": "no national timing source"
+  }
  },
  "overall_judgment": {
   "agreement": "contested",

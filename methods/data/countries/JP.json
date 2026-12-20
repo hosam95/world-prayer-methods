@@ -443,7 +443,7 @@
   }
  },
  "script_judgment": {
-  "computed_at_utc": "2026-12-18T22:47:59Z",
+  "computed_at_utc": "2026-12-20T06:53:11Z",
   "country_tier": "T4",
   "country_tier_reason": "no authority typed national; found: a1 city_list (T4), a2 community (T4)",
   "authorities": {
@@ -469,15 +469,221 @@
     "aladhan_equivalent": null,
     "standing": "S3",
     "standing_reasons": [
-     "only self-description or reputation",
-     "no claim carries an evidence_kind (sanction, operational or usage not yet researched)"
+     "only self-description or reputation"
     ],
-    "reproduction": "R4",
+    "reproduction": "R3",
     "reproduction_reasons": [
-     "no usable model"
+     "fit over 2 month(s) and 61 rows (R2 needs 3 months and 5 rows)"
     ],
     "grade": "C",
-    "model": null
+    "model": {
+     "validity": {
+      "valid_from": null,
+      "valid_to": null,
+      "superseded_by": null
+     },
+     "table_sources": [
+      "https://web.archive.org/web/20241015033903id_/https://tokyocamii.org/monthly-prayer-time-tokyo-jp",
+      "https://web.archive.org/web/20250421020638id_/https://tokyocamii.org/monthly-prayer-time-tokyo-jp"
+     ],
+     "column_map": "provisional: printed columns mapped to events as transcribed (owner question)",
+     "precautions": "provisional: printed times taken as printed, precaution minutes included (owner question)",
+     "parameters": {
+      "rounding": "nearest",
+      "offsets_min": {
+       "sunrise": 0,
+       "dhuhr": 0,
+       "maghrib": 0,
+       "asr": 0
+      },
+      "fajr_angle": 18.1,
+      "isha_angle": 16.9,
+      "isha_interval_min": null,
+      "asr_school": "hanafi",
+      "sun_epoch": "event",
+      "horizon": "sea_level",
+      "maghrib_angle": null,
+      "seasonal": [],
+      "high_latitude": "angle_based (praycalc default)"
+     },
+     "provenance": {
+      "fajr_angle": "fitted",
+      "isha_angle": "fitted",
+      "asr_school": "fitted",
+      "offsets_min": "fitted",
+      "rounding": "fitted"
+     },
+     "flags": [],
+     "tolerance_min": 1,
+     "rows": 61,
+     "cities": [
+      "JP/tokyo-tokyo"
+     ],
+     "months": [
+      "2024-10",
+      "2025-04"
+     ],
+     "seasons": [
+      "MAM",
+      "SON"
+     ],
+     "own_table": true,
+     "seasonal": [],
+     "residuals": {
+      "worst": 1,
+      "per_prayer": {
+       "asr": {
+        "n": 61,
+        "worst": 1,
+        "mean_abs": 0.49
+       },
+       "dhuhr": {
+        "n": 53,
+        "worst": -1,
+        "mean_abs": 0.38
+       },
+       "fajr": {
+        "n": 61,
+        "worst": 1,
+        "mean_abs": 0.07
+       },
+       "isha": {
+        "n": 61,
+        "worst": 1,
+        "mean_abs": 0.13
+       },
+       "maghrib": {
+        "n": 61,
+        "worst": -1,
+        "mean_abs": 0.39
+       },
+       "sunrise": {
+        "n": 61,
+        "worst": -1,
+        "mean_abs": 0.41
+       }
+      },
+      "per_month": {
+       "asr": {
+        "2024-10": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.19
+        },
+        "2025-04": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.8
+        }
+       },
+       "dhuhr": {
+        "2024-10": {
+         "n": 27,
+         "worst": -1,
+         "mean_abs": 0.37
+        },
+        "2025-04": {
+         "n": 26,
+         "worst": -1,
+         "mean_abs": 0.38
+        }
+       },
+       "fajr": {
+        "2024-10": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.1
+        },
+        "2025-04": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.03
+        }
+       },
+       "isha": {
+        "2024-10": {
+         "n": 31,
+         "worst": 1,
+         "mean_abs": 0.1
+        },
+        "2025-04": {
+         "n": 30,
+         "worst": 1,
+         "mean_abs": 0.17
+        }
+       },
+       "maghrib": {
+        "2024-10": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.45
+        },
+        "2025-04": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.33
+        }
+       },
+       "sunrise": {
+        "2024-10": {
+         "n": 31,
+         "worst": -1,
+         "mean_abs": 0.39
+        },
+        "2025-04": {
+         "n": 30,
+         "worst": -1,
+         "mean_abs": 0.43
+        }
+       }
+      },
+      "per_city": {
+       "asr": {
+        "JP/tokyo-tokyo": {
+         "n": 61,
+         "worst": 1,
+         "mean_abs": 0.49
+        }
+       },
+       "dhuhr": {
+        "JP/tokyo-tokyo": {
+         "n": 53,
+         "worst": -1,
+         "mean_abs": 0.38
+        }
+       },
+       "fajr": {
+        "JP/tokyo-tokyo": {
+         "n": 61,
+         "worst": 1,
+         "mean_abs": 0.07
+        }
+       },
+       "isha": {
+        "JP/tokyo-tokyo": {
+         "n": 61,
+         "worst": 1,
+         "mean_abs": 0.13
+        }
+       },
+       "maghrib": {
+        "JP/tokyo-tokyo": {
+         "n": 61,
+         "worst": -1,
+         "mean_abs": 0.39
+        }
+       },
+       "sunrise": {
+        "JP/tokyo-tokyo": {
+         "n": 61,
+         "worst": -1,
+         "mean_abs": 0.41
+        }
+       }
+      }
+     },
+     "out_of_sample": []
+    }
    },
    "a2": {
     "tier": "T4",

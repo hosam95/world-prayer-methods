@@ -849,6 +849,17 @@ def table_page_urls():
     return out
 
 
+def transient_failure(meta):
+    """A failed fetch worth repeating: the server was overloaded or the connection broke (429, 5xx, timeout, reset).
+    A refusal (401, 403) or a missing page is an answer, so it is not asked again (D-131)."""
+    if meta.get("ok"):
+        return False
+    status = meta.get("http_status")
+    if status:
+        return status == 429 or status >= 500
+    return bool(re.search(r"Connection|Timeout|timed out", str(meta.get("error") or "")))
+
+
 def cmd_fetch(a):
     urls = []
     for u in [c.get("source_url") for _, c in all_claims()] + table_page_urls():
@@ -856,7 +867,8 @@ def cmd_fetch(a):
         if not u or u in urls:
             continue
         m = read_json(source_meta_path(u))
-        if m is None or (a.refetch_failed and not m.get("ok")):
+        if (m is None or (a.refetch_failed and not m.get("ok"))
+                or (a.refetch_transient and transient_failure(m))):
             urls.append(u)
     domains = sorted({K.registrable_domain(u) for u in urls})
     print(f"{len(urls)} source pages to fetch from {len(domains)} domains (cap {a.max_calls or 'none'})")
@@ -1467,16 +1479,38 @@ def cdoc_auth(cdoc, aid):
     return next((x for x in cdoc["qwen"]["authorities"] if x["id"] == aid), {})
 
 
+def _grade_country_file(path):
+    """Grade one country file in place: (iso2, context), or None when it has no judgment to grade."""
+    doc = read_json(path)
+    if not doc.get("script_judgment") or not doc.get("qwen") or doc.get("schema_errors"):
+        return None
+    ctx = grade_country(doc, load_cities())
+    write_json(path, doc)
+    return doc["iso2"], ctx
+
+
+def grade_countries(paths, jobs=None):
+    """{iso2: context}. Countries do not depend on each other, so they are fitted in parallel, on half the
+    processors by default; the biggest tables go first. The result is the same for any number of jobs."""
+    jobs = jobs or max(1, (os.cpu_count() or 2) // 2)
+    if jobs == 1:
+        done = [_grade_country_file(p) for p in paths]
+    else:
+        from concurrent.futures import ProcessPoolExecutor
+        size = {}
+        for t in glob.glob(os.path.join(TABLES, "*.json")):
+            iso = os.path.basename(t)[:2]
+            size[iso] = size.get(iso, 0) + os.path.getsize(t)
+        order = sorted(paths, key=lambda p: -size.get(os.path.basename(p)[:2], 0))
+        with ProcessPoolExecutor(max_workers=jobs) as pool:
+            done = list(pool.map(_grade_country_file, order))
+    return dict(sorted((x for x in done if x), key=lambda x: x[0]))
+
+
 def cmd_grade(a):
     """Standing x reproduction for every judged country and city (run after validate). Tiers are not touched."""
-    cities = load_cities()
-    ctxs, before = {}, {}
-    for path in sorted(glob.glob(os.path.join(COUNTRIES, "*.json"))):
-        doc = read_json(path)
-        if not doc.get("script_judgment") or not doc.get("qwen") or doc.get("schema_errors"):
-            continue
-        ctxs[doc["iso2"]] = grade_country(doc, cities)
-        write_json(path, doc)
+    before = {}
+    ctxs = grade_countries(sorted(glob.glob(os.path.join(COUNTRIES, "*.json"))), getattr(a, "jobs", None))
     counts = {}
     for path in sorted(glob.glob(os.path.join(CITIES, "*", "*.json"))):
         doc = read_json(path)
@@ -1496,6 +1530,15 @@ def cmd_grade(a):
 
 
 # ---------------------------------------------------------------- report
+
+def best_source(sj, cdoc):
+    """(id, grade) of the best-evidenced source a city may follow, shown next to a divided city's own grade (D-130).
+    It never replaces that grade: how many mosques follow the source is not measured."""
+    auth = ((cdoc or {}).get("script_judgment") or {}).get("authorities") or {}
+    cand = [(auth[i]["grade"], auth[i]["reproduction"], i) for i in (sj or {}).get("timing_source_ids") or []
+            if (auth.get(i) or {}).get("grade")]
+    return (min(cand)[2], min(cand)[0]) if cand else ("", "")
+
 
 def cmd_report(a):
     cities, aladhan = load_cities(), load_aladhan()
@@ -1520,6 +1563,7 @@ def cmd_report(a):
                    f"{p['isha_interval_min']} min" if p.get("isha_interval_min") else ""),
                "tier": (sj or {}).get("tier", ""), "grade": (sj or {}).get("grade", ""),
                "standing": (sj or {}).get("standing", ""), "reproduction": (sj or {}).get("reproduction", ""),
+               "best_source": best_source(sj, cdoc)[0], "best_source_grade": best_source(sj, cdoc)[1],
                "agreement": (oj or {}).get("agreement", ""),
                "certainty": (oj or {}).get("certainty", ""),
                "needs_human": "" if not oj else ("yes" if oj["needs_human"] else "no"),
@@ -1651,12 +1695,12 @@ def cmd_run_no_qwen(a, waves):
     stage has pending records for the next subagent round. Nothing is sent to the batch runner."""
     countries = wave_countries(waves)
     cmd_import_agents(a)
-    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))
+    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False, refetch_transient=False))
     pending = {}
     for st in STAGES:
         cmd_worklist(argparse.Namespace(stage=st))
         pending[st] = len(pending_ids(st, countries))
-    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))   # pages cited by new answers
+    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False, refetch_transient=False))   # pages cited by new answers
     cmd_validate(a)
     cmd_grade(a)
     cmd_report(a)
@@ -1686,7 +1730,7 @@ def cmd_run(a):
     env = dict(os.environ, WEB_SEARCH_MIN_MS=os.environ.get("WEB_SEARCH_MIN_MS", "3000"))
     for st in stages:
         if st == "timetable":           # the extraction reads cached official pages, so fetch them first
-            cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))
+            cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False, refetch_transient=False))
         cmd_worklist(argparse.Namespace(stage=st))
         ids = [r["id"] for r in read_jsonl(os.path.join(WORK, WORK_FILES[st]))
                if r["iso2"] in countries and not answered(st, r["id"])]
@@ -1702,7 +1746,7 @@ def cmd_run(a):
                 cmd.append("--retry-failed")
             subprocess.run(cmd, cwd=HERE, env=env)      # non-zero when some records failed; carry on
         cmd_split(argparse.Namespace(stage=st, run=None))
-    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False))
+    cmd_fetch(argparse.Namespace(go=True, max_calls=0, refetch_failed=False, refetch_transient=False))
     cmd_validate(a)
     cmd_grade(a)
     cmd_report(a)
@@ -1739,9 +1783,11 @@ def main():
     p.add_argument("--run", help="batch run directory (default data/runs/<stage>)"); p.set_defaults(fn=cmd_split)
     p = sub.add_parser("fetch"); p.add_argument("--go", action="store_true")
     p.add_argument("--max-calls", type=int, default=0); p.add_argument("--refetch-failed", action="store_true")
+    p.add_argument("--refetch-transient", action="store_true", help="retry only 429, 5xx and broken connections")
     p.set_defaults(fn=cmd_fetch)
     sub.add_parser("validate").set_defaults(fn=cmd_validate)
-    sub.add_parser("grade").set_defaults(fn=cmd_grade)
+    p = sub.add_parser("grade"); p.add_argument("--jobs", type=int, help="countries fitted at once (default: half the processors)")
+    p.set_defaults(fn=cmd_grade)
     sub.add_parser("report").set_defaults(fn=cmd_report)
     sub.add_parser("status").set_defaults(fn=cmd_status)
     sub.add_parser("import-agents").set_defaults(fn=cmd_import_agents)

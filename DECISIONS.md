@@ -1475,3 +1475,69 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     - DE a1 is S2, and KG a1 is R1.
   - Whether a community_split country can be graded by its best-evidenced source, or by measured mosque shares
     (phase E), is a methodology question for the owner (Q66).
+
+- **D-128** (2026-12-20) **High latitudes: measure which rule each printed table follows.** New module `highlat.py`
+  and `data/high_latitude_fit.json`. It tests six families of rules on every local table at or above 45° and scores
+  them on rows not used to choose them. It changes no grade; the fitter keeps its angle-based default (answers Q65).
+  The Fajr and Isha errors below are minutes on short nights (under 11 h), out of sample.
+
+  | Source | Best rule | Mean / 95% within | Angle-based default |
+  |---|---|---|---|
+  | DE a1, NL a1 (Diyanet) | at most 0.215 (Fajr) and 0.195 (Isha) of the night, 18° / 16° | 2.4–2.6 / 10 | 21–27 / 37–44 |
+  | CA a2 (Moonsighting Committee) | its seasonal function; red-twilight variant for Isha | 0.2–0.3 / 0 | 8–11 / 20–25 |
+  | RU a3 Khabarovsk | night share at 48°, as a cap | 0.4 / 1 | 12–18 / 45–75 |
+  | RU a3 Salekhard | night share at 45° | 0.4–0.7 / 1–2 | 37–39 / 77–83 |
+  | RU a3 Moscow | night share at 45°, except about 20 days around each switch | 2 / 2–5 | 14–15 / 41–45 |
+  | SE a1, KZ a1 | angle-based | 0.2–0.3 / 0–1 | the same |
+  | GB a1 London | Fajr: night share at 45° as a cap, 16.5° + 3 min. Isha: no good rule | 1.3 / 3; Isha 3.3 / 8 | 13–34 / 27–53 |
+  | CA s1 Alberta (15 test rows) | Fajr 0.25 of the night, Isha sunset + 75 | 2.0 / 11; 0.9 / 1 | 21–63 / 26–76 |
+  | FI a2 Helsinki | Fajr 0.40 of the night; Isha night share at 45° | 3.6 / 10; 4.8 / 3 | 19–32 / 54–55 |
+
+  - **No single rule fits every authority**, so an app must choose the rule by source, like the angles.
+  - The Diyanet shares were fitted. The basis is the September 2021 Istanbul congress of Diyanet and the European
+    Council for Fatwa and Research: a scheme "based on the Islamic definition of one third of the night", with a
+    minimum night of five hours, in use in Europe from 2023 (Hürriyet, 15 Nov 2022). Its exact formula is not
+    published on the pages read. The congress text gives Isha 17°; the tables fit 16°.
+  - Khabarovsk, unexplained in D-090, is now explained.
+  - Finland's stated "1/5 of the night" (D-117) does not match its own table.
+  - The CA a2 rows are calculator output (Q63), so the exact match confirms the formula, not that mosques use it.
+  - Not settled: Norway (40 rows; its June–July rows look like sunrise − 60 and Maghrib + 40), FI a1, Isha in London.
+
+- **D-129** (2026-12-20) **The adhan can differ from the printed start.** The owner's goal (2026-12-20) is that an app
+  notifies when the local mosque calls the adhan, or close to it, for ten years. So the event is the adhan as
+  practised, shown by evidence. `data/adhan_rules.json` and `adhan.py` carry the exceptions; everywhere else the
+  adhan is taken at the printed start. Provisional, reversible, and not a ruling on when a prayer is valid.
+  - **Turkey.** Diyanet's circular, art. 11: the dawn adhan is called one hour before sunrise in all mosques; in
+    Ramadan, at the printed imsak. Its FAQ says the same.
+    - Provinces may call at imsak in winter, when sunrise falls after the start of work. Istanbul's mufti's office did so
+      for 3 Nov 2025 – 19 Mar 2026 and 7 Nov 2026 – 12 Mar 2027. Bilecik and Osmaniye announced it too; Kocaeli,
+      Sakarya and Denizli are reported, but their pages refuse scripts. The dates change yearly, so check each November.
+  - **Tatarstan.** DUM RT prints the time the morning prayer "is performed in mosques": sunrise − 91 on all 365 days.
+    Zuhr is 12:00 every day.
+  - **Tajikistan.** Dhuhr 12:40 every day, Isha Maghrib + 90.
+  - **Why fixed Dhuhr times are real adhan times:** each is just after the latest solar noon of the year (Dushanbe
+    12:39 and 12:40; Kazan 11:58 and 12:00), so one clock time is valid all year. Ashgabat (13:21 and 13:30) fits too,
+    but its only table is an image with no named issuer, so it gets no rule.
+  - **Kazakhstan.** The Muftiate's public page prints one dawn time; for Astana on 2026-12-20 it is 06:32, which is the
+    API's "fajr" (15°). The mapping was right, and the API's "imsak" is not used.
+
+- **D-130** (2026-12-20) **Divided cities keep grade D and now show their best source.** `best_source` and
+  `best_source_grade` are added to `data/city_certainty.csv`. The grade stays, because how many mosques follow the
+  source is not measured (answers Q66).
+
+- **D-131** (2026-12-20) **Rows lost to temporary failures.** The grader drops rows whose page is not cached. An
+  outage of the web archive (HTTP 503) had dropped every row of Tokyo Camii, which is why it graded R4, and part of
+  TJ a1, CA s1, AU a1 and US a2. `fetch --refetch-transient` retries only 429, 5xx and broken connections, never a
+  refusal (401, 403). 11 of 17 pages were recovered; one Tokyo month, one Dushanbe month, one Sydney page and
+  prayertimesnigeria.com still fail. India a3 had 230 more rows dropped because its column order was not declared.
+  - After the regrade: Tokyo Camii is R3 (61 rows over 2 months; the third month would make it R2). No city grade
+    changed: A 168, B 71, C 553, D 745. 581 of the D cities now show a better-graded source beside them.
+  - `grade` now fits countries in parallel, with a test that the result equals the one-by-one run (2 min 43 s).
+
+- **D-132** (2026-12-20) **Ten years ahead.**
+  - With a fixed method, the same calendar day moves by at most 1.1 min at Mecca, Cairo and Istanbul over 2027–2036,
+    2.3 at 52.5° N and 2.8 at 60° N (every third day, against 2026). At 69.6° N it can reach 17 min for sunrise.
+  - London's printed 2026 and 2027 tables differ by at most 2 min, apart from 7 days of moved clock changes.
+  - So the risk is a changed method, not astronomy. Examples: Diyanet in Europe (2023), and Dushanbe, whose printed
+    Fajr and Asr moved by up to 15–18 min between 2025 and 2026. Apps need updatable rules with `valid_from`.
+  - Target: within 2 min counts as matching; within 5 min is acceptable.

@@ -1,0 +1,91 @@
+"""adhan.py and data/adhan_rules.json (D-129)."""
+import os
+import sys
+import unittest
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, HERE)
+import adhan as A
+import checks as K
+import highlat as H
+import methods as M
+import praycalc as P
+
+DATA = A.load()
+TIMES = {"fajr": 400, "sunrise": 500, "dhuhr": 780, "asr": 930, "sunset": 1060, "maghrib": 1065, "isha": 1150}
+
+
+def table(name):
+    t = M.read_json(os.path.join(H.TABLES, name + ".json"))
+    return t and t["rows"]
+
+
+class Adhan(unittest.TestCase):
+    def test_turkey_depends_on_ramadan(self):
+        r = DATA["sources"]["TR.a1"]["adhan"]
+        self.assertEqual(A.adjust(r, TIMES, "2026-12-20", False)["fajr"], 440)
+        self.assertEqual(A.adjust(r, TIMES, "2026-03-01", True)["fajr"], 400)
+
+    def test_istanbul_winter_window_crosses_the_new_year(self):
+        r = A.rules_for(DATA, "TR.a1", "TR/istanbul")
+        for day, fajr in (("2026-11-06", 440), ("2026-11-07", 400), ("2027-01-01", 400), ("2027-03-12", 400), ("2027-03-13", 440)):
+            self.assertEqual(A.adjust(r, TIMES, day, False)["fajr"], fajr, day)
+        self.assertEqual(A.adjust(A.rules_for(DATA, "TR.a1", "TR/ankara"), TIMES, "2027-01-01", False)["fajr"], 440)
+        self.assertEqual(A.rules_for(DATA, "XX.a1"), {})
+
+    def test_other_prayers_and_input_untouched(self):
+        before = dict(TIMES)
+        out = A.adjust(DATA["sources"]["TR.a1"]["adhan"], TIMES, "2026-12-20", False)
+        self.assertEqual(TIMES, before)
+        self.assertEqual({k: v for k, v in out.items() if k != "fajr"}, {k: v for k, v in TIMES.items() if k != "fajr"})
+
+    def test_window_is_inclusive(self):
+        r = DATA["sources"]["RU.a2"]["timetable"]
+        for day, inside in (("2026-05-04", False), ("2026-05-05", True), ("2026-08-07", True), ("2026-08-08", False)):
+            self.assertEqual(A.applies(r["isha"][0]["when"], day, False), inside, day)
+
+    def test_missing_anchor_keeps_the_time(self):
+        self.assertEqual(A.adjust({"fajr": [{"anchor": "sunrise", "offset_min": -60}]}, {"fajr": 5}, "2026-01-01", False), {"fajr": 5})
+
+    def test_after_midnight(self):
+        self.assertEqual(A.adjust({"isha": [{"anchor": "maghrib", "offset_min": 90}]}, {"maghrib": 1400}, "2026-06-20", False)["isha"], 50)
+
+    def test_quotes_are_on_the_cached_pages(self):
+        ev = [e for s in DATA["sources"].values() for e in s["evidence"]] + DATA["high_latitude_evidence"]
+        seen = 0
+        for e in ev:
+            pg = M.load_page(e["source_url"])
+            if pg and pg["ok"]:
+                seen += 1
+                self.assertTrue(K.quote_in_text(e["quote"], pg["text"]), e["quote"][:60])
+        if not seen:
+            self.skipTest("no page cache on this machine")
+
+    def test_rules_reproduce_the_printed_tables(self):
+        rows = table("RU.a2.dumrt_csv2026_kazan")
+        if rows is None:
+            self.skipTest("tables are local only")
+        src = DATA["sources"]["RU.a2"]
+        for r in rows:
+            t = {k: P.to_minutes(r[k]) for k in ("fajr", "sunrise", "dhuhr", "maghrib", "isha")}
+            t["sunset"] = t["maghrib"]
+            mosque, start = A.adjust(src["adhan"], t, r["date"], False), A.adjust(src["timetable"], t, r["date"], False)
+            self.assertLessEqual(abs(mosque["fajr"] - P.to_minutes(r["fajr_mosque_printed"])), 1, r["date"])
+            self.assertEqual(mosque["dhuhr"], t["dhuhr"], r["date"])
+            self.assertLessEqual(abs(start["fajr"] - t["fajr"]), 1, r["date"])
+            self.assertLessEqual(abs(start["isha"] - t["isha"]), 1, r["date"])
+        for r in table("TJ.a1.namaz_dushanbe_2025_2026") or []:
+            self.assertEqual(r["dhuhr"], "12:40")
+
+    def test_high_latitude_entries_match_the_measurement(self):
+        if not os.path.exists(H.OUT):
+            self.skipTest("highlat.py has not been run")
+        fit = M.read_json(H.OUT)
+        for s, e in DATA["high_latitude"].items():
+            for p in ("fajr", "isha"):
+                best = fit[e["table"]][p]["best"]
+                self.assertEqual((best["rule"], best["value"]), (e[p]["rule"], e[p]["value"]), (s, p))
+
+
+if __name__ == "__main__":
+    unittest.main()
