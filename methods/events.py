@@ -103,7 +103,7 @@ def resolve(city_id):
             return answer("stated", best, {k: p.get(k) for k in KEYS})
     other = defaults["sources"].get(iso2)
     if other and other.get("parameters"):           # fitted to a table that the grader does not use for cities
-        return answer("country", other["id"], other["parameters"])
+        return answer("country", other["id"], (other.get("cities") or {}).get(city_id) or other["parameters"])
     if other and method(other["id"]):
         return answer("country", other["id"], method(other["id"]))
     name = next((c for c, isos in defaults["regions"].items() if iso2 in isos), defaults["default"])

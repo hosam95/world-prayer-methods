@@ -35,6 +35,20 @@ class Events(unittest.TestCase):
         self.assertTrue(E.events("RU/murmansk", "2027-06-21")["estimated"])
         self.assertFalse(E.events("RU/murmansk", "2027-03-25")["estimated"])
 
+    def test_printed_days_of_fitted_countries(self):
+        """Days printed by the local body, with the largest miss allowed (D-141)."""
+        for limit, line in ((2, "NZ/auckland 2026-06-15 05:59 12:21 14:53 17:11 18:44"),
+                            (2, "NZ/christchurch 2026-08-15 06:00 12:34 15:19 17:44 19:04"),
+                            (2, "NZ/dunedin 2026-12-21 03:30 13:36 17:47 21:29 23:30"),
+                            (2, "AR/buenos-aires 2020-11-15 04:04 12:42 16:27 19:42 21:15"),
+                            (2, "HK/tamar-hong-kong 2026-12-20 05:38 13:15 16:09 17:47 19:04"),
+                            (8, "TW/taipei 2026-12-20 05:25 12:10 15:40 17:10 18:40"),
+                            (3, "PL/warszawa-warsaw 2026-03-10 04:22 11:46 14:50 17:33 19:05")):
+            city, day, *printed = line.split()
+            e = E.events(city, day)
+            for p, v in zip(("fajr", "dhuhr", "asr", "maghrib", "isha"), printed):
+                self.assertLessEqual(abs(P.to_minutes(e[p]) - P.to_minutes(v)), limit, (city, p))
+
     def test_named_sources_exist(self):
         d = E._data()[1]
         for iso, s in d["sources"].items():

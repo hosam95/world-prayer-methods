@@ -1645,3 +1645,16 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     5 min on 89% of days. If the timetable body changes its method, the curve becomes wrong: recheck each new year.
   - The same curve was tried and **rejected** for Dushanbe, Helsinki and Kazan: it misses unseen days by up to 14-60 min.
   - Cities by basis now: 528 `model`, 15 `stated`, 556 `country`, 438 `convention`.
+
+- **D-141** (2026-12-20) **Five more countries rest on a local body's own printed times** (34 cities, `convention` to `country`).
+  - **New Zealand** (FIANZ year table, 20 cities): 18/18 degrees in Auckland and Hamilton, but 16/15 in Wellington,
+    Christchurch and Dunedin. Both within 1 min. Its Whangarei page shows winter times in December, so it was not used.
+  - **Argentina** (Islamic Center, Buenos Aires): 17.7/18.1, Maghrib +5, within 1 min. Evidence is one month, November 2020.
+  - **Hong Kong** (Islamic Community Fund): 18/18, Hanafi Asr, Maghrib +3, Dhuhr always 13:15. Two days read.
+  - **Taiwan** (Taipei Grand Mosque): Fajr 18 degrees and Maghrib +4 are stated by the mosque. Its posted times move in 5-minute
+    steps and are matched within 8 min on two days.
+  - **Poland** (Muslim League, Warsaw): Ramadan 2026 only, within 3 min. **Summer is not covered**.
+  - Assumed: the other cities of these countries follow the same body.
+  - Looked for and not found: official timetables for Mexico, the Philippines, Burkina Faso (only on Facebook), Tanzania,
+    Spain, Italy, Kenya, Zambia, Ghana, Gambia, Sierra Leone. Searches return calculator sites, which are not evidence.
+  - Cities by basis now: 528 `model`, 15 `stated`, 590 `country`, 404 `convention`.
