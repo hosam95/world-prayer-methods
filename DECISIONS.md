@@ -1808,3 +1808,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Not readable: Bahrain's Supreme Council (403), prayertimesnigeria.com (no answer), UMF (no table on the page).
     Ukraine's cities already follow the Mufti's 2026 calendars; the second body, Umma, uses 15 degrees.
   - Cities by basis: 540 `model`, 15 `stated`, 607 `country`, 375 `convention`.
+
+- **D-151** (2026-12-20) **Botswana, Lesotho, Mozambique and Zimbabwe leave the regional convention.** salaahtimes.co.za names the publisher
+  of their times: the Botswana Muslim Association, and the Jamiatul Ulama KZN for the other three. 15 days over 2026 in each capital fit
+  18/18 degrees (Botswana's Isha 17) with Dhuhr 5 and Maghrib 3 min later, within about a minute. Each country's cities use it.
+  - Its times for Zambia, Malawi, Tanzania, Angola and others name no publisher, so they are not used.
+  - **Asr is open.** The site prints both the standard and the Hanafi time. We keep the standard one: no source says which mosques follow
+    which school. In Malawi most Muslims are Shafi'i, those of Asian descent Hanafi (Wikipedia). If the Hanafi time is the right one, our Asr is
+    50-75 min early there.
+  - Searched without result: Mexico, Trinidad, Guyana, Suriname, Fiji, Italy (Rome), Tanzania (BAKWATA), South Korea. Only calculators.
+  - Cities by basis: 540 `model`, 15 `stated`, 613 `country`, 369 `convention`.
