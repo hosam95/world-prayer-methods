@@ -48,6 +48,25 @@
    "confidence": "medium",
    "caveat": "The page gives the time of the prayer in mosques, which is taken as the time of the adhan. Printed times round to sunrise - 91. Dates are those of Kazan's printed 2026 table; southern districts return earlier. 12:00 falls just after the latest solar noon of the year (11:58). The notice prints 31 July without a year."
   },
+  "BA.a1": {
+   "adhan": {"fajr": [{"anchor": "sunrise", "offset_min": -35, "when": "outside_ramadan"}]},
+   "evidence": [
+    {"source_url": "https://islamskazajednica.ba/index.php?option=com_content&view=article&id=19607%3Aodredivanje-vremena-ezana-za-sabah-namaz&Itemid=218", "quote": "Zato se kod nas ezan za sabah uči 30-40 minuta prije izlaska sunca."},
+    {"source_url": "https://www.islam.ba/pitanja-i-odgovori/islamska-zajednica/ucenje-ezana-3", "quote": "30 - 40 minuta prije izlaska sunca što je praksa u većini naših džemata"},
+    {"source_url": "https://www.islam.ba/pitanja-i-odgovori/islamska-zajednica/ucenje-ezana-3", "quote": "Za sve druge namaze ezan se uči na početku namaskog vremena, prema ustaljenoj praksi."}
+   ],
+   "confidence": "medium",
+   "caveat": "35 is the middle of the stated 30 to 40 minutes; each mosque sets its own, so expect up to 5 minutes off and sometimes more. Nothing was found for Ramadan, so the printed dawn is kept then."
+  },
+  "XK.a1": {
+   "adhan": {"fajr": [{"anchor": "sunrise", "offset_min": -45, "when": "outside_ramadan"}]},
+   "evidence": [
+    {"source_url": "https://pyetjeislame.com/pyetjet/tjera/te-pakategorizuara/kur-fillon-namazi-i-sabahut-kur-perfundon-namazi-i-sabahut-perse-nje-ore-pas-imsakut-therret-ezani/", "quote": "kohë kjo që në Kosovë është 45min para lindjes së diellit"},
+    {"source_url": "https://xhamia-medina.com/", "browser_only": true, "quote": "Sabahu 05:37 06:14 06:29"}
+   ],
+   "confidence": "medium",
+   "caveat": "Two sources agree: a question-and-answer site (2017) and the page of the Medina mosque in Pristina, which on 2026-12-20 listed calendar 05:37, adhan 06:14 and congregation 06:29, with the other four adhans at the calendar times. The Community's own calendar says only that the prayer is best 30 minutes after imsak. Nothing was found for Ramadan, so the printed dawn is kept then."
+  },
   "TJ.a1": {
    "adhan": {
     "dhuhr": [{"fixed": "12:40"}],
@@ -59,6 +78,9 @@
   }
  },
  "high_latitude": {
+  "AT.a1": {"fajr": {"rule": "eurotakvim", "value": null, "angle": 18}, "isha": {"rule": "eurotakvim", "value": null, "angle": 16}, "valid_from": "2023-01-01", "table": "AT.a1.derislam_monthly_2026"},
+  "BE.a2": {"fajr": {"rule": "eurotakvim", "value": null, "angle": 18}, "isha": {"rule": "eurotakvim", "value": null, "angle": 16}, "valid_from": "2023-01-01", "table": "BE.a2.diyanet_yearly_2026"},
+  "CH.a2": {"fajr": {"rule": "eurotakvim", "value": null, "angle": 18}, "isha": {"rule": "eurotakvim", "value": null, "angle": 16}, "valid_from": "2023-01-01", "table": "CH.a2.diyanet_yearly_2026"},
   "DE.a1": {"fajr": {"rule": "eurotakvim", "value": null, "angle": 18}, "isha": {"rule": "eurotakvim", "value": null, "angle": 16}, "valid_from": "2023-01-01", "table": "DE.a1.diyanet_yearly_2026"},
   "NL.a1": {"fajr": {"rule": "eurotakvim", "value": null, "angle": 18}, "isha": {"rule": "eurotakvim", "value": null, "angle": 16}, "valid_from": "2023-01-01", "table": "NL.a1.diyanet_yearly_2026"},
   "SE.a1": {"fajr": {"rule": "angle_based", "value": null, "angle": 18}, "isha": {"rule": "angle_based", "value": null, "angle": 17}, "table": "SE.a1.islam_nu_monthly_2026"},

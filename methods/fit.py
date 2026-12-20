@@ -18,10 +18,13 @@ The model:
                                     `elevation_m` (D-043); tried only when rows carry one, sea_level on ties
     seasonal                        rules with date windows, applied on top (e.g. Ramadan Isha 120 min after
                                     Maghrib); given by the caller, never discovered, so the fit cannot invent one
-The high-latitude adjustment is praycalc's angle_based default.
+    formula                         "eurotakvim": a published formula the source declares (data/formulas.json, D-134);
+                                    nothing is fitted but the rounding
+The high-latitude adjustment is praycalc's angle_based default, except under a formula.
 """
 import math
 
+import eurotakvim
 import praycalc as P
 
 PRAYERS = P.PRAYERS
@@ -33,6 +36,7 @@ OFFSET_PRAYERS = ("sunrise", "dhuhr", "asr", "maghrib")
 ROUNDINGS = ("nearest", "up", "down")
 HORIZONS = ("sea_level", "elevation")               # D-043; sea_level preferred on ties
 SUN_EPOCHS = ("event", "day_start")                 # when the sun's position is taken (D-041); event preferred on ties
+FORMULAS = {"eurotakvim": eurotakvim}
 _BIAS = {"nearest": 0.0, "up": 0.5, "down": -0.5}   # mean shift of each rounding, for the least-squares tie-break
 
 
@@ -75,6 +79,9 @@ def params_for(model, day):
 
 def predict(model, row):
     """{prayer: minutes after midnight, rounded as the table rounds, or None}."""
+    if model.get("formula"):
+        c = FORMULAS[model["formula"]].times(row["date"], row["lat"], row["lon"], row["tz"])
+        return {k: None if c[k] is None else round_minutes(c[k], model["rounding"]) % 1440 for k in PRAYERS}
     p = params_for(model, row["date"])
     if model.get("horizon") == "elevation":
         p["elevation_m"] = row.get("elevation_m")
@@ -199,11 +206,23 @@ def _fit_epoch(rows, epoch, horizon="sea_level"):
     return best
 
 
+def _formula_model(rows, formula):
+    """A published formula as a model: its own constants, with the rounding that fits best."""
+    f = FORMULAS[formula]
+    m = {"formula": formula, "fajr_angle": f.FAJR, "isha_angle": f.ISHA, "isha_interval_min": None,
+         "asr_school": "standard", "offsets_min": dict(f.TEMKIN), "sun_epoch": "day_start", "horizon": "sea_level",
+         "maghrib_angle": None}
+    def key(mode):
+        d = [abs(v) for x in residuals(dict(m, rounding=mode), rows)["rows"] for v in x["diff"].values()]
+        return max(d), sum(d)
+    return dict(m, rounding=min(ROUNDINGS, key=key))
+
+
 def _place_key(r):
     return r.get("city_id") or f"{r['lat']:.3f},{r['lon']:.3f}"
 
 
-def fit_model(rows, seasonal=None):
+def fit_model(rows, seasonal=None, formula=None):
     """Fit one model to rows from one or several cities. Seasonal rules (list of {"name", "windows":
     [{"from", "to"}], "isha_interval_min" or "offset_min": {prayer: n}}) are applied on top; a rule whose
     isha_interval_min is null gets the value fitted from the rows inside its windows.
@@ -213,7 +232,7 @@ def fit_model(rows, seasonal=None):
         return None
     seasonal = [dict(s) for s in seasonal or []]
     plain = [r for r in rows if not any(_in_window(r["date"], s) for s in seasonal)] or rows
-    model = _fit_base(plain)
+    model = _formula_model(plain, formula) if formula else _fit_base(plain)
     for rule in seasonal:
         inside = [r for r in rows if _in_window(r["date"], rule)]
         if "isha_interval_min" in rule and rule["isha_interval_min"] is None and inside:
@@ -227,17 +246,17 @@ def fit_model(rows, seasonal=None):
                 rule["isha_interval_min"] = min(cand, key=lambda c: c[1])[0]
                 rule["fitted"] = True
     model["seasonal"] = seasonal
-    model["high_latitude"] = "angle_based (praycalc default)"
+    model["high_latitude"] = formula or "angle_based (praycalc default)"
     places = sorted({_place_key(r) for r in rows})
     out = {"model": model, "residuals": residuals(model, rows), "rows": len(rows), "cities": places,
            "months": sorted({r["date"][:7] for r in rows}), "seasons": sorted({season(r["date"]) for r in rows}),
            "out_of_sample": []}
     if len(places) >= 2:
-        out["out_of_sample"] = out_of_sample(rows, seasonal, model.get("horizon"))
+        out["out_of_sample"] = out_of_sample(rows, seasonal, model.get("horizon"), formula)
     return out
 
 
-def out_of_sample(rows, seasonal=None, horizon=None):
+def out_of_sample(rows, seasonal=None, horizon=None, formula=None):
     """Fit on one city's rows, test on every other city's rows; one entry per training city. The horizon
     convention is the full fit's: one city at one height cannot tell the conventions apart (D-043)."""
     out = []
@@ -245,7 +264,7 @@ def out_of_sample(rows, seasonal=None, horizon=None):
         train = [r for r in rows if _place_key(r) == place]
         test = [r for r in rows if _place_key(r) != place]
         plain = [r for r in train if not any(_in_window(r["date"], s) for s in seasonal or [])] or train
-        m = dict(_fit_base(plain, horizon), seasonal=seasonal or [])
+        m = dict(_formula_model(plain, formula) if formula else _fit_base(plain, horizon), seasonal=seasonal or [])
         res = residuals(m, test)
         out.append({"train": place, "test_rows": len(test), "test_worst": res["worst"],
                     "per_prayer": {k: v["worst"] for k, v in res["per_prayer"].items()}})
@@ -273,6 +292,8 @@ def with_provenance(fit, rows, stated, stated_by, tolerance):
     stated: {param: value}; stated_by: {param: stated_by_computer | stated_by_sanctioner | stated_secondary}.
     Returns (parameters, provenance, flags)."""
     model = dict(fit["model"])
+    if model.get("formula"):                        # every value is the published formula's own
+        return model, dict({k: "stated_by_formula" for k in STATED_KEYS if model.get(k) is not None}, rounding="fitted"), []
     prov = {k: "fitted" for k in STATED_KEYS if model.get(k) is not None}
     prov["rounding"] = "fitted"
     flags = []

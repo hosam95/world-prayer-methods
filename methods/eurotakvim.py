@@ -11,8 +11,9 @@ latitudes of 44.5 degrees and more:
 
 Read by us, not stated: the gradual change is linear in clock time up to the last day with a true Fajr (or 21 June
 where it never fails); the night runs between the printed Maghrib and sunrise; a short night is widened evenly on
-both sides. Where the last day with a true Fajr is a near tie, a small difference in a city's coordinates moves it by a
-day and the summer Fajr and Isha by up to about 8 minutes (Berlin, The Hague, Utrecht, Helsinki). `tests/test_eurotakvim.py` checks the result against printed tables.
+both sides. Observed in the printed tables, not stated: a day on which the sun passes 18 degrees by less than MARGIN counts
+as having no true Fajr. Where that day is still a near tie (The Hague, Helsinki), a small difference in coordinates
+moves it and the summer Fajr and Isha by up to about 10 minutes. `tests/test_eurotakvim.py` checks the result against printed tables.
 """
 import functools
 from datetime import date, timedelta
@@ -21,6 +22,7 @@ import praycalc as P
 
 MIN_LAT = 44.5
 FAJR, ISHA = 18, 16
+MARGIN = 0.02                                       # degrees past 18 for a day to count as having a true Fajr
 TEMKIN = {"sunrise": -7, "dhuhr": 5, "asr": 4, "maghrib": 7}
 LEAD = 20                                           # minutes before the estimated time at which the change starts
 MIN_SPAN = 300                                      # shortest day or night
@@ -30,6 +32,11 @@ def _raw(d, lat, lon):
     """Unrounded UTC minutes, unwrapped around local noon: fajr and sunrise before it, maghrib and isha after it."""
     c = P.compute(d, lat, lon, "UTC", {"fajr_angle": FAJR, "isha_angle": ISHA, "sun_epoch": "day_start"},
                   high_lat="none")
+    if c["fajr"] is not None and abs(lat) >= MIN_LAT:
+        deeper = P.compute(d, lat, lon, "UTC", {"fajr_angle": FAJR + MARGIN, "isha_angle": ISHA,
+                                                "sun_epoch": "day_start"}, high_lat="none")
+        if deeper["fajr"] is None:
+            c["fajr"] = None
     noon = c["dhuhr"]
     out = {"noon": noon, "asr": c["asr"]}
     for k in ("fajr", "sunrise"):

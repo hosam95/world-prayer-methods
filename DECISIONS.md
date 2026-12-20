@@ -1551,7 +1551,44 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     night runs between the printed Maghrib and sunrise, and a short night is widened evenly on both sides.
   - Against Diyanet's printed year, worst case in minutes for any prayer: 3 or less in Vienna, Brussels, Stockholm,
     London, Aberdeen, Paris, Lyon, Zurich, Cologne, Hamburg, Munich, Amsterdam and Rotterdam.
-  - Up to 8 in Berlin, The Hague and Utrecht, 10 in Helsinki (Fajr and Isha, summer): the last day with a true Fajr is a
-    near tie there, and coordinates slightly different from Diyanet's move it by a day. We keep our coordinates (D-048).
+  - Up to 6 in The Hague and 10 in Helsinki (Fajr and Isha, summer): the last day with a true Fajr is a near tie there,
+    and coordinates slightly different from Diyanet's move it by a day. We keep our coordinates (D-048).
+  - Berlin, Utrecht and Paris were near ties too. One margin fixes all three (now 2 or less): a day on which the sun
+    passes 18° by less than 0.02° counts as having no true Fajr. Over 15 cities, 5 of the 6 rejected seasons lie under
+    0.02° (The Hague's autumn is 0.039°) and no accepted one does. The margin is observed, not stated by the source.
+  - Five other readings of which night the third is measured against were tried; none was better overall, so the plain
+    one stays.
   - Oslo is up to 5 and Umeå up to 12, where nights are near or under five hours.
   - This shows that the printed times can be computed, not which mosques in each country use them.
+
+- **D-134** (2026-12-20) **Sources may declare a published formula; the grader then fits nothing.**
+  - `data/formulas.json` lists them, each with a quote that the source uses the formula: AT a1, BE a2, CH a2, DE a1,
+    NL a1. A formula is never discovered by fitting. Only the rounding is chosen.
+  - Austria is the strongest case: IGGÖ, the legally recognised body, states the same criteria itself and says it uses
+    them throughout the country. Its own monthly tables for Vienna and Graz (490 days, 8 months) are all within 1 min.
+  - The tolerance stays 1 min. Berlin misses it on 2 of 39 days and Brussels on 6 of 384, each by 2 min, so those
+    sources do not reach R2. A published formula counts as a stated method (R3).
+  - Result: AT a1 is R1 and Vienna goes from C to B; CH a2 is R2; DE a1 goes from C to B as a source, shown beside 15
+    divided German cities. Totals: A 168, B 72, C 552, D 745.
+
+- **D-135** (2026-12-20) **Mawaqit is not read.** It shows the times set by each mosque, the closest evidence to our goal.
+  But its robots.txt shuts out Anthropic's crawlers by name, and its site forbids any commercial use. We do not fetch it
+  by any route. Using it would need Mawaqit's permission, which only the owner can ask for.
+
+- **D-136** (2026-12-20) **The dawn adhan in the Balkans is also set from sunrise.**
+  - **Bosnia:** the Islamic Community's fatwa service says twice that it is called 30–40 min before sunrise "in most of our
+    congregations", and that the other adhans are at the start of their time. Provisional rule: sunrise − 35.
+  - **Kosovo:** 45 min before sunrise, from a Q&A site and from a Pristina mosque's own page, which shows calendar, adhan
+    and congregation times side by side. Provisional rule: sunrise − 45.
+  - Ramadan is not covered by either source, so the printed dawn is kept then.
+  - Not shown, so no rule: Bulgaria (one unofficial note says 45 min), North Macedonia, Albania, Serbia, Montenegro,
+    Northern Cyprus, Morocco, Kyrgyzstan. Uzbekistan: a regional office of the Muslim Board prints separate "mosque
+    prayer times" (Dhuhr 13:00 against a printed 12:23), but it does not say when the adhan is called.
+
+- **D-137** (2026-12-20) **Pakistan: a uniform adhan calendar exists on paper; no rule yet.**
+  - In May 2015 the Ministry of Religious Affairs issued one adhan and prayer calendar for Islamabad
+    (brecorder.com/news/4296135). Dhuhr's adhan is at a fixed clock time: 13:15 from 15 April to 14 October and 13:00
+    otherwise, about an hour after the printed start. The other adhans follow the season.
+  - In January 2026 the minister said a new joint calendar for Rawalpindi and Islamabad would come "soon", with a law
+    (dailypakistan.com.pk/29-Jan-2026/1906194). We found no sign that it was issued.
+  - So the printed start is kept and Pakistan's Dhuhr adhan is marked as probably later. Check again for the new calendar.

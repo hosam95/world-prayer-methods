@@ -58,6 +58,7 @@ TIMETABLES = os.path.join(DATA, "timetables")
 CITYGROUPS = os.path.join(DATA, "citygroups")
 SOURCES_TIMING = os.path.join(DATA, "sources_timing")   # timing sources per country (0.3.0)
 TABLES = os.path.join(TIMETABLES, "tables")              # multi-city tables, local only (D-038.4, .gitignore)
+FORMULAS = os.path.join(DATA, "formulas.json")                  # published formulas that sources declare (D-134)
 FETCH_LOG = os.path.join(SOURCES, "fetch_log.jsonl")
 
 # Wave 1: Muslim-majority countries (rule D of the city list) plus the home countries of methods AlAdhan has
@@ -1358,6 +1359,11 @@ def model_block(fitres, rows, stated, stated_by, tol, source, urls):
 GRADE_ORDER = list(K.GRADES)
 
 
+def formula_of(iso2, aid):
+    """The published formula a source's timetable follows, if one is declared in data/formulas.json (D-134)."""
+    return ((read_json(FORMULAS) or {}).get("sources", {}).get(f"{iso2}.{aid}") or {}).get("formula")
+
+
 def grade_country(doc, cities):
     """Standing, reproduction, grade and model per authority, written next to its tier; the country's own grade
     is its weakest national authority's (as country_tier). Returns the context the cities need."""
@@ -1387,9 +1393,10 @@ def grade_country(doc, cities):
                                              for p in glob.glob(os.path.join(TABLES, "*.json"))):
                 continue
             rows, urls = rows + rr, urls | set(uu)
-        fitres = F.fit_model(rows, src.get("seasonal") or (sources[so].get("seasonal") if len(ids) > 1 else None))             if rows else None
+        fitres = F.fit_model(rows, src.get("seasonal") or (sources[so].get("seasonal") if len(ids) > 1 else None),
+                             formula_of(doc["iso2"], aid)) if rows else None
         stated, stated_by = stated_values(params, claims)
-        complete = stated_by_source(stated_by)
+        complete = stated_by_source(stated_by) or bool(formula_of(doc["iso2"], aid))   # a published formula is a stated method
         r, r_why, tol = K.reproduction_grade(fitres, rows, complete)
         if len(ids) > 1:
             s_why, r_why = s_why + [f"publishes the schedule of {so}"], r_why + [f"tables of {so}"]

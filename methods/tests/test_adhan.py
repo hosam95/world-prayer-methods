@@ -33,6 +33,14 @@ class Adhan(unittest.TestCase):
         self.assertEqual(A.adjust(A.rules_for(DATA, "TR.a1", "TR/ankara"), TIMES, "2027-01-01", False)["fajr"], 440)
         self.assertEqual(A.rules_for(DATA, "XX.a1"), {})
 
+    def test_balkan_dawn_adhan_is_set_from_sunrise(self):
+        for source, offset in (("BA.a1", -35), ("XK.a1", -45)):
+            r = A.rules_for(DATA, source)
+            out = A.adjust(r, TIMES, "2026-12-20", False)
+            self.assertEqual(out["fajr"], TIMES["sunrise"] + offset)
+            self.assertEqual({k: v for k, v in out.items() if k != "fajr"}, {k: v for k, v in TIMES.items() if k != "fajr"})
+            self.assertEqual(A.adjust(r, TIMES, "2027-02-20", True)["fajr"], TIMES["fajr"])
+
     def test_other_prayers_and_input_untouched(self):
         before = dict(TIMES)
         out = A.adjust(DATA["sources"]["TR.a1"]["adhan"], TIMES, "2026-12-20", False)

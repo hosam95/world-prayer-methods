@@ -35,7 +35,7 @@ class EuroTakvim(unittest.TestCase):
         if not worst:
             self.skipTest("tables are local only")
         for (city, estimated), w in worst.items():
-            tie = city in ("DE/berlin", "NL/the-hague", "NL/utrecht")       # near ties, see the module text
+            tie = city == "NL/the-hague"                                    # a near tie, see the module text
             self.assertLess(w, 9 if estimated and tie else 2.6, city)
 
     def test_every_prayer_every_day_to_the_pole_and_in_order(self):
@@ -57,6 +57,30 @@ class EuroTakvim(unittest.TestCase):
         for lat in (46, 50, 55, 58):
             v = [E.times(d, lat, 10, "UTC")["isha"] for d in YEAR]
             self.assertLess(max(diff(a, b) for a, b in zip(v, v[1:])), 13, lat)
+
+    def test_fitter_uses_a_declared_formula(self):
+        import fit as F
+        rows = []
+        for city, lat, lon in (("A", 48.2, 16.4), ("B", 52.5, 13.4)):
+            for d in YEAR[::30]:
+                t = E.times(d, lat, lon, "Europe/Vienna")
+                rows.append(dict({p: P.hhmm(round(t[p])) for p in P.PRAYERS}, date=d, city_id=city, lat=lat, lon=lon, tz="Europe/Vienna"))
+        f = F.fit_model(rows, None, "eurotakvim")
+        self.assertEqual((f["model"]["formula"], f["residuals"]["worst"], len(f["out_of_sample"])), ("eurotakvim", 0, 2))
+        params, prov, flags = F.with_provenance(f, rows, {"fajr_angle": 15}, {"fajr_angle": "stated_by_computer"}, 1)
+        self.assertEqual((params["fajr_angle"], prov["fajr_angle"], flags), (18, "stated_by_formula", []))
+
+    def test_declared_sources_exist_and_are_quoted(self):
+        d = M.read_json(M.FORMULAS)
+        for key, s in d["sources"].items():
+            iso, aid = key.split(".")
+            doc = M.read_json(os.path.join(M.DATA, "countries", iso + ".json"))
+            self.assertIn(aid, [a["id"] for a in doc["qwen"]["authorities"]])
+            self.assertIn(s["formula"], d["formulas"])
+            for e in s["evidence"]:
+                pg = M.load_page(e["source_url"])
+                if pg and pg["ok"]:                 # cached pages are local only
+                    self.assertIn(" ".join(e["quote"].split()), " ".join(pg["text"].split()))
 
     def test_below_the_limit_only_angles(self):
         t, c = E.times("2026-06-21", 41, 29, "Europe/Istanbul"), P.compute("2026-06-21", 41, 29, "Europe/Istanbul", {"fajr_angle": 18, "isha_angle": 16})
