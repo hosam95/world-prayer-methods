@@ -59,11 +59,15 @@ class Events(unittest.TestCase):
                             (1, "MU/port-louis 2026-12-20 04:25 12:45 17:00 18:50 20:15"),
                             (1, "MU/port-louis 2026-06-18 05:35 12:45 16:15 17:41 19:15"),
                             (9, "HR/zagreb 2021-09-10 04:38 12:53 16:25 19:23 20:52"),
+                            (1, "AU/melbourne 2026-01-01 04:07 13:24 17:17 20:45 22:32"),
+                            (3, "AU/sydney 2026-06-24 05:31 12:01 - 16:55 18:25"),
+                            (3, "AU/sydney 2026-12-18 03:55 12:56 - 20:05 21:35"),
                             (3, "PL/warszawa-warsaw 2026-03-10 04:22 11:46 14:50 17:33 19:05")):
             city, day, *printed = line.split()
             e = E.events(city, day)
             for p, v in zip(("fajr", "dhuhr", "asr", "maghrib", "isha"), printed):
-                self.assertLessEqual(abs(P.to_minutes(e[p]) - P.to_minutes(v)), limit, (city, p))
+                if v != "-":                        # printed, but not used (D-146: Lakemba's Asr)
+                    self.assertLessEqual(abs(P.to_minutes(e[p]) - P.to_minutes(v)), limit, (city, p))
 
     def test_named_sources_exist(self):
         d = E._data()[1]

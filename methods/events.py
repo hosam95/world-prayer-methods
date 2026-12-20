@@ -96,9 +96,10 @@ def resolve(city_id):
         own = {**own, **(hl.get("parameters") or {})}
         return dict(own, fajr_angle=hl["fajr"]["angle"], isha_angle=hl["isha"]["angle"], isha_interval_min=None)
 
-    other = defaults["sources"].get(iso2)
+    own = defaults["city_sources"].get(city_id)     # a table of this city that outranks the best source (D-146)
+    other = own or defaults["sources"].get(iso2)
     fitted = other and other.get("parameters")      # fitted to a table that the grader does not use for cities
-    if method(best) and not (fitted and other["id"] == best):
+    if method(best) and not (own or fitted and other["id"] == best):
         return answer("model", best, method(best))
     for p in (sj.get("parameters"), (auths.get(best) or {}).get("parameters")):
         if complete(p):

@@ -1720,3 +1720,15 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Not used:** Denmark (wakf.com refuses automated requests, 403), New Caledonia (its table is on Mawaqit, D-135),
     vaktija.eu's API (needs a key that must be requested by email).
   - Cities by basis now: 536 `model`, 15 `stated`, 610 `country`, 376 `convention`. Grades are unchanged.
+
+- **D-146** (2026-12-20) **Melbourne and Sydney follow their own main mosque body, not a national one.**
+  - Both used Darulfatwa's rule. A city may now have its own entry (`city_sources` in `data/defaults.json`), which comes first.
+  - **Melbourne:** the Islamic Council of Victoria's table fits plain 18/17 degrees within 1 min on all 365 days. The old rule
+    missed by up to 5 min.
+  - **Sydney:** Lakemba Mosque's 2026-27 calendar: Fajr 18.2 degrees, Isha 90 min after Maghrib; the old rule gave an Isha up to
+    10 min different. Lakemba was chosen because it is described as the country's largest mosque
+    ([Wikipedia](https://en.wikipedia.org/wiki/Lakemba_Mosque), a secondary source). **Provisional**: mosques that follow
+    Darulfatwa differ, and Sydney's grade is unchanged.
+  - Lakemba's printed **Asr** swings from 13 min early to 18 min late against the shadow rule, as if copied from another lunar year. We
+    give the standard Asr. If the mosque really calls by that column, our Asr is wrong there this year.
+  - Cities by basis now: 537 `model`, 15 `stated`, 609 `country`, 376 `convention`.

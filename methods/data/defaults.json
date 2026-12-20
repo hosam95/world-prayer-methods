@@ -657,5 +657,40 @@
     "rounding": "nearest"
    }
   }
+ },
+ "city_sources": {
+  "AU/melbourne": {
+   "id": "a3",
+   "basis": "model",
+   "why": "the Islamic Council of Victoria's yearly table, 365 days: every time within 1 minute of 18/17 degrees",
+   "source_url": "https://www.icv.org.au/api/prayer-times",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 17.9,
+    "isha_angle": 17.1,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {},
+    "rounding": "nearest"
+   }
+  },
+  "AU/sydney": {
+   "id": "a4",
+   "basis": "model",
+   "why": "Lakemba Mosque's calendar June 2026 to June 2027, 355 days: within 3 minutes, Isha 90 minutes after Maghrib. Its Asr column is not used: it runs up to 17 minutes off with a shift of about a month",
+   "source_url": "https://cdn.prod.website-files.com/66417e1895c9a7418091246b/6a547737ac349b3075255135_01_LMA%20Annual%20Calendar%202026-2027-compressed.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18.2,
+    "isha_angle": null,
+    "isha_interval_min": 90,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -1,
+     "dhuhr": 4
+    },
+    "rounding": "up"
+   }
+  }
  }
 }
