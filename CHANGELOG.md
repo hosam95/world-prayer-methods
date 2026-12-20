@@ -3,9 +3,9 @@
 ## 0.4.0 (unreleased): a time for every prayer
 
 - **Every city has an `event_method`** (D-138, D-139): what to compute its six adhan times with, and the basis for it.
-  - 537 cities: the measured model of the city's best source;
+  - 538 cities: the measured model of the city's best source;
   - 15: values the source states, not checked against a table;
-  - 609: another source or table of the same country;
+  - 608: another source or table of the same country;
   - 376: a regional convention. **This is no evidence of what local mosques do.** Show it to users as unverified.
 - **`methods/events.py`** is the reference implementation, with high-latitude rules and a polar fallback.
 - **Adhan habits:** places where mosques call at another time than the printed one (Turkey, Bosnia, Kosovo, Tatarstan,
@@ -18,6 +18,7 @@
 - Kazan, Helsinki, Astrakhan, Kosovo and Sydney follow rules measured from their printed tables (D-144).
 - Thailand, Bulgaria, Cyprus, Iceland, Luxembourg, Slovenia, Croatia and Mauritius follow their own official tables; Mauritius with its printed azaan times (D-145).
 - Melbourne and Sydney follow their own main mosque body (D-146).
+- South African Hanafi cities get the azaan times of 33 mosques instead of the start of the time; Delhi a provisional Dhuhr; Cape Town gets its own council (D-147).
 
 ## 0.3.0 (2026-12-07): standing x reproduction grades
 

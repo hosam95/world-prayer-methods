@@ -1732,3 +1732,24 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Lakemba's printed **Asr** swings from 13 min early to 18 min late against the shadow rule, as if copied from another lunar year. We
     give the standard Asr. If the mosque really calls by that column, our Asr is wrong there this year.
   - Cities by basis now: 537 `model`, 15 `stated`, 609 `country`, 376 `convention`.
+
+- **D-147** (2026-12-20) **South African Hanafi mosques: the event is the azaan, not the start of the time.**
+  - salaahtimes.co.za offers a free, open API. 33 mosques enter their own azaan and congregation times there for the whole year.
+    Medians (middle 80% in brackets), in minutes:
+
+    | Prayer | Azaan | Spread |
+    |---|---|---|
+    | Dhuhr | fixed clock time: 13:00, in Johannesburg 12:45 | 12:30-13:05 |
+    | Fajr | 55 before sunrise; May 64, June-July 76, August 62 | about 10 either way |
+    | Asr | 20 after the Hanafi start | 5-45 after |
+    | Isha | 10 after its start | 2-25 after |
+
+  - Used for the cities that follow ZA.a3. Before, Fajr came up to about 30 min and Dhuhr up to about 55 min before the call.
+    **Cape Town was wrong**: it had the northern Hanafi Asr. It now follows its own Muslim Judicial Council (18/17 degrees,
+    standard Asr, checked on the 31 days of December 2026), whose Asr is about 75 min earlier. No azaan times were found there.
+  - With Port Louis (D-145) this is the second proof of one habit in mosques of South Asian origin: Dhuhr by the clock.
+  - **Delhi, provisional:** 20 mosque boards (jamaattime.com) print only the congregation: Dhuhr 13:15-14:00, median 13:30. We put
+    the adhan 15 min earlier, at 13:15. That step is an inference. The other Indian, Pakistani and Bangladeshi
+    cities keep the start of the time until evidence is found, although their Dhuhr is **probably 30-60 min early too**.
+  - Cities by basis now: 538 `model`, 15 `stated`, 608 `country`, 376 `convention`.
+  - Sunday (12:30) and Friday times are not modelled: the rules have no weekdays yet.

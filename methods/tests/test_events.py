@@ -62,6 +62,7 @@ class Events(unittest.TestCase):
                             (1, "AU/melbourne 2026-01-01 04:07 13:24 17:17 20:45 22:32"),
                             (3, "AU/sydney 2026-06-24 05:31 12:01 - 16:55 18:25"),
                             (3, "AU/sydney 2026-12-18 03:55 12:56 - 20:05 21:35"),
+                            (2, "ZA/cape-town 2026-12-20 03:47 12:44 16:29 19:56 21:34"),
                             (3, "PL/warszawa-warsaw 2026-03-10 04:22 11:46 14:50 17:33 19:05")):
             city, day, *printed = line.split()
             e = E.events(city, day)

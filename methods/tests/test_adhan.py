@@ -52,6 +52,14 @@ class Adhan(unittest.TestCase):
         for day, inside in (("2026-05-04", False), ("2026-05-05", True), ("2026-08-07", True), ("2026-08-08", False)):
             self.assertEqual(A.applies(r["isha"][0]["when"], day, False), inside, day)
 
+    def test_south_african_mosques_call_after_the_start(self):
+        """Medians of 33 mosques' own azaan tables (D-147); June has its own Fajr gap, Johannesburg its own Dhuhr."""
+        r = A.rules_for(DATA, "ZA.a3", "ZA/johannesburg")
+        june, december = (A.adjust(r, TIMES, d, False) for d in ("2026-06-15", "2026-12-15"))
+        self.assertEqual((june["fajr"], december["fajr"]), (TIMES["sunrise"] - 76, TIMES["sunrise"] - 55))
+        self.assertEqual((june["dhuhr"], june["asr"]), (765, TIMES["asr"] + 20))
+        self.assertEqual(A.adjust(A.rules_for(DATA, "ZA.a3", "ZA/pretoria"), TIMES, "2026-12-15", False)["dhuhr"], 780)
+
     def test_missing_anchor_keeps_the_time(self):
         self.assertEqual(A.adjust({"fajr": [{"anchor": "sunrise", "offset_min": -60}]}, {"fajr": 5}, "2026-01-01", False), {"fajr": 5})
 
