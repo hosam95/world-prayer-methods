@@ -921,6 +921,26 @@
     },
     "table": null
    }
+  },
+  "FR/toulouse": {
+   "id": "x1",
+   "name": "Mosquée du Mirail, Toulouse (ACCIF)",
+   "basis": "model",
+   "why": "the mosque's 2026 calendar: 10 full rows readable from the PDF, one per month, within 2 min of Fajr and Isha at 15 degrees (June: up to 5 min, where the day is least certain), Maghrib 4 min after sunset, Dhuhr and sunrise 1 min later (the dates are matched by sunrise and Dhuhr, so one day either way)",
+   "source_url": "https://www.mosquee-mirail-toulouse.fr/wp-content/uploads/calendrier-2026.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": 1,
+     "dhuhr": 1,
+     "maghrib": 4
+    },
+    "rounding": "nearest"
+   }
   }
  }
 }

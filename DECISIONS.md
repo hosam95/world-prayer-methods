@@ -1859,3 +1859,17 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     - Saint Thomas (US Virgin Islands): says Isha is prayed at 20:30, but no adhan times.
     - Cayenne, Nouméa and San José: no times, or the page did not open.
   - Cities by basis: 541 `model`, 15 `stated`, 617 `country`, 364 `convention`.
+
+- **D-155** (2026-12-21) **Toulouse from its mosque's calendar. Still no mosque timetable for India or Bangladesh.**
+  - Qwen searched named mosques' adhan and jamaat pages in 15 Indian cities, 5 Bangladeshi cities, 6 French cities and Jerusalem. It found
+    pages only in Toulouse and Strasbourg. Strasbourg is not in the list.
+  - **Toulouse:** the [Mosquée du Mirail](https://www.mosquee-mirail-toulouse.fr/horaires-de-prieres-toulouse-et-environs/) prints adhan
+    times with the prayer 10 min later, and a [2026 calendar](https://www.mosquee-mirail-toulouse.fr/wp-content/uploads/calendrier-2026.pdf).
+    - Only 10 full rows can be read from the PDF, about one per month. Their dates are found by matching sunrise and Dhuhr, so each may be a
+      day off.
+    - They fit Fajr and Isha at 15 degrees, Maghrib 4 min after sunset, Dhuhr and sunrise 1 min later, standard Asr. Error is within 2 min,
+      and up to 5 min in June. The UOIF's 12 degrees, used until now, was about 16 min off for both.
+    - The mosque prays Isha at 20:00 in winter. The adhan time is kept.
+  - It applies to Toulouse only. Lyon, Marseille, Lille and Bordeaux keep the UOIF rule.
+  - India and Bangladesh: no new evidence, so Dhuhr by the clock stays low confidence (D-149).
+  - Cities by basis: 542 `model`, 15 `stated`, 616 `country`, 364 `convention`.
