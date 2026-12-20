@@ -60,6 +60,16 @@ class Adhan(unittest.TestCase):
         self.assertEqual((june["dhuhr"], june["asr"]), (765, TIMES["asr"] + 20))
         self.assertEqual(A.adjust(A.rules_for(DATA, "ZA.a3", "ZA/pretoria"), TIMES, "2026-12-15", False)["dhuhr"], 780)
 
+    def test_a_late_fajr_adhan_never_applies_in_ramadan(self):
+        """The fast starts at dawn: an event later than the start would let people eat too long (D-148)."""
+        for name, src in DATA["sources"].items():
+            for city in [None, *(src.get("cities") or {})]:
+                r = A.rules_for(DATA, name, city)
+                for month in range(1, 13):
+                    for day in ("01", "10", "15", "20", "28"):
+                        out = A.adjust(r, TIMES, f"2026-{month:02d}-{day}", True)
+                        self.assertLessEqual(out["fajr"], TIMES["fajr"], (name, city, month, day))
+
     def test_missing_anchor_keeps_the_time(self):
         self.assertEqual(A.adjust({"fajr": [{"anchor": "sunrise", "offset_min": -60}]}, {"fajr": 5}, "2026-01-01", False), {"fajr": 5})
 

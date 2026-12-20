@@ -1753,3 +1753,7 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     cities keep the start of the time until evidence is found, although their Dhuhr is **probably 30-60 min early too**.
   - Cities by basis now: 538 `model`, 15 `stated`, 608 `country`, 376 `convention`.
   - Sunday (12:30) and Friday times are not modelled: the rules have no weekdays yet.
+
+- **D-148** (2026-12-20) **In Ramadan the Fajr event is never later than dawn.** The rules for South Africa, Port Louis and Tatarstan
+  moved Fajr to the mosque's later call all year. In Ramadan people stop eating at dawn, so these rules now give the start of the
+  time then (Port Louis: the printed end of Sehri, 10 min before its Fajr start). A test checks this for every source.
