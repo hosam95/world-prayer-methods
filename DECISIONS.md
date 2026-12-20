@@ -1658,3 +1658,17 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Looked for and not found: official timetables for Mexico, the Philippines, Burkina Faso (only on Facebook), Tanzania,
     Spain, Italy, Kenya, Zambia, Ghana, Gambia, Sierra Leone. Searches return calculator sites, which are not evidence.
   - Cities by basis now: 528 `model`, 15 `stated`, 590 `country`, 404 `convention`.
+
+- **D-142** (2026-12-20) **Portugal, Venezuela, Kenya and Spain rest on a local mosque's printed times** (19 cities).
+  - **Portugal** (Lisbon community, full year 2026): Fajr 17.9 degrees, Isha about 80 min after sunset. On 304 days not used
+    for the fit the worst miss is 2 min. The table prints two Isha columns, "12º + 3 min" and "01:20"; we use the second,
+    because the mosque's monthly table for December 2026 does. Choosing between them is the community's matter: provisional.
+  - The same monthly table prints congregation times (Dhuhr 14:00, Asr 15:45, Isha 19:00 in December). They are iqama,
+    not adhan, so they are not used.
+  - **Venezuela** (Caracas mosque): states "Muslim World League" for the country; 30 printed days are within 1 min. The minutes
+    it adds for Maracaibo, Valencia and Barquisimeto (+19, +5, +10) equal ours.
+  - **Kenya** (Jamia Mosque Nairobi, Ramadan 2026): Fajr 18 degrees and Maghrib within 1 min in Nairobi and Mombasa. It prints
+    no Asr or Isha; those are assumed (MWL).
+  - **Spain** (Great Mosque of Granada): one day, every prayer within 1 min of 18/17. **Weak**: one mosque, one day.
+  - These mosques are named in `data/defaults.json`; the country files do not list them yet, so no grade changes.
+  - Cities by basis now: 528 `model`, 15 `stated`, 609 `country`, 385 `convention`.

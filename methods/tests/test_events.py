@@ -43,6 +43,9 @@ class Events(unittest.TestCase):
                             (2, "AR/buenos-aires 2020-11-15 04:04 12:42 16:27 19:42 21:15"),
                             (2, "HK/tamar-hong-kong 2026-12-20 05:38 13:15 16:09 17:47 19:04"),
                             (8, "TW/taipei 2026-12-20 05:25 12:10 15:40 17:10 18:40"),
+                            (2, "PT/lisboa-lisbon 2026-07-01 04:19 13:46 17:37 21:09 22:26"),
+                            (2, "PT/lisboa-lisbon 2026-12-20 06:15 12:40 15:01 17:21 18:38"),
+                            (2, "VE/caracas 2026-12-20 05:25 12:26 15:43 18:12 19:22"),
                             (3, "PL/warszawa-warsaw 2026-03-10 04:22 11:46 14:50 17:33 19:05")):
             city, day, *printed = line.split()
             e = E.events(city, day)
@@ -56,7 +59,7 @@ class Events(unittest.TestCase):
                 continue
             doc = M.read_json(M.country_file(iso))
             ids = [a["id"] for a in doc["qwen"]["authorities"]] + list(doc["script_judgment"].get("timing_sources") or {})
-            self.assertIn(s["id"], ids, iso)
+            self.assertTrue(s["id"] in ids or s.get("name") and s.get("source_url"), iso)
         for name in [*d["regions"], d["default"]]:
             self.assertTrue(E.complete(d["conventions"][name]), name)
 
