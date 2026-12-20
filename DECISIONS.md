@@ -1757,3 +1757,34 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-148** (2026-12-20) **In Ramadan the Fajr event is never later than dawn.** The rules for South Africa, Port Louis and Tatarstan
   moved Fajr to the mosque's later call all year. In Ramadan people stop eating at dawn, so these rules now give the start of the
   time then (Port Louis: the printed end of Sehri, 10 min before its Fajr start). A test checks this for every source.
+
+- **D-149** (2026-12-20) **South Asia: Dhuhr by the clock; Friday and Sunday rules; two wrong Asr schools.**
+  - **Pakistan** (32 cities). In 2015 the Ministry of Religious Affairs issued a calendar of azan times for Islamabad, agreed with clerics
+    of four sects ([Business Recorder](https://www.brecorder.com/news/4296135), [Dawn](https://www.dawn.com/news/1399146)):
+
+    | | Azan printed | Our start of the time |
+    |---|---|---|
+    | Dhuhr, 15 Oct to 14 Apr | 13:00 | 11:55-12:20 |
+    | Dhuhr, 15 Apr to 14 Oct | 13:15 | about 12:10 |
+    | Friday | 12:45 | |
+    | Fajr on 15 Apr / 15 Oct | 4:10 / 4:49 | 4:11 / 4:49 |
+    | Asr on the same days | 4:49 / 3:57 | 4:47 / 3:55 |
+    | Isha on the same days | 8:15 / 7:21 | 8:06 / 6:57 |
+
+    We take its Dhuhr and Friday times, and Isha 15 min after its start (between 9 and 24). Fajr and Asr need no change: a good check
+    of our Pakistani method. How far it is obeyed is disputed: the minister counted 606 of 615 mosques in 2018, Dawn found imams keeping
+    their own times in 2015. Its **Maghrib**, 5 min after sunset, is not used: it was a compromise, and people wait for it to break the fast.
+    Other cities follow by analogy; one large Karachi mosque prays Dhuhr at 13:15, which fits an azan at 13:00.
+  - **India** (except Kerala and Mangaluru) **and Bangladesh: low confidence.** Dhuhr 13:15 as in Delhi, 13:00 east of 84 E and in
+    Bangladesh. No mosque table was found there. The choice weighs two errors: the old value was probably 45-60 min early, this one
+    is probably within 15-20. To undo it, delete `IN.a2` or `BD.a1` from `data/adhan_rules.json`.
+  - Not used: masjidbd.vercel.app shows the same times on pages that no mosque has claimed (defaults).
+  - **Weekdays** now exist in the rules: South Africa Friday 12:25 and Sunday 12:30 (medians of 33 mosques), Pakistan Friday.
+  - **A fixed Dhuhr never comes before the start of the time** (in western India the sun peaks as late as 13:04).
+  - **Audit after Cape Town.** Of the cities that borrow another place's rule, five have a body of their own (Jerusalem twice, Houston,
+    Srinagar, Xining); none has a readable table (Houston's PDF: 403). Two communities had the wrong Asr, by about 45-60 min:
+    - **Mangaluru**: the Bearys are Shafi'i ([source](https://www.muslimsocieties.org/?p=1421)), so it now has the standard Asr.
+    - **Myanmar**: most Muslims are Hanafi ([Crouch](https://melissacrouch.com/2014/11/04/myanmars-muslim-mosaic-and-the-politics-of-belonging/)), so its six
+      cities move to the Karachi convention.
+    - Open, same doubt, no source yet: Fiji, Guyana, Suriname, Trinidad, Zambia, Zimbabwe; Colachel; other Shafi'i coasts of India.
+  - Cities by basis: 538 `model`, 15 `stated`, 608 `country`, 376 `convention`.

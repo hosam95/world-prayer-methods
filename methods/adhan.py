@@ -5,6 +5,7 @@ whether the day is in Ramadan: that follows the country's own announcement, whic
 """
 import json
 import os
+from datetime import date
 
 import praycalc as P
 
@@ -24,6 +25,8 @@ def applies(when, day, ramadan):
         return ramadan
     if when == "outside_ramadan":
         return not ramadan
+    if "weekday" in when:                                   # 1 Monday ... 7 Sunday
+        return date.fromisoformat(day).isoweekday() == when["weekday"]
     a, b, d = when["from"], when["to"], day[5:]
     return a <= d <= b if a <= b else d >= a or d <= b      # a winter window crosses the new year
 
@@ -46,6 +49,8 @@ def adjust(rules, times, day, ramadan):
                 continue
             if "fixed" in r:
                 out[prayer] = P.to_minutes(r["fixed"])
+                if prayer == "dhuhr" and times.get("dhuhr") is not None:    # an adhan before the time is not valid
+                    out[prayer] = max(out[prayer], times["dhuhr"])
             elif times.get(r["anchor"]) is not None:
                 out[prayer] = (times[r["anchor"]] + r["offset_min"]) % 1440
             break

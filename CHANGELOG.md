@@ -19,6 +19,7 @@
 - Thailand, Bulgaria, Cyprus, Iceland, Luxembourg, Slovenia, Croatia and Mauritius follow their own official tables; Mauritius with its printed azaan times (D-145).
 - Melbourne and Sydney follow their own main mosque body (D-146).
 - South African Hanafi cities get the azaan times of 33 mosques instead of the start of the time; Delhi a provisional Dhuhr; Cape Town gets its own council (D-147).
+- Dhuhr by the clock in Pakistan (official azan calendar) and, with low confidence, in India and Bangladesh; weekday rules; Asr corrected in Mangaluru and Myanmar (D-149).
 
 ## 0.3.0 (2026-12-07): standing x reproduction grades
 

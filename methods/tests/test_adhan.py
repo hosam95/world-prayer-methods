@@ -55,7 +55,7 @@ class Adhan(unittest.TestCase):
     def test_south_african_mosques_call_after_the_start(self):
         """Medians of 33 mosques' own azaan tables (D-147); June has its own Fajr gap, Johannesburg its own Dhuhr."""
         r = A.rules_for(DATA, "ZA.a3", "ZA/johannesburg")
-        june, december = (A.adjust(r, TIMES, d, False) for d in ("2026-06-15", "2026-12-15"))
+        june, december = (A.adjust(r, dict(TIMES, dhuhr=735), d, False) for d in ("2026-06-15", "2026-12-15"))
         self.assertEqual((june["fajr"], december["fajr"]), (TIMES["sunrise"] - 76, TIMES["sunrise"] - 55))
         self.assertEqual((june["dhuhr"], june["asr"]), (765, TIMES["asr"] + 20))
         self.assertEqual(A.adjust(A.rules_for(DATA, "ZA.a3", "ZA/pretoria"), TIMES, "2026-12-15", False)["dhuhr"], 780)
@@ -69,6 +69,16 @@ class Adhan(unittest.TestCase):
                     for day in ("01", "10", "15", "20", "28"):
                         out = A.adjust(r, TIMES, f"2026-{month:02d}-{day}", True)
                         self.assertLessEqual(out["fajr"], TIMES["fajr"], (name, city, month, day))
+
+    def test_islamabad_calendar(self):
+        """The printed azan times of the 2015 Nizam-e-Salaat calendar, winter, summer and Friday (D-149)."""
+        r = A.rules_for(DATA, "PK.a3", "PK/islamabad")
+        got = [A.adjust(r, dict(TIMES, dhuhr=729), d, False)["dhuhr"] for d in ("2026-10-15", "2027-04-14", "2026-04-15", "2026-10-16")]
+        self.assertEqual(got, [780, 780, 795, 765])                    # 2026-10-16 is a Friday
+
+    def test_fixed_dhuhr_never_precedes_the_time(self):
+        rules = {"dhuhr": [{"fixed": "13:00"}]}
+        self.assertEqual(A.adjust(rules, dict(TIMES, dhuhr=784), "2026-02-12", False)["dhuhr"], 784)
 
     def test_missing_anchor_keeps_the_time(self):
         self.assertEqual(A.adjust({"fajr": [{"anchor": "sunrise", "offset_min": -60}]}, {"fajr": 5}, "2026-01-01", False), {"fajr": 5})
