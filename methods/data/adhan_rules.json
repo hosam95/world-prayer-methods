@@ -5,7 +5,7 @@
   "anchor": "a printed or computed event of the same day, plus offset_min",
   "when": "ramadan, outside_ramadan, or a from/to window as MM-DD (inclusive, may cross the new year); absent means always",
   "cities": "rules of one city, read before the source's own; the first rule that applies on the day wins",
-  "high_latitude": "a rule of highlat.py, measured on the printed table; error = minutes on rows not used to choose it"
+  "high_latitude": "a rule of highlat.py, measured on the printed table; eurotakvim = the published formula in eurotakvim.py"
  },
  "sources": {
   "TR.a1": {
@@ -20,8 +20,9 @@
     "TR/kocaeli": {"fajr": [{"anchor": "fajr", "offset_min": 0, "when": {"from": "11-09", "to": "03-09"}}]},
     "TR/denizli": {"fajr": [{"anchor": "fajr", "offset_min": 0, "when": {"from": "11-11", "to": "03-09"}}]}
    },
-   "cities_note": "Winter windows are announced each autumn by the provincial mufti's office and shift by a few days: Istanbul had 3 November 2025 to 19 March 2026, then 7 November 2026 to 12 March 2027. The latest announced window is carried forward and must be checked every November. Kocaeli and Denizli are low confidence: their notices were seen only in search results, because the pages refuse scripts (403); Denizli's ends at the Ramadan feast. Bilecik and Osmaniye announced the same and are not in the city list. Other provinces are unchecked.",
+   "cities_note": "Winter windows are announced each autumn by the provincial mufti's office and shift by a few days: Istanbul had 3 November 2025 to 19 March 2026, then 7 November 2026 to 12 March 2027. The latest announced window is carried forward and must be checked every November. Kocaeli is verified. Denizli is low confidence: its notice was seen only in search results, because the page refuses scripts (403); it ends at the Ramadan feast. Sakarya, Bilecik and Osmaniye announced the same and are not in the city list. Other provinces are unchecked.",
    "evidence": [
+    {"source_url": "https://www.kocaelitv.com.tr/kocaeli-il-muftulugu-duyurdu-sabah-ezani-ve-namaz-saatlerinde-yeni-uygulama-basliyor", "quote": "9 Kasım 2026 ile 9 Mart 2027 tarihleri arasında sabah ezanlarının imsak vaktinde okunacağı"},
     {"source_url": "https://www.haberturk.com/bilgi/foto/istanbul-sabah-namazi-saati-istanbul-sabah-namazi-saati-degisti-mi-saat-kacta-okunacak-istanbul-muftulugu-duyurdu-3925402", "quote": "07 Kasım 2026 - 12 Mart 2027 tarihleri arasında sabah ezanları imsak vaktinde okunacaktır."},
     {"source_url": "https://www.bolgegundem.com.tr/muftuluk-duyurdu-istanbulda-sabah-ezani-ve-namaz-vakti-degisiyor-3195114h.htm", "quote": "Sabah ezanları 03 Kasım 2025 - 19 Mart 2026 tarihleri arasında bütün camilerde aynı anda imsak vaktinde okunacak"},
     {"source_url": "https://hukukmusavirligi.diyanet.gov.tr/Documents/DinHizmetleriUygulamaGenelgesi.pdf", "quote": "Sabah ezanı, Diyanet Takvimine göre güneşin doğmasından bir saat önce bütün camilerde aynı anda okunacaktır."},
@@ -58,13 +59,14 @@
   }
  },
  "high_latitude": {
-  "DE.a1": {"fajr": {"rule": "night_share", "value": 0.215, "angle": 18}, "isha": {"rule": "night_share", "value": 0.195, "angle": 16}, "valid_from": "2023-01-01", "table": "DE.a1.diyanet_yearly_2026"},
-  "NL.a1": {"fajr": {"rule": "night_share", "value": 0.215, "angle": 18}, "isha": {"rule": "night_share", "value": 0.195, "angle": 16}, "valid_from": "2023-01-01", "table": "NL.a1.diyanet_yearly_2026"},
+  "DE.a1": {"fajr": {"rule": "eurotakvim", "value": null, "angle": 18}, "isha": {"rule": "eurotakvim", "value": null, "angle": 16}, "valid_from": "2023-01-01", "table": "DE.a1.diyanet_yearly_2026"},
+  "NL.a1": {"fajr": {"rule": "eurotakvim", "value": null, "angle": 18}, "isha": {"rule": "eurotakvim", "value": null, "angle": 16}, "valid_from": "2023-01-01", "table": "NL.a1.diyanet_yearly_2026"},
   "SE.a1": {"fajr": {"rule": "angle_based", "value": null, "angle": 18}, "isha": {"rule": "angle_based", "value": null, "angle": 17}, "table": "SE.a1.islam_nu_monthly_2026"},
   "CA.a2": {"fajr": {"rule": "moonsighting", "value": null, "angle": 18}, "isha": {"rule": "moonsighting", "value": "ahmer", "angle": 18}, "table": "CA.a2.moonsighting_praytable_2026"},
   "KZ.a1": {"fajr": {"rule": "angle_based", "value": null, "angle": 15}, "isha": {"rule": "angle_based", "value": null, "angle": 15}, "table": "KZ.a1.muftyat_api_4cities_2025_2026"}
  },
  "high_latitude_evidence": [
+  {"for": ["DE.a1", "NL.a1"], "source_url": "https://awqatsalah.com/sub/34/tespit-kriterleri", "browser_only": true, "quote": "Gerçek yatsı vakti, şer’î gecenin üçte birinden sonraya kaldığında, takdiri yatsı vakti gecenin üçte birinin akşam vaktine eklenmesiyle bulunur."},
   {"for": ["DE.a1", "NL.a1"], "source_url": "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d", "quote": "based on the Islamic definition of “one third of the night” and which provides that the minimum period of a day and of a night is five hours each"},
   {"for": ["DE.a1", "NL.a1"], "source_url": "https://www.hurriyet.com.tr/avrupa/ditibde-takvim-birligi-bilgilendirme-toplantisi-42171122", "quote": "2023 yılından itibaren Avrupa’da ileri enlemlerdeki uygulanacak olan ortak takvimin"}
  ]

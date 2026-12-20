@@ -54,6 +54,8 @@ class Adhan(unittest.TestCase):
         ev = [e for s in DATA["sources"].values() for e in s["evidence"]] + DATA["high_latitude_evidence"]
         seen = 0
         for e in ev:
+            if e.get("browser_only"):               # the page is written by a script: read in a browser
+                continue
             pg = M.load_page(e["source_url"])
             if pg and pg["ok"]:
                 seen += 1
@@ -83,6 +85,8 @@ class Adhan(unittest.TestCase):
         fit = M.read_json(H.OUT)
         for s, e in DATA["high_latitude"].items():
             for p in ("fajr", "isha"):
+                if e[p]["rule"] == "eurotakvim":    # checked in test_eurotakvim.py
+                    continue
                 best = fit[e["table"]][p]["best"]
                 self.assertEqual((best["rule"], best["value"]), (e[p]["rule"], e[p]["value"]), (s, p))
 

@@ -1541,3 +1541,17 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - So the risk is a changed method, not astronomy. Examples: Diyanet in Europe (2023), and Dushanbe, whose printed
     Fajr and Asr moved by up to 15–18 min between 2025 and 2026. Apps need updatable rules with `valid_from`.
   - Target: within 2 min counts as matching; within 5 min is acceptable.
+
+- **D-133** (2026-12-20) **Diyanet in Europe: the published formula replaces our fitted night share.**
+  - D-128 fitted a constant share of the night (0.215 / 0.195). It was chosen on German and Dutch tables; on 11 cities
+    not used to choose it, it was up to 24 min wrong in Lyon and 39 in Umeå.
+  - The project's own site states the criteria (https://awqatsalah.com/sub/34/tespit-kriterleri, read in a browser
+    because the page is written by a script). `eurotakvim.py` implements them; nothing in it is fitted.
+  - Three points are our reading, because the page does not state them: the gradual change is linear in clock time, the
+    night runs between the printed Maghrib and sunrise, and a short night is widened evenly on both sides.
+  - Against Diyanet's printed year, worst case in minutes for any prayer: 3 or less in Vienna, Brussels, Stockholm,
+    London, Aberdeen, Paris, Lyon, Zurich, Cologne, Hamburg, Munich, Amsterdam and Rotterdam.
+  - Up to 8 in Berlin, The Hague and Utrecht, 10 in Helsinki (Fajr and Isha, summer): the last day with a true Fajr is a
+    near tie there, and coordinates slightly different from Diyanet's move it by a day. We keep our coordinates (D-048).
+  - Oslo is up to 5 and Umeå up to 12, where nights are near or under five hours.
+  - This shows that the printed times can be computed, not which mosques in each country use them.
