@@ -1873,3 +1873,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - It applies to Toulouse only. Lyon, Marseille, Lille and Bordeaux keep the UOIF rule.
   - India and Bangladesh: no new evidence, so Dhuhr by the clock stays low confidence (D-149).
   - Cities by basis: 542 `model`, 15 `stated`, 616 `country`, 364 `convention`.
+
+- **D-156** (2026-12-21) **Copenhagen and Cayenne from published tables.**
+  - A second Qwen search asked for Ramadan timetables of named bodies, which are published more often than daily tables.
+  - **Copenhagen:** [Dansk Islamisk Trossamfund](https://ditsamfund.dk/wp-content/uploads/2024/03/Koebenhavn_imsakiye_2024.pdf) (DK.a1)
+    prints a Ramadan 2024 calendar "Kopenhag ve çevresi". It has 30 days, 11 March to 9 April, and is in Turkish and Danish. The Diyanet
+    model fitted to Germany's calendar matches every time within a minute, with nothing refitted. The model and its high-latitude rule
+    are the same as for Vilnius (D-154).
+  - **Cayenne:** [A2CMGF](https://a2cmgf.com/horaires-priere?ville=cayenne&mois=12&annee=2026) (the association of the Assalam mosque)
+    publishes monthly tables. All 365 days of 2026 are within a minute of Fajr and Isha at 15 degrees with the standard Asr.
+  - Riga's 2024 Ramadan table was found too. Like its 2021 one (D-154), it is not used.
+  - Cities by basis: 543 `model`, 15 `stated`, 617 `country`, 362 `convention`.

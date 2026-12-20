@@ -768,6 +768,22 @@
     "offsets_min": {},
     "rounding": "nearest"
    }
+  },
+  "GF": {
+   "id": "x1",
+   "name": "A2CMGF (Mosquée Assalam, Cayenne)",
+   "basis": "country",
+   "why": "the association's 2026 monthly tables for Cayenne, all 365 days: within a minute of Fajr and Isha at 15 degrees with the standard Asr",
+   "source_url": "https://a2cmgf.com/horaires-priere?ville=cayenne&mois=12&annee=2026",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {},
+    "rounding": "nearest"
+   }
   }
  },
  "city_sources": {
@@ -940,6 +956,44 @@
      "maghrib": 4
     },
     "rounding": "nearest"
+   }
+  },
+  "DK/kbenhavn-copenhagen": {
+   "id": "a1",
+   "basis": "model",
+   "why": "Dansk Islamisk Trossamfund's Ramadan calendar 2024 for Copenhagen and surroundings (30 days, 11 March to 9 April): the Diyanet model already fitted to Germany's Diyanet calendar matches every time within a minute",
+   "source_url": "https://ditsamfund.dk/wp-content/uploads/2024/03/Koebenhavn_imsakiye_2024.pdf",
+   "table": null,
+   "parameters": {
+    "formula": "eurotakvim",
+    "fajr_angle": 18,
+    "isha_angle": 16,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -7,
+     "dhuhr": 5,
+     "asr": 4,
+     "maghrib": 7
+    },
+    "sun_epoch": "day_start",
+    "horizon": "sea_level",
+    "maghrib_angle": null,
+    "rounding": "nearest",
+    "seasonal": []
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "eurotakvim",
+     "value": null,
+     "angle": 18
+    },
+    "isha": {
+     "rule": "eurotakvim",
+     "value": null,
+     "angle": 16
+    },
+    "table": null
    }
   }
  }
