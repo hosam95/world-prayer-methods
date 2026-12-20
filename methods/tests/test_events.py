@@ -32,8 +32,8 @@ class Events(unittest.TestCase):
         self.assertEqual(gap(E.events(city, "2027-02-20", True)) - gap(E.events(city, "2027-02-20")), 30)
 
     def test_polar_days_are_marked_estimated(self):
-        self.assertTrue(E.events("NO/troms", "2027-06-21")["estimated"])
-        self.assertFalse(E.events("NO/troms", "2027-03-25")["estimated"])
+        self.assertTrue(E.events("RU/murmansk", "2027-06-21")["estimated"])
+        self.assertFalse(E.events("RU/murmansk", "2027-03-25")["estimated"])
 
     def test_named_sources_exist(self):
         d = E._data()[1]

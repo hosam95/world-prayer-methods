@@ -21,11 +21,13 @@ import adhan as A
 import fit as F
 import highlat as H
 import methods as M
+import norway
 import praycalc as P
 
 DEFAULTS = os.path.join(M.DATA, "defaults.json")
 REFERENCE_LAT = 45
 CLOSE = 4               # mean Fajr and Isha error, minutes, up to which a model that failed the 1-minute test is used
+WHOLE_DAY = {**F.FORMULAS, "norway": norway}      # methods that give all six times, with their own polar rules
 KEYS = ("fajr_angle", "isha_angle", "isha_interval_min", "asr_school", "offsets_min")
 
 
@@ -122,8 +124,9 @@ def start_times(r, day, lat, lon, tz, ramadan):
     p, hl = r["parameters"], r["high_latitude"] or {}
     if abs(lat) < (hl.get("below_lat") or {}).get("lat", 0):
         hl = hl["below_lat"]
-    if p.get("formula") or (hl.get("fajr") or {}).get("rule") == "eurotakvim":
-        out = F.FORMULAS[p.get("formula") or "eurotakvim"].times(day, lat, lon, tz)
+    whole = p.get("formula") or (hl.get("fajr") or {}).get("rule")
+    if whole in WHOLE_DAY:
+        out = WHOLE_DAY[whole].times(day, lat, lon, tz)
         out["sunset"] = P.compute(day, lat, lon, tz, {}, high_lat="none")["maghrib"]
         return out
     model = dict(p, seasonal=_ramadan(p) if ramadan else [])

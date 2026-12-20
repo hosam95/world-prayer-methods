@@ -93,10 +93,24 @@ class Adhan(unittest.TestCase):
         fit = M.read_json(H.OUT)
         for s, e in DATA["high_latitude"].items():
             for p in ("fajr", "isha"):
-                if e[p]["rule"] == "eurotakvim":    # checked in test_eurotakvim.py
+                if e[p]["rule"] in ("eurotakvim", "norway"):    # checked in test_eurotakvim.py, test_norway.py
+                    continue
+                if e[p]["rule"] == "seasonal_curve":            # not a candidate of highlat.py: checked below
                     continue
                 best = fit[e["table"]][p]["best"]
                 self.assertEqual((best["rule"], best["value"]), (e[p]["rule"], e[p]["value"]), (s, p))
+
+    def test_seasonal_curves_match_every_printed_day(self):
+        for s, e in DATA["high_latitude"].items():
+            for p, sun in (("fajr", "sunrise"), ("isha", "maghrib")):
+                if e[p]["rule"] != "seasonal_curve":
+                    continue
+                for r in table(e["table"]) or []:
+                    c = M.load_cities()[r["city_id"]]
+                    place = (r["date"], c["lat"], c["lon"], c["tz"])
+                    t = P.compute(*place, {}, high_lat="none")[sun]
+                    g = H.gap("seasonal_curve", e[p]["value"], place, None, p)
+                    self.assertLessEqual(abs(t + (g if p == "isha" else -g) - P.to_minutes(r[p])), 3, (s, p, r["date"]))
 
 
 if __name__ == "__main__":

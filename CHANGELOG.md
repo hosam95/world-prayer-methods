@@ -3,15 +3,16 @@
 ## 0.4.0 (unreleased): a time for every prayer
 
 - **Every city has an `event_method`** (D-138, D-139): what to compute its six adhan times with, and the basis for it.
-  - 523 cities: the measured model of the city's best source;
+  - 528 cities: the measured model of the city's best source;
   - 15: values the source states, not checked against a table;
   - 556: another source or table of the same country;
-  - 443: a regional convention. **This is no evidence of what local mosques do.** Show it to users as unverified.
+  - 438: a regional convention. **This is no evidence of what local mosques do.** Show it to users as unverified.
 - **`methods/events.py`** is the reference implementation, with high-latitude rules and a polar fallback.
 - **Adhan habits:** places where mosques call at another time than the printed one (Turkey, Bosnia, Kosovo, Tatarstan,
   Tajikistan). Turkey's winter windows are dated and need a yearly check.
 - **European common formula** of Diyanet (D-133, D-134), reproduced for Austria, Germany, the Netherlands, Belgium and
   Switzerland.
+- **Norway and London** have their own seasonal rules (D-140).
 - **Divided cities** also show their best-evidenced source (`best_source`); their grade stays D.
 - **Grades:** A 168 cities, B 72, C 552, D 745.
 

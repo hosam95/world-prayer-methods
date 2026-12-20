@@ -85,6 +85,10 @@ def moonsighting_gap(d, lat, n, prayer):
 
 def gap(rule, value, place, angle, prayer):
     """The rule's gap in minutes, or None. place = (date, lat, lon, tz)."""
+    if rule == "seasonal_curve":            # the gap itself, as a yearly wave: a0 + sum of cos and sin terms (D-140)
+        x = 2 * math.pi * (date.fromisoformat(place[0]) - date(2026, 1, 1)).days / 365.2422
+        return value[0] + sum(value[2 * k - 1] * math.cos(k * x) + value[2 * k] * math.sin(k * x)
+                              for k in range(1, len(value) // 2 + 1))
     n = night(*place)
     if n is None:
         return None

@@ -1626,3 +1626,22 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - `export.py` adds to every city `best_source`, `best_source_grade` and `event_method` (basis, source, parameters,
     high-latitude rule, adhan rules), and the CSV the matching `event_*` columns. No grade changes because of it.
   - Release 0.4.0 is built locally only. Publishing it is the owner's decision.
+
+- **D-140** (2026-12-20) **Norway and London get their own seasonal rules.**
+  - **Norway** (`norway.py`): the site bonnetid.no labels its dawn "Morgengry 16" and its dusk "Kveldsgry 15". The summer rule
+    is not stated anywhere we found, so it is **our description of the printed pages of 2026**: Fajr is held at one clock
+    time in spring and autumn and is at latest 60 minutes before sunrise; Isha follows a straight line and is at earliest
+    40 minutes after Maghrib. Asr is two shadows in winter time and one in summer time.
+  - Tromsø: around the midnight sun and polar night the printed day has Mecca's length around local noon, with gradual
+    transitions.
+  - The anchors per city were read from monthly pages. On the other days checked, Oslo, Bergen and Trondheim are within
+    3 min and Tromsø within 8 min, worst in the transition weeks. Tromsø's "sunrise" is nominal while the sun does not
+    set or rise. Oslo's 2027 pages, 12 days in six months, agree
+    within 2 min except one Fajr (20 April, 4 min). The site's 2031 pages are empty, so later years are assumed alike.
+  - Norway's grade does not change: a description of a table is not a stated method (D-038.2). The old API address in our
+    rows now asks for a key (401). No key was taken from the site; the public pages were read instead.
+  - **London**: the gaps before sunrise and after Maghrib are a yearly wave with 13 fitted numbers each (`seasonal_curve`).
+    Fitted on 2026 only, it matches **every day of the printed 2027 table within 2 min**. The old rules were within
+    5 min on 89% of days. If the timetable body changes its method, the curve becomes wrong: recheck each new year.
+  - The same curve was tried and **rejected** for Dushanbe, Helsinki and Kazan: it misses unseen days by up to 14-60 min.
+  - Cities by basis now: 528 `model`, 15 `stated`, 556 `country`, 438 `convention`.
