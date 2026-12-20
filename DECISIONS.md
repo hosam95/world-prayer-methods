@@ -1831,3 +1831,13 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Jerusalem: the Waqf's site answers 403 and no other table of its own was found. It keeps the Palestinian rule.
   - The 147 countries without local evidence are being searched by the local Qwen model, one question each: a page where a named mosque or
     body prints its own times. Only pages that we open and check ourselves will be used.
+
+- **D-153** (2026-12-20) **Côte d'Ivoire from the imams' council's own calendar.**
+  - The first 44 countries of the search of D-152 gave one usable page: [CODISS](https://codiss.org/horaires-prieres?city_id=1&calendar_id=1)
+    publishes the calendar of the Académie Nationale des Oulémas. Abidjan, Muharram 1446, prints seven dated days (7 to 13 July 2024).
+  - They fit Fajr 18 and Isha 17 degrees, standard Asr, sunrise 1 min earlier, Maghrib 1 min later, all within a minute. The convention was
+    already the same but for that minute, so this confirms it. One week of one month: the rest of the year is inferred.
+  - The same page gives the wait between adhan and prayer (iqama): Fajr 20 min, Dhuhr 25, Asr 20, Maghrib 10, Isha 20. The printed times
+    are therefore the adhan's.
+  - It is used for all three Ivorian cities. The council prints nothing yet for Bouaké and Yamoussoukro, and its 1447 table is empty.
+  - Cities by basis: 540 `model`, 15 `stated`, 616 `country`, 366 `convention`.

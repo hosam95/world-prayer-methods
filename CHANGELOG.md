@@ -5,8 +5,8 @@
 - **Every city has an `event_method`** (D-138, D-139): what to compute its six adhan times with, and the basis for it.
   - 540 cities: the measured model of the city's best source;
   - 15: values the source states, not checked against a table;
-  - 613: another source or table of the same country;
-  - 369: a regional convention. **This is no evidence of what local mosques do.** Show it to users as unverified.
+  - 616: another source or table of the same country;
+  - 366: a regional convention. **This is no evidence of what local mosques do.** Show it to users as unverified.
 - **`methods/events.py`** is the reference implementation, with high-latitude rules and a polar fallback.
 - **Adhan habits:** places where mosques call at another time than the printed one (Turkey, Bosnia, Kosovo, Tatarstan,
   Tajikistan). Turkey's winter windows are dated and need a yearly check.
