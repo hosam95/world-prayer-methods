@@ -1,0 +1,259 @@
+{
+ "note": "What an app may use where no source of the city gives a usable method, so that no prayer is ever without an event (D-138). These are conventions printed in global method tables, not evidence of what the city's mosques do. Provisional.",
+ "conventions": {
+  "karachi_hanafi": {
+   "fajr_angle": 18,
+   "isha_angle": 18,
+   "asr_school": "hanafi",
+   "why": "University of Islamic Sciences, Karachi",
+   "evidence": [
+    {
+     "source_url": "https://praytimes.org/docs/methods",
+     "quote": "Pakistan, Afghanistan, Bangladesh, India"
+    },
+    {
+     "source_url": "https://github.com/arabeyes-org/ITL/blob/master/prayertime/doc/method-info.md",
+     "quote": null
+    }
+   ]
+  },
+  "egypt": {
+   "fajr_angle": 19.5,
+   "isha_angle": 17.5,
+   "asr_school": "standard",
+   "why": "Egyptian General Authority of Survey, listed for Africa; Abuja National Mosque's own table fits the same angles",
+   "evidence": [
+    {
+     "source_url": "https://praytimes.org/docs/methods",
+     "quote": "Egyptian General Authority of Survey Egypt Africa, Syria, Lebanon, Malaysia"
+    }
+   ]
+  },
+  "gulf": {
+   "fajr_angle": 18.5,
+   "isha_interval_min": 90,
+   "asr_school": "standard",
+   "why": "Umm al-Qura, listed for the Arabian Peninsula",
+   "evidence": [
+    {
+     "source_url": "https://praytimes.org/docs/methods",
+     "quote": "Arabian Peninsula"
+    }
+   ]
+  },
+  "mwl": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "asr_school": "standard",
+   "why": "Muslim World League, listed for Europe and the Far East; used as the general default elsewhere",
+   "evidence": [
+    {
+     "source_url": "https://praytimes.org/docs/methods",
+     "quote": "Muslim World League MWL Europe, Far East, parts of US"
+    }
+   ]
+  }
+ },
+ "default": "mwl",
+ "regions": {
+  "karachi_hanafi": [
+   "BD",
+   "IN",
+   "NP",
+   "BT",
+   "TJ"
+  ],
+  "gulf": [
+   "YE"
+  ],
+  "egypt": [
+   "AO",
+   "BF",
+   "BI",
+   "BJ",
+   "BW",
+   "CD",
+   "CF",
+   "CG",
+   "CI",
+   "CM",
+   "CV",
+   "DJ",
+   "ER",
+   "ET",
+   "GA",
+   "GH",
+   "GM",
+   "GN",
+   "GQ",
+   "GW",
+   "KE",
+   "KM",
+   "LR",
+   "LS",
+   "LY",
+   "MG",
+   "ML",
+   "MR",
+   "MU",
+   "MW",
+   "MZ",
+   "NA",
+   "NE",
+   "NG",
+   "RE",
+   "RW",
+   "SC",
+   "SD",
+   "SL",
+   "SN",
+   "SO",
+   "SS",
+   "ST",
+   "SZ",
+   "TD",
+   "TG",
+   "TZ",
+   "UG",
+   "YT",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
+ },
+ "sources": {
+  "note": "a source of the country whose complete method is used for cities whose own source has none",
+  "CN": {
+   "id": "a2",
+   "why": "the only source that states a method for the whole country"
+  },
+  "JP": {
+   "id": "a1",
+   "why": "the only Japanese source with a reproduced table"
+  },
+  "NG": {
+   "id": "a3",
+   "why": "the only Nigerian source with a reproduced table"
+  },
+  "IQ": {
+   "id": "a3",
+   "why": "the Sunni Endowment's table; the Shia source states no Isha"
+  },
+  "PS": {
+   "id": "a2",
+   "why": "the ministry's table reproduced for Gaza"
+  },
+  "RU": {
+   "id": "a3",
+   "why": "tables measured in four cities"
+  },
+  "FR": {
+   "id": "a2",
+   "why": "the only French body that states its angles (12 and 12); the Paris mosque states none"
+  },
+  "ZA": {
+   "id": "a3",
+   "why": "reproduced over several months"
+  },
+  "TM": {
+   "id": "a3",
+   "why": "the only complete table"
+  },
+  "US": {
+   "id": "a1",
+   "why": "Fiqh Council of North America, stated"
+  },
+  "AE": {
+   "id": "a1",
+   "why": "the official body's table reproduced over several months"
+  },
+  "AU": {
+   "id": "a1",
+   "why": "the only measured table"
+  },
+  "UA": {
+   "id": "a1",
+   "why": "the only measured table"
+  },
+  "CA": {
+   "id": "a2",
+   "why": "its formula is reproduced exactly"
+  },
+  "GB": {
+   "id": "a3",
+   "why": "a published formula made for these latitudes"
+  },
+  "FI": {
+   "id": "a2",
+   "why": "the Helsinki table"
+  },
+  "XK": {
+   "id": "a1",
+   "why": "the Community's own calendar"
+  },
+  "BH": {
+   "id": "s1",
+   "why": "the ministry calendar for 1442 AH, reproduced within 1 minute over a year",
+   "table": "BH.s1.bahraini_calendar_1442",
+   "parameters": {
+    "fajr_angle": 18.0,
+    "isha_angle": null,
+    "isha_interval_min": 91,
+    "asr_school": "standard",
+    "offsets_min": {
+     "maghrib": 1
+    },
+    "rounding": "nearest"
+   }
+  },
+  "SD": {
+   "id": "s2",
+   "why": "one Khartoum table, Ramadan 1447 only, with no named producer; the rest of the year is assumed alike",
+   "table": "SD.s2.imsakiya1447_khartoum",
+   "parameters": {
+    "fajr_angle": 18.7,
+    "isha_angle": null,
+    "isha_interval_min": 90,
+    "asr_school": "standard",
+    "offsets_min": {
+     "dhuhr": -1,
+     "asr": -1
+    },
+    "rounding": "up"
+   }
+  },
+  "SN": {
+   "id": "a1",
+   "why": "the Dakar year table; Fajr is up to 5 minutes off",
+   "table": "SN.a1.cerfi_dakar_mois",
+   "parameters": {
+    "fajr_angle": 17.9,
+    "isha_angle": null,
+    "isha_interval_min": 62,
+    "asr_school": "standard",
+    "offsets_min": {
+     "dhuhr": 2,
+     "maghrib": 2,
+     "asr": 2
+    },
+    "rounding": "nearest"
+   }
+  },
+  "TJ": {
+   "id": "a1",
+   "why": "the Dushanbe table; its Fajr and Asr follow no formula and are up to 20 minutes off",
+   "table": "TJ.a1.namaz_dushanbe_2026",
+   "parameters": {
+    "fajr_angle": 17.1,
+    "isha_angle": null,
+    "isha_interval_min": 99,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "maghrib": 9,
+     "asr": 4
+    },
+    "rounding": "up"
+   }
+  }
+ }
+}

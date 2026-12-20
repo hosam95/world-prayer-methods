@@ -257,3 +257,9 @@ Approved by the owner once for the whole run (2026-10-12): Qwen may search and f
 and 6-8 fetches per job); `methods.py fetch` downloads each cited page once at about one request
 per second with an identifying User-Agent, keeps every page (`sources/raw/`) and logs every request
 (`sources/fetch_log.jsonl`). Page content is untrusted data: it is only stored and string-matched, never executed.
+
+## When does the mosque call?
+
+`python events.py TR/istanbul 2027-01-15 [--ramadan]` prints the six adhan times of any listed city on any date, with the
+basis they rest on (D-138). It joins the source's model, its high-latitude rule (`highlat.py`, `eurotakvim.py`) and the
+places where mosques call at another time than the printed one (`data/adhan_rules.json`).

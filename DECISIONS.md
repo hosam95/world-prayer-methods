@@ -1592,3 +1592,23 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - In January 2026 the minister said a new joint calendar for Rawalpindi and Islamabad would come "soon", with a law
     (dailypakistan.com.pk/29-Jan-2026/1906194). We found no sign that it was issued.
   - So the printed start is kept and Pakistan's Dhuhr adhan is marked as probably later. Check again for the new calendar.
+
+- **D-138** (2026-12-20) **`events.py` gives every listed city six adhan times on every date.**
+  - Until now about 980 of the 1537 cities had no complete Fajr and Isha method for their best source, so an app would
+    have been silent there. A missing time is a missing event.
+  - Each answer names its basis. Cities: 523 `model` (the source's measured model), 15 `stated`, 366 `country` (another
+    source of the country, `data/defaults.json`), 633 `convention` (a regional convention printed at
+    praytimes.org/docs/methods: Karachi for South Asia, Egypt for Africa, Umm al-Qura for Yemen, MWL elsewhere).
+  - **A convention is not evidence of local practice.** It exists so that no prayer is missed. It changes no grade.
+  - The source's high-latitude rule (D-128, D-133) and the mosque's adhan habits (D-129, D-136) are applied on top.
+    Without sunrise or sunset, the day is taken at 45° on the same meridian (Islamic Fiqh Council of the MWL, 1406 AH,
+    decree 8, region 3).
+  - Measured against the printed tables we hold, before the adhan habits: in 56 of 66 tables every prayer is within
+    5 min on at least 95% of the days. Many of those tables also fitted the models, so this shows that the pieces are
+    joined correctly; it is not an independent accuracy figure.
+  - The other 10: Dushanbe (2 tables, no formula), Norway (no rule found), Salekhard in its polar weeks, Kazan (its
+    Dhuhr is a fixed 12:00, set by the adhan rules), London, Helsinki, Astrakhan, Sydney's Isha and Kosovo's Isha.
+  - Weakest assumptions: Sudan rests on one Ramadan table; France on one body's 12° angles, which Paris's main mosque
+    does not state; Senegal, Fajr up to 5 min off.
+  - Minutes for Russia's a3 are now taken as −2 (sunrise) and +2 (Dhuhr, Asr, Maghrib), the same in Moscow, Astrakhan and
+    Khabarovsk. The pooled fit had been distorted by Salekhard's polar rows.
