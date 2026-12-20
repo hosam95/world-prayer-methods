@@ -1679,3 +1679,19 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Now 18/17 in West Africa west of Benin, East and Southern Africa (127 cities); 19.5/17.5 stays around Nigeria and next to
     Sudan. Fajr moves about 6 min later in those 127 cities.
   - This is still an inference from neighbours. These cities stay `convention`: no evidence of their own mosques.
+
+- **D-144** (2026-12-20) **Kazan, Helsinki, Astrakhan, Kosovo and Sydney: rules measured from their own printed tables.**
+  They describe what each body prints. They are not a view on which rule is right.
+  - **Kazan** (DUM RT 2026): 18/15 degrees; from 6 May to 8 August Fajr is 2 h before sunrise and from 5 May to 7 August Isha
+    is 1.5 h after sunset (the body's own words, see `timetable` in `adhan_rules.json`). Every day within 4 min; the old rule
+    missed by 2.7 (Fajr) and 3.6 min (Isha) on average. One day differs on purpose: on 5 May the table prints Fajr 23:54, the
+    evening before, where an app would fire on the wrong evening. We give 2 h before sunrise on that day.
+  - **Helsinki** (Tatar congregation 2026): 18/17 degrees outside its summer window; inside, curves fitted on every second day;
+    worst day 6 min (19 April, where the window opens), worst unseen day 4.7. Used only south of 60.8 N (Helsinki, Turku). Further north the curve would put Isha after
+    midnight too close to Fajr, so Tampere, Lahti, Jyvaskyla and Oulu keep the older, rougher rule.
+  - **Astrakhan** (DUM of Russia 2026): plain 18.3/17.3 degrees all year; used for its cities south of 48 N.
+  - **Kosovo** (2026 calendar): Fajr 19 degrees - 1 min, Isha 16.5 degrees + 13 min; worst printed day 3 min. The "+13" is our
+    description of the numbers; the body has not stated it.
+  - **Sydney** (Darulfatwa): the method changed between 19 October 2024 and 18 March 2025 (Dhuhr from about 10 to 3 min after
+    noon, Fajr later). Only the 7 days since then are used: 18.5/17.5 degrees. **Few days**; check again in 2027.
+  - These summer windows use fixed dates from one year's table. Later years may shift by a day.

@@ -92,6 +92,15 @@ def gap(rule, value, place, angle, prayer):
     n = night(*place)
     if n is None:
         return None
+    if rule == "window":                    # a printed summer window with its own gap, the plain angle outside (D-144)
+        md = place[0][5:7] + place[0][8:10]
+        for w in value:
+            if w["from"] <= md <= w["to"]:
+                return sum(c * (n / 100) ** i for i, c in enumerate(w["gap"]))
+        g = angle_gap(*place, angle, prayer)
+        # the sun does not reach the angle on a day next to the window: use the nearest end of the window
+        return g if g is not None else sum(c * (n / 100) ** i for i, c in enumerate(
+            value[0 if md < value[0]["from"] else -1]["gap"]))
     g = angle_gap(*place, angle, prayer)
     if rule == "angle":
         return g

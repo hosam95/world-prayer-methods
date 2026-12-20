@@ -15,6 +15,7 @@
 - **Norway and London** have their own seasonal rules (D-140).
 - **Divided cities** also show their best-evidenced source (`best_source`); their grade stays D.
 - **Grades:** A 168 cities, B 72, C 552, D 745.
+- Kazan, Helsinki, Astrakhan, Kosovo and Sydney follow rules measured from their printed tables (D-144).
 
 ## 0.3.0 (2026-12-07): standing x reproduction grades
 

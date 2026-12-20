@@ -123,7 +123,7 @@ def _ramadan(params):
 def start_times(r, day, lat, lon, tz, ramadan):
     """The source's printed prayer times: {prayer: minutes after midnight, unrounded}, plus "sunset"."""
     p, hl = r["parameters"], r["high_latitude"] or {}
-    if abs(lat) < (hl.get("below_lat") or {}).get("lat", 0):
+    while abs(lat) < (hl.get("below_lat") or {}).get("lat", 0):
         hl = hl["below_lat"]
     whole = p.get("formula") or (hl.get("fajr") or {}).get("rule")
     if whole in WHOLE_DAY:
