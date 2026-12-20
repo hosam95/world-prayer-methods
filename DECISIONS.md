@@ -1841,3 +1841,21 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     are therefore the adhan's.
   - It is used for all three Ivorian cities. The council prints nothing yet for Bouaké and Yamoussoukro, and its 1447 table is empty.
   - Cities by basis: 540 `model`, 15 `stated`, 616 `country`, 366 `convention`.
+
+- **D-154** (2026-12-21) **Lithuania and Martinique; what the rest of the search gave.**
+  - The search of D-152 covered all 148 countries. Pages we checked ourselves are used. The rest are only leads.
+  - **Vilnius:** the [muftiate](https://muftiate.lt/malda/vilnius/) (Council of Lithuanian Muslim Religious Communities, LT.a2) publishes
+    all of 2026 for Vilnius, Kaunas and Klaipėda, marked "Šaltinis: Diyanet". The Diyanet model fitted to Germany's Diyanet calendar
+    (formula "eurotakvim", D-134) matches all 1,095 days: mean error under a minute, worst 8 min for Fajr and Isha from April to June.
+    Nothing was fitted to the Lithuanian table itself. Turkey's mosques call the dawn adhan before the printed time; nothing says
+    Lithuania does the same, so the printed times are kept.
+  - **Fort-de-France:** the [Centre Culturel Islamique de la Martinique](https://ccim.mq/?page_id=85) says it prays at the exact time by
+    the Muslim World League's method, with the iqama 0 to 20 min later. That is the rule the city already had; now it has a source.
+  - **Not used:**
+    - Riga: its centre names its methods (12 degrees in summer, 15 in winter). At 57 N a 12-degree dawn does not happen in June, and the
+      page does not say what is done then.
+    - Guernsey: Umm al-Qura is named, but it has the same problem in summer.
+    - Tallinn: only a 2018 Ramadan table.
+    - Saint Thomas (US Virgin Islands): says Isha is prayed at 20:30, but no adhan times.
+    - Cayenne, Nouméa and San José: no times, or the page did not open.
+  - Cities by basis: 541 `model`, 15 `stated`, 617 `country`, 364 `convention`.

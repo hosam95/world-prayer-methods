@@ -752,6 +752,22 @@
     },
     "rounding": "nearest"
    }
+  },
+  "MQ": {
+   "id": "x1",
+   "name": "Centre Culturel Islamique de la Martinique",
+   "basis": "country",
+   "why": "the centre states its times are the exact time by the Muslim World League's method (Fajr 18, Isha 17 degrees), with the iqama 0 to 20 min later",
+   "source_url": "https://ccim.mq/?page_id=85",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {},
+    "rounding": "nearest"
+   }
   }
  },
  "city_sources": {
@@ -866,6 +882,44 @@
     "asr_school": "hanafi",
     "offsets_min": {},
     "rounding": "nearest"
+   }
+  },
+  "LT/vilnius": {
+   "id": "a2",
+   "basis": "model",
+   "why": "the muftiate's 2026 calendar for Vilnius, Kaunas and Klaipeda (1,095 days, 'Šaltinis: Diyanet'): the Diyanet model already fitted to Germany's Diyanet calendar matches it, mean error under a minute, worst 8 min (Fajr and Isha, April to June)",
+   "source_url": "https://muftiate.lt/malda/vilnius/",
+   "table": null,
+   "parameters": {
+    "formula": "eurotakvim",
+    "fajr_angle": 18,
+    "isha_angle": 16,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -7,
+     "dhuhr": 5,
+     "asr": 4,
+     "maghrib": 7
+    },
+    "sun_epoch": "day_start",
+    "horizon": "sea_level",
+    "maghrib_angle": null,
+    "rounding": "nearest",
+    "seasonal": []
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "eurotakvim",
+     "value": null,
+     "angle": 18
+    },
+    "isha": {
+     "rule": "eurotakvim",
+     "value": null,
+     "angle": 16
+    },
+    "table": null
    }
   }
  }
