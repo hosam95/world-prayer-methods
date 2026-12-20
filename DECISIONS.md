@@ -1818,3 +1818,16 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     50-75 min early there.
   - Searched without result: Mexico, Trinidad, Guyana, Suriname, Fiji, Italy (Rome), Tanzania (BAKWATA), South Korea. Only calculators.
   - Cities by basis: 540 `model`, 15 `stated`, 613 `country`, 369 `convention`.
+
+- **D-152** (2026-12-20) **Ten-year check, and where the clock rule for Dhuhr stops.**
+  - All listed cities were computed every 61 days from December 2026 to December 2036, some days also as Ramadan: 122,960 city-days. **No time is
+    missing and nothing fails.** Oddities are known ones: Bosnia's dawn adhan 35 min before sunrise (its stated habit), Iran's Isha 44 min
+    after Maghrib (its own rule), and Arctic Russia. In Salekhard, Dhuhr and Asr fall in the same minute around 22 December.
+  - **Kazakhstan** keeps Dhuhr at the start of the time: its muftiate said in 2018 that even the Friday prayer is called when Dhuhr begins
+    ([azan.kz](https://azan.kz/kz/ahbar/read/zhuma-namazyi-besin-namazyinyin-uaqyityi-kiruimen-oqyilatyin-boladyi-11272)). So the habit
+    of South Asia is not carried over to other Hanafi countries. For China, Uzbekistan, Kyrgyzstan and Afghanistan nothing was found.
+  - **North Macedonia** keeps the standard Asr: the Islamic Community's page ([bfi.mk](https://bfi.mk/)) prints Asr 15:03 and Maghrib 18:02.
+    A Hanafi Asr would be about an hour closer. The page has no date, so its other times are not used.
+  - Jerusalem: the Waqf's site answers 403 and no other table of its own was found. It keeps the Palestinian rule.
+  - The 147 countries without local evidence are being searched by the local Qwen model, one question each: a page where a named mosque or
+    body prints its own times. Only pages that we open and check ourselves will be used.

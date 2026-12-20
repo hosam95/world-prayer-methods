@@ -8,7 +8,7 @@ import events as E
 import methods as M
 import praycalc as P
 
-DAYS = ("2027-03-25", "2027-06-21", "2027-09-10", "2027-12-21", "2036-06-21")
+DAYS = ("2027-03-25", "2027-06-21", "2027-09-10", "2027-12-21", "2033-02-18", "2036-06-21")      # 2033-02-18 is a Friday
 
 
 class Events(unittest.TestCase):
