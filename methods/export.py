@@ -20,6 +20,7 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import archive as A  # noqa: E402
 import checks as K  # noqa: E402
+import events as E  # noqa: E402
 import methods as M  # noqa: E402
 
 OUT = os.path.join(M.ROOT, "release")
@@ -94,6 +95,14 @@ def q_divided(sj):
     return sj.get("standing") == "S4" and len(sj.get("timing_source_ids") or []) != 1
 
 
+def event_method(city_id):
+    """What an app needs to compute this city's adhan times, as events.py resolves it, with its basis (D-138)."""
+    r = E.resolve(city_id)
+    return {"basis": r["basis"], "source": r["source"], "source_name": r["name"],
+            "parameters": {k: v for k, v in r["parameters"].items() if v is not None},
+            "high_latitude": r["high_latitude"], "adhan": r["adhan"]}
+
+
 def build():
     cities, aladhan = M.load_cities(), M.load_aladhan()
     corrections = M.read_json(os.path.join(M.ROOT, "city_corrections.json"), {})
@@ -115,6 +124,8 @@ def build():
             "standing": sj.get("standing"), "standing_reasons": sj.get("standing_reasons") or [],
             "reproduction": sj.get("reproduction"), "reproduction_reasons": sj.get("reproduction_reasons") or [],
             "grade": sj.get("grade"),
+            "best_source": M.best_source(sj, cdoc)[0], "best_source_grade": M.best_source(sj, cdoc)[1],
+            "event_method": event_method(cid),
             "model": (cauth or {}).get("model") if aid and not q_divided(sj) else None,
             "timing_sources": timing_sources_of(sj, csj, sources),
             "tier": sj.get("tier"), "tier_reasons": sj.get("reasons") or [],
@@ -152,6 +163,13 @@ def write(version):
                              "R4": "no usable model"},
             "grades": {"A": "S1-S2 and R1-R2", "B": "S1-S2 and R3, or S3 and R1-R2", "C": "S3 and R3, or R4", "D": "S4"},
             "model": "parameters that regenerate the table, each with provenance stated_by_computer, stated_by_sanctioner, stated_secondary or fitted; fitted values are descriptions of the table, never stated values (D-038.2). Residuals are printed minus model in minutes. Column-to-event mapping and printed precautions are provisional (owner questions). Tables themselves are not redistributed (D-038.4).",
+            "event_method": {"what": "the method to compute the city's adhan times with; methods/events.py is the reference implementation (D-138)",
+                             "by_basis": {b: sum(r["event_method"]["basis"] == b for r in recs) for b in ("model", "stated", "country", "convention")},
+                             "model": "the model of the city's best-evidenced source", "stated": "stated values, not checked against a table",
+                             "country": "another source or table of the same country (methods/data/defaults.json)",
+                             "convention": "a regional convention: NO evidence of what local mosques do; show it to users as unverified",
+                             "adhan": "where mosques call at another time than the printed one; dated windows are the 2026-2027 season's and need a yearly check",
+                             "best_source": "in a divided city (grade D), the best-evidenced of the candidate sources; not a claim that most mosques follow it"},
             "timing_sources": "the source the city follows, or every candidate source in a divided city, with its own grade and validity",
             "licence": "Data CC BY 4.0; quotes and third-party data keep their own terms (LICENSE)",
             "tiers": {"T1": "the authority's own published timetable is reproduced within 2 min by Fajr/Isha values the authority itself states (D-037)",
@@ -171,7 +189,8 @@ def write(version):
         json.dump({"meta": meta, "cities": recs}, f, ensure_ascii=False, indent=1)
     cols = ["city_id", "city", "country", "iso2", "lat", "lon", "tz", "grade", "standing", "reproduction",
             "model_fajr", "model_isha", "model_asr_school", "model_worst_residual_min", "model_fitted_parameters",
-            "timing_source_ids", "tier", "country_tier", "authority",
+            "timing_source_ids", "best_source", "best_source_grade", "event_basis", "event_source", "event_fajr", "event_isha",
+            "event_asr_school", "event_high_latitude_rule", "event_adhan_rule", "tier", "country_tier", "authority",
             "authority_scope"] + [k for k in PARAMS] + ["unsourced_parameters", "secondary_parameters", "evidence_urls", "needs_review",
                                                          "official_timetable_reproduced", "fit_fajr", "fit_isha", "city_note"]
     with open(base + ".csv", "w", encoding="utf-8", newline="") as f:
@@ -182,7 +201,14 @@ def write(version):
             mp, mprov = (r["model"] or {}).get("parameters") or {}, (r["model"] or {}).get("provenance") or {}
             isha = mp.get("isha_angle") if mp.get("isha_angle") is not None else (
                 f"{mp['isha_interval_min']} min" if mp.get("isha_interval_min") is not None else None)
+            em = r["event_method"]
+            ep, hl = em["parameters"], em["high_latitude"]
             w.writerow({**{k: r[k] for k in cols if k in r},
+                        "event_basis": em["basis"], "event_source": em["source"], "event_fajr": ep.get("fajr_angle"),
+                        "event_isha": ep.get("isha_angle") if ep.get("isha_angle") is not None else f"{ep.get('isha_interval_min')} min",
+                        "event_asr_school": ep.get("asr_school"),
+                        "event_high_latitude_rule": f"{hl['fajr']['rule']}/{hl['isha']['rule']}" if hl else None,
+                        "event_adhan_rule": "yes" if em["adhan"] else "no",
                         **{k: (json.dumps(p[k]) if k == "offsets_min" and p.get(k) else p.get(k)) for k in PARAMS},
                         "unsourced_parameters": " ".join(k for k, v in r["parameter_provenance"].items() if v == "unsourced"),
                         "evidence_urls": " ".join(e["url"] for e in r["evidence"]),

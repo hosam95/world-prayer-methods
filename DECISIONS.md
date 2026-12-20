@@ -1615,3 +1615,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Bangladesh uses the Islamic Foundation's permanent Dhaka schedule. Its Maghrib for 24 June (17:53, neighbours imply
     18:53) is one hour off, so that single cell is left out of the fit. Libya rests on one official day, 2026-10-13; the
     site now answers scripts with 403, so it was not read again.
+
+- **D-139** (2026-12-20) **India uses Dawat-e-Islami's tables; the export carries the event method.**
+  - India, 163 cities: basis changes from `convention` to `country`. Source: Dawat-e-Islami's printed Fajr, sunrise, Dhuhr and
+    Maghrib for eight cities, reproduced within 1 min on average. These tables print no Isha or Asr.
+  - **Two parts are assumed, not measured in India:** Isha 18° comes from the same department's Pakistani tables (PK a5),
+    Asr is Hanafi because Deoband states it. Other Indian bodies may differ; India stays divided (grade D). Kerala keeps
+    its own source.
+  - Cities by basis now: 523 `model`, 15 `stated`, 556 `country`, 443 `convention`. This replaces the counts in D-138.
+  - `export.py` adds to every city `best_source`, `best_source_grade` and `event_method` (basis, source, parameters,
+    high-latitude rule, adhan rules), and the CSV the matching `event_*` columns. No grade changes because of it.
+  - Release 0.4.0 is built locally only. Publishing it is the owner's decision.
