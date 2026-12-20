@@ -1788,3 +1788,23 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
       cities move to the Karachi convention.
     - Open, same doubt, no source yet: Fiji, Guyana, Suriname, Trinidad, Zambia, Zimbabwe; Colachel; other Shafi'i coasts of India.
   - Cities by basis: 538 `model`, 15 `stated`, 608 `country`, 376 `convention`.
+
+- **D-150** (2026-12-20) **Paris follows the Grand Mosque; Panama City has the Hanafi Asr.**
+  - **Paris** had the 12 degree rule of Musulmans de France. The Grand Mosque prints its own monthly table "Paris et ses banlieues"
+    ([page](https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris)), read by eye from the images. Rule found: Fajr by the Moonsighting
+    Committee's seasonal formula, Isha 90 min after sunset (87 after the printed Maghrib), Dhuhr +5, Maghrib +3 min.
+
+    | 20 Dec 2026 | Printed | Before | Now |
+    |---|---|---|---|
+    | Fajr | 7:00 | 7:23 | 7:00 |
+    | Isha | 18:26 | 18:13 | 18:26 |
+
+    Ten days checked in November and December: every time within 1 minute. The gaps noted earlier for 1 May and the June solstice
+    (Fajr 102 and 117 min before sunrise) agree too. Press and apps say the mosque uses 18 degrees; its own table does not.
+  - **Provisional.** Paris is divided: other mosques use 12 or 15 degrees, and no count exists. We take the city's oldest mosque, which prints a
+    table for the whole area (as in Sydney, D-146). The grade stays. The other five French cities keep 12 degrees: no local table was found.
+  - **Panama City**: the Jama Mosque [prints](https://islamenpanama.com/mezquita-jama/) its times of the day. All six fit 18/17 degrees with the
+    **Hanafi** Asr within a minute. Our Asr was 51 min early. One day only, so it rests on the fit of six times.
+  - Not readable: Bahrain's Supreme Council (403), prayertimesnigeria.com (no answer), UMF (no table on the page).
+    Ukraine's cities already follow the Mufti's 2026 calendars; the second body, Umma, uses 15 degrees.
+  - Cities by basis: 540 `model`, 15 `stated`, 607 `country`, 375 `convention`.

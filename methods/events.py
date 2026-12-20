@@ -106,7 +106,8 @@ def resolve(city_id):
             return answer("stated", best, {k: p.get(k) for k in KEYS})
     if fitted:
         out = answer(other.get("basis", "country"), other["id"], (other.get("cities") or {}).get(city_id) or other["parameters"])
-        return dict(out, name=other.get("name") or out["name"])       # a body that the country file does not list yet
+        # its own night rule (Paris), and the name of a body that the country file does not list yet
+        return dict(out, name=other.get("name") or out["name"], high_latitude=other.get("high_latitude") or out["high_latitude"])
     if other and method(other["id"]):
         return answer("country", other["id"], method(other["id"]))
     name = next((c for c, isos in defaults["regions"].items() if iso2 in isos), defaults["default"])

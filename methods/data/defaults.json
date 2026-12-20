@@ -726,6 +726,52 @@
     },
     "rounding": "nearest"
    }
+  },
+  "FR/paris": {
+   "id": "a1",
+   "basis": "model",
+   "why": "the Grand Mosque of Paris's monthly tables 'Paris et ses banlieues' 2026: Isha 87 min after Maghrib, Fajr by the Moonsighting Committee's seasonal formula",
+   "source_url": "https://www.grandemosqueedeparis.fr/horaire-des-prieres-paris",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": null,
+    "isha_interval_min": 87,
+    "asr_school": "standard",
+    "offsets_min": {
+     "dhuhr": 5,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "moonsighting",
+     "value": null,
+     "angle": 18
+    },
+    "isha": {
+     "rule": "interval",
+     "value": 90,
+     "angle": 18
+    },
+    "table": null
+   }
+  },
+  "PA/ciudad-de-panama-panama-city": {
+   "id": "a1",
+   "basis": "model",
+   "why": "the six times the Jama Mosque printed for 20 December 2026: all within a minute of 18/17 degrees with the Hanafi Asr",
+   "source_url": "https://islamenpanama.com/mezquita-jama/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {},
+    "rounding": "nearest"
+   }
   }
  }
 }
