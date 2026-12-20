@@ -1672,3 +1672,10 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Spain** (Great Mosque of Granada): one day, every prayer within 1 min of 18/17. **Weak**: one mosque, one day.
   - These mosques are named in `data/defaults.json`; the country files do not list them yet, so no grade changes.
   - Cities by basis now: 528 `model`, 15 `stated`, 609 `country`, 385 `convention`.
+
+- **D-143** (2026-12-20) **African countries without a source follow their measured neighbours, not a global list.**
+  - D-138 gave all of them the Egyptian angles (19.5/17.5), because praytimes.org lists that method for "Africa". Our own
+    tables disagree: Mali 18/17, Senegal 17.9, Kenya 18 and South Africa 18.1/17 against Nigeria and Mauritania 19.5.
+  - Now 18/17 in West Africa west of Benin, East and Southern Africa (127 cities); 19.5/17.5 stays around Nigeria and next to
+    Sudan. Fajr moves about 6 min later in those 127 cities.
+  - This is still an inference from neighbours. These cities stay `convention`: no evidence of their own mosques.
