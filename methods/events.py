@@ -96,14 +96,15 @@ def resolve(city_id):
         own = {**own, **(hl.get("parameters") or {})}
         return dict(own, fajr_angle=hl["fajr"]["angle"], isha_angle=hl["isha"]["angle"], isha_interval_min=None)
 
-    if method(best):
+    other = defaults["sources"].get(iso2)
+    fitted = other and other.get("parameters")      # fitted to a table that the grader does not use for cities
+    if method(best) and not (fitted and other["id"] == best):
         return answer("model", best, method(best))
     for p in (sj.get("parameters"), (auths.get(best) or {}).get("parameters")):
         if complete(p):
             return answer("stated", best, {k: p.get(k) for k in KEYS})
-    other = defaults["sources"].get(iso2)
-    if other and other.get("parameters"):           # fitted to a table that the grader does not use for cities
-        out = answer("country", other["id"], (other.get("cities") or {}).get(city_id) or other["parameters"])
+    if fitted:
+        out = answer(other.get("basis", "country"), other["id"], (other.get("cities") or {}).get(city_id) or other["parameters"])
         return dict(out, name=other.get("name") or out["name"])       # a body that the country file does not list yet
     if other and method(other["id"]):
         return answer("country", other["id"], method(other["id"]))

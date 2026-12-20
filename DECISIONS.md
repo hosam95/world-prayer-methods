@@ -1695,3 +1695,28 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Sydney** (Darulfatwa): the method changed between 19 October 2024 and 18 March 2025 (Dhuhr from about 10 to 3 min after
     noon, Fajr later). Only the 7 days since then are used: 18.5/17.5 degrees. **Few days**; check again in 2027.
   - These summer windows use fixed dates from one year's table. Later years may shift by a day.
+
+- **D-145** (2026-12-20) **Nine more cities follow their own official table: tables that were registered but never read.**
+  - Checked by fitting on every sixth day and testing on the rest (Slovenia's Isha: every second day):
+
+    | Place | Body | Days | Worst miss |
+    |---|---|---|---|
+    | Bangkok, Chiang Mai | Chularajmontri's office | 365 each | 1 min |
+    | Sofia | Chief Mufti's office | 365 | 2 min |
+    | Nicosia | Directorate of Religious Affairs (north) | 313 | 1 min |
+    | Reykjavik | Icelandic Muslim Association | 365 | 1 min; Asr up to 11 min in December |
+    | Luxembourg | Shoura | 358 | 4 min |
+    | Ljubljana | Islamic Community; table of the Slovenian Muslim Community | 305 | about 3 min |
+    | Port Louis | Jummah Masjid | 365 | 2 min (start), azaan as printed |
+    | Zagreb | Islamic Community in Croatia | 3 months | Fajr 3 min, Isha 9 min |
+
+  - **Port Louis prints the azaan itself**, apart from the start and the congregation: Dhuhr is called at 12:45 all year, up to
+    45 min after its start; Asr, Isha and Fajr move in steps on fixed dates. The events use these azaan times.
+    This is the first full-year proof that a South Asian style mosque calls well after the printed start.
+  - **Iceland** states the rule for Isha in words: adhan 90 min after Maghrib, all year.
+  - **Weak points.** Zagreb has no summer month, and its Isha changed between 2021 and 2026, so it stays `country`. Nicosia's
+    table is the north's; on winter Fridays it prints Dhuhr 12:30, which the events do not follow. Luxembourg's table has five
+    misprinted days (27-28 March, 18, 19 and 25 October), left out of the check. Bangkok's table is computed for Nong Khaem.
+  - **Not used:** Denmark (wakf.com refuses automated requests, 403), New Caledonia (its table is on Mawaqit, D-135),
+    vaktija.eu's API (needs a key that must be requested by email).
+  - Cities by basis now: 536 `model`, 15 `stated`, 610 `country`, 376 `convention`. Grades are unchanged.
