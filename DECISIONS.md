@@ -1914,3 +1914,12 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - In Ramadan the dawn adhan stays at the start (D-148).
   - The same rule is used for all 17 Bangladeshi cities. It is medium confidence for Dhaka in winter and low elsewhere.
   - India keeps D-149 (low confidence). The same channel's search turned up no Indian equivalent.
+
+- **D-159** (2026-12-21) **Searches with no usable result; nothing changed.**
+  - **Pakistan:** the joint Islamabad-Rawalpindi adhan calendar was announced for 1 January 2026
+    ([ProPakistani](https://propakistani.pk/2025/11/25/unified-azan-and-prayer-timings-approved-for-twin-cities/)), but no issued
+    calendar was found in English or Urdu. D-149 (the 2015 calendar) stays.
+  - **Bangladesh, summer and Ramadan:** news sites print only the start times outside the Asian TV series (October 2026 on), and
+    Bangladesh Pratidin answers with a bot check, which we do not pass. The D-158 rule stays untested outside winter.
+  - **Djibouti, Somalia, the Philippines (Bangsamoro Darul Ifta), Birmingham and Bradford:** only calculator sites; no body or
+    mosque prints its adhan times. These cities keep their present basis.
