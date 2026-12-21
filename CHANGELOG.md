@@ -22,6 +22,9 @@
 - Dhuhr by the clock in Pakistan (official azan calendar) and, with low confidence, in India and Bangladesh; weekday rules; Asr corrected in Mangaluru and Myanmar (D-149).
 - Paris follows the Grand Mosque's printed table, Panama City its Jama Mosque (D-150).
 - Botswana, Lesotho, Mozambique and Zimbabwe follow published local tables (D-151).
+- Côte d'Ivoire, Vilnius, Martinique, Toulouse, Copenhagen, Cayenne and Skopje follow tables or methods of their own bodies (D-153 to D-157).
+- Bangladesh's adhan times come from the Islamic Foundation's Dhaka schedule: Dhuhr 12:45, Isha about 26 min after its start (D-158).
+- Every city was checked every 61 days to December 2036: no missing time (D-152).
 
 ## 0.3.0 (2026-12-07): standing x reproduction grades
 

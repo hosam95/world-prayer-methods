@@ -1898,3 +1898,19 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - "Cape Town, India" (`IN/cape-town`) is Cuttack, Odisha. This was already corrected in D-023: `city_corrections.json` renames it in
     the release and keeps the id, since ids are stable keys. Nothing to change.
   - Cities by basis: 543 `model`, 15 `stated`, 618 `country`, 361 `convention`.
+
+- **D-158** (2026-12-21) **Bangladesh: the Islamic Foundation's own adhan times for Dhaka replace the guess of D-149.**
+  - Asian TV reprints the Islamic Foundation's Dhaka schedule each day: the start, the adhan and the jamaat of each prayer
+    ([20 December](https://www.asiantvonline.com/news/religion/77918/0334-20261220)). 37 days from 7 November to 20 December 2026 were read.
+    The series begins in late October, so no summer or Ramadan day is known.
+  - Our start times agree with the Foundation's within a minute. The adhan is:
+    - Dhuhr at **12:45** every day, not 13:00 as guessed by analogy with Pakistan. Six days print 12:15 (27 November to 2 December),
+      which looks like a copying slip;
+    - Isha at 19:00 every day, 23 to 28 min after its start. Start plus 26 is used, so that summer, when Isha starts after 19:00, stays
+      sensible;
+    - Fajr 2 to 8 min after its start (6 used), Asr 6 to 18 min (8 used), Maghrib 1 to 2 min (1 used).
+  - With these rules every printed adhan is within 3 min, except Asr when the Foundation rounds to the next quarter hour (up to 12 min)
+    and one Isha at 19:15.
+  - In Ramadan the dawn adhan stays at the start (D-148).
+  - The same rule is used for all 17 Bangladeshi cities. It is medium confidence for Dhaka in winter and low elsewhere.
+  - India keeps D-149 (low confidence). The same channel's search turned up no Indian equivalent.
