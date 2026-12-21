@@ -1923,3 +1923,40 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     Bangladesh Pratidin answers with a bot check, which we do not pass. The D-158 rule stays untested outside winter.
   - **Djibouti, Somalia, the Philippines (Bangsamoro Darul Ifta), Birmingham and Bradford:** only calculator sites; no body or
     mosque prints its adhan times. These cities keep their present basis.
+
+- **D-160** (2026-12-21) **The owner allowed the large downloads and, for one file, a browser's agent string.**
+  - Downloaded and kept outside git (`methods/data/runs/claude/scratch/new/dl/`): Brunei's Taqwim 2026 (19.7 MB),
+    Mauritania's 2023 (14.3 MB, text) and 2022 (47.5 MB, scanned images) imsakiyas from the Internet Archive, and Dar
+    al-Ifta's riznama 2023 (11.8 MB) and 2026 (26.4 MB).
+  - **Bahrain:** islam.gov.bh refuses our agent and curl's. The owner allowed a browser's agent string this time, so
+    `BROWSER_UA_URLS` in `methods.py` names that one URL (exact URL, not the domain; TLS checks unchanged, no bot check
+    passed). The Supreme Council's calendar is now cached, its rows count, and its source moves from C to B (Fajr 18,
+    Isha 91 min after Maghrib, within 1 min over 13 months). The city already used these values (D-060).
+  - **Brunei:** the printed Taqwim equals the ministry's online table in 2,181 of the 2,190 cells compared (its rows
+    come out of the PDF with the second half of each month first; they were matched by best fit per month). It
+    settles owner question 35: the online Zohor 12.06 on 14 December is 12.16 in print, and the Syuruk 6.14 on
+    11 August is 6.17. Both cells are now kept as `<field>_printed`, not compared. The 6 cells that were not clock times are
+    confirmed as misprints too. The fit becomes Fajr 20.0, Isha 18.0, standard Asr, Dhuhr +1, worst 1 min, instead of a
+    Dhuhr offset of -4 that the 12.06 alone had forced (mean Dhuhr error was 4.5 min all year). Both cities C -> B.
+  - **Mauritania 2023:** the text rows are clean and dated, but the wilaya names are images, so the places are not
+    printed in text (D-045). Not used yet; reading the 13 headers would add a second Ramadan to a model already within 1 min.
+  - **Mawaqit (D-135):** at the owner's request its help center was read (help.mawaqit.net, whose robots.txt allows it; mawaqit.net itself was not fetched).
+    It says the API is private and to write to support@mawaqit.net. No data licence is published. A permission
+    request is drafted in the owner's mailbox for the owner to send.
+
+- **D-161** (2026-12-21) **Jerusalem follows the al-Aqsa perpetual timing.**
+  - Dar al-Ifta's riznama 2026 prints "توقيت الصلاة الدهري «الشتوي» حسب توقيت المسجد الأقصى المبارك" for every day.
+    Its 3,074 numbers equal those of the 2012 table (D-106) except page labels, so the perpetual table is still in
+    force. Dar al-Ifta's 2024 notice approves it (D-106).
+  - The PDF text runs column by column. Each half-month block prints the minutes of the six prayers in order; the hour
+    digits are scattered, so each hour is the one nearest the sun's time (all 365 days within 25 min; minutes checked
+    to change by at most 2 a day). Script: `scratch/new/ps/parse.py`.
+  - The fit at al-Aqsa on the printed clock (UTC+2): Fajr 18.1, Isha 18.0, standard Asr, sunrise -3, Maghrib +6
+    (sunset + 6), worst 2 min. Local summer time adds the hour, as the table's "winter" title says.
+  - Registered as a city source for PS/jerusalem, PS/al-quds-east-jerusalem and IL/jerusalem, whose Muslims hear
+    al-Aqsa's adhan. Before: the Awqaf model (19.4/17.4, Maghrib at sunset), about 6 min later for Fajr and 6 min
+    earlier for Maghrib; IL/jerusalem had the regional convention.
+  - The table prints no other city and no correction for one, so the other Palestinian cities keep the Awqaf model.
+  - Owner question 60 (whether such rows count as Dar al-Ifta's own table) stays open: the grade is unchanged and
+    only the event method uses the fit.
+  - Cities by basis now: 546 `model`, 15 `stated`, 616 `country`, 360 `convention`.

@@ -3,10 +3,10 @@
 ## 0.4.0 (unreleased): a time for every prayer
 
 - **Every city has an `event_method`** (D-138, D-139): what to compute its six adhan times with, and the basis for it.
-  - 543 cities: the measured model of the city's best source;
+  - 546 cities: the measured model of the city's best source;
   - 15: values the source states, not checked against a table;
-  - 618: another source or table of the same country;
-  - 361: a regional convention. **This is no evidence of what local mosques do.** Show it to users as unverified.
+  - 616: another source or table of the same country;
+  - 360: a regional convention. **This is no evidence of what local mosques do.** Show it to users as unverified.
 - **`methods/events.py`** is the reference implementation, with high-latitude rules and a polar fallback.
 - **Adhan habits:** places where mosques call at another time than the printed one (Turkey, Bosnia, Kosovo, Tatarstan,
   Tajikistan). Turkey's winter windows are dated and need a yearly check.
@@ -14,7 +14,7 @@
   Switzerland.
 - **Norway and London** have their own seasonal rules (D-140).
 - **Divided cities** also show their best-evidenced source (`best_source`); their grade stays D.
-- **Grades:** A 168 cities, B 72, C 552, D 745.
+- **Grades:** A 168 cities, B 74, C 550, D 745.
 - Kazan, Helsinki, Astrakhan, Kosovo and Sydney follow rules measured from their printed tables (D-144).
 - Thailand, Bulgaria, Cyprus, Iceland, Luxembourg, Slovenia, Croatia and Mauritius follow their own official tables; Mauritius with its printed azaan times (D-145).
 - Melbourne and Sydney follow their own main mosque body (D-146).
@@ -25,6 +25,8 @@
 - Côte d'Ivoire, Vilnius, Martinique, Toulouse, Copenhagen, Cayenne and Skopje follow tables or methods of their own bodies (D-153 to D-157).
 - Bangladesh's adhan times come from the Islamic Foundation's Dhaka schedule: Dhuhr 12:45, Isha about 26 min after its start (D-158).
 - Every city was checked every 61 days to December 2036: no missing time (D-152).
+- Brunei: two misprints in the ministry's online table, found with its printed 2026 Taqwim, no longer skew the fit (Dhuhr was about 4 min early all year); Bahrain's official calendar now counts (D-160).
+- Jerusalem follows the al-Aqsa perpetual timing that Palestine's Dar al-Ifta prints and approves: Fajr about 6 min earlier and Maghrib 6 min after sunset (D-161).
 
 ## 0.3.0 (2026-12-07): standing x reproduction grades
 

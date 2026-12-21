@@ -68,6 +68,10 @@ USER_AGENT = "GamePause-SalahEvents-MethodValidation/1.0 (prayer-time method res
 # Sites that refuse USER_AGENT but serve curl's default agent (owner decision, issue #9). Fetched with curl and
 # no -A, so they get curl's own agent; TLS verification is unchanged.
 DEFAULT_UA_DOMAINS = {"wifaqululama.co.uk", "centralmosque.co.uk", "musthafadarimikaripur.com", "dawateislami.net"}
+# Single files that refuse both agents above and that the owner allowed, once each, to fetch with a browser's
+# agent string (D-160). Exact URLs, not domains; TLS verification is unchanged and no bot check is passed.
+BROWSER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+BROWSER_UA_URLS = {"https://www.islam.gov.bh/wp-content/uploads/2021/01/taqweemdaftri.pdf"}
 MIN_INTERVAL = 1.0           # seconds between any two fetches
 MAX_BYTES = 15 * 1024 * 1024
 
@@ -762,13 +766,13 @@ def _get_requests(session, url):
             "body": body, "encoding": enc, "via": "requests"}
 
 
-def _get_curl(url, own_agent=True):
+def _get_curl(url, own_agent=True, agent_string=None):
     """Fallback for TLS failures: Windows curl uses Schannel, which validates against the Windows store and
     fetches missing intermediate certificates (many government sites omit them). Verification stays on."""
     import subprocess, tempfile
     with tempfile.TemporaryDirectory() as tmp:
         out = os.path.join(tmp, "body")
-        agent = ["-A", USER_AGENT] if own_agent else []
+        agent = ["-A", agent_string] if agent_string else ["-A", USER_AGENT] if own_agent else []
         p = subprocess.run(["curl.exe", "-sS", "-L", "--max-time", "180", "--max-filesize", str(MAX_BYTES + 1),
                             *agent, "-H", "Accept-Language: en,ar;q=0.8,*;q=0.5", "-o", out,
                             "-w", "%{http_code}\t%{content_type}\t%{url_effective}", url],
@@ -787,7 +791,9 @@ def fetch_one(session, url):
     meta = {"url": url, "key": source_key(url), "retrieved_at_utc": now_utc(), "ok": False, "error": None}
     try:
         try:
-            if K.registrable_domain(url) in DEFAULT_UA_DOMAINS:
+            if url in BROWSER_UA_URLS:
+                got = _get_curl(url, agent_string=BROWSER_AGENT)
+            elif K.registrable_domain(url) in DEFAULT_UA_DOMAINS:
                 got = _get_curl(url, own_agent=False)
             else:
                 got = _get_requests(session, url)
