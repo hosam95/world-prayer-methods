@@ -1884,3 +1884,18 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     publishes monthly tables. All 365 days of 2026 are within a minute of Fajr and Isha at 15 degrees with the standard Asr.
   - Riga's 2024 Ramadan table was found too. Like its 2021 one (D-154), it is not used.
   - Cities by basis: 543 `model`, 15 `stated`, 617 `country`, 362 `convention`.
+
+- **D-157** (2026-12-21) **Skopje from the Islamic Community's own page and its archived copies. A mislabelled city.**
+  - [bfi.mk](https://bfi.mk/) shows "Kohët e namazit (Shkup)" with a countdown to the next prayer, so the times are the day's own. The undated
+    times seen on 20 December (D-152) were a cached copy and are not used.
+  - Eight dated days were collected: today's, and seven copies in the Internet Archive from 2024 to 2026. The September 2024 copy does not
+    fit its own date (about 4 min) and is left out. The seven others fit within a minute:
+    - Sabah at a sun angle of 10 degrees, which is 50 to 55 min before sunrise in autumn and winter;
+    - Dhuhr 6 min and Maghrib 8 min after the astronomical times, standard Asr, Isha at 14.6 degrees, minutes rounded up.
+  - Sabah is the dawn adhan of the Balkan habit, as in Bosnia (35 min, D-146) and Kosovo (45 min).
+  - The copies cover only September to January. Summer is extrapolated: at 10 degrees Sabah falls 63 min before sunrise in June, against
+    53 min for a fixed gap. Medium confidence.
+  - **Data error noted, not fixed:** the city list has "Cape Town, India" (`IN/cape-town`) at 20.46 N, 85.88 E with 770,000 people. That is
+    Cuttack, Odisha. Its times are right for that place; only the name is wrong. Renaming it touches the city files, groups and reviews,
+    so it is left for a separate change.
+  - Cities by basis: 543 `model`, 15 `stated`, 618 `country`, 361 `convention`.
