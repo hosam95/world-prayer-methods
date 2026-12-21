@@ -1895,7 +1895,6 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Sabah is the dawn adhan of the Balkan habit, as in Bosnia (35 min, D-146) and Kosovo (45 min).
   - The copies cover only September to January. Summer is extrapolated: at 10 degrees Sabah falls 63 min before sunrise in June, against
     53 min for a fixed gap. Medium confidence.
-  - **Data error noted, not fixed:** the city list has "Cape Town, India" (`IN/cape-town`) at 20.46 N, 85.88 E with 770,000 people. That is
-    Cuttack, Odisha. Its times are right for that place; only the name is wrong. Renaming it touches the city files, groups and reviews,
-    so it is left for a separate change.
+  - "Cape Town, India" (`IN/cape-town`) is Cuttack, Odisha. This was already corrected in D-023: `city_corrections.json` renames it in
+    the release and keeps the id, since ids are stable keys. Nothing to change.
   - Cities by basis: 543 `model`, 15 `stated`, 618 `country`, 361 `convention`.
