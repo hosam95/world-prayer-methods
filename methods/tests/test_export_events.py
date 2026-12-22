@@ -22,6 +22,12 @@ class ExportEvents(unittest.TestCase):
             self.assertIn(m["basis"], ("model", "stated", "country", "convention"))
             self.assertTrue(m["source"] or m["basis"] == "convention", r["city_id"])
 
+    def test_every_rule_used_is_explained(self):
+        used = {rule["rule"] for r in self.recs for rule in (r["event_method"]["high_latitude"] or {}).values()
+                if isinstance(rule, dict) and "rule" in rule}
+        self.assertIn("seasonal_curve", used)
+        self.assertLessEqual(used, set(X.RULES))
+
     def test_divided_cities_keep_their_grade_and_no_single_model(self):
         for r in self.recs:
             if r["standing"] == "S4" and len(r["timing_sources"]) > 1:

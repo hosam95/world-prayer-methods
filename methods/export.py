@@ -95,6 +95,22 @@ def q_divided(sj):
     return sj.get("standing") == "S4" and len(sj.get("timing_source_ids") or []) != 1
 
 
+# what each `high_latitude` rule means: the minutes between Fajr and sunrise, or sunset and Isha (highlat.gap)
+RULES = {
+    "how": "each entry gives the gap in minutes between Fajr and the computed sunrise, or between the computed sunset and Isha, plus offset_min if present; it replaces fajr_angle, isha_angle and isha_interval_min. night = computed sunset to sunrise; a and the angle gap = minutes the sun needs to reach `angle` below the horizon. null = the interval if there is one, else the plain angle, at most angle/60 of the night. parameters inside it are already merged into event_method.parameters; table names the timetable the rule was checked against. below_lat: if the city's absolute latitude is under below_lat.lat, use the rules inside below_lat instead (repeat while there is one)",
+    "angle": "the angle gap; the night may never reach it",
+    "angle_based": "the angle gap, at most angle/60 of the night",
+    "night_share": "the angle gap, at most value x night",
+    "interval": "the angle gap, at most value minutes",
+    "ref_share": "the angle gap; where the sun does not reach the angle, the share of the night that the angle has at latitude value on that date",
+    "ref_share_cap": "as ref_share, also used as an upper limit",
+    "moonsighting": "the angle gap, at most the Moonsighting Committee's seasonal minutes (value: null general, ahmer red or abyad white twilight); 1/7 of the night above latitude 55",
+    "seasonal_curve": "value = [a0, c1, s1, c2, s2, ...]: a0 + sum of ck cos(kx) + sk sin(kx), x = 2 pi (days since 2026-01-01) / 365.2422; one number is a constant gap",
+    "window": "value = seasons from..to (MMDD, both included). gap = [a, b, c]: a + b h + c h^2 with h = night minutes / 100. angle: that angle's gap, at most cap minutes, and Isha not after or Fajr not before the clock time until. Outside every season the plain angle applies",
+    "eurotakvim": "the common European timetable of Diyanet; all six times come from methods/eurotakvim.py",
+    "norway": "Norway's joint timetable; all six times come from methods/norway.py"}
+
+
 def event_method(city_id):
     """What an app needs to compute this city's adhan times, as events.py resolves it, with its basis (D-138)."""
     r = E.resolve(city_id)
@@ -169,6 +185,7 @@ def write(version):
                              "country": "another source or table of the same country (methods/data/defaults.json)",
                              "convention": "a regional convention: NO evidence of what local mosques do; show it to users as unverified",
                              "assumed": "values that no source states for this city and that were filled in (D-163); high_latitude means the angle-based rule is used only as a default",
+                             "high_latitude": RULES,
                              "adhan": "where mosques call at another time than the printed one; dated windows are the 2026-2027 season's and need a yearly check",
                              "best_source": "in a divided city (grade D), the best-evidenced of the candidate sources; not a claim that most mosques follow it"},
             "timing_sources": "the source the city follows, or every candidate source in a divided city, with its own grade and validity",

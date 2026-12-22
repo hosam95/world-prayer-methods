@@ -4,12 +4,13 @@
 
 - **No blank values** (D-163): every city has a dawn angle, a night rule and an Asr school. `event_method.assumed` lists
   the values that no source states.
-- 349 cities rest on a convention (was 360): South Korea follows its federation's stated method and Tel Aviv follows Jerusalem.
+- 332 cities rest on a convention (was 360): South Korea follows its federation's stated method and Tel Aviv follows Jerusalem.
 - Southeast Asian countries without a source use their region's median (19.8/18.1); Eritrea and South Sudan use 18/17;
   Mongolia and North Korea get the Hanafi Asr; some territories, Macau and Armenia follow a named place.
 - **New local evidence** (D-164): Georgia uses its Muslim administration's calendar (Diyanet's method), Burkina Faso its
   federation's Ramadan tables, Trinidad and Tobago the Darul Uloom's 2026 table (Hanafi Asr). The Maldives, still an estimate,
   use the table of a local app. Hyderabad follows its own mosque chart (Fajr and Maghrib later).
+- The release file explains every high-latitude rule it uses (`meta.event_method.high_latitude`), so the times can be computed without reading our code.
 - Birmingham, Manchester, Leeds, Glasgow, Liverpool, Leicester, Bristol, Newcastle and Edinburgh follow their own mosques' tables (D-171).
 - Moscow, Saint Petersburg, Nizhny Novgorod, Rostov, Samara, Saratov, Krasnoyarsk and Krasnodar follow their regional muftiates' tables (D-170).
 - Toronto, Ottawa, Calgary, Edmonton and Vancouver follow their own mosques' tables instead of 13/13 (D-169).
