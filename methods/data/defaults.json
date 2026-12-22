@@ -1410,7 +1410,7 @@
    "id": "x1",
    "name": "Islamic Centre of Quebec",
    "basis": "model",
-   "why": "its printed calendar for 2026: Fajr 18 degrees all year; Isha 18 on winter time and 15 on summer time, read on 8 of the 12 months (D-166). It prints both Asr times; the first is used, as elsewhere in Canada",
+   "why": "its printed calendar for 2026: Fajr 18 degrees all year; Isha 18 on winter time and 15 on summer time, read on 8 of the 12 months (D-166). The MAC Centre Laurentien uses 15/15 all year (D-169). It prints both Asr times; the first is used, as elsewhere in Canada",
    "source_url": "https://icqmontreal.com/prayer-times/ICQ-TIMINGS-2026.pdf",
    "table": null,
    "parameters": {
@@ -1538,6 +1538,211 @@
     "asr_school": "standard",
     "offsets_min": {},
     "rounding": "nearest"
+   }
+  },
+  "CA/edmonton": {
+   "id": "x1",
+   "name": "Muslim Association of Canada, Rahma Mosque, Edmonton",
+   "basis": "model",
+   "why": "its table for all of 2026, which the Al Rashid Mosque's months of 2020 to 2026 agree with in winter and at midsummer: 18/17; Fajr at most a quarter of the night in late spring and August, longer at midsummer; Isha 75 min after Maghrib from May to 10 August (D-169)",
+   "source_url": "https://centres.macnet.ca/rahmamosque/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -1,
+     "dhuhr": 1,
+     "asr": 1,
+     "maghrib": 0
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "window",
+     "angle": 18,
+     "value": [
+      {
+       "from": "0420",
+       "to": "0520",
+       "gap": [
+        0,
+        25
+       ]
+      },
+      {
+       "from": "0521",
+       "to": "0722",
+       "gap": [
+        215.9,
+        -20.8
+       ]
+      },
+      {
+       "from": "0723",
+       "to": "0823",
+       "gap": [
+        0,
+        25
+       ]
+      }
+     ]
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 17,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0430",
+       "angle": 17
+      },
+      {
+       "from": "0501",
+       "to": "0810",
+       "gap": [
+        75
+       ]
+      },
+      {
+       "from": "0811",
+       "to": "1231",
+       "angle": 17
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "CA/calgary": {
+   "id": "x1",
+   "name": "Muslim Association of Canada, Al-Salam Centre, Calgary",
+   "basis": "model",
+   "why": "its table for all of 2026: Fajr 90 min before sunrise and Isha 90 min after Maghrib every day; the Islamic Association of North West Calgary prints the same. The Islamic Centre in the south west uses 15/15 with Hanafi Asr (D-169)",
+   "source_url": "https://centres.macnet.ca/alsalamcentre/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": null,
+    "isha_interval_min": 90,
+    "asr_school": "standard",
+    "offsets_min": {},
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "value": [
+      90
+     ],
+     "angle": 15
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "value": [
+      90
+     ],
+     "angle": 15
+    },
+    "table": null
+   }
+  },
+  "CA/toronto": {
+   "id": "x1",
+   "name": "Islamic Foundation of Toronto",
+   "basis": "model",
+   "why": "its yearly sheet: Fajr 15, Isha about 13.5 degrees, Hanafi Asr, every month. Two other Toronto mosques print Hanafi Asr too (D-169)",
+   "source_url": "https://islamicfoundation.ca/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": 13.5,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {},
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "angle",
+     "value": null,
+     "angle": 15
+    },
+    "isha": {
+     "rule": "angle",
+     "value": null,
+     "angle": 13.5
+    },
+    "table": null
+   }
+  },
+  "CA/ottawa": {
+   "id": "x1",
+   "name": "Jami Omar, Ottawa",
+   "basis": "model",
+   "why": "its monthly tables for 8 months of 2026: 15/15 with standard Asr, also at midsummer; the Kanata Muslim Association agrees on the one day read (D-169)",
+   "source_url": "https://www.jamiomar.org/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": 0,
+     "maghrib": 2
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "angle",
+     "value": null,
+     "angle": 15
+    },
+    "isha": {
+     "rule": "angle",
+     "value": null,
+     "angle": 15,
+     "offset_min": 1
+    },
+    "table": null
+   }
+  },
+  "CA/vancouver": {
+   "id": "x1",
+   "name": "British Columbia Muslim Association, Vancouver Branch",
+   "basis": "model",
+   "why": "the branch's times on 11 days in 10 months: 18/15, Fajr at most 0.31 and Isha 0.232 of the night, Hanafi Asr, Dhuhr 10 min after noon. Its Richmond branch prints 18/17 and standard Asr (D-169)",
+   "source_url": "https://org.thebcma.com/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "sunrise": -1,
+     "dhuhr": 10,
+     "maghrib": 7
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "night_share",
+     "value": 0.309,
+     "angle": 18
+    },
+    "isha": {
+     "rule": "night_share",
+     "value": 0.232,
+     "angle": 15
+    },
+    "table": null
    }
   }
  },

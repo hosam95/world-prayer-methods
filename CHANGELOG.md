@@ -10,6 +10,7 @@
 - **New local evidence** (D-164): Georgia uses its Muslim administration's calendar (Diyanet's method), Burkina Faso its
   federation's Ramadan tables, Trinidad and Tobago the Darul Uloom's 2026 table (Hanafi Asr). The Maldives, still an estimate,
   use the table of a local app. Hyderabad follows its own mosque chart (Fajr and Maghrib later).
+- Toronto, Ottawa, Calgary, Edmonton and Vancouver follow their own mosques' tables instead of 13/13 (D-169).
 - Montreal and Winnipeg follow their own mosques' tables; Japan outside Tokyo uses standard Asr; Senegal uses its fixed Dhuhr and Asr (D-166).
 - Nigeria outside Abuja, and nine countries around it, use 18/17; Côte d'Ivoire has its fixed Dhuhr and Asr (D-167).
 - Ukraine: Fajr is 100 minutes before the printed sunrise all year, as its calendar prints; up to 43 minutes later in summer (D-168).

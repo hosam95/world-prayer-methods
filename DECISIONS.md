@@ -2067,3 +2067,15 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - The second body, Umma, prints about 15 degrees without a limit. The cities stay with DUMU, as before.
   - **Hungary** unchanged: the only monthly tables found are from 2008-2009 and their publisher calls them its older calculation. **Crimea** (Simferopol) is not in our list.
   - Nothing printed was found for the summers of northern Italy, Moldova, Mongolia, Harbin, Urumqi, Punta Arenas, Ushuaia, or US cities at 45 degrees and north of it.
+- **D-169** (2026-12-22) **Canada's large cities follow their own mosques.** All provisional. None of the timetables found uses the 13/13 the Fiqh Council of North America suggests, which these cities had.
+  - **Toronto:** Islamic Foundation's yearly sheet, 15/13.5 with Hanafi Asr, 35 days within 1 min (its 1 March is printed in summer time and is left out). Two other mosques print Hanafi Asr.
+  - **Ottawa:** Jami Omar, 15/15 standard, 24 days within 2 min, midsummer included.
+  - **Edmonton:** MAC Rahma, 18/17 standard with its own summer rules, 365 days within 4 min. The Al Rashid Mosque agrees except for Isha in April and from August to mid-September, where it is
+    14 to 70 min earlier (its pages for those months are from 2020 to 2025).
+  - **Calgary** is divided: two bodies use 90 min for both Fajr and Isha with standard Asr (chosen: a full year of 2026, within 2 min except 13 days of Isha in March), the
+    Islamic Centre in the south west 15/15 with Hanafi Asr (2025).
+  - **Vancouver:** the BC Muslim Association's Vancouver Branch, 18/15 with Hanafi Asr, 11 days within 3 min and one Isha 6. The data behind its page is from 2022; the Richmond branch prints 18/17
+    and standard Asr for December 2026.
+  - **Montreal** is divided too: the MAC Centre Laurentien uses 15/15 all year. The Islamic Centre of Quebec stays (D-166), so Fajr is 18 to 40 min earlier than at the other mosque.
+  - **Senegal:** 99 weekly cards of 2024 to 2026 fix the change between Takussan 16:45 and 17:00 to 20 October and 20 February; the other times fit within 6 min, except one evident misprint.
+  - **Japan:** nothing new; Yokohama's prayer times allow either Asr school.
