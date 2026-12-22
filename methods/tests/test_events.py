@@ -152,6 +152,15 @@ class Events(unittest.TestCase):
         self.assertEqual((e["dhuhr"], e["asr"]), ("13:00", "16:00"))
         self.assertEqual([E.resolve(x)["parameters"]["fajr_angle"] for x in ("NG/abuja", "NG/kano", "NE/niamey")], [19.5, 18, 18])
 
+    def test_ukraine_all_year(self):
+        """D-168: printed days of DUMU's Kyiv calendar for 2026."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        for day, printed in (("2026-01-01", "06:09 07:49 12:06 13:53 16:14 17:44"), ("2026-05-11", "03:27 05:07 12:59 17:08 20:42 22:12"),
+                             ("2026-06-21", "02:56 04:36 13:04 17:25 21:24 23:04"), ("2026-09-21", "04:54 06:34 12:56 16:16 19:07 20:37")):
+            e = E.events("UA/kyiv-kiev", day)
+            for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
+                self.assertLessEqual(abs(mins(e[k]) - mins(p)), 3, (day, k))
+
     def test_mosque_tables_of_canada_and_japan(self):
         """D-166: printed days of the Islamic Centre of Quebec, the Manitoba Islamic Association and Nagoya Mosque."""
         mins = lambda s: int(s[:2]) * 60 + int(s[3:])

@@ -292,7 +292,60 @@
   },
   "UA": {
    "id": "a1",
-   "why": "the only measured table"
+   "why": "the Kyiv calendar of 2026, all 365 days: Fajr is always 100 min before the printed sunrise, Isha 90 min after Maghrib and 100 from June to August (D-168)",
+   "source_url": "https://islam.ua/images/kalendar-namazov/Calendar_2026/print/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 17.9,
+    "isha_angle": null,
+    "isha_interval_min": 99,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -9,
+     "dhuhr": 5,
+     "asr": 5,
+     "maghrib": 9
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "value": [
+      109
+     ],
+     "angle": 17.9
+    },
+    "isha": {
+     "rule": "window",
+     "value": [
+      {
+       "from": "0101",
+       "to": "0527",
+       "gap": [
+        99
+       ]
+      },
+      {
+       "from": "0528",
+       "to": "0904",
+       "gap": [
+        110
+       ]
+      },
+      {
+       "from": "0905",
+       "to": "1231",
+       "gap": [
+        99
+       ]
+      }
+     ],
+     "angle": 18
+    },
+    "table": null
+   },
+   "basis": "model"
   },
   "CA": {
    "id": "a2",

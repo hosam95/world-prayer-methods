@@ -2060,3 +2060,10 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Niger, Benin, Chad, Cameroon, Central African Republic, Gabon, Congo, Equatorial Guinea, São Tomé** stood on Nigeria's 19.5 and follow it to 18/17. Still estimates: a search of
     scanned newspapers and radio found no timetable for them.
   - **Côte d'Ivoire:** Dhuhr 13:00 and Asr 16:00, the clock times the weekly Islam Info printed for 15 years; the start times stay CODISS's.
+- **D-168** (2026-12-22) **Ukraine, summer nights.** Provisional.
+  - The Mufti's (DUMU) Kyiv calendar for 2026 has Fajr exactly 100 min before its sunrise on all 365 days; Isha is 90 min after Maghrib, rising to 100 from late May to early September.
+    We had fitted 17.9 degrees on two March days, up to 43 min too early in summer. The new rule: all of Kyiv's year within 3 min, except Isha on the changeover days (up to 7).
+    Lviv's own calendar: within 9 min (its winter sunrise is earlier than ours). The calendars of Odesa, Kharkiv and Dnipro exist but the site now shows a bot check, so they were not read.
+  - The second body, Umma, prints about 15 degrees without a limit. The cities stay with DUMU, as before.
+  - **Hungary** unchanged: the only monthly tables found are from 2008-2009 and their publisher calls them its older calculation. **Crimea** (Simferopol) is not in our list.
+  - Nothing printed was found for the summers of northern Italy, Moldova, Mongolia, Harbin, Urumqi, Punta Arenas, Ushuaia, or US cities at 45 degrees and north of it.
