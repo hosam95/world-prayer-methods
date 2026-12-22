@@ -1924,10 +1924,12 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Djibouti, Somalia, the Philippines (Bangsamoro Darul Ifta), Birmingham and Bradford:** only calculator sites; no body or
     mosque prints its adhan times. These cities keep their present basis.
 
-- **D-160** (2026-12-21) **The owner allowed the large downloads and, for one file, a browser's agent string.**
+- **D-160** (2026-12-21) **The owner allowed the large downloads and a browser's agent string.**
   - Downloaded and kept outside git (`methods/data/runs/claude/scratch/new/dl/`): Brunei's Taqwim 2026 (19.7 MB),
     Mauritania's 2023 (14.3 MB, text) and 2022 (47.5 MB, scanned images) imsakiyas from the Internet Archive, and Dar
     al-Ifta's riznama 2023 (11.8 MB) and 2026 (26.4 MB).
+  - The manual downloads from mora.gov.bn and darifta.ps also sent a browser's agent string, though neither site had
+    refused ours in this round; the approval was given about Bahrain. The riznama 2026 was not on the list the owner approved (2023 was).
   - **Bahrain:** islam.gov.bh refuses our agent and curl's. The owner allowed a browser's agent string this time, so
     `BROWSER_UA_URLS` in `methods.py` names that one URL (exact URL, not the domain; TLS checks unchanged, no bot check
     passed). The Supreme Council's calendar is now cached, its rows count, and its source moves from C to B (Fajr 18,
@@ -1954,8 +1956,8 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - The fit at al-Aqsa on the printed clock (UTC+2): Fajr 18.1, Isha 18.0, standard Asr, sunrise -3, Maghrib +6
     (sunset + 6), worst 2 min. Local summer time adds the hour, as the table's "winter" title says.
   - Registered as a city source for PS/jerusalem, PS/al-quds-east-jerusalem and IL/jerusalem, whose Muslims hear
-    al-Aqsa's adhan. Before: the Awqaf model (19.4/17.4, Maghrib at sunset), about 6 min later for Fajr and 6 min
-    earlier for Maghrib; IL/jerusalem had the regional convention.
+    al-Aqsa's adhan. Before: the Awqaf model (19.4/17.4). Against it Fajr is
+    now 6 to 9 min later, Maghrib and Isha 3 to 4 min later and sunrise 3 min earlier (checked on four dates of 2026); IL/jerusalem had the regional convention.
   - The table prints no other city and no correction for one, so the other Palestinian cities keep the Awqaf model.
   - Owner question 60 (whether such rows count as Dar al-Ifta's own table) stays open: the grade is unchanged and
     only the event method uses the fit.

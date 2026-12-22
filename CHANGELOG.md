@@ -26,7 +26,7 @@
 - Bangladesh's adhan times come from the Islamic Foundation's Dhaka schedule: Dhuhr 12:45, Isha about 26 min after its start (D-158).
 - Every city was checked every 61 days to December 2036: no missing time (D-152).
 - Brunei: two misprints in the ministry's online table, found with its printed 2026 Taqwim, no longer skew the fit (Dhuhr was about 4 min early all year); Bahrain's official calendar now counts (D-160).
-- Jerusalem follows the al-Aqsa perpetual timing that Palestine's Dar al-Ifta prints and approves: Fajr about 6 min earlier and Maghrib 6 min after sunset (D-161).
+- Jerusalem follows the al-Aqsa perpetual timing that Palestine's Dar al-Ifta prints and approves: Fajr 6 to 9 min later and Maghrib about 3 min later than before (D-161).
 
 ## 0.3.0 (2026-12-07): standing x reproduction grades
 
