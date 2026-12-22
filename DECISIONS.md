@@ -2090,3 +2090,15 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Krasnodar**: the regional body's booklet of 2014, computed for Maykop, with the 4 to 5 min it prints for Krasnodar. Within 8 min. The oldest of these sources.
   - Asr in St Petersburg, Nizhny Novgorod, Rostov, Krasnoyarsk and Krasnodar follows no school's shadow rule; it is stored as minutes after the computed time per part of the month.
   - The other Russian cities keep the Central Spiritual Administration's method: no table of their muftiates was found. Vladikavkaz is not in our list.
+- **D-171** (2026-12-22) **Great Britain: nine cities follow their own mosques.** All provisional. Most of them had 18/15 from a national statement; none of eleven mosques with a year table prints it.
+  London keeps its unified timetable. One mosque stands for a city, and other mosques there may differ.
+  - **Bristol** (Greenbank, 2027, 365 days within 2 min): 15/15, Isha at most a seventh of the night, as printed on it; Hanafi. **Leicester** (Islamic Centre, 2026, 365 days within 8 min): 14.5, much the same summer
+    Isha; Hanafi. **Birmingham** (Central Mosque, 2026, 365 days within 6 min): Hanafi, both gaps stored as yearly waves; chosen over Green Lane Mosque (standard Asr, Fajr about 15) because
+    its table is complete and most of the city's Muslims come from Hanafi countries (our inference, not a count).
+  - **Liverpool** (Abdullah Quilliam, 10 months of 2026, within 5 min), **Newcastle** (Central Mosque, 365 days within 5 min), **Leeds** (Grand Mosque, 72 days of 2027 within 6 min): standard Asr, no single angle fits, yearly waves.
+  - **Glasgow** (Central Mosque, 2026): 17.5/18, Fajr never before 01:33; within 7 min except Fajr on a few days in early May and August (12). **Edinburgh** (2026): 18/17, a third of the night in summer; within 9 min.
+  - **Manchester** (Central Mosque): only 5 months were found; within 9 min on those, the others are filled in from the same pattern.
+  - Not followed: three days in March when Glasgow's page and one in October when Leeds's page change the clocks early.
+  - **Nottingham and Sheffield:** no table found; they take Leicester's method, as an estimate from the same country. Guernsey and Jersey now follow London, the Isle of Man Liverpool.
+  - Cardiff's timetable was found too, but the city is not in our list.
+  - `highlat.py`'s `window` can now hold a season's own angle, a limit in minutes, or a clock time that Isha may not pass and Fajr not precede (`until`).

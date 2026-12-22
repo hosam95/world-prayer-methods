@@ -2162,6 +2162,745 @@
     },
     "table": null
    }
+  },
+  "GB/glasgow": {
+   "id": "x1",
+   "name": "Glasgow Central Mosque",
+   "basis": "model",
+   "why": "its calendar for all of 2026: Fajr 17.5 degrees and never before 01:33 (5 May to 8 August); Isha 18 in winter, one hour or a little more from May to mid August; standard Asr (D-171)",
+   "source_url": "https://centralmosque.co.uk/wp-admin/admin-ajax.php?action=get_monthly_timetable&month=1",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 17.5,
+    "isha_angle": 18,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -5,
+     "dhuhr": 6,
+     "maghrib": 7
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "window",
+     "angle": 17.5,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0504",
+       "angle": 17.5
+      },
+      {
+       "from": "0505",
+       "to": "0808",
+       "angle": 18,
+       "until": "01:33"
+      },
+      {
+       "from": "0809",
+       "to": "0831",
+       "angle": 18
+      },
+      {
+       "from": "0901",
+       "to": "1231",
+       "angle": 17.5
+      }
+     ]
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 18,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0317",
+       "angle": 18
+      },
+      {
+       "from": "0318",
+       "to": "0430",
+       "gap": [
+        -83,
+        28.7
+       ]
+      },
+      {
+       "from": "0501",
+       "to": "0531",
+       "gap": [
+        66
+       ]
+      },
+      {
+       "from": "0601",
+       "to": "0731",
+       "gap": [
+        58.5
+       ]
+      },
+      {
+       "from": "0801",
+       "to": "0815",
+       "gap": [
+        67
+       ]
+      },
+      {
+       "from": "0816",
+       "to": "0913",
+       "gap": [
+        -162,
+        43.2
+       ]
+      },
+      {
+       "from": "0914",
+       "to": "1231",
+       "angle": 18
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "GB/bristol": {
+   "id": "x2",
+   "name": "Greenbank Masjid (Easton Islami Darasgah)",
+   "basis": "model",
+   "why": "its calendar for all of 2027, which prints the rule: Fajr 15 degrees; Isha 15 degrees or a seventh of the night, whichever is earlier; Hanafi Asr (D-171)",
+   "source_url": "https://display.greenbankbristol.org/api/timetable?year=2027&month=1&style=bwphoto",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "dhuhr": 5,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "angle",
+     "value": null,
+     "angle": 15
+    },
+    "isha": {
+     "rule": "night_share",
+     "value": 0.1465,
+     "angle": 15
+    },
+    "table": null
+   }
+  },
+  "GB/leicester": {
+   "id": "x3",
+   "name": "The Islamic Centre Leicester",
+   "basis": "model",
+   "why": "its calendars for all of 2026: Fajr 14.5 degrees and at most 138 min; Isha the same in winter and about a seventh of the night in summer; Hanafi Asr (D-171)",
+   "source_url": "https://www.islamiccentre.org/timetables/jan2026.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 14.5,
+    "isha_angle": 14.5,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "sunrise": -3,
+     "dhuhr": 3,
+     "asr": 3,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "window",
+     "angle": 14.5,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0521",
+       "angle": 14.5
+      },
+      {
+       "from": "0522",
+       "to": "0728",
+       "gap": [
+        138
+       ]
+      },
+      {
+       "from": "0729",
+       "to": "1231",
+       "angle": 14.5
+      }
+     ]
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 14.5,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0331",
+       "angle": 14.5
+      },
+      {
+       "from": "0401",
+       "to": "0520",
+       "gap": [
+        0,
+        14.1
+       ]
+      },
+      {
+       "from": "0521",
+       "to": "0722",
+       "gap": [
+        137.4,
+        -15
+       ]
+      },
+      {
+       "from": "0723",
+       "to": "0909",
+       "gap": [
+        0,
+        14.4
+       ]
+      },
+      {
+       "from": "0910",
+       "to": "1231",
+       "angle": 14.5
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "GB/leeds": {
+   "id": "x4",
+   "name": "Leeds Grand Mosque",
+   "basis": "model",
+   "why": "its calendar for all of 2027: Fajr and Isha 18 degrees in winter, falling to 67 to 80 min in summer, stored as a yearly wave; standard Asr (D-171)",
+   "source_url": "https://leedsgrandmosque.com/prayer-times/?date=2027-01-01",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -3,
+     "dhuhr": 0,
+     "maghrib": 2
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "angle": 18,
+     "value": [
+      95.9,
+      30.5,
+      -3.8,
+      7.4,
+      -3.0,
+      -2.0,
+      1.4
+     ]
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "angle": 18,
+     "value": [
+      96.0,
+      30.6,
+      -3.5,
+      6.9,
+      -3.5,
+      -1.8,
+      1.2
+     ]
+    },
+    "table": null
+   }
+  },
+  "GB/birmingham": {
+   "id": "x5",
+   "name": "Birmingham Central Mosque",
+   "basis": "model",
+   "why": "its calendar for all of 2026: Fajr about 13 to 14.5 degrees, Isha 60 min in summer to 100 in winter, stored as yearly waves; Hanafi Asr. Green Lane Mosque has about 15 degrees and standard Asr (D-171)",
+   "source_url": "https://centralmosque.org.uk/wp-admin/admin-ajax.php",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 13.5,
+    "isha_angle": 14,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "sunrise": -1,
+     "dhuhr": 5
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "angle": 13.5,
+     "value": [
+      100.6,
+      -21.2,
+      1.4,
+      11.7,
+      -3.2,
+      -2.2,
+      -0.2
+     ]
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "angle": 14,
+     "value": [
+      79.4,
+      21.0,
+      -2.8,
+      0.0,
+      1.3,
+      -0.1,
+      -0.6
+     ]
+    },
+    "table": null
+   }
+  },
+  "GB/liverpool": {
+   "id": "x6",
+   "name": "Abdullah Quilliam Society",
+   "basis": "model",
+   "why": "its calendars for 10 months of 2026: Isha 80 min after Maghrib all year; Fajr 95 to 131 min before sunrise, stored as a yearly wave; standard Asr (D-171)",
+   "source_url": "https://www.abdullahquilliam.org/wp-content/uploads/2026/MM/AQS_<Month>_2026_Prayer_TT.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 16,
+    "isha_angle": null,
+    "isha_interval_min": 83,
+    "asr_school": "standard",
+    "offsets_min": {
+     "dhuhr": 5,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "angle": 16,
+     "value": [
+      111.5,
+      -5.1,
+      -1.9,
+      11.6,
+      -4.3,
+      -0.8,
+      1.0
+     ]
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "value": [
+      83
+     ],
+     "angle": 15
+    },
+    "table": null
+   }
+  },
+  "GB/manchester": {
+   "id": "x7",
+   "name": "Manchester Central Mosque & Islamic Cultural Centre (Jamiat ul Muslimin)",
+   "basis": "model",
+   "why": "its calendars for April, July and September 2025 and October and December 2026: Fajr 18 degrees, in midsummer the middle of the night; Isha 18 in winter, 15 otherwise and never after 22:30 in summer; Hanafi Asr. The other months follow the same pattern but were not seen (D-171)",
+   "source_url": "https://manchestercentralmosque.org/wp-content/uploads/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {},
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "night_share",
+     "value": 0.5,
+     "angle": 18
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 15,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0315",
+       "angle": 18
+      },
+      {
+       "from": "0316",
+       "to": "0410",
+       "angle": 15
+      },
+      {
+       "from": "0411",
+       "to": "0430",
+       "gap": [
+        108
+       ]
+      },
+      {
+       "from": "0501",
+       "to": "0815",
+       "angle": 15,
+       "until": "22:30"
+      },
+      {
+       "from": "0816",
+       "to": "1009",
+       "angle": 15
+      },
+      {
+       "from": "1010",
+       "to": "1231",
+       "angle": 18
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "GB/edinburgh": {
+   "id": "x8",
+   "name": "King Fahad Mosque & Islamic Centre of Edinburgh",
+   "basis": "model",
+   "why": "its calendars for 2026: 18/17 with standard Asr, and a third of the night from Maghrib to Fajr shared out from 5 May to 8 August (D-171)",
+   "source_url": "https://edmosque.org/prayer-times/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "dhuhr": 2,
+     "maghrib": 2
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "window",
+     "angle": 18,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0504",
+       "angle": 18
+      },
+      {
+       "from": "0505",
+       "to": "0808",
+       "gap": [
+        0,
+        19
+       ]
+      },
+      {
+       "from": "0809",
+       "to": "1231",
+       "angle": 18
+      }
+     ]
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 17,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0420",
+       "angle": 17
+      },
+      {
+       "from": "0421",
+       "to": "0504",
+       "gap": [
+        -248,
+        68.3
+       ]
+      },
+      {
+       "from": "0505",
+       "to": "0808",
+       "gap": [
+        0,
+        18.3
+       ]
+      },
+      {
+       "from": "0809",
+       "to": "0818",
+       "gap": [
+        -363,
+        90
+       ]
+      },
+      {
+       "from": "0819",
+       "to": "0830",
+       "gap": [
+        133
+       ]
+      },
+      {
+       "from": "0831",
+       "to": "1231",
+       "angle": 17
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "GB/newcastle-upon-tyne": {
+   "id": "x9",
+   "name": "Newcastle Central Mosque",
+   "basis": "model",
+   "why": "its yearly table: Fajr 94 to 122 min before sunrise and Isha 69 to 102 min after Maghrib, stored as yearly waves; standard Asr (D-171)",
+   "source_url": "https://www.newcastlecentralmosque.com/api/prayer-time",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 14,
+    "isha_angle": 13,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "dhuhr": 1,
+     "maghrib": 2
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "angle": 14,
+     "value": [
+      103.8,
+      -8.0,
+      0.5,
+      7.3,
+      -2.7,
+      -0.7,
+      0.3
+     ]
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "angle": 13,
+     "value": [
+      83.8,
+      11.9,
+      -3.2,
+      4.9,
+      -2.0,
+      -1.8,
+      1.0
+     ]
+    },
+    "table": null
+   }
+  },
+  "GB/nottingham": {
+   "id": "x3",
+   "name": "The Islamic Centre Leicester",
+   "basis": "country",
+   "why": "no table of its own was found: the Islamic Centre Leicester's method, whose angle and summer Isha are typical of the English mosques measured (D-171)",
+   "source_url": "https://www.islamiccentre.org/timetables/jan2026.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 14.5,
+    "isha_angle": 14.5,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "sunrise": -3,
+     "dhuhr": 3,
+     "asr": 3,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "window",
+     "angle": 14.5,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0521",
+       "angle": 14.5
+      },
+      {
+       "from": "0522",
+       "to": "0728",
+       "gap": [
+        138
+       ]
+      },
+      {
+       "from": "0729",
+       "to": "1231",
+       "angle": 14.5
+      }
+     ]
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 14.5,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0331",
+       "angle": 14.5
+      },
+      {
+       "from": "0401",
+       "to": "0520",
+       "gap": [
+        0,
+        14.1
+       ]
+      },
+      {
+       "from": "0521",
+       "to": "0722",
+       "gap": [
+        137.4,
+        -15
+       ]
+      },
+      {
+       "from": "0723",
+       "to": "0909",
+       "gap": [
+        0,
+        14.4
+       ]
+      },
+      {
+       "from": "0910",
+       "to": "1231",
+       "angle": 14.5
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "GB/sheffield": {
+   "id": "x3",
+   "name": "The Islamic Centre Leicester",
+   "basis": "country",
+   "why": "no table of its own was found: the Islamic Centre Leicester's method, whose angle and summer Isha are typical of the English mosques measured (D-171)",
+   "source_url": "https://www.islamiccentre.org/timetables/jan2026.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 14.5,
+    "isha_angle": 14.5,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "sunrise": -3,
+     "dhuhr": 3,
+     "asr": 3,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "window",
+     "angle": 14.5,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0521",
+       "angle": 14.5
+      },
+      {
+       "from": "0522",
+       "to": "0728",
+       "gap": [
+        138
+       ]
+      },
+      {
+       "from": "0729",
+       "to": "1231",
+       "angle": 14.5
+      }
+     ]
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 14.5,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0331",
+       "angle": 14.5
+      },
+      {
+       "from": "0401",
+       "to": "0520",
+       "gap": [
+        0,
+        14.1
+       ]
+      },
+      {
+       "from": "0521",
+       "to": "0722",
+       "gap": [
+        137.4,
+        -15
+       ]
+      },
+      {
+       "from": "0723",
+       "to": "0909",
+       "gap": [
+        0,
+        14.4
+       ]
+      },
+      {
+       "from": "0910",
+       "to": "1231",
+       "angle": 14.5
+      }
+     ]
+    },
+    "table": null
+   }
   }
  },
  "like": {
@@ -2203,19 +2942,19 @@
    "why": "United States territory: the country's method"
   },
   "GG": {
-   "city": "GB/bristol",
+   "city": "GB/london",
    "basis": "convention",
    "offsets": true,
    "why": "British Crown dependency beside Great Britain: the method used there"
   },
   "JE": {
-   "city": "GB/bristol",
+   "city": "GB/london",
    "basis": "convention",
    "offsets": true,
    "why": "British Crown dependency beside Great Britain: the method used there"
   },
   "IM": {
-   "city": "GB/bristol",
+   "city": "GB/liverpool",
    "basis": "convention",
    "offsets": true,
    "why": "British Crown dependency beside Great Britain: the method used there"

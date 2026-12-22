@@ -168,6 +168,33 @@ class Events(unittest.TestCase):
         self.assertEqual((e["dhuhr"], e["asr"]), ("13:00", "16:00"))
         self.assertEqual([E.resolve(x)["parameters"]["fajr_angle"] for x in ("NG/abuja", "NG/kano", "NE/niamey")], [19.5, 18, 18])
 
+    def test_british_mosques(self):
+        """D-171: midsummer and midwinter days printed by one mosque per city."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        for cid, day, printed in (
+                ("GB/glasgow", "2026-06-21", "01:33 04:26 13:25 17:51 22:13 23:03"),
+                ("GB/glasgow", "2026-12-21", "06:29 08:40 12:21 13:33 15:52 18:06"),
+                ("GB/bristol", "2027-06-21", "01:30 04:53 13:17 18:50 - 22:36"),
+                ("GB/bristol", "2027-12-21", "06:29 08:12 12:14 14:18 - 17:48"),
+                ("GB/leicester", "2026-06-21", "02:22 04:37 13:09 18:50 - 22:46"),
+                ("GB/leicester", "2026-12-21", "06:29 08:11 12:06 14:09 - 17:35"),
+                ("GB/leeds", "2027-06-21", "03:15 04:32 13:08 17:36 21:44 23:01"),
+                ("GB/leeds", "2027-12-21", "06:10 08:19 12:05 13:33 15:50 18:00"),
+                ("GB/birmingham", "2026-06-21", "02:30 04:44 13:14 18:49 21:34 22:34"),
+                ("GB/birmingham", "2026-12-21", "06:46 08:16 12:10 14:09 15:55 17:35"),
+                ("GB/liverpool", "2026-06-21", "02:31 04:43 13:19 17:41 21:47 23:07"),
+                ("GB/liverpool", "2026-12-21", "06:27 08:25 12:15 13:40 15:57 17:17"),
+                ("GB/manchester", "2025-07-11", "01:14 04:54 13:15 18:51 21:34 22:30"),
+                ("GB/manchester", "2026-12-21", "06:11 08:23 12:07 14:05 15:51 18:03"),
+                ("GB/edinburgh", "2026-06-21", "03:12 04:26 13:17 17:47 22:05 23:14"),
+                ("GB/edinburgh", "2026-12-21", "06:20 08:42 12:13 13:28 15:42 17:54"),
+                ("GB/newcastle-upon-tyne", "2026-06-21", "02:24 04:27 13:09 17:39 21:51 23:13"),
+                ("GB/newcastle-upon-tyne", "2026-12-21", "06:46 08:29 12:05 13:27 15:41 17:22")):
+            e = E.events(cid, day)
+            for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
+                if p != "-":
+                    self.assertLessEqual(abs(mins(e[k]) - mins(p)), 5, (cid, day, k))
+
     def test_russian_regions(self):
         """D-170: midsummer and midwinter days printed by the regional muftiates."""
         mins = lambda s: int(s[:2]) * 60 + int(s[3:])
