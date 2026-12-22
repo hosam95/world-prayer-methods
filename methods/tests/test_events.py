@@ -129,6 +129,27 @@ class Events(unittest.TestCase):
                 t = E.start_times(r, day, c["lat"], c["lon"], c["tz"], False)
                 self.assertGreaterEqual(t["maghrib"], t["sunset"] - 0.01, cid)
 
+    def test_countries_added_from_local_tables(self):
+        """D-164: rows printed by the Georgian administration (2019) and Darul Uloom Trinidad (2026)."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        rows = (("GE/tbilisi", 41.64, 41.64, "2019-05-06", "04:13 05:58 13:15 17:08 20:23 21:58"),   # Adjara, at Batumi
+                ("GE/tbilisi", 41.64, 41.64, "2019-06-03", "03:33 05:34 13:16 17:17 20:49 22:39"),
+                ("TT/port-of-spain", None, None, "2026-01-01", "05:09 06:24 12:15 16:18 17:58 19:11"),
+                ("TT/port-of-spain", None, None, "2026-12-31", "05:08 06:24 12:14 16:17 17:58 19:10"))
+        for cid, lat, lon, day, printed in rows:
+            c = E._data()[2][cid]
+            t = E.start_times(E.resolve(cid), day, lat or c["lat"], lon or c["lon"], c["tz"], False)
+            for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
+                self.assertLessEqual(abs(t[k] - mins(p)), 3.5 if (cid, k) == ("GE/tbilisi", "fajr") else 1.5, (cid, day, k))
+
+    def test_burkina_dawn(self):
+        """D-164: end of eating in Ramadan; the prayer 15 min later in the rest of the year."""
+        r = E.resolve("BF/ouagadougou")
+        self.assertEqual(r["assumed"], ["asr_school", "isha"])
+        f = lambda ramadan: E.events("BF/ouagadougou", "2025-03-05", ramadan)["fajr"]
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        self.assertEqual(mins(f(False)) - mins(f(True)), 15)
+
 
 if __name__ == "__main__":
     unittest.main()

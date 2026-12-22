@@ -1995,3 +1995,21 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     `high_latitude` marks cities from 48 degrees where the angle-based rule is only our default.
   - Grades are unchanged: an assumption is not evidence. Script: `methods/loo_defaults.py`.
   - Cities by basis now: 546 `model`, 15 `stated`, 627 `country`, 349 `convention`.
+- **D-164** (2026-12-22) **Search round for local timetables, part 1.** Searchers looked for tables in places that rest on an estimate;
+  every table used below was recomputed. All provisional.
+  - **Georgia** (was 18/17 without minutes): three regional Ramadan 2019 calendars of the Administration of Muslims of All Georgia are
+    Diyanet's method. Batumi and Akhaltsikhe fit within 1 min, the first column (imsak) within 3. Kvemo Kartli, the region next
+    to Tbilisi, is mostly Adjara's table minus 10 min, so it is up to 5 min off. The calendars are old and no calendar for Tbilisi was found.
+  - **Burkina Faso** (was 18/17): the federation FAIB prints only imsak and iftar. Over 330 printed days (6 years of Ouagadougou, 5 other
+    towns of our list) imsak fits 16.5 degrees: median 0, mean error 3 min, extremes about 10, because the tables move in blocks of days
+    and differ between years. Maghrib is sunset + 2 in the median. FAIB prints that the dawn prayer is 15 min after imsak. So the event
+    is the end of eating in Ramadan (nobody should eat past it) and 15 min later otherwise. When the adhan is called within these
+    15 min is not printed. Isha and Asr are assumed.
+  - **Trinidad and Tobago** (was 18/17, standard Asr): the Darul Uloom's table for 2026 is 18/18, noon + 5, sunset + 3; 28 days fit
+    within 1 min. Its congregation prays Asr at the second shadow length, 50 to 75 min later than before. It is one Hanafi
+    institute; tables of the other bodies were unreachable.
+  - **Maldives** (was Sri Lanka's method): 19/19, noon + 4, sunset + 2, from a copy of a local app's table. The basis stays `convention`:
+    the link to the ministry is unconfirmed and its site refuses automated reading.
+  - **Mexico** unchanged: a mosque site in Guadalajara states 18/17 with standard Asr, a small centre in Mexico City uses 15/15.
+  - Not used: salaahtimes.co.za (publisher unnamed, looks like calculator output), single times from news items, tables made abroad.
+  - `sources` entries in `defaults.json` may name `assumed` values.

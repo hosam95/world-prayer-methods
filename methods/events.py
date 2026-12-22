@@ -85,6 +85,9 @@ def resolve(city_id):
         assumed.append("asr_school")
     elif r["basis"] == "convention":
         assumed.append("asr_school")
+    entry = _data()[1]["sources"].get(city_id.split("/")[0]) or {}
+    if r["basis"] == "country":                 # values a printed table lacks, named in defaults.json (D-164)
+        assumed += [k for k in entry.get("assumed") or [] if k not in assumed]
     c = _data()[2].get(city_id)
     if c and abs(c["lat"]) >= HIGH_LAT and not r["high_latitude"] and p.get("formula") not in WHOLE_DAY:
         assumed.append("high_latitude")
@@ -139,7 +142,8 @@ def _resolve(city_id):
                     name=r["name"] if like["basis"] == "country" else f"{like['why']} ({r['name']})")
     name = next((c for c, isos in defaults["regions"].items() if iso2 in isos), defaults["default"])
     params = {k: defaults["conventions"][name].get(k) for k in KEYS}
-    params.update(measured(auths.get(best)))
+    own = measured(auths.get(best))
+    params.update(own, offsets_min={**(params["offsets_min"] or {}), **own["offsets_min"]})
     out = answer("convention", None, params)
     return dict(out, name=defaults["conventions"][name]["why"], adhan=A.rules_for(rules, f"{iso2}.{best}", city_id))
 

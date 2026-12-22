@@ -6,7 +6,10 @@
   the values that no source states.
 - 349 cities rest on a convention (was 360): South Korea follows its federation's stated method and Tel Aviv follows Jerusalem.
 - Southeast Asian countries without a source use their region's median (19.8/18.1); Eritrea and South Sudan use 18/17;
-  Mongolia and North Korea get the Hanafi Asr; some territories, Macau, the Maldives and Armenia follow a named place.
+  Mongolia and North Korea get the Hanafi Asr; some territories, Macau and Armenia follow a named place.
+- **New local evidence** (D-164): Georgia uses its Muslim administration's calendar (Diyanet's method), Burkina Faso its
+  federation's Ramadan tables, Trinidad and Tobago the Darul Uloom's 2026 table (Hanafi Asr). The Maldives, still an estimate,
+  use the table of a local app.
 
 ## 0.4.0 (2026-12-22): a time for every prayer
 

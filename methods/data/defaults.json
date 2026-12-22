@@ -88,6 +88,24 @@
      "quote": null
     }
    ]
+  },
+  "maldives": {
+   "fajr_angle": 19,
+   "isha_angle": 19,
+   "asr_school": "standard",
+   "offsets_min": {
+    "sunrise": -2,
+    "dhuhr": 4,
+    "asr": 0,
+    "maghrib": 2
+   },
+   "why": "fit of the table inside a Maldivian prayer app (salatmv), within 1 min; its link to the ministry is not confirmed, so this stays an estimate (D-164)",
+   "evidence": [
+    {
+     "source_url": "https://github.com/WovenCoast/mv-prayertimes",
+     "quote": "This package uses a JSON replicate of the database used in the salatmv app."
+    }
+   ]
   }
  },
  "default": "mwl",
@@ -169,6 +187,9 @@
   "east_asia_hanafi": [
    "KP",
    "MN"
+  ],
+  "maldives": [
+   "MV"
   ]
  },
  "sources": {
@@ -852,6 +873,61 @@
     "asr_school": null,
     "offsets_min": {}
    }
+  },
+  "GE": {
+   "id": "a1",
+   "why": "the Administration of Muslims of All Georgia's own Ramadan 2019 calendars for Adjara, Samtskhe-Javakheti and Kvemo Kartli: Diyanet's method. Batumi and Akhaltsikhe within 1 min except the first column, imsak, within 3; Kvemo Kartli up to 5 min off, because its table is Adjara's moved by a constant 10 min (D-164)",
+   "source_url": "https://marneulifm.ge/az/haqqimizda/komanda",
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -7,
+     "dhuhr": 5,
+     "asr": 4,
+     "maghrib": 7
+    },
+    "rounding": "nearest",
+    "sun_epoch": "day_start"
+   }
+  },
+  "BF": {
+   "id": "a1",
+   "why": "FAIB's Ramadan tables 2021 to 2026 (Ouagadougou) and 2026 (6 towns): end of eating fits 16.5 degrees (median 0, mean error 3 min, up to 11, because the tables move in blocks of days), Maghrib sunset + 2. They print that the dawn prayer is 15 min after imsak (see adhan_rules). Isha 17 and Asr are not printed: regional values (D-164)",
+   "source_url": "https://faib-calendrier-ramadan.guelya.com/",
+   "parameters": {
+    "fajr_angle": 16.5,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": null,
+    "offsets_min": {
+     "maghrib": 2
+    }
+   },
+   "assumed": [
+    "isha"
+   ]
+  },
+  "TT": {
+   "id": "x1",
+   "name": "Darul Uloom Trinidad and Tobago",
+   "why": "its printed table for all of 2026: 28 days through the year within 1 min; its congregation prays Asr at the second shadow length (Hanafi) (D-164)",
+   "source_url": "https://darululoomtt.net/",
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "sunrise": 0,
+     "dhuhr": 5,
+     "asr": 0,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   }
   }
  },
  "city_sources": {
@@ -1207,12 +1283,6 @@
    "basis": "convention",
    "offsets": true,
    "why": "the nearest measured community in the same country, about 50 km away"
-  },
-  "MV": {
-   "city": "LK/sri-jayawardenepura-kotte-colombo",
-   "basis": "convention",
-   "offsets": false,
-   "why": "nearest national timetable (Sri Lanka); the Kerala timetable has nearly the same dawn"
   },
   "AM": {
    "city": "IR/tehran-tehran",
