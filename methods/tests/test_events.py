@@ -168,6 +168,28 @@ class Events(unittest.TestCase):
         self.assertEqual((e["dhuhr"], e["asr"]), ("13:00", "16:00"))
         self.assertEqual([E.resolve(x)["parameters"]["fajr_angle"] for x in ("NG/abuja", "NG/kano", "NE/niamey")], [19.5, 18, 18])
 
+    def test_russian_regions(self):
+        """D-170: midsummer and midwinter days printed by the regional muftiates."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        for cid, day, printed in (
+                ("RU/moskva-moscow", "2026-06-21", "01:49 03:40 12:36 17:03 21:23 23:14"),
+                ("RU/moskva-moscow", "2026-12-21", "06:36 08:53 12:33 13:45 16:03 17:57"),
+                ("RU/nizhny-novgorod", "2026-06-21", "01:25 03:15 12:30 17:30 20:57 22:47"),
+                ("RU/nizhny-novgorod", "2026-12-21", "06:58 08:36 12:30 13:49 15:28 17:06"),
+                ("RU/rostov-on-don", "2026-06-21", "02:46 04:26 12:25 17:10 20:19 21:59"),
+                ("RU/rostov-on-don", "2026-12-21", "06:24 08:04 12:23 14:41 16:34 18:14"),
+                ("RU/samara", "2026-06-21", "02:12 04:11 12:48 18:23 21:15 22:45"),
+                ("RU/samara", "2026-12-21", "06:41 08:52 12:42 14:36 16:28 18:13"),
+                ("RU/krasnoyarsk", "2025-06-21", "02:11 04:01 13:10 18:41 21:38 23:08"),
+                ("RU/krasnoyarsk", "2025-12-21", "07:27 09:17 13:10 15:05 16:15 17:45"),
+                ("RU/saratov", "2026-06-21", "02:46 04:39 13:05 18:41 21:23 23:03"),
+                ("RU/saratov", "2026-12-21", "07:15 09:00 13:01 15:06 16:54 18:34"),
+                ("RU/saint-petersburg", "2019-06-21", "01:25 03:37 13:20 20:00 22:25 23:57"),
+                ("RU/saint-petersburg", "2023-12-21", "08:01 10:00 13:20 14:34 15:55 17:54")):
+            e = E.events(cid, day)
+            for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
+                self.assertLessEqual(abs((mins(e[k]) - mins(p) + 720) % 1440 - 720), 6, (cid, day, k))
+
     def test_ukraine_all_year(self):
         """D-168: printed days of DUMU's Kyiv calendar for 2026."""
         mins = lambda s: int(s[:2]) * 60 + int(s[3:])

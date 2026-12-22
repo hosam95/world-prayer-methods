@@ -1744,6 +1744,424 @@
     },
     "table": null
    }
+  },
+  "RU/moskva-moscow": {
+   "id": "x1",
+   "name": "ДУМ РФ (Духовное управление мусульман Российской Федерации)",
+   "basis": "model",
+   "why": "its monthly tables for 11 months of 2026: 18/15, both at most 0.30 of the night in summer, standard Asr (D-170)",
+   "source_url": "https://dumrf.ru/img/namaz/03.jpg",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -5,
+     "dhuhr": 5,
+     "maghrib": 5
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "night_share",
+     "value": 0.3,
+     "angle": 18
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 15,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0424",
+       "angle": 15
+      },
+      {
+       "from": "0425",
+       "to": "0620",
+       "gap": [
+        82.5,
+        9.7
+       ]
+      },
+      {
+       "from": "0621",
+       "to": "0820",
+       "gap": [
+        77,
+        10
+       ]
+      },
+      {
+       "from": "0821",
+       "to": "1231",
+       "angle": 15
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "RU/saint-petersburg": {
+   "id": "x2",
+   "name": "Духовное управление мусульман Санкт-Петербурга и Северо-Западного региона России",
+   "basis": "model",
+   "why": "its tables for all 12 months, from several years: Fajr about 2 h before sunrise, Isha 2 h after Maghrib and 90 min in summer, Dhuhr 13:20 all year, a late Asr (D-170)",
+   "source_url": "https://dum-spb.ru/services/prayertime",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": null,
+    "isha_interval_min": 120,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "sunrise": 1,
+     "dhuhr": 0,
+     "maghrib": 1
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "window",
+     "angle": 18,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0505",
+       "gap": [
+        121
+       ]
+      },
+      {
+       "from": "0506",
+       "to": "0722",
+       "gap": [
+        131
+       ]
+      },
+      {
+       "from": "0723",
+       "to": "1231",
+       "gap": [
+        120.5
+       ]
+      }
+     ]
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 15,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0505",
+       "gap": [
+        120
+       ]
+      },
+      {
+       "from": "0506",
+       "to": "0515",
+       "gap": [
+        107
+       ]
+      },
+      {
+       "from": "0516",
+       "to": "0531",
+       "gap": [
+        95
+       ]
+      },
+      {
+       "from": "0601",
+       "to": "0925",
+       "gap": [
+        91
+       ]
+      },
+      {
+       "from": "0926",
+       "to": "1002",
+       "gap": [
+        102
+       ]
+      },
+      {
+       "from": "1003",
+       "to": "1231",
+       "gap": [
+        120
+       ]
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "RU/nizhny-novgorod": {
+   "id": "x3",
+   "name": "Духовное управление мусульман Нижегородской области (Нижегородский мухтасибат)",
+   "basis": "model",
+   "why": "its table for all of 2026: Fajr and Isha 85 to 111 min from sunrise and sunset, following a yearly wave; Dhuhr 12:30 all year (D-170)",
+   "source_url": "https://islamnn.ru/namazy/2026/nn2026.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 12,
+    "isha_angle": 12,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {},
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "angle": 12,
+     "value": [
+      96.7,
+      -9.3,
+      3.5,
+      8.1,
+      -1.9
+     ]
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "angle": 12,
+     "value": [
+      96.0,
+      -9.2,
+      3.5,
+      8.0,
+      -2.2
+     ]
+    },
+    "table": null
+   }
+  },
+  "RU/rostov-on-don": {
+   "id": "x4",
+   "name": "Центральное духовное управление мусульман Ростовской области",
+   "basis": "model",
+   "why": "its perpetual table: Fajr and Isha 100 min from sunrise and sunset every day (D-170)",
+   "source_url": "https://islamrostov.ru/raspisanie/raspisanie-molitv",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 17,
+    "isha_angle": null,
+    "isha_interval_min": 100,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -1,
+     "dhuhr": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "angle": 17,
+     "value": [
+      101
+     ]
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "angle": 17,
+     "value": [
+      100
+     ]
+    },
+    "table": null
+   }
+  },
+  "RU/saratov": {
+   "id": "x5",
+   "name": "Духовное управление мусульман Саратовской области (ДУМСО)",
+   "basis": "model",
+   "why": "its tables for all 12 months, from several years: Fajr 15 and at most a quarter of the night, Isha 100 min after Maghrib, Hanafi Asr (D-170)",
+   "source_url": "https://dumso.ru/raspisanie",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": null,
+    "isha_interval_min": 104,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "dhuhr": 7,
+     "asr": 3,
+     "maghrib": 4
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "night_share",
+     "value": 0.256,
+     "angle": 15
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "angle": 15,
+     "value": [
+      105
+     ]
+    },
+    "table": null
+   }
+  },
+  "RU/samara": {
+   "id": "x6",
+   "name": "Региональное духовное управление мусульман Самарской области в составе ЦДУМ России",
+   "basis": "model",
+   "why": "its table for the whole year: 18/15 with Hanafi Asr; from 14 May to 28 July Fajr 2 h before sunrise and Isha 90 min after Maghrib (D-170)",
+   "source_url": "http://islamsamara.ru/second/namaz",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "dhuhr": 5,
+     "maghrib": 5
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "window",
+     "angle": 18,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0513",
+       "angle": 18
+      },
+      {
+       "from": "0514",
+       "to": "0728",
+       "gap": [
+        120
+       ]
+      },
+      {
+       "from": "0729",
+       "to": "1231",
+       "angle": 18
+      }
+     ]
+    },
+    "isha": {
+     "rule": "window",
+     "angle": 15,
+     "value": [
+      {
+       "from": "0101",
+       "to": "0513",
+       "angle": 15
+      },
+      {
+       "from": "0514",
+       "to": "0728",
+       "gap": [
+        94.5
+       ]
+      },
+      {
+       "from": "0729",
+       "to": "1231",
+       "angle": 15
+      }
+     ]
+    },
+    "table": null
+   }
+  },
+  "RU/krasnoyarsk": {
+   "id": "x7",
+   "name": "IslamSib.ru (site of the Yedinoye DUM of Krasnoyarsk Krai)",
+   "basis": "model",
+   "why": "its table for all of 2025, the same rule in May 2026: Fajr 110 min before sunrise, Isha 90 min after Maghrib, Dhuhr 13:10 all year, Asr one sixth of the day before sunset (D-170)",
+   "source_url": "http://islamsib.ru/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": null,
+    "isha_interval_min": 89,
+    "asr_school": "hanafi",
+    "offsets_min": {
+     "sunrise": -1,
+     "maghrib": -1
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "angle": 15,
+     "value": [
+      111
+     ]
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "angle": 15,
+     "value": [
+      89
+     ]
+    },
+    "table": null
+   }
+  },
+  "RU/krasnodar": {
+   "id": "x8",
+   "name": "Духовное управление мусульман Республики Адыгея и Краснодарского края",
+   "basis": "model",
+   "why": "its perpetual booklet (2014) for Maykop, with the 4 to 5 min it prints for Krasnodar: Fajr about 17 degrees in winter and 15.5 in summer, Isha about 1 less, standard Asr (D-170)",
+   "source_url": "http://dumraikk.ru/books/prayer_times_new.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 17,
+    "isha_angle": 15.5,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -1,
+     "maghrib": 4
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "seasonal_curve",
+     "angle": 17,
+     "value": [
+      95.9,
+      -8.2,
+      0.8,
+      10.3,
+      -1.1
+     ]
+    },
+    "isha": {
+     "rule": "seasonal_curve",
+     "angle": 15.5,
+     "value": [
+      95.3,
+      -6.9,
+      0.1,
+      6.2,
+      -0.4
+     ]
+    },
+    "table": null
+   }
   }
  },
  "like": {

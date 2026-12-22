@@ -2079,3 +2079,14 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Montreal** is divided too: the MAC Centre Laurentien uses 15/15 all year. The Islamic Centre of Quebec stays (D-166), so Fajr is 18 to 40 min earlier than at the other mosque.
   - **Senegal:** 99 weekly cards of 2024 to 2026 fix the change between Takussan 16:45 and 17:00 to 20 October and 20 February; the other times fit within 6 min, except one evident misprint.
   - **Japan:** nothing new; Yokohama's prayer times allow either Asr school.
+- **D-170** (2026-12-22) **Russia: eight cities follow their regional muftiate.** All provisional. They had the Central Spiritual Administration's 18/17 with Hanafi Asr, but each regional body prints its own rule:
+  - **Moscow** (DUM RF, 2026): 18/15, both at most 0.30 of the night, standard Asr. 77 days in 11 months within 4 min. Asr is 27 to 77 min earlier than we had.
+  - **Samara** (2026): 18/15 Hanafi; from 14 May to 28 July Fajr 120 min before sunrise, Isha 90 after Maghrib. The jump at both ends is in the table. 365 days within 5 min.
+  - **Rostov** (perpetual): 100 min on both sides all year, 365 days within 4 min. **Krasnoyarsk** (2025, May 2026): 110 and 90 min, Dhuhr 13:10, Asr a sixth of the day before sunset; within 4 min.
+  - **Nizhny Novgorod** (2026): 85 to 111 min on both sides, no angle fits, so it is stored as a yearly wave; Dhuhr 12:30. Within 9 min; one misprinted Dhuhr on 28 February.
+  - **Saint Petersburg** (each month from another year, 2019 to 2026): Fajr about 2 h before sunrise, Isha 2 h after Maghrib and 90 min in summer, Dhuhr 13:20 all year. Within 8 min but for a few days
+    (14 at most) and one evident slip.
+  - **Saratov** (months of 2019 to 2026): Fajr 15 and at most 0.256 of the night, Isha 100 min after Maghrib, Hanafi. The 2022 Ramadan month prints Isha up to 21 min later.
+  - **Krasnodar**: the regional body's booklet of 2014, computed for Maykop, with the 4 to 5 min it prints for Krasnodar. Within 8 min. The oldest of these sources.
+  - Asr in St Petersburg, Nizhny Novgorod, Rostov, Krasnoyarsk and Krasnodar follows no school's shadow rule; it is stored as minutes after the computed time per part of the month.
+  - The other Russian cities keep the Central Spiritual Administration's method: no table of their muftiates was found. Vladikavkaz is not in our list.
