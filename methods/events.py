@@ -6,7 +6,8 @@ A city's method is the first of these that is complete, and the answer always sa
   model       its best-evidenced source's model, if it regenerates that source's table closely
   stated      the Fajr and Isha values stated for the city or by its source
   country     another source of the same country, named in data/defaults.json
-  convention  a regional convention, named in data/defaults.json: no evidence of local practice
+  convention  a regional convention, or the method of a named nearby or related place, both in data/defaults.json: no
+              evidence of local practice
 On top come the source's high-latitude rule and the mosque's own adhan habits (data/adhan_rules.json). Where the sun
 does not rise or set, the whole day is taken from 45 degrees on the same meridian (Islamic Fiqh Council of the MWL,
 9th session, 1406 AH, decree 8, region 3). Every prayer always gets a time.
@@ -26,6 +27,7 @@ import praycalc as P
 
 DEFAULTS = os.path.join(M.DATA, "defaults.json")
 REFERENCE_LAT = 45
+HIGH_LAT = 48            # above it an 18 degree dawn is missing on some summer nights
 CLOSE = 4               # mean Fajr and Isha error, minutes, up to which a model that failed the 1-minute test is used
 WHOLE_DAY = {**F.FORMULAS, "norway": norway}      # methods that give all six times, with their own polar rules
 KEYS = ("fajr_angle", "isha_angle", "isha_interval_min", "asr_school", "offsets_min")
@@ -72,6 +74,24 @@ def measured(auth):
 
 @functools.lru_cache(None)
 def resolve(city_id):
+    """The method of a city with no gaps (D-163). `assumed` lists the values no source states: all of them for a
+    convention, "asr_school" where it was blank, "high_latitude" where the angle-based rule is only our default."""
+    r = _resolve(city_id)
+    p, assumed = r["parameters"], []
+    if r["basis"] == "convention":
+        assumed = ["fajr", "isha"]
+    if p.get("asr_school") is None:
+        p = dict(p, asr_school="standard")      # what the engine always did with a blank; now it is written down
+        assumed.append("asr_school")
+    elif r["basis"] == "convention":
+        assumed.append("asr_school")
+    c = _data()[2].get(city_id)
+    if c and abs(c["lat"]) >= HIGH_LAT and not r["high_latitude"] and p.get("formula") not in WHOLE_DAY:
+        assumed.append("high_latitude")
+    return dict(r, parameters=p, assumed=assumed)
+
+
+def _resolve(city_id):
     """{basis, source, name, parameters, high_latitude, adhan} of a city. `source` is "ISO.id" or None."""
     rules, defaults, _ = _data()
     iso2 = city_id.split("/")[0]
@@ -110,6 +130,13 @@ def resolve(city_id):
         return dict(out, name=other.get("name") or out["name"], high_latitude=other.get("high_latitude") or out["high_latitude"])
     if other and method(other["id"]):
         return answer("country", other["id"], method(other["id"]))
+    like = defaults["like"].get(iso2)               # a place without a source that takes a named city's method (D-163)
+    if like and like["city"] != city_id:
+        r = _resolve(like["city"])
+        p = r["parameters"] if like["offsets"] else dict(r["parameters"], offsets_min={})
+        return dict(r, basis=like["basis"], parameters=p, adhan=A.rules_for(rules, None, city_id),
+                    source=r["source"] if like["basis"] == "country" else None,
+                    name=r["name"] if like["basis"] == "country" else f"{like['why']} ({r['name']})")
     name = next((c for c, isos in defaults["regions"].items() if iso2 in isos), defaults["default"])
     params = {k: defaults["conventions"][name].get(k) for k in KEYS}
     params.update(measured(auths.get(best)))

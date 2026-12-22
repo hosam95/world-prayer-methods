@@ -64,6 +64,30 @@
      "quote": null
     }
    ]
+  },
+  "southeast_asia": {
+   "fajr_angle": 19.8,
+   "isha_angle": 18.1,
+   "asr_school": "standard",
+   "why": "no local source; median of the measured tables of Thailand, Malaysia, Singapore, Indonesia and Brunei (D-163)",
+   "evidence": [
+    {
+     "source_url": "https://github.com/hosam95/world-prayer-methods/blob/main/DECISIONS.md",
+     "quote": null
+    }
+   ]
+  },
+  "east_asia_hanafi": {
+   "fajr_angle": 18,
+   "isha_angle": 17,
+   "asr_school": "hanafi",
+   "why": "no local source; general 18/17 with the Hanafi Asr that the sources of China, Japan, Taiwan and Hong Kong use (D-163)",
+   "evidence": [
+    {
+     "source_url": "https://github.com/hosam95/world-prayer-methods/blob/main/DECISIONS.md",
+     "quote": null
+    }
+   ]
   }
  },
  "default": "mwl",
@@ -89,8 +113,6 @@
    "CG",
    "GQ",
    "ST",
-   "SS",
-   "ER",
    "NG",
    "MR",
    "SD"
@@ -133,7 +155,20 @@
    "YT",
    "ZA",
    "ZM",
-   "ZW"
+   "ZW",
+   "ER",
+   "SS"
+  ],
+  "southeast_asia": [
+   "PH",
+   "VN",
+   "KH",
+   "LA",
+   "TL"
+  ],
+  "east_asia_hanafi": [
+   "KP",
+   "MN"
   ]
  },
  "sources": {
@@ -805,6 +840,18 @@
     "sun_epoch": "day_start",
     "rounding": "up"
    }
+  },
+  "KR": {
+   "id": "a1",
+   "why": "the Korea Muslim Federation states that its timetable follows the Muslim World League method without corrections; the angles are the League's usual 18 and 17, and its Asr school is not stated (D-163)",
+   "source_url": "https://www.koreaislam.org/%ec%98%88%eb%b0%b0%ec%8b%9c%ea%b0%84%ed%91%9c/?uid=31&mod=document",
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": null,
+    "offsets_min": {}
+   }
   }
  },
  "city_sources": {
@@ -1079,6 +1126,99 @@
     },
     "table": null
    }
+  }
+ },
+ "like": {
+  "note": "places without a source that take the method of a named city (D-163); offsets false = without that city's own minutes, adhan habits are never copied",
+  "IL": {
+   "city": "IL/jerusalem",
+   "basis": "country",
+   "offsets": false,
+   "why": "the known city of the same country; Jerusalem's own minutes for its horizon are left out"
+  },
+  "PR": {
+   "city": "US/houston",
+   "basis": "convention",
+   "offsets": true,
+   "why": "United States territory: the country's method"
+  },
+  "VI": {
+   "city": "US/houston",
+   "basis": "convention",
+   "offsets": true,
+   "why": "United States territory: the country's method"
+  },
+  "GU": {
+   "city": "US/houston",
+   "basis": "convention",
+   "offsets": true,
+   "why": "United States territory: the country's method"
+  },
+  "MP": {
+   "city": "US/houston",
+   "basis": "convention",
+   "offsets": true,
+   "why": "United States territory: the country's method"
+  },
+  "AS": {
+   "city": "US/houston",
+   "basis": "convention",
+   "offsets": true,
+   "why": "United States territory: the country's method"
+  },
+  "GG": {
+   "city": "GB/bristol",
+   "basis": "convention",
+   "offsets": true,
+   "why": "British Crown dependency beside Great Britain: the method used there"
+  },
+  "JE": {
+   "city": "GB/bristol",
+   "basis": "convention",
+   "offsets": true,
+   "why": "British Crown dependency beside Great Britain: the method used there"
+  },
+  "IM": {
+   "city": "GB/bristol",
+   "basis": "convention",
+   "offsets": true,
+   "why": "British Crown dependency beside Great Britain: the method used there"
+  },
+  "TK": {
+   "city": "NZ/auckland",
+   "basis": "convention",
+   "offsets": true,
+   "why": "Realm of New Zealand: the method used in Auckland"
+  },
+  "CK": {
+   "city": "NZ/auckland",
+   "basis": "convention",
+   "offsets": true,
+   "why": "Realm of New Zealand: the method used in Auckland"
+  },
+  "NU": {
+   "city": "NZ/auckland",
+   "basis": "convention",
+   "offsets": true,
+   "why": "Realm of New Zealand: the method used in Auckland"
+  },
+  "MO": {
+   "city": "HK/tamar-hong-kong",
+   "basis": "convention",
+   "offsets": true,
+   "why": "the nearest measured community in the same country, about 50 km away"
+  },
+  "MV": {
+   "city": "LK/sri-jayawardenepura-kotte-colombo",
+   "basis": "convention",
+   "offsets": false,
+   "why": "nearest national timetable (Sri Lanka); the Kerala timetable has nearly the same dawn"
+  },
+  "AM": {
+   "city": "IR/tehran-tehran",
+   "basis": "convention",
+   "offsets": false,
+   "why": "Armenia's only active mosque is recorded as Iranian-run: Iran's method"
   }
  }
 }

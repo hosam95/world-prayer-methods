@@ -100,7 +100,7 @@ def event_method(city_id):
     r = E.resolve(city_id)
     return {"basis": r["basis"], "source": r["source"], "source_name": r["name"],
             "parameters": {k: v for k, v in r["parameters"].items() if v is not None},
-            "high_latitude": r["high_latitude"], "adhan": r["adhan"]}
+            "high_latitude": r["high_latitude"], "adhan": r["adhan"], "assumed": r["assumed"]}
 
 
 def build():
@@ -168,6 +168,7 @@ def write(version):
                              "model": "the model of the city's best-evidenced source", "stated": "stated values, not checked against a table",
                              "country": "another source or table of the same country (methods/data/defaults.json)",
                              "convention": "a regional convention: NO evidence of what local mosques do; show it to users as unverified",
+                             "assumed": "values that no source states for this city and that were filled in (D-163); high_latitude means the angle-based rule is used only as a default",
                              "adhan": "where mosques call at another time than the printed one; dated windows are the 2026-2027 season's and need a yearly check",
                              "best_source": "in a divided city (grade D), the best-evidenced of the candidate sources; not a claim that most mosques follow it"},
             "timing_sources": "the source the city follows, or every candidate source in a divided city, with its own grade and validity",

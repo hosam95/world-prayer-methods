@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+- **No blank values** (D-163): every city has a dawn angle, a night rule and an Asr school. `event_method.assumed` lists
+  the values that no source states.
+- 349 cities rest on a convention (was 360): South Korea follows its federation's stated method and Tel Aviv follows Jerusalem.
+- Southeast Asian countries without a source use their region's median (19.8/18.1); Eritrea and South Sudan use 18/17;
+  Mongolia and North Korea get the Hanafi Asr; some territories, Macau, the Maldives and Armenia follow a named place.
+
 ## 0.4.0 (2026-12-22): a time for every prayer
 
 - **Every city has an `event_method`** (D-138, D-139): what to compute its six adhan times with, and the basis for it.

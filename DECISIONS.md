@@ -1966,3 +1966,32 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-162** (2026-12-22) **Release 0.4.0 is published.** The owner approved it on 2026-12-22.
   - 360 cities still use a regional convention with no local evidence; the release notes say so.
   - It still cites Mawaqit pages read on 2026-11-29, before D-135: links and review notes only, no timetables.
+
+- **D-163** (2026-12-22) **No blanks: every city gets a dawn angle, a night rule and an Asr school.**
+  - The owner's rule: a city without a source follows the known cities of its country; a country without any source gets
+    a reasonable standard for its location; the same for each single value. All of this is provisional and reversible.
+  - **Test.** Each of 78 countries with evidence (below 48 degrees) was hidden and predicted, on 12 days of 2027. Mean error in minutes:
+    18/17 everywhere: Fajr 4.3, Isha 5.6, Asr 11.7; 19.5/17.5: 9.2, 5.8, 11.7; the nearest country: 7.4, 5.9, 6.7;
+    the three nearest within 3,000 km, weighted by grade: 4.9, 5.3, 3.8. With 18/17, 8 countries miss Fajr by more than
+    10 min and 16 miss Isha. So copying neighbours helps for Asr, not for the angles, except where a region agrees.
+  - **Southeast Asia** (Philippines, Viet Nam, Cambodia, Laos, Timor-Leste; 22 cities): 19.8/18.1, the median of Thailand,
+    Malaysia, Singapore, Indonesia and Brunei. Same test inside the region: Fajr 2.7 instead of 6.0 min, Isha 0.8 instead
+    of 5.0. Malaysia alone uses 18 at dawn, so Fajr may be about 8 min early if a place follows Malaysia.
+  - **Mongolia and North Korea:** Hanafi Asr, as all four measured East Asian neighbours. **Eritrea and South Sudan:** 18/17
+    instead of 19.5/17.5; Nigeria is not their nearest measured country, and the test favours 18/17.
+  - **South Korea** (10 cities) is no longer unknown: the Korea Muslim Federation states the Muslim World League method
+    "without arbitrary corrections". The quote was already on file. The angles 18/17 are the League's usual ones, not in the quote.
+  - **Tel Aviv** follows Jerusalem's angles without its horizon minutes (basis `country`).
+  - **Named models** (`like` in `defaults.json`, basis stays `convention`): United States territories follow the United States (15/15);
+    Jersey, Guernsey and the Isle of Man follow Great Britain; Tokelau, the Cook Islands and Niue follow New Zealand; Macau
+    follows Hong Kong; the Maldives follow Sri Lanka; Armenia follows Iran, because its only active mosque is recorded as
+    Iranian-run (secondary source).
+  - Tried and rejected: Copenhagen's method for the Faroe Islands and Greenland. It puts Maghrib before the real sunset
+    in June (Torshavn 22:59 against 23:22). They keep 18/17; a test now forbids this for every assumed method.
+  - **Asr** was blank in 61 cities outside conventions and was computed as standard. It now says so. For the US, Canada and France another
+    source of the country uses standard Asr. In Britain the sources print both times, and many mosques are Hanafi, so this
+    is the weakest of them. South Korea's is an assumption too.
+  - Every method has an `assumed` list (`fajr`, `isha`, `asr_school`, `high_latitude`) of values no source states.
+    `high_latitude` marks cities from 48 degrees where the angle-based rule is only our default.
+  - Grades are unchanged: an assumption is not evidence. Script: `methods/loo_defaults.py`.
+  - Cities by basis now: 546 `model`, 15 `stated`, 627 `country`, 349 `convention`.

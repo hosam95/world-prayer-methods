@@ -99,6 +99,36 @@ class Events(unittest.TestCase):
         for name in [*d["regions"], d["default"]]:
             self.assertTrue(E.complete(d["conventions"][name]), name)
 
+    def test_no_value_is_left_blank(self):
+        """D-163: every city has angles and an Asr school, and what no source states is named in `assumed`."""
+        for cid in E._data()[2]:
+            r = E.resolve(cid)
+            self.assertTrue(E.complete(r["parameters"]), cid)
+            self.assertIn(r["parameters"]["asr_school"], ("standard", "hanafi"), cid)
+            self.assertEqual(r["basis"] == "convention", "fajr" in r["assumed"], cid)
+
+    def test_places_without_a_source_take_a_named_city(self):
+        like = E._data()[1]["like"]
+        for iso, s in like.items():
+            if iso == "note":
+                continue
+            self.assertIn(s["city"], E._data()[2], iso)
+            self.assertNotEqual(E.resolve(s["city"])["basis"], "convention", iso)
+        tel, jer = E.resolve("IL/tel-aviv"), E.resolve("IL/jerusalem")
+        self.assertEqual(tel["basis"], "country")
+        self.assertEqual(tel["parameters"]["fajr_angle"], jer["parameters"]["fajr_angle"])
+        self.assertEqual(tel["parameters"]["offsets_min"], {})
+
+    def test_assumed_maghrib_is_never_before_sunset(self):
+        cities = E._data()[2]
+        for cid, c in cities.items():
+            r = E.resolve(cid)
+            if r["basis"] != "convention":
+                continue
+            for day in ("2027-01-15", "2027-06-21"):
+                t = E.start_times(r, day, c["lat"], c["lon"], c["tz"], False)
+                self.assertGreaterEqual(t["maghrib"], t["sunset"] - 0.01, cid)
+
 
 if __name__ == "__main__":
     unittest.main()
