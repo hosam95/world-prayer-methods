@@ -200,7 +200,25 @@
   },
   "JP": {
    "id": "a1",
-   "why": "the only Japanese source with a reproduced table"
+   "why": "Tokyo Camii's angles, which the tables of Nagoya and Sapporo confirm (Fajr within 2 min). Asr is standard: Nagoya's year table prints it 39 to 75 min before the Hanafi time, and Sapporo's mosque prays before it too; only Tokyo Camii prints Hanafi Asr (D-166)",
+   "source_url": "https://nagoyamosque.com/",
+   "parameters": {
+    "rounding": "nearest",
+    "offsets_min": {
+     "sunrise": 0,
+     "dhuhr": 0,
+     "maghrib": 0,
+     "asr": 0
+    },
+    "fajr_angle": 18.1,
+    "isha_angle": 16.9,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "sun_epoch": "event",
+    "horizon": "sea_level",
+    "maghrib_angle": null,
+    "high_latitude": "angle_based (praycalc default)"
+   }
   },
   "NG": {
    "id": "a3",
@@ -313,16 +331,16 @@
   },
   "SN": {
    "id": "a1",
-   "why": "the Dakar year table; Fajr is up to 5 minutes off",
+   "why": "the Dakar year table for Fajr (up to 6 min off); Maghrib and Isha from the press's weekly cards of 2025 and 2026, 5 min later than that table (D-166)",
    "table": "SN.a1.cerfi_dakar_mois",
    "parameters": {
     "fajr_angle": 17.9,
     "isha_angle": null,
-    "isha_interval_min": 62,
+    "isha_interval_min": 67,
     "asr_school": "standard",
     "offsets_min": {
      "dhuhr": 2,
-     "maghrib": 2,
+     "maghrib": 7,
      "asr": 2
     },
     "rounding": "nearest"
@@ -1321,6 +1339,112 @@
      "angle": 16
     },
     "table": null
+   }
+  },
+  "CA/montreal": {
+   "id": "x1",
+   "name": "Islamic Centre of Quebec",
+   "basis": "model",
+   "why": "its printed calendar for 2026: Fajr 18 degrees all year; Isha 18 on winter time and 15 on summer time, read on 8 of the 12 months (D-166). It prints both Asr times; the first is used, as elsewhere in Canada",
+   "source_url": "https://icqmontreal.com/prayer-times/ICQ-TIMINGS-2026.pdf",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 18,
+    "isha_interval_min": null,
+    "asr_school": null,
+    "offsets_min": {
+     "sunrise": 0,
+     "dhuhr": 5,
+     "asr": 1,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "angle",
+     "value": null,
+     "angle": 18
+    },
+    "isha": {
+     "rule": "window",
+     "value": [
+      {
+       "from": "0308",
+       "to": "1031",
+       "angle": 15
+      }
+     ],
+     "angle": 18,
+     "offset_min": 2
+    },
+    "table": null
+   }
+  },
+  "CA/winnipeg": {
+   "id": "c1",
+   "name": "Manitoba Islamic Association",
+   "basis": "model",
+   "why": "its own table for all of 2026: 15 degrees, Fajr at most 0.235 of the night before sunrise, Isha never after 23:00 (D-166)",
+   "source_url": "https://miaonline.org/prayer-times/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 15,
+    "isha_angle": 15,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": 0,
+     "dhuhr": 1,
+     "asr": 1,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "night_share",
+     "value": 0.235,
+     "angle": 15
+    },
+    "isha": {
+     "rule": "window",
+     "value": [
+      {
+       "from": "0101",
+       "to": "1231",
+       "angle": 15,
+       "until": "23:00"
+      }
+     ],
+     "angle": 15
+    },
+    "table": null
+   }
+  },
+  "JP/tokyo-tokyo": {
+   "id": "a1",
+   "basis": "model",
+   "why": "Tokyo Camii's own table, the only Japanese one with Hanafi Asr (D-166)",
+   "source_url": "https://tokyocamii.org/",
+   "table": null,
+   "parameters": {
+    "rounding": "nearest",
+    "offsets_min": {
+     "sunrise": 0,
+     "dhuhr": 0,
+     "maghrib": 0,
+     "asr": 0
+    },
+    "fajr_angle": 18.1,
+    "isha_angle": 16.9,
+    "isha_interval_min": null,
+    "asr_school": "hanafi",
+    "sun_epoch": "event",
+    "horizon": "sea_level",
+    "maghrib_angle": null,
+    "high_latitude": "angle_based (praycalc default)"
    }
   }
  },

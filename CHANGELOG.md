@@ -10,6 +10,8 @@
 - **New local evidence** (D-164): Georgia uses its Muslim administration's calendar (Diyanet's method), Burkina Faso its
   federation's Ramadan tables, Trinidad and Tobago the Darul Uloom's 2026 table (Hanafi Asr). The Maldives, still an estimate,
   use the table of a local app. Hyderabad follows its own mosque chart (Fajr and Maghrib later).
+- Montreal and Winnipeg follow their own mosques' tables; Japan outside Tokyo uses standard Asr; Senegal uses its fixed Dhuhr and Asr (D-166).
+- **Needs time-zone data of late 2026:** British Columbia, Alberta and Manitoba no longer change their clocks.
 - Czech Republic, Greece, Serbia and Liechtenstein use local tables; Switzerland and Lille get a sourced summer rule (D-165).
 
 ## 0.4.0 (2026-12-22): a time for every prayer

@@ -124,7 +124,7 @@ def _resolve(city_id):
     fitted = other and other.get("parameters")      # fitted to a table that the grader does not use for cities
     if method(best) and not (own or fitted and other["id"] == best):
         return answer("model", best, method(best))
-    for p in (sj.get("parameters"), (auths.get(best) or {}).get("parameters")):
+    for p in () if own else (sj.get("parameters"), (auths.get(best) or {}).get("parameters")):   # own table first (D-166)
         if complete(p):
             return answer("stated", best, {k: p.get(k) for k in KEYS})
     if fitted:

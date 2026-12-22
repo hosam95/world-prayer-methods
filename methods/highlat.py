@@ -96,6 +96,12 @@ def gap(rule, value, place, angle, prayer):
         md = place[0][5:7] + place[0][8:10]
         for w in value:
             if w["from"] <= md <= w["to"]:
+                if "angle" in w:                # a season with its own angle, optionally with a limit (D-166)
+                    g = angle_gap(*place, w["angle"], prayer)
+                    caps = [w["cap"]] if "cap" in w else []
+                    if "until" in w:            # Isha no later than a clock time
+                        caps.append(int(w["until"][:2]) * 60 + int(w["until"][3:]) - sun(*place)[1])
+                    return min([x for x in [g, *caps] if x is not None], default=None)
                 return sum(c * (n / 100) ** i for i, c in enumerate(w["gap"]))
         g = angle_gap(*place, angle, prayer)
         # the sun does not reach the angle on a day next to the window: use the nearest end of the window

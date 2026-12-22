@@ -142,6 +142,22 @@ class Events(unittest.TestCase):
             for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
                 self.assertLessEqual(abs(t[k] - mins(p)), 3.5 if (cid, k) == ("GE/tbilisi", "fajr") else 1.5, (cid, day, k))
 
+    def test_mosque_tables_of_canada_and_japan(self):
+        """D-166: printed days of the Islamic Centre of Quebec, the Manitoba Islamic Association and Nagoya Mosque."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        rows = (("CA/montreal", "2026-03-07", "04:43 06:22 12:10 15:16 17:53 19:30"),      # last day of winter time: Isha 18
+                ("CA/montreal", "2026-03-08", "05:41 07:20 13:10 16:16 18:54 20:14"),      # summer time: Isha 15
+                ("CA/montreal", "2026-04-30", "03:45 05:44 12:57 16:49 20:03 21:37"),
+                ("CA/winnipeg", "2026-06-21", "03:32 05:20 13:31 17:50 21:44 23:00"),
+                ("CA/winnipeg", "2026-12-21", "07:45 09:24 13:28 15:14 17:31 19:10"),      # Manitoba keeps summer time
+                ("JP/nagoya", "2026-12-01", "05:13 06:41 11:42 14:22 16:41 18:05"))
+        for cid, day, printed in rows:
+            c = E._data()[2][cid]
+            t = E.start_times(E.resolve(cid), day, c["lat"], c["lon"], c["tz"], False)
+            for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
+                self.assertLessEqual(abs(t[k] - mins(p)), 3.5, (cid, day, k))
+        self.assertEqual(E.resolve("JP/tokyo-tokyo")["parameters"]["asr_school"], "hanafi")
+
     def test_european_tables(self):
         """D-165: printed days of the Czech unified table, the mufti of Xanthi, Belgrade and Vaduz."""
         mins = lambda s: int(s[:2]) * 60 + int(s[3:])

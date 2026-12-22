@@ -2037,3 +2037,20 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     (`assumed` names `high_latitude` from 48 degrees).
   - **Ethiopia:** a Muslim TV station's table for a year equals our estimate within 1 min; no place or method is printed, so the basis stays `convention`.
     **Tanzania:** only the Shia Khoja community's table was found; not used for the country.
+- **D-166** (2026-12-22) **Search round, part 3: Canada, Japan, Senegal; a mosque's own table outranks a council's statement in its city.** All provisional.
+  - `city_sources` now also comes before values a national body states without a table. The goal is the local mosque's time, and the Fiqh Council's 13 degrees for
+    Canada was not what either Canadian mosque with a year table prints.
+  - **Montreal:** the Islamic Centre of Quebec's 2026 calendar (scanned; read for 8 months): Fajr 18 all year, Isha 18 on winter time, 15 on summer time. 21 days within 3 min.
+    Fajr is 27 to 59 min earlier than before. One mosque; another in the city may differ.
+  - **Winnipeg:** the Manitoba Islamic Association's table for all of 2026: 15/15, Fajr at most 0.235 of the night, Isha never after 23:00. Of 365 days, 2 are more than 4 min off
+    (5 min, Fajr).
+  - **Japan:** Nagoya's year table and Sapporo's Ramadan table confirm Tokyo Camii's angles within 2 min, but not its Hanafi Asr. Japanese cities other than Tokyo now
+    use standard Asr (39 to 75 min earlier in Nagoya).
+  - **Senegal:** weekly cards in the press print Tisbar at 14:15 and Takussan at 16:45 or 17:00 all year, for the whole country; Dhuhr was up to 80 min too early.
+    Maghrib is sunset + 7, Isha 60 min after it. The cards do not name their maker.
+  - **Confirmed, no change:** Mauritania (the ministry's Ramadan 2026 imsak for 7 of our cities: imsak + 5 is our Fajr within 1 min), Baghdad (two mosque
+    calendars, within 1 min), New Zealand (Hamilton, 1 min; its summer Isha is 15 min earlier than ours), Dallas and Boston (15/15, within 1 min).
+  - **Not used:** Yemen 2022 (unnamed maker, Umm al-Qura's values), New York's Islamic Cultural Center (its sunrise is 8 to 10 min off for the city), Chicago's
+    Islamic Foundation (18/15 with Hanafi Asr against 15/15 already measured; the city is divided).
+  - **Clocks:** British Columbia, Alberta and Manitoba kept summer time in winter 2026. The tables of Edmonton and Winnipeg show it. Anything that uses this
+    dataset needs time-zone data of late 2026 (tzdata 2026.5 has it); older data is 1 hour wrong there in winter.
