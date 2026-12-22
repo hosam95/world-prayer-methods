@@ -77,8 +77,6 @@ class Events(unittest.TestCase):
                             (1, "BN/bandar-seri-begawan 2026-12-14 04:56 12:16 15:38 18:10 19:25"),
                             (1, "LT/vilnius 2026-12-20 06:23 12:21 13:44 16:00 17:55"),
                             (1, "LT/vilnius 2026-06-21 03:13 13:26 17:54 22:07 23:19"),
-                            (1, "CI/abidjan 2024-07-07 04:53 12:21 15:47 18:35 19:45"),
-                            (1, "CI/abidjan 2024-07-12 04:54 12:22 15:48 18:35 19:45"),
                             (1, "PA/ciudad-de-panama-panama-city 2026-12-20 05:12 12:16 16:26 18:04 19:15"),
                             (2, "ZA/cape-town 2026-12-20 03:47 12:44 16:29 19:56 21:34"),
                             (3, "PL/warszawa-warsaw 2026-03-10 04:22 11:46 14:50 17:33 19:05")):
@@ -141,6 +139,18 @@ class Events(unittest.TestCase):
             t = E.start_times(E.resolve(cid), day, lat or c["lat"], lon or c["lon"], c["tz"], False)
             for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
                 self.assertLessEqual(abs(t[k] - mins(p)), 3.5 if (cid, k) == ("GE/tbilisi", "fajr") else 1.5, (cid, day, k))
+
+    def test_west_africa(self):
+        """D-167: CODISS's printed start times; the press's clock times for Dhuhr and Asr; Nigeria outside Abuja."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        c = E._data()[2]["CI/abidjan"]
+        for day, printed in (("2024-07-07", "04:53 12:21 15:47 18:35 19:45"), ("2024-07-12", "04:54 12:22 15:48 18:35 19:45")):
+            t = E.start_times(E.resolve("CI/abidjan"), day, c["lat"], c["lon"], c["tz"], False)
+            for k, p in zip(("fajr", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
+                self.assertLessEqual(abs(round(t[k]) - mins(p)), 1, (day, k))
+        e = E.events("CI/abidjan", "2024-07-07")
+        self.assertEqual((e["dhuhr"], e["asr"]), ("13:00", "16:00"))
+        self.assertEqual([E.resolve(x)["parameters"]["fajr_angle"] for x in ("NG/abuja", "NG/kano", "NE/niamey")], [19.5, 18, 18])
 
     def test_mosque_tables_of_canada_and_japan(self):
         """D-166: printed days of the Islamic Centre of Quebec, the Manitoba Islamic Association and Nagoya Mosque."""

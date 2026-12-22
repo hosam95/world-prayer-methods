@@ -21,7 +21,7 @@
    "fajr_angle": 19.5,
    "isha_angle": 17.5,
    "asr_school": "standard",
-   "why": "Egyptian General Authority of Survey, listed for Africa; kept around Nigeria, whose national mosque fits the same angles, and next to Sudan and Egypt",
+   "why": "Egyptian General Authority of Survey, listed for Africa; kept next to Egypt",
    "evidence": [
     {
      "source_url": "https://praytimes.org/docs/methods",
@@ -57,7 +57,7 @@
    "fajr_angle": 18,
    "isha_angle": 17,
    "asr_school": "standard",
-   "why": "no local source; the nearest measured tables (Mali, Senegal, Kenya, South Africa) fit a Fajr of about 18 degrees",
+   "why": "no local source; the nearest measured tables (Mali, Senegal, Côte d'Ivoire, Kenya, South Africa) and the Nigerian press fit a Fajr of about 18 degrees",
    "evidence": [
     {
      "source_url": "https://jamiamosque.co.ke/wp-content/uploads/2026/02/Ramadhan-Timetable-1447-2026.pdf",
@@ -122,16 +122,6 @@
    "YE"
   ],
   "egypt": [
-   "NE",
-   "BJ",
-   "TD",
-   "CM",
-   "CF",
-   "GA",
-   "CG",
-   "GQ",
-   "ST",
-   "NG",
    "MR",
    "SD"
   ],
@@ -175,7 +165,17 @@
    "ZM",
    "ZW",
    "ER",
-   "SS"
+   "SS",
+   "NE",
+   "BJ",
+   "TD",
+   "CM",
+   "CF",
+   "GA",
+   "CG",
+   "GQ",
+   "ST",
+   "NG"
   ],
   "southeast_asia": [
    "PH",
@@ -221,8 +221,20 @@
    }
   },
   "NG": {
-   "id": "a3",
-   "why": "the only Nigerian source with a reproduced table"
+   "id": "x1",
+   "name": "Muslim World League angles, as used in Nigerian timetables",
+   "basis": "country",
+   "why": "a list for 30 towns in the press (11 March 2024) has Fajr 69 min before sunrise, about 18 degrees; the Supreme Council for Islamic Affairs' homepage of 2022 and prayertimesnigeria.com use 18/17. The Abuja National Mosque's 19.5/17.5 is kept for Abuja (D-167)",
+   "source_url": "https://dailytrust.com/day-1-ramadan-timings-for-abuja-and-other-cities/",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {},
+    "rounding": "nearest"
+   }
   },
   "IQ": {
    "id": "a3",
@@ -1445,6 +1457,34 @@
     "horizon": "sea_level",
     "maghrib_angle": null,
     "high_latitude": "angle_based (praycalc default)"
+   }
+  },
+  "NG/abuja": {
+   "id": "a3",
+   "basis": "model",
+   "why": "the National Mosque's own table fits these angles (D-167)",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 19.5,
+    "isha_angle": 17.5,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {},
+    "rounding": "nearest"
+   }
+  },
+  "NG/madalla": {
+   "id": "a3",
+   "basis": "model",
+   "why": "part of greater Abuja: the National Mosque's method (D-167)",
+   "table": null,
+   "parameters": {
+    "fajr_angle": 19.5,
+    "isha_angle": 17.5,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {},
+    "rounding": "nearest"
    }
   }
  },

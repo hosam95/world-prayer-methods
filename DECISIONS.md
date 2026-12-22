@@ -2054,3 +2054,9 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     Islamic Foundation (18/15 with Hanafi Asr against 15/15 already measured; the city is divided).
   - **Clocks:** British Columbia, Alberta and Manitoba kept summer time in winter 2026. The tables of Edmonton and Winnipeg show it. Anything that uses this
     dataset needs time-zone data of late 2026 (tzdata 2026.5 has it); older data is 1 hour wrong there in winter.
+- **D-167** (2026-12-22) **Nigeria, its neighbours and Côte d'Ivoire.** All provisional.
+  - **Nigeria** outside Abuja: 18/17 instead of 19.5/17.5. Only Abuja's National Mosque prints a table that fits 19.5, and that is one mosque. Three weaker sources agree on 18: a list for 30 towns in the
+    Daily Trust (one day, no compiler named), the 2022 homepage of the Supreme Council for Islamic Affairs, and prayertimesnigeria.com. Fajr moves about 6 min later.
+  - **Niger, Benin, Chad, Cameroon, Central African Republic, Gabon, Congo, Equatorial Guinea, São Tomé** stood on Nigeria's 19.5 and follow it to 18/17. Still estimates: a search of
+    scanned newspapers and radio found no timetable for them.
+  - **Côte d'Ivoire:** Dhuhr 13:00 and Asr 16:00, the clock times the weekly Islam Info printed for 15 years; the start times stay CODISS's.
