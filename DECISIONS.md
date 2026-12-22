@@ -1974,6 +1974,8 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     18/17 everywhere: Fajr 4.3, Isha 5.6, Asr 11.7; 19.5/17.5: 9.2, 5.8, 11.7; the nearest country: 7.4, 5.9, 6.7;
     the three nearest within 3,000 km, weighted by grade: 4.9, 5.3, 3.8. With 18/17, 8 countries miss Fajr by more than
     10 min and 16 miss Isha. So copying neighbours helps for Asr, not for the angles, except where a region agrees.
+    Repeated after D-171, against the full method of 83 countries: 18/17 misses Fajr by 4.0 and Isha by 5.4 min on average, by more
+    than 10 min in 10 and 16 countries. On angles alone it still beats 19.5/17.5 and the nearest country, so it stays.
   - **Southeast Asia** (Philippines, Viet Nam, Cambodia, Laos, Timor-Leste; 22 cities): 19.8/18.1, the median of Thailand,
     Malaysia, Singapore, Indonesia and Brunei. Same test inside the region: Fajr 2.7 instead of 6.0 min, Isha 0.8 instead
     of 5.0. Malaysia alone uses 18 at dawn, so Fajr may be about 8 min early if a place follows Malaysia.
