@@ -96,6 +96,12 @@ identifies itself in the User-Agent, waits as instructed on HTTP 429 (`Retry-Aft
 is 0, and stops the whole run after 5 consecutive failures instead of retrying a possible block.
 A full run is about 4,600 requests. Finished cities are never requested again.
 
+## Time-zone data must be recent
+
+The dataset gives a time zone per city, not a clock offset. In 2026 British Columbia, Alberta and Manitoba stopped changing their
+clocks and stay on summer time (UTC-7, -6 and -5 all year). A device whose time-zone data is older shows every prayer there one hour
+early from November to March. Use tzdata 2026.5 or later, or ship your own copy with the app (D-166).
+
 ## Known caveat: calendar vs per-day endpoint
 
 The annual calendar endpoint (used here, one request per city and school) differs from the per-day
