@@ -142,6 +142,29 @@ class Events(unittest.TestCase):
             for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
                 self.assertLessEqual(abs(t[k] - mins(p)), 3.5 if (cid, k) == ("GE/tbilisi", "fajr") else 1.5, (cid, day, k))
 
+    def test_european_tables(self):
+        """D-165: printed days of the Czech unified table, the mufti of Xanthi, Belgrade and Vaduz."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        rows = (("CZ/praha-prague", "2026-03-01", "05:37 06:44 12:20 15:08 17:46 18:53"),
+                ("CZ/praha-prague", "2026-06-11", "03:03 04:49 13:06 17:20 21:13 22:59"),
+                ("CZ/praha-prague", "2026-12-11", "06:32 07:48 12:01 13:44 16:04 17:21"),
+                ("RS/beograd-belgrade", "2026-02-19", "04:54 06:32 11:52 14:44 17:12 18:45"),
+                ("LI/vaduz", "2026-12-22", "06:14 07:59 12:25 14:22 16:42 18:14"))
+        for cid, day, printed in rows:
+            c = E._data()[2][cid]
+            t = E.start_times(E.resolve(cid), day, c["lat"], c["lon"], c["tz"], False)
+            for k, p in zip(("fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"), printed.split()):
+                self.assertLessEqual(abs(t[k] - mins(p)), 2.5, (cid, day, k))
+
+    def test_hyderabad_follows_its_mosque_chart(self):
+        """D-164: rows of Safa Baitul Maal's perpetual chart; Ramadan Fajr stays at dawn."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        for day, fajr, maghrib in (("2026-01-01", "05:41", "17:58"), ("2026-05-01", "04:46", "18:42"), ("2026-09-01", "05:01", "18:36")):
+            e = E.events("IN/hyderabad", day, False)
+            self.assertLessEqual(abs(mins(e["fajr"]) - mins(fajr)), 1, day)
+            self.assertLessEqual(abs(mins(e["maghrib"]) - mins(maghrib)), 1, day)
+            self.assertEqual(mins(e["fajr"]) - mins(E.events("IN/hyderabad", day, True)["fajr"]), 13)
+
     def test_burkina_dawn(self):
         """D-164: end of eating in Ramadan; the prayer 15 min later in the rest of the year."""
         r = E.resolve("BF/ouagadougou")

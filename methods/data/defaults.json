@@ -220,7 +220,25 @@
   },
   "FR": {
    "id": "a2",
-   "why": "the only French body that states its angles (12 and 12); the Paris mosque states none"
+   "why": "the only French body that states its angles (12 and 12); the Paris mosque states none",
+   "parameters": {
+    "fajr_angle": 12,
+    "isha_angle": 12,
+    "isha_interval_min": null,
+    "asr_school": null
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "angle",
+     "value": null,
+     "angle": 12
+    },
+    "isha": {
+     "rule": "angle",
+     "value": null,
+     "angle": 12
+    }
+   }
   },
   "ZA": {
    "id": "a3",
@@ -927,6 +945,108 @@
      "maghrib": 3
     },
     "rounding": "nearest"
+   }
+  },
+  "GR": {
+   "id": "x1",
+   "name": "Turkish muftis of Thrace (Xanthi and Komotini)",
+   "why": "their calendars of 2022, 2025 and 2026 are Diyanet's method, within 2 min; no table of Athens or Thessaloniki was found, so those cities follow Thrace (D-165)",
+   "source_url": "https://iskecemuftulugu.org/namazvakitleri.php",
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -7,
+     "dhuhr": 5,
+     "asr": 4,
+     "maghrib": 7
+    },
+    "rounding": "nearest",
+    "sun_epoch": "day_start"
+   }
+  },
+  "RS": {
+   "id": "a1",
+   "why": "its Belgrade table for Ramadan 2026: 18/17 within 2 min. Its 2025 table was 9 min earlier at dawn; the newer one is used (D-165)",
+   "source_url": "https://rijaset.rs/wp-content/uploads/2026/02/vaktija-26-1.pdf",
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 17,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": 0,
+     "dhuhr": 0,
+     "asr": 1,
+     "maghrib": 0,
+     "isha": 1
+    },
+    "rounding": "nearest"
+   }
+  },
+  "CZ": {
+   "id": "x1",
+   "name": "Muslim organisations of the Czech Republic (islamweb.cz unified table)",
+   "why": "one table for the whole country, agreed by its Muslim organisations: 12 degrees for Fajr and Isha all year, like the Union of Islamic Organisations of France (D-165)",
+   "source_url": "https://www.islamweb.cz/casy/casy.php?year=2026&city=123",
+   "parameters": {
+    "fajr_angle": 12,
+    "isha_angle": 12,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -3,
+     "dhuhr": 5,
+     "asr": 0,
+     "maghrib": 3
+    },
+    "rounding": "nearest"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "angle",
+     "value": null,
+     "angle": 12
+    },
+    "isha": {
+     "rule": "angle",
+     "value": null,
+     "angle": 12
+    }
+   }
+  },
+  "LI": {
+   "id": "a1",
+   "why": "its printed times of 22 December 2026 equal Diyanet's European formula in all six prayers; one day only (D-165)",
+   "source_url": "https://igfl.li/",
+   "parameters": {
+    "fajr_angle": 18,
+    "isha_angle": 16,
+    "isha_interval_min": null,
+    "asr_school": "standard",
+    "offsets_min": {
+     "sunrise": -7,
+     "dhuhr": 5,
+     "asr": 4,
+     "maghrib": 7
+    },
+    "rounding": "nearest",
+    "sun_epoch": "event",
+    "formula": "eurotakvim"
+   },
+   "high_latitude": {
+    "fajr": {
+     "rule": "eurotakvim",
+     "value": null,
+     "angle": 18
+    },
+    "isha": {
+     "rule": "eurotakvim",
+     "value": null,
+     "angle": 16
+    }
    }
   }
  },

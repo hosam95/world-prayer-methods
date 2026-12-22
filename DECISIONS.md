@@ -2013,3 +2013,27 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Mexico** unchanged: a mosque site in Guadalajara states 18/17 with standard Asr, a small centre in Mexico City uses 15/15.
   - Not used: salaahtimes.co.za (publisher unnamed, looks like calculator output), single times from news items, tables made abroad.
   - `sources` entries in `defaults.json` may name `assumed` values.
+  - **Hyderabad:** Safa Baitul Maal's perpetual chart, printed for mosques and homes, puts Fajr 11 min after dawn and Maghrib 5 min after
+    sunset. The city now follows it (dawn + 13 of our dawn, which is 2 min earlier than theirs; Maghrib + 5): 24 days within 1 min for
+    both. In Ramadan Fajr stays at dawn. Dhuhr stays 13:15 as in the rest of India; the chart prints only the start of its time.
+    Tables of Melvisharam, Azamgarh and Srinagar agree with India's method: medians within 4 min, single days up to 5.
+  - **China** unchanged (15/15). Forum tables for Linxia and Lanzhou state 18/17, but name no compiler, and a posted list of the Fajr prayer
+    in Xining is 11 to 29 min later than 15 degrees, not earlier.
+  - **Nigeria** is open: a newspaper's list for 30 towns (one day, no compiler named) has Fajr 69 min before sunrise nearly everywhere, about 18 degrees
+    where its sunrise is right, against 19.5 at the Abuja National Mosque.
+- **D-165** (2026-12-22) **Search round, part 2: Europe, and summer rules nobody had checked.** All provisional.
+  - **Czech Republic** (was 18/17): islamweb.cz prints one table for the country, agreed by its Muslim organisations in 2004, and since the talks of 2013-2014
+    with the Union of Islamic Organisations of France's 12 degrees for Fajr and Isha all year. Prague and Brno, 12 days each in March, June, September and
+    December, fit within 2 min. In June the plain 12-degree angle holds, without a cap. Slovakia's own foundation was already measured at 12.
+  - **French cities on the same 12 degrees** (`FR.a2`): the cap was our default, not theirs. It is replaced by the plain angle, as in the Czech table that copies
+    the method. It changes only Lille in June (Fajr 25 min earlier, Isha 25 min later). No French summer table was seen.
+  - **Greece** (was 18/17 without minutes): the Turkish muftis' calendars of Xanthi and Komotini (2022, 2025, 2026) are Diyanet's method within 2 min.
+    Athens and Thessaloniki follow them because no table of their own was found; most Muslims in Athens are not from Thrace, so this is weak.
+  - **Serbia** (was an estimate of the same 18/17): the Rijaset's Ramadan 2026 table for Belgrade confirms it within 2 min. Its 2025 table had Fajr 9 min earlier.
+  - **Liechtenstein and Switzerland:** the community in Vaduz prints Diyanet's European formula (one day, all six prayers). The Swiss federation's seven
+    printed days in Bern fit it within 1 min too, so `CH.a1` takes the formula (D-133) for summer instead of our untested cap: in June Fajr is
+    about 27 min later and Isha about 23 min earlier. No Swiss summer table of the federation was seen; `CH.a2`, Diyanet's own year, has it.
+  - Still on our default cap in summer, without a summer table: Hungary, Ukraine, Poland, Moldova, parts of Canada, northern Italy and a few others
+    (`assumed` names `high_latitude` from 48 degrees).
+  - **Ethiopia:** a Muslim TV station's table for a year equals our estimate within 1 min; no place or method is printed, so the basis stays `convention`.
+    **Tanzania:** only the Shia Khoja community's table was found; not used for the country.
