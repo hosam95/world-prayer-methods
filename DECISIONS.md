@@ -1962,3 +1962,7 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - Owner question 60 (whether such rows count as Dar al-Ifta's own table) stays open: the grade is unchanged and
     only the event method uses the fit.
   - Cities by basis now: 546 `model`, 15 `stated`, 616 `country`, 360 `convention`.
+
+- **D-162** (2026-12-22) **Release 0.4.0 is published.** The owner approved it on 2026-12-22.
+  - 360 cities still use a regional convention with no local evidence; the release notes say so.
+  - It still cites Mawaqit pages read on 2026-11-29, before D-135: links and review notes only, no timetables.

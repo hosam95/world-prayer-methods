@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.4.0 (unreleased): a time for every prayer
+## 0.4.0 (2026-12-22): a time for every prayer
 
 - **Every city has an `event_method`** (D-138, D-139): what to compute its six adhan times with, and the basis for it.
   - 546 cities: the measured model of the city's best source;
