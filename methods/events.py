@@ -203,13 +203,15 @@ def customise(r, user):
             r["own"] = own                          # start_times takes these from the angles, the rest from the formula
         else:
             hl = _without(hl, own)
-        r.update(parameters=p, high_latitude=hl, adhan=adhan)
+        r.update(parameters=p, high_latitude=hl, adhan=adhan, changed=own)
     for k in ("high_latitude", "polar"):
         if k in (user or {}):
             r[k] = user[k]
     if "high_latitude" in (user or {}):
         r["parameters"] = dict(r["parameters"], formula=None)       # a whole-day formula would hide the rule
         r.pop("own", None)
+        r["night"] = user["high_latitude"]
+        r["changed"] = r.get("changed", []) + [k for k in ("fajr", "isha") if k in (r["night"] or {})]
     if (user or {}).get("adhan") is not None:
         r["adhan"] = {**(r["adhan"] or {}), **user["adhan"]}
     return r
@@ -240,8 +242,13 @@ def polar_times(rule, r, day, lat, lon, tz, ramadan):
     how, side = rule["method"], 1 if lat >= 0 else -1
     fixed = rule.get("latitude", REFERENCE_LAT)
     if how == "diyanet":
-        t = WHOLE_DAY["eurotakvim"].times(day, lat, lon, tz)
-        return dict(t, sunset=t["maghrib"])
+        t = dict(WHOLE_DAY["eurotakvim"].times(day, lat, lon, tz))
+        t["sunset"] = t["maghrib"]
+        if r.get("changed") and _span(day, lat, lon, tz) is not None:       # the user's own values, where the sun rises and sets (D-184)
+            plain = dict(r, parameters=dict(r["parameters"], formula=None), high_latitude=r.get("night"))
+            mine = start_times(plain, day, lat, lon, tz, ramadan) or {}
+            t.update({k: mine[k] for k in r["changed"] if mine.get(k) is not None})
+        return t
     if how == "nearest":            # towards the equator until every sign of the day exists
         need = {"fajr_angle": r["parameters"]["fajr_angle"], "isha_angle": r["parameters"].get("isha_angle") or 0.833}
         for x in range(int(abs(lat)), REFERENCE_LAT - 1, -1):

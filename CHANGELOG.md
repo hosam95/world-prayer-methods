@@ -11,6 +11,7 @@
   jumps next to longitude 180 (D-181).
 - Code only: Montreal's method no longer fails at far-away latitudes (D-182).
 - Code only: Norway's calendar no longer fails far north of Tromsø (D-183).
+- Code only: Diyanet's polar rule keeps the angles, Asr school and night rule a user has set (D-184).
 
 ## 1.0.1 (2026-12-23): rules for polar days, and settings for users
 

@@ -142,6 +142,21 @@ class User(unittest.TestCase):
                     t = E.compute(r, day, lat, -73.6, "America/Toronto")
                     self.assertTrue(all(t[k] for k in P.PRAYERS), (c, lat, day))
 
+    def test_diyanets_rule_keeps_the_users_values(self):
+        """D-184: Diyanet's rule holds all year from 66 degrees, so it must not swallow what the user changed."""
+        def t(day, **user):
+            return E.events("NO/troms", day, False, dict(user, polar="diyanet"))
+        plain = t("2027-03-20")
+        own = t("2027-03-20", parameters={"fajr_angle": 12, "isha_angle": 12, "asr_school": "hanafi"})
+        self.assertGreater(own["fajr"], plain["fajr"])
+        self.assertLess(own["isha"], plain["isha"])
+        self.assertGreater(own["asr"], plain["asr"])
+        self.assertEqual([own[k] for k in ("sunrise", "dhuhr", "maghrib")], [plain[k] for k in ("sunrise", "dhuhr", "maghrib")])
+        night = t("2027-03-20", high_latitude={"isha": {"rule": "interval", "value": 60, "angle": 17}})
+        self.assertEqual([k for k in P.PRAYERS if night[k] != plain[k]], ["isha"])
+        for day in ("2027-06-21", "2027-12-21"):            # no sunrise or sunset: the rule decides
+            self.assertEqual(t(day), t(day, parameters={"fajr_angle": 12, "asr_school": "hanafi"}))
+
     def test_unknown_settings_are_refused(self):
         self.assertRaises(ValueError, times, "EG/al-qahirah-cairo", "2027-05-05", minute={"asr": 7})
 

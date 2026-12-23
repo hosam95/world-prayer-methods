@@ -2163,3 +2163,6 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   `highlat.gap` stopped with an error; the angle/60 limit now decides, as in the Unity port. A test runs every method with a night rule or calendar at six latitudes. No listed city's time changes.
 - **D-183** (2026-12-23) **Norway's calendar no longer fails far north of Tromsø.** From about 78 degrees (Longyearbyen, not a listed city) the sun does not rise or set on days that Tromsø's calendar treats as
   ordinary, and `norway.times` stopped with an error. A missing time now stays missing and `events.compute` fills it from latitude 45, as in the Unity port. No listed city's time changes.
+- **D-184** (2026-12-23) **Diyanet's polar rule keeps the user's own values.** Diyanet's rule holds all year from latitude 66 and gave its own six times, so a user's angles, Asr school or night rule had no effect
+  there. The owner wants users to be able to correct every default (D-174), and D-176 already works that way for the cities with a whole-day calendar. Now the prayers the user changed are computed from the
+  user's values on days on which the sun rises and sets; the rule keeps the other prayers, and all six on the other days. Without user changes nothing changes.
