@@ -105,9 +105,10 @@ def gap(rule, value, place, angle, prayer):
                     return min([x for x in [g, *caps] if x is not None], default=None)
                 return sum(c * (n / 100) ** i for i, c in enumerate(w["gap"]))
         g = angle_gap(*place, angle, prayer)
-        # the sun does not reach the angle on a day next to the window: use the nearest end of the window
-        return g if g is not None else sum(c * (n / 100) ** i for i, c in enumerate(
-            value[0 if md < value[0]["from"] else -1]["gap"]))
+        # the sun does not reach the angle on a day next to the window: use the nearest end of the window, if that has a
+        # gap of its own; a season with only an angle leaves the day to the angle/60 limit (D-182)
+        near = value[0 if md < value[0]["from"] else -1].get("gap")
+        return g if g is not None or near is None else sum(c * (n / 100) ** i for i, c in enumerate(near))
     g = angle_gap(*place, angle, prayer)
     if rule == "angle":
         return g

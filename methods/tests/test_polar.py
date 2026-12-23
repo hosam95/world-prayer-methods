@@ -128,6 +128,20 @@ class User(unittest.TestCase):
         t = E.compute(r, "2027-06-21", 41.01, 28.98, "Europe/Istanbul")
         self.assertEqual((t["asr"], t["isha"]), ("18:21", "22:43"))
 
+    def test_every_citys_method_works_at_any_latitude(self):
+        """D-182: Montreal's seasons have no gap of their own, which failed far from Montreal."""
+        seen = set()
+        for c in E._data()[2]:
+            r = E.resolve(c)
+            key = repr((r["parameters"], r["high_latitude"], r["adhan"]))
+            if key in seen or not (r["high_latitude"] or r["parameters"].get("formula")):
+                continue
+            seen.add(key)
+            for lat in (-60, -50, 0, 50, 60, 72):
+                for day in ("2027-01-01", "2027-04-25", "2027-06-21", "2027-08-20", "2027-12-10"):
+                    t = E.compute(r, day, lat, -73.6, "America/Toronto")
+                    self.assertTrue(all(t[k] for k in P.PRAYERS), (c, lat, day))
+
     def test_unknown_settings_are_refused(self):
         self.assertRaises(ValueError, times, "EG/al-qahirah-cairo", "2027-05-05", minute={"asr": 7})
 

@@ -2159,3 +2159,5 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     by one minute on about 11 days a year. It matters when a user takes the method of a far-away city.
   - **Moonsighting Committee above 60 degrees: correction to D-118.** The committee's page says to "slide down to 60degrees" in summer. Our code does not do that: it uses 1/7 of the local night everywhere above 55.
     With the night of latitude 60, Isha would fall after the next Fajr near 66 degrees, and the page does not say what then. No listed city using this rule lies above 49 degrees. *Provisional.*
+- **D-182** (2026-12-23) **Montreal's method no longer fails far from Montreal.** Its seasons hold an angle and no gap. Where the sun does not reach the angle outside the seasons (from about 50 degrees south),
+  `highlat.gap` stopped with an error; the angle/60 limit now decides, as in the Unity port. A test runs every method with a night rule or calendar at six latitudes. No listed city's time changes.
