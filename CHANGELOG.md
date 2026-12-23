@@ -1,6 +1,19 @@
 # Changelog
 
-## Unreleased
+## 1.0.0 (2026-12-23): the final version
+
+This closes the planned work on the dataset. Later releases will only correct errors, add local evidence or do the yearly upkeep (ROADMAP.md).
+**It does not mean every city is certain:** 570 of 1,537 cities follow their own best source, 635 another source of their country, and 332 a convention
+without local evidence. Each city's `event_method.basis` and `grade` say which.
+
+- **Indonesia, 41 cities:** sunrise and Maghrib now count the height of the city, as the ministry's table does. In Bandung Maghrib was 4 to 5 min too
+  early. New field `elevation_m` (D-172).
+- **Arctic Russia:** on a few days a printed margin put Asr, Maghrib or Isha some minutes before the prayer it follows. No longer (D-172).
+- **The release file is enough by itself:** `meta.event_method.fields` explains every field, and a test computes every city from the file alone.
+- **Checked for 2027 to 2036** with the new `methods/ten_year_check.py`: 1,872,066 city-days, no missing time, none out of order.
+- README has a guide to using the data.
+
+Changes since 0.4.0 made before this:
 
 - **No blank values** (D-163): every city has a dawn angle, a night rule and an Asr school. `event_method.assumed` lists
   the values that no source states.

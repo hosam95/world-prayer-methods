@@ -11,6 +11,15 @@ import praycalc as P
 DAYS = ("2027-03-25", "2027-06-21", "2027-09-10", "2027-12-21", "2033-02-18", "2036-06-21")      # 2033-02-18 is a Friday
 
 
+PRINTED_ID = (
+    ("ID/bandung", "2026-02-01", "05:43", "18:23"),
+    ("ID/bandung", "2026-06-15", "05:51", "17:49"),
+    ("ID/bandung", "2026-12-28", "05:28", "18:14"),
+    ("ID/jakarta", "2026-02-01", "05:52", "18:21"),
+    ("ID/jakarta", "2026-06-15", "05:57", "17:49"),
+    ("ID/jakarta", "2026-12-28", "05:36", "18:12"),
+)
+
 # printed days of the mosques of D-169
 D169 = (
     ("CA/edmonton", "2026-06-21", "02:56 05:03 13:37 18:04 22:07 23:22"),
@@ -273,6 +282,26 @@ class Events(unittest.TestCase):
         f = lambda ramadan: E.events("BF/ouagadougou", "2025-03-05", ramadan)["fajr"]
         mins = lambda s: int(s[:2]) * 60 + int(s[3:])
         self.assertEqual(mins(f(False)) - mins(f(True)), 15)
+
+    def test_indonesian_cities_use_their_height(self):
+        """D-172: the ministry's printed days for Bandung (about 700 m) and Jakarta (sea level)."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        for cid, day, sunrise, maghrib in PRINTED_ID:
+            e = E.events(cid, day)
+            self.assertLessEqual(abs(mins(e["sunrise"]) - mins(sunrise)), 1, (cid, day))
+            self.assertLessEqual(abs(mins(e["maghrib"]) - mins(maghrib)), 1, (cid, day))
+        heights = {c for c in E._data()[2] if E.resolve(c)["parameters"].get("horizon") == "elevation"}
+        self.assertEqual(heights, set(E._heights()))
+
+    def test_polar_margins_keep_the_order(self):
+        """D-172: a printed margin of some minutes never puts a prayer before the one it follows."""
+        mins = lambda s: int(s[:2]) * 60 + int(s[3:])
+        for cid, day in (("RU/apatity", "2035-01-07"), ("RU/murmansk", "2034-07-23"), ("RU/vorkuta", "2027-07-15"),
+                         ("RU/norilsk", "2027-07-25"), ("RU/talnakh", "2033-01-14")):
+            e = E.events(cid, day)
+            v = [mins(e[k]) for k in ("dhuhr", "asr", "maghrib", "isha")]
+            for a, b in zip(v, v[1:]):
+                self.assertLess((b - a) % 1440, 720, (cid, day))
 
 
 if __name__ == "__main__":

@@ -28,6 +28,19 @@ class ExportEvents(unittest.TestCase):
         self.assertIn("seasonal_curve", used)
         self.assertLessEqual(used, set(X.RULES))
 
+    def test_every_field_used_is_explained(self):
+        used = {k for r in self.recs for k in r["event_method"]["parameters"]}
+        self.assertIn("elevation_m", used)
+        self.assertLessEqual(used, set(X.FIELDS))
+
+    def test_release_alone_gives_the_same_times(self):
+        """An app needs nothing but the release file (D-172)."""
+        for r in json.loads(json.dumps(self.recs)):
+            for day, ramadan in (("2027-02-20", True), ("2027-06-21", False), ("2027-12-21", False)):
+                own = E.events(r["city_id"], day, ramadan)
+                got = E.compute(r["event_method"], day, r["lat"], r["lon"], r["tz"], ramadan)
+                self.assertEqual(got, {k: own[k] for k in got}, (r["city_id"], day))
+
     def test_divided_cities_keep_their_grade_and_no_single_model(self):
         for r in self.recs:
             if r["standing"] == "S4" and len(r["timing_sources"]) > 1:

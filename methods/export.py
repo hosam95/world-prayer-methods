@@ -111,6 +111,26 @@ RULES = {
     "norway": "Norway's joint timetable; all six times come from methods/norway.py"}
 
 
+# what each field of event_method.parameters and event_method.adhan means (events.compute)
+FIELDS = {
+    "order": "1 solar times from parameters; 2 high_latitude replaces Fajr and Isha; 3 polar rule; 4 adhan; 5 no prayer before the one it follows: Asr, Maghrib and Isha are at least the time before them; 6 rounding",
+    "fajr_angle": "degrees of the sun below the horizon at Fajr", "isha_angle": "the same at Isha",
+    "isha_interval_min": "minutes from Maghrib, before its offset is added, to Isha; used when there is no isha_angle",
+    "maghrib_angle": "Maghrib is when the sun is this many degrees below the horizon, instead of at sunset; at most angle/60 of the night after sunset",
+    "asr_school": "standard: shadow = object + noon shadow; hanafi: twice the object + noon shadow",
+    "offsets_min": "minutes added to the computed time of each prayer named",
+    "rounding": "to whole minutes: nearest (also when absent), up or down; of the final time",
+    "sun_epoch": "day_start: the sun's declination and equation of time are taken once per date; event or absent: at each time",
+    "horizon": "elevation: the sunrise and sunset angle is 0.833 + 0.0347 x sqrt(elevation_m) degrees; otherwise 0.833",
+    "elevation_m": "the height for that, in metres (methods/data/elevations.json)",
+    "seasonal": "only an entry with Ramadan in its name counts, and it applies in Ramadan as announced in the country, not on the dates in windows",
+    "formula": "all six times come from a whole formula: eurotakvim = methods/eurotakvim.py",
+    "high_latitude": "a note of the fit; compute with event_method.high_latitude. If that is null: where the angle gives a gap over angle/60 of the night, or none, use angle/60 of the night",
+    "polar": "if the sun does not rise or set, or a time is still missing, take it from latitude 45 (north or south) on the same longitude and date (events.py)",
+    "adhan": "per prayer a list; the first entry whose `when` applies wins, and without one the time stands. fixed: clock time (Dhuhr never before its computed start). anchor + offset_min: minutes from another time of the day, before any adhan rule; sunset is the plain sunset. when: ramadan, outside_ramadan, from/to as MM-DD (both included, may cross the new year), weekday 1 Monday to 7 Sunday",
+    "time_zone": "use time-zone data of 2026.5 or later: British Columbia, Alberta and Manitoba stopped changing their clocks (D-166)"}
+
+
 def event_method(city_id):
     """What an app needs to compute this city's adhan times, as events.py resolves it, with its basis (D-138)."""
     r = E.resolve(city_id)
@@ -185,6 +205,7 @@ def write(version):
                              "country": "another source or table of the same country (methods/data/defaults.json)",
                              "convention": "a regional convention: NO evidence of what local mosques do; show it to users as unverified",
                              "assumed": "values that no source states for this city and that were filled in (D-163); high_latitude means the angle-based rule is used only as a default",
+                             "fields": FIELDS,
                              "high_latitude": RULES,
                              "adhan": "where mosques call at another time than the printed one; dated windows are the 2026-2027 season's and need a yearly check",
                              "best_source": "in a divided city (grade D), the best-evidenced of the candidate sources; not a claim that most mosques follow it"},

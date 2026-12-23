@@ -4,6 +4,21 @@ Goal: the most reliable worldwide dataset of prayer-time calculation methods: fo
 authority sets the times, its parameters, and how strong the evidence is. Each step's decisions go in
 `DECISIONS.md`.
 
+## Status (2026-12-23): 1.0.0, the final version
+
+1,537 cities, each with a complete method. Own best source 570, same country 635, convention 332. Grades: A 168, B 74, C 550, D 745. The planned work is closed (D-173).
+
+**Yearly upkeep**
+- Turkey's winter dawn windows, every November (`adhan_rules.json`, TR.a1).
+- Time-zone rule changes; the tables of the grade A and B sources for the new year; `python methods/ten_year_check.py`.
+
+**Where better evidence would help most**
+- The 332 cities without local evidence: a printed table from a local mosque or body, Somalia, Eritrea and Djibouti first.
+- India's Dhuhr and azaan habits; Bangladesh in summer and Ramadan; Mauritania; Riga; Guernsey; Nottingham and Sheffield.
+- Shares of mosques in divided cities (phase E below).
+
+The rest of this file is the history of the plan.
+
 ## Status (2026-11-29)
 
 1,537 cities in 237 countries judged. Tiers: T1 29 (Turkey, Bosnia, Karachi), T3 182, T4 1,326 (release 0.2.2, D-037). All 237 countries reviewed

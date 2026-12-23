@@ -2104,3 +2104,16 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **Nottingham and Sheffield:** no table found; they take Leicester's method, as an estimate from the same country. Guernsey and Jersey now follow London, the Isle of Man Liverpool.
   - Cardiff's timetable was found too, but the city is not in our list.
   - `highlat.py`'s `window` can now hold a season's own angle, a limit in minutes, or a clock time that Isha may not pass and Fajr not precede (`until`).
+- **D-172** (2026-12-23) **Final checks: Indonesia's heights, and the order of prayers in the Arctic.**
+  - `events.py` left out the height of the city, though Indonesia's model was fitted with it (D-043). Against the ministry's 25 printed days for Bandung, sunrise was 4 to 5 min
+    late and Maghrib 4 to 5 min early. With the height both are within 1 min. `methods/data/elevations.json` holds the height of the 41 Indonesian cities: the cited one of the fit
+    for five, else GeoNames' terrain height of the town. In the seven cities with a table, GeoNames' heights also give every time within 1 min. Cipanas takes Cianjur's
+    height, the nearest town in the list and, as we understand it, the seat of the regency the ministry's table is made for.
+  - The old ten-year check (D-152) looked only for missing times, every 61 days. The new one, `methods/ten_year_check.py`, looks every 3 days and also at the order. It found single days
+    in Apatity, Murmansk, Vorkuta, Norilsk and Talnakh where a margin of some minutes put Asr, Maghrib or Isha before the prayer it follows. Such a prayer now gets the time of the one before it.
+    This is a technical guard and no ruling. Result for 2027 to 2036: 1,872,066 city-days, every fourth one as Ramadan, nothing missing, nothing out of order.
+  - All stored tables with listed cities were compared with the final output: 124 pairs, 108 with a mean gap of at most 2 min for every prayer. The other 16 were looked at: Ramadan Isha
+    (Saudi Arabia), a table without summer time (Jerusalem 2012), habits that come in a later step (Dushanbe, Kazan), polar sunrise (Troms), newer cards preferred (Dakar, D-166), and up to 3.3 min in
+    Kuching and in Bangladeshi districts.
+- **D-173** (2026-12-23) **Release 1.0.0 closes the planned work.** The owner asked for a final version. "Final" means complete and documented, not certain: 332 cities still rest on a convention, and the
+  release says so. All choices on religious questions stay provisional and can be changed. Upkeep and open leads are in ROADMAP.md.

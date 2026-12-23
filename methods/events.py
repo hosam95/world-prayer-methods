@@ -1,6 +1,8 @@
 """When to notify: the six mosque adhan times of any listed city on any date (D-138). Reference for apps.
 
-    python events.py TR/istanbul 2027-01-15 [--ramadan]
+    python events.py TR/istanbul 2027-01-15 [--ramadan] [--release world-prayer-methods-1.0.0.json]
+
+With --release the method is read from a release file and nothing else of the repository's data is used.
 
 A city's method is the first of these that is complete, and the answer always says which one it was:
   model       its best-evidenced source's model, if it regenerates that source's table closely
@@ -26,6 +28,7 @@ import norway
 import praycalc as P
 
 DEFAULTS = os.path.join(M.DATA, "defaults.json")
+ELEVATIONS = os.path.join(M.DATA, "elevations.json")
 REFERENCE_LAT = 45
 HIGH_LAT = 48            # above it an 18 degree dawn is missing on some summer nights
 CLOSE = 4               # mean Fajr and Isha error, minutes, up to which a model that failed the 1-minute test is used
@@ -36,6 +39,11 @@ KEYS = ("fajr_angle", "isha_angle", "isha_interval_min", "asr_school", "offsets_
 @functools.lru_cache(None)
 def _data():
     return A.load(), M.read_json(DEFAULTS), M.load_cities()
+
+
+@functools.lru_cache(None)
+def _heights():
+    return M.read_json(ELEVATIONS)["cities"]
 
 
 @functools.lru_cache(None)
@@ -85,6 +93,8 @@ def resolve(city_id):
         assumed.append("asr_school")
     elif r["basis"] == "convention":
         assumed.append("asr_school")
+    if p.get("horizon") == "elevation":          # sunrise and Maghrib as seen from the city's height (D-172)
+        p = dict(p, elevation_m=_heights()[city_id]["m"])
     entry = _data()[1]["sources"].get(city_id.split("/")[0]) or {}
     if r["basis"] == "country":                 # values a printed table lacks, named in defaults.json (D-164)
         assumed += [k for k in entry.get("assumed") or [] if k not in assumed]
@@ -165,7 +175,7 @@ def start_times(r, day, lat, lon, tz, ramadan):
         out["sunset"] = P.compute(day, lat, lon, tz, {}, high_lat="none")["maghrib"]
         return out
     model = dict(p, seasonal=_ramadan(p) if ramadan else [])
-    q = F.params_for(model, day)
+    q = dict(F.params_for(model, day), elevation_m=p.get("elevation_m"))
     out = P.compute(day, lat, lon, tz, q)
     plain = P.compute(day, lat, lon, tz, {}, high_lat="none")
     if plain["sunrise"] is None or plain["maghrib"] is None:
@@ -183,9 +193,21 @@ def start_times(r, day, lat, lon, tz, ramadan):
 
 def events(city_id, day, ramadan=False):
     """{fajr, sunrise, dhuhr, asr, maghrib, isha} as HH:MM, with the basis and whether the day was estimated."""
-    rules, _, cities = _data()
-    c, r = cities[city_id], resolve(city_id)
-    lat, lon, tz = c["lat"], c["lon"], c["tz"]
+    c, r = _data()[2][city_id], resolve(city_id)
+    return {"city_id": city_id, "date": day, "basis": r["basis"], "source": r["source"], "name": r["name"],
+            **compute(r, day, c["lat"], c["lon"], c["tz"], ramadan)}
+
+
+def from_release(path, city_id, day, ramadan=False):
+    """The same from a release file alone."""
+    c = next(c for c in M.read_json(path)["cities"] if c["city_id"] == city_id)
+    r = c["event_method"]
+    return {"city_id": city_id, "date": day, "basis": r["basis"], "source": r["source"], "name": r["source_name"],
+            **compute(r, day, c["lat"], c["lon"], c["tz"], ramadan)}
+
+
+def compute(r, day, lat, lon, tz, ramadan=False):
+    """The six times of a method: resolve(), or a release record's `event_method`."""
     t = start_times(r, day, lat, lon, tz, ramadan)
     estimated = t is None or any(t.get(k) is None for k in P.PRAYERS)
     if estimated:
@@ -193,11 +215,15 @@ def events(city_id, day, ramadan=False):
         # keep a formula's own times (it has its own polar rule) and fill only what is missing
         t = ref if t is None else {k: ref[k] if v is None else v for k, v in t.items()}
     t = A.adjust(r["adhan"], t, day, ramadan)
+    for a, b in (("dhuhr", "asr"), ("asr", "maghrib"), ("maghrib", "isha")):
+        if (t[b] - t[a] + 720) % 1440 < 720:        # near the polar day or night a printed margin can outlast the gap (D-172)
+            t[b] = t[a]
     mode = r["parameters"].get("rounding") or "nearest"
-    return {"city_id": city_id, "date": day, "basis": r["basis"], "source": r["source"], "name": r["name"],
-            "estimated": estimated, **{k: P.hhmm(F.round_minutes(t[k], mode) % 1440) for k in P.PRAYERS}}
+    return {"estimated": estimated, **{k: P.hhmm(F.round_minutes(t[k], mode) % 1440) for k in P.PRAYERS}}
 
 
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if a != "--ramadan"]
-    print(json.dumps(events(args[0], args[1], "--ramadan" in sys.argv), ensure_ascii=False, indent=1))
+    release = args.pop(args.index("--release") + 1) if "--release" in args else None
+    args = [a for a in args if a != "--release"] + ["--ramadan" in sys.argv]
+    print(json.dumps(from_release(release, *args) if release else events(*args), ensure_ascii=False, indent=1))

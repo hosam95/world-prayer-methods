@@ -11,6 +11,23 @@ From 0.3.0, each city has a grade from A to D, built on two axes:
 
 The older evidence tiers (T1-T4) remain as a column.
 
+## Using the data
+
+Download the JSON file of the [latest release](https://github.com/hosam95/world-prayer-methods/releases/latest). Each city has an `event_method`: how to
+compute its six adhan times.
+
+1. Find the nearest city in the same country (`lat`, `lon`, `iso2`). A place far from every listed city gets its country's method only as an estimate.
+2. Compute the times from `event_method`. `meta.event_method.fields` and `.high_latitude` in the file explain every field and the order of the steps.
+   The reference code is `methods/events.py`; compare your own code with it:
+   `python methods/events.py ID/bandung 2027-01-15 --release world-prayer-methods-1.0.0.json`
+3. Tell the user how sure it is. By `event_method.basis`: 569 cities `model` and 1 `stated` (the city's own best source), 635 `country` (another source of the
+   country), 332 `convention` (**no local evidence**). `grade` runs from A to D; D means a divided city or no known source.
+4. Let users correct each prayer by some minutes and choose another method. Mosques in one city can differ.
+5. Ramadan is announced in each country, so the app must say when it is Ramadan (`--ramadan`).
+6. Ship recent time-zone data (see below), and look for a new release every year: Turkey's winter dawn dates change each November.
+
+## What is here
+
 - `methods/`: the method validation pipeline and its results (start with [methods/README.md](methods/README.md);
   per-city results in `methods/data/city_certainty.csv`, review in `methods/data/review/`).
 - **Releases**: download the dataset (JSON and CSV, one record per city) from the GitHub releases page; see
