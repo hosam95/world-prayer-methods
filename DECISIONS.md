@@ -2149,3 +2149,5 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   night that rougher sun can miss a sunrise and sunset that do take place. `events.start_times` then left both empty and `compute` filled them from latitude 45, beside a local Fajr (Novy Urengoy, 1 July 2028:
   Maghrib 19:46, sunset 23:43). Now such a day takes the sun's position at each event. The polar rule of D-174 is unchanged. Checked for the 38 cities from 60 degrees over ten years: 32 of 138,700 city-days
   change, in Apatity, Murmansk, Norilsk, Novy Urengoy, Salekhard, Talnakh and Vorkuta. Release data are unchanged. Found in the review of the Unity port.
+- **D-180** (2026-12-23) **Paris: Isha interval 90, not 87.** The Grand Mosque's Isha is 90 minutes after sunset (D-150). The data held 87, counted from the printed Maghrib, but `isha_interval_min` counts from
+  sunset, before the +3 of Maghrib. The night rule (90 minutes) hid this, so no default time changes; a user who replaced that rule got Isha 3 minutes early. Found in the review of the Unity port.

@@ -108,6 +108,11 @@ class User(unittest.TestCase):
             t = E.events(city, day)
             self.assertEqual((t["sunrise"], t["maghrib"], t["estimated"]), (sunrise, maghrib, False), (city, day))
 
+    def test_paris_keeps_the_printed_isha_without_its_night_rule(self):
+        """D-180: the Grand Mosque prints 18:26 on 20 December 2026, 90 minutes after sunset."""
+        for user in (None, {"high_latitude": None}):
+            self.assertEqual(E.events("FR/paris", "2026-12-20", False, user)["isha"], "18:26")
+
     def test_unknown_settings_are_refused(self):
         self.assertRaises(ValueError, times, "EG/al-qahirah-cairo", "2027-05-05", minute={"asr": 7})
 
