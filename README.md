@@ -26,6 +26,8 @@ compute its six adhan times.
    `--set '{"parameters": {"asr_school": "hanafi"}, "minutes": {"isha": 5}}'`.
    In the far north (about 58 degrees and up) also offer the rules of `meta.event_method.polar_rules` for very short and very long days (`--polar egypt`). Religious bodies differ here; the default is
    the Muslim World League's. In Murmansk `short_days` fits the only mosque timetable we have better.
+   When a user picks the method of a city in another country, leave out that city's fixed clock times (`event_method.adhan`) and call those prayers when
+   their time begins; the clock time was chosen for the local day. Keep the rules counted from a prayer or from sunrise (D-185).
 5. Ramadan is announced in each country, so the app must say when it is Ramadan (`--ramadan`).
 6. Ship recent time-zone data (see below), and look for a new release every year: Turkey's winter dawn dates change each November.
 

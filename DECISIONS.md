@@ -2166,3 +2166,8 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-184** (2026-12-23) **Diyanet's polar rule keeps the user's own values.** Diyanet's rule holds all year from latitude 66 and gave its own six times, so a user's angles, Asr school or night rule had no effect
   there. The owner wants users to be able to correct every default (D-174), and D-176 already works that way for the cities with a whole-day calendar. Now the prayers the user changed are computed from the
   user's values on days on which the sun rises and sets; the rule keeps the other prayers, and all six on the other days. Without user changes nothing changes.
+- **D-185** (2026-12-23) **Advice to apps: a city's fixed clock times stay in its country.** Owner's decision for the Unity package: when a user picks the method of a city in another country, that city's fixed
+  adhan clock times are left out and those prayers are called when their time begins. Rules counted from a prayer or from sunrise stay. The clock limits inside night rules (`until`) were not part of the
+  question and stay. README says so; `events.py` computes listed cities in their own place, so no code, data or time changes.
+  - Noted for Moscow, reported by the Unity work and not checked here: the Muslim Administration of the Moscow Region's 2020 timetable (dummo.ru/files/praytime2020.pdf) states 16 and 15 degrees, and from
+    26 April to 17 August two hours before sunrise and after sunset. Moscow keeps the newer 2026 source of D-170.
