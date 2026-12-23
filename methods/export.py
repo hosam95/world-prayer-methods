@@ -208,7 +208,7 @@ def write(version):
                              "fields": FIELDS,
                              "high_latitude": RULES,
                              "polar_rules": E.polar_rules(),
-                             "user_settings": "what an app should let its user change, as events.customise does it: polar (another rule, or its numbers), parameters (fajr_angle, isha_angle or isha_interval_min, asr_school, offsets_min ...), high_latitude, adhan, and minutes added to single prayers at the end. A changed Fajr, Isha or Asr value replaces the special rules of that prayer in high_latitude and adhan, and a whole-day formula",
+                             "user_settings": "what an app should let its user change, as events.customise does it: polar (another rule, or its numbers), parameters (fajr_angle, isha_angle or isha_interval_min, asr_school, offsets_min ...), high_latitude, adhan, and minutes added to single prayers at the end. A changed Fajr, Isha or Asr value replaces the special rules of that prayer in high_latitude and adhan, and its time in a whole-day formula; the other prayers keep theirs",
                              "adhan": "where mosques call at another time than the printed one; dated windows are the 2026-2027 season's and need a yearly check",
                              "best_source": "in a divided city (grade D), the best-evidenced of the candidate sources; not a claim that most mosques follow it"},
             "timing_sources": "the source the city follows, or every candidate source in a divided city, with its own grade and validity",

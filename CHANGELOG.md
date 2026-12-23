@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Code only: a user's change of Fajr, Isha or Asr no longer alters the other prayers (D-176).
+
 ## 1.0.1 (2026-12-23): rules for polar days, and settings for users
 
 - **Polar days can follow five rules** (D-174, D-175): the Muslim World League's (default), latitude 45 already on very short and long days, the nearest place, Egypt's and Diyanet's.

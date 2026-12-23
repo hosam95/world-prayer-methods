@@ -172,16 +172,23 @@ def _ramadan(params):
             if "ramadan" in (r.get("name") or "").lower()]
 
 
+def _without(hl, prayers):
+    """High-latitude rules without those of some prayers, also inside below_lat."""
+    if not hl or not prayers:
+        return hl
+    return {k: _without(v, prayers) if k == "below_lat" else v for k, v in hl.items() if k not in prayers}
+
+
 def customise(r, user):
     """The method with a user's corrections. user: {"parameters": {...}, "high_latitude": {...} or null, "adhan": {...},
     "polar": name or rule} (all optional; "minutes" is applied by compute). A changed Fajr, Isha or Asr value replaces the
-    city's special rules for that prayer, which would otherwise hide the change."""
+    city's special rules for that prayer, which would otherwise hide the change; the other prayers keep theirs (D-176)."""
     r, new = dict(r), (user or {}).get("parameters") or {}
     unknown = set(user or {}) - {"parameters", "high_latitude", "adhan", "polar", "minutes"}
     if unknown:
         raise ValueError(f"unknown settings: {sorted(unknown)}")
     if new:
-        p, hl, adhan = dict(r["parameters"], **new), dict(r["high_latitude"] or {}), dict(r["adhan"] or {})
+        p, hl, adhan, own = dict(r["parameters"], **new), r["high_latitude"], dict(r["adhan"] or {}), []
         if new.get("isha_angle") is not None:
             p["isha_interval_min"] = None
         elif new.get("isha_interval_min") is not None:
@@ -189,14 +196,20 @@ def customise(r, user):
         for prayer, keys in (("fajr", ("fajr_angle",)), ("isha", ("isha_angle", "isha_interval_min")), ("asr", ("asr_school",))):
             if any(k in new for k in keys):
                 adhan.pop(prayer, None)
-                p["seasonal"] = []
-                if (p.get("formula") or (hl.get("fajr") or {}).get("rule")) in WHOLE_DAY:
-                    p["formula"], hl = None, {}     # one value of a whole-day formula cannot be changed alone
-                hl = {k: v for k, v in hl.items() if k not in (prayer, "below_lat")}
-        r.update(parameters=p, high_latitude=hl or None, adhan=adhan)
+                own.append(prayer)
+                if prayer == "isha":
+                    p["seasonal"] = []              # another Isha in Ramadan
+        if (p.get("formula") or ((hl or {}).get("fajr") or {}).get("rule")) in WHOLE_DAY:
+            r["own"] = own                          # start_times takes these from the angles, the rest from the formula
+        else:
+            hl = _without(hl, own)
+        r.update(parameters=p, high_latitude=hl, adhan=adhan)
     for k in ("high_latitude", "polar"):
         if k in (user or {}):
             r[k] = user[k]
+    if "high_latitude" in (user or {}):
+        r["parameters"] = dict(r["parameters"], formula=None)       # a whole-day formula would hide the rule
+        r.pop("own", None)
     if (user or {}).get("adhan") is not None:
         r["adhan"] = {**(r["adhan"] or {}), **user["adhan"]}
     return r
@@ -250,6 +263,14 @@ def polar_times(rule, r, day, lat, lon, tz, ramadan):
     return dict(out, sunset=out["maghrib"])
 
 
+def _own_values(t, r, day, lat, lon, tz, ramadan):
+    """Put the prayers whose value the user changed into the times of a whole-day formula."""
+    if r.get("own"):
+        plain = dict(r, parameters=dict(r["parameters"], formula=None), high_latitude=None)
+        mine = start_times(plain, day, lat, lon, tz, ramadan) or {}
+        t.update({k: mine.get(k) for k in r["own"]})
+
+
 def start_times(r, day, lat, lon, tz, ramadan):
     """The source's printed prayer times: {prayer: minutes after midnight, unrounded}, plus "sunset"."""
     p, hl = r["parameters"], r["high_latitude"] or {}
@@ -257,7 +278,8 @@ def start_times(r, day, lat, lon, tz, ramadan):
         hl = hl["below_lat"]
     whole = p.get("formula") or (hl.get("fajr") or {}).get("rule")
     if whole in WHOLE_DAY:
-        out = WHOLE_DAY[whole].times(day, lat, lon, tz)
+        out = dict(WHOLE_DAY[whole].times(day, lat, lon, tz))
+        _own_values(out, r, day, lat, lon, tz, ramadan)
         out["sunset"] = P.compute(day, lat, lon, tz, {}, high_lat="none")["maghrib"]
         return out
     model = dict(p, seasonal=_ramadan(p) if ramadan else [])
@@ -309,6 +331,7 @@ def compute(r, day, lat, lon, tz, ramadan=False, user=None):
         t = polar_times(rule, dict(r, high_latitude=None) if own else r, *args, ramadan)
     elif rule and own:
         t = dict(norway.times(*args, polar=False), sunset=P.compute(*args, {}, high_lat="none")["maghrib"])
+        _own_values(t, r, *args, ramadan)
     else:
         t = start_times(r, *args, ramadan)
     if any(t.get(k) is None for k in P.PRAYERS):        # an angle the sun does not reach: every prayer gets a time

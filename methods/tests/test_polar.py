@@ -82,6 +82,17 @@ class User(unittest.TestCase):
         times("GB/london", "2027-03-01", parameters={"fajr_angle": 9})
         self.assertEqual(E.resolve("GB/london"), before)        # the city's own method is left alone
 
+    def test_the_other_prayers_stay_as_they_were(self):
+        """D-176: Hanafi Asr in Berlin or Volgograd must not move the summer Fajr and Isha."""
+        for city in ("DE/berlin", "NO/oslo", "NO/troms", "RU/volgograd", "RU/moskva-moscow", "GB/london", "SA/ar-riyad-riyadh"):
+            for day, ramadan in (("2027-02-20", True), ("2027-05-20", False), ("2027-06-21", False), ("2027-12-21", False)):
+                t = [E.events(city, day, ramadan, u) for u in (None, {"parameters": {"asr_school": "hanafi"}}, {"parameters": {"fajr_angle": 13}})]
+                for k in P.PRAYERS:
+                    if k != "asr":
+                        self.assertEqual(t[0][k], t[1][k], (city, day, k))
+                    if k != "fajr":
+                        self.assertEqual(t[0][k], t[2][k], (city, day, k))
+
     def test_unknown_settings_are_refused(self):
         self.assertRaises(ValueError, times, "EG/al-qahirah-cairo", "2027-05-05", minute={"asr": 7})
 
