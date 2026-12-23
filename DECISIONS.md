@@ -2134,3 +2134,5 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   - **User settings** (`events.customise`, `--polar`, `--set`): another rule or its numbers, any parameter, the high-latitude rule, the adhan habits, and minutes per prayer. A changed Fajr, Isha or Asr value
     replaces the city's special rules for that prayer, which would otherwise hide the change.
   - Checked: 320 tests; 26 northern cities x 6 rules x 731 days, nothing missing or out of order; the ten-year check, 1,872,066 city-days, the same.
+- **D-175** (2026-12-23) **The all-year reading of the League's rule is removed.** *Owner:* remove `mwl_all_year`. This settles the point left open in D-174: the League's rule applies on days without
+  sunrise or sunset, and local times stay on the others. Five rules remain. No default time changes.
