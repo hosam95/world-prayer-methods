@@ -288,6 +288,8 @@ def start_times(r, day, lat, lon, tz, ramadan):
     plain = P.compute(day, lat, lon, tz, {}, high_lat="none")
     if plain["sunrise"] is None or plain["maghrib"] is None:
         return None
+    if None in (out["sunrise"], out["maghrib"]):        # the method's rougher sun misses a sunset next to the polar days (D-179)
+        out = P.compute(day, lat, lon, tz, dict(q, sun_epoch=None, elevation_m=None))
     out["sunset"] = plain["maghrib"]
     for k in ("fajr", "isha"):
         rule = hl.get(k)

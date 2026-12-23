@@ -5,6 +5,7 @@
 - Code only: a user's change of Fajr, Isha or Asr no longer alters the other prayers (D-176).
 - Code only: in Norway's calendar Isha stays 40 minutes after Maghrib when the sun sets after midnight (D-177).
 - Code only: a mosque's fixed Dhuhr time is not used on a day when Asr has begun by then (D-178).
+- Code only, default times: seven Arctic Russian cities keep their real sunrise and sunset on the 32 days in ten years next to the polar days that took latitude 45 (D-179).
 
 ## 1.0.1 (2026-12-23): rules for polar days, and settings for users
 

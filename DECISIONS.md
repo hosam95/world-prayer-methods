@@ -2145,3 +2145,7 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-178** (2026-12-23) **A fixed Dhuhr adhan is not used once Asr has begun.** Mosques that call Dhuhr at one clock time chose it for their local day. When a user picks Egypt's polar rule, St Petersburg's
   summer day is moved to the morning (5 June 2028: Dhuhr 09:40, Asr 12:58), and the mosques' 13:20 fell in the time of Asr. On such a day Dhuhr is called at its computed start. Checked for all 298 cities
   with adhan habits on every day of 2028: only St Petersburg with Egypt's rule, 52 days; never with default settings. Found in the review of the Unity port.
+- **D-179** (2026-12-23) **The first and last real sunsets next to the polar days are kept.** Some Russian methods take the sun's position once a day (`sun_epoch` day_start). Next to the midnight sun and the polar
+  night that rougher sun can miss a sunrise and sunset that do take place. `events.start_times` then left both empty and `compute` filled them from latitude 45, beside a local Fajr (Novy Urengoy, 1 July 2028:
+  Maghrib 19:46, sunset 23:43). Now such a day takes the sun's position at each event. The polar rule of D-174 is unchanged. Checked for the 38 cities from 60 degrees over ten years: 32 of 138,700 city-days
+  change, in Apatity, Murmansk, Norilsk, Novy Urengoy, Salekhard, Talnakh and Vorkuta. Release data are unchanged. Found in the review of the Unity port.

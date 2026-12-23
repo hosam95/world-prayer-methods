@@ -101,6 +101,13 @@ class User(unittest.TestCase):
         self.assertEqual((t["dhuhr"], t["asr"]), ("09:40", "13:52"))
         self.assertEqual(E.events("RU/saint-petersburg", "2028-03-05", False, egypt)["dhuhr"], "13:20")
 
+    def test_a_real_sunset_next_to_the_polar_days_is_used(self):
+        """D-179: a method that takes the sun once a day must not lose the first sunsets after the midnight sun."""
+        for city, day, sunrise, maghrib in (("RU/novy-urengoy", "2028-07-01", "00:01", "23:45"), ("RU/murmansk", "2028-07-22", "01:05", "00:29"),
+                                            ("RU/murmansk", "2027-01-11", "12:42", "13:21")):
+            t = E.events(city, day)
+            self.assertEqual((t["sunrise"], t["maghrib"], t["estimated"]), (sunrise, maghrib, False), (city, day))
+
     def test_unknown_settings_are_refused(self):
         self.assertRaises(ValueError, times, "EG/al-qahirah-cairo", "2027-05-05", minute={"asr": 7})
 
