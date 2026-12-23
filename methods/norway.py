@@ -50,7 +50,7 @@ def _normal(d, lat, lon, tz, spec):
     t["dhuhr"] += 10 if _day(day.year, 320) <= day <= _day(day.year, 920) else 5
     if t["maghrib"] is None or t["sunrise"] is None:
         return t
-    t["maghrib"] += 5
+    t["maghrib"] = t["dhuhr"] + (t["maghrib"] - t["dhuhr"]) % 1440 + 5        # the sun can set after midnight
     if t["isha"] is not None and t["isha"] < t["maghrib"]:
         t["isha"] += 1440
     autumn = day > _day(day.year, 621)

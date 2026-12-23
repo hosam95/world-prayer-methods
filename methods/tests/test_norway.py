@@ -34,6 +34,14 @@ class Norway(unittest.TestCase):
                         continue                                  # not among the columns read for Trondheim
                     self.assertLessEqual(abs((P.to_minutes(printed) - math.floor(t[p]) + 720) % 1440 - 720), limit, (cid, day, p))
 
+    def test_a_sunset_after_midnight_keeps_the_40_minutes(self):
+        """D-177: Tromsø on the days next to the midnight sun, under a polar rule other than the source's."""
+        c = next(c for cid, c in M.load_cities().items() if cid.startswith("NO/troms"))
+        for day in ("2027-05-17", "2027-07-26", "2027-07-27"):
+            t = N.times(day, c["lat"], c["lon"], c["tz"], polar=False)
+            self.assertGreater(t["maghrib"], 1440, day)
+            self.assertGreaterEqual(t["isha"], t["maghrib"] + 40, day)
+
     def test_every_day_is_in_order(self):
         for cid, c in M.load_cities().items():
             if cid.startswith("NO/"):

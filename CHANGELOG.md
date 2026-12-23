@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Code only: a user's change of Fajr, Isha or Asr no longer alters the other prayers (D-176).
+- Code only: in Norway's calendar Isha stays 40 minutes after Maghrib when the sun sets after midnight (D-177).
 
 ## 1.0.1 (2026-12-23): rules for polar days, and settings for users
 

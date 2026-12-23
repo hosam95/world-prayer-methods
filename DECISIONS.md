@@ -2139,3 +2139,6 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-176** (2026-12-23) **A user's change touches only the prayer it names.** `events.customise` dropped the whole-day calendar, the `below_lat` rules and the Ramadan Isha as soon as any one of Fajr, Isha or Asr was
   changed, so Hanafi Asr in Berlin also moved the summer Fajr and Isha. Found in the design review of the Unity port. Now only the named prayer leaves its rule; in a whole-day calendar its time is computed
   from the angles and the others stay. A high-latitude rule set by the user replaces a whole-day calendar. No default time and no release data change.
+- **D-177** (2026-12-23) **Norway's Isha stays 40 minutes after Maghrib when the sun sets after midnight.** `norway.py` read such a sunset as one early on the same day, so the 40 minutes of D-140 were lost.
+  Found in the review of the Unity port. In the listed cities it touches three days a year in Tromsø (17 May, 26 and 27 July 2027), and only when the user picks another polar rule than the council's own.
+  No default time changes.
