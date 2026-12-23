@@ -2161,3 +2161,5 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     With the night of latitude 60, Isha would fall after the next Fajr near 66 degrees, and the page does not say what then. No listed city using this rule lies above 49 degrees. *Provisional.*
 - **D-182** (2026-12-23) **Montreal's method no longer fails far from Montreal.** Its seasons hold an angle and no gap. Where the sun does not reach the angle outside the seasons (from about 50 degrees south),
   `highlat.gap` stopped with an error; the angle/60 limit now decides, as in the Unity port. A test runs every method with a night rule or calendar at six latitudes. No listed city's time changes.
+- **D-183** (2026-12-23) **Norway's calendar no longer fails far north of Tromsø.** From about 78 degrees (Longyearbyen, not a listed city) the sun does not rise or set on days that Tromsø's calendar treats as
+  ordinary, and `norway.times` stopped with an error. A missing time now stays missing and `events.compute` fills it from latitude 45, as in the Unity port. No listed city's time changes.

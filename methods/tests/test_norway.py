@@ -42,6 +42,15 @@ class Norway(unittest.TestCase):
             self.assertGreater(t["maghrib"], 1440, day)
             self.assertGreaterEqual(t["isha"], t["maghrib"] + 40, day)
 
+    def test_far_north_of_tromso(self):
+        """D-183: Longyearbyen has no sunrise on days that Tromsø's calendar treats as ordinary."""
+        r = E.resolve("NO/oslo")
+        for i in range(0, 365, 3):
+            day = (dt.date(2035, 1, 1) + dt.timedelta(i)).isoformat()
+            t = E.compute(r, day, 78.2232, 15.6267, "Arctic/Longyearbyen")
+            m = [P.to_minutes(t[k]) for k in P.PRAYERS]
+            self.assertTrue(all((b - a + 720) % 1440 >= 720 for a, b in zip(m, m[1:])), (day, t))
+
     def test_every_day_is_in_order(self):
         for cid, c in M.load_cities().items():
             if cid.startswith("NO/"):

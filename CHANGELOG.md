@@ -10,6 +10,7 @@
 - Code only: a user's night rule keeps the city's own minutes; a fixed adhan never falls outside its prayer's time (Dakar's Asr one minute later on about 11 days a year); Diyanet's calendar no longer
   jumps next to longitude 180 (D-181).
 - Code only: Montreal's method no longer fails at far-away latitudes (D-182).
+- Code only: Norway's calendar no longer fails far north of Tromsø (D-183).
 
 ## 1.0.1 (2026-12-23): rules for polar days, and settings for users
 

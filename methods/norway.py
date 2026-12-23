@@ -82,7 +82,8 @@ def _blend(prayer, d, lat, lon, tz, spec, plain, mecca):
             # the ordinary day of the transition's outer end, carried along as minutes from solar noon
             edge = (first if wa == 0 else last).isoformat()
             noon = [P.compute(x, lat, lon, tz, {}, high_lat="none")["dhuhr"] for x in (d, edge)]
-            return (1 - w) * (_normal(edge, lat, lon, tz, spec)[prayer] + noon[0] - noon[1]) + w * mecca[prayer]
+            normal = _normal(edge, lat, lon, tz, spec)[prayer]
+            return None if normal is None else (1 - w) * (normal + noon[0] - noon[1]) + w * mecca[prayer]
     return plain[prayer]
 
 
@@ -97,7 +98,8 @@ def times(d, lat, lon, tz, polar=True):
     if name == "tromsø" and polar:
         m = _mecca(d, lon, tz, t["dhuhr"])
         t = {k: _blend(k, d, lat, lon, tz, CITIES[name], t, m) for k in ("fajr", "sunrise", "maghrib", "isha")} | {"dhuhr": t["dhuhr"]}
-        t["asr"] = t["dhuhr"] + TROMSO_ASR * (t["maghrib"] - t["dhuhr"])
-        if t["sunrise"] <= t["fajr"]:               # the real sun is up before this dawn; keep the day in order
+        # far north of Tromsø a time can be missing on its ordinary days; events.compute fills it (D-183)
+        t["asr"] = None if t["maghrib"] is None else t["dhuhr"] + TROMSO_ASR * (t["maghrib"] - t["dhuhr"])
+        if None not in (t["sunrise"], t["fajr"]) and t["sunrise"] <= t["fajr"]:               # the real sun is up before this dawn; keep the day in order
             t["sunrise"] = t["fajr"] + 60
     return {k: t[k] for k in P.PRAYERS}
