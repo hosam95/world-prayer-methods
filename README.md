@@ -19,7 +19,7 @@ compute its six adhan times.
 1. Find the nearest city in the same country (`lat`, `lon`, `iso2`). A place far from every listed city gets its country's method only as an estimate.
 2. Compute the times from `event_method`. `meta.event_method.fields` and `.high_latitude` in the file explain every field and the order of the steps.
    The reference code is `methods/events.py`; compare your own code with it:
-   `python methods/events.py ID/bandung 2027-01-15 --release world-prayer-methods-1.0.0.json`
+   `python methods/events.py ID/bandung 2027-01-15 --release world-prayer-methods-1.0.1.json`
 3. Tell the user how sure it is. By `event_method.basis`: 569 cities `model` and 1 `stated` (the city's own best source), 635 `country` (another source of the
    country), 332 `convention` (**no local evidence**). `grade` runs from A to D; D means a divided city or no known source.
 4. Let users correct each prayer by some minutes and choose another method. Mosques in one city can differ. `meta.event_method.user_settings` says what can be changed; for example

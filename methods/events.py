@@ -1,6 +1,6 @@
 """When to notify: the six mosque adhan times of any listed city on any date (D-138). Reference for apps.
 
-    python events.py TR/istanbul 2027-01-15 [--ramadan] [--release world-prayer-methods-1.1.0.json]
+    python events.py TR/istanbul 2027-01-15 [--ramadan] [--release world-prayer-methods-1.0.1.json]
                      [--polar NAME] [--set '{"parameters": {"fajr_angle": 15}, "minutes": {"asr": 3}}']
 
 With --release the method is read from a release file and nothing else of the repository's data is used.

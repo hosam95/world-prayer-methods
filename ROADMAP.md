@@ -4,7 +4,7 @@ Goal: the most reliable worldwide dataset of prayer-time calculation methods: fo
 authority sets the times, its parameters, and how strong the evidence is. Each step's decisions go in
 `DECISIONS.md`.
 
-## Status (2026-12-23): 1.0.0, the final version
+## Status (2026-12-23): 1.0.1 (1.0.0 was the final version of the planned work)
 
 1,537 cities, each with a complete method. Own best source 570, same country 635, convention 332. Grades: A 168, B 74, C 550, D 745. The planned work is closed (D-173).
 
