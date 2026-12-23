@@ -51,6 +51,8 @@ def adjust(rules, times, day, ramadan):
                 out[prayer] = P.to_minutes(r["fixed"])
                 if prayer == "dhuhr" and times.get("dhuhr") is not None:    # an adhan before the time is not valid
                     out[prayer] = max(out[prayer], times["dhuhr"])
+                    if times.get("asr") is not None and out[prayer] >= times["asr"] > times["dhuhr"]:
+                        out[prayer] = times["dhuhr"]    # nor one after Asr has begun, on a day a polar rule moved (D-178)
             elif times.get(r["anchor"]) is not None:
                 out[prayer] = (times[r["anchor"]] + r["offset_min"]) % 1440
             break

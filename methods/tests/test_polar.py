@@ -93,6 +93,14 @@ class User(unittest.TestCase):
                     if k != "fajr":
                         self.assertEqual(t[0][k], t[2][k], (city, day, k))
 
+    def test_a_fixed_dhuhr_is_not_called_in_the_time_of_asr(self):
+        """D-178: Egypt's rule moves St Petersburg's June day so far that Asr begins before the mosques' 13:20."""
+        egypt = {"polar": "egypt"}
+        self.assertEqual(E.events("RU/saint-petersburg", "2028-06-05")["dhuhr"], "13:20")
+        t = E.events("RU/saint-petersburg", "2028-06-05", False, egypt)
+        self.assertEqual((t["dhuhr"], t["asr"]), ("09:40", "13:52"))
+        self.assertEqual(E.events("RU/saint-petersburg", "2028-03-05", False, egypt)["dhuhr"], "13:20")
+
     def test_unknown_settings_are_refused(self):
         self.assertRaises(ValueError, times, "EG/al-qahirah-cairo", "2027-05-05", minute={"asr": 7})
 

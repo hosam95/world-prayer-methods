@@ -2142,3 +2142,6 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
 - **D-177** (2026-12-23) **Norway's Isha stays 40 minutes after Maghrib when the sun sets after midnight.** `norway.py` read such a sunset as one early on the same day, so the 40 minutes of D-140 were lost.
   Found in the review of the Unity port. In the listed cities it touches three days a year in Tromsø (17 May, 26 and 27 July 2027), and only when the user picks another polar rule than the council's own.
   No default time changes.
+- **D-178** (2026-12-23) **A fixed Dhuhr adhan is not used once Asr has begun.** Mosques that call Dhuhr at one clock time chose it for their local day. When a user picks Egypt's polar rule, St Petersburg's
+  summer day is moved to the morning (5 June 2028: Dhuhr 09:40, Asr 12:58), and the mosques' 13:20 fell in the time of Asr. On such a day Dhuhr is called at its computed start. Checked for all 298 cities
+  with adhan habits on every day of 2028: only St Petersburg with Egypt's rule, 52 days; never with default settings. Found in the review of the Unity port.
