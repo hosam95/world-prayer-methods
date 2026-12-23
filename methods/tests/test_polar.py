@@ -113,6 +113,21 @@ class User(unittest.TestCase):
         for user in (None, {"high_latitude": None}):
             self.assertEqual(E.events("FR/paris", "2026-12-20", False, user)["isha"], "18:26")
 
+    def test_a_users_night_rule_keeps_the_citys_minutes(self):
+        """D-181: a rule that limits nothing on a long night must not move Taipei's Fajr by its 10 minutes."""
+        rule = {"rule": "night_share", "value": 1 / 7, "angle": 18}
+        free = {"rule": "night_share", "value": 0.5, "angle": 18}
+        self.assertEqual(E.events("TW/taipei", "2027-12-10")["fajr"], "05:17")
+        self.assertEqual(E.events("TW/taipei", "2027-12-10", False, {"high_latitude": {"fajr": free}})["fajr"], "05:17")
+        self.assertEqual(E.events("TW/taipei", "2027-12-10", False, {"high_latitude": {"fajr": rule}})["fajr"], "05:17")
+
+    def test_a_fixed_adhan_never_leaves_its_prayers_time(self):
+        """D-181: clock times of a far-away city, and Dakar's own Asr."""
+        self.assertEqual(E.events("SN/dakar", "2027-02-12")["asr"], "16:46")
+        r = E.resolve("MU/port-louis")
+        t = E.compute(r, "2027-06-21", 41.01, 28.98, "Europe/Istanbul")
+        self.assertEqual((t["asr"], t["isha"]), ("18:21", "22:43"))
+
     def test_unknown_settings_are_refused(self):
         self.assertRaises(ValueError, times, "EG/al-qahirah-cairo", "2027-05-05", minute={"asr": 7})
 

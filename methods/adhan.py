@@ -39,6 +39,14 @@ def rules_for(data, source, city=None):
     return {p: (own.get(p) or []) + (base.get(p) or []) for p in {**base, **own}}
 
 
+AFTER = {"fajr": "sunrise", "dhuhr": "asr", "asr": "maghrib", "maghrib": "isha"}
+
+
+def _apart(a, b):
+    """Minutes from a to b, between -720 and 720."""
+    return (b - a + 720) % 1440 - 720
+
+
 def adjust(rules, times, day, ramadan):
     """times ({event: minutes after midnight}, may include "sunset") with the rules that apply on the day. Every
     anchor reads the incoming times, so the order of the rules does not matter; a missing anchor leaves the time."""
@@ -49,10 +57,10 @@ def adjust(rules, times, day, ramadan):
                 continue
             if "fixed" in r:
                 out[prayer] = P.to_minutes(r["fixed"])
-                if prayer == "dhuhr" and times.get("dhuhr") is not None:    # an adhan before the time is not valid
-                    out[prayer] = max(out[prayer], times["dhuhr"])
-                    if times.get("asr") is not None and out[prayer] >= times["asr"] > times["dhuhr"]:
-                        out[prayer] = times["dhuhr"]    # nor one after Asr has begun, on a day a polar rule moved (D-178)
+                start, end = times.get(prayer), times.get(AFTER.get(prayer))
+                if start is not None and (_apart(out[prayer], start) > 0        # not before the prayer's time (D-181),
+                                          or end is not None and _apart(start, end) > 0 >= _apart(out[prayer], end)):
+                    out[prayer] = start                     # nor after the next one has begun (D-178)
             elif times.get(r["anchor"]) is not None:
                 out[prayer] = (times[r["anchor"]] + r["offset_min"]) % 1440
             break

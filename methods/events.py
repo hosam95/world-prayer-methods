@@ -296,7 +296,8 @@ def start_times(r, day, lat, lon, tz, ramadan):
         if rule and rule["rule"] != "angle_based":
             g = H.gap(rule["rule"], rule.get("value"), (day, lat, lon, tz), rule["angle"], k)
             if g is not None:
-                g += rule.get("offset_min") or 0
+                own = (p.get("offsets_min") or {}).get(k) or 0       # a user's rule keeps the city's minutes (D-181)
+                g += rule["offset_min"] or 0 if "offset_min" in rule else -own if k == "fajr" else own
                 out[k] = plain["sunrise"] - g if k == "fajr" else plain["maghrib"] + g
     return out
 

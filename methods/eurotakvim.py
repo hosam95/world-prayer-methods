@@ -37,8 +37,9 @@ def _raw(d, lat, lon):
                                                 "sun_epoch": "day_start"}, high_lat="none")
         if deeper["fajr"] is None:
             c["fajr"] = None
-    noon = c["dhuhr"]
-    out = {"noon": noon, "asr": c["asr"]}
+    mean = 720 - 4 * lon                            # noon may fall on the other side of midnight UTC near longitude 180 (D-181)
+    noon = mean + (c["dhuhr"] - mean + 720) % 1440 - 720
+    out = {"noon": noon, "asr": None if c["asr"] is None else noon + (c["asr"] - noon) % 1440}
     for k in ("fajr", "sunrise"):
         out[k] = None if c[k] is None else noon - (noon - c[k]) % 1440
     for k in ("maghrib", "isha"):

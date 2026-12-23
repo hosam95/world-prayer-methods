@@ -7,6 +7,8 @@
 - Code only: a mosque's fixed Dhuhr time is not used on a day when Asr has begun by then (D-178).
 - Code only, default times: seven Arctic Russian cities keep their real sunrise and sunset on the 32 days in ten years next to the polar days that took latitude 45 (D-179).
 - Data: Paris has `isha_interval_min` 90 instead of 87; no default time changes (D-180).
+- Code only: a user's night rule keeps the city's own minutes; a fixed adhan never falls outside its prayer's time (Dakar's Asr one minute later on about 11 days a year); Diyanet's calendar no longer
+  jumps next to longitude 180 (D-181).
 
 ## 1.0.1 (2026-12-23): rules for polar days, and settings for users
 

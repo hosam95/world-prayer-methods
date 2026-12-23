@@ -2151,3 +2151,11 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
   change, in Apatity, Murmansk, Norilsk, Novy Urengoy, Salekhard, Talnakh and Vorkuta. Release data are unchanged. Found in the review of the Unity port.
 - **D-180** (2026-12-23) **Paris: Isha interval 90, not 87.** The Grand Mosque's Isha is 90 minutes after sunset (D-150). The data held 87, counted from the printed Maghrib, but `isha_interval_min` counts from
   sunset, before the +3 of Maghrib. The night rule (90 minutes) hid this, so no default time changes; a user who replaced that rule got Isha 3 minutes early. Found in the review of the Unity port.
+- **D-181** (2026-12-23) **Four points from the review of the Unity port.**
+  - **City minutes stay with a user's night rule.** A rule set by the user without `offset_min` dropped the city's own Fajr and Isha minutes, even on nights it did not limit (Taipei 10 min, Belgrade 1 min). It now
+    keeps them. Rules in the data carry their own `offset_min` and do not change.
+  - **Diyanet's calendar near longitude 180.** Noon there crosses midnight UTC, which made the calendar jump between days. Noon is now counted from the longitude's mean noon. No listed city is affected.
+  - **A fixed adhan stays inside its prayer's time.** The guard of D-178 now holds for every prayer, not Dhuhr alone: not before its start, nor once the next prayer has begun. By default only Dakar's Asr changes,
+    by one minute on about 11 days a year. It matters when a user takes the method of a far-away city.
+  - **Moonsighting Committee above 60 degrees: correction to D-118.** The committee's page says to "slide down to 60degrees" in summer. Our code does not do that: it uses 1/7 of the local night everywhere above 55.
+    With the night of latitude 60, Isha would fall after the next Fajr near 66 degrees, and the page does not say what then. No listed city using this rule lies above 49 degrees. *Provisional.*
