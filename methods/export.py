@@ -126,7 +126,7 @@ FIELDS = {
     "seasonal": "only an entry with Ramadan in its name counts, and it applies in Ramadan as announced in the country, not on the dates in windows",
     "formula": "all six times come from a whole formula: eurotakvim = methods/eurotakvim.py",
     "high_latitude": "a note of the fit; compute with event_method.high_latitude. If that is null: where the angle gives a gap over angle/60 of the night, or none, use angle/60 of the night",
-    "polar": "if the sun does not rise or set, or a time is still missing, take it from latitude 45 (north or south) on the same longitude and date (events.py)",
+    "polar": "event_method.polar names the rule in polar_rules for days on which the sun does not rise or set, or that the rule counts as too short or long. A single time that is still missing comes from latitude 45 (north or south) on the same longitude and date",
     "adhan": "per prayer a list; the first entry whose `when` applies wins, and without one the time stands. fixed: clock time (Dhuhr never before its computed start). anchor + offset_min: minutes from another time of the day, before any adhan rule; sunset is the plain sunset. when: ramadan, outside_ramadan, from/to as MM-DD (both included, may cross the new year), weekday 1 Monday to 7 Sunday",
     "time_zone": "use time-zone data of 2026.5 or later: British Columbia, Alberta and Manitoba stopped changing their clocks (D-166)"}
 
@@ -136,7 +136,7 @@ def event_method(city_id):
     r = E.resolve(city_id)
     return {"basis": r["basis"], "source": r["source"], "source_name": r["name"],
             "parameters": {k: v for k, v in r["parameters"].items() if v is not None},
-            "high_latitude": r["high_latitude"], "adhan": r["adhan"], "assumed": r["assumed"]}
+            "high_latitude": r["high_latitude"], "adhan": r["adhan"], "assumed": r["assumed"], "polar": r["polar"]}
 
 
 def build():
@@ -207,6 +207,8 @@ def write(version):
                              "assumed": "values that no source states for this city and that were filled in (D-163); high_latitude means the angle-based rule is used only as a default",
                              "fields": FIELDS,
                              "high_latitude": RULES,
+                             "polar_rules": E.polar_rules(),
+                             "user_settings": "what an app should let its user change, as events.customise does it: polar (another rule, or its numbers), parameters (fajr_angle, isha_angle or isha_interval_min, asr_school, offsets_min ...), high_latitude, adhan, and minutes added to single prayers at the end. A changed Fajr, Isha or Asr value replaces the special rules of that prayer in high_latitude and adhan, and a whole-day formula",
                              "adhan": "where mosques call at another time than the printed one; dated windows are the 2026-2027 season's and need a yearly check",
                              "best_source": "in a divided city (grade D), the best-evidenced of the candidate sources; not a claim that most mosques follow it"},
             "timing_sources": "the source the city follows, or every candidate source in a divided city, with its own grade and validity",

@@ -1,0 +1,90 @@
+"""The rules for polar days and the user's own settings (D-174)."""
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+import eurotakvim as T
+import events as E
+import praycalc as P
+
+MURMANSK = ("RU/murmansk", "2023-11-30")        # the sun is up for an hour and a half
+PRINTED_MURMANSK = "06:17 08:01 12:39 15:25 17:12 18:46"      # severpost.ru/docs/story/iwIIOktc7kM.jpg
+
+
+def times(city, day, **user):
+    e = E.events(city, day, user=user)
+    return [P.to_minutes(e[k]) for k in P.PRAYERS]
+
+
+class Polar(unittest.TestCase):
+    def near(self, got, printed, within):
+        for k, a, b in zip(P.PRAYERS, got, printed.split()):
+            self.assertLessEqual(abs((a - P.to_minutes(b) + 720) % 1440 - 720), within, (k, got, printed))
+
+    def test_the_default_is_the_muslim_world_league(self):
+        self.assertEqual(E.polar_rules()["default"], "mwl")
+        for city in ("RU/murmansk", "TR/istanbul"):
+            self.assertEqual(E.resolve(city)["polar"], "mwl")
+        day = "2027-06-21"                      # midnight sun: the clock times of latitude 45
+        c = E._data()[2]["RU/murmansk"]
+        at45 = E.compute(E.resolve("RU/murmansk"), day, 45, c["lon"], c["tz"])
+        self.assertEqual(times("RU/murmansk", day), [P.to_minutes(at45[k]) for k in P.PRAYERS])
+
+    def test_tromso_keeps_its_own_table_until_the_user_chooses(self):
+        self.assertEqual(E.resolve("NO/troms")["polar"], "source")
+        day = "2027-01-01"
+        self.assertNotEqual(times("NO/troms", day), times("NO/troms", day, polar="mwl"))
+
+    def test_rules_change_only_the_days_they_name(self):
+        for rule in E.polar_rules()["rules"]:
+            self.assertEqual(times("TR/istanbul", "2027-06-21"), times("TR/istanbul", "2027-06-21", polar=rule))
+        self.assertEqual(times("RU/murmansk", "2027-03-20"), times("RU/murmansk", "2027-03-20", polar="short_days"))
+
+    def test_short_days_matches_the_murmansk_islamic_centre(self):
+        """Computed from the TsDUM method, not fitted: the centre's sheet of November 2023, within 4 minutes."""
+        self.near(times(*MURMANSK, polar="short_days"), PRINTED_MURMANSK, 4)
+
+    def test_egypt_uses_local_dawn_and_the_intervals_of_mecca(self):
+        t = times("RU/murmansk", "2027-02-01", polar="egypt")
+        self.assertEqual(t[0], times("RU/murmansk", "2027-02-01")[0])
+        self.assertEqual(t[5] - t[4], 90)
+        self.assertEqual(times("RU/murmansk", "2027-03-20", polar="egypt"), times("RU/murmansk", "2027-03-20"))
+
+    def test_diyanet_tromso(self):
+        """Printed at namazvakitleri.diyanet.gov.tr for Tromsø, read 2026-12-23. The start of dawn differs most in May."""
+        for day, printed in (("2026-12-23", "06:29 09:18 11:48 11:48 14:18 16:32"), ("2027-02-07", "05:17 08:50 12:03 12:48 15:07 18:16"),
+                             ("2027-08-13", "02:22 03:26 12:54 17:13 22:13 23:11"), ("2027-11-22", "05:39 09:05 11:35 11:37 14:05 16:58")):
+            self.near(times("NO/troms", day, polar="diyanet"), printed, 1)
+
+    def test_a_rule_can_be_changed_in_detail(self):
+        rule = dict(E.polar_rules()["rules"]["short_days"], min_day_h=1)
+        self.assertEqual(times(*MURMANSK, polar=rule), times(*MURMANSK))
+        rule = dict(E.polar_rules()["rules"]["mwl"], latitude=48)
+        self.assertNotEqual(times("RU/murmansk", "2027-06-21", polar=rule), times("RU/murmansk", "2027-06-21"))
+        self.assertRaises(ValueError, times, *MURMANSK, polar="nobody")
+
+
+class User(unittest.TestCase):
+    def test_minutes_move_one_prayer(self):
+        a, b = times("EG/al-qahirah-cairo", "2027-05-05"), times("EG/al-qahirah-cairo", "2027-05-05", minutes={"asr": 7})
+        self.assertEqual([y - x for x, y in zip(a, b)], [0, 0, 0, 7, 0, 0])
+
+    def test_a_changed_value_always_shows(self):
+        """Also where a high-latitude rule, a mosque habit or a whole-day formula would have hidden it."""
+        for city in ("GB/london", "TR/istanbul", "DE/berlin", "NO/oslo", "RU/murmansk", "SA/ar-riyad-riyadh"):
+            a, b = times(city, "2027-03-01"), times(city, "2027-03-01", parameters={"fajr_angle": 9})
+            self.assertGreater(b[0], a[0], city)
+            self.assertNotEqual(times(city, "2027-03-01", parameters={"isha_interval_min": 200})[5], a[5], city)
+            self.assertNotEqual(times(city, "2027-03-01", parameters={"asr_school": "standard"})[3],
+                                times(city, "2027-03-01", parameters={"asr_school": "hanafi"})[3], city)
+        before = E.resolve("GB/london")
+        times("GB/london", "2027-03-01", parameters={"fajr_angle": 9})
+        self.assertEqual(E.resolve("GB/london"), before)        # the city's own method is left alone
+
+    def test_unknown_settings_are_refused(self):
+        self.assertRaises(ValueError, times, "EG/al-qahirah-cairo", "2027-05-05", minute={"asr": 7})
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -22,7 +22,10 @@ compute its six adhan times.
    `python methods/events.py ID/bandung 2027-01-15 --release world-prayer-methods-1.0.0.json`
 3. Tell the user how sure it is. By `event_method.basis`: 569 cities `model` and 1 `stated` (the city's own best source), 635 `country` (another source of the
    country), 332 `convention` (**no local evidence**). `grade` runs from A to D; D means a divided city or no known source.
-4. Let users correct each prayer by some minutes and choose another method. Mosques in one city can differ.
+4. Let users correct each prayer by some minutes and choose another method. Mosques in one city can differ. `meta.event_method.user_settings` says what can be changed; for example
+   `--set '{"parameters": {"asr_school": "hanafi"}, "minutes": {"isha": 5}}'`.
+   In the far north (about 58 degrees and up) also offer the rules of `meta.event_method.polar_rules` for very short and very long days (`--polar egypt`). Religious bodies differ here; the default is
+   the Muslim World League's. In Murmansk `short_days` fits the only mosque timetable we have better.
 5. Ramadan is announced in each country, so the app must say when it is Ramadan (`--ramadan`).
 6. Ship recent time-zone data (see below), and look for a new release every year: Turkey's winter dawn dates change each November.
 

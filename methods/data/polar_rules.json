@@ -1,0 +1,95 @@
+{
+ "what": "Which times to use around the midnight sun and the polar night, where the sun does not rise or set, or the day is extremely short or long (D-174). These are positions of religious bodies, not ours. The owner chose the default; an app should let its user choose another rule or change the numbers.",
+ "default": "mwl",
+ "fields": {
+  "when": "no_sun: only on days on which the sun does not rise or does not set; day_length: also when sunrise to sunset is under min_day_h or over max_day_h hours; always: every day. Days without sunrise or sunset are always included.",
+  "from_latitude": "day_length and always apply only from this latitude, north or south",
+  "method": "latitude: the city's own method and clock times at `latitude` on the same longitude and date; nearest: the same at the first whole latitude towards the equator (not below 45) where dawn, sunrise, sunset and nightfall all exist; mecca: the local Fajr, then the intervals between Mecca's prayers of that date; diyanet: the whole calendar formula of Diyanet, methods/eurotakvim.py",
+  "source": "event_method.polar = source means the city's own table has its polar days (Tromsø, methods/norway.py)"
+ },
+ "rules": {
+  "mwl": {
+   "name": "Muslim World League, Islamic Fiqh Council",
+   "when": "no_sun",
+   "from_latitude": 66,
+   "method": "latitude",
+   "latitude": 45,
+   "sources": [
+    "https://fiqh.islamonline.net/en/praying-and-fasting-at-high-latitudes",
+    "https://islam21c.com/fatwa/166-summer-isha-a-fajr-prayer-times/"
+   ],
+   "note": "9th session (1406 AH), item 6: from 66 degrees every time follows latitude 45. The decree gives no dates. Our reading, provisional: it applies on days without sunrise or sunset, and local times stay on the others, because the 5th session (on fasting) and the 19th (2007, on 48 to 66 degrees) keep the real times wherever the signs exist. 45 is also used below 66 degrees on a day without sunrise or sunset. A printed margin can then put two prayers at one minute on a few days a year."
+  },
+  "mwl_all_year": {
+   "name": "Muslim World League, 9th session read without a date limit",
+   "when": "always",
+   "from_latitude": 66,
+   "method": "latitude",
+   "latitude": 45,
+   "sources": [
+    "https://fiqh.islamonline.net/en/praying-and-fasting-at-high-latitudes"
+   ],
+   "note": "The other possible reading of the same decree. The Russian tables we hold do not work like this: Salekhard's follows the local sun on ordinary days."
+  },
+  "short_days": {
+   "name": "Latitude 45 already on very short and very long days",
+   "when": "day_length",
+   "min_day_h": 6,
+   "max_day_h": 18,
+   "from_latitude": 66,
+   "method": "latitude",
+   "latitude": 45,
+   "sources": [
+    "https://severpost.ru/read/161528/",
+    "https://www.dar-alifta.org/ar/fatwa/details/12366/x"
+   ],
+   "note": "A combination of ours, no body's rule: Egypt's limits of 6 and 18 hours with the League's latitude 45. In November 2023 the Islamic centre of Murmansk printed such times for the whole month, from 1 November; this rule starts there about 6 November. The likeliest match for Murmansk's mosque in winter; its summer practice is not known."
+  },
+  "nearest": {
+   "name": "Local times as long as the sun rises and sets, else the nearest place",
+   "when": "no_sun",
+   "method": "nearest",
+   "sources": [
+    "https://binbaz.org.sa/fatwas/12038/x",
+    "https://www.sistani.org/arabic/qa/0268/"
+   ],
+   "note": "Saudi Council of Senior Scholars, decision 61 (1398 AH), and Ayatollah Sistani: pray at the real times however short the day, and take the nearest place's times only where day and night cannot be told apart. The search for the nearest place in whole degrees is ours. The Assembly of Muslim Jurists of America (amjaonline.org/?p=981) also keeps local times but then uses latitude 45, as the rule mwl does here."
+  },
+  "egypt": {
+   "name": "Dar al-Ifta of Egypt",
+   "when": "day_length",
+   "min_day_h": 6,
+   "max_day_h": 18,
+   "from_latitude": 0,
+   "method": "mecca",
+   "mecca": {
+    "lat": 21.4225,
+    "lon": 39.8262,
+    "tz": "Asia/Riyadh",
+    "parameters": {
+     "fajr_angle": 18.5,
+     "isha_interval_min": 90,
+     "asr_school": "standard"
+    },
+    "ramadan": {
+     "isha_interval_min": 120
+    }
+   },
+   "sources": [
+    "https://www.dar-alifta.org/ar/fatwa/details/12366/x"
+   ],
+   "note": "Fatwa 2347 (2013): local times while the day lasts 6 to 18 hours; otherwise the local Fajr, then the intervals of Mecca. It names no latitude, so it can apply from about 58 degrees. Where no local dawn exists the fatwa is silent; latitude 45 gives it here."
+  },
+  "diyanet": {
+   "name": "Diyanet and the European Council for Fatwa and Research",
+   "when": "always",
+   "from_latitude": 66,
+   "method": "diyanet",
+   "sources": [
+    "https://kurul.diyanet.gov.tr/tr/duyuru/final-declaration-of-the-international-congress-for-prayer/0193c03a-b64f-7d90-fa67-7ea9abc7410d",
+    "https://namazvakitleri.diyanet.gov.tr/en-US/15689/prayer-time-for-tromso"
+   ],
+   "note": "A day or a night is never shorter than five hours. Replaces the city's own method all year. Compared with Diyanet's calendar for Tromsø, 374 days: see DECISIONS.md D-174. In the polar night Asr is printed at the same minute as Dhuhr."
+  }
+ }
+}

@@ -260,6 +260,6 @@ per second with an identifying User-Agent, keeps every page (`sources/raw/`) and
 
 ## When does the mosque call?
 
-`python events.py TR/istanbul 2027-01-15 [--ramadan]` prints the six adhan times of any listed city on any date, with the
+`python events.py TR/istanbul 2027-01-15 [--ramadan] [--polar NAME] [--set JSON]` prints the six adhan times of any listed city on any date, with the
 basis they rest on (D-138). It joins the source's model, its high-latitude rule (`highlat.py`, `eurotakvim.py`) and the
 places where mosques call at another time than the printed one (`data/adhan_rules.json`).

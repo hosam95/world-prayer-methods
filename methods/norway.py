@@ -86,11 +86,15 @@ def _blend(prayer, d, lat, lon, tz, spec, plain, mecca):
     return plain[prayer]
 
 
-def times(d, lat, lon, tz):
-    """{prayer: minutes after midnight, unrounded; the site prints whole minutes rounded down} for an ISO date."""
+def times(d, lat, lon, tz, polar=True):
+    """{prayer: minutes after midnight, unrounded; the site prints whole minutes rounded down} for an ISO date.
+    polar False: Tromsø without the council's own days around the midnight sun and the polar night."""
     name = nearest(lat, lon)
     t = _normal(d, lat, lon, tz, CITIES[name])
-    if name == "tromsø":
+    if name == "tromsø" and not polar and None not in (t["fajr"], t["sunrise"]):       # its spring clock time can pass the sunrise
+        noon = t["dhuhr"]
+        t["fajr"] = noon - max((noon - t["fajr"]) % 1440, (noon - t["sunrise"]) % 1440 + 60)
+    if name == "tromsø" and polar:
         m = _mecca(d, lon, tz, t["dhuhr"])
         t = {k: _blend(k, d, lat, lon, tz, CITIES[name], t, m) for k in ("fajr", "sunrise", "maghrib", "isha")} | {"dhuhr": t["dhuhr"]}
         t["asr"] = t["dhuhr"] + TROMSO_ASR * (t["maghrib"] - t["dhuhr"])

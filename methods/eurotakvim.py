@@ -57,12 +57,15 @@ def _year(year, lat, lon):
         if r["sunrise"] is None:
             polar_day = (lat >= 0) == (3 <= d.month <= 9)
             half = (1440 - MIN_SPAN) / 2 if polar_day else MIN_SPAN / 2
-            r["rise"], r["set"] = r["noon"] - half, r["noon"] + half
+            mid = r["noon"] + TEMKIN["dhuhr"]           # as in Diyanet's calendar for Tromsø (D-174)
+            r["rise"], r["set"] = mid - half, mid + half
         else:
             r["rise"], r["set"] = r["sunrise"] + TEMKIN["sunrise"], r["maghrib"] + TEMKIN["maghrib"]
             day = min(max(r["set"] - r["rise"], MIN_SPAN), 1440 - MIN_SPAN)
-            mid = (r["set"] + r["rise"]) / 2
+            mid = (r["set"] + r["rise"]) / 2 if day != MIN_SPAN else r["noon"] + TEMKIN["dhuhr"]
             r["rise"], r["set"] = mid - day / 2, mid + day / 2
+        if r["sunrise"] is None and (lat >= 0) != (3 <= d.month <= 9):      # polar night: Asr with Dhuhr, as printed
+            r["asr"] = r["noon"] + TEMKIN["dhuhr"] - TEMKIN["asr"]
     for i, r in enumerate(raw):
         nxt, prv = raw[min(i + 1, n - 1)], raw[max(i - 1, 0)]
         r["after"] = nxt["rise"] + 1440 - r["set"]      # the night that follows

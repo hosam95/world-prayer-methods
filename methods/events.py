@@ -1,6 +1,7 @@
 """When to notify: the six mosque adhan times of any listed city on any date (D-138). Reference for apps.
 
-    python events.py TR/istanbul 2027-01-15 [--ramadan] [--release world-prayer-methods-1.0.0.json]
+    python events.py TR/istanbul 2027-01-15 [--ramadan] [--release world-prayer-methods-1.1.0.json]
+                     [--polar NAME] [--set '{"parameters": {"fajr_angle": 15}, "minutes": {"asr": 3}}']
 
 With --release the method is read from a release file and nothing else of the repository's data is used.
 
@@ -10,10 +11,11 @@ A city's method is the first of these that is complete, and the answer always sa
   country     another source of the same country, named in data/defaults.json
   convention  a regional convention, or the method of a named nearby or related place, both in data/defaults.json: no
               evidence of local practice
-On top come the source's high-latitude rule and the mosque's own adhan habits (data/adhan_rules.json). Where the sun
-does not rise or set, the whole day is taken from 45 degrees on the same meridian (Islamic Fiqh Council of the MWL,
-9th session, 1406 AH, decree 8, region 3). Every prayer always gets a time.
+On top come the source's high-latitude rule and the mosque's own adhan habits (data/adhan_rules.json). Polar days follow
+a rule of data/polar_rules.json: the Muslim World League's unless the source prints its own (Tromsø) or the user picks
+another (D-174). Every prayer always gets a time. A user can also change any other part of the method (`customise`).
 """
+import argparse
 import functools
 import json
 import os
@@ -28,6 +30,7 @@ import norway
 import praycalc as P
 
 DEFAULTS = os.path.join(M.DATA, "defaults.json")
+POLAR = os.path.join(M.DATA, "polar_rules.json")
 ELEVATIONS = os.path.join(M.DATA, "elevations.json")
 REFERENCE_LAT = 45
 HIGH_LAT = 48            # above it an 18 degree dawn is missing on some summer nights
@@ -44,6 +47,11 @@ def _data():
 @functools.lru_cache(None)
 def _heights():
     return M.read_json(ELEVATIONS)["cities"]
+
+
+@functools.lru_cache(None)
+def polar_rules():
+    return M.read_json(POLAR)
 
 
 @functools.lru_cache(None)
@@ -101,7 +109,7 @@ def resolve(city_id):
     c = _data()[2].get(city_id)
     if c and abs(c["lat"]) >= HIGH_LAT and not r["high_latitude"] and p.get("formula") not in WHOLE_DAY:
         assumed.append("high_latitude")
-    return dict(r, parameters=p, assumed=assumed)
+    return dict(r, parameters=p, assumed=assumed, polar="source" if _norway(r) else polar_rules()["default"])
 
 
 def _resolve(city_id):
@@ -164,6 +172,84 @@ def _ramadan(params):
             if "ramadan" in (r.get("name") or "").lower()]
 
 
+def customise(r, user):
+    """The method with a user's corrections. user: {"parameters": {...}, "high_latitude": {...} or null, "adhan": {...},
+    "polar": name or rule} (all optional; "minutes" is applied by compute). A changed Fajr, Isha or Asr value replaces the
+    city's special rules for that prayer, which would otherwise hide the change."""
+    r, new = dict(r), (user or {}).get("parameters") or {}
+    unknown = set(user or {}) - {"parameters", "high_latitude", "adhan", "polar", "minutes"}
+    if unknown:
+        raise ValueError(f"unknown settings: {sorted(unknown)}")
+    if new:
+        p, hl, adhan = dict(r["parameters"], **new), dict(r["high_latitude"] or {}), dict(r["adhan"] or {})
+        if new.get("isha_angle") is not None:
+            p["isha_interval_min"] = None
+        elif new.get("isha_interval_min") is not None:
+            p["isha_angle"] = None
+        for prayer, keys in (("fajr", ("fajr_angle",)), ("isha", ("isha_angle", "isha_interval_min")), ("asr", ("asr_school",))):
+            if any(k in new for k in keys):
+                adhan.pop(prayer, None)
+                p["seasonal"] = []
+                if (p.get("formula") or (hl.get("fajr") or {}).get("rule")) in WHOLE_DAY:
+                    p["formula"], hl = None, {}     # one value of a whole-day formula cannot be changed alone
+                hl = {k: v for k, v in hl.items() if k not in (prayer, "below_lat")}
+        r.update(parameters=p, high_latitude=hl or None, adhan=adhan)
+    for k in ("high_latitude", "polar"):
+        if k in (user or {}):
+            r[k] = user[k]
+    if (user or {}).get("adhan") is not None:
+        r["adhan"] = {**(r["adhan"] or {}), **user["adhan"]}
+    return r
+
+
+def _norway(r):
+    return ((r["high_latitude"] or {}).get("fajr") or {}).get("rule") == "norway"
+
+
+def _span(day, lat, lon, tz):
+    """Hours from sunrise to sunset, or None where one of them is missing."""
+    t = P.compute(day, lat, lon, tz, {}, high_lat="none")
+    return None if t["sunrise"] is None or t["maghrib"] is None else (t["maghrib"] - t["sunrise"]) % 1440 / 60
+
+
+def polar_applies(rule, day, lat, lon, tz):
+    """Does the polar rule replace the local times of this day? Always where the sun does not rise or set."""
+    h = _span(day, lat, lon, tz)
+    if h is None:
+        return True
+    if abs(lat) < rule.get("from_latitude", 0):
+        return False
+    return rule["when"] == "always" or rule["when"] == "day_length" and not rule["min_day_h"] <= h <= rule["max_day_h"]
+
+
+def polar_times(rule, r, day, lat, lon, tz, ramadan):
+    """The six times of a day on which the rule applies."""
+    how, side = rule["method"], 1 if lat >= 0 else -1
+    fixed = rule.get("latitude", REFERENCE_LAT)
+    if how == "diyanet":
+        t = WHOLE_DAY["eurotakvim"].times(day, lat, lon, tz)
+        return dict(t, sunset=t["maghrib"])
+    if how == "nearest":            # towards the equator until every sign of the day exists
+        need = {"fajr_angle": r["parameters"]["fajr_angle"], "isha_angle": r["parameters"].get("isha_angle") or 0.833}
+        for x in range(int(abs(lat)), REFERENCE_LAT - 1, -1):
+            if None not in P.compute(day, side * x, lon, tz, need, high_lat="none").values():
+                break
+        return start_times(r, day, side * x, lon, tz, ramadan)
+    ref = start_times(r, day, side * fixed, lon, tz, ramadan)
+    if how == "latitude":
+        return ref
+    if how != "mecca":
+        raise ValueError(f"unknown polar method: {how}")
+    local = P.compute(day, lat, lon, tz, {"fajr_angle": r["parameters"]["fajr_angle"]}, high_lat="none")["fajr"]
+    if _span(day, lat, lon, tz) is not None:            # with the source's own rule for a missing dawn
+        local = start_times(r, day, lat, lon, tz, ramadan)["fajr"]
+    m = rule["mecca"]
+    t = P.compute(day, m["lat"], m["lon"], m["tz"], dict(m["parameters"], **(m["ramadan"] if ramadan else {})), high_lat="none")
+    start = ref["fajr"] if local is None else local
+    out = {k: start + (t[k] - t["fajr"]) % 1440 for k in P.PRAYERS}
+    return dict(out, sunset=out["maghrib"])
+
+
 def start_times(r, day, lat, lon, tz, ramadan):
     """The source's printed prayer times: {prayer: minutes after midnight, unrounded}, plus "sunset"."""
     p, hl = r["parameters"], r["high_latitude"] or {}
@@ -191,30 +277,47 @@ def start_times(r, day, lat, lon, tz, ramadan):
     return out
 
 
-def events(city_id, day, ramadan=False):
+def events(city_id, day, ramadan=False, user=None):
     """{fajr, sunrise, dhuhr, asr, maghrib, isha} as HH:MM, with the basis and whether the day was estimated."""
     c, r = _data()[2][city_id], resolve(city_id)
     return {"city_id": city_id, "date": day, "basis": r["basis"], "source": r["source"], "name": r["name"],
-            **compute(r, day, c["lat"], c["lon"], c["tz"], ramadan)}
+            **compute(r, day, c["lat"], c["lon"], c["tz"], ramadan, user)}
 
 
-def from_release(path, city_id, day, ramadan=False):
+def from_release(path, city_id, day, ramadan=False, user=None):
     """The same from a release file alone."""
     c = next(c for c in M.read_json(path)["cities"] if c["city_id"] == city_id)
     r = c["event_method"]
     return {"city_id": city_id, "date": day, "basis": r["basis"], "source": r["source"], "name": r["source_name"],
-            **compute(r, day, c["lat"], c["lon"], c["tz"], ramadan)}
+            **compute(r, day, c["lat"], c["lon"], c["tz"], ramadan, user)}
 
 
-def compute(r, day, lat, lon, tz, ramadan=False):
-    """The six times of a method: resolve(), or a release record's `event_method`."""
-    t = start_times(r, day, lat, lon, tz, ramadan)
-    estimated = t is None or any(t.get(k) is None for k in P.PRAYERS)
+def compute(r, day, lat, lon, tz, ramadan=False, user=None):
+    """The six times of a method: resolve(), or a release record's `event_method`. `user`: see customise. `estimated`
+    says that the day does not follow the local sun alone."""
+    r = customise(r, user)
+    name = r.get("polar") or polar_rules()["default"]
+    rule = name if isinstance(name, dict) else polar_rules()["rules"].get(name)
+    if rule is None and name != "source":
+        raise ValueError(f"unknown polar rule: {name}")
+    own = _norway(r)            # the only source whose formula has polar days of its own
+    if rule is None and not own:
+        rule = polar_rules()["rules"][polar_rules()["default"]]
+    args = (day, lat, lon, tz)
+    estimated = bool(rule) and polar_applies(rule, *args)
     if estimated:
-        ref = start_times(r, day, REFERENCE_LAT if lat >= 0 else -REFERENCE_LAT, lon, tz, ramadan)
-        # keep a formula's own times (it has its own polar rule) and fill only what is missing
-        t = ref if t is None else {k: ref[k] if v is None else v for k, v in t.items()}
+        t = polar_times(rule, dict(r, high_latitude=None) if own else r, *args, ramadan)
+    elif rule and own:
+        t = dict(norway.times(*args, polar=False), sunset=P.compute(*args, {}, high_lat="none")["maghrib"])
+    else:
+        t = start_times(r, *args, ramadan)
+    if any(t.get(k) is None for k in P.PRAYERS):        # an angle the sun does not reach: every prayer gets a time
+        estimated = True
+        ref = start_times(dict(r, high_latitude=None) if own else r, day, REFERENCE_LAT if lat >= 0 else -REFERENCE_LAT, lon, tz, ramadan)
+        t = {k: ref[k] if v is None else v for k, v in t.items()}
     t = A.adjust(r["adhan"], t, day, ramadan)
+    for k, v in ((user or {}).get("minutes") or {}).items():
+        t[k] += v
     for a, b in (("dhuhr", "asr"), ("asr", "maghrib"), ("maghrib", "isha")):
         if (t[b] - t[a] + 720) % 1440 < 720:        # near the polar day or night a printed margin can outlast the gap (D-172)
             t[b] = t[a]
@@ -222,8 +325,19 @@ def compute(r, day, lat, lon, tz, ramadan=False):
     return {"estimated": estimated, **{k: P.hhmm(F.round_minutes(t[k], mode) % 1440) for k in P.PRAYERS}}
 
 
+def main(argv):
+    p = argparse.ArgumentParser(description="The six mosque adhan times of a city on a date.")
+    p.add_argument("city")
+    p.add_argument("day")
+    p.add_argument("--ramadan", action="store_true")
+    p.add_argument("--release", help="read the method from this release file")
+    p.add_argument("--polar", help="a rule of data/polar_rules.json")
+    p.add_argument("--set", type=json.loads, default={}, help="JSON with the user's changes, see customise()")
+    a = p.parse_args(argv)
+    user = dict(a.set, **({"polar": a.polar} if a.polar else {}))
+    args = (a.city, a.day, a.ramadan, user)
+    print(json.dumps(from_release(a.release, *args) if a.release else events(*args), ensure_ascii=False, indent=1))
+
+
 if __name__ == "__main__":
-    args = [a for a in sys.argv[1:] if a != "--ramadan"]
-    release = args.pop(args.index("--release") + 1) if "--release" in args else None
-    args = [a for a in args if a != "--release"] + ["--ramadan" in sys.argv]
-    print(json.dumps(from_release(release, *args) if release else events(*args), ensure_ascii=False, indent=1))
+    main(sys.argv[1:])

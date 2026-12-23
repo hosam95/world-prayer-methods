@@ -2117,3 +2117,20 @@ and Western Sahara's 4 country records gain T3; 31 cities in the US, Canada and 
     Kuching and in Bangladeshi districts.
 - **D-173** (2026-12-23) **Release 1.0.0 closes the planned work.** The owner asked for a final version. "Final" means complete and documented, not certain: 332 cities still rest on a convention, and the
   release says so. All choices on religious questions stay provisional and can be changed. Upkeep and open leads are in ROADMAP.md.
+- **D-174** (2026-12-23) **Polar days: the Muslim World League's rule by default, five others to choose from, and user settings.** *Owner:* "use the Muslim World League ruling as the
+  default", implement the other methods as well, and let the user change the default where it is wrong.
+  - `methods/data/polar_rules.json` holds the rules with their sources and notes; `events.py` applies them. `event_method.polar` names a city's rule and `meta.event_method.polar_rules`
+    of a release carries them all. Rules: `mwl` (default), `mwl_all_year`, `short_days`, `nearest`, `egypt`, `diyanet`.
+  - **How the League is read (provisional, the owner can change it).** Its 9th session takes every time from latitude 45 above 66 degrees and gives no dates. We apply it on days without sunrise or
+    sunset and keep local times on the others. Reasons: the 5th session keeps the real dawn and sunset for fasting where day and night both occur, the 19th estimates only a missing sign (for 48 to 66
+    degrees), and Salekhard's printed table follows the local sun on ordinary days. We read these decisions in secondary copies, not on the League's own site. The other reading is `mwl_all_year`. "Proportional
+    to latitude 45" is applied as the decree's own example does it: the same clock times.
+  - So **no default time changes** from 1.0.0 (187,514 city-days compared, none different), and two prayers can still share a minute on a few days a year in the Arctic (D-172).
+  - **Where the default probably misses the mosque:** Murmansk's Islamic centre printed latitude 45 times for all of November 2023, though the sun still rose. On five days checked, `short_days` is within
+    4 min of its sheet from about 6 November; the default differs by up to 3 h 52 min. `short_days` joins two bodies' rules and is no ruling itself, so it is an option and not the default.
+  - Tromsø keeps its own council's table (`polar: source`, D-140), because a local source outranks a general rule. The user can choose another rule there too.
+  - `diyanet` was compared with Diyanet's own Tromsø calendar, 374 days: mean difference 0.5 to 2.0 min per prayer, at most 12 (dawn in May), 5 for Asr. For this `eurotakvim.py` now centres a
+    five-hour day on the printed Dhuhr and puts Asr at Dhuhr in the polar night, as printed. No city's default is affected.
+  - **User settings** (`events.customise`, `--polar`, `--set`): another rule or its numbers, any parameter, the high-latitude rule, the adhan habits, and minutes per prayer. A changed Fajr, Isha or Asr value
+    replaces the city's special rules for that prayer, which would otherwise hide the change.
+  - Checked: 320 tests; 26 northern cities x 6 rules x 731 days, nothing missing or out of order; the ten-year check, 1,872,066 city-days, the same.

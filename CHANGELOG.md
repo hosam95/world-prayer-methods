@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- **Polar days can follow six rules** (D-174): the Muslim World League's (default), its all-year reading, latitude 45 already on very short and long days, the nearest place, Egypt's and Diyanet's.
+  New: `event_method.polar` and `meta.event_method.polar_rules`, with sources.
+- **Users can change every part of a method**: `meta.event_method.user_settings`, and `--polar` and `--set` in `methods/events.py`.
+- No default time changes.
+
 ## 1.0.0 (2026-12-23): the final version
 
 This closes the planned work on the dataset. Later releases will only correct errors, add local evidence or do the yearly upkeep (ROADMAP.md).
